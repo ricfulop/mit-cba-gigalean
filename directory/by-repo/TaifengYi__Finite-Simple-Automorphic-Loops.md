@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/TaifengYi/Finite-Simple-Automorphic-Loops
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `948fb1e6f4b937e686e5ce278664c7a80c0375ff`
-- **Formal Proof Files:** `1,866` (out of `1,931` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `465a1a66e479064625c3c2935f2599ad1219c681`
+- **Formal Proof Files:** `1,866` (out of `1,935` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TaifengYi__Finite-Simple-Automorphic-Loops.jsonl.gz` (30.1 KB)
-- **Upstream Git Size:** `10.16 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-19T16:59:11Z`
+- **Upstream Git Size:** `13.02 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-24T16:56:29Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Every finite simple automorphic loop is a group.
 
 ## Agent Commands
@@ -59,21 +59,21 @@ python3 scripts/gigalean.py fetch TaifengYi/Finite-Simple-Automorphic-Loops --de
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Challenge.lean`](https://github.com/TaifengYi/Finite-Simple-Automorphic-Loops/blob/948fb1e6f4b937e686e5ce278664c7a80c0375ff/Challenge.lean)
-- `algebra`: [`Palomar.lean`](https://github.com/TaifengYi/Finite-Simple-Automorphic-Loops/blob/948fb1e6f4b937e686e5ce278664c7a80c0375ff/Palomar.lean)
-- `algebra`: [`Palomar/AlmostSimple.lean`](https://github.com/TaifengYi/Finite-Simple-Automorphic-Loops/blob/948fb1e6f4b937e686e5ce278664c7a80c0375ff/Palomar/AlmostSimple.lean)
-- `algebraic-geometry`: [`vendor/CFSG/FeitThompson/Foundations/DiagonalDivisorRatioForcesQThree.lean`](https://github.com/TaifengYi/Finite-Simple-Automorphic-Loops/blob/948fb1e6f4b937e686e5ce278664c7a80c0375ff/vendor/CFSG/FeitThompson/Foundations/DiagonalDivisorRatioForcesQThree.lean)
-- `algebraic-geometry`: [`vendor/CFSG/FeitThompson/Representations/CentralLayerDegreeSquareDivisor.lean`](https://github.com/TaifengYi/Finite-Simple-Automorphic-Loops/blob/948fb1e6f4b937e686e5ce278664c7a80c0375ff/vendor/CFSG/FeitThompson/Representations/CentralLayerDegreeSquareDivisor.lean)
-- `analysis`: [`vendor/CFSG/FeitThompson/Representations/ClassFunctionCauchySchwarzProjection.lean`](https://github.com/TaifengYi/Finite-Simple-Automorphic-Loops/blob/948fb1e6f4b937e686e5ce278664c7a80c0375ff/vendor/CFSG/FeitThompson/Representations/ClassFunctionCauchySchwarzProjection.lean)
-- `analysis`: [`vendor/CFSG/FeitThompson/Representations/CommutingOperatorFiniteScalarField.lean`](https://github.com/TaifengYi/Finite-Simple-Automorphic-Loops/blob/948fb1e6f4b937e686e5ce278664c7a80c0375ff/vendor/CFSG/FeitThompson/Representations/CommutingOperatorFiniteScalarField.lean)
-- `analysis`: [`vendor/CFSG/LocalAnalysis/ZStar/ComponentFourierSpectral.lean`](https://github.com/TaifengYi/Finite-Simple-Automorphic-Loops/blob/948fb1e6f4b937e686e5ce278664c7a80c0375ff/vendor/CFSG/LocalAnalysis/ZStar/ComponentFourierSpectral.lean)
-- `category-theory`: [`vendor/CFSG/FeitThompson/Definitions/ElementaryAbelianPRank.lean`](https://github.com/TaifengYi/Finite-Simple-Automorphic-Loops/blob/948fb1e6f4b937e686e5ce278664c7a80c0375ff/vendor/CFSG/FeitThompson/Definitions/ElementaryAbelianPRank.lean)
-- `category-theory`: [`vendor/CFSG/FeitThompson/Foundations/AbelianSolvable.lean`](https://github.com/TaifengYi/Finite-Simple-Automorphic-Loops/blob/948fb1e6f4b937e686e5ce278664c7a80c0375ff/vendor/CFSG/FeitThompson/Foundations/AbelianSolvable.lean)
-- `category-theory`: [`vendor/CFSG/FeitThompson/Foundations/AbelianSylowFusionNormalizer.lean`](https://github.com/TaifengYi/Finite-Simple-Automorphic-Loops/blob/948fb1e6f4b937e686e5ce278664c7a80c0375ff/vendor/CFSG/FeitThompson/Foundations/AbelianSylowFusionNormalizer.lean)
-- `combinatorics`: [`Palomar/BlocksIncidence.lean`](https://github.com/TaifengYi/Finite-Simple-Automorphic-Loops/blob/948fb1e6f4b937e686e5ce278664c7a80c0375ff/Palomar/BlocksIncidence.lean)
-- `combinatorics`: [`vendor/CFSG/FeitThompson/Representations/BrauerPermutationLemma.lean`](https://github.com/TaifengYi/Finite-Simple-Automorphic-Loops/blob/948fb1e6f4b937e686e5ce278664c7a80c0375ff/vendor/CFSG/FeitThompson/Representations/BrauerPermutationLemma.lean)
-- `combinatorics`: [`vendor/CFSG/FeitThompson/Representations/EqualDegreeZeroLatticeBasis.lean`](https://github.com/TaifengYi/Finite-Simple-Automorphic-Loops/blob/948fb1e6f4b937e686e5ce278664c7a80c0375ff/vendor/CFSG/FeitThompson/Representations/EqualDegreeZeroLatticeBasis.lean)
-- `computer-science-verification`: [`Palomar/CharacterCompression.lean`](https://github.com/TaifengYi/Finite-Simple-Automorphic-Loops/blob/948fb1e6f4b937e686e5ce278664c7a80c0375ff/Palomar/CharacterCompression.lean)
-- `computer-science-verification`: [`vendor/CFSG/FeitThompson/Local/PuigLambdaComparison.lean`](https://github.com/TaifengYi/Finite-Simple-Automorphic-Loops/blob/948fb1e6f4b937e686e5ce278664c7a80c0375ff/vendor/CFSG/FeitThompson/Local/PuigLambdaComparison.lean)
-- `geometry-topology`: [`Palomar/Affine.lean`](https://github.com/TaifengYi/Finite-Simple-Automorphic-Loops/blob/948fb1e6f4b937e686e5ce278664c7a80c0375ff/Palomar/Affine.lean)
-- `geometry-topology`: [`Palomar/AffineLie.lean`](https://github.com/TaifengYi/Finite-Simple-Automorphic-Loops/blob/948fb1e6f4b937e686e5ce278664c7a80c0375ff/Palomar/AffineLie.lean)
+- `algebra`: [`Challenge.lean`](https://github.com/TaifengYi/Finite-Simple-Automorphic-Loops/blob/465a1a66e479064625c3c2935f2599ad1219c681/Challenge.lean)
+- `algebra`: [`Palomar.lean`](https://github.com/TaifengYi/Finite-Simple-Automorphic-Loops/blob/465a1a66e479064625c3c2935f2599ad1219c681/Palomar.lean)
+- `algebra`: [`Palomar/AlmostSimple.lean`](https://github.com/TaifengYi/Finite-Simple-Automorphic-Loops/blob/465a1a66e479064625c3c2935f2599ad1219c681/Palomar/AlmostSimple.lean)
+- `algebraic-geometry`: [`vendor/CFSG/FeitThompson/Foundations/DiagonalDivisorRatioForcesQThree.lean`](https://github.com/TaifengYi/Finite-Simple-Automorphic-Loops/blob/465a1a66e479064625c3c2935f2599ad1219c681/vendor/CFSG/FeitThompson/Foundations/DiagonalDivisorRatioForcesQThree.lean)
+- `algebraic-geometry`: [`vendor/CFSG/FeitThompson/Representations/CentralLayerDegreeSquareDivisor.lean`](https://github.com/TaifengYi/Finite-Simple-Automorphic-Loops/blob/465a1a66e479064625c3c2935f2599ad1219c681/vendor/CFSG/FeitThompson/Representations/CentralLayerDegreeSquareDivisor.lean)
+- `analysis`: [`vendor/CFSG/FeitThompson/Representations/ClassFunctionCauchySchwarzProjection.lean`](https://github.com/TaifengYi/Finite-Simple-Automorphic-Loops/blob/465a1a66e479064625c3c2935f2599ad1219c681/vendor/CFSG/FeitThompson/Representations/ClassFunctionCauchySchwarzProjection.lean)
+- `analysis`: [`vendor/CFSG/FeitThompson/Representations/CommutingOperatorFiniteScalarField.lean`](https://github.com/TaifengYi/Finite-Simple-Automorphic-Loops/blob/465a1a66e479064625c3c2935f2599ad1219c681/vendor/CFSG/FeitThompson/Representations/CommutingOperatorFiniteScalarField.lean)
+- `analysis`: [`vendor/CFSG/LocalAnalysis/ZStar/ComponentFourierSpectral.lean`](https://github.com/TaifengYi/Finite-Simple-Automorphic-Loops/blob/465a1a66e479064625c3c2935f2599ad1219c681/vendor/CFSG/LocalAnalysis/ZStar/ComponentFourierSpectral.lean)
+- `category-theory`: [`vendor/CFSG/FeitThompson/Definitions/ElementaryAbelianPRank.lean`](https://github.com/TaifengYi/Finite-Simple-Automorphic-Loops/blob/465a1a66e479064625c3c2935f2599ad1219c681/vendor/CFSG/FeitThompson/Definitions/ElementaryAbelianPRank.lean)
+- `category-theory`: [`vendor/CFSG/FeitThompson/Foundations/AbelianSolvable.lean`](https://github.com/TaifengYi/Finite-Simple-Automorphic-Loops/blob/465a1a66e479064625c3c2935f2599ad1219c681/vendor/CFSG/FeitThompson/Foundations/AbelianSolvable.lean)
+- `category-theory`: [`vendor/CFSG/FeitThompson/Foundations/AbelianSylowFusionNormalizer.lean`](https://github.com/TaifengYi/Finite-Simple-Automorphic-Loops/blob/465a1a66e479064625c3c2935f2599ad1219c681/vendor/CFSG/FeitThompson/Foundations/AbelianSylowFusionNormalizer.lean)
+- `combinatorics`: [`Palomar/BlocksIncidence.lean`](https://github.com/TaifengYi/Finite-Simple-Automorphic-Loops/blob/465a1a66e479064625c3c2935f2599ad1219c681/Palomar/BlocksIncidence.lean)
+- `combinatorics`: [`vendor/CFSG/FeitThompson/Representations/BrauerPermutationLemma.lean`](https://github.com/TaifengYi/Finite-Simple-Automorphic-Loops/blob/465a1a66e479064625c3c2935f2599ad1219c681/vendor/CFSG/FeitThompson/Representations/BrauerPermutationLemma.lean)
+- `combinatorics`: [`vendor/CFSG/FeitThompson/Representations/EqualDegreeZeroLatticeBasis.lean`](https://github.com/TaifengYi/Finite-Simple-Automorphic-Loops/blob/465a1a66e479064625c3c2935f2599ad1219c681/vendor/CFSG/FeitThompson/Representations/EqualDegreeZeroLatticeBasis.lean)
+- `computer-science-verification`: [`Palomar/CharacterCompression.lean`](https://github.com/TaifengYi/Finite-Simple-Automorphic-Loops/blob/465a1a66e479064625c3c2935f2599ad1219c681/Palomar/CharacterCompression.lean)
+- `computer-science-verification`: [`vendor/CFSG/FeitThompson/Local/PuigLambdaComparison.lean`](https://github.com/TaifengYi/Finite-Simple-Automorphic-Loops/blob/465a1a66e479064625c3c2935f2599ad1219c681/vendor/CFSG/FeitThompson/Local/PuigLambdaComparison.lean)
+- `geometry-topology`: [`Palomar/Affine.lean`](https://github.com/TaifengYi/Finite-Simple-Automorphic-Loops/blob/465a1a66e479064625c3c2935f2599ad1219c681/Palomar/Affine.lean)
+- `geometry-topology`: [`Palomar/AffineLie.lean`](https://github.com/TaifengYi/Finite-Simple-Automorphic-Loops/blob/465a1a66e479064625c3c2935f2599ad1219c681/Palomar/AffineLie.lean)

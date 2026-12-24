@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Stratum-Research-Group/0.LeanMathlibs_proofed
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `fe75ceca25124f7653b78565086559fa70f47d9a`
-- **Formal Proof Files:** `348,176` (out of `365,074` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `024f2b201c968855415bacf97f20802b8c222c80`
+- **Formal Proof Files:** `348,186` (out of `365,090` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part01.jsonl.gz`, `index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part02.jsonl.gz`, `index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part03.jsonl.gz`, `index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part04.jsonl.gz`, `index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part05.jsonl.gz`, `index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part06.jsonl.gz`, `index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part07.jsonl.gz`, `index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part08.jsonl.gz`, `index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part09.jsonl.gz`, `index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part10.jsonl.gz`, `index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part11.jsonl.gz`, `index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part12.jsonl.gz`, `index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part13.jsonl.gz`, `index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part14.jsonl.gz` (5.16 MB)
 - **Upstream Git Size:** `1.52 GB` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T15:17:56Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T14:35:44Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -18,9 +18,9 @@ python3 scripts/gigalean.py fetch Stratum-Research-Group/0.LeanMathlibs_proofed 
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 78,791 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 78,798 |
 | [`number-theory`](../by-domain/number-theory.md) | 48,149 |
-| [`algebra`](../by-domain/algebra.md) | 47,491 |
+| [`algebra`](../by-domain/algebra.md) | 47,494 |
 | [`analysis`](../by-domain/analysis.md) | 33,294 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 28,084 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 25,633 |
@@ -44,7 +44,7 @@ python3 scripts/gigalean.py fetch Stratum-Research-Group/0.LeanMathlibs_proofed 
 |---|---|---:|
 | `number-theory` | `fermats-last-theorem` | 24,991 |
 | `tactics-meta-infrastructure` | `resolutionOfSingularities` | 20,349 |
-| `tactics-meta-infrastructure` | `openai-math` | 19,184 |
+| `tactics-meta-infrastructure` | `openai-math` | 19,191 |
 | `algebra` | `TauCeti` | 15,926 |
 | `geometry-topology` | `TauCeti` | 15,248 |
 | `combinatorics` | `openai-math` | 14,832 |
@@ -59,27 +59,27 @@ python3 scripts/gigalean.py fetch Stratum-Research-Group/0.LeanMathlibs_proofed 
 | `linear-representation` | `TauCeti` | 7,582 |
 | `analysis` | `openai-math` | 7,462 |
 | `number-theory` | `TauCeti` | 6,031 |
-| `algebra` | `openai-math` | 5,938 |
+| `algebra` | `openai-math` | 5,941 |
 | `computer-science-verification` | `openai-math` | 5,246 |
 | `algebra` | `formal-papers` | 4,681 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`ExoticFourSphere/ClassicalDifferentialTopology/ClassicalTopology/CriticalValueRearrangement/AlteredFieldOrbits.lean`](https://github.com/Stratum-Research-Group/0.LeanMathlibs_proofed/blob/fe75ceca25124f7653b78565086559fa70f47d9a/ExoticFourSphere/ClassicalDifferentialTopology/ClassicalTopology/CriticalValueRearrangement/AlteredFieldOrbits.lean)
-- `algebra`: [`ExoticFourSphere/ClassicalDifferentialTopology/ClassicalTopology/CriticalValueRearrangement/CompleteVectorFieldOfSlab.lean`](https://github.com/Stratum-Research-Group/0.LeanMathlibs_proofed/blob/fe75ceca25124f7653b78565086559fa70f47d9a/ExoticFourSphere/ClassicalDifferentialTopology/ClassicalTopology/CriticalValueRearrangement/CompleteVectorFieldOfSlab.lean)
-- `algebra`: [`ExoticFourSphere/ClassicalDifferentialTopology/ClassicalTopology/CriticalValueRearrangement/IndexOrderedField.lean`](https://github.com/Stratum-Research-Group/0.LeanMathlibs_proofed/blob/fe75ceca25124f7653b78565086559fa70f47d9a/ExoticFourSphere/ClassicalDifferentialTopology/ClassicalTopology/CriticalValueRearrangement/IndexOrderedField.lean)
-- `algebraic-geometry`: [`ExoticFourSphere/FourManifoldQuotient/EtaleQuotientGluing/CellChartSectors.lean`](https://github.com/Stratum-Research-Group/0.LeanMathlibs_proofed/blob/fe75ceca25124f7653b78565086559fa70f47d9a/ExoticFourSphere/FourManifoldQuotient/EtaleQuotientGluing/CellChartSectors.lean)
-- `algebraic-geometry`: [`ExoticFourSphere/FourManifoldQuotient/EtaleQuotientGluing/ClosedManifoldQuotientOfFamily.lean`](https://github.com/Stratum-Research-Group/0.LeanMathlibs_proofed/blob/fe75ceca25124f7653b78565086559fa70f47d9a/ExoticFourSphere/FourManifoldQuotient/EtaleQuotientGluing/ClosedManifoldQuotientOfFamily.lean)
-- `algebraic-geometry`: [`ExoticFourSphere/FourManifoldQuotient/EtaleQuotientGluing/EtaleEquivalenceQuotient.lean`](https://github.com/Stratum-Research-Group/0.LeanMathlibs_proofed/blob/fe75ceca25124f7653b78565086559fa70f47d9a/ExoticFourSphere/FourManifoldQuotient/EtaleQuotientGluing/EtaleEquivalenceQuotient.lean)
-- `analysis`: [`ExoticFourSphere/ClassicalDifferentialTopology/ClassicalTopology/CriticalValueRearrangement/BlockOperator.lean`](https://github.com/Stratum-Research-Group/0.LeanMathlibs_proofed/blob/fe75ceca25124f7653b78565086559fa70f47d9a/ExoticFourSphere/ClassicalDifferentialTopology/ClassicalTopology/CriticalValueRearrangement/BlockOperator.lean)
-- `analysis`: [`ExoticFourSphere/ClassicalDifferentialTopology/ClassicalTopology/VectorFieldFlow/SuperpositionOperator.lean`](https://github.com/Stratum-Research-Group/0.LeanMathlibs_proofed/blob/fe75ceca25124f7653b78565086559fa70f47d9a/ExoticFourSphere/ClassicalDifferentialTopology/ClassicalTopology/VectorFieldFlow/SuperpositionOperator.lean)
-- `analysis`: [`ExoticFourSphere/MonopoleEquations/APrioriEstimates/PiLpSymbolNormBound.lean`](https://github.com/Stratum-Research-Group/0.LeanMathlibs_proofed/blob/fe75ceca25124f7653b78565086559fa70f47d9a/ExoticFourSphere/MonopoleEquations/APrioriEstimates/PiLpSymbolNormBound.lean)
-- `category-theory`: [`TauCeti/TauCeti/CategoryTheory/AInfinity/Basic.lean`](https://github.com/Stratum-Research-Group/0.LeanMathlibs_proofed/blob/fe75ceca25124f7653b78565086559fa70f47d9a/TauCeti/TauCeti/CategoryTheory/AInfinity/Basic.lean)
-- `category-theory`: [`TauCeti/TauCeti/CategoryTheory/AInfinity/Cohomology.lean`](https://github.com/Stratum-Research-Group/0.LeanMathlibs_proofed/blob/fe75ceca25124f7653b78565086559fa70f47d9a/TauCeti/TauCeti/CategoryTheory/AInfinity/Cohomology.lean)
-- `category-theory`: [`TauCeti/TauCeti/CategoryTheory/AInfinity/Curved/Basic.lean`](https://github.com/Stratum-Research-Group/0.LeanMathlibs_proofed/blob/fe75ceca25124f7653b78565086559fa70f47d9a/TauCeti/TauCeti/CategoryTheory/AInfinity/Curved/Basic.lean)
-- `combinatorics`: [`ExoticFourSphere/ClassicalDifferentialTopology/ClassicalTopology/DifferentialTopology/TransverseIntersections/LinearIncidenceMap.lean`](https://github.com/Stratum-Research-Group/0.LeanMathlibs_proofed/blob/fe75ceca25124f7653b78565086559fa70f47d9a/ExoticFourSphere/ClassicalDifferentialTopology/ClassicalTopology/DifferentialTopology/TransverseIntersections/LinearIncidenceMap.lean)
-- `combinatorics`: [`ExoticFourSphere/ClassicalDifferentialTopology/ClassicalTopology/DifferentialTopology/TransverseIntersections/SpanningVectorFields.lean`](https://github.com/Stratum-Research-Group/0.LeanMathlibs_proofed/blob/fe75ceca25124f7653b78565086559fa70f47d9a/ExoticFourSphere/ClassicalDifferentialTopology/ClassicalTopology/DifferentialTopology/TransverseIntersections/SpanningVectorFields.lean)
-- `combinatorics`: [`ExoticFourSphere/ClassicalDifferentialTopology/ClassicalTopology/HomotopyTheory/GraphPushHomotopy.lean`](https://github.com/Stratum-Research-Group/0.LeanMathlibs_proofed/blob/fe75ceca25124f7653b78565086559fa70f47d9a/ExoticFourSphere/ClassicalDifferentialTopology/ClassicalTopology/HomotopyTheory/GraphPushHomotopy.lean)
-- `computer-science-verification`: [`ExoticFourSphere/ClassicalDifferentialTopology/ClassicalTopology/HomotopyTheory/RelativeHomotopyCompression.lean`](https://github.com/Stratum-Research-Group/0.LeanMathlibs_proofed/blob/fe75ceca25124f7653b78565086559fa70f47d9a/ExoticFourSphere/ClassicalDifferentialTopology/ClassicalTopology/HomotopyTheory/RelativeHomotopyCompression.lean)
-- `computer-science-verification`: [`TauCeti/TauCeti/Computability/AlgebraicCircuit/Basic.lean`](https://github.com/Stratum-Research-Group/0.LeanMathlibs_proofed/blob/fe75ceca25124f7653b78565086559fa70f47d9a/TauCeti/TauCeti/Computability/AlgebraicCircuit/Basic.lean)
-- `computer-science-verification`: [`TauCeti/TauCeti/Computability/AlgebraicCircuit/MulComplexity.lean`](https://github.com/Stratum-Research-Group/0.LeanMathlibs_proofed/blob/fe75ceca25124f7653b78565086559fa70f47d9a/TauCeti/TauCeti/Computability/AlgebraicCircuit/MulComplexity.lean)
+- `algebra`: [`ExoticFourSphere/ClassicalDifferentialTopology/ClassicalTopology/CriticalValueRearrangement/AlteredFieldOrbits.lean`](https://github.com/Stratum-Research-Group/0.LeanMathlibs_proofed/blob/024f2b201c968855415bacf97f20802b8c222c80/ExoticFourSphere/ClassicalDifferentialTopology/ClassicalTopology/CriticalValueRearrangement/AlteredFieldOrbits.lean)
+- `algebra`: [`ExoticFourSphere/ClassicalDifferentialTopology/ClassicalTopology/CriticalValueRearrangement/CompleteVectorFieldOfSlab.lean`](https://github.com/Stratum-Research-Group/0.LeanMathlibs_proofed/blob/024f2b201c968855415bacf97f20802b8c222c80/ExoticFourSphere/ClassicalDifferentialTopology/ClassicalTopology/CriticalValueRearrangement/CompleteVectorFieldOfSlab.lean)
+- `algebra`: [`ExoticFourSphere/ClassicalDifferentialTopology/ClassicalTopology/CriticalValueRearrangement/IndexOrderedField.lean`](https://github.com/Stratum-Research-Group/0.LeanMathlibs_proofed/blob/024f2b201c968855415bacf97f20802b8c222c80/ExoticFourSphere/ClassicalDifferentialTopology/ClassicalTopology/CriticalValueRearrangement/IndexOrderedField.lean)
+- `algebraic-geometry`: [`ExoticFourSphere/FourManifoldQuotient/EtaleQuotientGluing/CellChartSectors.lean`](https://github.com/Stratum-Research-Group/0.LeanMathlibs_proofed/blob/024f2b201c968855415bacf97f20802b8c222c80/ExoticFourSphere/FourManifoldQuotient/EtaleQuotientGluing/CellChartSectors.lean)
+- `algebraic-geometry`: [`ExoticFourSphere/FourManifoldQuotient/EtaleQuotientGluing/ClosedManifoldQuotientOfFamily.lean`](https://github.com/Stratum-Research-Group/0.LeanMathlibs_proofed/blob/024f2b201c968855415bacf97f20802b8c222c80/ExoticFourSphere/FourManifoldQuotient/EtaleQuotientGluing/ClosedManifoldQuotientOfFamily.lean)
+- `algebraic-geometry`: [`ExoticFourSphere/FourManifoldQuotient/EtaleQuotientGluing/EtaleEquivalenceQuotient.lean`](https://github.com/Stratum-Research-Group/0.LeanMathlibs_proofed/blob/024f2b201c968855415bacf97f20802b8c222c80/ExoticFourSphere/FourManifoldQuotient/EtaleQuotientGluing/EtaleEquivalenceQuotient.lean)
+- `analysis`: [`ExoticFourSphere/ClassicalDifferentialTopology/ClassicalTopology/CriticalValueRearrangement/BlockOperator.lean`](https://github.com/Stratum-Research-Group/0.LeanMathlibs_proofed/blob/024f2b201c968855415bacf97f20802b8c222c80/ExoticFourSphere/ClassicalDifferentialTopology/ClassicalTopology/CriticalValueRearrangement/BlockOperator.lean)
+- `analysis`: [`ExoticFourSphere/ClassicalDifferentialTopology/ClassicalTopology/VectorFieldFlow/SuperpositionOperator.lean`](https://github.com/Stratum-Research-Group/0.LeanMathlibs_proofed/blob/024f2b201c968855415bacf97f20802b8c222c80/ExoticFourSphere/ClassicalDifferentialTopology/ClassicalTopology/VectorFieldFlow/SuperpositionOperator.lean)
+- `analysis`: [`ExoticFourSphere/MonopoleEquations/APrioriEstimates/PiLpSymbolNormBound.lean`](https://github.com/Stratum-Research-Group/0.LeanMathlibs_proofed/blob/024f2b201c968855415bacf97f20802b8c222c80/ExoticFourSphere/MonopoleEquations/APrioriEstimates/PiLpSymbolNormBound.lean)
+- `category-theory`: [`TauCeti/TauCeti/CategoryTheory/AInfinity/Basic.lean`](https://github.com/Stratum-Research-Group/0.LeanMathlibs_proofed/blob/024f2b201c968855415bacf97f20802b8c222c80/TauCeti/TauCeti/CategoryTheory/AInfinity/Basic.lean)
+- `category-theory`: [`TauCeti/TauCeti/CategoryTheory/AInfinity/Cohomology.lean`](https://github.com/Stratum-Research-Group/0.LeanMathlibs_proofed/blob/024f2b201c968855415bacf97f20802b8c222c80/TauCeti/TauCeti/CategoryTheory/AInfinity/Cohomology.lean)
+- `category-theory`: [`TauCeti/TauCeti/CategoryTheory/AInfinity/Curved/Basic.lean`](https://github.com/Stratum-Research-Group/0.LeanMathlibs_proofed/blob/024f2b201c968855415bacf97f20802b8c222c80/TauCeti/TauCeti/CategoryTheory/AInfinity/Curved/Basic.lean)
+- `combinatorics`: [`ExoticFourSphere/ClassicalDifferentialTopology/ClassicalTopology/DifferentialTopology/TransverseIntersections/LinearIncidenceMap.lean`](https://github.com/Stratum-Research-Group/0.LeanMathlibs_proofed/blob/024f2b201c968855415bacf97f20802b8c222c80/ExoticFourSphere/ClassicalDifferentialTopology/ClassicalTopology/DifferentialTopology/TransverseIntersections/LinearIncidenceMap.lean)
+- `combinatorics`: [`ExoticFourSphere/ClassicalDifferentialTopology/ClassicalTopology/DifferentialTopology/TransverseIntersections/SpanningVectorFields.lean`](https://github.com/Stratum-Research-Group/0.LeanMathlibs_proofed/blob/024f2b201c968855415bacf97f20802b8c222c80/ExoticFourSphere/ClassicalDifferentialTopology/ClassicalTopology/DifferentialTopology/TransverseIntersections/SpanningVectorFields.lean)
+- `combinatorics`: [`ExoticFourSphere/ClassicalDifferentialTopology/ClassicalTopology/HomotopyTheory/GraphPushHomotopy.lean`](https://github.com/Stratum-Research-Group/0.LeanMathlibs_proofed/blob/024f2b201c968855415bacf97f20802b8c222c80/ExoticFourSphere/ClassicalDifferentialTopology/ClassicalTopology/HomotopyTheory/GraphPushHomotopy.lean)
+- `computer-science-verification`: [`ExoticFourSphere/ClassicalDifferentialTopology/ClassicalTopology/HomotopyTheory/RelativeHomotopyCompression.lean`](https://github.com/Stratum-Research-Group/0.LeanMathlibs_proofed/blob/024f2b201c968855415bacf97f20802b8c222c80/ExoticFourSphere/ClassicalDifferentialTopology/ClassicalTopology/HomotopyTheory/RelativeHomotopyCompression.lean)
+- `computer-science-verification`: [`TauCeti/TauCeti/Computability/AlgebraicCircuit/Basic.lean`](https://github.com/Stratum-Research-Group/0.LeanMathlibs_proofed/blob/024f2b201c968855415bacf97f20802b8c222c80/TauCeti/TauCeti/Computability/AlgebraicCircuit/Basic.lean)
+- `computer-science-verification`: [`TauCeti/TauCeti/Computability/AlgebraicCircuit/MulComplexity.lean`](https://github.com/Stratum-Research-Group/0.LeanMathlibs_proofed/blob/024f2b201c968855415bacf97f20802b8c222c80/TauCeti/TauCeti/Computability/AlgebraicCircuit/MulComplexity.lean)

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `1,160` (out of `46,314` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Shilun-Allan-Li__tcslib.jsonl.gz` (14.3 KB)
 - **Upstream Git Size:** `4.36 GB` | **Stars:** `5` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.25.0` | **Last Pushed:** `2026-12-16T23:54:24Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.25.0` | **Last Pushed:** `2026-12-24T13:18:53Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

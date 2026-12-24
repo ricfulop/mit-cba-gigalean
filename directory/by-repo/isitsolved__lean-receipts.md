@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/isitsolved/lean-receipts
 - **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3aab7db027ba75ef9e77783935b37e0e7e74a478`
-- **Formal Proof Files:** `18,598` (out of `23,886` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/isitsolved__lean-receipts.jsonl.gz` (246.7 KB)
-- **Upstream Git Size:** `44.13 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T06:06:29Z`
+- **Pinned Commit (`main`):** `f492845d829095058de2c236bce1e2b237cd7ae6`
+- **Formal Proof Files:** `18,609` (out of `23,942` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/isitsolved__lean-receipts.jsonl.gz` (246.9 KB)
+- **Upstream Git Size:** `44.19 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T13:44:49Z`
 - **Notes:** Machine-checked Lean 4 proof receipts built from source on isitsolved.com.
 
 ## Agent Commands
@@ -18,9 +18,9 @@ python3 scripts/gigalean.py fetch isitsolved/lean-receipts --dest .cache/checkou
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`open-conjectures`](../by-domain/open-conjectures.md) | 11,680 |
+| [`open-conjectures`](../by-domain/open-conjectures.md) | 11,689 |
 | [`number-theory`](../by-domain/number-theory.md) | 2,281 |
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 1,504 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 1,506 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 960 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 469 |
 | [`algebra`](../by-domain/algebra.md) | 462 |
@@ -40,9 +40,9 @@ python3 scripts/gigalean.py fetch isitsolved/lean-receipts --dest .cache/checkou
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `open-conjectures` | `receipts` | 11,657 |
+| `open-conjectures` | `receipts` | 11,666 |
 | `number-theory` | `receipts` | 2,281 |
-| `theoretical-physics-quantum-gravity` | `receipts` | 1,504 |
+| `theoretical-physics-quantum-gravity` | `receipts` | 1,506 |
 | `combinatorics` | `receipts` | 959 |
 | `linear-representation` | `receipts` | 469 |
 | `algebra` | `receipts` | 462 |
@@ -63,21 +63,21 @@ python3 scripts/gigalean.py fetch isitsolved/lean-receipts --dest .cache/checkou
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`receipts/0dd4e67fe152-quarticscalar-field-construction/palomar/Challenge.lean`](https://github.com/isitsolved/lean-receipts/blob/3aab7db027ba75ef9e77783935b37e0e7e74a478/receipts/0dd4e67fe152-quarticscalar-field-construction/palomar/Challenge.lean)
-- `algebra`: [`receipts/0dd4e67fe152-quarticscalar-field-construction/project/QuarticScalar.lean`](https://github.com/isitsolved/lean-receipts/blob/3aab7db027ba75ef9e77783935b37e0e7e74a478/receipts/0dd4e67fe152-quarticscalar-field-construction/project/QuarticScalar.lean)
-- `algebra`: [`receipts/0dd4e67fe152-quarticscalar-field-construction/project/math/AdSBoundary.lean`](https://github.com/isitsolved/lean-receipts/blob/3aab7db027ba75ef9e77783935b37e0e7e74a478/receipts/0dd4e67fe152-quarticscalar-field-construction/project/math/AdSBoundary.lean)
-- `algebraic-geometry`: [`receipts/01bf36be87b3-wernerenclosures-visibility/project/math/GrothendieckThree.lean`](https://github.com/isitsolved/lean-receipts/blob/3aab7db027ba75ef9e77783935b37e0e7e74a478/receipts/01bf36be87b3-wernerenclosures-visibility/project/math/GrothendieckThree.lean)
-- `algebraic-geometry`: [`receipts/16a8827e678a-erdos431-oai-ostmann-twoinfinitesummandsimpossible/project/OAI/NumberTheory/Ostmann/Characters/TreeAncestorScheme.lean`](https://github.com/isitsolved/lean-receipts/blob/3aab7db027ba75ef9e77783935b37e0e7e74a478/receipts/16a8827e678a-erdos431-oai-ostmann-twoinfinitesummandsimpossible/project/OAI/NumberTheory/Ostmann/Characters/TreeAncestorScheme.lean)
-- `algebraic-geometry`: [`receipts/16a8827e678a-erdos431-oai-ostmann-twoinfinitesummandsimpossible/project/OAI/NumberTheory/Ostmann/Construction/ScheduledSourceScheme.lean`](https://github.com/isitsolved/lean-receipts/blob/3aab7db027ba75ef9e77783935b37e0e7e74a478/receipts/16a8827e678a-erdos431-oai-ostmann-twoinfinitesummandsimpossible/project/OAI/NumberTheory/Ostmann/Construction/ScheduledSourceScheme.lean)
-- `analysis`: [`receipts/006779b63637-truth-mines-toeplitz-spectral-value-jumps-toeplitzop/palomar/Challenge.lean`](https://github.com/isitsolved/lean-receipts/blob/3aab7db027ba75ef9e77783935b37e0e7e74a478/receipts/006779b63637-truth-mines-toeplitz-spectral-value-jumps-toeplitzop/palomar/Challenge.lean)
-- `analysis`: [`receipts/0dd4e67fe152-quarticscalar-field-construction/project/math/HeatBoundary.lean`](https://github.com/isitsolved/lean-receipts/blob/3aab7db027ba75ef9e77783935b37e0e7e74a478/receipts/0dd4e67fe152-quarticscalar-field-construction/project/math/HeatBoundary.lean)
-- `analysis`: [`receipts/0dd4e67fe152-quarticscalar-field-construction/project/math/HeatGenerator.lean`](https://github.com/isitsolved/lean-receipts/blob/3aab7db027ba75ef9e77783935b37e0e7e74a478/receipts/0dd4e67fe152-quarticscalar-field-construction/project/math/HeatGenerator.lean)
-- `combinatorics`: [`receipts/0313b88d5993-beetree-math-erdos-1112-erdos-1112/palomar/Challenge.lean`](https://github.com/isitsolved/lean-receipts/blob/3aab7db027ba75ef9e77783935b37e0e7e74a478/receipts/0313b88d5993-beetree-math-erdos-1112-erdos-1112/palomar/Challenge.lean)
-- `combinatorics`: [`receipts/0a2f7b16a80c-e520check-not-erdos-520/palomar/Challenge.lean`](https://github.com/isitsolved/lean-receipts/blob/3aab7db027ba75ef9e77783935b37e0e7e74a478/receipts/0a2f7b16a80c-e520check-not-erdos-520/palomar/Challenge.lean)
-- `combinatorics`: [`receipts/0a2f7b16a80c-e520check-not-erdos-520/project/ErdosProblems/Erdos49/PNT/Auxiliary.lean`](https://github.com/isitsolved/lean-receipts/blob/3aab7db027ba75ef9e77783935b37e0e7e74a478/receipts/0a2f7b16a80c-e520check-not-erdos-520/project/ErdosProblems/Erdos49/PNT/Auxiliary.lean)
-- `computer-science-verification`: [`receipts/2714a54c82ce-bellblocks-manycopynonlocality-of-gain/project/math/BellCompression.lean`](https://github.com/isitsolved/lean-receipts/blob/3aab7db027ba75ef9e77783935b37e0e7e74a478/receipts/2714a54c82ce-bellblocks-manycopynonlocality-of-gain/project/math/BellCompression.lean)
-- `geometry-topology`: [`receipts/08071c474329-torusgrosstaylor-toruszsu-even-bound/project/Theory/EuclideanWordBranchedCovers.lean`](https://github.com/isitsolved/lean-receipts/blob/3aab7db027ba75ef9e77783935b37e0e7e74a478/receipts/08071c474329-torusgrosstaylor-toruszsu-even-bound/project/Theory/EuclideanWordBranchedCovers.lean)
-- `geometry-topology`: [`receipts/08071c474329-torusgrosstaylor-toruszsu-even-bound/project/Theory/EuclideanWordHurwitz.lean`](https://github.com/isitsolved/lean-receipts/blob/3aab7db027ba75ef9e77783935b37e0e7e74a478/receipts/08071c474329-torusgrosstaylor-toruszsu-even-bound/project/Theory/EuclideanWordHurwitz.lean)
-- `geometry-topology`: [`receipts/08071c474329-torusgrosstaylor-toruszsu-even-bound/project/Theory/EuclideanWordHurwitzAlternating.lean`](https://github.com/isitsolved/lean-receipts/blob/3aab7db027ba75ef9e77783935b37e0e7e74a478/receipts/08071c474329-torusgrosstaylor-toruszsu-even-bound/project/Theory/EuclideanWordHurwitzAlternating.lean)
-- `hardware-circuits-zk`: [`receipts/d37c684d6d56-he-zhang-v2-he-zhang-original/project/HeZhangSphere/BondCircuit.lean`](https://github.com/isitsolved/lean-receipts/blob/3aab7db027ba75ef9e77783935b37e0e7e74a478/receipts/d37c684d6d56-he-zhang-v2-he-zhang-original/project/HeZhangSphere/BondCircuit.lean)
-- `hardware-circuits-zk`: [`receipts/d37c684d6d56-he-zhang-v2-he-zhang-original/project/HeZhangSphere/Branch600PrimalCircuit.lean`](https://github.com/isitsolved/lean-receipts/blob/3aab7db027ba75ef9e77783935b37e0e7e74a478/receipts/d37c684d6d56-he-zhang-v2-he-zhang-original/project/HeZhangSphere/Branch600PrimalCircuit.lean)
+- `algebra`: [`receipts/0dd4e67fe152-quarticscalar-field-construction/palomar/Challenge.lean`](https://github.com/isitsolved/lean-receipts/blob/f492845d829095058de2c236bce1e2b237cd7ae6/receipts/0dd4e67fe152-quarticscalar-field-construction/palomar/Challenge.lean)
+- `algebra`: [`receipts/0dd4e67fe152-quarticscalar-field-construction/project/QuarticScalar.lean`](https://github.com/isitsolved/lean-receipts/blob/f492845d829095058de2c236bce1e2b237cd7ae6/receipts/0dd4e67fe152-quarticscalar-field-construction/project/QuarticScalar.lean)
+- `algebra`: [`receipts/0dd4e67fe152-quarticscalar-field-construction/project/math/AdSBoundary.lean`](https://github.com/isitsolved/lean-receipts/blob/f492845d829095058de2c236bce1e2b237cd7ae6/receipts/0dd4e67fe152-quarticscalar-field-construction/project/math/AdSBoundary.lean)
+- `algebraic-geometry`: [`receipts/01bf36be87b3-wernerenclosures-visibility/project/math/GrothendieckThree.lean`](https://github.com/isitsolved/lean-receipts/blob/f492845d829095058de2c236bce1e2b237cd7ae6/receipts/01bf36be87b3-wernerenclosures-visibility/project/math/GrothendieckThree.lean)
+- `algebraic-geometry`: [`receipts/16a8827e678a-erdos431-oai-ostmann-twoinfinitesummandsimpossible/project/OAI/NumberTheory/Ostmann/Characters/TreeAncestorScheme.lean`](https://github.com/isitsolved/lean-receipts/blob/f492845d829095058de2c236bce1e2b237cd7ae6/receipts/16a8827e678a-erdos431-oai-ostmann-twoinfinitesummandsimpossible/project/OAI/NumberTheory/Ostmann/Characters/TreeAncestorScheme.lean)
+- `algebraic-geometry`: [`receipts/16a8827e678a-erdos431-oai-ostmann-twoinfinitesummandsimpossible/project/OAI/NumberTheory/Ostmann/Construction/ScheduledSourceScheme.lean`](https://github.com/isitsolved/lean-receipts/blob/f492845d829095058de2c236bce1e2b237cd7ae6/receipts/16a8827e678a-erdos431-oai-ostmann-twoinfinitesummandsimpossible/project/OAI/NumberTheory/Ostmann/Construction/ScheduledSourceScheme.lean)
+- `analysis`: [`receipts/006779b63637-truth-mines-toeplitz-spectral-value-jumps-toeplitzop/palomar/Challenge.lean`](https://github.com/isitsolved/lean-receipts/blob/f492845d829095058de2c236bce1e2b237cd7ae6/receipts/006779b63637-truth-mines-toeplitz-spectral-value-jumps-toeplitzop/palomar/Challenge.lean)
+- `analysis`: [`receipts/0dd4e67fe152-quarticscalar-field-construction/project/math/HeatBoundary.lean`](https://github.com/isitsolved/lean-receipts/blob/f492845d829095058de2c236bce1e2b237cd7ae6/receipts/0dd4e67fe152-quarticscalar-field-construction/project/math/HeatBoundary.lean)
+- `analysis`: [`receipts/0dd4e67fe152-quarticscalar-field-construction/project/math/HeatGenerator.lean`](https://github.com/isitsolved/lean-receipts/blob/f492845d829095058de2c236bce1e2b237cd7ae6/receipts/0dd4e67fe152-quarticscalar-field-construction/project/math/HeatGenerator.lean)
+- `combinatorics`: [`receipts/0313b88d5993-beetree-math-erdos-1112-erdos-1112/palomar/Challenge.lean`](https://github.com/isitsolved/lean-receipts/blob/f492845d829095058de2c236bce1e2b237cd7ae6/receipts/0313b88d5993-beetree-math-erdos-1112-erdos-1112/palomar/Challenge.lean)
+- `combinatorics`: [`receipts/0a2f7b16a80c-e520check-not-erdos-520/palomar/Challenge.lean`](https://github.com/isitsolved/lean-receipts/blob/f492845d829095058de2c236bce1e2b237cd7ae6/receipts/0a2f7b16a80c-e520check-not-erdos-520/palomar/Challenge.lean)
+- `combinatorics`: [`receipts/0a2f7b16a80c-e520check-not-erdos-520/project/ErdosProblems/Erdos49/PNT/Auxiliary.lean`](https://github.com/isitsolved/lean-receipts/blob/f492845d829095058de2c236bce1e2b237cd7ae6/receipts/0a2f7b16a80c-e520check-not-erdos-520/project/ErdosProblems/Erdos49/PNT/Auxiliary.lean)
+- `computer-science-verification`: [`receipts/2714a54c82ce-bellblocks-manycopynonlocality-of-gain/project/math/BellCompression.lean`](https://github.com/isitsolved/lean-receipts/blob/f492845d829095058de2c236bce1e2b237cd7ae6/receipts/2714a54c82ce-bellblocks-manycopynonlocality-of-gain/project/math/BellCompression.lean)
+- `geometry-topology`: [`receipts/08071c474329-torusgrosstaylor-toruszsu-even-bound/project/Theory/EuclideanWordBranchedCovers.lean`](https://github.com/isitsolved/lean-receipts/blob/f492845d829095058de2c236bce1e2b237cd7ae6/receipts/08071c474329-torusgrosstaylor-toruszsu-even-bound/project/Theory/EuclideanWordBranchedCovers.lean)
+- `geometry-topology`: [`receipts/08071c474329-torusgrosstaylor-toruszsu-even-bound/project/Theory/EuclideanWordHurwitz.lean`](https://github.com/isitsolved/lean-receipts/blob/f492845d829095058de2c236bce1e2b237cd7ae6/receipts/08071c474329-torusgrosstaylor-toruszsu-even-bound/project/Theory/EuclideanWordHurwitz.lean)
+- `geometry-topology`: [`receipts/08071c474329-torusgrosstaylor-toruszsu-even-bound/project/Theory/EuclideanWordHurwitzAlternating.lean`](https://github.com/isitsolved/lean-receipts/blob/f492845d829095058de2c236bce1e2b237cd7ae6/receipts/08071c474329-torusgrosstaylor-toruszsu-even-bound/project/Theory/EuclideanWordHurwitzAlternating.lean)
+- `hardware-circuits-zk`: [`receipts/d37c684d6d56-he-zhang-v2-he-zhang-original/project/HeZhangSphere/BondCircuit.lean`](https://github.com/isitsolved/lean-receipts/blob/f492845d829095058de2c236bce1e2b237cd7ae6/receipts/d37c684d6d56-he-zhang-v2-he-zhang-original/project/HeZhangSphere/BondCircuit.lean)
+- `hardware-circuits-zk`: [`receipts/d37c684d6d56-he-zhang-v2-he-zhang-original/project/HeZhangSphere/Branch600PrimalCircuit.lean`](https://github.com/isitsolved/lean-receipts/blob/f492845d829095058de2c236bce1e2b237cd7ae6/receipts/d37c684d6d56-he-zhang-v2-he-zhang-original/project/HeZhangSphere/Branch600PrimalCircuit.lean)

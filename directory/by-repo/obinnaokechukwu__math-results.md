@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `49d7a0248e6aa49d54138add36fa6291c3381726`
 - **Formal Proof Files:** `1,966` (out of `2,029` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/obinnaokechukwu__math-results.jsonl.gz` (22.2 KB)
-- **Upstream Git Size:** `3.87 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `3.88 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T12:03:31Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Independent blow-ups and the asymptotic spectrum of graphs.
 

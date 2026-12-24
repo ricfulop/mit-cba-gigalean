@@ -1,0 +1,83 @@
+# frido22/formal-conjectures
+
+- **Upstream URL:** https://github.com/frido22/formal-conjectures
+- **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Pinned Commit (`main`):** `f606af160664c5a10952e9a957b100a1cd45bbeb`
+- **Formal Proof Files:** `2,200` (out of `2,288` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/frido22__formal-conjectures.jsonl.gz` (22.8 KB)
+- **Upstream Git Size:** `16.11 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-04T07:29:10Z`
+- **Notes:** Palomar Registry verified Lean 4 formalization (4 entries) — A strict spectral matching gap under finite matrix amplification.
+
+## Agent Commands
+```bash
+python3 scripts/gigalean.py search "<query>" --repo frido22/formal-conjectures
+python3 scripts/gigalean.py fetch frido22/formal-conjectures --dest .cache/checkouts
+```
+
+## Auto-Classified Domains
+| Domain | Files |
+|---|---:|
+| [`combinatorics`](../by-domain/combinatorics.md) | 1,183 |
+| [`open-conjectures`](../by-domain/open-conjectures.md) | 735 |
+| [`number-theory`](../by-domain/number-theory.md) | 84 |
+| [`algebra`](../by-domain/algebra.md) | 55 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 40 |
+| [`geometry-topology`](../by-domain/geometry-topology.md) | 22 |
+| [`analysis`](../by-domain/analysis.md) | 20 |
+| [`linear-representation`](../by-domain/linear-representation.md) | 10 |
+| [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 9 |
+| [`logic-foundations`](../by-domain/logic-foundations.md) | 9 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 8 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 7 |
+| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 6 |
+| [`category-theory`](../by-domain/category-theory.md) | 3 |
+| [`measure-dynamics`](../by-domain/measure-dynamics.md) | 3 |
+| [`probability-statistics`](../by-domain/probability-statistics.md) | 3 |
+| [`information-game-theory`](../by-domain/information-game-theory.md) | 2 |
+| [`quantum-computation-info`](../by-domain/quantum-computation-info.md) | 1 |
+
+## Top Subareas
+| Domain | Subarea | Files |
+|---|---|---:|
+| `combinatorics` | `FormalConjectures` | 1,099 |
+| `open-conjectures` | `FormalConjectures` | 687 |
+| `combinatorics` | `FormalConjecturesForMathlib` | 81 |
+| `algebra` | `FormalConjecturesForMathlib` | 49 |
+| `number-theory` | `FormalConjecturesForMathlib` | 42 |
+| `number-theory` | `FormalConjectures` | 39 |
+| `tactics-meta-infrastructure` | `FormalConjecturesForMathlib` | 29 |
+| `geometry-topology` | `FormalConjecturesForMathlib` | 21 |
+| `open-conjectures` | `FormalConjecturesUtil` | 14 |
+| `analysis` | `FormalConjecturesForMathlib` | 11 |
+| `tactics-meta-infrastructure` | `FormalConjecturesTest` | 11 |
+| `logic-foundations` | `FormalConjecturesForMathlib` | 9 |
+| `analysis` | `FormalConjectures` | 8 |
+| `computer-science-verification` | `FormalConjecturesForMathlib` | 8 |
+| `algebraic-geometry` | `FormalConjecturesForMathlib` | 7 |
+| `theoretical-physics-quantum-gravity` | `FormalConjectures` | 6 |
+| `optimization-numerical` | `FormalConjectures` | 6 |
+| `linear-representation` | `FormalConjecturesForMathlib` | 6 |
+| `algebra` | `FormalConjectures` | 5 |
+| `open-conjectures` | `arXiv:2507.17780` | 4 |
+
+## Sample Module Links (Pinned SHA)
+
+- `algebra`: [`FormalConjectures/Other/HyperbolicGroupsResiduallyFinite.lean`](https://github.com/frido22/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Other/HyperbolicGroupsResiduallyFinite.lean)
+- `algebra`: [`FormalConjectures/Wikipedia/DiameterSimpleFiniteGroups.lean`](https://github.com/frido22/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/DiameterSimpleFiniteGroups.lean)
+- `algebra`: [`FormalConjectures/Wikipedia/GromovPolynomialGrowth.lean`](https://github.com/frido22/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/GromovPolynomialGrowth.lean)
+- `algebraic-geometry`: [`FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean`](https://github.com/frido22/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean)
+- `algebraic-geometry`: [`FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean`](https://github.com/frido22/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean)
+- `algebraic-geometry`: [`FormalConjecturesForMathlib/AlgebraicGeometry/EllipticCurve/GlobalPeriod.lean`](https://github.com/frido22/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjecturesForMathlib/AlgebraicGeometry/EllipticCurve/GlobalPeriod.lean)
+- `analysis`: [`FormalConjectures/Arxiv/2607.03582/LpRogersShephard.lean`](https://github.com/frido22/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Arxiv/2607.03582/LpRogersShephard.lean)
+- `analysis`: [`FormalConjectures/Arxiv/math.0110202/BanachMazurRotation.lean`](https://github.com/frido22/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Arxiv/math.0110202/BanachMazurRotation.lean)
+- `analysis`: [`FormalConjectures/HilbertProblems/17.lean`](https://github.com/frido22/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/HilbertProblems/17.lean)
+- `category-theory`: [`FormalConjecturesUtil/Linters/CategoryDocstringLinter.lean`](https://github.com/frido22/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjecturesUtil/Linters/CategoryDocstringLinter.lean)
+- `category-theory`: [`FormalConjecturesUtil/Linters/CategoryDocstringLinterTest.lean`](https://github.com/frido22/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjecturesUtil/Linters/CategoryDocstringLinterTest.lean)
+- `category-theory`: [`FormalConjecturesUtil/Linters/CategoryLinter.lean`](https://github.com/frido22/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjecturesUtil/Linters/CategoryLinter.lean)
+- `combinatorics`: [`FormalConjectures/Arxiv/2209.04540/SpectralSetsAndWeakTiling.lean`](https://github.com/frido22/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Arxiv/2209.04540/SpectralSetsAndWeakTiling.lean)
+- `combinatorics`: [`FormalConjectures/Arxiv/2402.13202/CirculantHadamard.lean`](https://github.com/frido22/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Arxiv/2402.13202/CirculantHadamard.lean)
+- `combinatorics`: [`FormalConjectures/Arxiv/2406.10319/StableMatchingHyperbola.lean`](https://github.com/frido22/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Arxiv/2406.10319/StableMatchingHyperbola.lean)
+- `computer-science-verification`: [`FormalConjecturesForMathlib/Computability/AutomaticSequence.lean`](https://github.com/frido22/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjecturesForMathlib/Computability/AutomaticSequence.lean)
+- `computer-science-verification`: [`FormalConjecturesForMathlib/Computability/BitstringEncoding.lean`](https://github.com/frido22/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjecturesForMathlib/Computability/BitstringEncoding.lean)
+- `computer-science-verification`: [`FormalConjecturesForMathlib/Computability/Complexity.lean`](https://github.com/frido22/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjecturesForMathlib/Computability/Complexity.lean)
