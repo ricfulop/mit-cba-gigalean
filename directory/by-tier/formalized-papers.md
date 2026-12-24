@@ -2,7 +2,7 @@
 
 Standalone machine-checked research papers grouped by period and monograph.
 
-- **Repositories:** `86` | **Total Formal Files:** `482,313`
+- **Repositories:** `88` | **Total Formal Files:** `482,497`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
@@ -40,6 +40,7 @@ Standalone machine-checked research papers grouped by period and monograph.
 | [`Apsiape/fixed-noise-ergodicity`](../by-repo/Apsiape__fixed-noise-ergodicity.md) | `lean4` | `curated` | 322 | `measure-dynamics` | `7d7eeb1aa7` |
 | [`apgoucher/z2_eq_bm4`](../by-repo/apgoucher__z2_eq_bm4.md) | `lean4` | `curated` | 217 | `logic-foundations` | `9bd7bb00bf` |
 | [`Apsiape/kaplansky-conjectures-hyperbolic-groups`](../by-repo/Apsiape__kaplansky-conjectures-hyperbolic-groups.md) | `lean4` | `curated` | 199 | `tactics-meta-infrastructure` | `a3b05d9107` |
+| [`formal-phylogenetics/lean4-camus`](../by-repo/formal-phylogenetics__lean4-camus.md) | `lean4` | `curated` | 180 | `formalized-papers-general` | `3925bc9c96` |
 | [`Apsiape/configuration-lamps`](../by-repo/Apsiape__configuration-lamps.md) | `lean4` | `curated` | 134 | `tactics-meta-infrastructure` | `f49330463f` |
 | [`leansolving/count-catcher`](../by-repo/leansolving__count-catcher.md) | `lean4` | `curated` | 103 | `tactics-meta-infrastructure` | `d2f6db13e1` |
 | [`OperatorPhoenix/lean4-standalone-proofs`](../by-repo/OperatorPhoenix__lean4-standalone-proofs.md) | `lean4` | `curated` | 95 | `tensors-ml-gpu` | `3944cb26d6` |
@@ -71,6 +72,7 @@ Standalone machine-checked research papers grouped by period and monograph.
 | [`Apsiape/save-work-by-waiting`](../by-repo/Apsiape__save-work-by-waiting.md) | `lean4` | `curated` | 7 | `tactics-meta-infrastructure` | `27bc9cc9ad` |
 | [`google-deepmind/formal-papers-1940s`](../by-repo/google-deepmind__formal-papers-1940s.md) | `lean4` | `community` | 5 | `measure-dynamics` | `49ac85bc24` |
 | [`google-deepmind/formal-papers-2003`](../by-repo/google-deepmind__formal-papers-2003.md) | `lean4` | `community` | 5 | `formalized-papers-general` | `7bcdaf1cc5` |
+| [`ATOMSLab/LeanGenetics`](../by-repo/ATOMSLab__LeanGenetics.md) | `lean4` | `curated` | 4 | `formalized-papers-general` | `0b0d8265cf` |
 | [`Apsiape/complexness-networks`](../by-repo/Apsiape__complexness-networks.md) | `lean4` | `curated` | 4 | `tactics-meta-infrastructure` | `6c6a88866c` |
 | [`Apsiape/price-of-time-order`](../by-repo/Apsiape__price-of-time-order.md) | `lean4` | `curated` | 4 | `tactics-meta-infrastructure` | `c53919a0cd` |
 | [`google-deepmind/formal-papers-1930s`](../by-repo/google-deepmind__formal-papers-1930s.md) | `lean4` | `community` | 4 | `formalized-papers-general` | `14082123cc` |
