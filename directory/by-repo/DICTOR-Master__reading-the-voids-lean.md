@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/DICTOR-Master/reading-the-voids-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f382fe866a92c696b6a5431af73cc4da372eaf46`
+- **Pinned Commit (`main`):** `f7b774c4f1228a84d46cb8a86158a54e8d53379f`
 - **Formal Proof Files:** `46` (out of `64` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DICTOR-Master__reading-the-voids-lean.jsonl.gz` (673 B)
-- **Upstream Git Size:** `275.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-24T00:12:25Z`
+- **Upstream Git Size:** `452.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-24T05:01:36Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Reading the Voids, Theorem 1: the OG and the cut OG have nonzero Dehn invariants.
 
 ## Agent Commands
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch DICTOR-Master/reading-the-voids-lean --dest .c
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`Challenge.lean`](https://github.com/DICTOR-Master/reading-the-voids-lean/blob/f382fe866a92c696b6a5431af73cc4da372eaf46/Challenge.lean)
-- `formalized-papers-general`: [`Packets/Adaptor.lean`](https://github.com/DICTOR-Master/reading-the-voids-lean/blob/f382fe866a92c696b6a5431af73cc4da372eaf46/Packets/Adaptor.lean)
-- `formalized-papers-general`: [`Packets/BullHorns.lean`](https://github.com/DICTOR-Master/reading-the-voids-lean/blob/f382fe866a92c696b6a5431af73cc4da372eaf46/Packets/BullHorns.lean)
-- `optimization-numerical`: [`Packets/Canon/Dehn4Simplex.lean`](https://github.com/DICTOR-Master/reading-the-voids-lean/blob/f382fe866a92c696b6a5431af73cc4da372eaf46/Packets/Canon/Dehn4Simplex.lean)
+- `formalized-papers-general`: [`Challenge.lean`](https://github.com/DICTOR-Master/reading-the-voids-lean/blob/f7b774c4f1228a84d46cb8a86158a54e8d53379f/Challenge.lean)
+- `formalized-papers-general`: [`Packets/Adaptor.lean`](https://github.com/DICTOR-Master/reading-the-voids-lean/blob/f7b774c4f1228a84d46cb8a86158a54e8d53379f/Packets/Adaptor.lean)
+- `formalized-papers-general`: [`Packets/BullHorns.lean`](https://github.com/DICTOR-Master/reading-the-voids-lean/blob/f7b774c4f1228a84d46cb8a86158a54e8d53379f/Packets/BullHorns.lean)
+- `optimization-numerical`: [`Packets/Canon/Dehn4Simplex.lean`](https://github.com/DICTOR-Master/reading-the-voids-lean/blob/f7b774c4f1228a84d46cb8a86158a54e8d53379f/Packets/Canon/Dehn4Simplex.lean)

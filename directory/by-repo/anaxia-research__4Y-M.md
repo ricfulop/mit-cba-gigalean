@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/anaxia-research/4Y-M
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `6cc48089cedaf719cde2911d0058bbf42b922460`
+- **Pinned Commit (`main`):** `3c9668e2b7a743976b38163b7157b1806f4549d8`
 - **Formal Proof Files:** `106` (out of `115` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/anaxia-research__4Y-M.jsonl.gz` (1.4 KB)
 - **Upstream Git Size:** `2.21 GB` | **Stars:** `7` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-23T21:47:39Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-24T01:41:53Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch anaxia-research/4Y-M --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `theoretical-physics-quantum-gravity`: [`Axioms.lean`](https://github.com/anaxia-research/4Y-M/blob/6cc48089cedaf719cde2911d0058bbf42b922460/Axioms.lean)
-- `theoretical-physics-quantum-gravity`: [`YangMills.lean`](https://github.com/anaxia-research/4Y-M/blob/6cc48089cedaf719cde2911d0058bbf42b922460/YangMills.lean)
-- `theoretical-physics-quantum-gravity`: [`YangMills/AllGroups.lean`](https://github.com/anaxia-research/4Y-M/blob/6cc48089cedaf719cde2911d0058bbf42b922460/YangMills/AllGroups.lean)
+- `theoretical-physics-quantum-gravity`: [`Axioms.lean`](https://github.com/anaxia-research/4Y-M/blob/3c9668e2b7a743976b38163b7157b1806f4549d8/Axioms.lean)
+- `theoretical-physics-quantum-gravity`: [`YangMills.lean`](https://github.com/anaxia-research/4Y-M/blob/3c9668e2b7a743976b38163b7157b1806f4549d8/YangMills.lean)
+- `theoretical-physics-quantum-gravity`: [`YangMills/AllGroups.lean`](https://github.com/anaxia-research/4Y-M/blob/3c9668e2b7a743976b38163b7157b1806f4549d8/YangMills/AllGroups.lean)

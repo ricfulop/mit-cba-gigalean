@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/david44hello/paper_premet-strade-2006-grading-problem
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f27cd16152b95e81049066360ae82447f49d926b`
-- **Formal Proof Files:** `29` (out of `61` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `707453c8acabdb818fc9a84c9200d3f710ec87d6`
+- **Formal Proof Files:** `29` (out of `62` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_premet-strade-2006-grading-problem.jsonl.gz` (588 B)
-- **Upstream Git Size:** `2.00 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T19:10:35Z`
+- **Upstream Git Size:** `2.00 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T04:39:27Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Parametric Regular Moser Lift and Separable Reductive-Quotient Bridge for First-Kind Hamiltonian Automorphism Groups.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch david44hello/paper_premet-strade-2006-grading-
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`comparator/Challenge.lean`](https://github.com/david44hello/paper_premet-strade-2006-grading-problem/blob/f27cd16152b95e81049066360ae82447f49d926b/comparator/Challenge.lean)
-- `tactics-meta-infrastructure`: [`lean/PremetStrade.lean`](https://github.com/david44hello/paper_premet-strade-2006-grading-problem/blob/f27cd16152b95e81049066360ae82447f49d926b/lean/PremetStrade.lean)
-- `tactics-meta-infrastructure`: [`lean/PremetStrade/Defs/DividedPower.lean`](https://github.com/david44hello/paper_premet-strade-2006-grading-problem/blob/f27cd16152b95e81049066360ae82447f49d926b/lean/PremetStrade/Defs/DividedPower.lean)
-- `tactics-meta-infrastructure`: [`lean/PremetStrade/Defs/ExternalInputs.lean`](https://github.com/david44hello/paper_premet-strade-2006-grading-problem/blob/f27cd16152b95e81049066360ae82447f49d926b/lean/PremetStrade/Defs/ExternalInputs.lean)
+- `algebra`: [`comparator/Challenge.lean`](https://github.com/david44hello/paper_premet-strade-2006-grading-problem/blob/707453c8acabdb818fc9a84c9200d3f710ec87d6/comparator/Challenge.lean)
+- `tactics-meta-infrastructure`: [`lean/PremetStrade.lean`](https://github.com/david44hello/paper_premet-strade-2006-grading-problem/blob/707453c8acabdb818fc9a84c9200d3f710ec87d6/lean/PremetStrade.lean)
+- `tactics-meta-infrastructure`: [`lean/PremetStrade/Defs/DividedPower.lean`](https://github.com/david44hello/paper_premet-strade-2006-grading-problem/blob/707453c8acabdb818fc9a84c9200d3f710ec87d6/lean/PremetStrade/Defs/DividedPower.lean)
+- `tactics-meta-infrastructure`: [`lean/PremetStrade/Defs/ExternalInputs.lean`](https://github.com/david44hello/paper_premet-strade-2006-grading-problem/blob/707453c8acabdb818fc9a84c9200d3f710ec87d6/lean/PremetStrade/Defs/ExternalInputs.lean)

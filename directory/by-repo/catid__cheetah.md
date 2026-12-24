@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/catid/cheetah
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `acb0b3f923f8e6e951f63ad9fe406f5cfc36fadc`
-- **Formal Proof Files:** `19` (out of `268` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `5ae61dedb1fe3fcb099892bb079a524ad559d98e`
+- **Formal Proof Files:** `19` (out of `264` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/catid__cheetah.jsonl.gz` (471 B)
 - **Upstream Git Size:** `88.70 MB` | **Stars:** `6` | **License:** `BSD-3-Clause`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T22:56:51Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T03:36:30Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — TowerLchShardEc.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch catid/cheetah --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`proofs/subblock_witness_bounds/AxiomAudit.lean`](https://github.com/catid/cheetah/blob/acb0b3f923f8e6e951f63ad9fe406f5cfc36fadc/proofs/subblock_witness_bounds/AxiomAudit.lean)
-- `algebra`: [`proofs/subblock_witness_bounds/Challenge.lean`](https://github.com/catid/cheetah/blob/acb0b3f923f8e6e951f63ad9fe406f5cfc36fadc/proofs/subblock_witness_bounds/Challenge.lean)
-- `algebra`: [`proofs/subblock_witness_bounds/Solution.lean`](https://github.com/catid/cheetah/blob/acb0b3f923f8e6e951f63ad9fe406f5cfc36fadc/proofs/subblock_witness_bounds/Solution.lean)
-- `analysis`: [`proofs/tower_lch_shard_ec/TowerLchShardEc/CauchySchechter.lean`](https://github.com/catid/cheetah/blob/acb0b3f923f8e6e951f63ad9fe406f5cfc36fadc/proofs/tower_lch_shard_ec/TowerLchShardEc/CauchySchechter.lean)
+- `algebra`: [`proofs/subblock_witness_bounds/AxiomAudit.lean`](https://github.com/catid/cheetah/blob/5ae61dedb1fe3fcb099892bb079a524ad559d98e/proofs/subblock_witness_bounds/AxiomAudit.lean)
+- `algebra`: [`proofs/subblock_witness_bounds/Challenge.lean`](https://github.com/catid/cheetah/blob/5ae61dedb1fe3fcb099892bb079a524ad559d98e/proofs/subblock_witness_bounds/Challenge.lean)
+- `algebra`: [`proofs/subblock_witness_bounds/Solution.lean`](https://github.com/catid/cheetah/blob/5ae61dedb1fe3fcb099892bb079a524ad559d98e/proofs/subblock_witness_bounds/Solution.lean)
+- `analysis`: [`proofs/tower_lch_shard_ec/TowerLchShardEc/CauchySchechter.lean`](https://github.com/catid/cheetah/blob/5ae61dedb1fe3fcb099892bb079a524ad559d98e/proofs/tower_lch_shard_ec/TowerLchShardEc/CauchySchechter.lean)

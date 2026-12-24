@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/twinheterodox/factorial-series
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c21c7906ed4224303a62cae6cf8ded93a7d12f82`
+- **Pinned Commit (`main`):** `df0ee02231f4fd9159da2134273a230441d14c64`
 - **Formal Proof Files:** `74` (out of `175` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/twinheterodox__factorial-series.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `2.10 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T14:45:56Z`
+- **Upstream Git Size:** `2.11 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T03:51:56Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Factorial divisor sums in residue classes.
 
 ## Agent Commands
@@ -30,6 +30,6 @@ python3 scripts/gigalean.py fetch twinheterodox/factorial-series --dest .cache/c
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`factorial-sums-of-totients/lean/PrimeSigns.lean`](https://github.com/twinheterodox/factorial-series/blob/c21c7906ed4224303a62cae6cf8ded93a7d12f82/factorial-sums-of-totients/lean/PrimeSigns.lean)
-- `tactics-meta-infrastructure`: [`factorial-sums-of-totients/lean/PrimeSigns/Algebra.lean`](https://github.com/twinheterodox/factorial-series/blob/c21c7906ed4224303a62cae6cf8ded93a7d12f82/factorial-sums-of-totients/lean/PrimeSigns/Algebra.lean)
-- `tactics-meta-infrastructure`: [`factorial-sums-of-totients/lean/PrimeSigns/Combination.lean`](https://github.com/twinheterodox/factorial-series/blob/c21c7906ed4224303a62cae6cf8ded93a7d12f82/factorial-sums-of-totients/lean/PrimeSigns/Combination.lean)
+- `tactics-meta-infrastructure`: [`factorial-sums-of-totients/lean/PrimeSigns.lean`](https://github.com/twinheterodox/factorial-series/blob/df0ee02231f4fd9159da2134273a230441d14c64/factorial-sums-of-totients/lean/PrimeSigns.lean)
+- `tactics-meta-infrastructure`: [`factorial-sums-of-totients/lean/PrimeSigns/Algebra.lean`](https://github.com/twinheterodox/factorial-series/blob/df0ee02231f4fd9159da2134273a230441d14c64/factorial-sums-of-totients/lean/PrimeSigns/Algebra.lean)
+- `tactics-meta-infrastructure`: [`factorial-sums-of-totients/lean/PrimeSigns/Combination.lean`](https://github.com/twinheterodox/factorial-series/blob/df0ee02231f4fd9159da2134273a230441d14c64/factorial-sums-of-totients/lean/PrimeSigns/Combination.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `40c1a885f5c9a8fee7fd857fce1d661ceb8210d9`
 - **Formal Proof Files:** `82` (out of `161` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/google-deepmind__superhuman.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `59.75 MB` | **Stars:** `860` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `59.75 MB` | **Stars:** `859` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T04:27:42Z`
 - **Notes:** Google DeepMind formal Lean 4 proofs and artifacts.
 

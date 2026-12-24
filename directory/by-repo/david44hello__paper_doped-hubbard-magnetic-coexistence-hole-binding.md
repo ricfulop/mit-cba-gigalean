@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/david44hello/paper_doped-hubbard-magnetic-coexistence-hole-binding
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `0c9a1fadb9e31a9f7645c95bc79f8bdd14da1381`
-- **Formal Proof Files:** `234` (out of `297` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `29bbb9718c275a829e5e32c1835a4234cc519f86`
+- **Formal Proof Files:** `234` (out of `298` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_doped-hubbard-magnetic-coexistence-hole-binding.jsonl.gz` (2.6 KB)
-- **Upstream Git Size:** `4.52 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T22:08:24Z`
+- **Upstream Git Size:** `4.55 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T04:39:34Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Magnetic phase coexistence and two-hole binding in the strongly repulsive Hubbard model.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch david44hello/paper_doped-hubbard-magnetic-coex
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/HubbardCoexistence.lean`](https://github.com/david44hello/paper_doped-hubbard-magnetic-coexistence-hole-binding/blob/0c9a1fadb9e31a9f7645c95bc79f8bdd14da1381/lean/HubbardCoexistence.lean)
-- `tactics-meta-infrastructure`: [`lean/HubbardCoexistence/Defs/All.lean`](https://github.com/david44hello/paper_doped-hubbard-magnetic-coexistence-hole-binding/blob/0c9a1fadb9e31a9f7645c95bc79f8bdd14da1381/lean/HubbardCoexistence/Defs/All.lean)
-- `tactics-meta-infrastructure`: [`lean/HubbardCoexistence/Defs/Continuum.lean`](https://github.com/david44hello/paper_doped-hubbard-magnetic-coexistence-hole-binding/blob/0c9a1fadb9e31a9f7645c95bc79f8bdd14da1381/lean/HubbardCoexistence/Defs/Continuum.lean)
+- `tactics-meta-infrastructure`: [`lean/HubbardCoexistence.lean`](https://github.com/david44hello/paper_doped-hubbard-magnetic-coexistence-hole-binding/blob/29bbb9718c275a829e5e32c1835a4234cc519f86/lean/HubbardCoexistence.lean)
+- `tactics-meta-infrastructure`: [`lean/HubbardCoexistence/Defs/All.lean`](https://github.com/david44hello/paper_doped-hubbard-magnetic-coexistence-hole-binding/blob/29bbb9718c275a829e5e32c1835a4234cc519f86/lean/HubbardCoexistence/Defs/All.lean)
+- `tactics-meta-infrastructure`: [`lean/HubbardCoexistence/Defs/Continuum.lean`](https://github.com/david44hello/paper_doped-hubbard-magnetic-coexistence-hole-binding/blob/29bbb9718c275a829e5e32c1835a4234cc519f86/lean/HubbardCoexistence/Defs/Continuum.lean)

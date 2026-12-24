@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/david44hello/paper_entanglement_doubles_qec_dissipation_floor
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ed52d1c80d1175eedc9be3c3167888c19b2791df`
-- **Formal Proof Files:** `52` (out of `96` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `a807323016f9036640f5b7be696a3f0c2b9f7e44`
+- **Formal Proof Files:** `52` (out of `97` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_entanglement_doubles_qec_dissipation_floor.jsonl.gz` (827 B)
-- **Upstream Git Size:** `2.71 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T15:30:10Z`
+- **Upstream Git Size:** `2.72 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T04:35:55Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Entropy production of noise and recovery in quantum error correction.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch david44hello/paper_entanglement_doubles_qec_di
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/MemoryThermodynamics.lean`](https://github.com/david44hello/paper_entanglement_doubles_qec_dissipation_floor/blob/ed52d1c80d1175eedc9be3c3167888c19b2791df/lean/MemoryThermodynamics.lean)
-- `tactics-meta-infrastructure`: [`lean/MemoryThermodynamics/Code/KnillLaflamme.lean`](https://github.com/david44hello/paper_entanglement_doubles_qec_dissipation_floor/blob/ed52d1c80d1175eedc9be3c3167888c19b2791df/lean/MemoryThermodynamics/Code/KnillLaflamme.lean)
-- `tactics-meta-infrastructure`: [`lean/MemoryThermodynamics/Code/KnillLaflamme/Gram.lean`](https://github.com/david44hello/paper_entanglement_doubles_qec_dissipation_floor/blob/ed52d1c80d1175eedc9be3c3167888c19b2791df/lean/MemoryThermodynamics/Code/KnillLaflamme/Gram.lean)
+- `tactics-meta-infrastructure`: [`lean/MemoryThermodynamics.lean`](https://github.com/david44hello/paper_entanglement_doubles_qec_dissipation_floor/blob/a807323016f9036640f5b7be696a3f0c2b9f7e44/lean/MemoryThermodynamics.lean)
+- `tactics-meta-infrastructure`: [`lean/MemoryThermodynamics/Code/KnillLaflamme.lean`](https://github.com/david44hello/paper_entanglement_doubles_qec_dissipation_floor/blob/a807323016f9036640f5b7be696a3f0c2b9f7e44/lean/MemoryThermodynamics/Code/KnillLaflamme.lean)
+- `tactics-meta-infrastructure`: [`lean/MemoryThermodynamics/Code/KnillLaflamme/Gram.lean`](https://github.com/david44hello/paper_entanglement_doubles_qec_dissipation_floor/blob/a807323016f9036640f5b7be696a3f0c2b9f7e44/lean/MemoryThermodynamics/Code/KnillLaflamme/Gram.lean)

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `60ecd2eef1e28612290716a4f214bb0ea0a9dcfe`
 - **Formal Proof Files:** `30` (out of `76` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/eunomia-bpf__llvmbpf.jsonl.gz` (540 B)
-- **Upstream Git Size:** `522.0 KB` | **Stars:** `155` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T09:14:36Z`
+- **Upstream Git Size:** `611.0 KB` | **Stars:** `155` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T04:46:55Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

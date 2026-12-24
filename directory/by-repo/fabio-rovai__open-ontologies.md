@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/fabio-rovai/open-ontologies
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `7a0c7371e0a2cd8e2dbb9e8025f81a9cec5fa383`
-- **Formal Proof Files:** `86` (out of `3,065` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `30a790a7433a9153b8307df4d0e3802c0e874e76`
+- **Formal Proof Files:** `86` (out of `3,071` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fabio-rovai__open-ontologies.jsonl.gz` (989 B)
-- **Upstream Git Size:** `237.88 MB` | **Stars:** `3,564` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T23:53:57Z`
+- **Upstream Git Size:** `238.59 MB` | **Stars:** `3,567` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T02:27:38Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch fabio-rovai/open-ontologies --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`aeneas/lean/OOBoundary.lean`](https://github.com/fabio-rovai/open-ontologies/blob/7a0c7371e0a2cd8e2dbb9e8025f81a9cec5fa383/aeneas/lean/OOBoundary.lean)
-- `tactics-meta-infrastructure`: [`aeneas/lean/OOBoundary/Axioms.lean`](https://github.com/fabio-rovai/open-ontologies/blob/7a0c7371e0a2cd8e2dbb9e8025f81a9cec5fa383/aeneas/lean/OOBoundary/Axioms.lean)
-- `tactics-meta-infrastructure`: [`aeneas/lean/OOBoundary/Generated.lean`](https://github.com/fabio-rovai/open-ontologies/blob/7a0c7371e0a2cd8e2dbb9e8025f81a9cec5fa383/aeneas/lean/OOBoundary/Generated.lean)
+- `tactics-meta-infrastructure`: [`aeneas/lean/OOBoundary.lean`](https://github.com/fabio-rovai/open-ontologies/blob/30a790a7433a9153b8307df4d0e3802c0e874e76/aeneas/lean/OOBoundary.lean)
+- `tactics-meta-infrastructure`: [`aeneas/lean/OOBoundary/Axioms.lean`](https://github.com/fabio-rovai/open-ontologies/blob/30a790a7433a9153b8307df4d0e3802c0e874e76/aeneas/lean/OOBoundary/Axioms.lean)
+- `tactics-meta-infrastructure`: [`aeneas/lean/OOBoundary/Generated.lean`](https://github.com/fabio-rovai/open-ontologies/blob/30a790a7433a9153b8307df4d0e3802c0e874e76/aeneas/lean/OOBoundary/Generated.lean)

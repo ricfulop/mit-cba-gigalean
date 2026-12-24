@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c702e4b17e080c5aeb6b25d4dd71eb1ab6c2a59b`
 - **Formal Proof Files:** `5` (out of `23` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/linh-math-proofs__kuca-2603-18974-alg-complexity.jsonl.gz` (245 B)
-- **Upstream Git Size:** `3.62 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `3.88 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-24T00:28:35Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Algebraic Complexity, Sharp Degree Profiles, Hilbert-Function Rigidity, and Ultrametric Bounds for Polynomial Progressio.
 

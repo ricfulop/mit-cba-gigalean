@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `442e12d0cd4b5f60880d09384b912491c15bd3d8`
 - **Formal Proof Files:** `378` (out of `399` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rolottr__erdos-302-sum-free-upper.jsonl.gz` (2.7 KB)
-- **Upstream Git Size:** `5.21 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `5.21 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-23T21:00:34Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem #302 (Unit-Fraction Triple-Free Subsets): Pure-Kernel Lean 4 Asymptotic Upper Bound 0.8429742.
 

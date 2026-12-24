@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `745cc46d48b08a2cacc2753bbeac0c94983cbe9e`
 - **Formal Proof Files:** `6` (out of `16` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yuj1r0__dao42.jsonl.gz` (222 B)
-- **Upstream Git Size:** `497.0 KB` | **Stars:** `55` | **License:** `Unknown`
+- **Upstream Git Size:** `497.0 KB` | **Stars:** `57` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-13T03:38:48Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Ranbaixin/palomar-mo-139299
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `5f5364af5be6e3830dec444d4d255afb1568bc3f`
-- **Formal Proof Files:** `6` (out of `15` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `6807e2f6c71b70527dec8b65e76ca3cf2c27668e`
+- **Formal Proof Files:** `6` (out of `16` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Ranbaixin__palomar-mo-139299.jsonl.gz` (224 B)
-- **Upstream Git Size:** `25.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-15T07:03:03Z`
+- **Upstream Git Size:** `28.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-24T03:25:45Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Equal-coordinate maxima of complete homogeneous polynomials.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch Ranbaixin/palomar-mo-139299 --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `geometry-topology`: [`Bounds.lean`](https://github.com/Ranbaixin/palomar-mo-139299/blob/5f5364af5be6e3830dec444d4d255afb1568bc3f/Bounds.lean)
-- `geometry-topology`: [`Challenge.lean`](https://github.com/Ranbaixin/palomar-mo-139299/blob/5f5364af5be6e3830dec444d4d255afb1568bc3f/Challenge.lean)
-- `geometry-topology`: [`Classification.lean`](https://github.com/Ranbaixin/palomar-mo-139299/blob/5f5364af5be6e3830dec444d4d255afb1568bc3f/Classification.lean)
+- `geometry-topology`: [`Bounds.lean`](https://github.com/Ranbaixin/palomar-mo-139299/blob/6807e2f6c71b70527dec8b65e76ca3cf2c27668e/Bounds.lean)
+- `geometry-topology`: [`Challenge.lean`](https://github.com/Ranbaixin/palomar-mo-139299/blob/6807e2f6c71b70527dec8b65e76ca3cf2c27668e/Challenge.lean)
+- `geometry-topology`: [`Classification.lean`](https://github.com/Ranbaixin/palomar-mo-139299/blob/6807e2f6c71b70527dec8b65e76ca3cf2c27668e/Classification.lean)

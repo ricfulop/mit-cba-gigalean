@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `2302aff86786230a318fe372b64c71355e367ab2`
 - **Formal Proof Files:** `64` (out of `91` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/djvelleman__STG4.jsonl.gz` (913 B)
-- **Upstream Git Size:** `721.0 KB` | **Stars:** `32` | **License:** `GPL-3.0`
+- **Upstream Git Size:** `730.0 KB` | **Stars:** `32` | **License:** `GPL-3.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-24T00:11:57Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

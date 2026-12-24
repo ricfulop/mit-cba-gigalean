@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/david44hello/paper_projective-lichnerowicz-obata
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `56f19cb39ec064555eca5752096d9ee4f8cfdd2a`
-- **Formal Proof Files:** `21` (out of `52` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `3573c1bbe701b8b2f9cb1d1e34da237b3bc9a48e`
+- **Formal Proof Files:** `21` (out of `53` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_projective-lichnerowicz-obata.jsonl.gz` (491 B)
-- **Upstream Git Size:** `2.40 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T05:28:27Z`
+- **Upstream Git Size:** `2.40 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T04:39:23Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Divided-Difference Rigidity and Curvature-Formula Blowup for Indefinite Projective Levi-Civita Metrics.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch david44hello/paper_projective-lichnerowicz-oba
 
 ## Sample Module Links (Pinned SHA)
 
-- `geometry-topology`: [`comparator/Challenge.lean`](https://github.com/david44hello/paper_projective-lichnerowicz-obata/blob/56f19cb39ec064555eca5752096d9ee4f8cfdd2a/comparator/Challenge.lean)
-- `tactics-meta-infrastructure`: [`lean/ProjectiveLO.lean`](https://github.com/david44hello/paper_projective-lichnerowicz-obata/blob/56f19cb39ec064555eca5752096d9ee4f8cfdd2a/lean/ProjectiveLO.lean)
-- `tactics-meta-infrastructure`: [`lean/ProjectiveLO/Defs/CoreEngines.lean`](https://github.com/david44hello/paper_projective-lichnerowicz-obata/blob/56f19cb39ec064555eca5752096d9ee4f8cfdd2a/lean/ProjectiveLO/Defs/CoreEngines.lean)
-- `tactics-meta-infrastructure`: [`lean/ProjectiveLO/Defs/GlobalModel.lean`](https://github.com/david44hello/paper_projective-lichnerowicz-obata/blob/56f19cb39ec064555eca5752096d9ee4f8cfdd2a/lean/ProjectiveLO/Defs/GlobalModel.lean)
+- `geometry-topology`: [`comparator/Challenge.lean`](https://github.com/david44hello/paper_projective-lichnerowicz-obata/blob/3573c1bbe701b8b2f9cb1d1e34da237b3bc9a48e/comparator/Challenge.lean)
+- `tactics-meta-infrastructure`: [`lean/ProjectiveLO.lean`](https://github.com/david44hello/paper_projective-lichnerowicz-obata/blob/3573c1bbe701b8b2f9cb1d1e34da237b3bc9a48e/lean/ProjectiveLO.lean)
+- `tactics-meta-infrastructure`: [`lean/ProjectiveLO/Defs/CoreEngines.lean`](https://github.com/david44hello/paper_projective-lichnerowicz-obata/blob/3573c1bbe701b8b2f9cb1d1e34da237b3bc9a48e/lean/ProjectiveLO/Defs/CoreEngines.lean)
+- `tactics-meta-infrastructure`: [`lean/ProjectiveLO/Defs/GlobalModel.lean`](https://github.com/david44hello/paper_projective-lichnerowicz-obata/blob/3573c1bbe701b8b2f9cb1d1e34da237b3bc9a48e/lean/ProjectiveLO/Defs/GlobalModel.lean)
