@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ee60c4034a970c9988065dfabeaf165e56e47adc`
 - **Formal Proof Files:** `228,750` (out of `313,926` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dbccpage__omega_codex__part01.jsonl.gz`, `index/repos/dbccpage__omega_codex__part02.jsonl.gz`, `index/repos/dbccpage__omega_codex__part03.jsonl.gz`, `index/repos/dbccpage__omega_codex__part04.jsonl.gz`, `index/repos/dbccpage__omega_codex__part05.jsonl.gz`, `index/repos/dbccpage__omega_codex__part06.jsonl.gz`, `index/repos/dbccpage__omega_codex__part07.jsonl.gz`, `index/repos/dbccpage__omega_codex__part08.jsonl.gz`, `index/repos/dbccpage__omega_codex__part09.jsonl.gz`, `index/repos/dbccpage__omega_codex__part10.jsonl.gz` (2.57 MB)
-- **Upstream Git Size:** `2.20 GB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `2.20 GB` | **Stars:** `3` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-22T22:14:15Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
