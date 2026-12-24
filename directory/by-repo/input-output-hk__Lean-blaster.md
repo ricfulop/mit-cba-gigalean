@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8489522341370777556c6e8e1e27355c96332c34`
 - **Formal Proof Files:** `261` (out of `281` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/input-output-hk__Lean-blaster.jsonl.gz` (2.9 KB)
-- **Upstream Git Size:** `8.49 MB` | **Stars:** `66` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-12-22T18:28:20Z`
+- **Upstream Git Size:** `8.50 MB` | **Stars:** `66` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-12-23T21:16:15Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
