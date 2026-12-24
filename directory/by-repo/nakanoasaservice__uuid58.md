@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/nakanoasaservice/uuid58
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `610cff2f52fd5a9f60d339a5ad335c9577be7302`
+- **Pinned Commit (`main`):** `bcf4ad4fc207b54eef3d799d165885e5d1e01ce5`
 - **Formal Proof Files:** `25` (out of `232` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nakanoasaservice__uuid58.jsonl.gz` (416 B)
 - **Upstream Git Size:** `2.25 MB` | **Stars:** `48` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T23:08:11Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T18:07:03Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch nakanoasaservice/uuid58 --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `linear-representation`: [`formal/Audit.lean`](https://github.com/nakanoasaservice/uuid58/blob/610cff2f52fd5a9f60d339a5ad335c9577be7302/formal/Audit.lean)
-- `linear-representation`: [`formal/Bytes.lean`](https://github.com/nakanoasaservice/uuid58/blob/610cff2f52fd5a9f60d339a5ad335c9577be7302/formal/Bytes.lean)
-- `linear-representation`: [`formal/Chunk.lean`](https://github.com/nakanoasaservice/uuid58/blob/610cff2f52fd5a9f60d339a5ad335c9577be7302/formal/Chunk.lean)
+- `linear-representation`: [`formal/Audit.lean`](https://github.com/nakanoasaservice/uuid58/blob/bcf4ad4fc207b54eef3d799d165885e5d1e01ce5/formal/Audit.lean)
+- `linear-representation`: [`formal/Bytes.lean`](https://github.com/nakanoasaservice/uuid58/blob/bcf4ad4fc207b54eef3d799d165885e5d1e01ce5/formal/Bytes.lean)
+- `linear-representation`: [`formal/Chunk.lean`](https://github.com/nakanoasaservice/uuid58/blob/bcf4ad4fc207b54eef3d799d165885e5d1e01ce5/formal/Chunk.lean)

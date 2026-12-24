@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/yxchen-leo/permutation-non-d-finiteness
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `55a7aa9630a631befa192bdf7ffcb1ddd04c0d91`
+- **Pinned Commit (`main`):** `733c12b7baf4beefb4a7d0f27620164c16a85041`
 - **Formal Proof Files:** `14` (out of `71` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yxchen-leo__permutation-non-d-finiteness.jsonl.gz` (366 B)
-- **Upstream Git Size:** `740.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T17:29:57Z`
+- **Upstream Git Size:** `749.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T12:28:29Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Non-D-finiteness for permutations avoiding 1234 and 1324.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch yxchen-leo/permutation-non-d-finiteness --dest
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`scripts/CheckTypes.lean`](https://github.com/yxchen-leo/permutation-non-d-finiteness/blob/55a7aa9630a631befa192bdf7ffcb1ddd04c0d91/scripts/CheckTypes.lean)
-- `tactics-meta-infrastructure`: [`lean/Audit.lean`](https://github.com/yxchen-leo/permutation-non-d-finiteness/blob/55a7aa9630a631befa192bdf7ffcb1ddd04c0d91/lean/Audit.lean)
-- `tactics-meta-infrastructure`: [`lean/Challenge.lean`](https://github.com/yxchen-leo/permutation-non-d-finiteness/blob/55a7aa9630a631befa192bdf7ffcb1ddd04c0d91/lean/Challenge.lean)
-- `tactics-meta-infrastructure`: [`lean/PermutationAvoidance.lean`](https://github.com/yxchen-leo/permutation-non-d-finiteness/blob/55a7aa9630a631befa192bdf7ffcb1ddd04c0d91/lean/PermutationAvoidance.lean)
+- `algebra`: [`scripts/CheckTypes.lean`](https://github.com/yxchen-leo/permutation-non-d-finiteness/blob/733c12b7baf4beefb4a7d0f27620164c16a85041/scripts/CheckTypes.lean)
+- `tactics-meta-infrastructure`: [`lean/Audit.lean`](https://github.com/yxchen-leo/permutation-non-d-finiteness/blob/733c12b7baf4beefb4a7d0f27620164c16a85041/lean/Audit.lean)
+- `tactics-meta-infrastructure`: [`lean/Challenge.lean`](https://github.com/yxchen-leo/permutation-non-d-finiteness/blob/733c12b7baf4beefb4a7d0f27620164c16a85041/lean/Challenge.lean)
+- `tactics-meta-infrastructure`: [`lean/PermutationAvoidance.lean`](https://github.com/yxchen-leo/permutation-non-d-finiteness/blob/733c12b7baf4beefb4a7d0f27620164c16a85041/lean/PermutationAvoidance.lean)

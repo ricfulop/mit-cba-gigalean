@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/yxchen-leo/skew-hilbert-norm
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `27e5de0507995a5d33ed21a2eb8bf8aee35db026`
+- **Pinned Commit (`main`):** `8f4a1e5c0120d9360fa077d85cd40ea6c085dce4`
 - **Formal Proof Files:** `31` (out of `82` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yxchen-leo__skew-hilbert-norm.jsonl.gz` (550 B)
-- **Upstream Git Size:** `592.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T18:06:48Z`
+- **Upstream Git Size:** `605.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T12:29:04Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The sharp norm deficit of the finite skew Hilbert matrix.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch yxchen-leo/skew-hilbert-norm --dest .cache/che
 
 ## Sample Module Links (Pinned SHA)
 
-- `optimization-numerical`: [`scripts/CheckTypes.lean`](https://github.com/yxchen-leo/skew-hilbert-norm/blob/27e5de0507995a5d33ed21a2eb8bf8aee35db026/scripts/CheckTypes.lean)
-- `tactics-meta-infrastructure`: [`lean/Audit.lean`](https://github.com/yxchen-leo/skew-hilbert-norm/blob/27e5de0507995a5d33ed21a2eb8bf8aee35db026/lean/Audit.lean)
-- `tactics-meta-infrastructure`: [`lean/Challenge.lean`](https://github.com/yxchen-leo/skew-hilbert-norm/blob/27e5de0507995a5d33ed21a2eb8bf8aee35db026/lean/Challenge.lean)
-- `tactics-meta-infrastructure`: [`lean/SkewHilbert.lean`](https://github.com/yxchen-leo/skew-hilbert-norm/blob/27e5de0507995a5d33ed21a2eb8bf8aee35db026/lean/SkewHilbert.lean)
+- `optimization-numerical`: [`scripts/CheckTypes.lean`](https://github.com/yxchen-leo/skew-hilbert-norm/blob/8f4a1e5c0120d9360fa077d85cd40ea6c085dce4/scripts/CheckTypes.lean)
+- `tactics-meta-infrastructure`: [`lean/Audit.lean`](https://github.com/yxchen-leo/skew-hilbert-norm/blob/8f4a1e5c0120d9360fa077d85cd40ea6c085dce4/lean/Audit.lean)
+- `tactics-meta-infrastructure`: [`lean/Challenge.lean`](https://github.com/yxchen-leo/skew-hilbert-norm/blob/8f4a1e5c0120d9360fa077d85cd40ea6c085dce4/lean/Challenge.lean)
+- `tactics-meta-infrastructure`: [`lean/SkewHilbert.lean`](https://github.com/yxchen-leo/skew-hilbert-norm/blob/8f4a1e5c0120d9360fa077d85cd40ea6c085dce4/lean/SkewHilbert.lean)

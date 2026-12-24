@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/yxchen-leo/dyadic-series
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `6d84a0524a741422f195ccb4a64033b326021306`
+- **Pinned Commit (`main`):** `56332c00fceec366116dbef5de02fdcb87038edc`
 - **Formal Proof Files:** `44` (out of `94` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yxchen-leo__dyadic-series.jsonl.gz` (633 B)
-- **Upstream Git Size:** `648.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T11:54:27Z`
+- **Upstream Git Size:** `649.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T12:29:39Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Sharp bounds and oscillations in a dyadic product series.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch yxchen-leo/dyadic-series --dest .cache/checkou
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`scripts/CheckExports.lean`](https://github.com/yxchen-leo/dyadic-series/blob/6d84a0524a741422f195ccb4a64033b326021306/scripts/CheckExports.lean)
-- `tactics-meta-infrastructure`: [`lean/Challenge.lean`](https://github.com/yxchen-leo/dyadic-series/blob/6d84a0524a741422f195ccb4a64033b326021306/lean/Challenge.lean)
-- `tactics-meta-infrastructure`: [`lean/DyadicSeries.lean`](https://github.com/yxchen-leo/dyadic-series/blob/6d84a0524a741422f195ccb4a64033b326021306/lean/DyadicSeries.lean)
-- `tactics-meta-infrastructure`: [`lean/DyadicSeries/AllIntegers.lean`](https://github.com/yxchen-leo/dyadic-series/blob/6d84a0524a741422f195ccb4a64033b326021306/lean/DyadicSeries/AllIntegers.lean)
+- `formalized-papers-general`: [`scripts/CheckExports.lean`](https://github.com/yxchen-leo/dyadic-series/blob/56332c00fceec366116dbef5de02fdcb87038edc/scripts/CheckExports.lean)
+- `tactics-meta-infrastructure`: [`lean/Challenge.lean`](https://github.com/yxchen-leo/dyadic-series/blob/56332c00fceec366116dbef5de02fdcb87038edc/lean/Challenge.lean)
+- `tactics-meta-infrastructure`: [`lean/DyadicSeries.lean`](https://github.com/yxchen-leo/dyadic-series/blob/56332c00fceec366116dbef5de02fdcb87038edc/lean/DyadicSeries.lean)
+- `tactics-meta-infrastructure`: [`lean/DyadicSeries/AllIntegers.lean`](https://github.com/yxchen-leo/dyadic-series/blob/56332c00fceec366116dbef5de02fdcb87038edc/lean/DyadicSeries/AllIntegers.lean)

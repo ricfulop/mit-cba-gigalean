@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `0733dc27436c72e1c9dee38920f9f807c0a58030`
 - **Formal Proof Files:** `134` (out of `190` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lucianjasperdomeisen__beat-lieb.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `3.95 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `4.14 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T12:14:57Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A smaller constant in the Cwikel–Lieb–Rozenblum bound in three dimensions.
 

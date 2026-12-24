@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/pierrec/lz4
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`v4`):** `6bbeb645a72163a7c26162ba8ae594aaac6db943`
+- **Pinned Commit (`v4`):** `839cd0fa0cfe82cae00465a39754d6b37569885a`
 - **Formal Proof Files:** `58` (out of `352` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/pierrec__lz4.jsonl.gz` (706 B)
+- **Compressed Shard(s):** `index/repos/pierrec__lz4.jsonl.gz` (705 B)
 - **Upstream Git Size:** `75.14 MB` | **Stars:** `978` | **License:** `BSD-3-Clause`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T05:11:36Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T17:51:50Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch pierrec/lz4 --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`proofs/Lz4/AMD64/Cpu.lean`](https://github.com/pierrec/lz4/blob/6bbeb645a72163a7c26162ba8ae594aaac6db943/proofs/Lz4/AMD64/Cpu.lean)
-- `computer-science-verification`: [`proofs/Lz4/AMD64/Decode/Theorem.lean`](https://github.com/pierrec/lz4/blob/6bbeb645a72163a7c26162ba8ae594aaac6db943/proofs/Lz4/AMD64/Decode/Theorem.lean)
-- `computer-science-verification`: [`proofs/Lz4/AMD64/Fast/Theorem.lean`](https://github.com/pierrec/lz4/blob/6bbeb645a72163a7c26162ba8ae594aaac6db943/proofs/Lz4/AMD64/Fast/Theorem.lean)
+- `computer-science-verification`: [`proofs/Lz4/AMD64/Cpu.lean`](https://github.com/pierrec/lz4/blob/839cd0fa0cfe82cae00465a39754d6b37569885a/proofs/Lz4/AMD64/Cpu.lean)
+- `computer-science-verification`: [`proofs/Lz4/AMD64/Decode/Theorem.lean`](https://github.com/pierrec/lz4/blob/839cd0fa0cfe82cae00465a39754d6b37569885a/proofs/Lz4/AMD64/Decode/Theorem.lean)
+- `computer-science-verification`: [`proofs/Lz4/AMD64/Fast/Theorem.lean`](https://github.com/pierrec/lz4/blob/839cd0fa0cfe82cae00465a39754d6b37569885a/proofs/Lz4/AMD64/Fast/Theorem.lean)

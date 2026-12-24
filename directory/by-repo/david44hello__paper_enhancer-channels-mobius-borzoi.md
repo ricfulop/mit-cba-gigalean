@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/david44hello/paper_enhancer-channels-mobius-borzoi
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `081ddd8a28891ed6eb298250af6b541dd80f0a04`
+- **Pinned Commit (`main`):** `056c0edffcfdcebf2ec152b78aba0c408209233b`
 - **Formal Proof Files:** `52` (out of `85` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_enhancer-channels-mobius-borzoi.jsonl.gz` (955 B)
 - **Upstream Git Size:** `2.48 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T15:30:35Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T16:56:21Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Rational collapse, kinetic tiers, Radon bounds and detection thresholds for tables with few latent channels.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch david44hello/paper_enhancer-channels-mobius-bo
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/EnhancerChannels.lean`](https://github.com/david44hello/paper_enhancer-channels-mobius-borzoi/blob/081ddd8a28891ed6eb298250af6b541dd80f0a04/lean/EnhancerChannels.lean)
-- `tactics-meta-infrastructure`: [`lean/EnhancerChannels/Defs/Basic.lean`](https://github.com/david44hello/paper_enhancer-channels-mobius-borzoi/blob/081ddd8a28891ed6eb298250af6b541dd80f0a04/lean/EnhancerChannels/Defs/Basic.lean)
-- `tactics-meta-infrastructure`: [`lean/EnhancerChannels/Defs/Trees.lean`](https://github.com/david44hello/paper_enhancer-channels-mobius-borzoi/blob/081ddd8a28891ed6eb298250af6b541dd80f0a04/lean/EnhancerChannels/Defs/Trees.lean)
+- `tactics-meta-infrastructure`: [`lean/EnhancerChannels.lean`](https://github.com/david44hello/paper_enhancer-channels-mobius-borzoi/blob/056c0edffcfdcebf2ec152b78aba0c408209233b/lean/EnhancerChannels.lean)
+- `tactics-meta-infrastructure`: [`lean/EnhancerChannels/Defs/Basic.lean`](https://github.com/david44hello/paper_enhancer-channels-mobius-borzoi/blob/056c0edffcfdcebf2ec152b78aba0c408209233b/lean/EnhancerChannels/Defs/Basic.lean)
+- `tactics-meta-infrastructure`: [`lean/EnhancerChannels/Defs/Trees.lean`](https://github.com/david44hello/paper_enhancer-channels-mobius-borzoi/blob/056c0edffcfdcebf2ec152b78aba0c408209233b/lean/EnhancerChannels/Defs/Trees.lean)

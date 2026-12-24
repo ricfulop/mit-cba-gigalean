@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/david44hello/paper_3d-steep-lennard-jones-crystallization
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `cb1f930e0822ed2a1dd30da99131a6e331af8d78`
+- **Pinned Commit (`main`):** `c2837e1d40e6da5493cea81025fd06516a609e1a`
 - **Formal Proof Files:** `360` (out of `396` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_3d-steep-lennard-jones-crystallization.jsonl.gz` (4.0 KB)
 - **Upstream Git Size:** `2.73 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T04:47:10Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T16:56:09Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Crystallization in three dimensions for steep Lennard-Jones potentials.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch david44hello/paper_3d-steep-lennard-jones-crys
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/Crystal.lean`](https://github.com/david44hello/paper_3d-steep-lennard-jones-crystallization/blob/cb1f930e0822ed2a1dd30da99131a6e331af8d78/lean/Crystal.lean)
-- `tactics-meta-infrastructure`: [`lean/Crystal/Branch/Balance.lean`](https://github.com/david44hello/paper_3d-steep-lennard-jones-crystallization/blob/cb1f930e0822ed2a1dd30da99131a6e331af8d78/lean/Crystal/Branch/Balance.lean)
-- `tactics-meta-infrastructure`: [`lean/Crystal/Branch/BoxMinimizers.lean`](https://github.com/david44hello/paper_3d-steep-lennard-jones-crystallization/blob/cb1f930e0822ed2a1dd30da99131a6e331af8d78/lean/Crystal/Branch/BoxMinimizers.lean)
+- `tactics-meta-infrastructure`: [`lean/Crystal.lean`](https://github.com/david44hello/paper_3d-steep-lennard-jones-crystallization/blob/c2837e1d40e6da5493cea81025fd06516a609e1a/lean/Crystal.lean)
+- `tactics-meta-infrastructure`: [`lean/Crystal/Branch/Balance.lean`](https://github.com/david44hello/paper_3d-steep-lennard-jones-crystallization/blob/c2837e1d40e6da5493cea81025fd06516a609e1a/lean/Crystal/Branch/Balance.lean)
+- `tactics-meta-infrastructure`: [`lean/Crystal/Branch/BoxMinimizers.lean`](https://github.com/david44hello/paper_3d-steep-lennard-jones-crystallization/blob/c2837e1d40e6da5493cea81025fd06516a609e1a/lean/Crystal/Branch/BoxMinimizers.lean)

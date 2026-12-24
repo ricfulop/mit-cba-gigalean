@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `fb451ccbcf1f94e52c22cf4187f4deb64f453cfb`
 - **Formal Proof Files:** `2` (out of `13` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Sinity__odd-upper-counts.jsonl.gz` (159 B)
-- **Upstream Git Size:** `549.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-23T13:20:17Z`
+- **Upstream Git Size:** `556.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-24T12:50:07Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Counting set families with odd upper counts.
 
 ## Agent Commands

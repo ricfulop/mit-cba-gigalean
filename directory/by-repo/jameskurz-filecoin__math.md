@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `142` (out of `179` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jameskurz-filecoin__math.jsonl.gz` (1.6 KB)
 - **Upstream Git Size:** `1.59 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T23:13:20Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T12:22:13Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (2 entries) — Vizing's Conjecture for Distance-Hereditary Graphs.
 
 ## Agent Commands

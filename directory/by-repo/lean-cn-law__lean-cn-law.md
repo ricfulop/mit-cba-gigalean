@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lean-cn-law/lean-cn-law
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `80e2e1b7ffdd6c2a7cb37b2472770f89f19f3488`
-- **Formal Proof Files:** `3,689` (out of `29,910` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `0d950938e37739487bf68d6701481d5bca2de235`
+- **Formal Proof Files:** `3,689` (out of `29,911` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lean-cn-law__lean-cn-law.jsonl.gz` (48.4 KB)
-- **Upstream Git Size:** `347.28 MB` | **Stars:** `321` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-24T11:58:28Z`
+- **Upstream Git Size:** `347.69 MB` | **Stars:** `323` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-24T17:44:41Z`
 - **Notes:** Open-source Lean 4 formalization and machine-checked legislative verification for Chinese statutory law.
 
 ## Agent Commands
@@ -33,6 +33,6 @@ python3 scripts/gigalean.py fetch lean-cn-law/lean-cn-law --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `law-policy-compliance`: [`CnLaw.lean`](https://github.com/lean-cn-law/lean-cn-law/blob/80e2e1b7ffdd6c2a7cb37b2472770f89f19f3488/CnLaw.lean)
-- `law-policy-compliance`: [`CnLaw/AxiomAudit.lean`](https://github.com/lean-cn-law/lean-cn-law/blob/80e2e1b7ffdd6c2a7cb37b2472770f89f19f3488/CnLaw/AxiomAudit.lean)
-- `law-policy-compliance`: [`CnLaw/Examples/ExceptionCases.lean`](https://github.com/lean-cn-law/lean-cn-law/blob/80e2e1b7ffdd6c2a7cb37b2472770f89f19f3488/CnLaw/Examples/ExceptionCases.lean)
+- `law-policy-compliance`: [`CnLaw.lean`](https://github.com/lean-cn-law/lean-cn-law/blob/0d950938e37739487bf68d6701481d5bca2de235/CnLaw.lean)
+- `law-policy-compliance`: [`CnLaw/AxiomAudit.lean`](https://github.com/lean-cn-law/lean-cn-law/blob/0d950938e37739487bf68d6701481d5bca2de235/CnLaw/AxiomAudit.lean)
+- `law-policy-compliance`: [`CnLaw/Examples/ExceptionCases.lean`](https://github.com/lean-cn-law/lean-cn-law/blob/0d950938e37739487bf68d6701481d5bca2de235/CnLaw/Examples/ExceptionCases.lean)

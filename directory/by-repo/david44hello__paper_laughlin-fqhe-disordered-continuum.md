@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/david44hello/paper_laughlin-fqhe-disordered-continuum
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c8785b2b4dfe4235056fdc8806132f23a8465474`
+- **Pinned Commit (`main`):** `fa29842cdfe76ddeeb819ac1ae3c6d65e191d1f6`
 - **Formal Proof Files:** `171` (out of `208` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_laughlin-fqhe-disordered-continuum.jsonl.gz` (2.0 KB)
-- **Upstream Git Size:** `3.38 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T06:05:58Z`
+- **Upstream Git Size:** `3.39 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T16:55:59Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Laughlin's (1983) One-Third Fractional Quantum Hall Phase Holds in Disordered Continua.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch david44hello/paper_laughlin-fqhe-disordered-co
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/LaughlinFQHE.lean`](https://github.com/david44hello/paper_laughlin-fqhe-disordered-continuum/blob/c8785b2b4dfe4235056fdc8806132f23a8465474/lean/LaughlinFQHE.lean)
-- `tactics-meta-infrastructure`: [`lean/LaughlinFQHE/Abstract/Approximant.lean`](https://github.com/david44hello/paper_laughlin-fqhe-disordered-continuum/blob/c8785b2b4dfe4235056fdc8806132f23a8465474/lean/LaughlinFQHE/Abstract/Approximant.lean)
-- `tactics-meta-infrastructure`: [`lean/LaughlinFQHE/Abstract/Converge.lean`](https://github.com/david44hello/paper_laughlin-fqhe-disordered-continuum/blob/c8785b2b4dfe4235056fdc8806132f23a8465474/lean/LaughlinFQHE/Abstract/Converge.lean)
+- `tactics-meta-infrastructure`: [`lean/LaughlinFQHE.lean`](https://github.com/david44hello/paper_laughlin-fqhe-disordered-continuum/blob/fa29842cdfe76ddeeb819ac1ae3c6d65e191d1f6/lean/LaughlinFQHE.lean)
+- `tactics-meta-infrastructure`: [`lean/LaughlinFQHE/Abstract/Approximant.lean`](https://github.com/david44hello/paper_laughlin-fqhe-disordered-continuum/blob/fa29842cdfe76ddeeb819ac1ae3c6d65e191d1f6/lean/LaughlinFQHE/Abstract/Approximant.lean)
+- `tactics-meta-infrastructure`: [`lean/LaughlinFQHE/Abstract/Converge.lean`](https://github.com/david44hello/paper_laughlin-fqhe-disordered-continuum/blob/fa29842cdfe76ddeeb819ac1ae3c6d65e191d1f6/lean/LaughlinFQHE/Abstract/Converge.lean)

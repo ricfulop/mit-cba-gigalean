@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/linh-math-proofs/hypergraph-spanning-1density-universality
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a47b1efac436651a108dd8f37e7a41d3dceecf47`
+- **Pinned Commit (`main`):** `1d015a7735b3b866c9d4f4eedd9c08e1fd5d817b`
 - **Formal Proof Files:** `19` (out of `37` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/linh-math-proofs__hypergraph-spanning-1density-universality.jsonl.gz` (428 B)
 - **Upstream Git Size:** `4.11 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-24T03:04:16Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-24T13:07:31Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Simultaneous Rainbow and Uncoloured Spanning 1-Density Universality in Random k-Uniform Hypergraphs.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch linh-math-proofs/hypergraph-spanning-1density-
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`BackwardInd.lean`](https://github.com/linh-math-proofs/hypergraph-spanning-1density-universality/blob/a47b1efac436651a108dd8f37e7a41d3dceecf47/BackwardInd.lean)
-- `combinatorics`: [`Challenge.lean`](https://github.com/linh-math-proofs/hypergraph-spanning-1density-universality/blob/a47b1efac436651a108dd8f37e7a41d3dceecf47/Challenge.lean)
-- `combinatorics`: [`CliffSwitching.lean`](https://github.com/linh-math-proofs/hypergraph-spanning-1density-universality/blob/a47b1efac436651a108dd8f37e7a41d3dceecf47/CliffSwitching.lean)
+- `combinatorics`: [`BackwardInd.lean`](https://github.com/linh-math-proofs/hypergraph-spanning-1density-universality/blob/1d015a7735b3b866c9d4f4eedd9c08e1fd5d817b/BackwardInd.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/linh-math-proofs/hypergraph-spanning-1density-universality/blob/1d015a7735b3b866c9d4f4eedd9c08e1fd5d817b/Challenge.lean)
+- `combinatorics`: [`CliffSwitching.lean`](https://github.com/linh-math-proofs/hypergraph-spanning-1density-universality/blob/1d015a7735b3b866c9d4f4eedd9c08e1fd5d817b/CliffSwitching.lean)
