@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-24T18:25:47Z",
-  "reference_count": 1677,
+  "checked_at_utc": "2026-12-24T19:26:51Z",
+  "reference_count": 1726,
   "repositories": [
     {
       "full_name": "0thernes/erdos-142-atlas",
@@ -621,6 +621,20 @@
       "estimated_jaccard": 0.984375
     },
     {
+      "full_name": "anotb/erdos-696-palomar",
+      "head_sha": "edcd06aacf9f7e17039e788b5708741920157e78",
+      "status": "review_overlap",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-10T09:25:25Z",
+      "formal_files": 866,
+      "distinct_files": 866,
+      "source_files": 858,
+      "overlaps": "patators-commits/erdos-687-log-gain-10-69",
+      "reference_sha": "364821dbed797d635c7c94f9da385c30c2058289",
+      "estimated_jaccard": 0.890625
+    },
+    {
       "full_name": "barangaroo/decomposition-ai-papers",
       "head_sha": "8b366db7f02e53e79c3f1c73c90e45b6f4afc772",
       "status": "below_threshold",
@@ -943,16 +957,16 @@
     },
     {
       "full_name": "formal-applied-math/mathfinlib",
-      "head_sha": "a16d2065511ec7cf161cc3ca1231fd24818bc009",
+      "head_sha": "0d0246699bac446cb019b576be74463898690fca",
       "status": "duplicate",
       "default_branch": "main",
-      "stars": 68,
-      "pushed_at": "2026-12-24T18:08:14Z",
-      "formal_files": 2008,
-      "distinct_files": 2008,
-      "source_files": 2008,
+      "stars": 69,
+      "pushed_at": "2026-12-24T19:17:04Z",
+      "formal_files": 1988,
+      "distinct_files": 1988,
+      "source_files": 1988,
       "duplicate_of": "formal-applied-math/formal-mathfin",
-      "reference_sha": "a16d2065511ec7cf161cc3ca1231fd24818bc009"
+      "reference_sha": "0d0246699bac446cb019b576be74463898690fca"
     },
     {
       "full_name": "fxeqxmulfx/transformer",
@@ -1022,7 +1036,7 @@
       "formal_files": 27952,
       "distinct_files": 27025,
       "source_files": 27025,
-      "failed_rechecks": 40
+      "failed_rechecks": 41
     },
     {
       "full_name": "hodge-computer/sextics",
