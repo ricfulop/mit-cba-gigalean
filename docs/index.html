@@ -205,6 +205,7 @@
               <button class="chip" type="button" data-tier-filter="core-foundation">Core Libraries</button>
               <button class="chip" type="button" data-tier-filter="formalized-papers">Formal Papers</button>
               <button class="chip" type="button" data-tier-filter="conjectures-blueprints">Conjectures</button>
+              <button class="chip active" type="button" id="global-sorry-free-toggle" aria-pressed="true" title="Hide proofs containing sorry, admit, or sorryAx (default ON; click to toggle)">✓ Sorry-free only</button>
             </div>
             <button class="btn" type="button" data-open-submit>
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
@@ -397,6 +398,10 @@
                   <input type="checkbox" id="typesearch-include-upstream" checked />
                   Include external Mathlib4 (.olean)
                 </label>
+                <label style="display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--taste-ink-soft);cursor:pointer;user-select:none;" title="Exclude declarations containing sorry, admit, or sorryAx (default ON)">
+                  <input type="checkbox" id="typesearch-sorry-free" checked />
+                  Sorry-free only
+                </label>
               </div>
             </form>
             <div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:12px;">
@@ -520,6 +525,7 @@
               </select>
               <button class="chip" type="button" id="repo-palomar-btn" aria-pressed="false" title="Show only repositories verified on Palomar Registry (multi-kernel checked)">✓ Palomar Verified</button>
               <button class="chip" type="button" id="repo-diffo-btn" aria-pressed="false" title="Show only repositories differentially audited with Diffo (arXiv:2612.15219)">✓ Diffo Audited</button>
+              <button class="chip" type="button" id="repo-sorry-free-btn" aria-pressed="false" title="Show only repositories with zero indexed sorry/admit/sorryAx declarations">✓ 100% Sorry-free</button>
             </div>
             <div class="feed-status"><span id="repo-status"></span></div>
             <div class="data-table-wrap">

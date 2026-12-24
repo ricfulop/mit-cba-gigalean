@@ -94,6 +94,88 @@ LOOGLE_UPSTREAM_URL = "https://loogle.lean-lang.org/json"
 
 _ATTR_LINE_RE = re.compile(r"^\s*@\[([^\]]+)\]")
 _IDENT_RE = re.compile(r"[^\W\d][\w']*(?:\.[\w']+)*")
+_SORRY_TOKEN_RE = re.compile(r"\b(?:sorry|admit|sorryAx)\b")
+
+
+def strip_lean_comments_and_strings(text: str) -> str:
+    """Strip Lean 4 `--` line comments, nested `/- ... -/` block comments, and string literals.
+
+    Preserves newline characters so line numbers remain identical to the original source.
+    """
+    out: list[str] = []
+    n = len(text)
+    i = 0
+    block_depth = 0
+    in_str = False
+    while i < n:
+        ch = text[i]
+        nxt = text[i + 1] if i + 1 < n else ""
+        if block_depth > 0:
+            if ch == "/" and nxt == "-":
+                block_depth += 1
+                out.append("  ")
+                i += 2
+            elif ch == "-" and nxt == "/":
+                block_depth -= 1
+                out.append("  ")
+                i += 2
+            elif ch == "\n":
+                out.append("\n")
+                i += 1
+            else:
+                out.append(" ")
+                i += 1
+            continue
+        if in_str:
+            if ch == "\\" and i + 1 < n:
+                out.append(" " if nxt != "\n" else "\n")
+                i += 2
+            elif ch == '"':
+                in_str = False
+                out.append(" ")
+                i += 1
+            elif ch == "\n":
+                out.append("\n")
+                i += 1
+            else:
+                out.append(" ")
+                i += 1
+            continue
+        if ch == "-" and nxt == "-":
+            while i < n and text[i] != "\n":
+                out.append(" ")
+                i += 1
+            continue
+        if ch == "/" and nxt == "-":
+            block_depth = 1
+            out.append("  ")
+            i += 2
+            continue
+        if ch == '"':
+            in_str = True
+            out.append(" ")
+            i += 1
+            continue
+        out.append(ch)
+        i += 1
+    return "".join(out)
+
+
+def scan_lean_sorry(text: str) -> dict[str, Any]:
+    """Comment- and string-aware scan for `sorry`, `admit`, and `sorryAx` tokens in Lean 4 code."""
+    cleaned = strip_lean_comments_and_strings(text)
+    sorry_lines: list[int] = []
+    sorry_count = 0
+    for idx, line in enumerate(cleaned.splitlines(), 1):
+        hits = _SORRY_TOKEN_RE.findall(line)
+        if hits:
+            sorry_count += len(hits)
+            sorry_lines.append(idx)
+    return {
+        "sorry_free": sorry_count == 0,
+        "sorry_count": sorry_count,
+        "sorry_lines": sorry_lines,
+    }
 
 _ASCII_TO_UNICODE_OPS: tuple[tuple[str, str], ...] = (
     ("<->", "↔"),
@@ -368,17 +450,16 @@ def extract_lean_declarations(
                 break
             j += 1
 
-        # Quick sorry check over the body (next up to 40 lines until next top-level decl)
-        sorry_free = True
-        k = i
-        while k < min(n_lines, i + 40):
-            if k > i and DECL_START.match(lines[k]):
+        # Full-body comment- and string-aware sorry/admit/sorryAx check up to the next top-level
+        # declaration or scope boundary (capped at 2000 lines per declaration for safety).
+        k_end = i + 1
+        max_scan = min(n_lines, i + 2000)
+        while k_end < max_scan:
+            if DECL_START.match(lines[k_end]) or SCOPE_COMMAND.match(lines[k_end]):
                 break
-            code_only = lines[k].split("--", 1)[0]
-            if re.search(r"\bsorry\b", code_only):
-                sorry_free = False
-                break
-            k += 1
+            k_end += 1
+        body_cleaned = strip_lean_comments_and_strings("\n".join(lines[i:k_end]))
+        sorry_free = not bool(_SORRY_TOKEN_RE.search(body_cleaned))
 
         type_sig = _strip_leading_binders_and_get_type(" ".join(sig_parts))[:360]
         conclusion = extract_conclusion(type_sig)[:240]
@@ -500,10 +581,26 @@ def _create_decls_index_schema(conn: sqlite3.Connection, *, with_indexes: bool =
             short_name TEXT NOT NULL COLLATE NOCASE,
             kind TEXT NOT NULL,
             is_private INTEGER NOT NULL DEFAULT 0,
-            conclusion_head TEXT NOT NULL DEFAULT ''
+            conclusion_head TEXT NOT NULL DEFAULT '',
+            sorry_free INTEGER NOT NULL DEFAULT 1
+        );
+        CREATE TABLE IF NOT EXISTS sorry_files (
+            repo TEXT NOT NULL,
+            path TEXT NOT NULL,
+            sorry_count INTEGER NOT NULL DEFAULT 1,
+            PRIMARY KEY (repo, path)
+        );
+        CREATE TABLE IF NOT EXISTS repo_sorry_stats (
+            repo TEXT PRIMARY KEY,
+            total_decls INTEGER NOT NULL DEFAULT 0,
+            sorry_decls INTEGER NOT NULL DEFAULT 0,
+            sorry_files INTEGER NOT NULL DEFAULT 0
         );
         """
     )
+    cols = {c[1] for c in conn.execute("PRAGMA table_info(decls_index)").fetchall()}
+    if "sorry_free" not in cols:
+        conn.execute("ALTER TABLE decls_index ADD COLUMN sorry_free INTEGER NOT NULL DEFAULT 1")
     if with_indexes:
         _create_decls_indexes(conn)
 
@@ -686,10 +783,37 @@ def build_lookup_sidecar(
                   WHEN instr(c.c3, '∈') > 0 THEN 'mem'
                   WHEN instr(c.c3, '⊆') > 0 THEN 'sub'
                   ELSE substr(c.c3, 1, CASE WHEN instr(c.c3, ' ') > 1 THEN instr(c.c3, ' ') - 1 ELSE 32 END)
-                END
+                END,
+                CAST(COALESCE(c.c10, 1) AS INTEGER)
             FROM src.decls_fts_content c
             JOIN decls_repos r ON r.repo = c.c6
             {join_src_idx}
+            """
+        )
+        dst.execute(
+            """
+            INSERT OR REPLACE INTO sorry_files (repo, path, sorry_count)
+            SELECT c.c6, c.c7, COUNT(*)
+            FROM src.decls_fts_content c
+            JOIN decls_repos r ON r.repo = c.c6
+            WHERE CAST(COALESCE(c.c10, 1) AS INTEGER) = 0
+              AND COALESCE(c.c6, '') != ''
+              AND COALESCE(c.c7, '') != ''
+            GROUP BY c.c6, c.c7
+            """
+        )
+        dst.execute(
+            """
+            INSERT OR REPLACE INTO repo_sorry_stats (repo, total_decls, sorry_decls, sorry_files)
+            SELECT
+                c.c6,
+                COUNT(*),
+                SUM(CASE WHEN CAST(COALESCE(c.c10, 1) AS INTEGER) = 0 THEN 1 ELSE 0 END),
+                COUNT(DISTINCT CASE WHEN CAST(COALESCE(c.c10, 1) AS INTEGER) = 0 THEN c.c7 END)
+            FROM src.decls_fts_content c
+            JOIN decls_repos r ON r.repo = c.c6
+            WHERE COALESCE(c.c6, '') != ''
+            GROUP BY c.c6
             """
         )
         dst.commit()
@@ -843,9 +967,13 @@ def upsert_repo_decls(
                 (_repo_match(repo), repo),
             )
             conn.execute("DELETE FROM decls_index WHERE repo_id = ?", (repo_id,))
+            conn.execute("DELETE FROM sorry_files WHERE repo = ?", (repo,))
+            conn.execute("DELETE FROM repo_sorry_stats WHERE repo = ?", (repo,))
         next_rowid = int(conn.execute("SELECT COALESCE(MAX(rowid), 0) FROM decls_fts").fetchone()[0] or 0)
         fts_batch: list[tuple[Any, ...]] = []
         idx_batch: list[tuple[Any, ...]] = []
+        sorry_by_path: dict[str, int] = {}
+        sorry_decls = 0
         for rec in decls:
             next_rowid += 1
             qname = rec.get("n", "")
@@ -854,6 +982,11 @@ def upsert_repo_decls(
             concl = rec.get("c", "")[:240]
             path = rec.get("p", "")
             lnum = int(rec.get("l") or 1)
+            sf_val = int(rec.get("sf", 1))
+            if sf_val == 0:
+                sorry_decls += 1
+                if path:
+                    sorry_by_path[path] = sorry_by_path.get(path, 0) + 1
             attrs_list = list(rec.get("a") or [])
             is_priv = 1 if (rec.get("priv") or "private" in attrs_list) else 0
             fts_batch.append(
@@ -869,7 +1002,7 @@ def upsert_repo_decls(
                     path,
                     rec.get("d", ""),
                     lnum,
-                    int(rec.get("sf", 1)),
+                    sf_val,
                     " ".join(attrs_list),
                 )
             )
@@ -882,6 +1015,7 @@ def upsert_repo_decls(
                     kind,
                     is_priv,
                     extract_conclusion_head(concl),
+                    sf_val,
                 )
             )
             if len(fts_batch) >= 10000:
@@ -890,7 +1024,7 @@ def upsert_repo_decls(
                     fts_batch,
                 )
                 conn.executemany(
-                    "INSERT INTO decls_index VALUES (?, ?, ?, ?, ?, ?, ?)",
+                    "INSERT INTO decls_index (decl_rowid, repo_id, qualified_name, short_name, kind, is_private, conclusion_head, sorry_free) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
                     idx_batch,
                 )
                 inserted += len(fts_batch)
@@ -902,12 +1036,22 @@ def upsert_repo_decls(
                 fts_batch,
             )
             conn.executemany(
-                "INSERT INTO decls_index VALUES (?, ?, ?, ?, ?, ?, ?)",
+                "INSERT INTO decls_index (decl_rowid, repo_id, qualified_name, short_name, kind, is_private, conclusion_head, sorry_free) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
                 idx_batch,
             )
             inserted += len(fts_batch)
             fts_batch.clear()
             idx_batch.clear()
+        if sorry_by_path:
+            conn.executemany(
+                "INSERT OR REPLACE INTO sorry_files (repo, path, sorry_count) VALUES (?, ?, ?)",
+                [(repo, p, cnt) for p, cnt in sorry_by_path.items()],
+            )
+        if inserted > 0:
+            conn.execute(
+                "INSERT OR REPLACE INTO repo_sorry_stats (repo, total_decls, sorry_decls, sorry_files) VALUES (?, ?, ?, ?)",
+                (repo, inserted, sorry_decls, len(sorry_by_path)),
+            )
         conn.execute(
             "INSERT OR REPLACE INTO repo_state (repo, head_sha, decl_count, files_parsed, updated_at) VALUES (?, ?, ?, ?, ?)",
             (repo, head_sha or "", inserted, int(files_parsed), now),
@@ -1017,6 +1161,9 @@ def build_decls_sqlite_fts(
         idx_batch: list[tuple[Any, ...]] = []
         total = 0
         repo_counts: dict[str, int] = {}
+        sorry_file_counts: dict[tuple[str, str], int] = {}
+        repo_sorry_decls: dict[str, int] = {}
+        repo_sorry_paths: dict[str, set[str]] = {}
 
         if decls_dir.is_dir():
             for shard in sorted(decls_dir.glob("*.jsonl.gz")):
@@ -1034,10 +1181,16 @@ def build_decls_sqlite_fts(
                         repo_name = rec.get("r", "")
                         path = rec.get("p", "")
                         lnum = int(rec.get("l") or 1)
+                        sf_val = int(rec.get("sf", 1))
                         attrs_list = list(rec.get("a") or [])
                         is_priv = 1 if (rec.get("priv") or "private" in attrs_list) else 0
                         if repo_name:
                             repo_counts[repo_name] = repo_counts.get(repo_name, 0) + 1
+                            if sf_val == 0:
+                                repo_sorry_decls[repo_name] = repo_sorry_decls.get(repo_name, 0) + 1
+                                if path:
+                                    sorry_file_counts[(repo_name, path)] = sorry_file_counts.get((repo_name, path), 0) + 1
+                                    repo_sorry_paths.setdefault(repo_name, set()).add(path)
                         fts_batch.append(
                             (
                                 total,
@@ -1051,7 +1204,7 @@ def build_decls_sqlite_fts(
                                 path,
                                 rec.get("d", ""),
                                 lnum,
-                                int(rec.get("sf", 1)),
+                                sf_val,
                                 " ".join(attrs_list),
                             )
                         )
@@ -1064,6 +1217,7 @@ def build_decls_sqlite_fts(
                                 kind,
                                 is_priv,
                                 extract_conclusion_head(concl),
+                                sf_val,
                             )
                         )
                         if len(fts_batch) >= 5000:
@@ -1072,7 +1226,7 @@ def build_decls_sqlite_fts(
                                 fts_batch,
                             )
                             conn.executemany(
-                                "INSERT INTO decls_index VALUES (?, ?, ?, ?, ?, ?, ?)",
+                                "INSERT INTO decls_index (decl_rowid, repo_id, qualified_name, short_name, kind, is_private, conclusion_head, sorry_free) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
                                 idx_batch,
                             )
                             fts_batch.clear()
@@ -1083,11 +1237,25 @@ def build_decls_sqlite_fts(
                     fts_batch,
                 )
                 conn.executemany(
-                    "INSERT INTO decls_index VALUES (?, ?, ?, ?, ?, ?, ?)",
+                    "INSERT INTO decls_index (decl_rowid, repo_id, qualified_name, short_name, kind, is_private, conclusion_head, sorry_free) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
                     idx_batch,
                 )
                 fts_batch.clear()
                 idx_batch.clear()
+
+        if sorry_file_counts:
+            conn.executemany(
+                "INSERT OR REPLACE INTO sorry_files (repo, path, sorry_count) VALUES (?, ?, ?)",
+                [(r, p, cnt) for (r, p), cnt in sorry_file_counts.items()],
+            )
+        if repo_counts:
+            conn.executemany(
+                "INSERT OR REPLACE INTO repo_sorry_stats (repo, total_decls, sorry_decls, sorry_files) VALUES (?, ?, ?, ?)",
+                [
+                    (r, cnt, repo_sorry_decls.get(r, 0), len(repo_sorry_paths.get(r, ())))
+                    for r, cnt in repo_counts.items()
+                ],
+            )
 
         _create_decls_indexes(conn)
 
@@ -1443,6 +1611,7 @@ class GigaLeanLoogleEngine:
         self._catalog_lock = threading.Lock()
         self._row_hints: OrderedDict[DeclKey, int] = OrderedDict()
         self._hint_lock = threading.Lock()
+        self._repo_sorry_cache: tuple[str, dict[str, dict[str, Any]]] | None = None
         self._db_ensured_sig: tuple[int, int, int] | None = None
         self._ensure_lock = threading.Lock()
         self.snapshots = snapshot_manager or SnapshotManager(
@@ -1676,6 +1845,65 @@ class GigaLeanLoogleEngine:
             if len(self._row_hints) > 4096:
                 self._row_hints.popitem(last=False)
 
+    def sorry_files_for_candidates(self, pairs: list[tuple[str, str]]) -> dict[tuple[str, str], int]:
+        """O(k log N) lookup of known sorry-declaration counts for candidate `(repo, path)` file pairs."""
+        if not pairs:
+            return {}
+        unique_pairs = list(dict.fromkeys((str(r), str(p)) for r, p in pairs if r and p))
+        if not unique_pairs:
+            return {}
+        try:
+            self.ensure_db()
+            with self.snapshots.acquire() as handle:
+                if not handle.has_sorry_files or handle.lookup_pool is None:
+                    return {}
+                out: dict[tuple[str, str], int] = {}
+                with handle.lookup_pool.acquire() as lconn:
+                    for off in range(0, len(unique_pairs), 400):
+                        chunk = unique_pairs[off : off + 400]
+                        where = " OR ".join("(repo = ? AND path = ?)" for _ in chunk)
+                        params: list[str] = []
+                        for r, p in chunk:
+                            params.extend((r, p))
+                        for r, p, cnt in lconn.execute(
+                            f"SELECT repo, path, sorry_count FROM sorry_files WHERE {where}",
+                            params,
+                        ):
+                            out[(str(r), str(p))] = int(cnt or 1)
+                return out
+        except Exception:
+            return {}
+
+    def repo_sorry_stats_map(self) -> dict[str, dict[str, Any]]:
+        """Return cached `{repo: {total_decls, sorry_decls, sorry_files, sorry_free_ratio}}` for active snapshot."""
+        try:
+            self.ensure_db()
+            with self.snapshots.acquire() as handle:
+                cached = self._repo_sorry_cache
+                if cached is not None and cached[0] == handle.snapshot_id:
+                    return cached[1]
+                if not handle.has_repo_sorry_stats or handle.lookup_pool is None:
+                    return {}
+                stats: dict[str, dict[str, Any]] = {}
+                with handle.lookup_pool.acquire() as lconn:
+                    for r_name, tot, s_decls, s_files in lconn.execute(
+                        "SELECT repo, total_decls, sorry_decls, sorry_files FROM repo_sorry_stats"
+                    ):
+                        tot_i = int(tot or 0)
+                        sd_i = int(s_decls or 0)
+                        sf_i = int(s_files or 0)
+                        ratio = round(max(0.0, 1.0 - (sd_i / tot_i)), 4) if tot_i > 0 else 1.0
+                        stats[str(r_name)] = {
+                            "total_decls": tot_i,
+                            "sorry_decls": sd_i,
+                            "sorry_files": sf_i,
+                            "sorry_free_ratio": ratio,
+                        }
+                self._repo_sorry_cache = (handle.snapshot_id, stats)
+                return stats
+        except Exception:
+            return {}
+
     def index_stats(self, *, include_repos: bool = False) -> dict[str, Any]:
         self.ensure_db()
         try:
@@ -1828,12 +2056,16 @@ class GigaLeanLoogleEngine:
                     index_extra_params.append(kind)
                 if exclude_private:
                     index_extra_sql.append("is_private = 0")
+                if sorry_free and handle.has_sorry_free_col:
+                    index_extra_sql.append("sorry_free = 1")
+                sf_overfetch = 3 if (sorry_free and not handle.has_sorry_free_col) else 1
 
                 def _fetch_from_index(where_sql: str, where_params: list[Any], cap: int) -> int:
                     clauses_i = [where_sql, *index_extra_sql]
+                    eff_cap = min(3000, cap * sf_overfetch)
                     sql_i = f"SELECT decl_rowid, is_private FROM decls_index WHERE {' AND '.join(clauses_i)} LIMIT ?"
                     with handle.lookup_pool.acquire() as lconn:
-                        hits_i = lconn.execute(sql_i, [*where_params, *index_extra_params, cap]).fetchall()
+                        hits_i = lconn.execute(sql_i, [*where_params, *index_extra_params, eff_cap]).fetchall()
                     if not hits_i:
                         return 0
                     rids = [int(h[0]) for h in hits_i]
@@ -1876,7 +2108,8 @@ class GigaLeanLoogleEngine:
                         matched_name_hits = sum(
                             1
                             for r in raw_rows
-                            if not domain or (contextual_domain(str(r[5] or ""), str(r[6] or "")) or str(r[7] or "")) == domain
+                            if (not sorry_free or bool(r[9]))
+                            and (not domain or (contextual_domain(str(r[5] or ""), str(r[6] or "")) or str(r[7] or "")) == domain)
                         )
                         if matched_name_hits >= limit:
                             btree_satisfied = True
@@ -1941,6 +2174,8 @@ class GigaLeanLoogleEngine:
                         # Check if we already have >= limit true regex matches before falling back to FTS5
                         matched_so_far = 0
                         for r in raw_rows:
+                            if sorry_free and not bool(r[9]):
+                                continue
                             tmp_rec = {
                                 "name": r[0], "kind": r[1], "type_sig": r[2], "conclusion": r[3],
                                 "doc": r[4], "repo": r[5], "path": r[6],
@@ -1974,6 +2209,8 @@ class GigaLeanLoogleEngine:
                         filters.append(match)
                     clauses.append("COALESCE(contextual_domain(repo, path), domain) = ?")
                     params.append(domain)
+                if sorry_free:
+                    clauses.append("sorry_free = 1")
 
                 deadline_mono = time.monotonic() + query_timeout
                 with handle.decls_pool.acquire() as conn:
@@ -2247,6 +2484,7 @@ class GigaLeanLoogleEngine:
             "query": q,
             "parsed": parse_loogle_query(q),
             "snapshot_id": stats.get("snapshot_id"),
+            "sorry_free": bool(sorry_free),
             "count": len(merged[:limit]),
             "local_count": len(local_hits),
             "loogle_count": len(loogle_hits),

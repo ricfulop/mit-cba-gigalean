@@ -150,8 +150,11 @@ class GigaLeanRLMEnv:
         trust_level: str | None = None,
         verified_only: bool = False,
         exclude_flagged: bool = False,
+        sorry_free: bool = False,
+        max_sorry_ratio: float | None = None,
     ) -> list[dict[str, Any]]:
-        """List repositories matching optional tier, domain, assistant, trust, or integrity filters."""
+        """List repositories matching optional tier, domain, assistant, trust, integrity, or sorry-free filters."""
+        sorry_map = self.loogle.repo_sorry_stats_map()
         out = []
         for r in self._repo_map().values():
             if tier and r.get("tier") != tier:
@@ -167,7 +170,18 @@ class GigaLeanRLMEnv:
                 continue
             if exclude_flagged and r.get("integrity_status") == "alert":
                 continue
-            out.append(r)
+            sstats = sorry_map.get(r["full_name"])
+            if sstats:
+                s_decls = int(sstats.get("sorry_decls", 0))
+                t_decls = int(sstats.get("total_decls", 0))
+                if sorry_free and s_decls > 0:
+                    continue
+                if max_sorry_ratio is not None and t_decls > 0 and (s_decls / t_decls) > float(max_sorry_ratio):
+                    continue
+                item = {**r, **sstats}
+            else:
+                item = r
+            out.append(item)
         return sorted(out, key=lambda r: (-r.get("formal_files", 0), r["full_name"]))
 
     def search(
@@ -181,6 +195,7 @@ class GigaLeanRLMEnv:
         trust_level: str | None = None,
         verified_only: bool = False,
         exclude_flagged: bool = False,
+        sorry_free: bool = True,
         lean_version: str | None = None,
         commit_sha: str | None = None,
         limit: int = 25,
@@ -208,31 +223,45 @@ class GigaLeanRLMEnv:
             params.append(trust_level)
         if verified_only:
             clauses.append("trust_level IN ('verified_core', 'curated')")
-        needs_post_filter = bool(exclude_flagged or lean_version or commit_sha)
+        needs_post_filter = bool(exclude_flagged or lean_version or commit_sha or sorry_free)
         fetch_limit = min(500, int(limit) * 6) if needs_post_filter else int(limit)
-        params.append(fetch_limit)
 
-        sql = (
-            "SELECT repo, path, module, ext, domain, subarea, paper_id, tier, assistant, trust_level, bm25(files_fts) AS rank "
-            f"FROM files_fts WHERE {' AND '.join(clauses)} ORDER BY rank LIMIT ?"
-        )
         t_db = time.monotonic()
         with self.snapshots.acquire() as handle:
             if handle.files_pool is None:
                 if timing_out is not None:
                     timing_out["db_ms"] = 0.0
                 return []
+            sf_col = "sorry_free" if handle.files_has_sorry_free else "'1'"
+            q_clauses = list(clauses)
+            q_params = list(params)
+            if sorry_free and handle.files_has_sorry_free:
+                q_clauses.append("sorry_free != '0'")
+            q_params.append(fetch_limit)
+            sql = (
+                f"SELECT repo, path, module, ext, domain, subarea, paper_id, tier, assistant, trust_level, {sf_col}, bm25(files_fts) AS rank "
+                f"FROM files_fts WHERE {' AND '.join(q_clauses)} ORDER BY rank LIMIT ?"
+            )
             with handle.files_pool.acquire() as conn:
-                rows = conn.execute(sql, params).fetchall()
+                rows = conn.execute(sql, q_params).fetchall()
+            sorry_map = (
+                self.loogle.sorry_files_for_candidates([(str(r[0]), str(r[1])) for r in rows])
+                if rows
+                else {}
+            )
             if timing_out is not None:
                 timing_out["db_ms"] = round((time.monotonic() - t_db) * 1000.0, 2)
 
             rmap = self._repo_map()
             csha_filter = (commit_sha or "").strip().lower()
             results: list[dict[str, Any]] = []
-            for r_name, path, module, ext, dom, sub, pid, t, a, tl, rank in rows:
+            for r_name, path, module, ext, dom, sub, pid, t, a, tl, row_sf, rank in rows:
                 rmeta = rmap.get(r_name, {})
                 if exclude_flagged and rmeta.get("integrity_status") == "alert":
+                    continue
+                file_sorry_cnt = int(sorry_map.get((str(r_name), str(path)), 0))
+                is_file_sorry_free = (file_sorry_cnt == 0) and (str(row_sf) != "0")
+                if sorry_free and not is_file_sorry_free:
                     continue
                 sha = handle.commit_sha_for(r_name) or rmeta.get("default_branch", "main")
                 toolchain = handle.toolchain_for(r_name)
@@ -251,6 +280,8 @@ class GigaLeanRLMEnv:
                     "tier": t,
                     "assistant": a,
                     "trust_level": tl,
+                    "sorry_free": is_file_sorry_free,
+                    "sorry_count": file_sorry_cnt,
                     "head_sha": sha,
                     "commit_sha": sha,
                     "lean_toolchain": toolchain,

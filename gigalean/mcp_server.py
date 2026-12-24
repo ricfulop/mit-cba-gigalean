@@ -97,6 +97,7 @@ MCP_TOOLS: list[dict[str, Any]] = [
                 "trust_level": {"type": "string", "enum": ["verified_core", "curated", "community"], "description": "Filter by trust tier."},
                 "verified_only": {"type": "boolean", "default": False, "description": "If true, exclude auto-discovered community repos and search only verified_core/curated repos."},
                 "exclude_flagged": {"type": "boolean", "default": False, "description": "If true, exclude repositories with high-severity Layer-1 integrity alerts (e.g. axiom : False, prompt injection, hidden bidi Unicode, lakefile shell exec)."},
+                "sorry_free": {"type": "boolean", "default": True, "description": "Default true: exclude modules containing indexed sorry/admit/sorryAx declarations. Pass false to include incomplete proofs."},
                 "lean_version": {"type": "string", "description": "Optional Lean version filter (e.g. '4.28.0' or '4.36.0')."},
                 "commit_sha": {"type": "string", "description": "Optional commit SHA prefix filter."},
                 "limit": {"type": "integer", "minimum": 1, "maximum": 100, "default": 20},
@@ -205,6 +206,8 @@ MCP_TOOLS: list[dict[str, Any]] = [
                 "trust_level": {"type": "string", "enum": ["verified_core", "curated", "community"]},
                 "verified_only": {"type": "boolean", "default": False},
                 "exclude_flagged": {"type": "boolean", "default": False, "description": "If true, exclude repositories with high-severity Layer-1 integrity alerts."},
+                "sorry_free": {"type": "boolean", "default": False, "description": "If true, return only repositories with zero indexed sorry/admit/sorryAx declarations."},
+                "max_sorry_ratio": {"type": "number", "minimum": 0, "maximum": 1, "description": "Optional maximum allowed fraction of sorry declarations in a repository."},
             },
         },
     },
@@ -220,7 +223,7 @@ MCP_TOOLS: list[dict[str, Any]] = [
                 "kind": {"type": "string", "enum": ["theorem", "lemma", "def", "abbrev", "structure", "class", "inductive", "axiom", "opaque", "instance"], "description": "Optional declaration kind filter."},
                 "exclude_private": {"type": "boolean", "default": False, "description": "If true, filter out private declarations (e.g. private Init.Omega.IntList collisions)."},
                 "prefer_mathlib": {"type": "boolean", "default": False, "description": "If true, prioritize directly importable Mathlib 4 / Lean 4 core / Batteries declarations ahead of community repos."},
-                "sorry_free": {"type": "boolean", "default": False, "description": "If true, exclude declarations flagged as containing sorry."},
+                "sorry_free": {"type": "boolean", "default": True, "description": "Default true: exclude declarations containing sorry/admit/sorryAx. Pass false to include incomplete declarations."},
                 "lean_version": {"type": "string", "description": "Optional Lean toolchain version filter (e.g. '4.36.0')."},
                 "commit_sha": {"type": "string", "description": "Optional commit SHA prefix filter."},
                 "include_upstream": {"type": "boolean", "default": True, "description": "Also merge live Mathlib4 .olean type-unification matches from external upstream."},
@@ -241,7 +244,7 @@ MCP_TOOLS: list[dict[str, Any]] = [
                 "kind": {"type": "string", "enum": ["theorem", "lemma", "def", "abbrev", "structure", "class", "inductive", "axiom", "opaque", "instance"]},
                 "exclude_private": {"type": "boolean", "default": True},
                 "prefer_mathlib": {"type": "boolean", "default": True},
-                "sorry_free": {"type": "boolean", "default": False},
+                "sorry_free": {"type": "boolean", "default": True, "description": "Default true: exclude declarations containing sorry/admit/sorryAx. Pass false to include them."},
                 "lean_version": {"type": "string"},
                 "commit_sha": {"type": "string"},
                 "snapshot_id": {"type": "string"},
@@ -264,7 +267,7 @@ MCP_TOOLS: list[dict[str, Any]] = [
                 "verified_only": {"type": "boolean", "default": False},
                 "prefer_mathlib": {"type": "boolean", "default": True},
                 "exclude_private": {"type": "boolean", "default": True},
-                "sorry_free": {"type": "boolean", "default": False},
+                "sorry_free": {"type": "boolean", "default": True, "description": "Default true: exclude declarations and modules containing sorry/admit/sorryAx. Pass false to include them."},
                 "lean_version": {"type": "string"},
                 "commit_sha": {"type": "string"},
                 "snapshot_id": {"type": "string"},
@@ -540,6 +543,7 @@ class GigaLeanMCPCore:
                 trust_level=args.get("trust_level"),
                 verified_only=bool(args.get("verified_only", False)),
                 exclude_flagged=bool(args.get("exclude_flagged", False)),
+                sorry_free=bool(args.get("sorry_free", True)),
                 lean_version=args.get("lean_version"),
                 commit_sha=args.get("commit_sha"),
                 limit=int(args.get("limit", 20)),
@@ -596,6 +600,8 @@ class GigaLeanMCPCore:
                 trust_level=args.get("trust_level"),
                 verified_only=bool(args.get("verified_only", False)),
                 exclude_flagged=bool(args.get("exclude_flagged", False)),
+                sorry_free=bool(args.get("sorry_free", False)),
+                max_sorry_ratio=float(args["max_sorry_ratio"]) if args.get("max_sorry_ratio") is not None else None,
             )
         if name in ("gigalean_type_search", "gigalean_loogle"):
             inc = args.get("include_upstream")
@@ -608,7 +614,7 @@ class GigaLeanMCPCore:
                 kind=args.get("kind"),
                 exclude_private=bool(args.get("exclude_private", False)),
                 prefer_mathlib=bool(args.get("prefer_mathlib", False)),
-                sorry_free=bool(args.get("sorry_free", False)),
+                sorry_free=bool(args.get("sorry_free", True)),
                 lean_version=args.get("lean_version"),
                 commit_sha=args.get("commit_sha"),
                 include_upstream=bool(inc),
@@ -627,7 +633,7 @@ class GigaLeanMCPCore:
                     kind=args.get("kind"),
                     exclude_private=bool(args.get("exclude_private", True)),
                     prefer_mathlib=bool(args.get("prefer_mathlib", True)),
-                    sorry_free=bool(args.get("sorry_free", False)),
+                    sorry_free=bool(args.get("sorry_free", True)),
                     lean_version=args.get("lean_version"),
                     commit_sha=args.get("commit_sha"),
                     snapshot_id=args.get("snapshot_id"),
@@ -649,7 +655,7 @@ class GigaLeanMCPCore:
                     verified_only=bool(args.get("verified_only", False)),
                     prefer_mathlib=bool(args.get("prefer_mathlib", True)),
                     exclude_private=bool(args.get("exclude_private", True)),
-                    sorry_free=bool(args.get("sorry_free", False)),
+                    sorry_free=bool(args.get("sorry_free", True)),
                     lean_version=args.get("lean_version"),
                     commit_sha=args.get("commit_sha"),
                     snapshot_id=args.get("snapshot_id"),
@@ -1014,7 +1020,7 @@ def make_http_handler(core: GigaLeanMCPCore) -> type[BaseHTTPRequestHandler]:
                         include_upstream=bool(payload.get("include_upstream", False)),
                         exclude_private=bool(payload.get("exclude_private", True)),
                         prefer_mathlib=bool(payload.get("prefer_mathlib", True)),
-                        sorry_free=bool(payload.get("sorry_free", False)),
+                        sorry_free=bool(payload.get("sorry_free", True)),
                         lean_version=payload.get("lean_version"),
                         commit_sha=payload.get("commit_sha"),
                         snapshot_id=payload.get("snapshot_id"),
@@ -1096,6 +1102,11 @@ def make_http_handler(core: GigaLeanMCPCore) -> type[BaseHTTPRequestHandler]:
                 self._send_json(200, {"domains": core.env.domains()})
                 return
             if path == "/api/v1/repos":
+                msr_raw = q1("max_sorry_ratio")
+                try:
+                    msr = float(msr_raw) if msr_raw not in (None, "") else None
+                except ValueError:
+                    msr = None
                 self._send_json(
                     200,
                     {
@@ -1105,6 +1116,8 @@ def make_http_handler(core: GigaLeanMCPCore) -> type[BaseHTTPRequestHandler]:
                             assistant=q1("assistant"),
                             trust_level=q1("trust_level"),
                             verified_only=(q1("verified_only", "false") or "").lower() in {"1", "true", "yes"},
+                            sorry_free=(q1("sorry_free", "false") or "").lower() in {"1", "true", "yes"},
+                            max_sorry_ratio=msr,
                         )
                     },
                 )
@@ -1114,6 +1127,7 @@ def make_http_handler(core: GigaLeanMCPCore) -> type[BaseHTTPRequestHandler]:
                 if not query.strip():
                     self._send_json(400, {"error": "Missing query parameter 'q'"})
                     return
+                sorry_free = (q1("sorry_free", "true") or "true").lower() not in {"0", "false", "no", "off"}
                 hits = core.env.search(
                     query,
                     domain=q1("domain"),
@@ -1122,9 +1136,10 @@ def make_http_handler(core: GigaLeanMCPCore) -> type[BaseHTTPRequestHandler]:
                     tier=q1("tier"),
                     trust_level=q1("trust_level"),
                     verified_only=(q1("verified_only", "false") or "").lower() in {"1", "true", "yes"},
+                    sorry_free=sorry_free,
                     limit=min(100, int(q1("limit", "25") or "25")),
                 )
-                self._send_json(200, {"query": query, "count": len(hits), "results": hits})
+                self._send_json(200, {"query": query, "sorry_free": sorry_free, "count": len(hits), "results": hits})
                 return
             if path == "/api/v1/papers":
                 hits = core.env.papers(
@@ -1146,7 +1161,7 @@ def make_http_handler(core: GigaLeanMCPCore) -> type[BaseHTTPRequestHandler]:
                 include_upstream = inc_raw not in ("0", "false", "no")
                 exclude_private = (q1("exclude_private", "0") or "0").lower() in ("1", "true", "yes")
                 prefer_mathlib = (q1("prefer_mathlib", "0") or "0").lower() in ("1", "true", "yes")
-                sorry_free = (q1("sorry_free", "0") or "0").lower() in ("1", "true", "yes")
+                sorry_free = (q1("sorry_free", "true") or "true").lower() not in ("0", "false", "no", "off")
                 try:
                     res = core.env.type_search(
                         q,

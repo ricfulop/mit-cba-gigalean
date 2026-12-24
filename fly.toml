@@ -45,7 +45,7 @@ primary_region = "iad"
   initial_size = "10gb"
   auto_extend_size_threshold = 80
   auto_extend_size_increment = "10GB"
-  auto_extend_size_limit = "250GB"
+  auto_extend_size_limit = "1000GB"
 
 [http_service]
   internal_port = 8420

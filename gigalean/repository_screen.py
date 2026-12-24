@@ -9,7 +9,7 @@ import re
 from collections import defaultdict
 from dataclasses import asdict, dataclass
 from pathlib import Path
-from typing import Iterable
+from typing import Any, Iterable, Sequence
 
 SAMPLE_SIZE = 64
 MIN_FILES = 50
@@ -17,6 +17,80 @@ _IGNORED = frozenset(
     ".lake lake-packages mathlib vendor vendored external third-party third_party dependencies "
     "node_modules lean4 checkpoint checkpoints backup backups archive archives build dist cache".split()
 )
+_TEMPLATE_MARKERS = (
+    "game/levels/tutorialworld",
+    "game/levels/additionworld",
+    "naturalnumbergame",
+    "nng4/game/levels",
+)
+
+
+def pre_screen_tree(paths: Sequence[str], *, min_lean_files: int = 3) -> dict[str, Any]:
+    """Cheap pre-clone / tree-level quality filter for discovered Lean 4 repositories.
+
+    Requires a Lean 4 toolchain/lakefile marker and at least `min_lean_files` non-vendored
+    `.lean` source files, and rejects unmodified starter/course templates (e.g. NNG4 clones
+    or bare `lake init` skeletons).
+    """
+    norm_paths = [str(p).lstrip("./") for p in paths if p]
+    lower_paths = [p.lower() for p in norm_paths]
+
+    has_lean4_marker = any(
+        lp == "lean-toolchain"
+        or lp.endswith("/lean-toolchain")
+        or lp in ("lakefile.toml", "lakefile.lean")
+        or lp.endswith("/lakefile.toml")
+        or lp.endswith("/lakefile.lean")
+        for lp in lower_paths
+    )
+    is_template = any(any(m in lp for m in _TEMPLATE_MARKERS) for lp in lower_paths)
+
+    source_lean: list[str] = []
+    for p, lp in zip(norm_paths, lower_paths):
+        if not lp.endswith(".lean"):
+            continue
+        dirs = lp.split("/")[:-1]
+        if _IGNORED.intersection(dirs):
+            continue
+        source_lean.append(p)
+
+    # Reject bare `lake init` starter skeletons (e.g. only Main.lean + <Pkg>/Basic.lean)
+    if len(source_lean) <= 2 and all(
+        Path(p).name.lower() in {"main.lean", "basic.lean", "lakefile.lean"} for p in source_lean
+    ):
+        is_template = True
+
+    if is_template:
+        return {
+            "admit": False,
+            "reason": "starter_template",
+            "source_lean_files": len(source_lean),
+            "has_lean4_marker": has_lean4_marker,
+            "is_template": True,
+        }
+    if not has_lean4_marker:
+        return {
+            "admit": False,
+            "reason": "missing_lean4_marker",
+            "source_lean_files": len(source_lean),
+            "has_lean4_marker": False,
+            "is_template": False,
+        }
+    if len(source_lean) < max(1, int(min_lean_files)):
+        return {
+            "admit": False,
+            "reason": "below_min_lean_files",
+            "source_lean_files": len(source_lean),
+            "has_lean4_marker": True,
+            "is_template": False,
+        }
+    return {
+        "admit": True,
+        "reason": "ok",
+        "source_lean_files": len(source_lean),
+        "has_lean4_marker": True,
+        "is_template": False,
+    }
 
 
 @dataclass(frozen=True)

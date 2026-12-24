@@ -703,6 +703,7 @@ class ProductionGigaLeanRuntime:
         repo: str | None = None,
         assistant: str | None = None,
         tier: str | None = None,
+        sorry_free: bool = True,
         lean_version: str | None = None,
         commit_sha: str | None = None,
         limit: int = 25,
@@ -724,13 +725,8 @@ class ProductionGigaLeanRuntime:
             clauses.append("tier = ?")
             params.append(tier)
         lim = max(1, min(MAX_LIMIT, int(limit)))
-        fetch_lim = min(500, lim * 6) if (lean_version or commit_sha) else lim
-        params.append(fetch_lim)
+        fetch_lim = min(500, lim * 6) if (lean_version or commit_sha or sorry_free) else lim
 
-        sql = (
-            "SELECT repo, path, module, ext, domain, subarea, paper_id, tier, assistant, bm25(files_fts) AS rank "
-            f"FROM files_fts WHERE {' AND '.join(clauses)} ORDER BY rank LIMIT ?"
-        )
         timeout_sec = max(0.2, float(os.environ.get("GIGALEAN_SQLITE_QUERY_TIMEOUT_SEC", "3.0") or "3.0"))
         t_db = time.monotonic()
         with self.core.env.snapshots.acquire() as handle:
@@ -738,21 +734,40 @@ class ProductionGigaLeanRuntime:
                 if timing_out is not None:
                     timing_out["db_ms"] = 0.0
                 return []
+            sf_col = "sorry_free" if handle.files_has_sorry_free else "'1'"
+            q_clauses = list(clauses)
+            q_params = list(params)
+            if sorry_free and handle.files_has_sorry_free:
+                q_clauses.append("sorry_free != '0'")
+            q_params.append(fetch_lim)
+            sql = (
+                f"SELECT repo, path, module, ext, domain, subarea, paper_id, tier, assistant, {sf_col}, bm25(files_fts) AS rank "
+                f"FROM files_fts WHERE {' AND '.join(q_clauses)} ORDER BY rank LIMIT ?"
+            )
             with handle.files_pool.acquire() as conn:
                 deadline = time.monotonic() + timeout_sec
                 conn.set_progress_handler(lambda: 1 if time.monotonic() > deadline else 0, 10000)
                 try:
-                    rows = conn.execute(sql, params).fetchall()
+                    rows = conn.execute(sql, q_params).fetchall()
                 except sqlite3.OperationalError:
                     rows = []
                 finally:
                     conn.set_progress_handler(None, 0)
+            sorry_map = (
+                self.core.loogle.sorry_files_for_candidates([(str(r[0]), str(r[1])) for r in rows])
+                if rows
+                else {}
+            )
             if timing_out is not None:
                 timing_out["db_ms"] = round((time.monotonic() - t_db) * 1000.0, 2)
             rmap = self.core.env._repo_map()
             csha_filter = (commit_sha or "").strip().lower()
             results: list[dict[str, Any]] = []
-            for r_name, path, module, ext, dom, sub, pid, t, a, rank in rows:
+            for r_name, path, module, ext, dom, sub, pid, t, a, row_sf, rank in rows:
+                file_sorry_cnt = int(sorry_map.get((str(r_name), str(path)), 0))
+                is_file_sorry_free = (file_sorry_cnt == 0) and (str(row_sf) != "0")
+                if sorry_free and not is_file_sorry_free:
+                    continue
                 rmeta = rmap.get(r_name, {})
                 sha = handle.commit_sha_for(r_name) or rmeta.get("default_branch", "main")
                 toolchain = handle.toolchain_for(r_name)
@@ -771,6 +786,8 @@ class ProductionGigaLeanRuntime:
                         "paper_id": pid or None,
                         "tier": t,
                         "assistant": a,
+                        "sorry_free": is_file_sorry_free,
+                        "sorry_count": file_sorry_cnt,
                         "head_sha": sha,
                         "commit_sha": sha,
                         "lean_toolchain": toolchain,
@@ -1132,7 +1149,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                         kind=payload.get("kind"),
                         exclude_private=bool(payload.get("exclude_private", True)),
                         prefer_mathlib=bool(payload.get("prefer_mathlib", True)),
-                        sorry_free=bool(payload.get("sorry_free", False)),
+                        sorry_free=bool(payload.get("sorry_free", True)),
                         lean_version=payload.get("lean_version"),
                         commit_sha=payload.get("commit_sha"),
                         snapshot_id=payload.get("snapshot_id"),
@@ -1185,7 +1202,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                         verified_only=bool(payload.get("verified_only", False)),
                         prefer_mathlib=bool(payload.get("prefer_mathlib", True)),
                         exclude_private=bool(payload.get("exclude_private", True)),
-                        sorry_free=bool(payload.get("sorry_free", False)),
+                        sorry_free=bool(payload.get("sorry_free", True)),
                         lean_version=payload.get("lean_version"),
                         commit_sha=payload.get("commit_sha"),
                         snapshot_id=payload.get("snapshot_id"),
@@ -1572,7 +1589,21 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
             return
 
         if path == "/api/v1/repos":
-            data = runtime.core.env.repos(tier=q1("tier"), domain=q1("domain"), assistant=q1("assistant"))
+            msr_raw = q1("max_sorry_ratio")
+            try:
+                msr = float(msr_raw) if msr_raw not in (None, "") else None
+            except ValueError:
+                msr = None
+            data = runtime.core.env.repos(
+                tier=q1("tier"),
+                domain=q1("domain"),
+                assistant=q1("assistant"),
+                trust_level=q1("trust_level"),
+                verified_only=(q1("verified_only", "false") or "false").lower() in ("1", "true", "yes"),
+                exclude_flagged=(q1("exclude_flagged", "false") or "false").lower() in ("1", "true", "yes"),
+                sorry_free=(q1("sorry_free", "false") or "false").lower() in ("1", "true", "yes"),
+                max_sorry_ratio=msr,
+            )
             await _send_bytes(
                 send,
                 200,
@@ -1599,7 +1630,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                     verified_only=(q1("verified_only", "false") or "false").lower() in ("1", "true", "yes"),
                     prefer_mathlib=(q1("prefer_mathlib", "true") or "true").lower() not in ("0", "false", "no"),
                     exclude_private=(q1("exclude_private", "true") or "true").lower() not in ("0", "false", "no"),
-                    sorry_free=(q1("sorry_free", "false") or "false").lower() in ("1", "true", "yes"),
+                    sorry_free=(q1("sorry_free", "true") or "true").lower() not in ("0", "false", "no", "off"),
                     lean_version=q1("lean_version"),
                     commit_sha=q1("commit_sha"),
                     snapshot_id=q1("snapshot_id"),
@@ -1632,6 +1663,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 await _send_bytes(send, 400, runtime._encode_json({"error": f"Query too long (max {MAX_QUERY_CHARS} chars)"}), head_only=head_only)
                 return
             limit = _clamp_int(q1("limit"), 25, 1, MAX_LIMIT)
+            sorry_free = (q1("sorry_free", "true") or "true").lower() not in ("0", "false", "no", "off")
             hits = await asyncio.to_thread(
                 runtime.search_fast,
                 query,
@@ -1639,6 +1671,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 repo=q1("repo"),
                 assistant=q1("assistant"),
                 tier=q1("tier"),
+                sorry_free=sorry_free,
                 lean_version=q1("lean_version"),
                 commit_sha=q1("commit_sha"),
                 limit=limit,
@@ -1648,7 +1681,13 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 send,
                 200,
                 runtime._encode_json(
-                    {"query": query, "snapshot_id": runtime.snapshot_id(), "count": len(hits), "results": hits}
+                    {
+                        "query": query,
+                        "snapshot_id": runtime.snapshot_id(),
+                        "sorry_free": sorry_free,
+                        "count": len(hits),
+                        "results": hits,
+                    }
                 ),
                 cache_control=b"public, max-age=30, s-maxage=120, stale-while-revalidate=300",
                 head_only=head_only,
@@ -1821,7 +1860,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
             include_upstream = inc_raw not in ("0", "false", "no")
             exclude_private = (q1("exclude_private", "0") or "0").lower() in ("1", "true", "yes")
             prefer_mathlib = (q1("prefer_mathlib", "0") or "0").lower() in ("1", "true", "yes")
-            sorry_free = (q1("sorry_free", "0") or "0").lower() in ("1", "true", "yes")
+            sorry_free = (q1("sorry_free", "true") or "true").lower() not in ("0", "false", "no", "off")
             res = await asyncio.to_thread(
                 runtime.core.env.type_search,
                 query,

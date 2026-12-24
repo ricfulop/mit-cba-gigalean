@@ -22,6 +22,15 @@ from typing import Any
 from .classifier import REVIEWED_DOMAINS, infer_repo_default_domain
 from .common import raw_github_url, read_json, utcnow_iso, write_json
 from .decl_identity import is_commit, valid_location
+from .discovery_global import (
+    discover_arxiv_lean,
+    discover_codeberg_lean,
+    discover_divergent_forks,
+    discover_github_date_sliced,
+    discover_gitlab_lean,
+    discover_polyglot_lean,
+    discover_transitive_dependencies,
+)
 from .indexer import derive_trust_level, read_shard_paths, write_catalog_and_apis, write_repo_shards
 from .integrity import integrity_fields_for_repo
 from .repository_screen import ContentIndex, Fingerprint, screen_repositories
@@ -107,25 +116,49 @@ def _resolve_head_sha_via_api(full_name: str, default_branch: str) -> str | None
     return str(sha) if sha else None
 
 
-def resolve_remote_head_sha(full_name: str, default_branch: str, *, prefer_api: bool = False) -> str | None:
-    """Resolve branch tip SHA via git ls-remote with GitHub REST API fallback on timeout/failure."""
-    if prefer_api:
+def resolve_remote_head_sha(
+    full_name: str,
+    default_branch: str,
+    *,
+    prefer_api: bool = False,
+    git_url: str | None = None,
+) -> str | None:
+    """Resolve branch tip SHA via git ls-remote (GitHub or external forge) with GitHub REST API fallback."""
+    is_external = bool(git_url) or (":" in full_name)
+    remote_url = git_url or f"https://github.com/{full_name}.git"
+    if prefer_api and not is_external:
         sha = _resolve_head_sha_via_api(full_name, default_branch)
         if sha:
             return sha
 
     try:
         res = subprocess.run(
-            ["git", "ls-remote", f"https://github.com/{full_name}.git", f"refs/heads/{default_branch}"],
+            ["git", "ls-remote", remote_url, f"refs/heads/{default_branch}"],
             capture_output=True,
             text=True,
             timeout=25,
+            env={**os.environ, "GIT_TERMINAL_PROMPT": "0"},
         )
     except subprocess.TimeoutExpired:
         res = None
 
     if res is not None and res.returncode == 0 and res.stdout.strip():
         return res.stdout.strip().split()[0]
+    if is_external:
+        # Fallback to remote HEAD when default branch name differs on GitLab/Codeberg.
+        try:
+            res_head = subprocess.run(
+                ["git", "ls-remote", remote_url, "HEAD"],
+                capture_output=True,
+                text=True,
+                timeout=25,
+                env={**os.environ, "GIT_TERMINAL_PROMPT": "0"},
+            )
+            if res_head.returncode == 0 and res_head.stdout.strip():
+                return res_head.stdout.strip().split()[0]
+        except Exception:
+            pass
+        return None
     return _resolve_head_sha_via_api(full_name, default_branch)
 
 
@@ -527,33 +560,34 @@ def discover_from_palomar_registry(
     if isinstance(recent_doc, dict):
         _add_batch(recent_doc.get("entries"))
 
-    if max_api_pages > 0:
-        cursor: str | None = None
-        for page_idx in range(max_api_pages):
-            if max_repos > 0 and len(seen_repos_lower) >= max_repos:
+    # max_api_pages == 0 means unlimited pagination (bounded by 250-page safety valve).
+    eff_pages = 250 if max_api_pages <= 0 else max_api_pages
+    cursor: str | None = None
+    for page_idx in range(eff_pages):
+        if max_repos > 0 and len(seen_repos_lower) >= max_repos:
+            break
+        url = f"{base_url}/api/v1/results"
+        if cursor:
+            url = f"{url}?{urllib.parse.urlencode({'cursor': cursor})}"
+        try:
+            if page_idx > 0:
+                time.sleep(0.25)
+            page_doc = _fetch_json_url(url)
+        except urllib.error.HTTPError as exc:
+            if exc.code == 409:
+                # Registry revision changed mid-cursor; stop cleanly with collected entries.
                 break
-            url = f"{base_url}/api/v1/results"
-            if cursor:
-                url = f"{url}?{urllib.parse.urlencode({'cursor': cursor})}"
-            try:
-                if page_idx > 0:
-                    time.sleep(0.25)
-                page_doc = _fetch_json_url(url)
-            except urllib.error.HTTPError as exc:
-                if exc.code == 409:
-                    # Registry revision changed mid-cursor; stop cleanly with collected entries.
-                    break
-                print(f"[gigalean] palomar API page {page_idx + 1} warning: {exc}", file=sys.stderr)
-                break
-            except Exception as exc:
-                print(f"[gigalean] palomar API page {page_idx + 1} warning: {exc}", file=sys.stderr)
-                break
-            if not isinstance(page_doc, dict):
-                break
-            _add_batch(page_doc.get("entries"))
-            cursor = page_doc.get("next")
-            if not cursor:
-                break
+            print(f"[gigalean] palomar API page {page_idx + 1} warning: {exc}", file=sys.stderr)
+            break
+        except Exception as exc:
+            print(f"[gigalean] palomar API page {page_idx + 1} warning: {exc}", file=sys.stderr)
+            break
+        if not isinstance(page_doc, dict):
+            break
+        _add_batch(page_doc.get("entries"))
+        cursor = page_doc.get("next")
+        if not cursor:
+            break
 
     return parse_palomar_entries(collected, rule)
 
@@ -637,6 +671,10 @@ def load_sticky_discovered_repos(
         }
         if sticky_cfg["discovery_source"] == "lake_project" and is_commit(row.get("head_sha")):
             sticky_cfg["pinned_sha"] = row["head_sha"]
+        if row.get("git_url"):
+            sticky_cfg["git_url"] = row["git_url"]
+        if row.get("html_url") and ":" in fn:
+            sticky_cfg["html_url"] = row["html_url"]
         if row.get("palomar_verified"):
             for k in _PALOMAR_META_KEYS:
                 if row.get(k) is not None:
@@ -942,56 +980,212 @@ def discover_repos(
                     default_min_stars = int(rule.get("min_stars", 20))
                     max_repos = int(rule.get("max_repos", 50))
                     default_per_page = int(rule.get("per_page", 25))
+                    default_max_pages = int(rule.get("max_pages", 1))
+                    default_allow_archived = bool(rule.get("allow_archived", False))
                     default_sort = str(rule.get("sort", "stars"))
                     tier = str(rule.get("tier", "community-discovered"))
                     assistant = str(rule.get("proof_assistant", "lean4"))
                     added_here = 0
                     for q_spec in rule.get("queries", []):
-                        if added_here >= max_repos:
+                        if max_repos > 0 and added_here >= max_repos:
                             break
                         if isinstance(q_spec, dict):
                             raw_q = str(q_spec.get("q") or "").strip()
                             q_sort = str(q_spec.get("sort") or default_sort)
                             q_min_stars = int(q_spec.get("min_stars", default_min_stars))
                             q_per_page = int(q_spec.get("per_page", default_per_page))
+                            q_max_pages = int(q_spec.get("max_pages", default_max_pages))
+                            q_allow_archived = bool(q_spec.get("allow_archived", default_allow_archived))
                         else:
                             raw_q = str(q_spec).strip()
                             q_sort = default_sort
                             q_min_stars = default_min_stars
                             q_per_page = default_per_page
+                            q_max_pages = default_max_pages
+                            q_allow_archived = default_allow_archived
                         if not raw_q:
                             continue
                         q = expand_search_query(raw_q)
-                        try:
-                            res = gh_api_json(
-                                "search/repositories",
-                                {"q": q, "sort": q_sort, "order": "desc", "per_page": str(q_per_page)},
-                            )
-                        except Exception as q_exc:
-                            print(f"[gigalean] github_search query warning ({q!r}): {q_exc}", file=sys.stderr)
-                            continue
-                        for row in res.get("items", []):
-                            fn = row.get("full_name", "")
-                            gh_meta_cache[fn] = row
-                            if fn in excl or fn in targets or row.get("fork") or row.get("private") or row.get("archived"):
-                                continue
-                            if int(row.get("stargazers_count") or 0) < q_min_stars:
-                                continue
-                            desc = row.get("description") or ""
-                            topics = [str(t) for t in (row.get("topics") or [])]
-                            dom = infer_repo_default_domain(fn, desc, topics)
-                            targets[fn] = {
-                                "full_name": fn,
-                                "tier": tier,
-                                "proof_assistant": assistant,
-                                "default_domain": dom,
-                                "notes": rule.get("notes", ""),
-                                "auto_discovered": True,
-                                "discovery_source": "github_search",
-                            }
-                            added_here += 1
-                            if added_here >= max_repos:
+                        for page_num in range(1, max(1, min(10, q_max_pages)) + 1):
+                            if max_repos > 0 and added_here >= max_repos:
                                 break
+                            try:
+                                res = gh_api_json(
+                                    "search/repositories",
+                                    {
+                                        "q": q,
+                                        "sort": q_sort,
+                                        "order": "desc",
+                                        "per_page": str(q_per_page),
+                                        "page": str(page_num),
+                                    },
+                                )
+                            except Exception as q_exc:
+                                print(f"[gigalean] github_search query warning ({q!r} p{page_num}): {q_exc}", file=sys.stderr)
+                                break
+                            items = res.get("items", [])
+                            if not items:
+                                break
+                            for row in items:
+                                fn = row.get("full_name", "")
+                                gh_meta_cache[fn] = row
+                                if fn in excl or fn in targets or row.get("fork") or row.get("private"):
+                                    continue
+                                if (not q_allow_archived) and row.get("archived"):
+                                    continue
+                                if int(row.get("stargazers_count") or 0) < q_min_stars:
+                                    continue
+                                desc = row.get("description") or ""
+                                topics = [str(t) for t in (row.get("topics") or [])]
+                                dom = infer_repo_default_domain(fn, desc, topics)
+                                targets[fn] = {
+                                    "full_name": fn,
+                                    "tier": tier,
+                                    "proof_assistant": assistant,
+                                    "default_domain": dom,
+                                    "notes": rule.get("notes", ""),
+                                    "auto_discovered": True,
+                                    "discovery_source": "github_search",
+                                }
+                                added_here += 1
+                                if max_repos > 0 and added_here >= max_repos:
+                                    break
+                            if len(items) < q_per_page:
+                                break
+
+                elif rtype == "transitive_lake" and repo_root is not None:
+                    excl_l = {x.lower() for x in (*global_excl, *(rule.get("exclude") or []))}
+                    ex_l = {k.lower() for k in targets}
+                    for cfg in discover_transitive_dependencies(
+                        repo_root,
+                        existing_lower=ex_l,
+                        exclude_lower=excl_l,
+                        max_seed_repos=int(rule.get("max_seed_repos", 120)),
+                        max_discover=int(rule.get("max_repos", 120)),
+                        tier=str(rule.get("tier", "community-discovered")),
+                    ):
+                        fn = cfg["full_name"]
+                        if fn.lower() not in ex_l:
+                            targets[fn] = cfg
+                            ex_l.add(fn.lower())
+
+                elif rtype == "polyglot_lean":
+                    excl_l = {x.lower() for x in (*global_excl, *(rule.get("exclude") or []))}
+                    ex_l = {k.lower() for k in targets}
+                    for cfg in discover_polyglot_lean(
+                        gh_api_json,
+                        queries=list(rule.get("queries") or []) or None,
+                        max_pages_per_query=int(rule.get("max_pages_per_query", 2)),
+                        max_repos=int(rule.get("max_repos", 100)),
+                        existing_lower=ex_l,
+                        exclude_lower=excl_l,
+                        tier=str(rule.get("tier", "community-discovered")),
+                    ):
+                        fn = cfg["full_name"]
+                        if fn.lower() not in ex_l:
+                            targets[fn] = cfg
+                            ex_l.add(fn.lower())
+
+                elif rtype == "divergent_forks":
+                    excl_l = {x.lower() for x in (*global_excl, *(rule.get("exclude") or []))}
+                    ex_l = {k.lower() for k in targets}
+                    fk_cfgs, fk_meta = discover_divergent_forks(
+                        gh_api_json,
+                        base_repos=list(rule.get("base_repos") or []) or None,
+                        min_ahead_by=int(rule.get("min_ahead_by", 20)),
+                        max_forks_per_base=int(rule.get("max_forks_per_base", 20)),
+                        max_repos=int(rule.get("max_repos", 40)),
+                        existing_lower=ex_l,
+                        exclude_lower=excl_l,
+                        tier=str(rule.get("tier", "community-discovered")),
+                    )
+                    gh_meta_cache.update(fk_meta)
+                    for cfg in fk_cfgs:
+                        fn = cfg["full_name"]
+                        if fn.lower() not in ex_l:
+                            targets[fn] = cfg
+                            ex_l.add(fn.lower())
+
+                elif rtype == "external_forges":
+                    excl_l = {x.lower() for x in (*global_excl, *(rule.get("exclude") or []))}
+                    ex_l = {k.lower() for k in targets}
+                    tier_ef = str(rule.get("tier", "community-discovered"))
+                    if rule.get("enable_gitlab", True):
+                        gl_cfgs, gl_meta = discover_gitlab_lean(
+                            hosts=list(rule.get("gitlab_hosts") or []) or None,
+                            max_repos=int(rule.get("max_gitlab_repos", 60)),
+                            existing_lower=ex_l,
+                            exclude_lower=excl_l,
+                            tier=tier_ef,
+                        )
+                        gh_meta_cache.update(gl_meta)
+                        for cfg in gl_cfgs:
+                            fn = cfg["full_name"]
+                            if fn.lower() not in ex_l:
+                                targets[fn] = cfg
+                                ex_l.add(fn.lower())
+                    if rule.get("enable_codeberg", True):
+                        cb_cfgs, cb_meta = discover_codeberg_lean(
+                            max_repos=int(rule.get("max_codeberg_repos", 40)),
+                            existing_lower=ex_l,
+                            exclude_lower=excl_l,
+                            tier=tier_ef,
+                        )
+                        gh_meta_cache.update(cb_meta)
+                        for cfg in cb_cfgs:
+                            fn = cfg["full_name"]
+                            if fn.lower() not in ex_l:
+                                targets[fn] = cfg
+                                ex_l.add(fn.lower())
+
+                elif rtype == "arxiv_lean":
+                    excl_l = {x.lower() for x in (*global_excl, *(rule.get("exclude") or []))}
+                    ex_l = {k.lower() for k in targets}
+                    for cfg in discover_arxiv_lean(
+                        max_results=int(rule.get("max_results", 80)),
+                        max_repos=int(rule.get("max_repos", 50)),
+                        existing_lower=ex_l,
+                        exclude_lower=excl_l,
+                        tier=str(rule.get("tier", "formalized-papers")),
+                    ):
+                        fn = cfg["full_name"]
+                        if fn.lower() not in ex_l:
+                            targets[fn] = cfg
+                            ex_l.add(fn.lower())
+
+                elif rtype == "discovery_queue" and repo_root is not None:
+                    # Ingest bounded batches from api/discovery_queue.json (populated by scripts/backfill_discovery.py)
+                    q_path = repo_root / str(rule.get("path") or "api/discovery_queue.json")
+                    q_doc = read_json(q_path, {}) or {}
+                    q_items = q_doc.get("repositories") if isinstance(q_doc, dict) else []
+                    batch_cap = int(rule.get("max_per_sync", 250))
+                    excl_l = {x.lower() for x in (*global_excl, *(rule.get("exclude") or []))}
+                    ex_l = {k.lower() for k in targets}
+                    admitted_q = 0
+                    for q_item in q_items or []:
+                        if batch_cap > 0 and admitted_q >= batch_cap:
+                            break
+                        if not isinstance(q_item, dict):
+                            continue
+                        fn = str(q_item.get("full_name") or "").strip()
+                        if not fn or fn.lower() in ex_l or fn.lower() in excl_l:
+                            continue
+                        cfg_q = {
+                            "full_name": fn,
+                            "tier": str(q_item.get("tier") or rule.get("tier") or "community-discovered"),
+                            "proof_assistant": str(q_item.get("proof_assistant") or "lean4"),
+                            "default_domain": str(q_item.get("default_domain") or "formalized-papers-general"),
+                            "notes": str(q_item.get("notes") or "Admitted from GigaLean global discovery backfill queue."),
+                            "auto_discovered": True,
+                            "discovery_source": str(q_item.get("discovery_source") or "discovery_queue"),
+                        }
+                        if q_item.get("git_url"):
+                            cfg_q["git_url"] = q_item["git_url"]
+                        if q_item.get("html_url"):
+                            cfg_q["html_url"] = q_item["html_url"]
+                        targets[fn] = cfg_q
+                        ex_l.add(fn.lower())
+                        admitted_q += 1
 
                 elif rtype == "community_feeds":
                     # Auto-admit Lean 4 repositories discovered on Lean Zulip channels & Hacker News
@@ -1120,11 +1314,13 @@ def discover_repos(
     if only:
         ordered_cfgs = [c for c in ordered_cfgs if c["full_name"] in only]
 
-    # Fetch missing full GitHub metadata (e.g. upstream size) concurrently.
+    # Fetch missing full GitHub metadata (e.g. upstream size) concurrently (GitHub slugs only).
     missing = [
         c["full_name"]
         for c in ordered_cfgs
-        if c["full_name"] not in gh_meta_cache or "size" not in gh_meta_cache[c["full_name"]]
+        if ":" not in c["full_name"]
+        and not c.get("git_url")
+        and (c["full_name"] not in gh_meta_cache or "size" not in gh_meta_cache[c["full_name"]])
     ]
     if missing:
         with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
@@ -1179,7 +1375,10 @@ def _scan_and_shard_one(
     license_id = ((gh_meta or {}).get("license") or {}).get("spdx_id") or (prev_repo or {}).get("license") or "Unknown"
     description = ((gh_meta or {}).get("description") or (prev_repo or {}).get("description") or "").strip()
     homepage = ((gh_meta or {}).get("homepage") or (prev_repo or {}).get("homepage") or "").strip()
-    html_url = (gh_meta or {}).get("html_url") or f"https://github.com/{full_name}"
+    html_url = repo_cfg.get("html_url") or (gh_meta or {}).get("html_url") or f"https://github.com/{full_name}"
+    git_url = repo_cfg.get("git_url") or (prev_repo or {}).get("git_url")
+    is_external_forge = bool(git_url) or (":" in full_name)
+    remote_git_url = git_url or f"https://github.com/{full_name}.git"
     trust_level = derive_trust_level(repo_cfg)
     discovery_source = str(
         repo_cfg.get("discovery_source")
@@ -1203,7 +1402,8 @@ def _scan_and_shard_one(
         head_sha = repo_cfg.get("pinned_sha") or resolve_remote_head_sha(
             full_name,
             default_branch,
-            prefer_api=(scan_strategy == "github_trees"),
+            prefer_api=(scan_strategy == "github_trees" and not is_external_forge),
+            git_url=remote_git_url if is_external_forge else None,
         )
         if not head_sha:
             raise RuntimeError(f"HEAD SHA resolution failed for {full_name} ({default_branch})")
@@ -1270,7 +1470,7 @@ def _scan_and_shard_one(
             status = "reclassified"
         else:
             # Case 3: GitHub Trees API (explicit strategy) or blobless partial clone with Git Trees fallback.
-            if scan_strategy == "github_trees":
+            if scan_strategy == "github_trees" and not is_external_forge:
                 all_paths, was_truncated = list_repo_paths_via_github_trees(full_name, head_sha, lean_blobs=lean_blobs)
                 status = "api_trees_fresh"
             else:
@@ -1279,7 +1479,7 @@ def _scan_and_shard_one(
                         commands = (
                             ["init", "--bare", "--quiet"],
                             ["fetch", "--quiet", "--no-tags", "--depth=1", "--filter=blob:none",
-                             f"https://github.com/{full_name}.git", head_sha],
+                             remote_git_url, head_sha],
                             ["ls-tree", "-rz", head_sha],
                         )
                         for command in commands:
@@ -1292,17 +1492,28 @@ def _scan_and_shard_one(
                         all_paths, lean_blobs = parse_git_tree(result.stdout)
                     status = "cloned_fresh"
                 except (subprocess.TimeoutExpired, RuntimeError):
+                    if is_external_forge:
+                        raise
                     all_paths, was_truncated = list_repo_paths_via_github_trees(full_name, head_sha, lean_blobs=lean_blobs)
                     status = "api_trees_fallback"
 
             total_repo_files = len(all_paths)
             all_path_set = set(all_paths)
             formal_paths = [p for p in all_paths if p.endswith(exts)]
-            has_lean_toolchain = "lean-toolchain" in all_path_set
-            has_lakefile = "lakefile.lean" in all_path_set or "lakefile.toml" in all_path_set
+            has_lean_toolchain = any(p == "lean-toolchain" or p.endswith("/lean-toolchain") for p in all_paths)
+            has_lakefile = any(
+                p in ("lakefile.lean", "lakefile.toml")
+                or p.endswith("/lakefile.lean")
+                or p.endswith("/lakefile.toml")
+                for p in all_paths
+            )
             has_formalization_yaml = any(p == "formalization.yaml" or p.endswith("/formalization.yaml") for p in all_paths)
             has_diffo_config = any(p == "diffo.toml" or p.endswith("/diffo.toml") for p in all_paths)
-            lean_toolchain = fetch_raw_text(full_name, head_sha, "lean-toolchain") if has_lean_toolchain else None
+            lean_toolchain = (
+                fetch_raw_text(full_name, head_sha, "lean-toolchain")
+                if ("lean-toolchain" in all_path_set and not is_external_forge)
+                else None
+            )
 
         classify_cfg = {**repo_cfg, "description": description, "homepage": homepage}
         pending = repo_cfg.get("auto_discovered") and not prev_repo
@@ -1320,6 +1531,7 @@ def _scan_and_shard_one(
         rec = {
             "full_name": full_name,
             "html_url": html_url,
+            **({"git_url": git_url} if git_url else {}),
             "tier": repo_cfg["tier"],
             "trust_level": trust_level,
             "discovery_source": discovery_source,
@@ -1548,6 +1760,7 @@ def sync_all(
     only: set[str] | None = None,
     skip_megatheorems: bool = False,
     skip_discovery: bool = False,
+    max_new_repos: int = 0,
 ) -> tuple[dict[str, Any], dict[str, Any], dict[str, Any]]:
     """Run full discovery, incremental blobless scan, API aggregation, and return outputs."""
     t0 = time.monotonic()
@@ -1564,6 +1777,17 @@ def sync_all(
         skip_discovery=skip_discovery,
         screen_history=screen_history,
     )
+    if max_new_repos > 0 and not only:
+        existing_cfgs = [
+            c for c in repo_cfgs
+            if c["full_name"] in prev_repo_map or not c.get("auto_discovered", False)
+        ]
+        new_cfgs = [
+            c for c in repo_cfgs
+            if c["full_name"] not in prev_repo_map and c.get("auto_discovered", False)
+        ]
+        if len(new_cfgs) > max_new_repos:
+            repo_cfgs = existing_cfgs + new_cfgs[:max_new_repos]
     preserved_repos = [
         r for fn, r in prev_repo_map.items() if only and fn not in only
     ]

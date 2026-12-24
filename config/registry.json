@@ -2562,6 +2562,20 @@
       "proof_assistant": "lean4",
       "default_domain": "computer-science-verification",
       "notes": "Lean 4 formalization of bilinear map multiplicative complexity bounds over F2."
+    },
+    {
+      "full_name": "project-89/Foundation",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "theoretical-physics-quantum-gravity",
+      "notes": "Project 89 Foundation (1,300+ Lean 4 modules; polyglot Python/Lean repository powering coherence-lattice)."
+    },
+    {
+      "full_name": "project-89/coherence-lattice",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "theoretical-physics-quantum-gravity",
+      "notes": "Project 89 Coherence Lattice (polyglot JS/Lean repository with Foundation submodule)."
     }
   ],
   "auto_discover": [
@@ -2601,8 +2615,8 @@
       "type": "reservoir_index",
       "repo": "leanprover/reservoir-index",
       "branch": "master",
-      "min_stars": 3,
-      "max_repos": 600,
+      "min_stars": 0,
+      "max_repos": 0,
       "exclude": [
         "aquariuslab/aquarius",
         "artie2000/real_closed_field",
@@ -2635,8 +2649,8 @@
         "high",
         "qualified"
       ],
-      "max_api_pages": 12,
-      "max_repos": 300,
+      "max_api_pages": 0,
+      "max_repos": 0,
       "tier": "community-discovered",
       "proof_assistant": "lean4",
       "exclude": [
@@ -2890,13 +2904,38 @@
           "q": "language:Lean fork:false archived:false stars:15..39",
           "sort": "stars",
           "min_stars": 15,
-          "per_page": 100
+          "per_page": 100,
+          "max_pages": 3
         },
         {
-          "q": "topic:lean4 fork:false archived:false stars:>=8",
+          "q": "language:Lean fork:false archived:false stars:5..14",
+          "sort": "updated",
+          "min_stars": 5,
+          "per_page": 100,
+          "max_pages": 3
+        },
+        {
+          "q": "language:Lean fork:false archived:false stars:1..4 pushed:>={since_days_30}",
+          "sort": "updated",
+          "min_stars": 1,
+          "per_page": 100,
+          "max_pages": 3
+        },
+        {
+          "q": "language:Lean fork:false archived:true stars:>=5",
           "sort": "stars",
-          "min_stars": 8,
-          "per_page": 100
+          "min_stars": 5,
+          "per_page": 100,
+          "max_pages": 3,
+          "allow_archived": true
+        },
+        {
+          "q": "topic:lean4 fork:false stars:>=1",
+          "sort": "updated",
+          "min_stars": 1,
+          "per_page": 100,
+          "max_pages": 3,
+          "allow_archived": true
         },
         {
           "q": "topic:lean-4 fork:false archived:false stars:>=5",
@@ -2947,9 +2986,10 @@
           "per_page": 50
         }
       ],
-      "min_stars": 5,
-      "max_repos": 800,
+      "min_stars": 1,
+      "max_repos": 0,
       "per_page": 100,
+      "max_pages": 2,
       "tier": "community-discovered",
       "proof_assistant": "lean4",
       "notes": "Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.",
@@ -3010,6 +3050,56 @@
         "YinkaiYu/lean-cn-law"
       ],
       "notes": "Auto-discovered Lean 4 repository from Lean Zulip channels or Hacker News."
+    },
+    {
+      "type": "transitive_lake",
+      "max_seed_repos": 150,
+      "max_repos": 150,
+      "tier": "community-discovered",
+      "notes": "Auto-discovered transitive Lake or Git submodule dependency from indexed Lean 4 repositories."
+    },
+    {
+      "type": "polyglot_lean",
+      "max_pages_per_query": 2,
+      "max_repos": 120,
+      "tier": "community-discovered",
+      "notes": "Auto-discovered polyglot repository embedding Lean 4 (lean-toolchain / lakefile / leanblueprint)."
+    },
+    {
+      "type": "divergent_forks",
+      "min_ahead_by": 20,
+      "max_forks_per_base": 15,
+      "max_repos": 30,
+      "tier": "community-discovered",
+      "notes": "Auto-discovered divergent fork of a core Lean 4 library (+20 commits ahead)."
+    },
+    {
+      "type": "external_forges",
+      "enable_gitlab": true,
+      "enable_codeberg": true,
+      "gitlab_hosts": [
+        "gitlab.com",
+        "gitlab.inria.fr",
+        "gitlab.ethz.ch"
+      ],
+      "max_gitlab_repos": 60,
+      "max_codeberg_repos": 40,
+      "tier": "community-discovered",
+      "notes": "Auto-discovered Lean 4 repository from GitLab or Codeberg."
+    },
+    {
+      "type": "arxiv_lean",
+      "max_results": 80,
+      "max_repos": 50,
+      "tier": "formalized-papers",
+      "notes": "Auto-discovered Lean 4 paper formalization linked from arXiv."
+    },
+    {
+      "type": "discovery_queue",
+      "path": "api/discovery_queue.json",
+      "max_per_sync": 300,
+      "tier": "community-discovered",
+      "notes": "Admitted from GigaLean global discovery backfill queue."
     },
     {
       "type": "active_lean",

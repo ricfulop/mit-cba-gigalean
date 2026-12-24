@@ -308,6 +308,25 @@
               ]
             },
             "description": "Filter by proof assistant."
+          },
+          {
+            "name": "sorry_free",
+            "in": "query",
+            "schema": {
+              "type": "boolean",
+              "default": false
+            },
+            "description": "When true, return only repositories with zero indexed sorry declarations."
+          },
+          {
+            "name": "max_sorry_ratio",
+            "in": "query",
+            "schema": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "description": "Maximum allowed fraction of sorry declarations in a repository (e.g. 0.05)."
           }
         ],
         "responses": {
@@ -373,6 +392,15 @@
               "type": "string"
             },
             "description": "Filter by registry tier."
+          },
+          {
+            "name": "sorry_free",
+            "in": "query",
+            "schema": {
+              "type": "boolean",
+              "default": true
+            },
+            "description": "Exclude files containing sorry/admit/sorryAx (defaults to true; set false to include sorry-containing files)."
           },
           {
             "name": "limit",
@@ -494,9 +522,9 @@
             "in": "query",
             "schema": {
               "type": "boolean",
-              "default": false
+              "default": true
             },
-            "description": "Exclude declarations whose proof body contains sorry."
+            "description": "Exclude declarations whose proof body contains sorry/admit/sorryAx (defaults to true; set false to include sorry-containing declarations)."
           },
           {
             "name": "lean_version",
@@ -605,7 +633,7 @@
                   },
                   "sorry_free": {
                     "type": "boolean",
-                    "default": false
+                    "default": true
                   },
                   "lean_version": {
                     "type": "string"
@@ -707,7 +735,7 @@
                   },
                   "sorry_free": {
                     "type": "boolean",
-                    "default": false
+                    "default": true
                   },
                   "lean_version": {
                     "type": "string"

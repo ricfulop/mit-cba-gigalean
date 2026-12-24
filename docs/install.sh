@@ -287,15 +287,17 @@ def main() -> None:
 
     add_json(sub.add_parser("stats", help="Show live GigaLean corpus totals (always growing)."))
 
-    p_search = sub.add_parser("search", help="Search indexed formal proof modules via SQLite FTS5.")
+    p_search = sub.add_parser("search", help="Search indexed formal proof modules via SQLite FTS5 (sorry-free by default).")
     p_search.add_argument("query")
     p_search.add_argument("--domain", default=None)
     p_search.add_argument("--repo", default=None)
     p_search.add_argument("--tier", default=None)
+    p_search.add_argument("--sorry-free", action="store_true", help="Exclude modules containing sorry/admit/sorryAx (default ON).")
+    p_search.add_argument("--include-sorry", action="store_true", help="Include incomplete proofs containing sorry/admit/sorryAx.")
     p_search.add_argument("--limit", type=int, default=20)
     add_json(p_search)
 
-    p_ts = sub.add_parser("typesearch", aliases=["loogle"], help="Search Lean 4 type signatures & conclusions (Mathlib-first & public by default).")
+    p_ts = sub.add_parser("typesearch", aliases=["loogle"], help="Search Lean 4 type signatures & conclusions (Mathlib-first, public, and sorry-free by default).")
     p_ts.add_argument("query")
     p_ts.add_argument("--repo", default=None)
     p_ts.add_argument("--domain", default=None)
@@ -304,12 +306,13 @@ def main() -> None:
     p_ts.add_argument("--include-private", action="store_true", help="Include private/internal declarations (hidden by default).")
     p_ts.add_argument("--prefer-mathlib", action="store_true", default=None, help="Rank directly importable Mathlib/Lean core lemmas first (default when --repo is omitted).")
     p_ts.add_argument("--no-prefer-mathlib", action="store_true", help="Disable Mathlib/Lean core prioritization.")
-    p_ts.add_argument("--sorry-free", action="store_true", help="Exclude declarations containing sorry.")
+    p_ts.add_argument("--sorry-free", action="store_true", help="Exclude declarations containing sorry/admit/sorryAx (default ON).")
+    p_ts.add_argument("--include-sorry", action="store_true", help="Include declarations containing sorry/admit/sorryAx.")
     p_ts.add_argument("--lean-version", default=None, help="Filter to repos matching Lean version (e.g. 4.36.0; use 'auto' to read lean-toolchain).")
     p_ts.add_argument("--limit", type=int, default=20)
     add_json(p_ts)
 
-    p_tsb = sub.add_parser("typesearch-batch", aliases=["batch-search"], help="Batch up to 16 Lean 4 type/conclusion queries in one RTT.")
+    p_tsb = sub.add_parser("typesearch-batch", aliases=["batch-search"], help="Batch up to 16 Lean 4 type/conclusion queries in one RTT (sorry-free by default).")
     p_tsb.add_argument("queries", nargs="+", help="1 to 16 Loogle/type-search query strings.")
     p_tsb.add_argument("--repo", default=None)
     p_tsb.add_argument("--domain", default=None)
@@ -317,20 +320,22 @@ def main() -> None:
     p_tsb.add_argument("--include-upstream", action="store_true")
     p_tsb.add_argument("--include-private", action="store_true")
     p_tsb.add_argument("--no-prefer-mathlib", action="store_true")
-    p_tsb.add_argument("--sorry-free", action="store_true")
+    p_tsb.add_argument("--sorry-free", action="store_true", help="Exclude declarations containing sorry/admit/sorryAx (default ON).")
+    p_tsb.add_argument("--include-sorry", action="store_true", help="Include declarations containing sorry/admit/sorryAx.")
     p_tsb.add_argument("--lean-version", default=None)
     p_tsb.add_argument("--limit-per-query", type=int, default=6)
     p_tsb.add_argument("--merged-limit", type=int, default=12)
     add_json(p_tsb)
 
-    p_hyb = sub.add_parser("hybrid", help="Chat 1.2 Stage 1 hybrid retrieval across declarations, repos/modules, and papers.")
+    p_hyb = sub.add_parser("hybrid", help="Chat 1.2 Stage 1 hybrid retrieval across declarations, repos/modules, and papers (sorry-free by default).")
     p_hyb.add_argument("query")
     p_hyb.add_argument("--domain", default=None)
     p_hyb.add_argument("--repo", default=None)
     p_hyb.add_argument("--verified-only", action="store_true")
     p_hyb.add_argument("--include-private", action="store_true")
     p_hyb.add_argument("--no-prefer-mathlib", action="store_true")
-    p_hyb.add_argument("--sorry-free", action="store_true")
+    p_hyb.add_argument("--sorry-free", action="store_true", help="Exclude declarations/modules containing sorry/admit/sorryAx (default ON).")
+    p_hyb.add_argument("--include-sorry", action="store_true", help="Include declarations/modules containing sorry/admit/sorryAx.")
     p_hyb.add_argument("--lean-version", default=None)
     p_hyb.add_argument("--limit", type=int, default=12)
     p_hyb.add_argument("--paper-limit", type=int, default=6)
@@ -422,7 +427,18 @@ def main() -> None:
     if args.cmd == "stats":
         _emit(_api_get(api, "/api/v1/stats", fallback_static="/api/summary.json"), args.json)
     elif args.cmd == "search":
-        res = _api_get(api, "/api/v1/search", {"q": args.query, "domain": args.domain, "repo": args.repo, "tier": args.tier, "limit": args.limit})
+        res = _api_get(
+            api,
+            "/api/v1/search",
+            {
+                "q": args.query,
+                "domain": args.domain,
+                "repo": args.repo,
+                "tier": args.tier,
+                "sorry_free": "false" if args.include_sorry else "true",
+                "limit": args.limit,
+            },
+        )
         _emit(res if args.json else res.get("results", []), args.json)
     elif args.cmd in ("typesearch", "loogle"):
         prefer_ml = (not args.no_prefer_mathlib) if args.prefer_mathlib is None else bool(args.prefer_mathlib)
@@ -440,7 +456,7 @@ def main() -> None:
                 "include_upstream": "false" if args.no_upstream else "true",
                 "exclude_private": "false" if args.include_private else "true",
                 "prefer_mathlib": "true" if prefer_ml else "false",
-                "sorry_free": "true" if args.sorry_free else None,
+                "sorry_free": "false" if args.include_sorry else "true",
                 "lean_version": lv,
                 "limit": args.limit,
             },
@@ -453,7 +469,7 @@ def main() -> None:
             "include_upstream": bool(args.include_upstream),
             "exclude_private": not bool(args.include_private),
             "prefer_mathlib": (not bool(args.no_prefer_mathlib)) and (not bool(args.repo)),
-            "sorry_free": bool(args.sorry_free),
+            "sorry_free": not bool(args.include_sorry),
             "limit_per_query": args.limit_per_query,
             "merged_limit": args.merged_limit,
         }
@@ -469,7 +485,7 @@ def main() -> None:
             "verified_only": bool(args.verified_only),
             "exclude_private": not bool(args.include_private),
             "prefer_mathlib": (not bool(args.no_prefer_mathlib)) and (not bool(args.repo)),
-            "sorry_free": bool(args.sorry_free),
+            "sorry_free": not bool(args.include_sorry),
             "limit": args.limit,
             "paper_limit": args.paper_limit,
         }

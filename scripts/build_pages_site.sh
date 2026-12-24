@@ -12,7 +12,86 @@ mkdir -p "$OUT_DIR/paper" "$OUT_DIR/assets/figs" "$OUT_DIR/skills"
 
 cp -r docs/. "$OUT_DIR/"
 cp llms.txt AGENTS.md "$OUT_DIR/"
-cp -r api index "$OUT_DIR/"
+cp -r api "$OUT_DIR/"
+if [ -f config/datasets.json ]; then
+  cp config/datasets.json "$OUT_DIR/api/datasets.json"
+fi
+
+# Pack index/repos/*.jsonl.gz into 256 deterministic hash-prefix buckets so _site
+# stays far below Cloudflare Workers' 20,000-asset ceiling even at 100,000+ repos.
+# Mega-shards (>2 MiB compressed) stay direct under _site/index/repos/ so every
+# static asset also remains well under Cloudflare's 25 MiB single-file limit.
+mkdir -p "$OUT_DIR/index"
+for topf in index/manifest.json index/domains.json index/papers.jsonl.gz index/decls_manifest.json; do
+  if [ -f "$topf" ]; then
+    cp "$topf" "$OUT_DIR/$topf"
+  fi
+done
+
+python3 - "$OUT_DIR" <<'PY_PACK'
+import gzip, hashlib, json, pathlib, shutil, sys
+
+out = pathlib.Path(sys.argv[1])
+repos_doc_path = out / "api" / "repos.json"
+src_index_repos = pathlib.Path("index") / "repos"
+dst_buckets = out / "index" / "buckets"
+dst_repos = out / "index" / "repos"
+dst_buckets.mkdir(parents=True, exist_ok=True)
+dst_repos.mkdir(parents=True, exist_ok=True)
+
+DIRECT_SIZE_THRESHOLD = 2 * 1024 * 1024  # 2 MiB compressed
+
+repos_doc = json.loads(repos_doc_path.read_text(encoding="utf-8")) if repos_doc_path.is_file() else {}
+repo_entries = repos_doc.get("repositories") or []
+
+bucket_map: dict[str, str] = {}
+direct_repos: list[str] = []
+bucket_files: dict[str, list[pathlib.Path]] = {}
+covered_shards: set[pathlib.Path] = set()
+
+for repo in repo_entries:
+    fn = str(repo.get("full_name") or "").strip()
+    shards = [pathlib.Path(s) for s in (repo.get("shard_files") or []) if pathlib.Path(s).is_file()]
+    if not fn or not shards:
+        continue
+    total_sz = sum(p.stat().st_size for p in shards)
+    if len(shards) > 1 or total_sz >= DIRECT_SIZE_THRESHOLD:
+        direct_repos.append(fn)
+        for p in shards:
+            shutil.copy2(p, dst_repos / p.name)
+            covered_shards.add(p.resolve())
+    else:
+        prefix = hashlib.sha256(fn.lower().encode("utf-8")).hexdigest()[:2]
+        bucket_rel = f"index/buckets/{prefix}.jsonl.gz"
+        bucket_map[fn] = bucket_rel
+        bucket_files.setdefault(prefix, []).extend(shards)
+        for p in shards:
+            covered_shards.add(p.resolve())
+
+# Write 256-way deterministic gzip buckets (concatenating decompressed JSONL lines).
+for prefix, shard_paths in sorted(bucket_files.items()):
+    dst = dst_buckets / f"{prefix}.jsonl.gz"
+    with gzip.open(dst, "wb", compresslevel=6) as gz_out:
+        for sp in sorted(shard_paths):
+            with gzip.open(sp, "rb") as gz_in:
+                shutil.copyfileobj(gz_in, gz_out)
+
+manifest = {
+    "version": 1,
+    "bucket_count": len(bucket_files),
+    "bucketed_repos": len(bucket_map),
+    "direct_repos": len(direct_repos),
+    "repos": bucket_map,
+}
+(dst_buckets / "manifest.json").write_text(
+    json.dumps(manifest, separators=(",", ":"), sort_keys=True),
+    encoding="utf-8",
+)
+print(
+    f"[build_pages_site] Packed {len(bucket_map)} repos into {len(bucket_files)} buckets "
+    f"({len(direct_repos)} direct mega-repos)."
+)
+PY_PACK
 
 # Automatically sync all fallback KPIs/badges from api/*.json and append content-hash cache-busters (?v=<sha10>)
 python3 - "$OUT_DIR" <<'PY'

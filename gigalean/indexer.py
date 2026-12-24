@@ -559,7 +559,7 @@ def build_sqlite_fts(repo_root: Path, db_path: Path | None = None, force: bool =
             row = conn.execute("SELECT value FROM meta WHERE key='manifest_sha256'").fetchone()
             cols = [c[1] for c in conn.execute("PRAGMA table_info(files_fts)").fetchall()]
             conn.close()
-            if row and row[0] == manifest_sig and "trust_level" in cols:
+            if row and row[0] == manifest_sig and "trust_level" in cols and "sorry_free" in cols:
                 return db_path
         except sqlite3.Error:
             pass
@@ -580,6 +580,7 @@ def build_sqlite_fts(repo_root: Path, db_path: Path | None = None, force: bool =
             """
             CREATE VIRTUAL TABLE files_fts USING fts5(
                 repo, path, module, ext, domain, subarea, paper_id, tier, assistant, trust_level,
+                sorry_free UNINDEXED,
                 tokenize='unicode61'
             )
             """
@@ -613,16 +614,17 @@ def build_sqlite_fts(repo_root: Path, db_path: Path | None = None, force: bool =
                             rec["t"],
                             rec["a"],
                             rec.get("tl") or shard_tl,
+                            "0" if rec.get("sf") == 0 else "1",
                         )
                     )
                     if len(batch) >= 10_000:
                         conn.executemany(
-                            "INSERT INTO files_fts VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                            "INSERT INTO files_fts VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
                             batch,
                         )
                         batch.clear()
         if batch:
-            conn.executemany("INSERT INTO files_fts VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)", batch)
+            conn.executemany("INSERT INTO files_fts VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)", batch)
 
         papers_gz = repo_root / manifest.get("papers_shard", "index/papers.jsonl.gz")
         if papers_gz.exists():

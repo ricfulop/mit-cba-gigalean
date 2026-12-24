@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "description": "Curated Hugging Face Lean 4 training & benchmark datasets tracked separately from live repository search so LLM training pipelines can pull full statement/proof corpora without polluting search results.",
+  "datasets": [
+    {
+      "id": "internlm/Lean-Workbook",
+      "url": "https://huggingface.co/datasets/internlm/Lean-Workbook",
+      "kind": "autoformalized_problems",
+      "license": "Apache-2.0",
+      "notes": "Large-scale Lean 4 Olympiad & competition math problem/proof dataset."
+    },
+    {
+      "id": "FrenzyMath/Herald_statements",
+      "url": "https://huggingface.co/datasets/FrenzyMath/Herald_statements",
+      "kind": "autoformalized_statements",
+      "license": "Apache-2.0",
+      "notes": "Herald autoformalized mathematical statements in Lean 4."
+    },
+    {
+      "id": "Goedel-LM/Lean-workbook-proofs",
+      "url": "https://huggingface.co/datasets/Goedel-LM/Lean-workbook-proofs",
+      "kind": "verified_proofs",
+      "license": "Apache-2.0",
+      "notes": "Goedel-Prover verified Lean 4 proofs for Lean-Workbook problems."
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-Prover-V1",
+      "url": "https://huggingface.co/datasets/deepseek-ai/DeepSeek-Prover-V1",
+      "kind": "verified_proofs",
+      "license": "MIT",
+      "notes": "8M synthetic and verified Lean 4 formal math statements/proofs."
+    },
+    {
+      "id": "AI-MO/NuminaMath-LEAN",
+      "url": "https://huggingface.co/datasets/AI-MO/NuminaMath-LEAN",
+      "kind": "formal_competition_math",
+      "license": "Apache-2.0",
+      "notes": "NuminaMath problems formalized in Lean 4."
+    },
+    {
+      "id": "hoskinson-center/proofnet",
+      "url": "https://huggingface.co/datasets/hoskinson-center/proofnet",
+      "kind": "undergrad_math_benchmark",
+      "license": "MIT",
+      "notes": "Undergraduate-level formal mathematics benchmark."
+    },
+    {
+      "id": "ByteDance-Seed/BFS-Prover-Data",
+      "url": "https://huggingface.co/datasets/ByteDance-Seed/BFS-Prover-Data",
+      "kind": "verified_proofs",
+      "license": "Apache-2.0",
+      "notes": "Best-first search generated Lean 4 tactic trajectories and verified proofs."
+    }
+  ]
+}

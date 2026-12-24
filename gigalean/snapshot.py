@@ -326,6 +326,10 @@ class SnapshotHandle:
         has_decls_index: bool,
         has_is_private: bool,
         decls_immutable: bool,
+        has_sorry_free_col: bool = False,
+        has_sorry_files: bool = False,
+        has_repo_sorry_stats: bool = False,
+        files_has_sorry_free: bool = False,
         repo_id_by_name: dict[str, int] | None = None,
         register_decls_fns: Callable[[sqlite3.Connection], None] | None = None,
         pool_size: int = 32,
@@ -343,6 +347,10 @@ class SnapshotHandle:
         self.repo_count = repo_count
         self.has_decls_index = has_decls_index
         self.has_is_private = has_is_private
+        self.has_sorry_free_col = has_sorry_free_col
+        self.has_sorry_files = has_sorry_files
+        self.has_repo_sorry_stats = has_repo_sorry_stats
+        self.files_has_sorry_free = files_has_sorry_free
         self.decls_immutable = decls_immutable
         self.repo_id_by_name: dict[str, int] = dict(repo_id_by_name or {})
 
@@ -626,6 +634,10 @@ class SnapshotManager:
         repo_count = int(manifest.get("repo_count") or 0)
         has_decls_index = False
         has_is_private = False
+        has_sorry_free_col = False
+        has_sorry_files = False
+        has_repo_sorry_stats = False
+        files_has_sorry_free = False
         decls_immutable = _can_open_immutable(decls_db) if decls_db else True
         repo_id_by_name: dict[str, int] = {}
 
@@ -657,6 +669,11 @@ class SnapshotManager:
                             lookup_db = decls_db
                         cols = {c[1] for c in conn.execute("PRAGMA table_info(decls_index)").fetchall()}
                         has_is_private = "is_private" in cols
+                        has_sorry_free_col = "sorry_free" in cols
+                    if "sorry_files" in tables:
+                        has_sorry_files = True
+                    if "repo_sorry_stats" in tables:
+                        has_repo_sorry_stats = True
                     if "decls_repos" in tables:
                         for rid, r_name in conn.execute("SELECT repo_id, repo FROM decls_repos").fetchall():
                             repo_id_by_name[str(r_name)] = int(rid)
@@ -678,6 +695,9 @@ class SnapshotManager:
                         has_decls_index = True
                         cols = {c[1] for c in lconn.execute("PRAGMA table_info(decls_index)").fetchall()}
                         has_is_private = "is_private" in cols
+                        has_sorry_free_col = "sorry_free" in cols
+                    has_sorry_files = "sorry_files" in tables
+                    has_repo_sorry_stats = "repo_sorry_stats" in tables
                     if "decls_repos" in tables:
                         repo_id_by_name = {
                             str(r_name): int(rid)
@@ -701,6 +721,18 @@ class SnapshotManager:
             except sqlite3.Error:
                 pass
 
+        # Inspect files_db schema for sorry_free column
+        if files_db and files_db.is_file():
+            try:
+                fconn = open_readonly_sqlite(files_db, mmap_bytes=0, cache_kib=1024)
+                try:
+                    fcols = {c[1] for c in fconn.execute("PRAGMA table_info(files_fts)").fetchall()}
+                    files_has_sorry_free = "sorry_free" in fcols
+                finally:
+                    fconn.close()
+            except sqlite3.Error:
+                pass
+
         snapshot_id = compute_snapshot_id(decls_db, lookup_db, meta, repo_commits)
         return SnapshotHandle(
             snapshot_id=snapshot_id,
@@ -716,6 +748,10 @@ class SnapshotManager:
             repo_count=repo_count or len(repo_commits),
             has_decls_index=has_decls_index,
             has_is_private=has_is_private,
+            has_sorry_free_col=has_sorry_free_col,
+            has_sorry_files=has_sorry_files,
+            has_repo_sorry_stats=has_repo_sorry_stats,
+            files_has_sorry_free=files_has_sorry_free,
             decls_immutable=decls_immutable,
             repo_id_by_name=repo_id_by_name,
             register_decls_fns=self._register_decls_fns,

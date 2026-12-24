@@ -20,19 +20,23 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Run daily candidate discovery sweep
+      - name: Run daily candidate & global Lean 4 discovery sweep
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 scripts/discover_candidates.py --lookback-days 14 --max-candidates 100
-
-      - name: Commit updated api/candidates.json
         run: |
-          if [ -z "$(git status --porcelain api/candidates.json)" ]; then
-            echo "No candidate changes."
+          python3 scripts/discover_candidates.py --lookback-days 14 --max-candidates 100
+          python3 scripts/backfill_discovery.py --max-new 500 || true
+
+      - name: Commit updated discovery watchlists
+        run: |
+          if [ -z "$(git status --porcelain api/candidates.json api/discovery_queue.json api/discovery_cursor.json 2>/dev/null)" ]; then
+            echo "No candidate or queue changes."
             exit 0
           fi
           git config user.name "gigalean-bot"
           git config user.email "gigalean-bot@cba.mit.edu"
           git add api/candidates.json
-          git commit -m "chore(discover): update daily Lean 4 candidate watchlist"
+          [ -f api/discovery_queue.json ] && git add api/discovery_queue.json
+          [ -f api/discovery_cursor.json ] && git add api/discovery_cursor.json
+          git commit -m "chore(discover): update daily Lean 4 candidate & global discovery queue"
           git push origin main

@@ -23,6 +23,7 @@ def main() -> None:
     parser.add_argument("--only", action="append", default=None, help="Restrict sync to specific owner/repo.")
     parser.add_argument("--skip-megatheorems", action="store_true", help="Skip GitHub Code Search megatheorem query.")
     parser.add_argument("--skip-discovery", action="store_true", help="Skip auto-discovery rules (curated + accepted submissions only).")
+    parser.add_argument("--max-new-repos", type=int, default=0, help="Bound newly auto-discovered repos cloned per run (0 = unlimited).")
     parser.add_argument("--skip-trending", action="store_true", help="Skip regenerating api/trending.json after render.")
     args = parser.parse_args()
 
@@ -35,6 +36,7 @@ def main() -> None:
         only=only_set,
         skip_megatheorems=args.skip_megatheorems,
         skip_discovery=args.skip_discovery,
+        max_new_repos=args.max_new_repos,
     )
     render_all(args.root.resolve())
     if not args.skip_trending:

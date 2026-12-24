@@ -337,12 +337,16 @@
     changes: null,
     papers: null,
     shardCache: new Map(),
+    bucketCache: new Map(),
+    bucketManifest: undefined,
     activeView: "explore",
     exploreSort: "size",
     verticalsSort: "size",
     expandedVerticals: new Set(),
     tierFilter: "",
     searchQuery: "",
+    sorryFree: localStorage.getItem("gigalean_sorry_free") !== "0",
+    repoSorryFreeOnly: false,
     apiBase: localStorage.getItem("gigalean_api_base") || "",
     apiOnline: false,
     saved: loadSaved(),
@@ -1007,17 +1011,17 @@
     if (q) {
       // If local/hosted FTS5 API is connected, run sub-10ms live FTS5 search!
       if (state.apiOnline) {
-        statusEl.textContent = `Searching ${fmt(state.summary?.grand_total_formal_files || 0)} modules via SQLite FTS5 for "${q}"...`;
+        statusEl.textContent = `Searching ${fmt(state.summary?.grand_total_formal_files || 0)} modules via SQLite FTS5 for "${q}"${state.sorryFree ? " (sorry-free only)" : " (including sorry)"}...`;
         try {
-          const params = new URLSearchParams({ q, limit: "25" });
+          const params = new URLSearchParams({ q, limit: "25", sorry_free: state.sorryFree ? "true" : "false" });
           if (tier) params.set("tier", tier);
           const resp = await fetch(`${getApiBase()}/api/v1/search?${params.toString()}`);
           const data = await resp.json();
           const hits = data.results || [];
-          statusEl.textContent = `FTS5 returned ${hits.length} ranked formal proof hits for "${q}".`;
+          statusEl.textContent = `FTS5 returned ${hits.length} ranked formal proof hits for "${q}" (${state.sorryFree ? "sorry-free only" : "including sorry"}).`;
           feedEl.innerHTML = hits.length
             ? hits.map((h) => renderFtsHitCard(h)).join("")
-            : `<div class="panel-card">No FTS5 hits found for <strong>${esc(q)}</strong>. Try switching to Formal Papers or clearing tier filters.</div>`;
+            : `<div class="panel-card">No FTS5 hits found for <strong>${esc(q)}</strong>${state.sorryFree ? ` with <strong>Sorry-free only</strong> enabled. <button class="btn sm" type="button" data-disable-sorry-free style="margin-left:8px;">Include proofs with sorry</button>` : ". Try switching to Formal Papers or clearing tier filters."}</div>`;
           return;
         } catch {
           // fallback to static client search
@@ -1243,6 +1247,7 @@
         ${renderIntegrityBadge(repoRec)}
         <span class="tag">${esc(h.domain)}</span>
         <span class="tag mono">${esc(h.repo)}@${esc(sha)}</span>
+        ${h.sorry_free === false ? `<span class="tag warn">contains sorry${h.sorry_count ? ` (${fmt(h.sorry_count)})` : ""}</span>` : ""}
         ${h.paper_id ? `<span class="tag good mono">${esc(h.paper_id)}</span>` : ""}
       </div>
       ${renderAuthorChips(h.repo)}
@@ -1404,6 +1409,47 @@
     });
   }
 
+  async function loadBucketManifest() {
+    if (state.bucketManifest !== undefined) return state.bucketManifest;
+    try {
+      const resp = await fetchRel("index/buckets/manifest.json");
+      const ct = (resp.headers.get("content-type") || "").toLowerCase();
+      if (!ct.includes("json")) {
+        state.bucketManifest = null;
+        return null;
+      }
+      const data = await resp.json();
+      state.bucketManifest = data && data.repos ? data : null;
+    } catch {
+      state.bucketManifest = null;
+    }
+    return state.bucketManifest;
+  }
+
+  async function fetchBucketRows(bucketRel) {
+    if (state.bucketCache.has(bucketRel)) {
+      return state.bucketCache.get(bucketRel);
+    }
+    const rows = await fetchGzipJsonl(bucketRel);
+    if (state.bucketCache.size >= 12) {
+      const firstKey = state.bucketCache.keys().next().value;
+      if (firstKey) state.bucketCache.delete(firstKey);
+    }
+    state.bucketCache.set(bucketRel, rows);
+    return rows;
+  }
+
+  function buildRepoFileUrl(repo, fn, sha, relPath) {
+    const base = (repo && repo.html_url) || `https://github.com/${fn}`;
+    if (base.includes("gitlab.")) {
+      return `${base}/-/blob/${sha}/${relPath}`;
+    }
+    if (base.includes("codeberg.org")) {
+      return `${base}/src/commit/${sha}/${relPath}`;
+    }
+    return `${base}/blob/${sha}/${relPath}`;
+  }
+
   /* Module Shards View (progressive first-shard render + concurrent batch streaming + pagination) */
   async function loadSelectedRepoShard() {
     const fn = document.getElementById("mod-repo").value;
@@ -1448,7 +1494,7 @@
 
       bodyEl.innerHTML = shown
         .map((x) => {
-          const url = `https://github.com/${fn}/blob/${sha}/${x.p}`;
+          const url = buildRepoFileUrl(repo, fn, sha, x.p);
           return `<tr>
             <td>
               <a href="${esc(url)}" target="_blank" rel="noopener"><code style="word-break:break-all;">${esc(x.p)}</code></a>
@@ -1478,6 +1524,24 @@
       statusEl.textContent = `No shard files indexed for ${fn}.`;
       bodyEl.innerHTML = `<tr><td colspan="4" style="padding:20px;text-align:center;color:var(--taste-ink-soft);">No shard files available for ${esc(fn)}.</td></tr>`;
       return;
+    }
+
+    const bucketManifest = await loadBucketManifest();
+    if (state.shardReqId !== reqId) return;
+    const bucketRel = bucketManifest && bucketManifest.repos ? bucketManifest.repos[fn] : null;
+    if (bucketRel) {
+      statusEl.textContent = `Decompressing packed shard bucket for ${fn}...`;
+      bodyEl.innerHTML = `<tr><td colspan="4" style="padding:22px;text-align:center;color:var(--taste-ink-soft);">Loading ${esc(fn)} from packed shard bucket…</td></tr>`;
+      try {
+        const allBucketRows = await fetchBucketRows(bucketRel);
+        if (state.shardReqId !== reqId) return;
+        const rows = allBucketRows.filter((rec) => rec && rec.r === fn);
+        state.shardCache.set(fn, rows);
+        renderRows(rows);
+        return;
+      } catch {
+        if (state.shardReqId !== reqId) return;
+      }
     }
 
     statusEl.textContent = `Decompressing pinned gzip shard 1/${shardFiles.length} for ${fn}...`;
@@ -1618,9 +1682,10 @@
     const repo = document.getElementById("typesearch-repo")?.value || "";
     const kind = document.getElementById("typesearch-kind")?.value || "";
     const includeUpstream = document.getElementById("typesearch-include-upstream")?.checked !== false;
+    const sorryFree = Boolean(state.sorryFree);
     const reqId = (state.typeSearchReqId = (state.typeSearchReqId || 0) + 1);
 
-    statusEl.textContent = `Running Type Search for ${q}...`;
+    statusEl.textContent = `Running Type Search for ${q}${sorryFree ? " (sorry-free only)" : " (including sorry)"}...`;
     listEl.innerHTML = `<div style="padding:20px;text-align:center;color:var(--taste-ink-soft);">Searching GigaLean declaration shards${includeUpstream ? " + Mathlib4 (.olean)" : ""}…</div>`;
 
     const apiBase = getApiBase();
@@ -1632,6 +1697,7 @@
           q,
           limit: "30",
           include_upstream: includeUpstream ? "true" : "false",
+          sorry_free: sorryFree ? "true" : "false",
         });
         if (repo) params.set("repo", repo);
         if (kind) params.set("kind", kind);
@@ -1696,10 +1762,11 @@
     const hits = data.hits || [];
     const idxStats = data.index_stats || {};
     const statsNote = idxStats.decl_count ? ` · ${fmt(idxStats.decl_count)} local decls across ${idxStats.repo_count} repos` : "";
-    statusEl.textContent = `Found ${fmt(hits.length)} matching declarations (${data.local_count || 0} GigaLean cross-repo, ${data.loogle_count || 0} Mathlib4 .olean${statsNote}).${data.loogle_header ? ` ${data.loogle_header}` : ""}`;
+    const sfLabel = sorryFree ? "sorry-free only" : "including sorry";
+    statusEl.textContent = `Found ${fmt(hits.length)} matching declarations (${data.local_count || 0} GigaLean cross-repo, ${data.loogle_count || 0} Mathlib4 .olean · ${sfLabel}${statsNote}).${data.loogle_header ? ` ${data.loogle_header}` : ""}`;
 
     if (!hits.length) {
-      listEl.innerHTML = `<div style="padding:20px;text-align:center;color:var(--taste-ink-soft);">No declarations matched <code>${esc(q)}</code>. Try a broader constant name, <code>|- ...</code> conclusion pattern, or <code>"substring"</code>.</div>`;
+      listEl.innerHTML = `<div style="padding:20px;text-align:center;color:var(--taste-ink-soft);">No declarations matched <code>${esc(q)}</code>${sorryFree ? ` with <strong>Sorry-free only</strong> enabled. <button class="btn sm" type="button" data-disable-sorry-free style="margin-left:8px;">Include declarations with sorry</button>` : `. Try a broader constant name, <code>|- ...</code> conclusion pattern, or <code>"substring"</code>.`}</div>`;
       return;
     }
     listEl.innerHTML = hits.map(renderTypeSearchHitCard).join("");
@@ -2266,6 +2333,7 @@
     const integ = document.getElementById("repo-integrity")?.value || "";
     const palOnly = Boolean(state.repoPalomarOnly);
     const diffoOnly = Boolean(state.repoDiffoOnly);
+    const sfOnly = Boolean(state.repoSorryFreeOnly);
     const list = state.repos
       .filter(
         (r) =>
@@ -2275,6 +2343,7 @@
             (integ === "hide_alerts" ? r.integrity_status !== "alert" : (r.integrity_status || "clean") === integ)) &&
           (!palOnly || isPalomarVerified(r)) &&
           (!diffoOnly || isDiffoAudited(r)) &&
+          (!sfOnly || (Number(r.sorry_decls || 0) === 0 && r.sorry_free_ratio !== 0)) &&
           (!q ||
             r.full_name.toLowerCase().includes(q) ||
             (r.primary_domain || "").toLowerCase().includes(q) ||
@@ -2287,6 +2356,7 @@
     const activeBadges = [
       palOnly ? "Palomar Verified" : "",
       diffoOnly ? "Diffo Audited" : "",
+      sfOnly ? "100% Sorry-free" : "",
       integ ? `integrity:${integ}` : "",
     ].filter(Boolean);
     document.getElementById("repo-status").textContent = `Showing ${list.length} of ${state.repos.length} tracked repositories${activeBadges.length ? ` (${activeBadges.join(" + ")} only)` : ""}.`;
@@ -2296,12 +2366,19 @@
         const palBadge = renderPalomarBadge(r);
         const diffoBadge = renderDiffoBadge(r);
         const integBadge = renderIntegrityBadge(r);
+        const sfBadge =
+          typeof r.sorry_free_ratio === "number" && r.total_decls > 0
+            ? r.sorry_decls === 0
+              ? `<span class="tag good" title="${fmt(r.total_decls)} indexed declarations, 0 sorry">100% sorry-free</span>`
+              : `<span class="tag" title="${fmt(r.sorry_decls)} sorry decls out of ${fmt(r.total_decls)}">${Math.round(r.sorry_free_ratio * 100)}% sorry-free</span>`
+            : "";
         return `<tr>
           <td>
             <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
               <a href="${esc(r.html_url)}" target="_blank" rel="noopener"><strong><code>${esc(r.full_name)}</code></strong></a>
               ${palBadge}
               ${diffoBadge}
+              ${sfBadge}
               ${integBadge}
             </div>
             ${r.lean_toolchain ? `<div style="font-size:11px;color:var(--taste-ink-soft);">${esc(r.lean_toolchain)}</div>` : ""}
@@ -3509,6 +3586,45 @@
       copyText(cmd, "Fleet API command copied");
     });
 
+    // Global & Type Search sorry-free toggle (default ON, synced across views)
+    function syncSorryFreeControls() {
+      const on = Boolean(state.sorryFree);
+      const pill = document.getElementById("global-sorry-free-toggle");
+      if (pill) {
+        pill.classList.toggle("active", on);
+        pill.setAttribute("aria-pressed", on ? "true" : "false");
+        pill.textContent = on ? "✓ Sorry-free only" : "Including sorry";
+      }
+      const tsCb = document.getElementById("typesearch-sorry-free");
+      if (tsCb) tsCb.checked = on;
+    }
+
+    function setSorryFree(enabled) {
+      state.sorryFree = Boolean(enabled);
+      localStorage.setItem("gigalean_sorry_free", state.sorryFree ? "1" : "0");
+      syncSorryFreeControls();
+      if (state.activeView === "explore" && state.searchQuery.trim()) renderExplore();
+      if (state.activeView === "typesearch" && (document.getElementById("typesearch-q")?.value || "").trim()) {
+        runTypeSearch();
+      }
+    }
+
+    syncSorryFreeControls();
+    document.getElementById("global-sorry-free-toggle")?.addEventListener("click", () => {
+      setSorryFree(!state.sorryFree);
+      showToast(state.sorryFree ? "Sorry-free filter ON" : "Sorry-free filter OFF (showing all proofs)");
+    });
+    document.getElementById("typesearch-sorry-free")?.addEventListener("change", (e) => {
+      setSorryFree(Boolean(e.currentTarget.checked));
+    });
+    document.addEventListener("click", (e) => {
+      const btn = e.target?.closest?.("[data-disable-sorry-free]");
+      if (btn) {
+        setSorryFree(false);
+        showToast("Sorry-free filter OFF — showing all proofs");
+      }
+    });
+
     // Paper, Shard, Repo, Type Search live filters
     document.getElementById("typesearch-form")?.addEventListener("submit", (e) => {
       e.preventDefault();
@@ -3551,6 +3667,12 @@
       state.repoDiffoOnly = !state.repoDiffoOnly;
       e.currentTarget.classList.toggle("active", state.repoDiffoOnly);
       e.currentTarget.setAttribute("aria-pressed", state.repoDiffoOnly ? "true" : "false");
+      renderRepos();
+    });
+    document.getElementById("repo-sorry-free-btn")?.addEventListener("click", (e) => {
+      state.repoSorryFreeOnly = !state.repoSorryFreeOnly;
+      e.currentTarget.classList.toggle("active", state.repoSorryFreeOnly);
+      e.currentTarget.setAttribute("aria-pressed", state.repoSorryFreeOnly ? "true" : "false");
       renderRepos();
     });
 

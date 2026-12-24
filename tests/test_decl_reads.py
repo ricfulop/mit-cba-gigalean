@@ -53,7 +53,7 @@ def synthetic_source():
         lines[40 + i] = f"theorem filler{i} : True := trivial"
     lines[OLD["decl_slice"]["last_line"] - 1] = "theorem last : True := trivial"
     for row in FIX["declarations"]:
-        lines[row["line"] - 1] = row["source_header"] + " := by sorry"
+        lines[row["line"] - 1] = row["source_header"] + " := trivial"
     return "\n".join(lines)
 
 
@@ -99,7 +99,7 @@ def check_contract(root, src):
     assert "cursor" in tools["gigalean_read_decls"]["properties"]
     for observed, target in zip(OLD["type_search"], FIX["declarations"], strict=True):
         query = observed["query"]
-        result = env.type_search(query, **OLD["request"])
+        result = env.type_search(query, sorry_free=True, **OLD["request"])
         assert result == rpc(app, "type_search", query=query, **OLD["request"])
         assert result == get(app, "typesearch", q=query, **OLD["request"])
         hit = next(h for h in result["hits"] if h["name"] == target["name"])
