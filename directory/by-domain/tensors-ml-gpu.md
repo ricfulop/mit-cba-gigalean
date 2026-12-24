@@ -2,8 +2,8 @@
 
 GPU/PTX kernel verification, verified neural networks, autograd, tensor compilers, and tensor networks.
 
-- **Total Formal Files:** `205,821`
-- **Contributing Repositories:** `656`
+- **Total Formal Files:** `207,275`
+- **Contributing Repositories:** `688`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain tensors-ml-gpu`
 
 ## Contributing Repositories
@@ -18,17 +18,17 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | [`TensorLean/TensorLean.proof`](../by-repo/TensorLean__TensorLean.proof.md) | 6,347 | 6,349 | `948dc9e9` |
 | [`kaminskypavel/lean-israeli-law`](../by-repo/kaminskypavel__lean-israeli-law.md) | 6,248 | 6,248 | `f2595bb0` |
 | [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | 3,745 | 93,940 | `0c663552` |
-| [`LionSR/TNLean`](../by-repo/LionSR__TNLean.md) | 3,495 | 3,506 | `d17a7ee5` |
+| [`LionSR/TNLean`](../by-repo/LionSR__TNLean.md) | 3,415 | 3,430 | `efeece07` |
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 2,192 | 303,979 | `431c6fbf` |
 | [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 1,793 | 348,176 | `fe75ceca` |
 | [`builtin-pb/Lachesis`](../by-repo/builtin-pb__Lachesis.md) | 1,762 | 2,009 | `58e04fcb` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,581 | 175,187 | `7cbf7a0c` |
 | [`formal-math-library/quantum-topology`](../by-repo/formal-math-library__quantum-topology.md) | 1,543 | 356,344 | `4934c65b` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,541 | 119,835 | `c95030b1` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,541 | 119,879 | `f835be4c` |
 | [`silverdavi/lonely-runner-ten-palomar`](../by-repo/silverdavi__lonely-runner-ten-palomar.md) | 1,524 | 1,525 | `13c84483` |
 | [`nuodeng33/open-math-lean-studies`](../by-repo/nuodeng33__open-math-lean-studies.md) | 1,484 | 1,792 | `3f64333b` |
 | [`lean-dojo/TorchLean`](../by-repo/lean-dojo__TorchLean.md) | 1,464 | 1,568 | `4da8d63b` |
-| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 1,308 | 120,355 | `182fed3a` |
+| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 1,315 | 121,030 | `7ab4db7a` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -44,9 +44,9 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | `Book` | 6,245 |
 | `Theorems` | 4,536 |
 | `Solutions` | 4,188 |
-| `TNLean` | 3,494 |
+| `TNLean` | 3,414 |
 | `Vendor` | 2,206 |
-| `Theory` | 2,114 |
+| `Theory` | 2,116 |
 | `DeepGEMM` | 2,086 |
 | `FA2` | 1,908 |
 | `Lachesis` | 1,762 |

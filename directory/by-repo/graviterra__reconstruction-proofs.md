@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `1,949` (out of `4,082` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/graviterra__reconstruction-proofs.jsonl.gz` (18.5 KB)
 - **Upstream Git Size:** `366.98 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T05:23:05Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T09:23:05Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Scalar exchange on the seven-reading Gaussian quotient.
 
 ## Agent Commands

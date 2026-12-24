@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5bad10dbfecb5b8fd16b40280fc384640b346ad6`
 - **Formal Proof Files:** `364` (out of `4,202` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cleverlang__cleverlang.jsonl.gz` (4.2 KB)
-- **Upstream Git Size:** `22.58 MB` | **Stars:** `84` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-23T22:11:13Z`
+- **Upstream Git Size:** `24.04 MB` | **Stars:** `85` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-24T11:12:42Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

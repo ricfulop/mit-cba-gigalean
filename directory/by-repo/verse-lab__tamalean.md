@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `bc893d31e71359afe88dc6f8a4548b404f949a58`
 - **Formal Proof Files:** `944` (out of `1,099` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/verse-lab__tamalean.jsonl.gz` (11.7 KB)
-- **Upstream Git Size:** `22.38 MB` | **Stars:** `12` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-24T02:05:00Z`
+- **Upstream Git Size:** `22.39 MB` | **Stars:** `12` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-24T10:19:38Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

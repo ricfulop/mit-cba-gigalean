@@ -2,8 +2,8 @@
 
 Mathematical logic, proof theory, computability theory, ZFC sets, and model theory.
 
-- **Total Formal Files:** `35,725`
-- **Contributing Repositories:** `329`
+- **Total Formal Files:** `36,731`
+- **Contributing Repositories:** `344`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain logic-foundations`
 
 ## Contributing Repositories
@@ -16,19 +16,19 @@ Mathematical logic, proof theory, computability theory, ZFC sets, and model theo
 | [`VladimirReshetnikov/ProveIt`](../by-repo/VladimirReshetnikov__ProveIt.md) | 1,716 | 108,508 | `94c980c0` |
 | [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 1,509 | 348,176 | `fe75ceca` |
 | [`benbrastmckie/BimodalLogic`](../by-repo/benbrastmckie__BimodalLogic.md) | 1,120 | 1,335 | `87a3053c` |
-| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 982 | 43,617 | `6dd67a89` |
+| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 982 | 43,617 | `34b8ab7b` |
+| [`cameronfreer/vaught-conjecture-palomar`](../by-repo/cameronfreer__vaught-conjecture-palomar.md) | 860 | 915 | `c69ad137` |
 | [`Mira-Cult/math`](../by-repo/Mira-Cult__math.md) | 731 | 15,491 | `85b63806` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 649 | 119,835 | `c95030b1` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 649 | 119,879 | `f835be4c` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 626 | 74,857 | `59c15124` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 558 | 26,241 | `eaaa706d` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 558 | 26,323 | `7c7f209f` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 489 | 84,865 | `f55e3bd6` |
 | [`crowdsharp/slices`](../by-repo/crowdsharp__slices.md) | 488 | 95,637 | `9a9dc14e` |
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 486 | 84,230 | `60d20a3f` |
 | [`AndrewVSutherland/alpoge-anon-claude`](../by-repo/AndrewVSutherland__alpoge-anon-claude.md) | 463 | 100,752 | `d4095ece` |
 | [`competemath/tengoku`](../by-repo/competemath__tengoku.md) | 434 | 48,770 | `f36978f2` |
 | [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 338 | 10,986 | `0e7ecfb4` |
 | [`primaryhosting/brockian-mathematics`](../by-repo/primaryhosting__brockian-mathematics.md) | 319 | 43,150 | `fd774550` |
 | [`FormalizedFormalLogic/Foundation`](../by-repo/FormalizedFormalLogic__Foundation.md) | 214 | 337 | `551b8952` |
-| [`apgoucher/z2_eq_bm4`](../by-repo/apgoucher__z2_eq_bm4.md) | 202 | 217 | `9bd7bb00` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -37,14 +37,15 @@ Mathematical logic, proof theory, computability theory, ZFC sets, and model theo
 | `YesMetaZFC` | 5,601 |
 | `GRWTSK` | 3,961 |
 | `SetTheory` | 1,452 |
-| `Logic` | 1,268 |
+| `Logic` | 1,279 |
 | `OpenTuring` | 990 |
 | `formal-papers` | 982 |
 | `notes` | 741 |
+| `VaughtConjecture` | 729 |
 | `library` | 689 |
 | `FormalSystem` | 665 |
 | `LeanPool` | 649 |
-| `ModelTheory` | 614 |
+| `ModelTheory` | 617 |
 | `Logics` | 528 |
 | `projects` | 463 |
 | `TauCeti` | 444 |
@@ -52,19 +53,18 @@ Mathematical logic, proof theory, computability theory, ZFC sets, and model theo
 | `w1` | 400 |
 | `aristotle` | 319 |
 | `I0-469` | 259 |
-| `Foundation` | 219 |
 
 ## Sample Indexed Modules
 
-- [`TauCetiProject/TauCeti` `TauCeti/Logic/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/60d20a3f9e61779462285003ca03dae654693043/TauCeti/Logic/Basic.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Logic/ChainConnected.lean`](https://github.com/TauCetiProject/TauCeti/blob/60d20a3f9e61779462285003ca03dae654693043/TauCeti/Logic/ChainConnected.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Logic/Embedding/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/60d20a3f9e61779462285003ca03dae654693043/TauCeti/Logic/Embedding/Basic.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Logic/Encodable/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/60d20a3f9e61779462285003ca03dae654693043/TauCeti/Logic/Encodable/Basic.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Logic/Equiv/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/60d20a3f9e61779462285003ca03dae654693043/TauCeti/Logic/Equiv/Basic.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Logic/Equiv/BitFlip.lean`](https://github.com/TauCetiProject/TauCeti/blob/60d20a3f9e61779462285003ca03dae654693043/TauCeti/Logic/Equiv/BitFlip.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Logic/Equiv/Fin/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/60d20a3f9e61779462285003ca03dae654693043/TauCeti/Logic/Equiv/Fin/Basic.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Logic/Equiv/Fin/ProdFin.lean`](https://github.com/TauCetiProject/TauCeti/blob/60d20a3f9e61779462285003ca03dae654693043/TauCeti/Logic/Equiv/Fin/ProdFin.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Logic/Equiv/Fin/Rotate.lean`](https://github.com/TauCetiProject/TauCeti/blob/60d20a3f9e61779462285003ca03dae654693043/TauCeti/Logic/Equiv/Fin/Rotate.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Logic/Equiv/List.lean`](https://github.com/TauCetiProject/TauCeti/blob/60d20a3f9e61779462285003ca03dae654693043/TauCeti/Logic/Equiv/List.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Logic/Equiv/Option.lean`](https://github.com/TauCetiProject/TauCeti/blob/60d20a3f9e61779462285003ca03dae654693043/TauCeti/Logic/Equiv/Option.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Logic/Equiv/PartialEquiv.lean`](https://github.com/TauCetiProject/TauCeti/blob/60d20a3f9e61779462285003ca03dae654693043/TauCeti/Logic/Equiv/PartialEquiv.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Logic/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/f55e3bd6b47cc7c07822fbe7aeca57efcf54ec92/TauCeti/Logic/Basic.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Logic/ChainConnected.lean`](https://github.com/TauCetiProject/TauCeti/blob/f55e3bd6b47cc7c07822fbe7aeca57efcf54ec92/TauCeti/Logic/ChainConnected.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Logic/Embedding/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/f55e3bd6b47cc7c07822fbe7aeca57efcf54ec92/TauCeti/Logic/Embedding/Basic.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Logic/Encodable/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/f55e3bd6b47cc7c07822fbe7aeca57efcf54ec92/TauCeti/Logic/Encodable/Basic.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Logic/Equiv/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/f55e3bd6b47cc7c07822fbe7aeca57efcf54ec92/TauCeti/Logic/Equiv/Basic.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Logic/Equiv/BitFlip.lean`](https://github.com/TauCetiProject/TauCeti/blob/f55e3bd6b47cc7c07822fbe7aeca57efcf54ec92/TauCeti/Logic/Equiv/BitFlip.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Logic/Equiv/Fin/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/f55e3bd6b47cc7c07822fbe7aeca57efcf54ec92/TauCeti/Logic/Equiv/Fin/Basic.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Logic/Equiv/Fin/ProdFin.lean`](https://github.com/TauCetiProject/TauCeti/blob/f55e3bd6b47cc7c07822fbe7aeca57efcf54ec92/TauCeti/Logic/Equiv/Fin/ProdFin.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Logic/Equiv/Fin/Rotate.lean`](https://github.com/TauCetiProject/TauCeti/blob/f55e3bd6b47cc7c07822fbe7aeca57efcf54ec92/TauCeti/Logic/Equiv/Fin/Rotate.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Logic/Equiv/List.lean`](https://github.com/TauCetiProject/TauCeti/blob/f55e3bd6b47cc7c07822fbe7aeca57efcf54ec92/TauCeti/Logic/Equiv/List.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Logic/Equiv/Option.lean`](https://github.com/TauCetiProject/TauCeti/blob/f55e3bd6b47cc7c07822fbe7aeca57efcf54ec92/TauCeti/Logic/Equiv/Option.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Logic/Equiv/PartialEquiv.lean`](https://github.com/TauCetiProject/TauCeti/blob/f55e3bd6b47cc7c07822fbe7aeca57efcf54ec92/TauCeti/Logic/Equiv/PartialEquiv.lean)

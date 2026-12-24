@@ -2,8 +2,8 @@
 
 Quantum circuits, quantum information theory, quantum error correction, and quantum algorithms.
 
-- **Total Formal Files:** `38,801`
-- **Contributing Repositories:** `182`
+- **Total Formal Files:** `38,878`
+- **Contributing Repositories:** `188`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain quantum-computation-info`
 
 ## Contributing Repositories
@@ -11,7 +11,7 @@ Quantum circuits, quantum information theory, quantum error correction, and quan
 |---|---:|---:|---|
 | [`quantum-atlas-ai/qatlib`](../by-repo/quantum-atlas-ai__qatlib.md) | 10,969 | 10,969 | `3ddfa827` |
 | [`QudeLeap/Lean-QuantumAlg`](../by-repo/QudeLeap__Lean-QuantumAlg.md) | 9,026 | 9,026 | `0ba5afae` |
-| [`LionSR/QICLean`](../by-repo/LionSR__QICLean.md) | 2,150 | 2,150 | `7bde791f` |
+| [`LionSR/QICLean`](../by-repo/LionSR__QICLean.md) | 2,150 | 2,150 | `1fc61bee` |
 | [`VerifiedQC/ForShor`](../by-repo/VerifiedQC__ForShor.md) | 1,688 | 1,963 | `1c34d96e` |
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 1,580 | 303,979 | `431c6fbf` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,562 | 175,187 | `7cbf7a0c` |
@@ -21,7 +21,7 @@ Quantum circuits, quantum information theory, quantum error correction, and quan
 | [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | 650 | 93,940 | `0c663552` |
 | [`DakeBU/QuantumComputinglib-QuantumComputingBench`](../by-repo/DakeBU__QuantumComputinglib-QuantumComputingBench.md) | 516 | 516 | `795b07ef` |
 | [`michael-haufschild-gib/hgt`](../by-repo/michael-haufschild-gib__hgt.md) | 469 | 74,398 | `1bfed6b6` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 425 | 119,835 | `c95030b1` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 425 | 119,879 | `f835be4c` |
 | [`Timeroot/Lean-QuantumInfo`](../by-repo/Timeroot__Lean-QuantumInfo.md) | 410 | 410 | `94d3fdd8` |
 | [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 378 | 348,176 | `fe75ceca` |
 | [`Imine20/critical-depth-for-the-infinite-logical-set`](../by-repo/Imine20__critical-depth-for-the-infinite-logical-set.md) | 321 | 402 | `2011fff1` |
@@ -45,7 +45,7 @@ Quantum circuits, quantum information theory, quantum error correction, and quan
 | `Development` | 595 |
 | `formal` | 569 |
 | `CFSG` | 462 |
-| `Root` | 432 |
+| `Root` | 434 |
 | `LeanPool` | 425 |
 | `QuantumLib` | 408 |
 | `Theory` | 355 |

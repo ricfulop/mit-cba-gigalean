@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/scilean/NumLeanAD
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`lean_zulip`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `afcc90f4da1c47496841484c0a5344abc2a74b7d`
+- **Pinned Commit (`main`):** `03f8477e0a99fe973ae4e5e2e2696a3fcca9bfd0`
 - **Formal Proof Files:** `301` (out of `378` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/scilean__NumLeanAD.jsonl.gz` (3.5 KB)
-- **Upstream Git Size:** `4.16 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-17T07:48:33Z`
+- **Upstream Git Size:** `4.22 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-24T06:44:45Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Project announcements).
 
 ## Agent Commands
@@ -55,21 +55,21 @@ python3 scripts/gigalean.py fetch scilean/NumLeanAD --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`NumLeanADKernel/Site/ModuleExample.lean`](https://github.com/scilean/NumLeanAD/blob/afcc90f4da1c47496841484c0a5344abc2a74b7d/NumLeanADKernel/Site/ModuleExample.lean)
-- `algebra`: [`NumLeanADKernel/Site/ModuleExampleTest.lean`](https://github.com/scilean/NumLeanAD/blob/afcc90f4da1c47496841484c0a5344abc2a74b7d/NumLeanADKernel/Site/ModuleExampleTest.lean)
-- `analysis`: [`NumLeanAD/Analysis/IsContinuousLinearMap.lean`](https://github.com/scilean/NumLeanAD/blob/afcc90f4da1c47496841484c0a5344abc2a74b7d/NumLeanAD/Analysis/IsContinuousLinearMap.lean)
-- `analysis`: [`NumLeanAD/Mathlib/Analysis/BoundedBilinear.lean`](https://github.com/scilean/NumLeanAD/blob/afcc90f4da1c47496841484c0a5344abc2a74b7d/NumLeanAD/Mathlib/Analysis/BoundedBilinear.lean)
-- `category-theory`: [`NumLeanAD/AD/Monad/Fwd.lean`](https://github.com/scilean/NumLeanAD/blob/afcc90f4da1c47496841484c0a5344abc2a74b7d/NumLeanAD/AD/Monad/Fwd.lean)
-- `category-theory`: [`NumLeanAD/AD/Monad/Ref.lean`](https://github.com/scilean/NumLeanAD/blob/afcc90f4da1c47496841484c0a5344abc2a74b7d/NumLeanAD/AD/Monad/Ref.lean)
-- `category-theory`: [`NumLeanAD/AD/Monad/Rev.lean`](https://github.com/scilean/NumLeanAD/blob/afcc90f4da1c47496841484c0a5344abc2a74b7d/NumLeanAD/AD/Monad/Rev.lean)
-- `computer-science-verification`: [`NumLeanAD/AD/HasFwdFDeriv/Lambda.lean`](https://github.com/scilean/NumLeanAD/blob/afcc90f4da1c47496841484c0a5344abc2a74b7d/NumLeanAD/AD/HasFwdFDeriv/Lambda.lean)
-- `computer-science-verification`: [`NumLeanAD/AD/HasRevFDeriv/Lambda.lean`](https://github.com/scilean/NumLeanAD/blob/afcc90f4da1c47496841484c0a5344abc2a74b7d/NumLeanAD/AD/HasRevFDeriv/Lambda.lean)
-- `computer-science-verification`: [`NumLeanAD/AD/HasVecFwdFDeriv/Lambda.lean`](https://github.com/scilean/NumLeanAD/blob/afcc90f4da1c47496841484c0a5344abc2a74b7d/NumLeanAD/AD/HasVecFwdFDeriv/Lambda.lean)
-- `formalized-papers-general`: [`Benchmarks/FinIndexBench.lean`](https://github.com/scilean/NumLeanAD/blob/afcc90f4da1c47496841484c0a5344abc2a74b7d/Benchmarks/FinIndexBench.lean)
-- `formalized-papers-general`: [`Benchmarks/NumLeanADGradBench.lean`](https://github.com/scilean/NumLeanAD/blob/afcc90f4da1c47496841484c0a5344abc2a74b7d/Benchmarks/NumLeanADGradBench.lean)
-- `formalized-papers-general`: [`Benchmarks/NumLeanADGradBench/Ba.lean`](https://github.com/scilean/NumLeanAD/blob/afcc90f4da1c47496841484c0a5344abc2a74b7d/Benchmarks/NumLeanADGradBench/Ba.lean)
-- `linear-representation`: [`NumLeanAD/Rules/NumLean/SmallTensor/Basic.lean`](https://github.com/scilean/NumLeanAD/blob/afcc90f4da1c47496841484c0a5344abc2a74b7d/NumLeanAD/Rules/NumLean/SmallTensor/Basic.lean)
-- `linear-representation`: [`NumLeanAD/Rules/NumLean/SmallTensor/Rules.lean`](https://github.com/scilean/NumLeanAD/blob/afcc90f4da1c47496841484c0a5344abc2a74b7d/NumLeanAD/Rules/NumLean/SmallTensor/Rules.lean)
-- `linear-representation`: [`NumLeanAD/Rules/NumLean/TensorOps.lean`](https://github.com/scilean/NumLeanAD/blob/afcc90f4da1c47496841484c0a5344abc2a74b7d/NumLeanAD/Rules/NumLean/TensorOps.lean)
-- `optimization-numerical`: [`Benchmarks/NumLeanADGradBench/GradientDescent.lean`](https://github.com/scilean/NumLeanAD/blob/afcc90f4da1c47496841484c0a5344abc2a74b7d/Benchmarks/NumLeanADGradBench/GradientDescent.lean)
-- `optimization-numerical`: [`Benchmarks/scilean/LLSQ.lean`](https://github.com/scilean/NumLeanAD/blob/afcc90f4da1c47496841484c0a5344abc2a74b7d/Benchmarks/scilean/LLSQ.lean)
+- `algebra`: [`NumLeanADKernel/Site/ModuleExample.lean`](https://github.com/scilean/NumLeanAD/blob/03f8477e0a99fe973ae4e5e2e2696a3fcca9bfd0/NumLeanADKernel/Site/ModuleExample.lean)
+- `algebra`: [`NumLeanADKernel/Site/ModuleExampleTest.lean`](https://github.com/scilean/NumLeanAD/blob/03f8477e0a99fe973ae4e5e2e2696a3fcca9bfd0/NumLeanADKernel/Site/ModuleExampleTest.lean)
+- `analysis`: [`NumLeanAD/Analysis/IsContinuousLinearMap.lean`](https://github.com/scilean/NumLeanAD/blob/03f8477e0a99fe973ae4e5e2e2696a3fcca9bfd0/NumLeanAD/Analysis/IsContinuousLinearMap.lean)
+- `analysis`: [`NumLeanAD/Mathlib/Analysis/BoundedBilinear.lean`](https://github.com/scilean/NumLeanAD/blob/03f8477e0a99fe973ae4e5e2e2696a3fcca9bfd0/NumLeanAD/Mathlib/Analysis/BoundedBilinear.lean)
+- `category-theory`: [`NumLeanAD/AD/Monad/Fwd.lean`](https://github.com/scilean/NumLeanAD/blob/03f8477e0a99fe973ae4e5e2e2696a3fcca9bfd0/NumLeanAD/AD/Monad/Fwd.lean)
+- `category-theory`: [`NumLeanAD/AD/Monad/Ref.lean`](https://github.com/scilean/NumLeanAD/blob/03f8477e0a99fe973ae4e5e2e2696a3fcca9bfd0/NumLeanAD/AD/Monad/Ref.lean)
+- `category-theory`: [`NumLeanAD/AD/Monad/Rev.lean`](https://github.com/scilean/NumLeanAD/blob/03f8477e0a99fe973ae4e5e2e2696a3fcca9bfd0/NumLeanAD/AD/Monad/Rev.lean)
+- `computer-science-verification`: [`NumLeanAD/AD/HasFwdFDeriv/Lambda.lean`](https://github.com/scilean/NumLeanAD/blob/03f8477e0a99fe973ae4e5e2e2696a3fcca9bfd0/NumLeanAD/AD/HasFwdFDeriv/Lambda.lean)
+- `computer-science-verification`: [`NumLeanAD/AD/HasRevFDeriv/Lambda.lean`](https://github.com/scilean/NumLeanAD/blob/03f8477e0a99fe973ae4e5e2e2696a3fcca9bfd0/NumLeanAD/AD/HasRevFDeriv/Lambda.lean)
+- `computer-science-verification`: [`NumLeanAD/AD/HasVecFwdFDeriv/Lambda.lean`](https://github.com/scilean/NumLeanAD/blob/03f8477e0a99fe973ae4e5e2e2696a3fcca9bfd0/NumLeanAD/AD/HasVecFwdFDeriv/Lambda.lean)
+- `formalized-papers-general`: [`Benchmarks/FinIndexBench.lean`](https://github.com/scilean/NumLeanAD/blob/03f8477e0a99fe973ae4e5e2e2696a3fcca9bfd0/Benchmarks/FinIndexBench.lean)
+- `formalized-papers-general`: [`Benchmarks/NumLeanADGradBench.lean`](https://github.com/scilean/NumLeanAD/blob/03f8477e0a99fe973ae4e5e2e2696a3fcca9bfd0/Benchmarks/NumLeanADGradBench.lean)
+- `formalized-papers-general`: [`Benchmarks/NumLeanADGradBench/Ba.lean`](https://github.com/scilean/NumLeanAD/blob/03f8477e0a99fe973ae4e5e2e2696a3fcca9bfd0/Benchmarks/NumLeanADGradBench/Ba.lean)
+- `linear-representation`: [`NumLeanAD/Rules/NumLean/SmallTensor/Basic.lean`](https://github.com/scilean/NumLeanAD/blob/03f8477e0a99fe973ae4e5e2e2696a3fcca9bfd0/NumLeanAD/Rules/NumLean/SmallTensor/Basic.lean)
+- `linear-representation`: [`NumLeanAD/Rules/NumLean/SmallTensor/Rules.lean`](https://github.com/scilean/NumLeanAD/blob/03f8477e0a99fe973ae4e5e2e2696a3fcca9bfd0/NumLeanAD/Rules/NumLean/SmallTensor/Rules.lean)
+- `linear-representation`: [`NumLeanAD/Rules/NumLean/TensorOps.lean`](https://github.com/scilean/NumLeanAD/blob/03f8477e0a99fe973ae4e5e2e2696a3fcca9bfd0/NumLeanAD/Rules/NumLean/TensorOps.lean)
+- `optimization-numerical`: [`Benchmarks/NumLeanADGradBench/GradientDescent.lean`](https://github.com/scilean/NumLeanAD/blob/03f8477e0a99fe973ae4e5e2e2696a3fcca9bfd0/Benchmarks/NumLeanADGradBench/GradientDescent.lean)
+- `optimization-numerical`: [`Benchmarks/scilean/LLSQ.lean`](https://github.com/scilean/NumLeanAD/blob/03f8477e0a99fe973ae4e5e2e2696a3fcca9bfd0/Benchmarks/scilean/LLSQ.lean)

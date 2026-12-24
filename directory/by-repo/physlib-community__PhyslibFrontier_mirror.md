@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/physlib-community/PhyslibFrontier_mirror
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`lean_zulip`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `689830c94cdbe6792fca64f43221fce58f2e138f`
-- **Formal Proof Files:** `199` (out of `232` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/physlib-community__PhyslibFrontier_mirror.jsonl.gz` (3.6 KB)
-- **Upstream Git Size:** `1.61 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-24T06:12:11Z`
+- **Pinned Commit (`main`):** `26d950439f8fc38bf2dd9ffe9a9e53875ea7547a`
+- **Formal Proof Files:** `208` (out of `241` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/physlib-community__PhyslibFrontier_mirror.jsonl.gz` (3.7 KB)
+- **Upstream Git Size:** `2.35 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-24T11:54:49Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Physlib).
 
 ## Agent Commands
@@ -18,9 +18,9 @@ python3 scripts/gigalean.py fetch physlib-community/PhyslibFrontier_mirror --des
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 166 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 173 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 16 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 15 |
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 14 |
 | [`analysis`](../by-domain/analysis.md) | 1 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 1 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 1 |
@@ -29,9 +29,9 @@ python3 scripts/gigalean.py fetch physlib-community/PhyslibFrontier_mirror --des
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `theoretical-physics-quantum-gravity` | `PhyslibFrontier` | 166 |
+| `theoretical-physics-quantum-gravity` | `PhyslibFrontier` | 173 |
+| `tactics-meta-infrastructure` | `PhyslibFrontier` | 16 |
 | `formalized-papers-general` | `PhyslibFrontier` | 14 |
-| `tactics-meta-infrastructure` | `PhyslibFrontier` | 14 |
 | `formalized-papers-general` | `Root` | 1 |
 | `linear-representation` | `PhyslibFrontier` | 1 |
 | `geometry-topology` | `PhyslibFrontier` | 1 |
@@ -40,16 +40,16 @@ python3 scripts/gigalean.py fetch physlib-community/PhyslibFrontier_mirror --des
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`PhyslibFrontier/SpaceAndTime/SpaceTime/PlaneWave.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/689830c94cdbe6792fca64f43221fce58f2e138f/PhyslibFrontier/SpaceAndTime/SpaceTime/PlaneWave.lean)
-- `formalized-papers-general`: [`PhyslibFrontier.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/689830c94cdbe6792fca64f43221fce58f2e138f/PhyslibFrontier.lean)
-- `formalized-papers-general`: [`PhyslibFrontier/Basic.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/689830c94cdbe6792fca64f43221fce58f2e138f/PhyslibFrontier/Basic.lean)
-- `formalized-papers-general`: [`PhyslibFrontier/Particles/BeyondTheStandardModel/SemisimpleExtension/Basic.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/689830c94cdbe6792fca64f43221fce58f2e138f/PhyslibFrontier/Particles/BeyondTheStandardModel/SemisimpleExtension/Basic.lean)
-- `geometry-topology`: [`PhyslibFrontier/SpaceAndTime/Space/SymplecticForm.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/689830c94cdbe6792fca64f43221fce58f2e138f/PhyslibFrontier/SpaceAndTime/Space/SymplecticForm.lean)
-- `linear-representation`: [`PhyslibFrontier/Particles/StandardModel/ColorWeakRepresentation.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/689830c94cdbe6792fca64f43221fce58f2e138f/PhyslibFrontier/Particles/StandardModel/ColorWeakRepresentation.lean)
-- `probability-statistics`: [`PhyslibFrontier/SpaceAndTime/Space/VacuumCovariance.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/689830c94cdbe6792fca64f43221fce58f2e138f/PhyslibFrontier/SpaceAndTime/Space/VacuumCovariance.lean)
-- `tactics-meta-infrastructure`: [`PhyslibFrontier/Mathematics/ForMathlib/Analysis/Normed/Algebra/Exponential.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/689830c94cdbe6792fca64f43221fce58f2e138f/PhyslibFrontier/Mathematics/ForMathlib/Analysis/Normed/Algebra/Exponential.lean)
-- `tactics-meta-infrastructure`: [`PhyslibFrontier/Mathematics/ForMathlib/Analysis/SpecialFunctions/Complex/Circle.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/689830c94cdbe6792fca64f43221fce58f2e138f/PhyslibFrontier/Mathematics/ForMathlib/Analysis/SpecialFunctions/Complex/Circle.lean)
-- `tactics-meta-infrastructure`: [`PhyslibFrontier/Mathematics/ForMathlib/BigOperators/Fin.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/689830c94cdbe6792fca64f43221fce58f2e138f/PhyslibFrontier/Mathematics/ForMathlib/BigOperators/Fin.lean)
-- `theoretical-physics-quantum-gravity`: [`PhyslibFrontier/ClassicalMechanics/HamiltonianMechanics/LinearObservable.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/689830c94cdbe6792fca64f43221fce58f2e138f/PhyslibFrontier/ClassicalMechanics/HamiltonianMechanics/LinearObservable.lean)
-- `theoretical-physics-quantum-gravity`: [`PhyslibFrontier/Electromagnetism/Dynamics/CurrentDensity.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/689830c94cdbe6792fca64f43221fce58f2e138f/PhyslibFrontier/Electromagnetism/Dynamics/CurrentDensity.lean)
-- `theoretical-physics-quantum-gravity`: [`PhyslibFrontier/Electromagnetism/Dynamics/EnergyDensity.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/689830c94cdbe6792fca64f43221fce58f2e138f/PhyslibFrontier/Electromagnetism/Dynamics/EnergyDensity.lean)
+- `analysis`: [`PhyslibFrontier/SpaceAndTime/SpaceTime/PlaneWave.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/26d950439f8fc38bf2dd9ffe9a9e53875ea7547a/PhyslibFrontier/SpaceAndTime/SpaceTime/PlaneWave.lean)
+- `formalized-papers-general`: [`PhyslibFrontier.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/26d950439f8fc38bf2dd9ffe9a9e53875ea7547a/PhyslibFrontier.lean)
+- `formalized-papers-general`: [`PhyslibFrontier/Basic.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/26d950439f8fc38bf2dd9ffe9a9e53875ea7547a/PhyslibFrontier/Basic.lean)
+- `formalized-papers-general`: [`PhyslibFrontier/Particles/BeyondTheStandardModel/SemisimpleExtension/Basic.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/26d950439f8fc38bf2dd9ffe9a9e53875ea7547a/PhyslibFrontier/Particles/BeyondTheStandardModel/SemisimpleExtension/Basic.lean)
+- `geometry-topology`: [`PhyslibFrontier/SpaceAndTime/Space/SymplecticForm.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/26d950439f8fc38bf2dd9ffe9a9e53875ea7547a/PhyslibFrontier/SpaceAndTime/Space/SymplecticForm.lean)
+- `linear-representation`: [`PhyslibFrontier/Particles/StandardModel/ColorWeakRepresentation.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/26d950439f8fc38bf2dd9ffe9a9e53875ea7547a/PhyslibFrontier/Particles/StandardModel/ColorWeakRepresentation.lean)
+- `probability-statistics`: [`PhyslibFrontier/SpaceAndTime/Space/VacuumCovariance.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/26d950439f8fc38bf2dd9ffe9a9e53875ea7547a/PhyslibFrontier/SpaceAndTime/Space/VacuumCovariance.lean)
+- `tactics-meta-infrastructure`: [`PhyslibFrontier/Mathematics/ForMathlib/Analysis/Normed/Algebra/Exponential.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/26d950439f8fc38bf2dd9ffe9a9e53875ea7547a/PhyslibFrontier/Mathematics/ForMathlib/Analysis/Normed/Algebra/Exponential.lean)
+- `tactics-meta-infrastructure`: [`PhyslibFrontier/Mathematics/ForMathlib/Analysis/Normed/Algebra/MatrixExponential.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/26d950439f8fc38bf2dd9ffe9a9e53875ea7547a/PhyslibFrontier/Mathematics/ForMathlib/Analysis/Normed/Algebra/MatrixExponential.lean)
+- `tactics-meta-infrastructure`: [`PhyslibFrontier/Mathematics/ForMathlib/Analysis/SpecialFunctions/Complex/Circle.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/26d950439f8fc38bf2dd9ffe9a9e53875ea7547a/PhyslibFrontier/Mathematics/ForMathlib/Analysis/SpecialFunctions/Complex/Circle.lean)
+- `theoretical-physics-quantum-gravity`: [`PhyslibFrontier/ClassicalMechanics/HamiltonianMechanics/LinearObservable.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/26d950439f8fc38bf2dd9ffe9a9e53875ea7547a/PhyslibFrontier/ClassicalMechanics/HamiltonianMechanics/LinearObservable.lean)
+- `theoretical-physics-quantum-gravity`: [`PhyslibFrontier/Electromagnetism/Dynamics/CurrentDensity.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/26d950439f8fc38bf2dd9ffe9a9e53875ea7547a/PhyslibFrontier/Electromagnetism/Dynamics/CurrentDensity.lean)
+- `theoretical-physics-quantum-gravity`: [`PhyslibFrontier/Electromagnetism/Dynamics/EnergyDensity.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/26d950439f8fc38bf2dd9ffe9a9e53875ea7547a/PhyslibFrontier/Electromagnetism/Dynamics/EnergyDensity.lean)

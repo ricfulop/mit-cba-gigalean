@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/dyzz/erdos-361
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a27274845ab5c3d995cc07c37b3219f3b29c5247`
+- **Pinned Commit (`main`):** `a6f1cc637408bac7e906f5e69b8e52cfbca57e75`
 - **Formal Proof Files:** `135` (out of `145` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dyzz__erdos-361.jsonl.gz` (1.9 KB)
-- **Upstream Git Size:** `5.14 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-17T07:09:03Z`
+- **Upstream Git Size:** `5.15 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-24T07:33:47Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem 361 — asymptotics for sets avoiding a prescribed subset sum.
 
 ## Agent Commands
@@ -46,18 +46,18 @@ python3 scripts/gigalean.py fetch dyzz/erdos-361 --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`E361/Erdos361/Layered/Interface/MultiSourceAlgebra.lean`](https://github.com/dyzz/erdos-361/blob/a27274845ab5c3d995cc07c37b3219f3b29c5247/E361/Erdos361/Layered/Interface/MultiSourceAlgebra.lean)
-- `algebra`: [`E361/Erdos361/W0/CarrierAlgebra.lean`](https://github.com/dyzz/erdos-361/blob/a27274845ab5c3d995cc07c37b3219f3b29c5247/E361/Erdos361/W0/CarrierAlgebra.lean)
-- `algebraic-geometry`: [`CoreJia/Erdos361/Paper/SafeDivisor.lean`](https://github.com/dyzz/erdos-361/blob/a27274845ab5c3d995cc07c37b3219f3b29c5247/CoreJia/Erdos361/Paper/SafeDivisor.lean)
-- `category-theory`: [`CoreJia/Erdos361/Paper/Abelian.lean`](https://github.com/dyzz/erdos-361/blob/a27274845ab5c3d995cc07c37b3219f3b29c5247/CoreJia/Erdos361/Paper/Abelian.lean)
-- `combinatorics`: [`Challenge.lean`](https://github.com/dyzz/erdos-361/blob/a27274845ab5c3d995cc07c37b3219f3b29c5247/Challenge.lean)
-- `combinatorics`: [`CoreJia/Erdos361/Layered/Common/CoreJiaR7Bridge.lean`](https://github.com/dyzz/erdos-361/blob/a27274845ab5c3d995cc07c37b3219f3b29c5247/CoreJia/Erdos361/Layered/Common/CoreJiaR7Bridge.lean)
-- `combinatorics`: [`CoreJia/Erdos361/Layered/Common/CoreJiaR7DenseRows.lean`](https://github.com/dyzz/erdos-361/blob/a27274845ab5c3d995cc07c37b3219f3b29c5247/CoreJia/Erdos361/Layered/Common/CoreJiaR7DenseRows.lean)
-- `information-game-theory`: [`E361/Erdos361/Layered/Interface/CircleCapacity.lean`](https://github.com/dyzz/erdos-361/blob/a27274845ab5c3d995cc07c37b3219f3b29c5247/E361/Erdos361/Layered/Interface/CircleCapacity.lean)
-- `measure-dynamics`: [`CoreJia/Erdos361/Layered/Upper/Borel.lean`](https://github.com/dyzz/erdos-361/blob/a27274845ab5c3d995cc07c37b3219f3b29c5247/CoreJia/Erdos361/Layered/Upper/Borel.lean)
-- `number-theory`: [`CoreJia/Erdos361/Paper/SmallPrimeDense.lean`](https://github.com/dyzz/erdos-361/blob/a27274845ab5c3d995cc07c37b3219f3b29c5247/CoreJia/Erdos361/Paper/SmallPrimeDense.lean)
-- `number-theory`: [`CoreJia/Erdos361/Paper/SmallPrimeSparse.lean`](https://github.com/dyzz/erdos-361/blob/a27274845ab5c3d995cc07c37b3219f3b29c5247/CoreJia/Erdos361/Paper/SmallPrimeSparse.lean)
-- `number-theory`: [`E361/Erdos361/W0/QuadraticGrowth.lean`](https://github.com/dyzz/erdos-361/blob/a27274845ab5c3d995cc07c37b3219f3b29c5247/E361/Erdos361/W0/QuadraticGrowth.lean)
-- `quantum-computation-info`: [`E361/Erdos361/Layered/Interface/HalfStabilizerQuotient.lean`](https://github.com/dyzz/erdos-361/blob/a27274845ab5c3d995cc07c37b3219f3b29c5247/E361/Erdos361/Layered/Interface/HalfStabilizerQuotient.lean)
-- `tensors-ml-gpu`: [`CoreJia/Erdos361/Paper/KernelTwo.lean`](https://github.com/dyzz/erdos-361/blob/a27274845ab5c3d995cc07c37b3219f3b29c5247/CoreJia/Erdos361/Paper/KernelTwo.lean)
-- `tensors-ml-gpu`: [`CoreJia/Erdos361/Paper/KernelTwoNum.lean`](https://github.com/dyzz/erdos-361/blob/a27274845ab5c3d995cc07c37b3219f3b29c5247/CoreJia/Erdos361/Paper/KernelTwoNum.lean)
+- `algebra`: [`E361/Erdos361/Layered/Interface/MultiSourceAlgebra.lean`](https://github.com/dyzz/erdos-361/blob/a6f1cc637408bac7e906f5e69b8e52cfbca57e75/E361/Erdos361/Layered/Interface/MultiSourceAlgebra.lean)
+- `algebra`: [`E361/Erdos361/W0/CarrierAlgebra.lean`](https://github.com/dyzz/erdos-361/blob/a6f1cc637408bac7e906f5e69b8e52cfbca57e75/E361/Erdos361/W0/CarrierAlgebra.lean)
+- `algebraic-geometry`: [`CoreJia/Erdos361/Paper/SafeDivisor.lean`](https://github.com/dyzz/erdos-361/blob/a6f1cc637408bac7e906f5e69b8e52cfbca57e75/CoreJia/Erdos361/Paper/SafeDivisor.lean)
+- `category-theory`: [`CoreJia/Erdos361/Paper/Abelian.lean`](https://github.com/dyzz/erdos-361/blob/a6f1cc637408bac7e906f5e69b8e52cfbca57e75/CoreJia/Erdos361/Paper/Abelian.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/dyzz/erdos-361/blob/a6f1cc637408bac7e906f5e69b8e52cfbca57e75/Challenge.lean)
+- `combinatorics`: [`CoreJia/Erdos361/Layered/Common/CoreJiaR7Bridge.lean`](https://github.com/dyzz/erdos-361/blob/a6f1cc637408bac7e906f5e69b8e52cfbca57e75/CoreJia/Erdos361/Layered/Common/CoreJiaR7Bridge.lean)
+- `combinatorics`: [`CoreJia/Erdos361/Layered/Common/CoreJiaR7DenseRows.lean`](https://github.com/dyzz/erdos-361/blob/a6f1cc637408bac7e906f5e69b8e52cfbca57e75/CoreJia/Erdos361/Layered/Common/CoreJiaR7DenseRows.lean)
+- `information-game-theory`: [`E361/Erdos361/Layered/Interface/CircleCapacity.lean`](https://github.com/dyzz/erdos-361/blob/a6f1cc637408bac7e906f5e69b8e52cfbca57e75/E361/Erdos361/Layered/Interface/CircleCapacity.lean)
+- `measure-dynamics`: [`CoreJia/Erdos361/Layered/Upper/Borel.lean`](https://github.com/dyzz/erdos-361/blob/a6f1cc637408bac7e906f5e69b8e52cfbca57e75/CoreJia/Erdos361/Layered/Upper/Borel.lean)
+- `number-theory`: [`CoreJia/Erdos361/Paper/SmallPrimeDense.lean`](https://github.com/dyzz/erdos-361/blob/a6f1cc637408bac7e906f5e69b8e52cfbca57e75/CoreJia/Erdos361/Paper/SmallPrimeDense.lean)
+- `number-theory`: [`CoreJia/Erdos361/Paper/SmallPrimeSparse.lean`](https://github.com/dyzz/erdos-361/blob/a6f1cc637408bac7e906f5e69b8e52cfbca57e75/CoreJia/Erdos361/Paper/SmallPrimeSparse.lean)
+- `number-theory`: [`E361/Erdos361/W0/QuadraticGrowth.lean`](https://github.com/dyzz/erdos-361/blob/a6f1cc637408bac7e906f5e69b8e52cfbca57e75/E361/Erdos361/W0/QuadraticGrowth.lean)
+- `quantum-computation-info`: [`E361/Erdos361/Layered/Interface/HalfStabilizerQuotient.lean`](https://github.com/dyzz/erdos-361/blob/a6f1cc637408bac7e906f5e69b8e52cfbca57e75/E361/Erdos361/Layered/Interface/HalfStabilizerQuotient.lean)
+- `tensors-ml-gpu`: [`CoreJia/Erdos361/Paper/KernelTwo.lean`](https://github.com/dyzz/erdos-361/blob/a6f1cc637408bac7e906f5e69b8e52cfbca57e75/CoreJia/Erdos361/Paper/KernelTwo.lean)
+- `tensors-ml-gpu`: [`CoreJia/Erdos361/Paper/KernelTwoNum.lean`](https://github.com/dyzz/erdos-361/blob/a6f1cc637408bac7e906f5e69b8e52cfbca57e75/CoreJia/Erdos361/Paper/KernelTwoNum.lean)
