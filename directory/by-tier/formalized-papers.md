@@ -2,7 +2,7 @@
 
 Standalone machine-checked research papers grouped by period and monograph.
 
-- **Repositories:** `86` | **Total Formal Files:** `482,296`
+- **Repositories:** `86` | **Total Formal Files:** `482,297`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
@@ -21,7 +21,7 @@ Standalone machine-checked research papers grouped by period and monograph.
 | [`kanicoro0/triangle-square-dissection`](../by-repo/kanicoro0__triangle-square-dissection.md) | `lean4` | `curated` | 2,553 | `geometry-topology` | `561802fbc8` |
 | [`google-deepmind/formal-papers-2018`](../by-repo/google-deepmind__formal-papers-2018.md) | `lean4` | `community` | 1,797 | `formalized-papers-general` | `9bd417229e` |
 | [`google-deepmind/formal-papers-2017`](../by-repo/google-deepmind__formal-papers-2017.md) | `lean4` | `community` | 1,196 | `formalized-papers-general` | `f2ea15bd7a` |
-| [`todd866/nine-fourths`](../by-repo/todd866__nine-fourths.md) | `lean4` | `curated` | 1,168 | `tactics-meta-infrastructure` | `dacc6cebb0` |
+| [`todd866/nine-fourths`](../by-repo/todd866__nine-fourths.md) | `lean4` | `curated` | 1,169 | `tactics-meta-infrastructure` | `84642fe531` |
 | [`djachoc/hansen-books-lean`](../by-repo/djachoc__hansen-books-lean.md) | `lean4` | `curated` | 1,165 | `tactics-meta-infrastructure` | `732989cb9d` |
 | [`google-deepmind/formal-papers-2015`](../by-repo/google-deepmind__formal-papers-2015.md) | `lean4` | `community` | 1,106 | `formalized-papers-general` | `eabf051523` |
 | [`google-deepmind/formal-papers-2014`](../by-repo/google-deepmind__formal-papers-2014.md) | `lean4` | `community` | 1,005 | `formalized-papers-general` | `4459a6d58e` |
