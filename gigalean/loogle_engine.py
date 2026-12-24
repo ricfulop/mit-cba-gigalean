@@ -636,7 +636,12 @@ def _get_or_create_repo_id(conn: sqlite3.Connection, repo_name: str, cache: dict
     return rid
 
 
-def _create_decls_schema(conn: sqlite3.Connection, *, with_indexes: bool = True) -> None:
+def _create_decls_schema(
+    conn: sqlite3.Connection,
+    *,
+    with_indexes: bool = True,
+    include_inline_index: bool = True,
+) -> None:
     conn.executescript(
         """
         CREATE TABLE IF NOT EXISTS meta (key TEXT PRIMARY KEY, value TEXT NOT NULL);
@@ -664,7 +669,55 @@ def _create_decls_schema(conn: sqlite3.Connection, *, with_indexes: bool = True)
         );
         """
     )
-    _create_decls_index_schema(conn, with_indexes=with_indexes)
+    if include_inline_index:
+        _create_decls_index_schema(conn, with_indexes=with_indexes)
+
+
+def strip_duplicate_inline_index(db_path: Path, *, vacuum: bool = False) -> dict[str, Any]:
+    """Drop dead duplicate `decls_index` / `decls_repos` tables & indexes from `decls.db`.
+
+    Live serving reads all B-tree indexes, `sorry_files`, and `repo_sorry_stats` from the
+    dedicated immutable `lookup.db` sidecar. Dropping the duplicate tables from `decls.db`
+    reclaims ~40-45 GB of pages immediately (into SQLite's freelist for zero-growth reuse,
+    or physically back to the OS when `vacuum=True`) with zero query or behavioral change.
+    """
+    t0 = time.monotonic()
+    dropped: list[str] = []
+    conn = sqlite3.connect(str(db_path), timeout=120.0, isolation_level=None)
+    try:
+        conn.execute("PRAGMA busy_timeout=120000")
+        existing = {
+            (str(r[0]), str(r[1]))
+            for r in conn.execute("SELECT type, name FROM sqlite_master WHERE type IN ('table', 'index')").fetchall()
+        }
+        drop_targets = [
+            ("index", "idx_decls_repo_qname"),
+            ("index", "idx_decls_qname"),
+            ("index", "idx_decls_short_repo"),
+            ("index", "idx_decls_concl_repo"),
+            ("table", "decls_index"),
+            ("table", "decls_repos"),
+            ("table", "sorry_files"),
+            ("table", "repo_sorry_stats"),
+        ]
+        for typ, name in drop_targets:
+            if (typ, name) in existing:
+                conn.execute(f"DROP {typ.upper()} IF EXISTS {name}")
+                dropped.append(name)
+        if vacuum and dropped:
+            conn.execute("VACUUM")
+        ps = int(conn.execute("PRAGMA page_size").fetchone()[0] or 4096)
+        pc = int(conn.execute("PRAGMA page_count").fetchone()[0] or 0)
+        fc = int(conn.execute("PRAGMA freelist_count").fetchone()[0] or 0)
+    finally:
+        conn.close()
+    return {
+        "dropped_objects": dropped,
+        "db_bytes": ps * pc,
+        "freelist_bytes": ps * fc,
+        "vacuumed": bool(vacuum and dropped),
+        "elapsed_sec": round(time.monotonic() - t0, 2),
+    }
 
 
 def build_lookup_sidecar(
@@ -894,14 +947,14 @@ def build_lookup_sidecar(
     }
 
 
-def init_incremental_decls_db(db_path: Path) -> Path:
+def init_incremental_decls_db(db_path: Path, *, include_inline_index: bool = True) -> Path:
     """Initialize (or open existing) persistent volume SQLite FTS5 declaration DB."""
     db_path.parent.mkdir(parents=True, exist_ok=True)
     conn = sqlite3.connect(str(db_path))
     try:
         conn.execute("PRAGMA journal_mode=WAL")
         conn.execute("PRAGMA synchronous=NORMAL")
-        _create_decls_schema(conn)
+        _create_decls_schema(conn, include_inline_index=include_inline_index)
         conn.execute("INSERT OR REPLACE INTO meta VALUES ('mode', 'volume')")
         conn.commit()
     finally:
@@ -952,6 +1005,8 @@ def upsert_repo_decls(
     head_sha: str | None,
     files_parsed: int,
     decls: Iterable[dict[str, Any]],
+    *,
+    skip_inline_index: bool = False,
 ) -> int:
     """Atomically replace all FTS5 declaration rows for one repo and commit `repo_state` (streaming O(1) RAM)."""
     now = utcnow_iso()
@@ -959,16 +1014,17 @@ def upsert_repo_decls(
     conn = sqlite3.connect(str(db_path), timeout=120.0)
     try:
         conn.execute("PRAGMA synchronous=NORMAL")
-        _create_decls_schema(conn)
-        repo_id = _get_or_create_repo_id(conn, repo)
+        _create_decls_schema(conn, include_inline_index=not skip_inline_index)
+        repo_id = _get_or_create_repo_id(conn, repo) if not skip_inline_index else 0
         if conn.execute("SELECT 1 FROM repo_state WHERE repo = ?", (repo,)).fetchone():
             conn.execute(
                 "DELETE FROM decls_fts WHERE decls_fts MATCH ? AND repo = ?",
                 (_repo_match(repo), repo),
             )
-            conn.execute("DELETE FROM decls_index WHERE repo_id = ?", (repo_id,))
-            conn.execute("DELETE FROM sorry_files WHERE repo = ?", (repo,))
-            conn.execute("DELETE FROM repo_sorry_stats WHERE repo = ?", (repo,))
+            if not skip_inline_index:
+                conn.execute("DELETE FROM decls_index WHERE repo_id = ?", (repo_id,))
+                conn.execute("DELETE FROM sorry_files WHERE repo = ?", (repo,))
+                conn.execute("DELETE FROM repo_sorry_stats WHERE repo = ?", (repo,))
         next_rowid = int(conn.execute("SELECT COALESCE(MAX(rowid), 0) FROM decls_fts").fetchone()[0] or 0)
         fts_batch: list[tuple[Any, ...]] = []
         idx_batch: list[tuple[Any, ...]] = []
@@ -983,12 +1039,14 @@ def upsert_repo_decls(
             path = rec.get("p", "")
             lnum = int(rec.get("l") or 1)
             sf_val = int(rec.get("sf", 1))
-            if sf_val == 0:
+            if not skip_inline_index and sf_val == 0:
                 sorry_decls += 1
                 if path:
                     sorry_by_path[path] = sorry_by_path.get(path, 0) + 1
             attrs_list = list(rec.get("a") or [])
             is_priv = 1 if (rec.get("priv") or "private" in attrs_list) else 0
+            if is_priv and "private" not in attrs_list:
+                attrs_list.append("private")
             fts_batch.append(
                 (
                     next_rowid,
@@ -1006,27 +1064,29 @@ def upsert_repo_decls(
                     " ".join(attrs_list),
                 )
             )
-            idx_batch.append(
-                (
-                    next_rowid,
-                    repo_id,
-                    qname,
-                    _short_name(qname),
-                    kind,
-                    is_priv,
-                    extract_conclusion_head(concl),
-                    sf_val,
+            if not skip_inline_index:
+                idx_batch.append(
+                    (
+                        next_rowid,
+                        repo_id,
+                        qname,
+                        _short_name(qname),
+                        kind,
+                        is_priv,
+                        extract_conclusion_head(concl),
+                        sf_val,
+                    )
                 )
-            )
             if len(fts_batch) >= 10000:
                 conn.executemany(
                     "INSERT INTO decls_fts (rowid, name, kind, type_sig, conclusion, op_tokens, doc, repo, path, domain, line, sorry_free, attrs) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
                     fts_batch,
                 )
-                conn.executemany(
-                    "INSERT INTO decls_index (decl_rowid, repo_id, qualified_name, short_name, kind, is_private, conclusion_head, sorry_free) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
-                    idx_batch,
-                )
+                if not skip_inline_index and idx_batch:
+                    conn.executemany(
+                        "INSERT INTO decls_index (decl_rowid, repo_id, qualified_name, short_name, kind, is_private, conclusion_head, sorry_free) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
+                        idx_batch,
+                    )
                 inserted += len(fts_batch)
                 fts_batch.clear()
                 idx_batch.clear()
@@ -1035,23 +1095,25 @@ def upsert_repo_decls(
                 "INSERT INTO decls_fts (rowid, name, kind, type_sig, conclusion, op_tokens, doc, repo, path, domain, line, sorry_free, attrs) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
                 fts_batch,
             )
-            conn.executemany(
-                "INSERT INTO decls_index (decl_rowid, repo_id, qualified_name, short_name, kind, is_private, conclusion_head, sorry_free) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
-                idx_batch,
-            )
+            if not skip_inline_index and idx_batch:
+                conn.executemany(
+                    "INSERT INTO decls_index (decl_rowid, repo_id, qualified_name, short_name, kind, is_private, conclusion_head, sorry_free) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
+                    idx_batch,
+                )
             inserted += len(fts_batch)
             fts_batch.clear()
             idx_batch.clear()
-        if sorry_by_path:
-            conn.executemany(
-                "INSERT OR REPLACE INTO sorry_files (repo, path, sorry_count) VALUES (?, ?, ?)",
-                [(repo, p, cnt) for p, cnt in sorry_by_path.items()],
-            )
-        if inserted > 0:
-            conn.execute(
-                "INSERT OR REPLACE INTO repo_sorry_stats (repo, total_decls, sorry_decls, sorry_files) VALUES (?, ?, ?, ?)",
-                (repo, inserted, sorry_decls, len(sorry_by_path)),
-            )
+        if not skip_inline_index:
+            if sorry_by_path:
+                conn.executemany(
+                    "INSERT OR REPLACE INTO sorry_files (repo, path, sorry_count) VALUES (?, ?, ?)",
+                    [(repo, p, cnt) for p, cnt in sorry_by_path.items()],
+                )
+            if inserted > 0:
+                conn.execute(
+                    "INSERT OR REPLACE INTO repo_sorry_stats (repo, total_decls, sorry_decls, sorry_files) VALUES (?, ?, ?, ?)",
+                    (repo, inserted, sorry_decls, len(sorry_by_path)),
+                )
         conn.execute(
             "INSERT OR REPLACE INTO repo_state (repo, head_sha, decl_count, files_parsed, updated_at) VALUES (?, ?, ?, ?, ?)",
             (repo, head_sha or "", inserted, int(files_parsed), now),

@@ -1,0 +1,66 @@
+services:
+  gigalean-api:
+    build:
+      context: ../..
+      dockerfile: Dockerfile
+    container_name: gigalean-api
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8420:8420"
+    volumes:
+      - /mnt/gigalean-data:/data
+    environment:
+      PORT: "8420"
+      WEB_CONCURRENCY: "4"
+      GIGALEAN_DECL_CACHE_MAX: "16384"
+      GIGALEAN_DECLS_DB: "/data/gigalean_decls.db"
+      GIGALEAN_REQUIRE_DECLS_VOLUME: "1"
+      GIGALEAN_VBM_DB: "/data/vbm_store.db"
+      GIGALEAN_PROFILES_DB: "/data/gigalean_profiles.db"
+      GIGALEAN_SUBMISSIONS_DIR: "/data/submissions/pending"
+      GIGALEAN_SHARDS_DIR: "/data/shards"
+      GIGALEAN_SNAPSHOT_RELOAD_SEC: "1.0"
+      # 64+ GB RAM host: let OS page cache hold the entire ~45 GB lookup.db in RAM (<2ms p99)
+      GIGALEAN_SQLITE_MMAP_BYTES: "4294967296"
+      GIGALEAN_AUTO_SYNC_DECLS: "1"
+      GIGALEAN_AUTO_SYNC_WORKERS: "4"
+      GIGALEAN_AUTO_SYNC_IO_MIBPS: "250"
+      GIGALEAN_AUTO_SYNC_STARTUP_DELAY_SEC: "15"
+      GIGALEAN_AUTO_SYNC_CLONE_TIMEOUT: "900"
+      GIGALEAN_RATE_LIMIT_ENABLED: "1"
+      GIGALEAN_RATE_LIMIT_READ_RPM: "12000"
+      GIGALEAN_RATE_LIMIT_READ_BURST: "1000"
+      GIGALEAN_RATE_LIMIT_VBM_RPM: "240"
+      GIGALEAN_RATE_LIMIT_VBM_BURST: "60"
+      GIGALEAN_RATE_LIMIT_WRITE_RPM: "24"
+      GIGALEAN_RATE_LIMIT_WRITE_BURST: "10"
+      GIGALEAN_RATE_LIMIT_APIKEY_RPM: "36000"
+      GIGALEAN_RATE_LIMIT_APIKEY_BURST: "3000"
+      GIGALEAN_MCP_MAX_BATCH: "20"
+      GIGALEAN_SQLITE_QUERY_TIMEOUT_SEC: "3.0"
+      GIGALEAN_SCHOLAR_CACHE_HOURS: "72"
+      GIGALEAN_SCHOLAR_DAILY_CAP: "100"
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8420/api/v1/health', timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 45s
+
+  caddy:
+    image: caddy:2-alpine
+    container_name: gigalean-caddy
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - gigalean-api
+
+volumes:
+  caddy_data:
+  caddy_config:

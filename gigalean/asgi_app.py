@@ -247,7 +247,11 @@ class DeclAutoSyncManager:
     def __init__(self, repo_root: Path, decls_db_path: Path) -> None:
         self.repo_root = Path(repo_root).resolve()
         self.decls_db_path = Path(decls_db_path).resolve()
-        self.state_dir = self.decls_db_path.parent
+        # Anchor state/staging/snapshots at the data volume root (never nested inside snapshots/snap-xxx/).
+        base_dir = self.decls_db_path.parent
+        if base_dir.parent.name == "snapshots":
+            base_dir = base_dir.parent.parent
+        self.state_dir = base_dir
         self.staging_dir = self.state_dir / "staging"
         self.staging_db_path = self.staging_dir / "gigalean_decls.staging.db"
         self.snapshots_dir = self.state_dir / "snapshots"

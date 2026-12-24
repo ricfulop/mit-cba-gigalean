@@ -536,7 +536,11 @@ class SnapshotManager:
             if p.is_dir():
                 snap_dir = p.resolve()
         if snap_dir is None and self._explicit_decls_db is not None:
-            cand = self._explicit_decls_db.parent / "snapshots" / "current"
+            # Handle both `/data/gigalean_decls.db` and symlink-resolved `/data/snapshots/snap-xxx/decls.db`
+            base_dir = self._explicit_decls_db.parent
+            if base_dir.parent.name == "snapshots":
+                base_dir = base_dir.parent.parent
+            cand = base_dir / "snapshots" / "current"
             if cand.is_dir():
                 snap_dir = cand.resolve()
 

@@ -40,6 +40,7 @@ from gigalean.loogle_engine import (
     extract_lean_declarations,
     get_indexed_repo_shas,
     init_incremental_decls_db,
+    strip_duplicate_inline_index,
     upsert_repo_decls,
     write_decl_shards,
 )
@@ -479,7 +480,9 @@ def _publish_staging_snapshot(
         },
     )
     activate_snapshot_symlink(snapshots_root, snap_dir)
-    _prune_old_snapshots(snapshots_root, snap_dir, keep_previous=1)
+    free_after = shutil.disk_usage(snapshots_root).free
+    keep_prev = 0 if free_after < 140 * 1024**3 else 1
+    _prune_old_snapshots(snapshots_root, snap_dir, keep_previous=keep_prev)
     return snap_dir
 
 
@@ -492,6 +495,7 @@ def main() -> None:
     parser.add_argument("--db-path", type=Path, default=None, help="Target SQLite DB path (default: .cache/gigalean_decls.db).")
     parser.add_argument("--seed-from", type=Path, default=None, help="Optional read-only source DB to copy into staging before incremental writes.")
     parser.add_argument("--staging-swap", action="store_true", help="Publish completed staging DB + B-tree lookup sidecar via atomic snapshots/current symlink swap.")
+    parser.add_argument("--vacuum-staging", action="store_true", help="Run VACUUM on staging DB after dropping duplicate inline decls_index (only when disk headroom permits).")
     parser.add_argument("--snapshots-dir", type=Path, default=None, help="Snapshots root directory for --staging-swap (default: <db_path.parent>/snapshots).")
     parser.add_argument("--max-workers", type=int, default=8)
     parser.add_argument("--max-files-per-repo", type=int, default=0)
@@ -564,7 +568,30 @@ def main() -> None:
             snapshots_dir=args.snapshots_dir,
         )
         _seed_db_from_existing_shards(repo_root, db_path)
-        init_incremental_decls_db(db_path)
+        skip_inline_idx = bool(args.staging_swap)
+        if skip_inline_idx and db_path.is_file():
+            # Drop any legacy duplicate decls_index + 4 B-tree indexes from decls.db
+            # (all B-tree lookups are served exclusively from the immutable lookup.db sidecar).
+            do_vac = bool(args.vacuum_staging)
+            if do_vac:
+                db_sz = db_path.stat().st_size
+                free_b = shutil.disk_usage(db_path.parent).free
+                if free_b < int(db_sz * 1.15):
+                    print(
+                        f"[compact] Skipping VACUUM (need ~{db_sz*1.15/1e9:.1f} GB free, have {free_b/1e9:.1f} GB); "
+                        "freed pages remain reusable in-place.",
+                        flush=True,
+                    )
+                    do_vac = False
+            cinfo = strip_duplicate_inline_index(db_path, vacuum=do_vac)
+            if cinfo["dropped_objects"]:
+                print(
+                    f"[compact] Dropped duplicate inline index objects {cinfo['dropped_objects']} in "
+                    f"{cinfo['elapsed_sec']}s (freelist={cinfo['freelist_bytes']/1e9:.2f} GB, "
+                    f"db={cinfo['db_bytes']/1e9:.2f} GB, vacuumed={cinfo['vacuumed']})",
+                    flush=True,
+                )
+        init_incremental_decls_db(db_path, include_inline_index=not skip_inline_idx)
         indexed_shas = get_indexed_repo_shas(db_path)
         if os.environ.get("GIGALEAN_REQUIRE_DECLS_VOLUME") == "1" and not indexed_shas:
             raise RuntimeError("Cannot establish incremental baseline. Refusing a full production sync.")
@@ -613,6 +640,7 @@ def main() -> None:
                                 dom_map=dom_map,
                                 default_dom=default_dom,
                             ),
+                            skip_inline_index=skip_inline_idx,
                         )
                     return fn, n_written, nfiles, round(time.monotonic() - wt0, 2), None
                 decls = list(
@@ -625,7 +653,14 @@ def main() -> None:
                     )
                 )
             with db_lock:
-                n_written = upsert_repo_decls(db_path, fn, meta.get("head_sha"), nfiles, decls)
+                n_written = upsert_repo_decls(
+                    db_path,
+                    fn,
+                    meta.get("head_sha"),
+                    nfiles,
+                    decls,
+                    skip_inline_index=skip_inline_idx,
+                )
             return fn, n_written, nfiles, round(time.monotonic() - wt0, 2), None
 
         with concurrent.futures.ThreadPoolExecutor(max_workers=args.max_workers) as ex:

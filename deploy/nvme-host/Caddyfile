@@ -1,0 +1,10 @@
+api.gigalean.org {
+    encode zstd gzip
+    reverse_proxy gigalean-api:8420 {
+        flush_interval -1
+        transport http {
+            read_timeout 120s
+            write_timeout 120s
+        }
+    }
+}

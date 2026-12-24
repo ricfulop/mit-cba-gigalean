@@ -23,6 +23,7 @@ from gigalean.loogle_engine import (
     build_lookup_sidecar,
     extract_lean_declarations,
     scan_lean_sorry,
+    strip_duplicate_inline_index,
     strip_lean_comments_and_strings,
     upsert_repo_decls,
 )
@@ -387,3 +388,77 @@ def test_generate_gharchive_bigquery_sql_contains_expected_filters():
     assert "githubarchive.day.20*" in sql
     assert "lean-toolchain" in sql
     assert "_TABLE_SUFFIX >= '230101'" in sql
+
+
+def test_strip_duplicate_inline_index_preserves_lookup_sidecar_and_privacy(tmp_path: Path):
+    decls_db = tmp_path / "decls.db"
+    lookup_db = tmp_path / "lookup.db"
+
+    # Initial legacy write (includes duplicate inline decls_index)
+    upsert_repo_decls(
+        decls_db,
+        "org/legacy",
+        "11112222",
+        1,
+        [
+            {"r": "org/legacy", "n": "Legacy.pub_thm", "k": "theorem", "t": "True", "c": "True", "p": "A.lean", "l": 1, "d": "algebra", "sf": 1},
+            {"r": "org/legacy", "n": "Legacy.priv_thm", "k": "theorem", "t": "True", "c": "True", "p": "A.lean", "l": 2, "d": "algebra", "sf": 0, "priv": True},
+        ],
+        skip_inline_index=False,
+    )
+    # Strip duplicate inline index & vacuum
+    res = strip_duplicate_inline_index(decls_db, vacuum=True)
+    assert "decls_index" in res["dropped_objects"]
+    assert res["vacuumed"] is True
+
+    # Subsequent write with skip_inline_index=True (staging-swap mode)
+    upsert_repo_decls(
+        decls_db,
+        "org/new",
+        "33334444",
+        1,
+        [
+            {"r": "org/new", "n": "New.priv_helper", "k": "lemma", "t": "True", "c": "True", "p": "B.lean", "l": 3, "d": "algebra", "sf": 1, "priv": True},
+            {"r": "org/new", "n": "New.sorry_thm", "k": "theorem", "t": "False", "c": "False", "p": "B.lean", "l": 8, "d": "algebra", "sf": 0},
+        ],
+        skip_inline_index=True,
+    )
+
+    # Confirm decls.db stays free of duplicate decls_index/decls_repos tables
+    conn = sqlite3.connect(str(decls_db))
+    try:
+        tables = {r[0] for r in conn.execute("SELECT name FROM sqlite_master WHERE type='table'").fetchall()}
+        assert "decls_index" not in tables
+        assert "decls_repos" not in tables
+    finally:
+        conn.close()
+
+    # Confirm lookup.db sidecar rebuilds 100% of decls_index, is_private, sorry_free, sorry_files, repo_sorry_stats
+    build_lookup_sidecar(decls_db, lookup_db, snapshot_id="snap-test")
+    lconn = sqlite3.connect(str(lookup_db))
+    try:
+        rows = dict(
+            (r[0], (r[1], r[2]))
+            for r in lconn.execute("SELECT qualified_name, is_private, sorry_free FROM decls_index").fetchall()
+        )
+        assert rows["Legacy.pub_thm"] == (0, 1)
+        assert rows["Legacy.priv_thm"] == (1, 0)
+        assert rows["New.priv_helper"] == (1, 1)
+        assert rows["New.sorry_thm"] == (0, 0)
+        sf = lconn.execute("SELECT repo, path, sorry_count FROM sorry_files ORDER BY repo").fetchall()
+        assert sf == [("org/legacy", "A.lean", 1), ("org/new", "B.lean", 1)]
+    finally:
+        lconn.close()
+
+
+def test_decl_autosync_anchors_state_dir_outside_snapshots(tmp_path: Path):
+    from gigalean.asgi_app import DeclAutoSyncManager
+
+    snap_dir = tmp_path / "data" / "snapshots" / "snap-abc123"
+    snap_dir.mkdir(parents=True)
+    snap_db = snap_dir / "decls.db"
+    snap_db.write_bytes(b"")
+    mgr = DeclAutoSyncManager(tmp_path, snap_db)
+    assert mgr.state_dir == (tmp_path / "data").resolve()
+    assert mgr.snapshots_dir == (tmp_path / "data" / "snapshots").resolve()
+    assert mgr.staging_dir == (tmp_path / "data" / "staging").resolve()
