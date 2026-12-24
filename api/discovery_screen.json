@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-24T12:26:41Z",
-  "reference_count": 1583,
+  "checked_at_utc": "2026-12-24T18:25:47Z",
+  "reference_count": 1677,
   "repositories": [
     {
       "full_name": "0thernes/erdos-142-atlas",
@@ -668,6 +668,20 @@
       "estimated_jaccard": 0.859375
     },
     {
+      "full_name": "bocowgill/stable-matchings-lower-tail",
+      "head_sha": "33bec25295378a860948f7755db268f8b9197cca",
+      "status": "review_overlap",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-11-27T15:59:15Z",
+      "formal_files": 217,
+      "distinct_files": 217,
+      "source_files": 217,
+      "overlaps": "bocowgill/lennon-pittel",
+      "reference_sha": "cf950d0596591bba912b1568aa394f99986f8191",
+      "estimated_jaccard": 0.953125
+    },
+    {
       "full_name": "braiddynamics/qbd-portal",
       "head_sha": "ce36e544cf89c73e1fce2074778c394e2f76d523",
       "status": "below_threshold",
@@ -929,16 +943,16 @@
     },
     {
       "full_name": "formal-applied-math/mathfinlib",
-      "head_sha": "fddf6a255053c5fe99b3c03f35d20bea0bd52a88",
+      "head_sha": "a16d2065511ec7cf161cc3ca1231fd24818bc009",
       "status": "duplicate",
       "default_branch": "main",
       "stars": 68,
-      "pushed_at": "2026-12-24T12:17:42Z",
-      "formal_files": 1888,
-      "distinct_files": 1888,
-      "source_files": 1888,
+      "pushed_at": "2026-12-24T18:08:14Z",
+      "formal_files": 2008,
+      "distinct_files": 2008,
+      "source_files": 2008,
       "duplicate_of": "formal-applied-math/formal-mathfin",
-      "reference_sha": "fddf6a255053c5fe99b3c03f35d20bea0bd52a88"
+      "reference_sha": "a16d2065511ec7cf161cc3ca1231fd24818bc009"
     },
     {
       "full_name": "fxeqxmulfx/transformer",
@@ -1008,7 +1022,7 @@
       "formal_files": 27952,
       "distinct_files": 27025,
       "source_files": 27025,
-      "failed_rechecks": 39
+      "failed_rechecks": 40
     },
     {
       "full_name": "hodge-computer/sextics",
@@ -1305,6 +1319,20 @@
       "source_files": 530,
       "overlaps": "max-otc/crx-erdos-782",
       "reference_sha": "5963ea671c48632623a740ffb9e18551007b6729",
+      "estimated_jaccard": 0.984375
+    },
+    {
+      "full_name": "maxencefaldor/formal-conjectures",
+      "head_sha": "ea8e3e198ded6fc73efb7f5653b74b28ac4ae1a8",
+      "status": "review_overlap",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-11-27T11:35:47Z",
+      "formal_files": 2200,
+      "distinct_files": 2200,
+      "source_files": 2200,
+      "overlaps": "frido22/formal-conjectures",
+      "reference_sha": "f606af160664c5a10952e9a957b100a1cd45bbeb",
       "estimated_jaccard": 0.984375
     },
     {
@@ -1641,6 +1669,33 @@
       "formal_files": 316,
       "distinct_files": 313,
       "source_files": 313
+    },
+    {
+      "full_name": "wiseguy325/formal-conjectures",
+      "head_sha": "f606af160664c5a10952e9a957b100a1cd45bbeb",
+      "status": "duplicate",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-04T20:14:31Z",
+      "formal_files": 2200,
+      "distinct_files": 2200,
+      "source_files": 2200,
+      "duplicate_of": "frido22/formal-conjectures",
+      "reference_sha": "f606af160664c5a10952e9a957b100a1cd45bbeb"
+    },
+    {
+      "full_name": "xiaocf0610/hickerson-lean",
+      "head_sha": "2012fe1d75b4e17524b119ebb0bbc58f7b889a06",
+      "status": "review_overlap",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-24T13:17:19Z",
+      "formal_files": 921,
+      "distinct_files": 921,
+      "source_files": 122,
+      "overlaps": "alex-berish/maths",
+      "reference_sha": "0e0f23c6a772f68363a1fffc1942779c53d31ef4",
+      "estimated_jaccard": 0.859375
     },
     {
       "full_name": "yang-wc25/global-isometric-embedding-lean",
