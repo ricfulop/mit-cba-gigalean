@@ -2,14 +2,14 @@
 
 GPU/PTX kernel verification, verified neural networks, autograd, tensor compilers, and tensor networks.
 
-- **Total Formal Files:** `197,813`
-- **Contributing Repositories:** `628`
+- **Total Formal Files:** `205,821`
+- **Contributing Repositories:** `656`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain tensors-ml-gpu`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`latticedefect/rh-lean`](../by-repo/latticedefect__rh-lean.md) | 46,792 | 80,183 | `24b531b9` |
+| [`latticedefect/rh-lean`](../by-repo/latticedefect__rh-lean.md) | 54,398 | 89,721 | `b76fcfa5` |
 | [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 26,915 | 83,431 | `bde6f2f4` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 26,860 | 228,491 | `a41915e0` |
 | [`joangorting/lean-danish-law`](../by-repo/joangorting__lean-danish-law.md) | 16,479 | 16,611 | `da4d744d` |
@@ -18,26 +18,26 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | [`TensorLean/TensorLean.proof`](../by-repo/TensorLean__TensorLean.proof.md) | 6,347 | 6,349 | `948dc9e9` |
 | [`kaminskypavel/lean-israeli-law`](../by-repo/kaminskypavel__lean-israeli-law.md) | 6,248 | 6,248 | `f2595bb0` |
 | [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | 3,745 | 93,940 | `0c663552` |
-| [`LionSR/TNLean`](../by-repo/LionSR__TNLean.md) | 3,495 | 3,506 | `cac6d455` |
+| [`LionSR/TNLean`](../by-repo/LionSR__TNLean.md) | 3,495 | 3,506 | `d17a7ee5` |
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 2,192 | 303,979 | `431c6fbf` |
 | [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 1,793 | 348,176 | `fe75ceca` |
 | [`builtin-pb/Lachesis`](../by-repo/builtin-pb__Lachesis.md) | 1,762 | 2,009 | `58e04fcb` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,581 | 175,187 | `7cbf7a0c` |
 | [`formal-math-library/quantum-topology`](../by-repo/formal-math-library__quantum-topology.md) | 1,543 | 356,344 | `4934c65b` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,541 | 119,821 | `01ea6940` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,541 | 119,835 | `c95030b1` |
 | [`silverdavi/lonely-runner-ten-palomar`](../by-repo/silverdavi__lonely-runner-ten-palomar.md) | 1,524 | 1,525 | `13c84483` |
 | [`nuodeng33/open-math-lean-studies`](../by-repo/nuodeng33__open-math-lean-studies.md) | 1,484 | 1,792 | `3f64333b` |
 | [`lean-dojo/TorchLean`](../by-repo/lean-dojo__TorchLean.md) | 1,464 | 1,568 | `4da8d63b` |
-| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 1,303 | 119,783 | `1cd9d65d` |
+| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 1,308 | 120,355 | `182fed3a` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
 | `Silmaril` | 26,195 |
-| `intake` | 21,869 |
+| `intake` | 21,878 |
+| `Ports` | 21,566 |
 | `Certificates` | 17,348 |
 | `DkLaw` | 16,389 |
-| `Ports` | 13,992 |
 | `CFSG` | 11,082 |
 | `SSA` | 9,253 |
 | `global` | 6,288 |
@@ -45,7 +45,7 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | `Theorems` | 4,536 |
 | `Solutions` | 4,188 |
 | `TNLean` | 3,494 |
-| `Vendor` | 2,183 |
+| `Vendor` | 2,206 |
 | `Theory` | 2,114 |
 | `DeepGEMM` | 2,086 |
 | `FA2` | 1,908 |

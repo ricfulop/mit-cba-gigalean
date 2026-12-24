@@ -2,8 +2,8 @@
 
 Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scientific computing.
 
-- **Total Formal Files:** `70,854`
-- **Contributing Repositories:** `581`
+- **Total Formal Files:** `71,021`
+- **Contributing Repositories:** `601`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain optimization-numerical`
 
 ## Contributing Repositories
@@ -19,12 +19,12 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | [`formal-math-library/quantum-topology`](../by-repo/formal-math-library__quantum-topology.md) | 2,334 | 356,344 | `4934c65b` |
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 2,127 | 38,418 | `35194a3e` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,792 | 175,187 | `7cbf7a0c` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,732 | 119,821 | `01ea6940` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,732 | 119,835 | `c95030b1` |
 | [`lean-dojo/FloatLib`](../by-repo/lean-dojo__FloatLib.md) | 1,732 | 2,380 | `fdbbf094` |
-| [`exaspec/leanexe`](../by-repo/exaspec__leanexe.md) | 1,654 | 5,805 | `14e46b3b` |
+| [`exaspec/leanexe`](../by-repo/exaspec__leanexe.md) | 1,668 | 5,848 | `f8cfdc95` |
 | [`competemath/tengoku`](../by-repo/competemath__tengoku.md) | 1,033 | 48,770 | `f36978f2` |
 | [`FractalDevTeam/Principia-Fractalis`](../by-repo/FractalDevTeam__Principia-Fractalis.md) | 781 | 11,206 | `d7e06e6f` |
-| [`iroha1203/AlgebraicArchitectureTheoryV2`](../by-repo/iroha1203__AlgebraicArchitectureTheoryV2.md) | 741 | 13,927 | `db8d5b8e` |
+| [`iroha1203/AlgebraicArchitectureTheoryV2`](../by-repo/iroha1203__AlgebraicArchitectureTheoryV2.md) | 741 | 13,927 | `5613c5c6` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 720 | 43,827 | `f9d1bd91` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 713 | 74,857 | `59c15124` |
 | [`1337isnot1337/alpoge-lean-deobfuscated`](../by-repo/1337isnot1337__alpoge-lean-deobfuscated.md) | 671 | 45,455 | `4519bc8c` |
@@ -44,11 +44,11 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | `openai-math` | 1,812 |
 | `_ports` | 1,798 |
 | `LeanPool` | 1,732 |
-| `Library` | 1,606 |
+| `Library` | 1,620 |
 | `openai` | 1,554 |
 | `Development` | 1,536 |
 | `FloatLib` | 1,535 |
-| `NumericalAnalysis` | 1,470 |
+| `NumericalAnalysis` | 1,471 |
 | `Tengoku` | 1,033 |
 | `lean-eval` | 1,013 |
 | `w1` | 860 |
