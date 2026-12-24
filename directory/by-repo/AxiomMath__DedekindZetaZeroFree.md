@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `15f9d0d31f2336fbc38f8c111e8d3b46e337bfe4`
 - **Formal Proof Files:** `5,528` (out of `5,544` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AxiomMath__DedekindZetaZeroFree.jsonl.gz` (87.2 KB)
-- **Upstream Git Size:** `14.26 MB` | **Stars:** `7` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `14.26 MB` | **Stars:** `8` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-11-26T07:37:03Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 

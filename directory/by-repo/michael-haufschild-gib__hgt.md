@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `1bfed6b6d22d985f6fd34c41fa4413cbaea66b5b`
 - **Formal Proof Files:** `74,398` (out of `74,641` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/michael-haufschild-gib__hgt__part01.jsonl.gz`, `index/repos/michael-haufschild-gib__hgt__part02.jsonl.gz`, `index/repos/michael-haufschild-gib__hgt__part03.jsonl.gz` (1.08 MB)
-- **Upstream Git Size:** `947.19 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `947.19 MB` | **Stars:** `2` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T13:14:24Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 

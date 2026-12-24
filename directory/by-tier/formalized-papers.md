@@ -2,7 +2,7 @@
 
 Standalone machine-checked research papers grouped by period and monograph.
 
-- **Repositories:** `86` | **Total Formal Files:** `482,208`
+- **Repositories:** `86` | **Total Formal Files:** `482,296`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
@@ -17,7 +17,7 @@ Standalone machine-checked research papers grouped by period and monograph.
 | [`anthropics/formal-math`](../by-repo/anthropics__formal-math.md) | `lean4` | `curated` | 6,480 | `formalized-papers-general` | `6bb031d7ec` |
 | [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | `lean4` | `community` | 5,686 | `formalized-papers-general` | `de9e00702b` |
 | [`NousResearch/math-and-science`](../by-repo/NousResearch__math-and-science.md) | `lean4` | `curated` | 3,105 | `tactics-meta-infrastructure` | `02a6933f28` |
-| [`google-deepmind/formal-papers-2019`](../by-repo/google-deepmind__formal-papers-2019.md) | `lean4` | `community` | 2,573 | `formalized-papers-general` | `bb6aee3475` |
+| [`google-deepmind/formal-papers-2019`](../by-repo/google-deepmind__formal-papers-2019.md) | `lean4` | `community` | 2,661 | `formalized-papers-general` | `c355da9aa4` |
 | [`kanicoro0/triangle-square-dissection`](../by-repo/kanicoro0__triangle-square-dissection.md) | `lean4` | `curated` | 2,553 | `geometry-topology` | `561802fbc8` |
 | [`google-deepmind/formal-papers-2018`](../by-repo/google-deepmind__formal-papers-2018.md) | `lean4` | `community` | 1,797 | `formalized-papers-general` | `9bd417229e` |
 | [`google-deepmind/formal-papers-2017`](../by-repo/google-deepmind__formal-papers-2017.md) | `lean4` | `community` | 1,196 | `formalized-papers-general` | `f2ea15bd7a` |

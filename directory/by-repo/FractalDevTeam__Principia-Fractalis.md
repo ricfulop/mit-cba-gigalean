@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `11,206` (out of `13,753` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/FractalDevTeam__Principia-Fractalis.jsonl.gz` (97.5 KB)
 - **Upstream Git Size:** `382.06 MB` | **Stars:** `7` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T08:36:47Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T21:58:55Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
