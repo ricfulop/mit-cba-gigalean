@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c4d6b46ece6b63761f087ccf059ee8182061db67`
 - **Formal Proof Files:** `16` (out of `33` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/xiewenhan228-create__eisenstein-catalan-lean4.jsonl.gz` (415 B)
-- **Upstream Git Size:** `609.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `926.0 KB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-24T12:07:39Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Generalized Signed Catalan Equation over the Eisenstein Integers.
 

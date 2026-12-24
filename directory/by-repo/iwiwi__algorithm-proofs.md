@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `5,364` (out of `5,844` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/iwiwi__algorithm-proofs.jsonl.gz` (58.3 KB)
 - **Upstream Git Size:** `56.01 MB` | **Stars:** `6` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T07:50:10Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T16:25:35Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Comparison sorting with polynomially sublinear excess.
 
 ## Agent Commands

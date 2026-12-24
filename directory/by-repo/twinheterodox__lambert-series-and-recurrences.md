@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/twinheterodox/lambert-series-and-recurrences
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4e1a0117ab855477acc2d3cfe8bb9c389d8e7c9d`
+- **Pinned Commit (`main`):** `e810a22ef26aeef8be0f6deba9850a6bc42669bf`
 - **Formal Proof Files:** `1,797` (out of `2,378` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/twinheterodox__lambert-series-and-recurrences.jsonl.gz` (19.7 KB)
-- **Upstream Git Size:** `12.70 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T04:21:19Z`
+- **Upstream Git Size:** `12.73 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T16:00:33Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (6 entries) — Linear independence of two odd-index Lambert sums.
 
 ## Agent Commands
@@ -46,6 +46,6 @@ python3 scripts/gigalean.py fetch twinheterodox/lambert-series-and-recurrences -
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`algebraic-base-lambert-values/height/lean/LambertHeight.lean`](https://github.com/twinheterodox/lambert-series-and-recurrences/blob/4e1a0117ab855477acc2d3cfe8bb9c389d8e7c9d/algebraic-base-lambert-values/height/lean/LambertHeight.lean)
-- `tactics-meta-infrastructure`: [`algebraic-base-lambert-values/height/lean/LambertHeight/Bounding.lean`](https://github.com/twinheterodox/lambert-series-and-recurrences/blob/4e1a0117ab855477acc2d3cfe8bb9c389d8e7c9d/algebraic-base-lambert-values/height/lean/LambertHeight/Bounding.lean)
-- `tactics-meta-infrastructure`: [`algebraic-base-lambert-values/height/lean/LambertHeight/Cost.lean`](https://github.com/twinheterodox/lambert-series-and-recurrences/blob/4e1a0117ab855477acc2d3cfe8bb9c389d8e7c9d/algebraic-base-lambert-values/height/lean/LambertHeight/Cost.lean)
+- `tactics-meta-infrastructure`: [`algebraic-base-lambert-values/height/lean/LambertHeight.lean`](https://github.com/twinheterodox/lambert-series-and-recurrences/blob/e810a22ef26aeef8be0f6deba9850a6bc42669bf/algebraic-base-lambert-values/height/lean/LambertHeight.lean)
+- `tactics-meta-infrastructure`: [`algebraic-base-lambert-values/height/lean/LambertHeight/Bounding.lean`](https://github.com/twinheterodox/lambert-series-and-recurrences/blob/e810a22ef26aeef8be0f6deba9850a6bc42669bf/algebraic-base-lambert-values/height/lean/LambertHeight/Bounding.lean)
+- `tactics-meta-infrastructure`: [`algebraic-base-lambert-values/height/lean/LambertHeight/Cost.lean`](https://github.com/twinheterodox/lambert-series-and-recurrences/blob/e810a22ef26aeef8be0f6deba9850a6bc42669bf/algebraic-base-lambert-values/height/lean/LambertHeight/Cost.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/ouroboros-natural-density
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3515bdfd73426898f93ab67a0444f0e80517d3ca`
-- **Formal Proof Files:** `42` (out of `62` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `1c5bb41f7459a809a5ad3e1d96ade077c4dab2c8`
+- **Formal Proof Files:** `42` (out of `61` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__ouroboros-natural-density.jsonl.gz` (732 B)
-- **Upstream Git Size:** `595.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-19T08:43:03Z`
+- **Upstream Git Size:** `593.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-24T15:45:13Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Almost-Bounded Orbits in Natural Density for the Decimal Last-Digit Ouroboros Map (with a Lean 4 Formalization for Class.
 
 ## Agent Commands
@@ -36,12 +36,12 @@ python3 scripts/gigalean.py fetch mathdiscoveries/ouroboros-natural-density --de
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`ClassicalNaturalDensity/ClassicalIdealBounds.lean`](https://github.com/mathdiscoveries/ouroboros-natural-density/blob/3515bdfd73426898f93ab67a0444f0e80517d3ca/ClassicalNaturalDensity/ClassicalIdealBounds.lean)
-- `algebra`: [`ClassicalNaturalDensity/ClassicalIdealComparison.lean`](https://github.com/mathdiscoveries/ouroboros-natural-density/blob/3515bdfd73426898f93ab67a0444f0e80517d3ca/ClassicalNaturalDensity/ClassicalIdealComparison.lean)
-- `analysis`: [`ClassicalNaturalDensity/ClassicalFourier.lean`](https://github.com/mathdiscoveries/ouroboros-natural-density/blob/3515bdfd73426898f93ab67a0444f0e80517d3ca/ClassicalNaturalDensity/ClassicalFourier.lean)
-- `analysis`: [`ClassicalNaturalDensity/ClassicalFourierDef.lean`](https://github.com/mathdiscoveries/ouroboros-natural-density/blob/3515bdfd73426898f93ab67a0444f0e80517d3ca/ClassicalNaturalDensity/ClassicalFourierDef.lean)
-- `analysis`: [`OuroborosNaturalDensity/Stage2Fourier.lean`](https://github.com/mathdiscoveries/ouroboros-natural-density/blob/3515bdfd73426898f93ab67a0444f0e80517d3ca/OuroborosNaturalDensity/Stage2Fourier.lean)
-- `number-theory`: [`Challenge.lean`](https://github.com/mathdiscoveries/ouroboros-natural-density/blob/3515bdfd73426898f93ab67a0444f0e80517d3ca/Challenge.lean)
-- `number-theory`: [`ClassicalNaturalDensity.lean`](https://github.com/mathdiscoveries/ouroboros-natural-density/blob/3515bdfd73426898f93ab67a0444f0e80517d3ca/ClassicalNaturalDensity.lean)
-- `number-theory`: [`ClassicalNaturalDensity/ClassicalAntiConc.lean`](https://github.com/mathdiscoveries/ouroboros-natural-density/blob/3515bdfd73426898f93ab67a0444f0e80517d3ca/ClassicalNaturalDensity/ClassicalAntiConc.lean)
-- `probability-statistics`: [`OuroborosNaturalDensity/Stage3Markov.lean`](https://github.com/mathdiscoveries/ouroboros-natural-density/blob/3515bdfd73426898f93ab67a0444f0e80517d3ca/OuroborosNaturalDensity/Stage3Markov.lean)
+- `algebra`: [`ClassicalNaturalDensity/ClassicalIdealBounds.lean`](https://github.com/mathdiscoveries/ouroboros-natural-density/blob/1c5bb41f7459a809a5ad3e1d96ade077c4dab2c8/ClassicalNaturalDensity/ClassicalIdealBounds.lean)
+- `algebra`: [`ClassicalNaturalDensity/ClassicalIdealComparison.lean`](https://github.com/mathdiscoveries/ouroboros-natural-density/blob/1c5bb41f7459a809a5ad3e1d96ade077c4dab2c8/ClassicalNaturalDensity/ClassicalIdealComparison.lean)
+- `analysis`: [`ClassicalNaturalDensity/ClassicalFourier.lean`](https://github.com/mathdiscoveries/ouroboros-natural-density/blob/1c5bb41f7459a809a5ad3e1d96ade077c4dab2c8/ClassicalNaturalDensity/ClassicalFourier.lean)
+- `analysis`: [`ClassicalNaturalDensity/ClassicalFourierDef.lean`](https://github.com/mathdiscoveries/ouroboros-natural-density/blob/1c5bb41f7459a809a5ad3e1d96ade077c4dab2c8/ClassicalNaturalDensity/ClassicalFourierDef.lean)
+- `analysis`: [`OuroborosNaturalDensity/Stage2Fourier.lean`](https://github.com/mathdiscoveries/ouroboros-natural-density/blob/1c5bb41f7459a809a5ad3e1d96ade077c4dab2c8/OuroborosNaturalDensity/Stage2Fourier.lean)
+- `number-theory`: [`Challenge.lean`](https://github.com/mathdiscoveries/ouroboros-natural-density/blob/1c5bb41f7459a809a5ad3e1d96ade077c4dab2c8/Challenge.lean)
+- `number-theory`: [`ClassicalNaturalDensity.lean`](https://github.com/mathdiscoveries/ouroboros-natural-density/blob/1c5bb41f7459a809a5ad3e1d96ade077c4dab2c8/ClassicalNaturalDensity.lean)
+- `number-theory`: [`ClassicalNaturalDensity/ClassicalAntiConc.lean`](https://github.com/mathdiscoveries/ouroboros-natural-density/blob/1c5bb41f7459a809a5ad3e1d96ade077c4dab2c8/ClassicalNaturalDensity/ClassicalAntiConc.lean)
+- `probability-statistics`: [`OuroborosNaturalDensity/Stage3Markov.lean`](https://github.com/mathdiscoveries/ouroboros-natural-density/blob/1c5bb41f7459a809a5ad3e1d96ade077c4dab2c8/OuroborosNaturalDensity/Stage3Markov.lean)

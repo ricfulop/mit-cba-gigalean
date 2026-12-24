@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3176eeb1f48345aa85e2194e72446bdb43e39c91`
 - **Formal Proof Files:** `240` (out of `338` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/aurora-silicon__vane.jsonl.gz` (2.8 KB)
-- **Upstream Git Size:** `14.33 MB` | **Stars:** `22` | **License:** `MIT`
+- **Upstream Git Size:** `14.33 MB` | **Stars:** `21` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T07:12:22Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

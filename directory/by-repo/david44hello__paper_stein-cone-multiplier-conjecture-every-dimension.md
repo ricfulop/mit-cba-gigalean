@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/david44hello/paper_stein-cone-multiplier-conjecture-every-dimension
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b2a9d1e80975f5ae10d2c75903cb1c2049a76b76`
+- **Pinned Commit (`main`):** `f481ac3f8658f55a8b0f0d6a0985d00fff1efdbf`
 - **Formal Proof Files:** `2,174` (out of `2,212` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_stein-cone-multiplier-conjecture-every-dimension.jsonl.gz` (24.6 KB)
-- **Upstream Git Size:** `5.86 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T05:16:13Z`
+- **Upstream Git Size:** `5.96 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T16:55:21Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Stein's cone multiplier conjecture and maximal cone multipliers in every dimension.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch david44hello/paper_stein-cone-multiplier-conje
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/ConeMultiplier.lean`](https://github.com/david44hello/paper_stein-cone-multiplier-conjecture-every-dimension/blob/b2a9d1e80975f5ae10d2c75903cb1c2049a76b76/lean/ConeMultiplier.lean)
-- `tactics-meta-infrastructure`: [`lean/ConeMultiplier/CWWSupermartingale.lean`](https://github.com/david44hello/paper_stein-cone-multiplier-conjecture-every-dimension/blob/b2a9d1e80975f5ae10d2c75903cb1c2049a76b76/lean/ConeMultiplier/CWWSupermartingale.lean)
-- `tactics-meta-infrastructure`: [`lean/ConeMultiplier/Core.lean`](https://github.com/david44hello/paper_stein-cone-multiplier-conjecture-every-dimension/blob/b2a9d1e80975f5ae10d2c75903cb1c2049a76b76/lean/ConeMultiplier/Core.lean)
+- `tactics-meta-infrastructure`: [`lean/ConeMultiplier.lean`](https://github.com/david44hello/paper_stein-cone-multiplier-conjecture-every-dimension/blob/f481ac3f8658f55a8b0f0d6a0985d00fff1efdbf/lean/ConeMultiplier.lean)
+- `tactics-meta-infrastructure`: [`lean/ConeMultiplier/CWWSupermartingale.lean`](https://github.com/david44hello/paper_stein-cone-multiplier-conjecture-every-dimension/blob/f481ac3f8658f55a8b0f0d6a0985d00fff1efdbf/lean/ConeMultiplier/CWWSupermartingale.lean)
+- `tactics-meta-infrastructure`: [`lean/ConeMultiplier/Core.lean`](https://github.com/david44hello/paper_stein-cone-multiplier-conjecture-every-dimension/blob/f481ac3f8658f55a8b0f0d6a0985d00fff1efdbf/lean/ConeMultiplier/Core.lean)

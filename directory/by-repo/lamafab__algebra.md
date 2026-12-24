@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `7209452ae82651c60730e612f2c59384621de75b`
 - **Formal Proof Files:** `38` (out of `49` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lamafab__algebra.jsonl.gz` (734 B)
-- **Upstream Git Size:** `1.21 MB` | **Stars:** `3` | **License:** `BSD-3-Clause`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `2026-12-24T00:28:06Z`
+- **Upstream Git Size:** `1.20 MB` | **Stars:** `3` | **License:** `BSD-3-Clause`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `2026-12-24T14:07:01Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

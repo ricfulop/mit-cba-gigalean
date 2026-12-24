@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/yxchen-leo/A279609-RH
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3d02388e5425b7304b047733e0febdd7c00f11d2`
+- **Pinned Commit (`main`):** `f1792002ba73d9dcc67b93a8e079dbf5187f6e34`
 - **Formal Proof Files:** `210` (out of `297` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yxchen-leo__A279609-RH.jsonl.gz` (3.2 KB)
-- **Upstream Git Size:** `3.26 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T00:02:39Z`
+- **Upstream Git Size:** `3.33 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T15:47:44Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Riemann hypothesis and the Lagarias difference on colossally abundant numbers.
 
 ## Agent Commands
@@ -32,10 +32,10 @@ python3 scripts/gigalean.py fetch yxchen-leo/A279609-RH --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`scripts/GroupReplay.lean`](https://github.com/yxchen-leo/A279609-RH/blob/3d02388e5425b7304b047733e0febdd7c00f11d2/scripts/GroupReplay.lean)
-- `number-theory`: [`lean/PrimeNumberTheoremAnd/Auxiliary.lean`](https://github.com/yxchen-leo/A279609-RH/blob/3d02388e5425b7304b047733e0febdd7c00f11d2/lean/PrimeNumberTheoremAnd/Auxiliary.lean)
-- `number-theory`: [`lean/PrimeNumberTheoremAnd/EulerMaclaurin.lean`](https://github.com/yxchen-leo/A279609-RH/blob/3d02388e5425b7304b047733e0febdd7c00f11d2/lean/PrimeNumberTheoremAnd/EulerMaclaurin.lean)
-- `number-theory`: [`lean/PrimeNumberTheoremAnd/Fourier.lean`](https://github.com/yxchen-leo/A279609-RH/blob/3d02388e5425b7304b047733e0febdd7c00f11d2/lean/PrimeNumberTheoremAnd/Fourier.lean)
-- `tactics-meta-infrastructure`: [`lean/A279609.lean`](https://github.com/yxchen-leo/A279609-RH/blob/3d02388e5425b7304b047733e0febdd7c00f11d2/lean/A279609.lean)
-- `tactics-meta-infrastructure`: [`lean/Analytic.lean`](https://github.com/yxchen-leo/A279609-RH/blob/3d02388e5425b7304b047733e0febdd7c00f11d2/lean/Analytic.lean)
-- `tactics-meta-infrastructure`: [`lean/Background.lean`](https://github.com/yxchen-leo/A279609-RH/blob/3d02388e5425b7304b047733e0febdd7c00f11d2/lean/Background.lean)
+- `algebra`: [`scripts/GroupReplay.lean`](https://github.com/yxchen-leo/A279609-RH/blob/f1792002ba73d9dcc67b93a8e079dbf5187f6e34/scripts/GroupReplay.lean)
+- `number-theory`: [`lean/PrimeNumberTheoremAnd/Auxiliary.lean`](https://github.com/yxchen-leo/A279609-RH/blob/f1792002ba73d9dcc67b93a8e079dbf5187f6e34/lean/PrimeNumberTheoremAnd/Auxiliary.lean)
+- `number-theory`: [`lean/PrimeNumberTheoremAnd/EulerMaclaurin.lean`](https://github.com/yxchen-leo/A279609-RH/blob/f1792002ba73d9dcc67b93a8e079dbf5187f6e34/lean/PrimeNumberTheoremAnd/EulerMaclaurin.lean)
+- `number-theory`: [`lean/PrimeNumberTheoremAnd/Fourier.lean`](https://github.com/yxchen-leo/A279609-RH/blob/f1792002ba73d9dcc67b93a8e079dbf5187f6e34/lean/PrimeNumberTheoremAnd/Fourier.lean)
+- `tactics-meta-infrastructure`: [`lean/A279609.lean`](https://github.com/yxchen-leo/A279609-RH/blob/f1792002ba73d9dcc67b93a8e079dbf5187f6e34/lean/A279609.lean)
+- `tactics-meta-infrastructure`: [`lean/Analytic.lean`](https://github.com/yxchen-leo/A279609-RH/blob/f1792002ba73d9dcc67b93a8e079dbf5187f6e34/lean/Analytic.lean)
+- `tactics-meta-infrastructure`: [`lean/Background.lean`](https://github.com/yxchen-leo/A279609-RH/blob/f1792002ba73d9dcc67b93a8e079dbf5187f6e34/lean/Background.lean)

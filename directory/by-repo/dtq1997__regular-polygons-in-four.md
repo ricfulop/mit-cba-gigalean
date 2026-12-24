@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/dtq1997/regular-polygons-in-four
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `0cd680ad2e1554b49d5ebfd80f8b69b2fcf66ad0`
-- **Formal Proof Files:** `108` (out of `148` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `ba6bae3cdbe144e1ca83dc403bf22b58a14930cb`
+- **Formal Proof Files:** `108` (out of `162` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dtq1997__regular-polygons-in-four.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `51.50 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-23T16:29:48Z`
+- **Upstream Git Size:** `76.62 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-24T16:44:29Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (2 entries) — Dissection of Regular Polygons into Four Congruent Parts.
 
 ## Agent Commands
@@ -39,11 +39,11 @@ python3 scripts/gigalean.py fetch dtq1997/regular-polygons-in-four --dest .cache
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Pentagon/Algebra.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/0cd680ad2e1554b49d5ebfd80f8b69b2fcf66ad0/Pentagon/Algebra.lean)
-- `combinatorics`: [`OddFour/Incidence.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/0cd680ad2e1554b49d5ebfd80f8b69b2fcf66ad0/OddFour/Incidence.lean)
-- `combinatorics`: [`OddFour/Lattice.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/0cd680ad2e1554b49d5ebfd80f8b69b2fcf66ad0/OddFour/Lattice.lean)
-- `combinatorics`: [`OddFour/Matching.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/0cd680ad2e1554b49d5ebfd80f8b69b2fcf66ad0/OddFour/Matching.lean)
-- `formalized-papers-general`: [`OddFour.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/0cd680ad2e1554b49d5ebfd80f8b69b2fcf66ad0/OddFour.lean)
-- `formalized-papers-general`: [`OddFour/Arc.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/0cd680ad2e1554b49d5ebfd80f8b69b2fcf66ad0/OddFour/Arc.lean)
-- `formalized-papers-general`: [`OddFour/Balls.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/0cd680ad2e1554b49d5ebfd80f8b69b2fcf66ad0/OddFour/Balls.lean)
-- `optimization-numerical`: [`OddFour/Polytope.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/0cd680ad2e1554b49d5ebfd80f8b69b2fcf66ad0/OddFour/Polytope.lean)
+- `algebra`: [`Pentagon/Algebra.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/ba6bae3cdbe144e1ca83dc403bf22b58a14930cb/Pentagon/Algebra.lean)
+- `combinatorics`: [`OddFour/Incidence.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/ba6bae3cdbe144e1ca83dc403bf22b58a14930cb/OddFour/Incidence.lean)
+- `combinatorics`: [`OddFour/Lattice.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/ba6bae3cdbe144e1ca83dc403bf22b58a14930cb/OddFour/Lattice.lean)
+- `combinatorics`: [`OddFour/Matching.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/ba6bae3cdbe144e1ca83dc403bf22b58a14930cb/OddFour/Matching.lean)
+- `formalized-papers-general`: [`OddFour.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/ba6bae3cdbe144e1ca83dc403bf22b58a14930cb/OddFour.lean)
+- `formalized-papers-general`: [`OddFour/Arc.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/ba6bae3cdbe144e1ca83dc403bf22b58a14930cb/OddFour/Arc.lean)
+- `formalized-papers-general`: [`OddFour/Balls.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/ba6bae3cdbe144e1ca83dc403bf22b58a14930cb/OddFour/Balls.lean)
+- `optimization-numerical`: [`OddFour/Polytope.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/ba6bae3cdbe144e1ca83dc403bf22b58a14930cb/OddFour/Polytope.lean)

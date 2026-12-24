@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `aa3317a6ccbbf1a5ba45100b18f2e6e396fa0cf3`
 - **Formal Proof Files:** `208` (out of `300` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jcreinhold__lean-fmt.jsonl.gz` (2.8 KB)
-- **Upstream Git Size:** `6.17 MB` | **Stars:** `10` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `6.17 MB` | **Stars:** `11` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-21T14:13:26Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

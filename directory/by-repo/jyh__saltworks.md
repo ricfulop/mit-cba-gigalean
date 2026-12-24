@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/jyh/saltworks
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `18ed6d6c344e96f44b5b96e3f6d8469a4813d766`
-- **Formal Proof Files:** `225` (out of `1,159` total files; `truncated: false`)
+- **Pinned Commit (`master`):** `dd354a207cc2b9b327d25e3dbbddd284320db3ce`
+- **Formal Proof Files:** `225` (out of `1,171` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jyh__saltworks.jsonl.gz` (2.7 KB)
-- **Upstream Git Size:** `11.96 MB` | **Stars:** `5` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `2026-12-24T12:08:21Z`
+- **Upstream Git Size:** `13.93 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `2026-12-24T17:59:13Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -38,10 +38,10 @@ python3 scripts/gigalean.py fetch jyh/saltworks --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`SaltWorks/Certs/Compiler.lean`](https://github.com/jyh/saltworks/blob/18ed6d6c344e96f44b5b96e3f6d8469a4813d766/SaltWorks/Certs/Compiler.lean)
-- `hardware-circuits-zk`: [`SaltWorks.lean`](https://github.com/jyh/saltworks/blob/18ed6d6c344e96f44b5b96e3f6d8469a4813d766/SaltWorks.lean)
-- `hardware-circuits-zk`: [`SaltWorks/Banyan/Facade.lean`](https://github.com/jyh/saltworks/blob/18ed6d6c344e96f44b5b96e3f6d8469a4813d766/SaltWorks/Banyan/Facade.lean)
-- `hardware-circuits-zk`: [`SaltWorks/Banyan/SelfRouting.lean`](https://github.com/jyh/saltworks/blob/18ed6d6c344e96f44b5b96e3f6d8469a4813d766/SaltWorks/Banyan/SelfRouting.lean)
-- `measure-dynamics`: [`SaltWorks/Certs/ControlFlow.lean`](https://github.com/jyh/saltworks/blob/18ed6d6c344e96f44b5b96e3f6d8469a4813d766/SaltWorks/Certs/ControlFlow.lean)
-- `tactics-meta-infrastructure`: [`SaltWorks/Tactic/AuditAxioms.lean`](https://github.com/jyh/saltworks/blob/18ed6d6c344e96f44b5b96e3f6d8469a4813d766/SaltWorks/Tactic/AuditAxioms.lean)
-- `tensors-ml-gpu`: [`SaltWorks/Certs/DmemKernelBridge.lean`](https://github.com/jyh/saltworks/blob/18ed6d6c344e96f44b5b96e3f6d8469a4813d766/SaltWorks/Certs/DmemKernelBridge.lean)
+- `computer-science-verification`: [`SaltWorks/Certs/Compiler.lean`](https://github.com/jyh/saltworks/blob/dd354a207cc2b9b327d25e3dbbddd284320db3ce/SaltWorks/Certs/Compiler.lean)
+- `hardware-circuits-zk`: [`SaltWorks.lean`](https://github.com/jyh/saltworks/blob/dd354a207cc2b9b327d25e3dbbddd284320db3ce/SaltWorks.lean)
+- `hardware-circuits-zk`: [`SaltWorks/Banyan/Facade.lean`](https://github.com/jyh/saltworks/blob/dd354a207cc2b9b327d25e3dbbddd284320db3ce/SaltWorks/Banyan/Facade.lean)
+- `hardware-circuits-zk`: [`SaltWorks/Banyan/SelfRouting.lean`](https://github.com/jyh/saltworks/blob/dd354a207cc2b9b327d25e3dbbddd284320db3ce/SaltWorks/Banyan/SelfRouting.lean)
+- `measure-dynamics`: [`SaltWorks/Certs/ControlFlow.lean`](https://github.com/jyh/saltworks/blob/dd354a207cc2b9b327d25e3dbbddd284320db3ce/SaltWorks/Certs/ControlFlow.lean)
+- `tactics-meta-infrastructure`: [`SaltWorks/Tactic/AuditAxioms.lean`](https://github.com/jyh/saltworks/blob/dd354a207cc2b9b327d25e3dbbddd284320db3ce/SaltWorks/Tactic/AuditAxioms.lean)
+- `tensors-ml-gpu`: [`SaltWorks/Certs/DmemKernelBridge.lean`](https://github.com/jyh/saltworks/blob/dd354a207cc2b9b327d25e3dbbddd284320db3ce/SaltWorks/Certs/DmemKernelBridge.lean)

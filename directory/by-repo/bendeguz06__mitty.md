@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `b1a521ff9edef8959e446c2e045209993532fdb1`
 - **Formal Proof Files:** `362` (out of `8,056` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bendeguz06__mitty.jsonl.gz` (7.7 KB)
-- **Upstream Git Size:** `191.76 MB` | **Stars:** `10` | **License:** `MIT`
+- **Upstream Git Size:** `191.76 MB` | **Stars:** `11` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T00:16:10Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
