@@ -1,16 +1,17 @@
 {
-  "updated_at_utc": "2026-12-24T03:35:33Z",
+  "updated_at_utc": "2026-12-24T04:14:26Z",
   "phases": [
+    1,
+    2,
     3
   ],
   "date_start": "2024-01-01",
-  "date_end": "2026-12-23",
+  "date_end": "2026-12-24",
   "step_days": 45,
   "min_stars": 1,
-  "queued_count": 1618,
-  "added_last_run": 118,
+  "queued_count": 2118,
+  "added_last_run": 500,
   "added_by_source": {
-    "arxiv_paper": 93,
-    "gitlab_forge": 25
+    "palomar_registry": 500
   }
 }
