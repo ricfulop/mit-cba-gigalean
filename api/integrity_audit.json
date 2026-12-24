@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "audit_version": 1,
-  "generated_at_utc": "2026-12-24T18:27:34Z",
-  "duration_sec": 66.73,
-  "total_lean4_repos": 3561,
-  "repos_audited": 3561,
-  "scanned_fresh": 362,
-  "cached_sha_hits": 3199,
+  "generated_at_utc": "2026-12-24T19:27:51Z",
+  "duration_sec": 30.31,
+  "total_lean4_repos": 3712,
+  "repos_audited": 3712,
+  "scanned_fresh": 219,
+  "cached_sha_hits": 3493,
   "max_files_per_repo": 6,
   "status_counts": {
-    "clean": 3308,
+    "clean": 3459,
     "fixtures": 29,
     "caution": 223,
     "alert": 1
   },
   "flag_counts": {
-    "contains_sorry": 1659,
+    "contains_sorry": 1777,
     "implemented_by_or_extern": 155,
     "custom_axioms": 69,
     "native_decide": 48,
@@ -91,6 +91,35 @@
       "status": "clean",
       "files_scanned": 4
     },
+    "0thernes/barker-hadamard-frontier": {
+      "repo": "0thernes/barker-hadamard-frontier",
+      "head_sha": "1769864985b1bc937e16a57ec9dd3f344b525be8",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 19,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 13,
+      "summary": "19 sorry/admit",
+      "evidence": []
+    },
     "0thernes/catalytic-register-frontiers": {
       "repo": "0thernes/catalytic-register-frontiers",
       "head_sha": "af3196d5b6ff14f4d14ee6a5f7e4cab8c619b456",
@@ -118,6 +147,35 @@
       "files_scanned": 6,
       "total_lean_files": 25,
       "summary": "28 sorry/admit",
+      "evidence": []
+    },
+    "0thernes/cayley-dickson-terrace-frontier": {
+      "repo": "0thernes/cayley-dickson-terrace-frontier",
+      "head_sha": "7e2a03df34c91e57e4466758fc255456bfbff4af",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 29,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 16,
+      "summary": "29 sorry/admit",
       "evidence": []
     },
     "0thernes/erdos-142-ten-frontiers": {
@@ -176,6 +234,122 @@
       "files_scanned": 6,
       "total_lean_files": 12,
       "summary": "11 sorry/admit",
+      "evidence": []
+    },
+    "0thernes/nonlocal-magic-spectral-frontier": {
+      "repo": "0thernes/nonlocal-magic-spectral-frontier",
+      "head_sha": "90941a104870f470fd8c8d850681605548191cd4",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 20,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 22,
+      "summary": "20 sorry/admit",
+      "evidence": []
+    },
+    "0thernes/quantum-latin-design-frontier": {
+      "repo": "0thernes/quantum-latin-design-frontier",
+      "head_sha": "1a18d49c881894e3db5fa68ab3cf286294c3f089",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 17,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 14,
+      "summary": "17 sorry/admit",
+      "evidence": []
+    },
+    "0thernes/quantum-latin-spectrum-frontier": {
+      "repo": "0thernes/quantum-latin-spectrum-frontier",
+      "head_sha": "c8379972e0e1cda72f60d7c0d57fc2ce2a01609e",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 31,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 15,
+      "summary": "31 sorry/admit",
+      "evidence": []
+    },
+    "0thernes/quantum-phasespace-rigidity": {
+      "repo": "0thernes/quantum-phasespace-rigidity",
+      "head_sha": "c12d112bce9e049ae0ddebcb70cd364241a62f61",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 14,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 12,
+      "summary": "14 sorry/admit",
       "evidence": []
     },
     "0thernes/schur-clifford-frontier": {
@@ -542,7 +716,7 @@
       "files_scanned": 1
     },
     "1337isnot1337/solved-conjectures": {
-      "head_sha": "edd69e04ee479ef0ce8c38787ebf2277b276499f",
+      "head_sha": "92b4b102a35aa856a90b21b7973a3946155f320c",
       "status": "clean",
       "files_scanned": 6
     },
@@ -811,6 +985,11 @@
       "head_sha": "de263eed945693058ef2b8a1fa56c2ec5642ea7a",
       "status": "clean",
       "files_scanned": 6
+    },
+    "ATOMSLab/LeanGenetics": {
+      "head_sha": "0b0d8265cf24dc912357e8624532cf865aa0905d",
+      "status": "clean",
+      "files_scanned": 4
     },
     "ATOMSLab/LeanLJ": {
       "head_sha": "7ef4fe84a4f29a502663a55daa2358e893df83b3",
@@ -1326,6 +1505,11 @@
       "summary": "2 sorry/admit",
       "evidence": []
     },
+    "AnirudhG07/LeanBWT-Bzip2": {
+      "head_sha": "743f3ad18988a47b71101e2e00e021486ecbbe75",
+      "status": "clean",
+      "files_scanned": 6
+    },
     "AnirudhG07/LeanHuffmanCoding": {
       "head_sha": "82acb4cfbe7deffbba3c110b188286a527429b63",
       "status": "clean",
@@ -1836,6 +2020,64 @@
       "files_scanned": 6,
       "total_lean_files": 1418,
       "summary": "1 sorry/admit",
+      "evidence": []
+    },
+    "Attia-Ahmed/lowdegree-subsetsum-lean": {
+      "repo": "Attia-Ahmed/lowdegree-subsetsum-lean",
+      "head_sha": "70d0d5917cdfe281db50fbf21a5e0bcfc5752c63",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 8,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 2,
+      "total_lean_files": 2,
+      "summary": "8 sorry/admit",
+      "evidence": []
+    },
+    "Attia-Ahmed/resxor-degree-size": {
+      "repo": "Attia-Ahmed/resxor-degree-size",
+      "head_sha": "108c04ea7b08d37238e356bbbbeb05ec39836fed",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 8,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 18,
+      "summary": "8 sorry/admit",
       "evidence": []
     },
     "AxiomMath/AgreeToDisagree": {
@@ -2824,7 +3066,7 @@
       "files_scanned": 6
     },
     "Broyojo/python-formalization": {
-      "head_sha": "50d593ab7785fb867f47335e9c7d7dd5a0538234",
+      "head_sha": "6d83a995025896ba8d8c73f2d49b89222fc8fbc3",
       "status": "clean",
       "files_scanned": 6
     },
@@ -2878,7 +3120,7 @@
       "files_scanned": 5
     },
     "CBirkbeck/LeanBridge": {
-      "head_sha": "182a2ac36e36f8081a7e7a6d0cf140c343156fa9",
+      "head_sha": "80200010a1154ed35944e091530a8c5c3280a580",
       "status": "clean",
       "files_scanned": 6
     },
@@ -3040,6 +3282,11 @@
     },
     "ChironTheCentaur/rh-lab-ca-maximizers": {
       "head_sha": "c6a54b714ff3f12a34f9a34289f0bbeda3b7588d",
+      "status": "clean",
+      "files_scanned": 6
+    },
+    "ChironTheCentaur/rh-lab-divisor-problem": {
+      "head_sha": "cf36ab8ad40666e2798c197d383d11327b2c9295",
       "status": "clean",
       "files_scanned": 6
     },
@@ -3826,6 +4073,35 @@
       "summary": "53 sorry/admit",
       "evidence": []
     },
+    "DICTOR-Master/heptahedra-carbon-cages-lean": {
+      "repo": "DICTOR-Master/heptahedra-carbon-cages-lean",
+      "head_sha": "91f9b8fece62d2c2635dccb4c7eed9db11966581",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 120,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 107,
+      "summary": "120 sorry/admit",
+      "evidence": []
+    },
     "DICTOR-Master/reading-the-voids-lean": {
       "repo": "DICTOR-Master/reading-the-voids-lean",
       "head_sha": "f7b774c4f1228a84d46cb8a86158a54e8d53379f",
@@ -4009,6 +4285,35 @@
       "head_sha": "795b07efc95f09c1f4104f747748222fd924c49b",
       "status": "clean",
       "files_scanned": 6
+    },
+    "DanielP-clario/a000521-kolberg-mod25": {
+      "repo": "DanielP-clario/a000521-kolberg-mod25",
+      "head_sha": "ae8db72dbdaf85cd9b4619c408a7ea497e89542f",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 1,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 4,
+      "total_lean_files": 4,
+      "summary": "1 sorry/admit",
+      "evidence": []
     },
     "Daste/hn-stable-rigidity-palomar": {
       "repo": "Daste/hn-stable-rigidity-palomar",
@@ -4403,6 +4708,64 @@
       "summary": "16 sorry/admit",
       "evidence": []
     },
+    "Dominik-O22/erdos424-density": {
+      "repo": "Dominik-O22/erdos424-density",
+      "head_sha": "880d923260c4553da6747f3893b42eddc36323b5",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 1,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 133,
+      "summary": "1 sorry/admit",
+      "evidence": []
+    },
+    "Dominik-O22/erdos526-covering": {
+      "repo": "Dominik-O22/erdos526-covering",
+      "head_sha": "9cdb11ac6e6aa9f6a108b1e92deece763c10be13",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 4,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 12,
+      "summary": "4 sorry/admit",
+      "evidence": []
+    },
     "Dominik-O22/oeis-a091984": {
       "head_sha": "d03e47e8e16fc2462ad4a370b1d682be09921ffa",
       "status": "clean",
@@ -4764,7 +5127,7 @@
       "files_scanned": 6
     },
     "FalkorDB/FalkorDB": {
-      "head_sha": "a3ba5a70cfff0dcf91e56f50663ef7f08381fd82",
+      "head_sha": "be4e723432691e50442869094059137f81d4956c",
       "status": "clean",
       "files_scanned": 6
     },
@@ -4925,7 +5288,7 @@
       "files_scanned": 6
     },
     "FormalChem/FormalChem-Research": {
-      "head_sha": "6616337a6ed52dc7a49dd9d7ae9182bbd224c504",
+      "head_sha": "d963c6f6842a5ae946a036144f75be071883d0bc",
       "status": "clean",
       "files_scanned": 6
     },
@@ -5313,6 +5676,35 @@
       "summary": "4 sorry/admit",
       "evidence": []
     },
+    "Global-128/weak-fivefold-lean": {
+      "repo": "Global-128/weak-fivefold-lean",
+      "head_sha": "5c44dbc3c523438506b2a43ffbd24c76b5185c66",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 1,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 70,
+      "summary": "1 sorry/admit",
+      "evidence": []
+    },
     "Goldbach-Proofs/binary-goldbach-chowla": {
       "head_sha": "ed8973cdab5372e520a9be0f301d96791eddc615",
       "status": "clean",
@@ -5325,6 +5717,11 @@
     },
     "Govindest/gowers-long-fixed-width": {
       "head_sha": "94ca0bebe2c7e09ec76bb504218283cfc4a7edc1",
+      "status": "clean",
+      "files_scanned": 6
+    },
+    "Govindest/greedy-bh-coefficient": {
+      "head_sha": "3d6672d0ae5ad04c7e70cce24ab217bdca321c68",
       "status": "clean",
       "files_scanned": 6
     },
@@ -5697,6 +6094,11 @@
       "status": "clean",
       "files_scanned": 6
     },
+    "Harry-Tech-Guide/Lean-4-Four-Color-Theorem-Formalization": {
+      "head_sha": "fafb83959f06de6498f97dc7a0f30a2931032ea8",
+      "status": "clean",
+      "files_scanned": 6
+    },
     "Hayata-Yamasaki-Group/lean-quantum": {
       "repo": "Hayata-Yamasaki-Group/lean-quantum",
       "head_sha": "a1256b75b8df99c8b2112a771f5a470d5e06648e",
@@ -5732,7 +6134,7 @@
       "files_scanned": 6
     },
     "HuggingMath/TheoremOS": {
-      "head_sha": "ebb964b0b7ada277d9fde6ef8f8f1a621ebed852",
+      "head_sha": "54f5665af41f29dc587ad4bd6d2b7da3df8438dd",
       "status": "clean",
       "files_scanned": 6
     },
@@ -7083,7 +7485,7 @@
       "evidence": []
     },
     "Justus42/matmul-rank-n2m": {
-      "head_sha": "c2e2e474e256cde27b11f0c2a6778e58518b8e74",
+      "head_sha": "f0edea4550010c36db00c6a676fe49acd7fd01ad",
       "status": "clean",
       "files_scanned": 6
     },
@@ -7091,6 +7493,93 @@
       "head_sha": "1d2905b5434974fa894b98c5e286488fa6f07834",
       "status": "clean",
       "files_scanned": 6
+    },
+    "Kbuehler17/erdos934-kmp-lean": {
+      "repo": "Kbuehler17/erdos934-kmp-lean",
+      "head_sha": "28fa26968b32a605f2e889fe8f365e07d8f74b3c",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 2,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 3,
+      "total_lean_files": 3,
+      "summary": "2 sorry/admit",
+      "evidence": []
+    },
+    "Kbuehler17/vdw-3-33-lean": {
+      "repo": "Kbuehler17/vdw-3-33-lean",
+      "head_sha": "7bc7b765643c24a3f79a40442cbe0a194c68ba68",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 1,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 3,
+      "total_lean_files": 3,
+      "summary": "1 sorry/admit",
+      "evidence": []
+    },
+    "Kbuehler17/vdw-3-6-lean": {
+      "repo": "Kbuehler17/vdw-3-6-lean",
+      "head_sha": "f3f806feec9e974bf216bab150d11fa6ae046f3e",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 1,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 12,
+      "summary": "1 sorry/admit",
+      "evidence": []
     },
     "KentBeck/BPlusTreeLean": {
       "repo": "KentBeck/BPlusTreeLean",
@@ -7348,6 +7837,35 @@
       "head_sha": "96fddfbc260ae200ef2796ad1af672c6315b38c1",
       "status": "clean",
       "files_scanned": 6
+    },
+    "LainsNL/oeis-a017666-coleman-equivalenc": {
+      "repo": "LainsNL/oeis-a017666-coleman-equivalenc",
+      "head_sha": "6635571bbd214f0a505be30255e250f00dde7797",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 5,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 5,
+      "total_lean_files": 5,
+      "summary": "5 sorry/admit",
+      "evidence": []
     },
     "LayerZero-Labs/jolt-qed": {
       "head_sha": "40b42a12feebf42e6022003f208e605f73f4a197",
@@ -7621,7 +8139,7 @@
       ]
     },
     "LeanPool/lean-pool": {
-      "head_sha": "7cac3279e727b3fe1b80432a33a603dfe6aea214",
+      "head_sha": "56396d995c038fef7bc1f4bca1ea3bbfb8cde56e",
       "status": "clean",
       "files_scanned": 6
     },
@@ -7768,6 +8286,35 @@
       "files_scanned": 6,
       "total_lean_files": 13,
       "summary": "3 sorry/admit",
+      "evidence": []
+    },
+    "LegatronX/three-player-war-n20-lean": {
+      "repo": "LegatronX/three-player-war-n20-lean",
+      "head_sha": "48c5a66b7516d07159ebf98ea25a9999fecf5293",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 6,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 14,
+      "summary": "6 sorry/admit",
       "evidence": []
     },
     "Leo66Gao/erdos509-palomar": {
@@ -7964,7 +8511,7 @@
       "files_scanned": 6
     },
     "LionSR/TNLean": {
-      "head_sha": "3a7962eaf13ffb8ecf5b0102413f874f65ee0e12",
+      "head_sha": "d800645d667acc2756b48c259f7c67105388ec13",
       "status": "clean",
       "files_scanned": 6
     },
@@ -8094,6 +8641,35 @@
       "head_sha": "8f59c011a41faea66930d344d16a2cfbef50da58",
       "status": "clean",
       "files_scanned": 6
+    },
+    "MColbrook/forsythe-restarted-cg": {
+      "repo": "MColbrook/forsythe-restarted-cg",
+      "head_sha": "ad74ad8021b17c5294d368a338ca7c8b1c7015eb",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 5,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 3008,
+      "summary": "5 sorry/admit",
+      "evidence": []
     },
     "MColbrook/harmonic-measure-gap-lean": {
       "head_sha": "a574e99710fdee3d25b9ec05a94e9939e3cd1d4b",
@@ -8340,7 +8916,7 @@
       "evidence": []
     },
     "MathePhysics/4D_Wilson_Loop_RG": {
-      "head_sha": "20499bf4647a3aa99cfe3368fa4e3d15b3fe10fa",
+      "head_sha": "953e7d0249cd85e4584d4e4f3f1fa4f5465a131b",
       "status": "clean",
       "files_scanned": 6
     },
@@ -8710,7 +9286,7 @@
       "evidence": []
     },
     "NON-OS/microkernel": {
-      "head_sha": "c8acdfd7b2b0f807ebaa40aab1149a133c3e026a",
+      "head_sha": "b7bb055999762fa0936d6e35103e62cc68b8f494",
       "status": "clean",
       "files_scanned": 6
     },
@@ -10398,6 +10974,64 @@
       "summary": "3 sorry/admit",
       "evidence": []
     },
+    "QuantQJ/palomar-buckley-a354672": {
+      "repo": "QuantQJ/palomar-buckley-a354672",
+      "head_sha": "3fb9281ea4d5d8faeb23e71f5cffc355ad270027",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 1,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 4,
+      "total_lean_files": 4,
+      "summary": "1 sorry/admit",
+      "evidence": []
+    },
+    "QuantQJ/palomar-lfunction-gaussian": {
+      "repo": "QuantQJ/palomar-lfunction-gaussian",
+      "head_sha": "cdbf3e1562a98d194a2e182e5809795a7e82fffd",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 12,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 127,
+      "summary": "12 sorry/admit",
+      "evidence": []
+    },
     "QuantQJ/palomar-oeis-a004123-a301921": {
       "repo": "QuantQJ/palomar-oeis-a004123-a301921",
       "head_sha": "6e024fc875c4be684930a1978b287d072dd57d9f",
@@ -10456,6 +11090,35 @@
       "summary": "1 sorry/admit",
       "evidence": []
     },
+    "QuantQJ/palomar-oeis-a377587": {
+      "repo": "QuantQJ/palomar-oeis-a377587",
+      "head_sha": "4ea83cfe48ab110621d42f41f737a657141476b6",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 3,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 2,
+      "total_lean_files": 2,
+      "summary": "3 sorry/admit",
+      "evidence": []
+    },
     "QuantQJ/palomar-oeis-a394429": {
       "repo": "QuantQJ/palomar-oeis-a394429",
       "head_sha": "03e57f7cc169dcb076b1c81a8fba0c2f3f2f341c",
@@ -10483,6 +11146,132 @@
       "files_scanned": 6,
       "total_lean_files": 8,
       "summary": "1 sorry/admit",
+      "evidence": []
+    },
+    "QuantQJ/palomar-oeis-a400252": {
+      "repo": "QuantQJ/palomar-oeis-a400252",
+      "head_sha": "8a6b73c7c6ce5a59873329bc050990b631cdd744",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 1,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 8,
+      "summary": "1 sorry/admit",
+      "evidence": []
+    },
+    "QuantQJ/palomar-pell-index": {
+      "repo": "QuantQJ/palomar-pell-index",
+      "head_sha": "72404b428322147e3a30aec1fda997866295ad2a",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 2,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 15,
+      "summary": "2 sorry/admit",
+      "evidence": []
+    },
+    "QuantQJ/palomar-phi7-prime-squares": {
+      "head_sha": "6c98166b781a6b4c663f5b76b756908dc0f74a9d",
+      "status": "clean",
+      "files_scanned": 6
+    },
+    "QuantQJ/palomar-powerful-numbers": {
+      "head_sha": "a3afe533a72ab726dfe366467c16d6c8c2c02f39",
+      "status": "clean",
+      "files_scanned": 6
+    },
+    "QuantQJ/palomar-weil-criterion": {
+      "repo": "QuantQJ/palomar-weil-criterion",
+      "head_sha": "1c9ff2d2b3bcb92d3faad1e36e33460b19a24930",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 1,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 73,
+      "summary": "1 sorry/admit",
+      "evidence": []
+    },
+    "QuantQJ/palomar-zeckendorf-game": {
+      "repo": "QuantQJ/palomar-zeckendorf-game",
+      "head_sha": "98ecf91d576474810c638a5e976d6b00eb7055d3",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 7,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 10,
+      "summary": "7 sorry/admit",
       "evidence": []
     },
     "QuanyuTang-alt/exponential-graph-metric-palomar": {
@@ -10958,6 +11747,35 @@
       "files_scanned": 2,
       "total_lean_files": 2,
       "summary": "3 sorry/admit",
+      "evidence": []
+    },
+    "Ranbaixin/lean-a160324-9f05a937": {
+      "repo": "Ranbaixin/lean-a160324-9f05a937",
+      "head_sha": "ab724b92f98a1205df2a1164dd9feb171f428ed6",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 12,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 2,
+      "total_lean_files": 2,
+      "summary": "12 sorry/admit",
       "evidence": []
     },
     "Ranbaixin/mo-515469-lean": {
@@ -11977,6 +12795,35 @@
           "snippet": "theorem triviality: True := True.intro"
         }
       ]
+    },
+    "Rul1an/vpl-groups-lean": {
+      "repo": "Rul1an/vpl-groups-lean",
+      "head_sha": "ff305791c117346d74aa17da5b56920cdb7a85fa",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 3,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 5,
+      "total_lean_files": 5,
+      "summary": "3 sorry/admit",
+      "evidence": []
     },
     "S0ME2/wow298": {
       "repo": "S0ME2/wow298",
@@ -13268,7 +14115,7 @@
       "evidence": []
     },
     "SolidiKeY/solidity-lean": {
-      "head_sha": "c7ad60aca94fd711d32b9e7898686575b853793a",
+      "head_sha": "e63555f1f75246844dddb1f91b82a8ebe49d15e2",
       "status": "clean",
       "files_scanned": 6
     },
@@ -13453,7 +14300,7 @@
     },
     "SteamPunkPhysics/Matrix-Efficiency-Zero-Mul-Engines": {
       "repo": "SteamPunkPhysics/Matrix-Efficiency-Zero-Mul-Engines",
-      "head_sha": "bb9b98d8df62a3153a6e4bfd87e0e33c6399ff64",
+      "head_sha": "37d46abc17cd4510c234d2b305bb609df26b227a",
       "status": "clean",
       "red_flags": [],
       "amber_flags": [],
@@ -13601,6 +14448,35 @@
       "status": "clean",
       "files_scanned": 6
     },
+    "Svyable/erdos-1218-palomar": {
+      "repo": "Svyable/erdos-1218-palomar",
+      "head_sha": "0e03db99fae26edbc1416eb0817199b9fd20e66f",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 4,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 20,
+      "summary": "4 sorry/admit",
+      "evidence": []
+    },
     "Svyable/erdos-460": {
       "head_sha": "d504ae424ee6147b759d68edda0cf1db3811a6a4",
       "status": "clean",
@@ -13633,6 +14509,35 @@
       "files_scanned": 6,
       "total_lean_files": 81,
       "summary": "1 sorry/admit",
+      "evidence": []
+    },
+    "Svyable/formal-conjectures": {
+      "repo": "Svyable/formal-conjectures",
+      "head_sha": "2e7c6cc0918856d8a10e6961526a867cb53dbe47",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 46,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 2230,
+      "summary": "46 sorry/admit",
       "evidence": []
     },
     "SzyMan1337/doubling-reversal": {
@@ -13862,8 +14767,37 @@
         }
       ]
     },
+    "TNemes-3141/forcing-bcg-palomar": {
+      "repo": "TNemes-3141/forcing-bcg-palomar",
+      "head_sha": "c01f0add59825ffdd88eb70615637e844fc1ae69",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 1,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 7,
+      "summary": "1 sorry/admit",
+      "evidence": []
+    },
     "TUMcps/CORALean": {
-      "head_sha": "65a0e69cb8422136d93b08c24a3429ef5d8c1d70",
+      "head_sha": "ebc4970e9c7a49b9d4fe94455f1fa08173d41e99",
       "status": "clean",
       "files_scanned": 6
     },
@@ -14883,7 +15817,7 @@
       "evidence": []
     },
     "TaifengYi/Finite-Simple-Automorphic-Loops": {
-      "head_sha": "465a1a66e479064625c3c2935f2599ad1219c681",
+      "head_sha": "52c0980068626767a69cd5b6955a537f57313aae",
       "status": "clean",
       "files_scanned": 6
     },
@@ -15048,7 +15982,7 @@
     },
     "TauCetiProject/TauCetiRoadmap": {
       "repo": "TauCetiProject/TauCetiRoadmap",
-      "head_sha": "ffc5f9e23e96eff3b37cb83b2e06811abb19a4a0",
+      "head_sha": "721a307d2d76e4b95b1e4b4f0e49d4be730de5fa",
       "status": "clean",
       "red_flags": [],
       "amber_flags": [],
@@ -15077,7 +16011,7 @@
     },
     "TauCetiProject/TauCetiRoadmapJobs": {
       "repo": "TauCetiProject/TauCetiRoadmapJobs",
-      "head_sha": "c7036aa6dc8db6c654df7a0d104a5f0940719bff",
+      "head_sha": "52b8cb77fb244ea787abe45059b1897e14af32d1",
       "status": "clean",
       "red_flags": [],
       "amber_flags": [],
@@ -15100,7 +16034,7 @@
       },
       "vendored_files": 0,
       "files_scanned": 6,
-      "total_lean_files": 390,
+      "total_lean_files": 392,
       "summary": "47 sorry/admit",
       "evidence": []
     },
@@ -15130,7 +16064,7 @@
       "files_scanned": 6
     },
     "Th0rgal/orb": {
-      "head_sha": "0107a8c0df3bd1f784449f9b15d3aceb26c67c8e",
+      "head_sha": "9515bf62b2310486fecdea1534eac021c600726c",
       "status": "clean",
       "files_scanned": 6
     },
@@ -15175,6 +16109,35 @@
       "vendored_files": 0,
       "files_scanned": 4,
       "total_lean_files": 4,
+      "summary": "1 sorry/admit",
+      "evidence": []
+    },
+    "Thormatt/eleven-eleven-five": {
+      "repo": "Thormatt/eleven-eleven-five",
+      "head_sha": "34b9cd3b17bf25a7de429428bc00675c843b352a",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 1,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 392,
       "summary": "1 sorry/admit",
       "evidence": []
     },
@@ -16021,6 +16984,35 @@
       "summary": "5 sorry/admit",
       "evidence": []
     },
+    "VanGogh7777/c112-lean": {
+      "repo": "VanGogh7777/c112-lean",
+      "head_sha": "41da3e4cf436325b4195223c47da0a95375ace4c",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 1,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 233,
+      "summary": "1 sorry/admit",
+      "evidence": []
+    },
     "VanGogh7777/c113-lean": {
       "repo": "VanGogh7777/c113-lean",
       "head_sha": "f8071471be6acba698b3958c6b16814463866e8b",
@@ -16077,6 +17069,35 @@
       "files_scanned": 6,
       "total_lean_files": 330,
       "summary": "7 sorry/admit",
+      "evidence": []
+    },
+    "VanGogh7777/c143-lean": {
+      "repo": "VanGogh7777/c143-lean",
+      "head_sha": "7024b68fb1f1643c7498f1c18c74e3124b93ea1c",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 1,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 102,
+      "summary": "1 sorry/admit",
       "evidence": []
     },
     "VanGogh7777/c145-lean": {
@@ -16147,6 +17168,35 @@
       "status": "clean",
       "files_scanned": 6
     },
+    "VanGogh7777/c174-lean": {
+      "repo": "VanGogh7777/c174-lean",
+      "head_sha": "395905bd6582887baa51c5a0643ed30b0f0ac943",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 1,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 32,
+      "summary": "1 sorry/admit",
+      "evidence": []
+    },
     "VanGogh7777/c179-lean": {
       "repo": "VanGogh7777/c179-lean",
       "head_sha": "694ab5262606dfb2f0dd3961b6b937da0c00adcc",
@@ -16174,6 +17224,35 @@
       "files_scanned": 6,
       "total_lean_files": 436,
       "summary": "5 sorry/admit",
+      "evidence": []
+    },
+    "VanGogh7777/c180-lean": {
+      "repo": "VanGogh7777/c180-lean",
+      "head_sha": "7c0a4e34c8710b683a74c848dea9c6483a7f2862",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 1,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 17,
+      "summary": "1 sorry/admit",
       "evidence": []
     },
     "VanGogh7777/c181-lean": {
@@ -16263,6 +17342,35 @@
       "summary": "2 sorry/admit",
       "evidence": []
     },
+    "VanGogh7777/c185-lean": {
+      "repo": "VanGogh7777/c185-lean",
+      "head_sha": "30ab4427f9ea7f0d2e9d6b26392889158d3de9e2",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 1,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 137,
+      "summary": "1 sorry/admit",
+      "evidence": []
+    },
     "VanGogh7777/c186-lean": {
       "repo": "VanGogh7777/c186-lean",
       "head_sha": "d564db14532b13aababfca0d117764e4595ede06",
@@ -16290,6 +17398,35 @@
       "files_scanned": 6,
       "total_lean_files": 401,
       "summary": "4 sorry/admit",
+      "evidence": []
+    },
+    "VanGogh7777/c187-lean": {
+      "repo": "VanGogh7777/c187-lean",
+      "head_sha": "5a2d0020ad2ac6e485f2633600af6b6a7af5dc21",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 1,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 387,
+      "summary": "1 sorry/admit",
       "evidence": []
     },
     "VanGogh7777/c195-lean": {
@@ -16540,7 +17677,7 @@
     },
     "Verified-zkEVM/VCVio": {
       "repo": "Verified-zkEVM/VCVio",
-      "head_sha": "6625ec8f6ff69a8b6666797965e14e3b0283b46e",
+      "head_sha": "4a3f33b733c16a842a0546949d4cca87687c0328",
       "status": "caution",
       "red_flags": [],
       "amber_flags": [
@@ -17351,9 +18488,38 @@
       "files_scanned": 6
     },
     "VladimirReshetnikov/RH": {
-      "head_sha": "4c9d1e389a2c0820ce1f04a5320addbb9b3b758a",
+      "head_sha": "c81b42e3a1b455bd55cea77e1796b013d812189c",
       "status": "clean",
       "files_scanned": 6
+    },
+    "Vlado-V/froberg-four-variables": {
+      "repo": "Vlado-V/froberg-four-variables",
+      "head_sha": "fdca9254f7046460aa716739f931ac474676dd92",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 1,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 360,
+      "summary": "1 sorry/admit",
+      "evidence": []
     },
     "Vlado-V/ordinary-chowla": {
       "head_sha": "eb022d3b81880c295389e55757edebb56e03eb8d",
@@ -17602,6 +18768,35 @@
       "files_scanned": 6,
       "total_lean_files": 9,
       "summary": "7 sorry/admit",
+      "evidence": []
+    },
+    "WenVil/odd-part-two-pow-fact": {
+      "repo": "WenVil/odd-part-two-pow-fact",
+      "head_sha": "296153ecb4ec8b960b587d42d427cce8b2fc48be",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 6,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 8,
+      "summary": "6 sorry/admit",
       "evidence": []
     },
     "Wendystar0628/AI-All-Round-Bench": {
@@ -18235,6 +19430,11 @@
       "status": "clean",
       "files_scanned": 6
     },
+    "YuguangTong/formal-conjectures-proofs": {
+      "head_sha": "0e1c5c5e59fd3a3a17b27e802a59d9578468fb1c",
+      "status": "clean",
+      "files_scanned": 6
+    },
     "ZENUE12/erdos-509-palomar": {
       "repo": "ZENUE12/erdos-509-palomar",
       "head_sha": "f2e56f9de194815b9e6a6f079882c8ba3c159088",
@@ -18644,6 +19844,64 @@
       "summary": "1 sorry/admit",
       "evidence": []
     },
+    "acikgozibrahim032-hub/erdos688-lean4-proof": {
+      "repo": "acikgozibrahim032-hub/erdos688-lean4-proof",
+      "head_sha": "fd931df10117ffc629fdbb69bc970b7a485ff142",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 1,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 4,
+      "total_lean_files": 4,
+      "summary": "1 sorry/admit",
+      "evidence": []
+    },
+    "acikgozibrahim032-hub/erdos727-lean4-proof": {
+      "repo": "acikgozibrahim032-hub/erdos727-lean4-proof",
+      "head_sha": "cab127f34a6179afac24c8008e0e0dbc6c28abbe",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 2,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 3,
+      "total_lean_files": 3,
+      "summary": "2 sorry/admit",
+      "evidence": []
+    },
     "acmepjz/lean-iwasawa": {
       "repo": "acmepjz/lean-iwasawa",
       "head_sha": "7fffeb8c80fbe13f989f318c23cbb0dcf2230092",
@@ -18804,6 +20062,69 @@
       "summary": "5 sorry/admit",
       "evidence": []
     },
+    "ad-he-nx/cook-borromean-lean": {
+      "repo": "ad-he-nx/cook-borromean-lean",
+      "head_sha": "7f56922a3d85f56898378eb57f6e22b5373beb37",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 3,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 77,
+      "summary": "3 sorry/admit",
+      "evidence": []
+    },
+    "ad-he-nx/countable-universal-graphs-lean": {
+      "head_sha": "0ca97245f1f79d3b2595f7be571021d9767bf29b",
+      "status": "clean",
+      "files_scanned": 6
+    },
+    "ad-he-nx/erdos-462-lean": {
+      "repo": "ad-he-nx/erdos-462-lean",
+      "head_sha": "ea91e9b861a35eedd2de49364dc6a8976fee3e19",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 3,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 101,
+      "summary": "3 sorry/admit",
+      "evidence": []
+    },
     "ad-he-nx/gilbert-pollak-lean": {
       "repo": "ad-he-nx/gilbert-pollak-lean",
       "head_sha": "738705d43b74dd3577b23b6feb992b02df645be8",
@@ -18952,6 +20273,35 @@
       "files_scanned": 6,
       "total_lean_files": 29,
       "summary": "5 sorry/admit",
+      "evidence": []
+    },
+    "ad-he-nx/word-representable-near-triangulations-lean": {
+      "repo": "ad-he-nx/word-representable-near-triangulations-lean",
+      "head_sha": "0e0ec1401998944d99b4d74841ec1f853994d7fd",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 3,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 171,
+      "summary": "3 sorry/admit",
       "evidence": []
     },
     "adamgall/lean-sudo": {
@@ -19114,7 +20464,7 @@
       "files_scanned": 6
     },
     "aeyakovenko/percolator-lean": {
-      "head_sha": "1166ba211808ba47d0ff63f1645704fd854c0038",
+      "head_sha": "30a5aec458e38f71d805b949b0f24eb4b17bcb66",
       "status": "clean",
       "files_scanned": 6
     },
@@ -20210,6 +21560,122 @@
       "summary": "2 sorry/admit",
       "evidence": []
     },
+    "alpalbayrak91-boop/erdos210-palomar": {
+      "repo": "alpalbayrak91-boop/erdos210-palomar",
+      "head_sha": "e6be71d341997af559f5d7d75234d99656dee29c",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 4,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 13,
+      "summary": "4 sorry/admit",
+      "evidence": []
+    },
+    "alpalbayrak91-boop/erdos210-seven-palomar": {
+      "repo": "alpalbayrak91-boop/erdos210-seven-palomar",
+      "head_sha": "be4a9ad226b1a1f6af9f1915e921f4c9dc52de3e",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 1,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 7,
+      "summary": "1 sorry/admit",
+      "evidence": []
+    },
+    "alpalbayrak91-boop/erdos395-palomar": {
+      "repo": "alpalbayrak91-boop/erdos395-palomar",
+      "head_sha": "81ac73073213b969cbe2fecb83974609ef9ccbb3",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 3,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 10,
+      "summary": "3 sorry/admit",
+      "evidence": []
+    },
+    "alpalbayrak91-boop/erdos482-stoll-palomar": {
+      "repo": "alpalbayrak91-boop/erdos482-stoll-palomar",
+      "head_sha": "027f0fa318a7ed836f654116f15e6e5b3ddd5bec",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 1,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 5,
+      "total_lean_files": 5,
+      "summary": "1 sorry/admit",
+      "evidence": []
+    },
     "alpalbayrak91-boop/erdos633-similicuttable-palomar": {
       "repo": "alpalbayrak91-boop/erdos633-similicuttable-palomar",
       "head_sha": "bb79e62803cb5fc5a43e6d6536315aacc6a34ce6",
@@ -20295,6 +21761,35 @@
       "files_scanned": 2,
       "total_lean_files": 2,
       "summary": "2 sorry/admit",
+      "evidence": []
+    },
+    "alpalbayrak91-boop/mms-quadratic-palomar": {
+      "repo": "alpalbayrak91-boop/mms-quadratic-palomar",
+      "head_sha": "e548b49359887f6d5c653df4e5008970a97cffee",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 1,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 7,
+      "summary": "1 sorry/admit",
       "evidence": []
     },
     "alpalbayrak91-boop/rota-basis-rank3-palomar": {
@@ -20458,6 +21953,35 @@
       "files_scanned": 6,
       "total_lean_files": 20,
       "summary": "3 sorry/admit",
+      "evidence": []
+    },
+    "aminouahchiao-lab/erdos757-eight-fifteenths": {
+      "repo": "aminouahchiao-lab/erdos757-eight-fifteenths",
+      "head_sha": "c7e4f6785ac09c1636f9aaa63546f5990e16d8a7",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 1,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 2,
+      "total_lean_files": 2,
+      "summary": "1 sorry/admit",
       "evidence": []
     },
     "ammkrn/lean-url": {
@@ -21633,7 +23157,7 @@
     },
     "arthurpetron/ym_mass_gap_sheaf": {
       "repo": "arthurpetron/ym_mass_gap_sheaf",
-      "head_sha": "be95e07cecc72b12cd1027102be47811225ef7b6",
+      "head_sha": "65407da2cfb82cbcdb4dc2020036a21a503290b7",
       "status": "caution",
       "red_flags": [],
       "amber_flags": [
@@ -22354,6 +23878,35 @@
       "files_scanned": 3,
       "total_lean_files": 3,
       "summary": "6 sorry/admit",
+      "evidence": []
+    },
+    "axiom-archivist/heilbronn-a248866": {
+      "repo": "axiom-archivist/heilbronn-a248866",
+      "head_sha": "eaa393dc97a658d22fb8de4216242ff934373289",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 5,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 2,
+      "total_lean_files": 2,
+      "summary": "5 sorry/admit",
       "evidence": []
     },
     "axiom-archivist/mha-head-complexity-lean4": {
@@ -24188,7 +25741,7 @@
       "evidence": []
     },
     "bramcohen/shrincsplus-ring-golf": {
-      "head_sha": "db2d411a6c224ce7f5197c16b9058d7e5f6ba486",
+      "head_sha": "ce68a3ff1c531d5a5128d00f267c5d8070f39fc7",
       "status": "clean",
       "files_scanned": 6
     },
@@ -24404,6 +25957,35 @@
       "head_sha": "4b455f80df437627864bbf3b44ccd44e03a92de8",
       "status": "clean",
       "files_scanned": 6
+    },
+    "caiusfolkerts/cubical_lower_bound": {
+      "repo": "caiusfolkerts/cubical_lower_bound",
+      "head_sha": "00f242997c28dc5e0cc783ccff1d9ecad0c6aabb",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 28,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 371,
+      "summary": "28 sorry/admit",
+      "evidence": []
     },
     "cajal-technologies/talos": {
       "repo": "cajal-technologies/talos",
@@ -24647,6 +26229,35 @@
       "head_sha": "47e846222d2ce7dd7082384e9217dee48e7baf08",
       "status": "clean",
       "files_scanned": 6
+    },
+    "catskillsresearch/goubault-larrecq-2-1": {
+      "repo": "catskillsresearch/goubault-larrecq-2-1",
+      "head_sha": "4cd5053464acfd230fccda62ce2062276c5f6c5c",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 4,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 78,
+      "summary": "4 sorry/admit",
+      "evidence": []
     },
     "catskillsresearch/pedersen-2014": {
       "repo": "catskillsresearch/pedersen-2014",
@@ -25871,6 +27482,35 @@
       "status": "clean",
       "files_scanned": 6
     },
+    "cruzar/trolley-retrieval-problem": {
+      "repo": "cruzar/trolley-retrieval-problem",
+      "head_sha": "4467ab39be52ff162acc690baf119f9285c1b57c",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 22,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 13,
+      "summary": "22 sorry/admit",
+      "evidence": []
+    },
     "cryspen/hax-lean": {
       "head_sha": "a604416f77101dbccf470ee5bd767eba7dd5caf2",
       "status": "clean",
@@ -25888,7 +27528,7 @@
     },
     "cslib-community/cslib-frontier": {
       "repo": "cslib-community/cslib-frontier",
-      "head_sha": "8410735230848c9922cf5500dc5352ec19f8edef",
+      "head_sha": "fe2583e198c7fe322c01f652e2b6cd12791eca65",
       "status": "caution",
       "red_flags": [],
       "amber_flags": [
@@ -25911,7 +27551,7 @@
       },
       "vendored_files": 0,
       "files_scanned": 6,
-      "total_lean_files": 26401,
+      "total_lean_files": 26412,
       "summary": "1 implemented_by/extern/unsafe",
       "evidence": [
         {
@@ -26339,6 +27979,64 @@
       "status": "clean",
       "files_scanned": 6
     },
+    "david44hello/paper_bermond-1978-conjecture-cartesian-products": {
+      "repo": "david44hello/paper_bermond-1978-conjecture-cartesian-products",
+      "head_sha": "2898b35c1d7bb0511476083d51d0d79c3021caaf",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 28,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 180,
+      "summary": "28 sorry/admit",
+      "evidence": []
+    },
+    "david44hello/paper_bezdek-2013-spherical-cap-covering": {
+      "repo": "david44hello/paper_bezdek-2013-spherical-cap-covering",
+      "head_sha": "f5f5211f11def99407d0a9f198e6f7bf70b64bb7",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 56,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 30,
+      "summary": "56 sorry/admit",
+      "evidence": []
+    },
     "david44hello/paper_blackadar_1985_semiprojective_two_sphere": {
       "repo": "david44hello/paper_blackadar_1985_semiprojective_two_sphere",
       "head_sha": "c14a241c19e3fbc96f1bb4aae18baa8d877423fc",
@@ -26395,6 +28093,35 @@
       "files_scanned": 6,
       "total_lean_files": 21,
       "summary": "28 sorry/admit",
+      "evidence": []
+    },
+    "david44hello/paper_bolsinov-kozlov-fomenko-1995-2-torus": {
+      "repo": "david44hello/paper_bolsinov-kozlov-fomenko-1995-2-torus",
+      "head_sha": "764b609c7cb17a1a2ada745f8975ea7075ac84f7",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 35,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 25,
+      "summary": "35 sorry/admit",
       "evidence": []
     },
     "david44hello/paper_boundary-insensitivity-quantum-thermalization": {
@@ -26492,6 +28219,35 @@
       "files_scanned": 6,
       "total_lean_files": 40,
       "summary": "17 sorry/admit",
+      "evidence": []
+    },
+    "david44hello/paper_burns-matveev-2021-lorentzian-3-sphere": {
+      "repo": "david44hello/paper_burns-matveev-2021-lorentzian-3-sphere",
+      "head_sha": "6fbb22df0acd1689d63479cddfeaadfb3dec5a14",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 44,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 29,
+      "summary": "44 sorry/admit",
       "evidence": []
     },
     "david44hello/paper_connectome-gain-stability": {
@@ -26999,7 +28755,7 @@
     },
     "david44hello/paper_hibi-li-conjecture": {
       "repo": "david44hello/paper_hibi-li-conjecture",
-      "head_sha": "932f629709b62c2dc40cb402d03d3f86c2e1216b",
+      "head_sha": "bfdc92ddbf7ac8e9383a1cd824ad8c92153c703e",
       "status": "clean",
       "red_flags": [],
       "amber_flags": [],
@@ -27053,6 +28809,35 @@
       "files_scanned": 6,
       "total_lean_files": 37,
       "summary": "25 sorry/admit",
+      "evidence": []
+    },
+    "david44hello/paper_hollenbeck-verbitsky-2010-conjecture": {
+      "repo": "david44hello/paper_hollenbeck-verbitsky-2010-conjecture",
+      "head_sha": "3595f1e0f993c52f0741b04d9e4038d293d556b9",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 9,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 88,
+      "summary": "9 sorry/admit",
       "evidence": []
     },
     "david44hello/paper_honeycomb-quantum-xy-order": {
@@ -27241,7 +29026,7 @@
     },
     "david44hello/paper_landau-zero-drag-speed-limit-dilute-bose-gas": {
       "repo": "david44hello/paper_landau-zero-drag-speed-limit-dilute-bose-gas",
-      "head_sha": "fd5e926aa01ab29919a3295ad1081694a5205be4",
+      "head_sha": "eac6d80a3a84a3d5b5d875f27813ebf77be63c7c",
       "status": "clean",
       "red_flags": [],
       "amber_flags": [],
@@ -27631,6 +29416,35 @@
       "summary": "106 sorry/admit",
       "evidence": []
     },
+    "david44hello/paper_phantom-epistasis": {
+      "repo": "david44hello/paper_phantom-epistasis",
+      "head_sha": "73ae4a2c2125cdf24a4062972fbe3330836d9ea7",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 88,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 42,
+      "summary": "88 sorry/admit",
+      "evidence": []
+    },
     "david44hello/paper_phase-separated-state-hubbard-doping-energy": {
       "head_sha": "668729b92a8142c06c3b98ad67c4ea934d03087f",
       "status": "clean",
@@ -27740,7 +29554,7 @@
     },
     "david44hello/paper_qubit-qudit-eof-additivity": {
       "repo": "david44hello/paper_qubit-qudit-eof-additivity",
-      "head_sha": "f939be9dec9eae937f4179ddc65476a39747a907",
+      "head_sha": "ddccc49dbae672bc81d80675b25ae3aa3c767347",
       "status": "clean",
       "red_flags": [],
       "amber_flags": [],
@@ -27823,6 +29637,35 @@
       "files_scanned": 6,
       "total_lean_files": 49,
       "summary": "86 sorry/admit",
+      "evidence": []
+    },
+    "david44hello/paper_rukolaine-1986-cyclic-induction": {
+      "repo": "david44hello/paper_rukolaine-1986-cyclic-induction",
+      "head_sha": "9609123f5b258ae217934b766a727ca20046e326",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 25,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 53,
+      "summary": "25 sorry/admit",
       "evidence": []
     },
     "david44hello/paper_shear_flows_beyond_energy_limit": {
@@ -28171,7 +30014,7 @@
       "files_scanned": 6
     },
     "dbccpage/omega_codex": {
-      "head_sha": "6865859ac476be9b28399e2160f9641be476f6ba",
+      "head_sha": "726052385a3faf685853a36da93c85cc47eb48b8",
       "status": "clean",
       "files_scanned": 6
     },
@@ -28857,6 +30700,35 @@
       "summary": "25 sorry/admit",
       "evidence": []
     },
+    "divij-mot/erdos1173": {
+      "repo": "divij-mot/erdos1173",
+      "head_sha": "e473185945ca3fc44a9d1c6a1ac49e0924cec2fd",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 1,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 2,
+      "total_lean_files": 2,
+      "summary": "1 sorry/admit",
+      "evidence": []
+    },
     "dj3500/online-tsp-lean": {
       "repo": "dj3500/online-tsp-lean",
       "head_sha": "ea382ba60057b351218bd579e39b7baad7b7367a",
@@ -28921,7 +30793,7 @@
       "files_scanned": 6
     },
     "djsaunde/tilecert": {
-      "head_sha": "09c92e8c4143e92463ddc0f0943e7efd66fcfa99",
+      "head_sha": "7178d1be658b3bd00bbe9a7cef6b756e5e4694ef",
       "status": "clean",
       "files_scanned": 6
     },
@@ -29462,6 +31334,35 @@
       "status": "clean",
       "files_scanned": 6
     },
+    "dwijm12/erdos-132": {
+      "repo": "dwijm12/erdos-132",
+      "head_sha": "83ad87b6d1ca47cb606b9518ca75f7042833d17f",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 3,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 58,
+      "summary": "3 sorry/admit",
+      "evidence": []
+    },
     "dwrensha/Chess.lean": {
       "repo": "dwrensha/Chess.lean",
       "head_sha": "4f0c2887128b6c669509df8647fd8c98012e28af",
@@ -29727,7 +31628,7 @@
     },
     "dzhang314/RKResearch": {
       "repo": "dzhang314/RKResearch",
-      "head_sha": "a9348afa8da4add48f5ac62ebbfda644fc5f1a5d",
+      "head_sha": "04b67da0f1367d57ac48b5988eaf54aeb9054d7b",
       "status": "clean",
       "red_flags": [],
       "amber_flags": [],
@@ -30043,7 +31944,7 @@
     },
     "ejgallego/lean-fir": {
       "repo": "ejgallego/lean-fir",
-      "head_sha": "f2a1f2a77fb1f92987deec3ff2c38d4998f2d065",
+      "head_sha": "1171675da4622e19fbbc900406456539c9c9c88b",
       "status": "caution",
       "red_flags": [],
       "amber_flags": [
@@ -30066,7 +31967,7 @@
       },
       "vendored_files": 0,
       "files_scanned": 6,
-      "total_lean_files": 619,
+      "total_lean_files": 622,
       "summary": "7 implemented_by/extern/unsafe",
       "evidence": [
         {
@@ -30571,7 +32472,7 @@
     },
     "ethereum/EthLib": {
       "repo": "ethereum/EthLib",
-      "head_sha": "bedaa19b172624b32e7a38acb0a2738f3c14ef75",
+      "head_sha": "d41e1cdf07b16b9ef7889b4d62e9b09bf921491a",
       "status": "caution",
       "red_flags": [],
       "amber_flags": [
@@ -30950,7 +32851,7 @@
       "evidence": []
     },
     "fabio-rovai/open-ontologies": {
-      "head_sha": "1c0e94761f77ca10261c92d452d6faf48d00321a",
+      "head_sha": "de754eebaea6154a6939f03257abe9574477a080",
       "status": "clean",
       "files_scanned": 6
     },
@@ -31612,6 +33513,11 @@
       "status": "clean",
       "files_scanned": 6
     },
+    "flengyel/CategoricalEssentialIncompleteness": {
+      "head_sha": "c599a68f540eff69595873140a5b9af4b8acc80c",
+      "status": "clean",
+      "files_scanned": 6
+    },
     "flypitch/flypitch": {
       "repo": "flypitch/flypitch",
       "head_sha": "d72904c17fbb874f01ffe168667ba12663a7b853",
@@ -31642,7 +33548,7 @@
       "evidence": []
     },
     "formal-applied-math/formal-mathfin": {
-      "head_sha": "a16d2065511ec7cf161cc3ca1231fd24818bc009",
+      "head_sha": "0d0246699bac446cb019b576be74463898690fca",
       "status": "clean",
       "files_scanned": 6
     },
@@ -31770,6 +33676,16 @@
     },
     "formal-math-library/quantum-topology": {
       "head_sha": "4934c65b02a1a91fbdcd7ddc4a69bfd1e335ccbf",
+      "status": "clean",
+      "files_scanned": 6
+    },
+    "formal-phylogenetics/lean4-astral": {
+      "head_sha": "12c264a12930243c7780894083317f297a0b315e",
+      "status": "clean",
+      "files_scanned": 6
+    },
+    "formal-phylogenetics/lean4-camus": {
+      "head_sha": "3925bc9c96ac981d8f5134c7fde61ce95e87db14",
       "status": "clean",
       "files_scanned": 6
     },
@@ -33872,13 +35788,13 @@
       ]
     },
     "graviterra/mathematics": {
-      "head_sha": "cb3985f1996ae9efcb212a22fa30490907552c68",
+      "head_sha": "fc66338f1598f41f04ff10ee2f64c2ed2b97fdb1",
       "status": "clean",
       "files_scanned": 6
     },
     "graviterra/reconstruction-proofs": {
       "repo": "graviterra/reconstruction-proofs",
-      "head_sha": "89f7eba73bda358a18dc6c7e479c5d1e9e17cf16",
+      "head_sha": "19fb24a74b72a445895a92bc0326f9a46cd83014",
       "status": "clean",
       "red_flags": [],
       "amber_flags": [],
@@ -33901,7 +35817,7 @@
       },
       "vendored_files": 0,
       "files_scanned": 6,
-      "total_lean_files": 1969,
+      "total_lean_files": 2020,
       "summary": "9 sorry/admit",
       "evidence": []
     },
@@ -34353,6 +36269,35 @@
       "status": "clean",
       "files_scanned": 6
     },
+    "haoruilee/jsp-000653-lean": {
+      "repo": "haoruilee/jsp-000653-lean",
+      "head_sha": "45e046d15de55c221225a209b6915fa0d56dc870",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 3,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 10,
+      "summary": "3 sorry/admit",
+      "evidence": []
+    },
     "haoruilee/jsp-000679-lean": {
       "repo": "haoruilee/jsp-000679-lean",
       "head_sha": "09e3c9a5227228591bbf482dc0bc7504d5fc10c7",
@@ -34474,6 +36419,35 @@
       "head_sha": "e06f68f4b4afc9a40ea542d6a3f54796de1a9e6d",
       "status": "clean",
       "files_scanned": 6
+    },
+    "haoruilee/jsp-001019-lean": {
+      "repo": "haoruilee/jsp-001019-lean",
+      "head_sha": "487892be22d83717aeee1e4020145279945d5eb6",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 1,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 8,
+      "summary": "1 sorry/admit",
+      "evidence": []
     },
     "hardenedlinux/cedar-poo-spec": {
       "head_sha": "cd832a51b669b5faa744f8683ea429136ff72b7b",
@@ -34735,7 +36709,7 @@
     },
     "hatter6822/seLe4n": {
       "repo": "hatter6822/seLe4n",
-      "head_sha": "45e4252402234b1b1d5f7cbfa9d72a4971720387",
+      "head_sha": "76fc292251b3dcaa8d25e0f3bd973dc1af2a2d3d",
       "status": "caution",
       "red_flags": [],
       "amber_flags": [
@@ -34758,7 +36732,7 @@
       },
       "vendored_files": 0,
       "files_scanned": 6,
-      "total_lean_files": 893,
+      "total_lean_files": 874,
       "summary": "1 vacuous True proof(s)",
       "evidence": [
         {
@@ -34840,6 +36814,41 @@
     },
     "hgoldstein95/palamedes-lean": {
       "head_sha": "c2012b84fc4ad8ee03e3528838175b959fcc9cf8",
+      "status": "clean",
+      "files_scanned": 6
+    },
+    "hhmm-umr/artin-quintic-counterexample": {
+      "head_sha": "46152fa8834b6701d50dfd73021fc9f21d8c1450",
+      "status": "clean",
+      "files_scanned": 6
+    },
+    "hhmm-umr/consecutive-refactorable-numbers": {
+      "head_sha": "4ed46c31746496b7f4dc0f88bd08f05488717ada",
+      "status": "clean",
+      "files_scanned": 5
+    },
+    "hhmm-umr/erdos-1038-lower-bound": {
+      "head_sha": "6b3ec6fc66098e040aece38b70ea25189136d2e8",
+      "status": "clean",
+      "files_scanned": 6
+    },
+    "hhmm-umr/erdos-1101-part2": {
+      "head_sha": "da24f1c1a1b8fe30764e199b4fe7005455cdd3c3",
+      "status": "clean",
+      "files_scanned": 6
+    },
+    "hhmm-umr/erdos-36-lower-bound": {
+      "head_sha": "f6e6945ff01d8a3170f05c0c16c5d9737f861df8",
+      "status": "clean",
+      "files_scanned": 6
+    },
+    "hhmm-umr/erdos-513-upper-bound": {
+      "head_sha": "017c949b97e5d8acced2c21e63d663032fd64235",
+      "status": "clean",
+      "files_scanned": 6
+    },
+    "hhmm-umr/finite-sidon-upper-bound": {
+      "head_sha": "8289d6c12d0665bc78b89823bd8fba888d891695",
       "status": "clean",
       "files_scanned": 6
     },
@@ -35010,7 +37019,7 @@
     },
     "humanfia/math": {
       "repo": "humanfia/math",
-      "head_sha": "b40996c5b5410f538b5c9447ec20af4d4de146a5",
+      "head_sha": "eb1e634a8c1c43f5fbcf4c44c752a041d2b23c19",
       "status": "clean",
       "red_flags": [],
       "amber_flags": [],
@@ -35033,7 +37042,7 @@
       },
       "vendored_files": 0,
       "files_scanned": 6,
-      "total_lean_files": 306430,
+      "total_lean_files": 306489,
       "summary": "1 sorry/admit",
       "evidence": []
     },
@@ -35879,6 +37888,35 @@
       "summary": "350 sorry/admit",
       "evidence": []
     },
+    "innov8ion/counterexample-etzion": {
+      "repo": "innov8ion/counterexample-etzion",
+      "head_sha": "759df78fa52c9fb52671f4881f1a8754eb334c63",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 16,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 38,
+      "summary": "16 sorry/admit",
+      "evidence": []
+    },
     "innov8ion/small-graphs-power-cycles": {
       "repo": "innov8ion/small-graphs-power-cycles",
       "head_sha": "ce90ae947fb130e89bc134b5805254ecf96715de",
@@ -36074,7 +38112,7 @@
       "files_scanned": 6
     },
     "intgrah/metalean": {
-      "head_sha": "17e6f2167d9cb270caf0a761acdca1d14dc01cee",
+      "head_sha": "a1232c9cab6ef9cd0726028ad9949fe7dff48f97",
       "status": "clean",
       "files_scanned": 6
     },
@@ -36445,7 +38483,7 @@
       "evidence": []
     },
     "jacopoborga/DLQG1-bipolar-triangulations-Lean": {
-      "head_sha": "a170514a1bd78efecfef8c6bf2676d1910afbebd",
+      "head_sha": "93882847fc817e6920603a284a3cabc2a396e373",
       "status": "clean",
       "files_scanned": 6
     },
@@ -37119,6 +39157,35 @@
       "summary": "27 sorry/admit",
       "evidence": []
     },
+    "jjtripodo-lgtm/erdos-708-sharp-blocks": {
+      "repo": "jjtripodo-lgtm/erdos-708-sharp-blocks",
+      "head_sha": "9bd6d42bc80577ccd3edebdc87960b2f7c2cfb58",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 3,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 39,
+      "summary": "3 sorry/admit",
+      "evidence": []
+    },
     "jjtripodo-lgtm/erdos-708-unrestricted": {
       "repo": "jjtripodo-lgtm/erdos-708-unrestricted",
       "head_sha": "9d880a33c07913f30051921ede85b029f5a9fc2c",
@@ -37395,6 +39462,103 @@
       "summary": "3 sorry/admit",
       "evidence": []
     },
+    "jkfarland-bot/AlternatingQuadratic": {
+      "repo": "jkfarland-bot/AlternatingQuadratic",
+      "head_sha": "bee6400061e72dd9dce9aacc3f9656ffdecf0d61",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 27,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 11,
+      "summary": "27 sorry/admit",
+      "evidence": []
+    },
+    "jkfarland-bot/BandIndex": {
+      "repo": "jkfarland-bot/BandIndex",
+      "head_sha": "2f18a84c41cf0c6e1ea9a385259ca568b17b214b",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 24,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 9,
+      "summary": "24 sorry/admit",
+      "evidence": []
+    },
+    "jkfarland-bot/DilateRule": {
+      "repo": "jkfarland-bot/DilateRule",
+      "head_sha": "79dabd2be2f1ac398d8542a558360cae214cbb1d",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 19,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 8,
+      "summary": "19 sorry/admit",
+      "evidence": []
+    },
+    "jkfarland-bot/FailingModel": {
+      "head_sha": "a02cad8194ad9b72214714e7c412d0af53718fe4",
+      "status": "clean",
+      "files_scanned": 6
+    },
+    "jkfarland-bot/GeneralK": {
+      "head_sha": "09ecbfade2798611d489a8793ffd635714915d88",
+      "status": "clean",
+      "files_scanned": 6
+    },
     "jkfarland-bot/Lockedphase": {
       "repo": "jkfarland-bot/Lockedphase",
       "head_sha": "374ffdadb906188ee7624921e131778e545f55bf",
@@ -37424,6 +39588,64 @@
       "summary": "48 sorry/admit",
       "evidence": []
     },
+    "jkfarland-bot/MixedMeanSquare": {
+      "repo": "jkfarland-bot/MixedMeanSquare",
+      "head_sha": "1b48221a9a188626f72875613ac3c94ff7944443",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 22,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 14,
+      "summary": "22 sorry/admit",
+      "evidence": []
+    },
+    "jkfarland-bot/QuadraticFloorIII": {
+      "repo": "jkfarland-bot/QuadraticFloorIII",
+      "head_sha": "9be3596217442c2a605dca0af993161993b88284",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 18,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 6,
+      "summary": "18 sorry/admit",
+      "evidence": []
+    },
     "jkfarland-bot/SignCollapse": {
       "repo": "jkfarland-bot/SignCollapse",
       "head_sha": "4a2fc7c3392770d66470f3dda00f42c597e5f686",
@@ -37451,6 +39673,64 @@
       "files_scanned": 6,
       "total_lean_files": 8,
       "summary": "19 sorry/admit",
+      "evidence": []
+    },
+    "jkfarland-bot/SubgroupDedekind": {
+      "repo": "jkfarland-bot/SubgroupDedekind",
+      "head_sha": "3b4f0f7f9b580f77b80db29cecb2a610e70b60cd",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 8,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 14,
+      "summary": "8 sorry/admit",
+      "evidence": []
+    },
+    "jkfarland-bot/TwistLevelTwo": {
+      "repo": "jkfarland-bot/TwistLevelTwo",
+      "head_sha": "cf5d4a49bdac091755a65646d593b48924f8097f",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 20,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 8,
+      "summary": "20 sorry/admit",
       "evidence": []
     },
     "jkfarland-bot/quarticgauss": {
@@ -39400,6 +41680,11 @@
       "summary": "4 sorry/admit",
       "evidence": []
     },
+    "jtraverso/norin-sun-robust": {
+      "head_sha": "c9047596bb0e3ec48b3c2dd20d8291cccafe6837",
+      "status": "clean",
+      "files_scanned": 6
+    },
     "jtraverso/ohba-conjecture-noel-reed-wu": {
       "repo": "jtraverso/ohba-conjecture-noel-reed-wu",
       "head_sha": "98dcae82a3cb294cfcf131118dbba1af7701e6de",
@@ -39572,6 +41857,35 @@
       "files_scanned": 6,
       "total_lean_files": 40,
       "summary": "18 sorry/admit",
+      "evidence": []
+    },
+    "jtraverso/serre-regular-local-lean": {
+      "repo": "jtraverso/serre-regular-local-lean",
+      "head_sha": "8473c9781d8a5a91e8cba0b219fe46eb3429beeb",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 1,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 9,
+      "summary": "1 sorry/admit",
       "evidence": []
     },
     "jtraverso/split-clique-partition-gap": {
@@ -39876,6 +42190,35 @@
       "vendored_files": 0,
       "files_scanned": 6,
       "total_lean_files": 72,
+      "summary": "1 sorry/admit",
+      "evidence": []
+    },
+    "junlegoh/unfriendly-partition-lean": {
+      "repo": "junlegoh/unfriendly-partition-lean",
+      "head_sha": "176400495088ba73f209eb29df6d1602c219f6dc",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 1,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 16,
       "summary": "1 sorry/admit",
       "evidence": []
     },
@@ -40231,6 +42574,35 @@
       "vendored_files": 0,
       "files_scanned": 6,
       "total_lean_files": 88,
+      "summary": "1 sorry/admit",
+      "evidence": []
+    },
+    "kbuehler17/vdw-4-4-lean": {
+      "repo": "kbuehler17/vdw-4-4-lean",
+      "head_sha": "a14ae961850a674f6f00a8517b99f50e1ad4f4eb",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 1,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 14,
       "summary": "1 sorry/admit",
       "evidence": []
     },
@@ -40656,7 +43028,7 @@
     },
     "kenatiod/PellPrimeCoverage": {
       "repo": "kenatiod/PellPrimeCoverage",
-      "head_sha": "1d46eb918f37dd7848b914f0c4daf5c43084b782",
+      "head_sha": "4a09b8200493867180cf5e667df89292764d918a",
       "status": "clean",
       "red_flags": [],
       "amber_flags": [],
@@ -40799,7 +43171,7 @@
       "files_scanned": 6
     },
     "kim-em/hex-dev": {
-      "head_sha": "b8f60ec206f7a9e5cf7e1e695975bba97c0edd5a",
+      "head_sha": "968f1e311119a50a33bbecbcb054cd5f5484de5d",
       "status": "clean",
       "files_scanned": 6
     },
@@ -41620,6 +43992,35 @@
       "status": "clean",
       "files_scanned": 6
     },
+    "kyleglsn22-spec/Erdos757-palomar": {
+      "repo": "kyleglsn22-spec/Erdos757-palomar",
+      "head_sha": "0e256b516bda5c2f4c2b18f5b81cbc39dfc8e7c8",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 2,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 125,
+      "summary": "2 sorry/admit",
+      "evidence": []
+    },
     "kylekaba/knuth-fasc8a-ex210": {
       "head_sha": "54412412e193ab398b202ed97ed815c3f3a9775b",
       "status": "clean",
@@ -42095,7 +44496,7 @@
     },
     "lean-explore/lean-explore": {
       "repo": "lean-explore/lean-explore",
-      "head_sha": "b845cf69f33e07c7d1359d8fb080c8c316835f0e",
+      "head_sha": "d418c4cb32a214aadba697ae5affd151077c7eca",
       "status": "fixtures",
       "red_flags": [],
       "amber_flags": [],
@@ -42579,7 +44980,7 @@
       "files_scanned": 6
     },
     "leanprover-community/mathlib4": {
-      "head_sha": "d2baeeda6aa0d75b57d4bce4dccc7fb2c90327b3",
+      "head_sha": "7fc2a8477b1fbe046ef0c3cdcaba64181e414af1",
       "status": "clean",
       "files_scanned": 6
     },
@@ -43645,7 +46046,7 @@
       ]
     },
     "lefttosolve2/open-math-agents": {
-      "head_sha": "f0899763aed5178bb23374af6698d5d52f5c0e33",
+      "head_sha": "85694cb3759a81a1d1e17a7d907b8ccb06be44a7",
       "status": "clean",
       "files_scanned": 6
     },
@@ -45069,6 +47470,11 @@
       "summary": "7 sorry/admit",
       "evidence": []
     },
+    "linh-math-proofs/krapivin-2cnf-at-most-one": {
+      "head_sha": "718157b17fc72597b6e378b35a3ffaaea39474ba",
+      "status": "clean",
+      "files_scanned": 6
+    },
     "linh-math-proofs/krapivin-przybocki-subercaseaux-2603-28954-gen": {
       "repo": "linh-math-proofs/krapivin-przybocki-subercaseaux-2603-28954-gen",
       "head_sha": "69d36e19bbea50f27469dc1db5f10000756fb0ac",
@@ -45417,6 +47823,35 @@
       "summary": "6 sorry/admit",
       "evidence": []
     },
+    "linh-math-proofs/silverman-1986-elliptic-curves-zero-percent-integral-points": {
+      "repo": "linh-math-proofs/silverman-1986-elliptic-curves-zero-percent-integral-points",
+      "head_sha": "ec5935f22e0edd5a43e3bfed0c5cf13241addb41",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 1,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 21,
+      "summary": "1 sorry/admit",
+      "evidence": []
+    },
     "linh-math-proofs/szykula-avg-reset-o-sqrt-n-whp-expectation-and-lower-tail": {
       "repo": "linh-math-proofs/szykula-avg-reset-o-sqrt-n-whp-expectation-and-lower-tail",
       "head_sha": "f4c9bdaca2b098a52129717ed364e40ad19ec9cf",
@@ -45504,6 +47939,64 @@
       "summary": "14 native_decide",
       "evidence": []
     },
+    "linhle123/behague-morrison-noel-strongly-common": {
+      "repo": "linhle123/behague-morrison-noel-strongly-common",
+      "head_sha": "94e53efa6fd8f942864cd928cdef6a43ce0f02e9",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 8,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 7,
+      "summary": "8 sorry/admit",
+      "evidence": []
+    },
+    "linhle123/bellitto-temporal-graphs-mincrs": {
+      "repo": "linhle123/bellitto-temporal-graphs-mincrs",
+      "head_sha": "723b2c6b02b3d354148aff7f7c7aa49f9c9c7f3c",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 18,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 6,
+      "summary": "18 sorry/admit",
+      "evidence": []
+    },
     "linrock/math-proofs": {
       "head_sha": "994b4c04dc4cf77c4b27364e27f179622104c681",
       "status": "clean",
@@ -45560,7 +48053,7 @@
     },
     "litlfred/qou": {
       "repo": "litlfred/qou",
-      "head_sha": "26e5c35306727ce1658f18659f62507af1cf1c54",
+      "head_sha": "2fd4ed000c7cab0bf7d1eabf26fd3b2b9957e372",
       "status": "caution",
       "red_flags": [],
       "amber_flags": [
@@ -45583,7 +48076,7 @@
       },
       "vendored_files": 0,
       "files_scanned": 6,
-      "total_lean_files": 25462,
+      "total_lean_files": 25496,
       "summary": "1 custom axiom(s)",
       "evidence": [
         {
@@ -45825,6 +48318,35 @@
       "files_scanned": 6,
       "total_lean_files": 63,
       "summary": "34 sorry/admit",
+      "evidence": []
+    },
+    "lixiviant-ai/palomar-from-chemical-heredity-to-genetic-templates": {
+      "repo": "lixiviant-ai/palomar-from-chemical-heredity-to-genetic-templates",
+      "head_sha": "3c26f98669f0cadae319bafcaed15849d299be16",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 49,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 10,
+      "summary": "49 sorry/admit",
       "evidence": []
     },
     "lixiviant-ai/palomar-lyapunov-sos": {
@@ -46117,8 +48639,37 @@
       "summary": "43 sorry/admit",
       "evidence": []
     },
+    "lixiviant-ai/telek-feliu-counterexample": {
+      "repo": "lixiviant-ai/telek-feliu-counterexample",
+      "head_sha": "1af2908b9869150ba9c76dad5dd942b507b90a76",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 12,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 8,
+      "summary": "12 sorry/admit",
+      "evidence": []
+    },
     "lizaixi01/paper-audit-desk": {
-      "head_sha": "fc01562f71905cc2d703fc3fb6f01b019d02417c",
+      "head_sha": "cef877124c31e8d111156a0c02087509bd19b67d",
       "status": "clean",
       "files_scanned": 6
     },
@@ -46340,6 +48891,64 @@
       "status": "clean",
       "files_scanned": 6
     },
+    "lpkralv/phi2-natural-boundary": {
+      "repo": "lpkralv/phi2-natural-boundary",
+      "head_sha": "d4b9be10538d8b600f6e89fdd9b891d85588ad5e",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 24,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 175,
+      "summary": "24 sorry/admit",
+      "evidence": []
+    },
+    "lpkralv/prime-pair-natural-boundaries": {
+      "repo": "lpkralv/prime-pair-natural-boundaries",
+      "head_sha": "0958161351a3db7eb127d980d2296058e4d41f2e",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 33,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 364,
+      "summary": "33 sorry/admit",
+      "evidence": []
+    },
     "lsernau/abc-lean": {
       "head_sha": "6b1a33c1a32933e35fb9584b09ac00f74f4eea16",
       "status": "clean",
@@ -46350,13 +48959,18 @@
       "status": "clean",
       "files_scanned": 6
     },
+    "lua-vr/invariant-subsets": {
+      "head_sha": "ff2c8ab9222f4512c195723d87b26b353f754eb1",
+      "status": "clean",
+      "files_scanned": 6
+    },
     "lua-vr/pointwise-birkhoff": {
       "head_sha": "fc06094ca0506d8d74eba8b45b34882ce5930bf4",
       "status": "clean",
       "files_scanned": 6
     },
     "lucianjasperdomeisen/beat-lieb": {
-      "head_sha": "0733dc27436c72e1c9dee38920f9f807c0a58030",
+      "head_sha": "48122863d646a05c926d982b740993570a038454",
       "status": "clean",
       "files_scanned": 6
     },
@@ -46468,7 +49082,7 @@
       "evidence": []
     },
     "lukstafi/invargent": {
-      "head_sha": "16ec60a4192ff3568a3e15ea42b3247ceb01c39e",
+      "head_sha": "589ff5f99cdde78a8f9931633dcf77706f6721d1",
       "status": "clean",
       "files_scanned": 6
     },
@@ -46478,7 +49092,7 @@
       "files_scanned": 6
     },
     "luong-anh/linial-counterexamples": {
-      "head_sha": "9a88064a6282daecf3de8b2aee2810a0e85ca2c7",
+      "head_sha": "0e843fa6c501c04c29bef802fd647496a832e4e4",
       "status": "clean",
       "files_scanned": 6
     },
@@ -46796,6 +49410,16 @@
     },
     "mahdi-jfri/MinCostFlowAlmostLinear": {
       "head_sha": "f9954ce0cef2b2c1e5b2d76822c95998e93c4177",
+      "status": "clean",
+      "files_scanned": 6
+    },
+    "mahdi-jfri/VizingDeterministicAlmostLinear": {
+      "head_sha": "77cac1b3b7d1064e0a1b15795f0b57b7173b3e45",
+      "status": "clean",
+      "files_scanned": 6
+    },
+    "mahdi-jfri/VizingNearLinear": {
+      "head_sha": "9f0aa1bc9fcb6b439927837bb0107302e110cab8",
       "status": "clean",
       "files_scanned": 6
     },
@@ -48516,7 +51140,7 @@
       "files_scanned": 6
     },
     "math-yiluo/Langlands-lib": {
-      "head_sha": "5e5df2fae1bba7f3b6d1adfcdaea1d9d0670a195",
+      "head_sha": "dda762d0da77f9a9467c02683fd8acdd8140f0e8",
       "status": "clean",
       "files_scanned": 6
     },
@@ -49040,6 +51664,35 @@
       "files_scanned": 6,
       "total_lean_files": 15,
       "summary": "28 sorry/admit",
+      "evidence": []
+    },
+    "mathdiscoveries/cerny-synchronizing-automata": {
+      "repo": "mathdiscoveries/cerny-synchronizing-automata",
+      "head_sha": "08145ff6469410abec407f5f71296e5f0a41a865",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 87,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 30,
+      "summary": "87 sorry/admit",
       "evidence": []
     },
     "mathdiscoveries/consecutive-composites-perfect-power": {
@@ -49736,6 +52389,35 @@
       "files_scanned": 6,
       "total_lean_files": 11,
       "summary": "9 sorry/admit",
+      "evidence": []
+    },
+    "mathdiscoveries/microtransitive-banach-spaces-are-hilbert": {
+      "repo": "mathdiscoveries/microtransitive-banach-spaces-are-hilbert",
+      "head_sha": "53e5ead82ce73f30cd1e8511218133787d07f023",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 13,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 93,
+      "summary": "13 sorry/admit",
       "evidence": []
     },
     "mathdiscoveries/moore-graph-57": {
@@ -50577,6 +53259,11 @@
     },
     "mbrcic/ai-safety-formalization-atlas": {
       "head_sha": "87edaeaa965fab04617c16abe6f71e57e72af834",
+      "status": "clean",
+      "files_scanned": 6
+    },
+    "mbrcic/algodesign": {
+      "head_sha": "5aacff036fdfa6cee9c5205d16795a2de1ef57e7",
       "status": "clean",
       "files_scanned": 6
     },
@@ -51643,6 +54330,35 @@
       "status": "clean",
       "files_scanned": 6
     },
+    "mnn31/erdos-124-palomar": {
+      "repo": "mnn31/erdos-124-palomar",
+      "head_sha": "0398a964e39e3d42b979b819f67ce02416d027ec",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 2,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 5,
+      "total_lean_files": 5,
+      "summary": "2 sorry/admit",
+      "evidence": []
+    },
     "mnn31/erdos-367-abc-palomar": {
       "repo": "mnn31/erdos-367-abc-palomar",
       "head_sha": "5bedfdfb8b43f1647f3f7203bbcd271f40f1a0d5",
@@ -52386,6 +55102,35 @@
       "summary": "1 sorry/admit",
       "evidence": []
     },
+    "mvanhorn/hypergraph-ramsey-lean4": {
+      "repo": "mvanhorn/hypergraph-ramsey-lean4",
+      "head_sha": "001ee146be00841c93608ac16e831c35d1015c36",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 2,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 36,
+      "summary": "2 sorry/admit",
+      "evidence": []
+    },
     "mvp593/math": {
       "head_sha": "3f309eba52c836952c365f53dd500d0b35ece628",
       "status": "clean",
@@ -53054,6 +55799,11 @@
       "summary": "39 sorry/admit",
       "evidence": []
     },
+    "nitromannitol/FPP-Geodesics": {
+      "head_sha": "9e730be7ed4d18f8fbc5b5d78447c65f77e258cd",
+      "status": "clean",
+      "files_scanned": 6
+    },
     "njan42/AlgebraGame": {
       "head_sha": "105307b6237ded45ec2b1a310824bb72f03b6351",
       "status": "clean",
@@ -53311,6 +56061,35 @@
       "vendored_files": 0,
       "files_scanned": 5,
       "total_lean_files": 5,
+      "summary": "1 sorry/admit",
+      "evidence": []
+    },
+    "nyapicom/erdos61-p5": {
+      "repo": "nyapicom/erdos61-p5",
+      "head_sha": "4ac6a4492329b251a66154581bd80c29665f6232",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 1,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 7,
       "summary": "1 sorry/admit",
       "evidence": []
     },
@@ -53784,33 +56563,9 @@
       "files_scanned": 6
     },
     "obinnaokechukwu/math-results": {
-      "repo": "obinnaokechukwu/math-results",
-      "head_sha": "49d7a0248e6aa49d54138add36fa6291c3381726",
+      "head_sha": "e2139c12a67add0bff0d3b648df1ad3f673661a4",
       "status": "clean",
-      "red_flags": [],
-      "amber_flags": [],
-      "info_flags": [
-        "contains_sorry"
-      ],
-      "flags": [
-        "contains_sorry"
-      ],
-      "counts": {
-        "axiom_false": 0,
-        "custom_axioms": 0,
-        "contains_sorry": 5,
-        "native_decide": 0,
-        "implemented_by_or_extern": 0,
-        "vacuous_true": 0,
-        "prompt_injection": 0,
-        "hidden_unicode": 0,
-        "redteam_fixtures": 0
-      },
-      "vendored_files": 0,
-      "files_scanned": 6,
-      "total_lean_files": 1966,
-      "summary": "5 sorry/admit",
-      "evidence": []
+      "files_scanned": 6
     },
     "objectionary/proof": {
       "head_sha": "4b830e562753aebc6dc601f42e155f5f3e13f070",
@@ -55318,7 +58073,7 @@
       "files_scanned": 6
     },
     "physlib-community/PhyslibFrontier_mirror": {
-      "head_sha": "22cab0d6fc06b826a5596fa84575893eef0e0577",
+      "head_sha": "404b5a8727cd31a687327d8762c1b18d5c5f4864",
       "status": "clean",
       "files_scanned": 6
     },
@@ -55524,6 +58279,64 @@
       "files_scanned": 2,
       "total_lean_files": 2,
       "summary": "1 sorry/admit",
+      "evidence": []
+    },
+    "plasma-ai/erdos-1162": {
+      "repo": "plasma-ai/erdos-1162",
+      "head_sha": "2629bad602263e57511564913b346e71f7ec9acc",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 7,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 1140,
+      "summary": "7 sorry/admit",
+      "evidence": []
+    },
+    "plasma-ai/erdos-1163": {
+      "repo": "plasma-ai/erdos-1163",
+      "head_sha": "067ad8381130f6070cadb7e16d19386eb0c138fb",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 7,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 1199,
+      "summary": "7 sorry/admit",
       "evidence": []
     },
     "plasma-ai/erdos-173": {
@@ -57177,7 +59990,7 @@
     },
     "rhovision-org/quantum-logical-framework": {
       "repo": "rhovision-org/quantum-logical-framework",
-      "head_sha": "b21b96fceee52bcd8238b12bfd82ef5418fd7742",
+      "head_sha": "ae30679e6c27ecf3d2b049ba63dd2fc5314b0941",
       "status": "caution",
       "red_flags": [],
       "amber_flags": [
@@ -57202,7 +60015,7 @@
       },
       "vendored_files": 0,
       "files_scanned": 6,
-      "total_lean_files": 434,
+      "total_lean_files": 436,
       "summary": "4 custom axiom(s); 2 vacuous True proof(s)",
       "evidence": [
         {
@@ -57864,7 +60677,7 @@
     },
     "rolottr/erdos-1011-five-colour-46": {
       "repo": "rolottr/erdos-1011-five-colour-46",
-      "head_sha": "7d0e1013f03cabb39c3ef04b02da3ec339d9e277",
+      "head_sha": "3ac7ee0f30379ce60883070cfcd7bb9d9d0d0604",
       "status": "clean",
       "red_flags": [],
       "amber_flags": [],
@@ -57877,7 +60690,7 @@
       "counts": {
         "axiom_false": 0,
         "custom_axioms": 0,
-        "contains_sorry": 5,
+        "contains_sorry": 7,
         "native_decide": 0,
         "implemented_by_or_extern": 0,
         "vacuous_true": 0,
@@ -57887,8 +60700,8 @@
       },
       "vendored_files": 0,
       "files_scanned": 6,
-      "total_lean_files": 7,
-      "summary": "5 sorry/admit",
+      "total_lean_files": 9,
+      "summary": "7 sorry/admit",
       "evidence": []
     },
     "rolottr/erdos-1108-factorial-power-counts": {
@@ -58442,7 +61255,7 @@
       "evidence": []
     },
     "rwilliamspbg-ops/Sovereign-Mohawk-Proto": {
-      "head_sha": "3fbacdae3c3fece7c32c3fb50b126bb4621c0d73",
+      "head_sha": "f7c00cdf5466e973f81afd8c5a6bafd3679fb3bb",
       "status": "clean",
       "files_scanned": 6
     },
@@ -58572,6 +61385,35 @@
       "summary": "1 sorry/admit",
       "evidence": []
     },
+    "ryzfsu/integer-powers-lifted-congruence": {
+      "repo": "ryzfsu/integer-powers-lifted-congruence",
+      "head_sha": "0b9db1ec1af111122442b8406e5fed4c745c80bb",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 1,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 119,
+      "summary": "1 sorry/admit",
+      "evidence": []
+    },
     "ryzfsu/polynomial-goldbach-exceptional-set": {
       "repo": "ryzfsu/polynomial-goldbach-exceptional-set",
       "head_sha": "5d3763fc2eacc591552c2853d4ce2444853ff075",
@@ -58627,6 +61469,35 @@
       "vendored_files": 0,
       "files_scanned": 6,
       "total_lean_files": 72,
+      "summary": "1 sorry/admit",
+      "evidence": []
+    },
+    "ryzfsu/quadratic-powers-repeated-prime-supports": {
+      "repo": "ryzfsu/quadratic-powers-repeated-prime-supports",
+      "head_sha": "1a50d1d660f4182cf6bcd5567b45fd5c49283ad8",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 1,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 45,
       "summary": "1 sorry/admit",
       "evidence": []
     },
@@ -59367,6 +62238,11 @@
       "status": "clean",
       "files_scanned": 6
     },
+    "schlafly1/sphere-packing": {
+      "head_sha": "d164ffbeeb40e6689cf162972472b2fcd5589b00",
+      "status": "clean",
+      "files_scanned": 6
+    },
     "scidonia/leanin": {
       "head_sha": "64046b2ca14a9424f2775908cc9ac0f37be88d83",
       "status": "clean",
@@ -59529,6 +62405,11 @@
     },
     "scottnarmstrong/KAM-dev": {
       "head_sha": "481f1d8c9b2db901fb2608fe50011603f94b932f",
+      "status": "clean",
+      "files_scanned": 6
+    },
+    "scottnarmstrong/WaveTurbulence-dev": {
+      "head_sha": "139ea3aa8612a59f3c271c78966aeea237bdc06b",
       "status": "clean",
       "files_scanned": 6
     },
@@ -59959,7 +62840,7 @@
       "files_scanned": 6
     },
     "shencebebetterme/CatLib": {
-      "head_sha": "6e9fc1d36c4ec8c0ffe0dd5c658ae272e1ba6f9a",
+      "head_sha": "669595db6a8f61538d55f5c58ce9d13c4f2b522d",
       "status": "clean",
       "files_scanned": 6
     },
@@ -60964,7 +63845,7 @@
     },
     "sohan-bhat/merca-divisor-conjectures-lean": {
       "repo": "sohan-bhat/merca-divisor-conjectures-lean",
-      "head_sha": "108c735117719d8ff08cde78880b7157ffcd9658",
+      "head_sha": "1d708db9fb2372e52436bf16bbd85232a52cfe2f",
       "status": "clean",
       "red_flags": [],
       "amber_flags": [],
@@ -61457,7 +64338,7 @@
       "files_scanned": 6
     },
     "stave-lang/stave": {
-      "head_sha": "9c25eb253381b8901f374bbb64c55dd4ede82624",
+      "head_sha": "b70a1c5240d7bafcd1b722c713b3fdf20a0f3be1",
       "status": "clean",
       "files_scanned": 6
     },
@@ -61619,7 +64500,7 @@
       "evidence": []
     },
     "sthubbar/lean-lab-ci": {
-      "head_sha": "1b7f497eed6a967ea130b2c70286e238fd4d2a5e",
+      "head_sha": "7d238e8221e45a75a10719487b0fa6bb37bf811a",
       "status": "clean",
       "files_scanned": 6
     },
@@ -62070,6 +64951,64 @@
       "summary": "4 sorry/admit",
       "evidence": []
     },
+    "syz51/hardy-h6-backward-shift-norm-palomar": {
+      "repo": "syz51/hardy-h6-backward-shift-norm-palomar",
+      "head_sha": "dc75552f089d929cd0437021c6c715b20b2bbc1f",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 3,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 9,
+      "summary": "3 sorry/admit",
+      "evidence": []
+    },
+    "syz51/matrix-multinomial-majorization-ncsos-palomar": {
+      "repo": "syz51/matrix-multinomial-majorization-ncsos-palomar",
+      "head_sha": "159aa0dcef06838c9360b92851cc0cb5446f2e9e",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 5,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 23,
+      "summary": "5 sorry/admit",
+      "evidence": []
+    },
     "syz51/rh-critical-khalf-micro-window-mvt-palomar": {
       "head_sha": "cefe29624856e5f9f545e6360a0a32bb3ba53ee1",
       "status": "clean",
@@ -62176,6 +65115,35 @@
       "head_sha": "fb7ded25601b8bc5f2be2f593c15c7d9a68a91cf",
       "status": "clean",
       "files_scanned": 6
+    },
+    "takkyu2/cubic-bose-hubbard-bec-lean": {
+      "repo": "takkyu2/cubic-bose-hubbard-bec-lean",
+      "head_sha": "7a1e0cbc6633c42036516b65c4211b0ca1f0aad2",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 17,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 25,
+      "summary": "17 sorry/admit",
+      "evidence": []
     },
     "takkyu2/honeycomb-neel-lean": {
       "repo": "takkyu2/honeycomb-neel-lean",
@@ -62291,6 +65259,35 @@
       "files_scanned": 6,
       "total_lean_files": 26,
       "summary": "14 sorry/admit",
+      "evidence": []
+    },
+    "takkyu2/mott-cycles-3d-lean": {
+      "repo": "takkyu2/mott-cycles-3d-lean",
+      "head_sha": "6fdd5b723a6f2a2f15a1ea8d6d18314da8f6f30f",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 13,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 378,
+      "summary": "13 sorry/admit",
       "evidence": []
     },
     "takkyu2/nagaoka-two-holes-lean": {
@@ -62639,7 +65636,7 @@
       "files_scanned": 6
     },
     "the-omega-institute/trureturing": {
-      "head_sha": "1eee29d44490469db4d827db078f32f53393e55e",
+      "head_sha": "56e4096a1bf7ca8ede2600766668e49e641b4241",
       "status": "clean",
       "files_scanned": 6
     },
@@ -62969,7 +65966,7 @@
     },
     "thomasnormal/proglib": {
       "repo": "thomasnormal/proglib",
-      "head_sha": "1afb217ed87cbb745188f821678e2b6a6c75585b",
+      "head_sha": "815a8321c134e32794d6e51c67ced3869acf453f",
       "status": "clean",
       "red_flags": [],
       "amber_flags": [],
@@ -63306,8 +66303,37 @@
       "status": "clean",
       "files_scanned": 6
     },
+    "tomasztarlowski/atiyah-sutcliffe-counterexamples": {
+      "repo": "tomasztarlowski/atiyah-sutcliffe-counterexamples",
+      "head_sha": "6240556d8c00507a36dcc2083ce8a2d22ca21701",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 26,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 11,
+      "summary": "26 sorry/admit",
+      "evidence": []
+    },
     "tomato414941/truth-mines": {
-      "head_sha": "e92bbcc13f387bfecf73b75426434fc0a0ec34a8",
+      "head_sha": "a03af2d74585321b92131d025c170bf1e9bcb990",
       "status": "clean",
       "files_scanned": 6
     },
@@ -63752,6 +66778,35 @@
       "summary": "37 sorry/admit",
       "evidence": []
     },
+    "truth-mines/alpern-symmetric-rendezvous": {
+      "repo": "truth-mines/alpern-symmetric-rendezvous",
+      "head_sha": "2910f03742251102773848a771a0eacd2f283c2c",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 1,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 37,
+      "summary": "1 sorry/admit",
+      "evidence": []
+    },
     "truth-mines/bermond-thomassen-disjoint-cycles": {
       "repo": "truth-mines/bermond-thomassen-disjoint-cycles",
       "head_sha": "2f89679ccbea443164e9da6ed7b04e42fdd9dc3a",
@@ -63808,6 +66863,35 @@
       "files_scanned": 6,
       "total_lean_files": 41,
       "summary": "4 sorry/admit",
+      "evidence": []
+    },
+    "truth-mines/bondy-longest-cycle": {
+      "repo": "truth-mines/bondy-longest-cycle",
+      "head_sha": "678f0ecf324c0eb12c31ea89095e78c455d7752e",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 1,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 10,
+      "summary": "1 sorry/admit",
       "evidence": []
     },
     "truth-mines/borsuk-eight-dimensional-cover-lean": {
@@ -63984,6 +67068,64 @@
       "summary": "10 sorry/admit",
       "evidence": []
     },
+    "truth-mines/disconnected-realization-space": {
+      "repo": "truth-mines/disconnected-realization-space",
+      "head_sha": "a664a44ba4281f764f7286134d2353adef857348",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 1,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 10,
+      "summary": "1 sorry/admit",
+      "evidence": []
+    },
+    "truth-mines/ear-intersecting-triangulations": {
+      "repo": "truth-mines/ear-intersecting-triangulations",
+      "head_sha": "5bae80a8218b2efc8a67aebf4c325e53d099900e",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 2,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 10,
+      "summary": "2 sorry/admit",
+      "evidence": []
+    },
     "truth-mines/erdos-matching-near-perfect": {
       "repo": "truth-mines/erdos-matching-near-perfect",
       "head_sha": "26948acd08eea8c25a06010362c70c2faa4b2a6c",
@@ -64042,6 +67184,35 @@
       "summary": "1 sorry/admit",
       "evidence": []
     },
+    "truth-mines/firsching-f374225-polytopality": {
+      "repo": "truth-mines/firsching-f374225-polytopality",
+      "head_sha": "4c982ebbdc8948d92eb527d6792f40af6025f6c4",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 2,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 9,
+      "summary": "2 sorry/admit",
+      "evidence": []
+    },
     "truth-mines/five-body-global-motion": {
       "repo": "truth-mines/five-body-global-motion",
       "head_sha": "43d3e78ee59b3d6f149a3f48da02b8c474c96ae8",
@@ -64069,6 +67240,35 @@
       "files_scanned": 6,
       "total_lean_files": 184,
       "summary": "1 sorry/admit",
+      "evidence": []
+    },
+    "truth-mines/gallai-path-decomposition": {
+      "repo": "truth-mines/gallai-path-decomposition",
+      "head_sha": "1b36fbf0ad31a5e9db1d01496f8999b07c3fd400",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 3,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 11,
+      "summary": "3 sorry/admit",
       "evidence": []
     },
     "truth-mines/global-alignment-kernel-psd": {
@@ -64216,9 +67416,96 @@
       "summary": "2 sorry/admit",
       "evidence": []
     },
+    "truth-mines/kriesell-minimally-tough": {
+      "repo": "truth-mines/kriesell-minimally-tough",
+      "head_sha": "056d3b8ba98bcdedf4167db976d45b01b6475f60",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 6,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 10,
+      "summary": "6 sorry/admit",
+      "evidence": []
+    },
     "truth-mines/krzyz-uniform-bound": {
       "repo": "truth-mines/krzyz-uniform-bound",
       "head_sha": "dc36436d553c78cc494a7c00eac7384a62fc6f41",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 1,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 14,
+      "summary": "1 sorry/admit",
+      "evidence": []
+    },
+    "truth-mines/kuperberg-quadrilateral-bound": {
+      "repo": "truth-mines/kuperberg-quadrilateral-bound",
+      "head_sha": "efedbaef187eac5f86743b8cc293614285b26679",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 1,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 10,
+      "summary": "1 sorry/admit",
+      "evidence": []
+    },
+    "truth-mines/lu-qi-keng-bergman-zeros": {
+      "repo": "truth-mines/lu-qi-keng-bergman-zeros",
+      "head_sha": "e1d3111cee2b9716dc1c6b2ac40889e870ff870c",
       "status": "clean",
       "red_flags": [],
       "amber_flags": [],
@@ -64361,6 +67648,35 @@
       "summary": "3 sorry/admit",
       "evidence": []
     },
+    "truth-mines/online-list-edge-colouring-counterexample": {
+      "repo": "truth-mines/online-list-edge-colouring-counterexample",
+      "head_sha": "4e1f19395224249d74e876b935672eb8b06d6edd",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 2,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 13,
+      "summary": "2 sorry/admit",
+      "evidence": []
+    },
     "truth-mines/permanental-stars": {
       "repo": "truth-mines/permanental-stars",
       "head_sha": "8cf53cd92156390c03340ae1214b9a56c0f755a4",
@@ -64417,6 +67733,35 @@
       "files_scanned": 6,
       "total_lean_files": 18,
       "summary": "4 sorry/admit",
+      "evidence": []
+    },
+    "truth-mines/planar-opaque-set-bounds": {
+      "repo": "truth-mines/planar-opaque-set-bounds",
+      "head_sha": "e8b63244eae652bdfc34d297c5c00a1f73c2118e",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 5,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 12,
+      "summary": "5 sorry/admit",
       "evidence": []
     },
     "truth-mines/power-transitive-operators": {
@@ -64477,6 +67822,35 @@
       "summary": "13 sorry/admit",
       "evidence": []
     },
+    "truth-mines/rado-unit-ball-covering": {
+      "repo": "truth-mines/rado-unit-ball-covering",
+      "head_sha": "ea28bfdc63831dfc0dd4dbc499704a5c0a0aa18a",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 1,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 21,
+      "summary": "1 sorry/admit",
+      "evidence": []
+    },
     "truth-mines/ramsey-multiplicity-uniform-bound": {
       "repo": "truth-mines/ramsey-multiplicity-uniform-bound",
       "head_sha": "1830dbdd72c33f1551ae7f03af4447d3f0cba784",
@@ -64533,6 +67907,35 @@
       "files_scanned": 6,
       "total_lean_files": 9,
       "summary": "9 sorry/admit",
+      "evidence": []
+    },
+    "truth-mines/shortest-shadow-paths-on-cubes": {
+      "repo": "truth-mines/shortest-shadow-paths-on-cubes",
+      "head_sha": "1199175582155bf4e9c738dc3480a2a7393ef4bb",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 5,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 16,
+      "summary": "5 sorry/admit",
       "evidence": []
     },
     "truth-mines/sidon-distinct-distance-constant": {
@@ -64794,6 +68197,35 @@
       "files_scanned": 6,
       "total_lean_files": 8,
       "summary": "1 sorry/admit",
+      "evidence": []
+    },
+    "truth-mines/well-covered-cartesian-squares": {
+      "repo": "truth-mines/well-covered-cartesian-squares",
+      "head_sha": "d417344e0c00ffe4d347a78ee9d4da88989efe10",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 4,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 5,
+      "total_lean_files": 5,
+      "summary": "4 sorry/admit",
       "evidence": []
     },
     "truth-mines/well-covered-prisms-triangle-free": {
@@ -65132,7 +68564,7 @@
     },
     "twinheterodox/combinatorics-and-probability": {
       "repo": "twinheterodox/combinatorics-and-probability",
-      "head_sha": "d37500ff48e700042597c348fc10e9e0f00f8b28",
+      "head_sha": "6374f5882204eeb97c13bfe283147d5fa55d1c6a",
       "status": "clean",
       "red_flags": [],
       "amber_flags": [],
@@ -66078,7 +69510,7 @@
       ]
     },
     "valargroup/bonsai": {
-      "head_sha": "1337be221de0130be4bb5fdce1e0aa74be41bc6e",
+      "head_sha": "15e00388f4c093cc961616adfd9c44ca57561138",
       "status": "clean",
       "files_scanned": 6
     },
@@ -66261,7 +69693,7 @@
       "files_scanned": 6
     },
     "vexpaer/justsomepaper": {
-      "head_sha": "e6f80e77f95f05ad833978e7d1eef2c08a4a4c1e",
+      "head_sha": "400f98c55cb8a5cfa3b338b94981a1509bca4a81",
       "status": "clean",
       "files_scanned": 6
     },
@@ -66746,6 +70178,11 @@
       "status": "clean",
       "files_scanned": 6
     },
+    "vltanh/lean4-complexity": {
+      "head_sha": "4345701da8d550cd52143696fbf515b5b77e387b",
+      "status": "clean",
+      "files_scanned": 6
+    },
     "vltanh/lean4-cube-regions": {
       "head_sha": "45657a72dba011bb547cf01611145ea006223861",
       "status": "clean",
@@ -67148,6 +70585,11 @@
       "summary": "17 sorry/admit",
       "evidence": []
     },
+    "vltanh/lean4-ultimate-l": {
+      "head_sha": "5dc574902a92cf516403f8d1ad8550137915d732",
+      "status": "clean",
+      "files_scanned": 6
+    },
     "vltanh/lean4-ununfoldability": {
       "head_sha": "cb6963f597e5501978b2153e1e02f726ce5a34be",
       "status": "clean",
@@ -67157,6 +70599,35 @@
       "head_sha": "a657f5fb2612fcbbbffa93258edf7d03aa18b4d6",
       "status": "clean",
       "files_scanned": 6
+    },
+    "vo-rodrigues/dowker-p-space-zfc-paper": {
+      "repo": "vo-rodrigues/dowker-p-space-zfc-paper",
+      "head_sha": "c850c6bea8934d5dc233ead4834b59a1d2f62d2f",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 3,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 50,
+      "summary": "3 sorry/admit",
+      "evidence": []
     },
     "volodimier/connected-sombor-turan": {
       "repo": "volodimier/connected-sombor-turan",
@@ -68625,7 +72096,7 @@
     },
     "ysf/lean-proofs": {
       "repo": "ysf/lean-proofs",
-      "head_sha": "20512b75336369c61cdbb47174726311023d43b6",
+      "head_sha": "35ce278f5cae6c0a76b489dc5264e760c41dbca5",
       "status": "clean",
       "red_flags": [],
       "amber_flags": [],
@@ -68648,7 +72119,7 @@
       },
       "vendored_files": 0,
       "files_scanned": 6,
-      "total_lean_files": 24,
+      "total_lean_files": 25,
       "summary": "1 sorry/admit",
       "evidence": []
     },
@@ -68679,6 +72150,64 @@
       "files_scanned": 6,
       "total_lean_files": 76,
       "summary": "10 sorry/admit",
+      "evidence": []
+    },
+    "yuiseki/LeanCirclePacking": {
+      "repo": "yuiseki/LeanCirclePacking",
+      "head_sha": "bd26ea5d9e569b260d3321903116ad6ed423a9fc",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 19,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 73,
+      "summary": "19 sorry/admit",
+      "evidence": []
+    },
+    "yuiseki/LeanSphericalCovering": {
+      "repo": "yuiseki/LeanSphericalCovering",
+      "head_sha": "ce99266794d7be9454754ca4d14bd526ae342995",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 19,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 48,
+      "summary": "19 sorry/admit",
       "evidence": []
     },
     "yuj1r0/dao42": {
@@ -69111,7 +72640,7 @@
       "evidence": []
     },
     "zblore/csd-lean4": {
-      "head_sha": "d42bca0b410b758110b8eec79bccbeba6885f9f8",
+      "head_sha": "a99b484ec0de2d39c411789d6d47bb4a2a65407f",
       "status": "clean",
       "files_scanned": 6
     },
@@ -69287,6 +72816,64 @@
       "files_scanned": 6,
       "total_lean_files": 24,
       "summary": "4 sorry/admit",
+      "evidence": []
+    },
+    "zblore/oqp37-lean": {
+      "repo": "zblore/oqp37-lean",
+      "head_sha": "4e39b1d778c7988dc4bbd14b90c2d6446c5a77bc",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 4,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 10,
+      "summary": "4 sorry/admit",
+      "evidence": []
+    },
+    "zblore/quantum-macwilliams-lean": {
+      "repo": "zblore/quantum-macwilliams-lean",
+      "head_sha": "f0c35e7287449fa888200512703c878604de0638",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 7,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 9,
+      "summary": "7 sorry/admit",
       "evidence": []
     },
     "zcash/ironwood": {
