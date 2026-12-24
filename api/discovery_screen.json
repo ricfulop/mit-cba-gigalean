@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-24T06:28:39Z",
-  "reference_count": 1504,
+  "checked_at_utc": "2026-12-24T12:26:41Z",
+  "reference_count": 1583,
   "repositories": [
     {
       "full_name": "0thernes/erdos-142-atlas",
@@ -238,17 +238,6 @@
       "formal_files": 1332,
       "distinct_files": 1322,
       "source_files": 1322
-    },
-    {
-      "full_name": "MGYamada/Vastitas",
-      "head_sha": "1f1b83f215c081ae42724b919be6a2ce52373895",
-      "status": "below_threshold",
-      "default_branch": "main",
-      "stars": 2,
-      "pushed_at": "2026-12-23T23:57:58Z",
-      "formal_files": 828,
-      "distinct_files": 828,
-      "source_files": 827
     },
     {
       "full_name": "Ming-Research/Whitefoot",
@@ -789,6 +778,20 @@
       "source_files": 0
     },
     {
+      "full_name": "dawncx0825/jsp-000146-lean",
+      "head_sha": "1d8dfeb93fc4b2135e1076cdbef748bf826623bb",
+      "status": "review_overlap",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-23T07:58:35Z",
+      "formal_files": 660,
+      "distinct_files": 660,
+      "source_files": 660,
+      "overlaps": "max-otc/crx-erdos-212",
+      "reference_sha": "730fd86d540a676e68fb07e9af8e95a85a53518d",
+      "estimated_jaccard": 0.953125
+    },
+    {
       "full_name": "drakestapleton/omega-principia",
       "head_sha": "41662e17eea1518a7ffa0e50f8a13ef606b83e63",
       "status": "below_threshold",
@@ -926,16 +929,16 @@
     },
     {
       "full_name": "formal-applied-math/mathfinlib",
-      "head_sha": "fc76a8d08929897baa998478dd2cf141284c60fc",
+      "head_sha": "fddf6a255053c5fe99b3c03f35d20bea0bd52a88",
       "status": "duplicate",
       "default_branch": "main",
       "stars": 68,
-      "pushed_at": "2026-12-23T21:32:39Z",
-      "formal_files": 1879,
-      "distinct_files": 1879,
-      "source_files": 1879,
+      "pushed_at": "2026-12-24T12:17:42Z",
+      "formal_files": 1888,
+      "distinct_files": 1888,
+      "source_files": 1888,
       "duplicate_of": "formal-applied-math/formal-mathfin",
-      "reference_sha": "fc76a8d08929897baa998478dd2cf141284c60fc"
+      "reference_sha": "fddf6a255053c5fe99b3c03f35d20bea0bd52a88"
     },
     {
       "full_name": "fxeqxmulfx/transformer",
@@ -1005,7 +1008,7 @@
       "formal_files": 27952,
       "distinct_files": 27025,
       "source_files": 27025,
-      "failed_rechecks": 38
+      "failed_rechecks": 39
     },
     {
       "full_name": "hodge-computer/sextics",
@@ -1074,6 +1077,20 @@
       "formal_files": 564,
       "distinct_files": 564,
       "source_files": 564
+    },
+    {
+      "full_name": "johnrudge/mass_moments",
+      "head_sha": "abbde1f334110a7f4294f6f1d3f8a78624c8e9f5",
+      "status": "review_overlap",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-24T10:42:12Z",
+      "formal_files": 3065,
+      "distinct_files": 3065,
+      "source_files": 3065,
+      "overlaps": "johnrudge/cube_moments",
+      "reference_sha": "9e5fae212e1e0c2dc6280e8a5addb56c0b70ffc4",
+      "estimated_jaccard": 0.890625
     },
     {
       "full_name": "joshlf/pnp",
