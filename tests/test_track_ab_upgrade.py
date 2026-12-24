@@ -462,3 +462,12 @@ def test_decl_autosync_anchors_state_dir_outside_snapshots(tmp_path: Path):
     assert mgr.state_dir == (tmp_path / "data").resolve()
     assert mgr.snapshots_dir == (tmp_path / "data" / "snapshots").resolve()
     assert mgr.staging_dir == (tmp_path / "data" / "staging").resolve()
+
+
+def test_limit_sync_io_degrades_gracefully_without_cgroup_v1(tmp_path: Path):
+    from scripts.build_decl_index import _limit_sync_io
+
+    db = tmp_path / "staging.db"
+    db.write_bytes(b"")
+    # Missing cgroup v1 blkio directory (e.g., Ubuntu 24.04 / cgroup v2) must not raise
+    _limit_sync_io(db, 250, controller=tmp_path / "nonexistent_cgroup_v1_blkio")

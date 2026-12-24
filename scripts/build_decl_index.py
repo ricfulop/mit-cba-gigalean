@@ -294,15 +294,21 @@ def _cleanup_stale_tmp_clones() -> int:
 
 
 def _limit_sync_io(db_path: Path, mibps: int, controller: Path = Path("/sys/fs/cgroup/blkio")) -> None:
-    """Cap the Fly sync process and its descendants on the declaration volume only."""
-    device = db_path.parent.stat().st_dev
-    rule = f"{os.major(device)}:{os.minor(device)} {mibps * 1024 * 1024}"
-    group = controller / "gigalean-sync"
-    group.mkdir(exist_ok=True)
-    for direction in ("read", "write"):
-        (group / f"blkio.throttle.{direction}_bps_device").write_text(rule)
-    (group / "cgroup.procs").write_text(str(os.getpid()))
-    print(f"[autosync] Limited volume reads and writes to {mibps} MiB/s each", flush=True)
+    """Cap the sync process and its descendants on the declaration volume when cgroup v1 blkio is available."""
+    try:
+        device = db_path.parent.stat().st_dev
+        rule = f"{os.major(device)}:{os.minor(device)} {mibps * 1024 * 1024}"
+        group = controller / "gigalean-sync"
+        group.mkdir(exist_ok=True)
+        for direction in ("read", "write"):
+            (group / f"blkio.throttle.{direction}_bps_device").write_text(rule)
+        (group / "cgroup.procs").write_text(str(os.getpid()))
+        print(f"[autosync] Limited volume reads and writes to {mibps} MiB/s each", flush=True)
+    except OSError as exc:
+        print(
+            f"[autosync] Skipping cgroup v1 blkio I/O cap ({exc}); relying on nice/NVMe headroom.",
+            flush=True,
+        )
 
 
 def _remove_wal_sidecars(db_path: Path) -> None:
@@ -468,6 +474,16 @@ def _publish_staging_snapshot(
                 os.chmod(ro_file, 0o444)
             except OSError:
                 pass
+    # Advise kernel page cache to keep the hot lookup.db sidecar resident in RAM across swaps
+    if snap_lookup.is_file() and hasattr(os, "posix_fadvise") and hasattr(os, "POSIX_FADV_WILLNEED"):
+        try:
+            fd = os.open(str(snap_lookup), os.O_RDONLY)
+            try:
+                os.posix_fadvise(fd, 0, 0, os.POSIX_FADV_WILLNEED)
+            finally:
+                os.close(fd)
+        except OSError:
+            pass
     write_json(
         snap_dir / "snapshot.json",
         {
@@ -500,6 +516,12 @@ def main() -> None:
     parser.add_argument("--max-workers", type=int, default=8)
     parser.add_argument("--max-files-per-repo", type=int, default=0)
     parser.add_argument("--clone-timeout", type=int, default=420)
+    parser.add_argument(
+        "--batch-size",
+        type=int,
+        default=int(os.environ.get("GIGALEAN_AUTO_SYNC_BATCH_SIZE", "0") or "0"),
+        help="Optional max repos per atomic staging-swap wave (0 = all in one swap).",
+    )
     parser.add_argument("--clean-tmp", action="store_true", help="Clean stale gigalean_decls_* temp dirs before starting.")
     parser.add_argument("--nice", type=int, default=0, help="Optional POSIX niceness increment for low-priority background runs.")
     args = parser.parse_args()
@@ -562,149 +584,170 @@ def main() -> None:
     if args.incremental or args.all_repos:
         db_path = (args.db_path or (repo_root / ".cache" / "gigalean_decls_full.db")).resolve()
         db_path.parent.mkdir(parents=True, exist_ok=True)
-        _ensure_isolated_staging_db(
-            db_path,
-            seed_from=args.seed_from,
-            snapshots_dir=args.snapshots_dir,
-        )
-        _seed_db_from_existing_shards(repo_root, db_path)
         skip_inline_idx = bool(args.staging_swap)
-        if skip_inline_idx and db_path.is_file():
-            # Drop any legacy duplicate decls_index + 4 B-tree indexes from decls.db
-            # (all B-tree lookups are served exclusively from the immutable lookup.db sidecar).
-            do_vac = bool(args.vacuum_staging)
-            if do_vac:
-                db_sz = db_path.stat().st_size
-                free_b = shutil.disk_usage(db_path.parent).free
-                if free_b < int(db_sz * 1.15):
-                    print(
-                        f"[compact] Skipping VACUUM (need ~{db_sz*1.15/1e9:.1f} GB free, have {free_b/1e9:.1f} GB); "
-                        "freed pages remain reusable in-place.",
-                        flush=True,
-                    )
-                    do_vac = False
-            cinfo = strip_duplicate_inline_index(db_path, vacuum=do_vac)
-            if cinfo["dropped_objects"]:
-                print(
-                    f"[compact] Dropped duplicate inline index objects {cinfo['dropped_objects']} in "
-                    f"{cinfo['elapsed_sec']}s (freelist={cinfo['freelist_bytes']/1e9:.2f} GB, "
-                    f"db={cinfo['db_bytes']/1e9:.2f} GB, vacuumed={cinfo['vacuumed']})",
-                    flush=True,
-                )
-        init_incremental_decls_db(db_path, include_inline_index=not skip_inline_idx)
-        indexed_shas = get_indexed_repo_shas(db_path)
-        if os.environ.get("GIGALEAN_REQUIRE_DECLS_VOLUME") == "1" and not indexed_shas:
-            raise RuntimeError("Cannot establish incremental baseline. Refusing a full production sync.")
+        batch_size = max(0, int(args.batch_size or 0))
+        total_errors = 0
+        wave = 0
+        failed_repos: set[str] = set()
 
-        todo, skipped, n_brand_new, n_updated = order_incremental_targets(targets, repo_map, indexed_shas)
-
-        print(
-            f"Incremental declaration index ({db_path}): {len(targets)} total Lean 4 repos | "
-            f"{skipped} already up-to-date | {len(todo)} to index ({n_brand_new} brand-new, {n_updated} updated)...",
-            flush=True,
-        )
-
-        db_lock = threading.Lock()
-        done_count = 0
-        errors = 0
-
-        def _worker(fn: str) -> tuple[str, int, int, float, str | None]:
-            wt0 = time.monotonic()
-            meta = repo_map[fn]
-            default_dom = str(meta.get("primary_domain") or meta.get("default_domain") or "formalized-papers-general")
-            dom_map = _load_domain_map_for_repo(repo_root, meta)
-            with tempfile.TemporaryDirectory(prefix="gigalean_decls_") as tmpdir:
-                lean_files, err = _clone_repo_lean_files(
-                    meta,
-                    fn,
-                    tmpdir,
-                    max_files=args.max_files_per_repo,
-                    clone_timeout=args.clone_timeout,
-                )
-                if err is not None:
-                    return fn, 0, 0, round(time.monotonic() - wt0, 2), err
-                root_p = Path(tmpdir)
-                nfiles = len(lean_files)
-                if nfiles >= 2500:
-                    # Stream mega-repos directly into SQLite in 10k-row chunks (O(1) RAM).
-                    with db_lock:
-                        n_written = upsert_repo_decls(
-                            db_path,
-                            fn,
-                            meta.get("head_sha"),
-                            nfiles,
-                            _iter_repo_decls(
-                                root_p,
-                                lean_files,
-                                full_name=fn,
-                                dom_map=dom_map,
-                                default_dom=default_dom,
-                            ),
-                            skip_inline_index=skip_inline_idx,
-                        )
-                    return fn, n_written, nfiles, round(time.monotonic() - wt0, 2), None
-                decls = list(
-                    _iter_repo_decls(
-                        root_p,
-                        lean_files,
-                        full_name=fn,
-                        dom_map=dom_map,
-                        default_dom=default_dom,
-                    )
-                )
-            with db_lock:
-                n_written = upsert_repo_decls(
-                    db_path,
-                    fn,
-                    meta.get("head_sha"),
-                    nfiles,
-                    decls,
-                    skip_inline_index=skip_inline_idx,
-                )
-            return fn, n_written, nfiles, round(time.monotonic() - wt0, 2), None
-
-        with concurrent.futures.ThreadPoolExecutor(max_workers=args.max_workers) as ex:
-            futs = [ex.submit(_worker, fn) for fn in todo]
-            for fut in concurrent.futures.as_completed(futs):
-                fn, ndecls, nfiles, sec, err = fut.result()
-                done_count += 1
-                if err:
-                    errors += 1
-                    print(f"  [{done_count:3d}/{len(todo)}] {fn:44s} -> ERR: {err}", flush=True)
-                else:
-                    if done_count <= 20 or done_count % 25 == 0 or ndecls >= 5000 or done_count == len(todo):
+        while True:
+            wave += 1
+            _ensure_isolated_staging_db(
+                db_path,
+                seed_from=args.seed_from,
+                snapshots_dir=args.snapshots_dir,
+            )
+            _seed_db_from_existing_shards(repo_root, db_path)
+            if skip_inline_idx and db_path.is_file():
+                # Drop any legacy duplicate decls_index + 4 B-tree indexes from decls.db
+                # (all B-tree lookups are served exclusively from the immutable lookup.db sidecar).
+                do_vac = bool(args.vacuum_staging)
+                if do_vac:
+                    db_sz = db_path.stat().st_size
+                    free_b = shutil.disk_usage(db_path.parent).free
+                    if free_b < int(db_sz * 1.15):
                         print(
-                            f"  [{done_count:3d}/{len(todo)}] {fn:44s} -> {ndecls:7,d} decls ({nfiles:6,d} files, {sec}s)",
+                            f"[compact] Skipping VACUUM (need ~{db_sz*1.15/1e9:.1f} GB free, have {free_b/1e9:.1f} GB); "
+                            "freed pages remain reusable in-place.",
                             flush=True,
                         )
+                        do_vac = False
+                cinfo = strip_duplicate_inline_index(db_path, vacuum=do_vac)
+                if cinfo["dropped_objects"]:
+                    print(
+                        f"[compact] Dropped duplicate inline index objects {cinfo['dropped_objects']} in "
+                        f"{cinfo['elapsed_sec']}s (freelist={cinfo['freelist_bytes']/1e9:.2f} GB, "
+                        f"db={cinfo['db_bytes']/1e9:.2f} GB, vacuumed={cinfo['vacuumed']})",
+                        flush=True,
+                    )
+            init_incremental_decls_db(db_path, include_inline_index=not skip_inline_idx)
+            indexed_shas = get_indexed_repo_shas(db_path)
+            if os.environ.get("GIGALEAN_REQUIRE_DECLS_VOLUME") == "1" and not indexed_shas:
+                raise RuntimeError("Cannot establish incremental baseline. Refusing a full production sync.")
 
-        # Checkpoint WAL cleanly to journal_mode=DELETE so immutable=1 readers never see a WAL
-        try:
-            conn = sqlite3.connect(str(db_path), timeout=60, isolation_level=None)
+            todo_all, skipped, n_brand_new, n_updated = order_incremental_targets(targets, repo_map, indexed_shas)
+            if failed_repos:
+                todo_all = [fn for fn in todo_all if fn not in failed_repos]
+            if batch_size > 0 and args.staging_swap and len(todo_all) > batch_size:
+                todo = todo_all[:batch_size]
+                remaining_after = len(todo_all) - len(todo)
+            else:
+                todo = todo_all
+                remaining_after = 0
+
+            wave_tag = f" [wave {wave}, +{remaining_after} queued after]" if remaining_after > 0 else ""
+            print(
+                f"Incremental declaration index ({db_path}){wave_tag}: {len(targets)} total Lean 4 repos | "
+                f"{skipped} already up-to-date | {len(todo)} to index ({n_brand_new} brand-new, {n_updated} updated)...",
+                flush=True,
+            )
+
+            db_lock = threading.Lock()
+            done_count = 0
+            errors = 0
+
+            def _worker(fn: str) -> tuple[str, int, int, float, str | None]:
+                wt0 = time.monotonic()
+                meta = repo_map[fn]
+                default_dom = str(meta.get("primary_domain") or meta.get("default_domain") or "formalized-papers-general")
+                dom_map = _load_domain_map_for_repo(repo_root, meta)
+                with tempfile.TemporaryDirectory(prefix="gigalean_decls_") as tmpdir:
+                    lean_files, err = _clone_repo_lean_files(
+                        meta,
+                        fn,
+                        tmpdir,
+                        max_files=args.max_files_per_repo,
+                        clone_timeout=args.clone_timeout,
+                    )
+                    if err is not None:
+                        return fn, 0, 0, round(time.monotonic() - wt0, 2), err
+                    root_p = Path(tmpdir)
+                    nfiles = len(lean_files)
+                    if nfiles >= 2500:
+                        # Stream mega-repos directly into SQLite in 10k-row chunks (O(1) RAM).
+                        with db_lock:
+                            n_written = upsert_repo_decls(
+                                db_path,
+                                fn,
+                                meta.get("head_sha"),
+                                nfiles,
+                                _iter_repo_decls(
+                                    root_p,
+                                    lean_files,
+                                    full_name=fn,
+                                    dom_map=dom_map,
+                                    default_dom=default_dom,
+                                ),
+                                skip_inline_index=skip_inline_idx,
+                            )
+                        return fn, n_written, nfiles, round(time.monotonic() - wt0, 2), None
+                    decls = list(
+                        _iter_repo_decls(
+                            root_p,
+                            lean_files,
+                            full_name=fn,
+                            dom_map=dom_map,
+                            default_dom=default_dom,
+                        )
+                    )
+                with db_lock:
+                    n_written = upsert_repo_decls(
+                        db_path,
+                        fn,
+                        meta.get("head_sha"),
+                        nfiles,
+                        decls,
+                        skip_inline_index=skip_inline_idx,
+                    )
+                return fn, n_written, nfiles, round(time.monotonic() - wt0, 2), None
+
+            with concurrent.futures.ThreadPoolExecutor(max_workers=args.max_workers) as ex:
+                futs = [ex.submit(_worker, fn) for fn in todo]
+                for fut in concurrent.futures.as_completed(futs):
+                    fn, ndecls, nfiles, sec, err = fut.result()
+                    done_count += 1
+                    if err:
+                        errors += 1
+                        failed_repos.add(fn)
+                        print(f"  [{done_count:3d}/{len(todo)}] {fn:44s} -> ERR: {err}", flush=True)
+                    else:
+                        if done_count <= 20 or done_count % 25 == 0 or ndecls >= 5000 or done_count == len(todo):
+                            print(
+                                f"  [{done_count:3d}/{len(todo)}] {fn:44s} -> {ndecls:7,d} decls ({nfiles:6,d} files, {sec}s)",
+                                flush=True,
+                            )
+
+            total_errors += errors
+
+            # Checkpoint WAL cleanly to journal_mode=DELETE so immutable=1 readers never see a WAL
             try:
-                conn.execute("PRAGMA wal_checkpoint(TRUNCATE)").fetchall()
+                conn = sqlite3.connect(str(db_path), timeout=60, isolation_level=None)
                 try:
-                    conn.execute("PRAGMA journal_mode=DELETE").fetchall()
-                except sqlite3.OperationalError:
-                    pass
-            finally:
-                conn.close()
-        except sqlite3.OperationalError:
-            pass
+                    conn.execute("PRAGMA wal_checkpoint(TRUNCATE)").fetchall()
+                    try:
+                        conn.execute("PRAGMA journal_mode=DELETE").fetchall()
+                    except sqlite3.OperationalError:
+                        pass
+                finally:
+                    conn.close()
+            except sqlite3.OperationalError:
+                pass
 
-        manifest = _export_manifest_from_db(db_path, time.monotonic() - t0)
-        if args.staging_swap and (len(todo) > 0 or not (args.snapshots_dir or (db_path.parent / "snapshots")).joinpath("current").is_dir()):
-            snapshots_root = (args.snapshots_dir or (db_path.parent / "snapshots")).resolve()
-            repo_commits = {r["repo"]: str(r.get("head_sha") or "") for r in manifest["repositories"] if r.get("head_sha")}
-            snap_id = compute_snapshot_id(db_path, None, manifest, repo_commits)
-            snap_dir = _publish_staging_snapshot(db_path, snapshots_root, snap_id, manifest)
-            print(f"[staging-swap] Activated atomic read-only snapshot {snap_id} -> {snap_dir}", flush=True)
-        print(
-            f"=== Full Declaration Index Complete: {manifest['decl_count']:,} decls across "
-            f"{manifest['repo_count']} repos ({manifest['db_bytes']/1e9:.2f} GB DB, errors={errors}, {manifest['duration_sec']}s) ===",
-            flush=True,
-        )
-        if errors:
+            manifest = _export_manifest_from_db(db_path, time.monotonic() - t0)
+            if args.staging_swap and (len(todo) > 0 or not (args.snapshots_dir or (db_path.parent / "snapshots")).joinpath("current").is_dir()):
+                snapshots_root = (args.snapshots_dir or (db_path.parent / "snapshots")).resolve()
+                repo_commits = {r["repo"]: str(r.get("head_sha") or "") for r in manifest["repositories"] if r.get("head_sha")}
+                snap_id = compute_snapshot_id(db_path, None, manifest, repo_commits)
+                snap_dir = _publish_staging_snapshot(db_path, snapshots_root, snap_id, manifest)
+                print(f"[staging-swap] Activated atomic read-only snapshot {snap_id} -> {snap_dir}", flush=True)
+            print(
+                f"=== Declaration Index Wave {wave} Complete: {manifest['decl_count']:,} decls across "
+                f"{manifest['repo_count']} repos ({manifest['db_bytes']/1e9:.2f} GB DB, errors={errors}, {manifest['duration_sec']}s) ===",
+                flush=True,
+            )
+            if remaining_after <= 0 or (done_count > 0 and errors == done_count):
+                break
+        if total_errors:
             raise SystemExit(1)
         return
 
