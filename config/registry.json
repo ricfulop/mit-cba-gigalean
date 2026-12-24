@@ -2576,6 +2576,34 @@
       "proof_assistant": "lean4",
       "default_domain": "theoretical-physics-quantum-gravity",
       "notes": "Project 89 Coherence Lattice (polyglot JS/Lean repository with Foundation submodule)."
+    },
+    {
+      "full_name": "ATOMSLab/LeanGenetics",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Reasoning about the Genetic Code in Lean (Jones & Josephson, ATOMS Lab): DNA/RNA/protein inductive types, transcription, translation, and genetic code redundancy proofs."
+    },
+    {
+      "full_name": "AnirudhG07/LeanBWT-Bzip2",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Pure Lean 4 Burrows-Wheeler Transform (BWT) and Bzip2 compression library with machine-checked proofs."
+    },
+    {
+      "full_name": "mbrcic/algodesign",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Executable companion to Modern Algorithm Design (polyglot Python/Rust/Lean 4) including Burrows-Wheeler Transform and sequence algorithm proofs."
+    },
+    {
+      "full_name": "formal-phylogenetics/lean4-camus",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Lean 4 formalization of Willson & Warnow (2026), CAMUS: scalable phylogenetic network estimation."
     }
   ],
   "auto_discover": [
@@ -2836,6 +2864,11 @@
         },
         {
           "org": "leansolving",
+          "min_stars": 0,
+          "include_all_non_fork": true
+        },
+        {
+          "org": "formal-phylogenetics",
           "min_stars": 0,
           "include_all_non_fork": true
         }
