@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `b8e6787054b30de5c8b1d639f112be2caa6d7540`
 - **Formal Proof Files:** `694` (out of `3,051` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/debe__libpetri.jsonl.gz` (5.6 KB)
-- **Upstream Git Size:** `76.13 MB` | **Stars:** `31` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `76.13 MB` | **Stars:** `32` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T05:15:33Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

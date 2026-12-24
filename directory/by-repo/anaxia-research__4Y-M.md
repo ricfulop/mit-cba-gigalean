@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/anaxia-research/4Y-M
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3c9668e2b7a743976b38163b7157b1806f4549d8`
+- **Pinned Commit (`main`):** `baefe01be8cf7b9922132c5b47f2a9dc2c07c5c1`
 - **Formal Proof Files:** `106` (out of `115` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/anaxia-research__4Y-M.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `2.21 GB` | **Stars:** `7` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-24T01:41:53Z`
+- **Upstream Git Size:** `2.22 GB` | **Stars:** `7` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-24T10:15:21Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch anaxia-research/4Y-M --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `theoretical-physics-quantum-gravity`: [`Axioms.lean`](https://github.com/anaxia-research/4Y-M/blob/3c9668e2b7a743976b38163b7157b1806f4549d8/Axioms.lean)
-- `theoretical-physics-quantum-gravity`: [`YangMills.lean`](https://github.com/anaxia-research/4Y-M/blob/3c9668e2b7a743976b38163b7157b1806f4549d8/YangMills.lean)
-- `theoretical-physics-quantum-gravity`: [`YangMills/AllGroups.lean`](https://github.com/anaxia-research/4Y-M/blob/3c9668e2b7a743976b38163b7157b1806f4549d8/YangMills/AllGroups.lean)
+- `theoretical-physics-quantum-gravity`: [`Axioms.lean`](https://github.com/anaxia-research/4Y-M/blob/baefe01be8cf7b9922132c5b47f2a9dc2c07c5c1/Axioms.lean)
+- `theoretical-physics-quantum-gravity`: [`YangMills.lean`](https://github.com/anaxia-research/4Y-M/blob/baefe01be8cf7b9922132c5b47f2a9dc2c07c5c1/YangMills.lean)
+- `theoretical-physics-quantum-gravity`: [`YangMills/AllGroups.lean`](https://github.com/anaxia-research/4Y-M/blob/baefe01be8cf7b9922132c5b47f2a9dc2c07c5c1/YangMills/AllGroups.lean)

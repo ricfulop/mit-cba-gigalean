@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `58ad3a0f7bf3e768c026719e971945facbf231b6`
 - **Formal Proof Files:** `2` (out of `9` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mrsoarer-rgb__c37a-palomar-lean4.jsonl.gz` (182 B)
-- **Upstream Git Size:** `134.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `134.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T10:48:36Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Unsymmetrized 9-Bit Degree-4 Missing-Pair Extremality, C_19 Krawtchouk Classification, and Packed-Limb Integer Farkas En.
 

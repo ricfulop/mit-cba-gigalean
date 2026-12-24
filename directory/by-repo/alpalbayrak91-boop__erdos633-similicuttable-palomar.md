@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a596ee303dd061dbfe3c7edf58641880880c778b`
 - **Formal Proof Files:** `2` (out of `12` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alpalbayrak91-boop__erdos633-similicuttable-palomar.jsonl.gz` (184 B)
-- **Upstream Git Size:** `16.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-16T09:33:37Z`
+- **Upstream Git Size:** `47.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-24T08:43:08Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem 633 (Soifer): Simili-cuttability of every triangle for n ∉ {0, 2, 3, 5}.
 
 ## Agent Commands
