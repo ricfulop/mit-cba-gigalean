@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `1,317` (out of `31,977` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/project-89__Foundation.jsonl.gz` (18.7 KB)
 - **Upstream Git Size:** `2.75 GB` | **Stars:** `2` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0-rc1` | **Last Pushed:** `2026-12-23T19:30:25Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0-rc1` | **Last Pushed:** `2026-12-24T14:59:40Z`
 - **Notes:** Project 89 Foundation (1,300+ Lean 4 modules; polyglot Python/Lean repository powering coherence-lattice).
 
 ## Agent Commands
