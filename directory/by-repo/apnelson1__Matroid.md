@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `fcb55204990e70fd94683c02a9edbbd64db11820`
 - **Formal Proof Files:** `566` (out of `613` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/apnelson1__Matroid.jsonl.gz` (7.2 KB)
-- **Upstream Git Size:** `15.59 MB` | **Stars:** `17` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `15.59 MB` | **Stars:** `18` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc1` | **Last Pushed:** `2026-12-18T15:43:52Z`
 - **Notes:** Comprehensive Lean 4 formalization of matroid theory.
 

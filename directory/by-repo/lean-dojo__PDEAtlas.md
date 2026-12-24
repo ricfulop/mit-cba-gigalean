@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `214af299c1321427e04441c92d96e1a242f38920`
 - **Formal Proof Files:** `6,885` (out of `6,948` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lean-dojo__PDEAtlas.jsonl.gz` (86.9 KB)
-- **Upstream Git Size:** `46.35 MB` | **Stars:** `10` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `47.30 MB` | **Stars:** `10` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-23T18:06:06Z`
 - **Notes:** LeanPDE PDEAtlas: formalization of partial differential equations in Lean 4 (discovered via Lean Zulip).
 

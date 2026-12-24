@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `89d64c069db0e3d291fba629538996919b43f413`
 - **Formal Proof Files:** `444` (out of `566` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/s-sergenton-boop__Theorie.jsonl.gz` (5.7 KB)
-- **Upstream Git Size:** `5.84 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `6.07 MB` | **Stars:** `0` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-23T17:55:51Z`
 - **Notes:** Auto-discovered via Lean Zulip (#AI authored projects).
 

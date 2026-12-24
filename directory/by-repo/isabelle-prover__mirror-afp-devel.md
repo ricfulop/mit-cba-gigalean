@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `3ef660024a0d0e7b88304166a401e81b25c5ffca`
 - **Formal Proof Files:** `10,703` (out of `31,766` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/isabelle-prover__mirror-afp-devel.jsonl.gz` (162.7 KB)
-- **Upstream Git Size:** `755.85 MB` | **Stars:** `9` | **License:** `Unknown`
+- **Upstream Git Size:** `755.85 MB` | **Stars:** `10` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T02:00:22Z`
 - **Notes:** Isabelle/HOL Archive of Formal Proofs development mirror (1,000+ peer-reviewed formal entries).
 

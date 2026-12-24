@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/strata-org/Strata
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `be333cc67045a73ee1592f1b69226c86792088ca`
-- **Formal Proof Files:** `2,886` (out of `3,145` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/strata-org__Strata.jsonl.gz` (35.6 KB)
-- **Upstream Git Size:** `130.34 MB` | **Stars:** `337` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-23T12:17:34Z`
+- **Pinned Commit (`main`):** `2702e80f54d0db5356e364e8c7f4344a547701a5`
+- **Formal Proof Files:** `2,892` (out of `3,155` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/strata-org__Strata.jsonl.gz` (35.7 KB)
+- **Upstream Git Size:** `137.41 MB` | **Stars:** `337` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-23T21:33:35Z`
 - **Notes:** Strata formal verification intermediate language and verification framework in Lean 4.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch strata-org/Strata --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 2,701 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 2,707 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 88 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 29 |
 | [`algebra`](../by-domain/algebra.md) | 25 |
@@ -37,8 +37,8 @@ python3 scripts/gigalean.py fetch strata-org/Strata --dest .cache/checkouts
 | Domain | Subarea | Files |
 |---|---|---:|
 | `computer-science-verification` | `Strata` | 1,352 |
-| `computer-science-verification` | `StrataTest` | 776 |
-| `computer-science-verification` | `StrataLaurel` | 431 |
+| `computer-science-verification` | `StrataTest` | 779 |
+| `computer-science-verification` | `StrataLaurel` | 434 |
 | `computer-science-verification` | `StrataTestExtra` | 79 |
 | `tactics-meta-infrastructure` | `Strata` | 66 |
 | `computer-science-verification` | `StrataCortex` | 35 |
@@ -59,21 +59,21 @@ python3 scripts/gigalean.py fetch strata-org/Strata --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Strata/Transform/ContextualRewrite/RulesCorrect/Boolean.lean`](https://github.com/strata-org/Strata/blob/be333cc67045a73ee1592f1b69226c86792088ca/Strata/Transform/ContextualRewrite/RulesCorrect/Boolean.lean)
-- `algebra`: [`Strata/Transform/HeapLowering/ConcretePerField.lean`](https://github.com/strata-org/Strata/blob/be333cc67045a73ee1592f1b69226c86792088ca/Strata/Transform/HeapLowering/ConcretePerField.lean)
-- `algebra`: [`Strata/Transform/HeapLowering/PerField.lean`](https://github.com/strata-org/Strata/blob/be333cc67045a73ee1592f1b69226c86792088ca/Strata/Transform/HeapLowering/PerField.lean)
-- `analysis`: [`StrataLaurel/Tests/EndToEndTests/Resolution/Types/FieldHolder.lean`](https://github.com/strata-org/Strata/blob/be333cc67045a73ee1592f1b69226c86792088ca/StrataLaurel/Tests/EndToEndTests/Resolution/Types/FieldHolder.lean)
-- `combinatorics`: [`StrataLaurel/Tests/EndToEndTests/Verification/Algorithms/GraphBfs.lean`](https://github.com/strata-org/Strata/blob/be333cc67045a73ee1592f1b69226c86792088ca/StrataLaurel/Tests/EndToEndTests/Verification/Algorithms/GraphBfs.lean)
-- `computer-science-verification`: [`Scripts/CheckImports.lean`](https://github.com/strata-org/Strata/blob/be333cc67045a73ee1592f1b69226c86792088ca/Scripts/CheckImports.lean)
-- `computer-science-verification`: [`Scripts/GenerateEmbedded.lean`](https://github.com/strata-org/Strata/blob/be333cc67045a73ee1592f1b69226c86792088ca/Scripts/GenerateEmbedded.lean)
-- `computer-science-verification`: [`Scripts/ImportStats.lean`](https://github.com/strata-org/Strata/blob/be333cc67045a73ee1592f1b69226c86792088ca/Scripts/ImportStats.lean)
-- `formalized-papers-general`: [`Strata/Examples/Embedded.lean`](https://github.com/strata-org/Strata/blob/be333cc67045a73ee1592f1b69226c86792088ca/Strata/Examples/Embedded.lean)
-- `formalized-papers-general`: [`Strata/Examples/EmbeddedData.lean`](https://github.com/strata-org/Strata/blob/be333cc67045a73ee1592f1b69226c86792088ca/Strata/Examples/EmbeddedData.lean)
-- `hardware-circuits-zk`: [`Strata/DL/Imperative/Counterexample/Pipeline.lean`](https://github.com/strata-org/Strata/blob/be333cc67045a73ee1592f1b69226c86792088ca/Strata/DL/Imperative/Counterexample/Pipeline.lean)
-- `hardware-circuits-zk`: [`Strata/DL/Imperative/Counterexample/PipelineProps.lean`](https://github.com/strata-org/Strata/blob/be333cc67045a73ee1592f1b69226c86792088ca/Strata/DL/Imperative/Counterexample/PipelineProps.lean)
-- `hardware-circuits-zk`: [`Strata/Pipeline/Context.lean`](https://github.com/strata-org/Strata/blob/be333cc67045a73ee1592f1b69226c86792088ca/Strata/Pipeline/Context.lean)
-- `linear-representation`: [`StrataLaurel/Tests/EndToEndTests/Verification/Algorithms/MatrixMultiply.lean`](https://github.com/strata-org/Strata/blob/be333cc67045a73ee1592f1b69226c86792088ca/StrataLaurel/Tests/EndToEndTests/Verification/Algorithms/MatrixMultiply.lean)
-- `logic-foundations`: [`Strata/DL/Imperative/Logic/HoareTemplate.lean`](https://github.com/strata-org/Strata/blob/be333cc67045a73ee1592f1b69226c86792088ca/Strata/DL/Imperative/Logic/HoareTemplate.lean)
-- `logic-foundations`: [`Strata/DL/Imperative/Logic/HoareTotalTemplate.lean`](https://github.com/strata-org/Strata/blob/be333cc67045a73ee1592f1b69226c86792088ca/Strata/DL/Imperative/Logic/HoareTotalTemplate.lean)
-- `logic-foundations`: [`Strata/DL/Imperative/Logic/HoareUnstructuredTemplate.lean`](https://github.com/strata-org/Strata/blob/be333cc67045a73ee1592f1b69226c86792088ca/Strata/DL/Imperative/Logic/HoareUnstructuredTemplate.lean)
-- `measure-dynamics`: [`StrataLaurel/Tests/EndToEndTests/Verification/Objects/InvariantWrapperFlow.lean`](https://github.com/strata-org/Strata/blob/be333cc67045a73ee1592f1b69226c86792088ca/StrataLaurel/Tests/EndToEndTests/Verification/Objects/InvariantWrapperFlow.lean)
+- `algebra`: [`Strata/Transform/ContextualRewrite/RulesCorrect/Boolean.lean`](https://github.com/strata-org/Strata/blob/2702e80f54d0db5356e364e8c7f4344a547701a5/Strata/Transform/ContextualRewrite/RulesCorrect/Boolean.lean)
+- `algebra`: [`Strata/Transform/HeapLowering/ConcretePerField.lean`](https://github.com/strata-org/Strata/blob/2702e80f54d0db5356e364e8c7f4344a547701a5/Strata/Transform/HeapLowering/ConcretePerField.lean)
+- `algebra`: [`Strata/Transform/HeapLowering/PerField.lean`](https://github.com/strata-org/Strata/blob/2702e80f54d0db5356e364e8c7f4344a547701a5/Strata/Transform/HeapLowering/PerField.lean)
+- `analysis`: [`StrataLaurel/Tests/EndToEndTests/Resolution/Types/FieldHolder.lean`](https://github.com/strata-org/Strata/blob/2702e80f54d0db5356e364e8c7f4344a547701a5/StrataLaurel/Tests/EndToEndTests/Resolution/Types/FieldHolder.lean)
+- `combinatorics`: [`StrataLaurel/Tests/EndToEndTests/Verification/Algorithms/GraphBfs.lean`](https://github.com/strata-org/Strata/blob/2702e80f54d0db5356e364e8c7f4344a547701a5/StrataLaurel/Tests/EndToEndTests/Verification/Algorithms/GraphBfs.lean)
+- `computer-science-verification`: [`Scripts/CheckImports.lean`](https://github.com/strata-org/Strata/blob/2702e80f54d0db5356e364e8c7f4344a547701a5/Scripts/CheckImports.lean)
+- `computer-science-verification`: [`Scripts/GenerateEmbedded.lean`](https://github.com/strata-org/Strata/blob/2702e80f54d0db5356e364e8c7f4344a547701a5/Scripts/GenerateEmbedded.lean)
+- `computer-science-verification`: [`Scripts/ImportStats.lean`](https://github.com/strata-org/Strata/blob/2702e80f54d0db5356e364e8c7f4344a547701a5/Scripts/ImportStats.lean)
+- `formalized-papers-general`: [`Strata/Examples/Embedded.lean`](https://github.com/strata-org/Strata/blob/2702e80f54d0db5356e364e8c7f4344a547701a5/Strata/Examples/Embedded.lean)
+- `formalized-papers-general`: [`Strata/Examples/EmbeddedData.lean`](https://github.com/strata-org/Strata/blob/2702e80f54d0db5356e364e8c7f4344a547701a5/Strata/Examples/EmbeddedData.lean)
+- `hardware-circuits-zk`: [`Strata/DL/Imperative/Counterexample/Pipeline.lean`](https://github.com/strata-org/Strata/blob/2702e80f54d0db5356e364e8c7f4344a547701a5/Strata/DL/Imperative/Counterexample/Pipeline.lean)
+- `hardware-circuits-zk`: [`Strata/DL/Imperative/Counterexample/PipelineProps.lean`](https://github.com/strata-org/Strata/blob/2702e80f54d0db5356e364e8c7f4344a547701a5/Strata/DL/Imperative/Counterexample/PipelineProps.lean)
+- `hardware-circuits-zk`: [`Strata/Pipeline/Context.lean`](https://github.com/strata-org/Strata/blob/2702e80f54d0db5356e364e8c7f4344a547701a5/Strata/Pipeline/Context.lean)
+- `linear-representation`: [`StrataLaurel/Tests/EndToEndTests/Verification/Algorithms/MatrixMultiply.lean`](https://github.com/strata-org/Strata/blob/2702e80f54d0db5356e364e8c7f4344a547701a5/StrataLaurel/Tests/EndToEndTests/Verification/Algorithms/MatrixMultiply.lean)
+- `logic-foundations`: [`Strata/DL/Imperative/Logic/HoareTemplate.lean`](https://github.com/strata-org/Strata/blob/2702e80f54d0db5356e364e8c7f4344a547701a5/Strata/DL/Imperative/Logic/HoareTemplate.lean)
+- `logic-foundations`: [`Strata/DL/Imperative/Logic/HoareTotalTemplate.lean`](https://github.com/strata-org/Strata/blob/2702e80f54d0db5356e364e8c7f4344a547701a5/Strata/DL/Imperative/Logic/HoareTotalTemplate.lean)
+- `logic-foundations`: [`Strata/DL/Imperative/Logic/HoareUnstructuredTemplate.lean`](https://github.com/strata-org/Strata/blob/2702e80f54d0db5356e364e8c7f4344a547701a5/Strata/DL/Imperative/Logic/HoareUnstructuredTemplate.lean)
+- `measure-dynamics`: [`StrataLaurel/Tests/EndToEndTests/Verification/Objects/InvariantWrapperFlow.lean`](https://github.com/strata-org/Strata/blob/2702e80f54d0db5356e364e8c7f4344a547701a5/StrataLaurel/Tests/EndToEndTests/Verification/Objects/InvariantWrapperFlow.lean)

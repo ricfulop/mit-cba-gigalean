@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Layr-Labs/evm.fast
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4cd98a15dfd44a02a29bc9f357d82f7777f3e833`
+- **Pinned Commit (`main`):** `8debceb0dcad160ca23cad32f5a0fa8c4888665d`
 - **Formal Proof Files:** `59,691` (out of `59,993` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Layr-Labs__evm.fast__part01.jsonl.gz`, `index/repos/Layr-Labs__evm.fast__part02.jsonl.gz`, `index/repos/Layr-Labs__evm.fast__part03.jsonl.gz` (386.3 KB)
-- **Upstream Git Size:** `129.62 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-23T17:49:31Z`
+- **Upstream Git Size:** `129.60 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-23T19:01:43Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -51,21 +51,21 @@ python3 scripts/gigalean.py fetch Layr-Labs/evm.fast --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`submission/InitECandidate/Proofs/MachineConfigurationFields.lean`](https://github.com/Layr-Labs/evm.fast/blob/4cd98a15dfd44a02a29bc9f357d82f7777f3e833/submission/InitECandidate/Proofs/MachineConfigurationFields.lean)
-- `algebra`: [`submission/InitECandidate/Solver/SourceCost/LoopExtra/GroupArith.lean`](https://github.com/Layr-Labs/evm.fast/blob/4cd98a15dfd44a02a29bc9f357d82f7777f3e833/submission/InitECandidate/Solver/SourceCost/LoopExtra/GroupArith.lean)
-- `algebra`: [`submission/InitECandidate/Solver/SourceCost/LoopExtra/GroupData.lean`](https://github.com/Layr-Labs/evm.fast/blob/4cd98a15dfd44a02a29bc9f357d82f7777f3e833/submission/InitECandidate/Solver/SourceCost/LoopExtra/GroupData.lean)
-- `analysis`: [`submission/InitECandidate/Solver/MemSafe/WaveHelpers/BitLen.lean`](https://github.com/Layr-Labs/evm.fast/blob/4cd98a15dfd44a02a29bc9f357d82f7777f3e833/submission/InitECandidate/Solver/MemSafe/WaveHelpers/BitLen.lean)
-- `analysis`: [`submission/InitECandidate/Solver/MemSafe/WaveHelpers/Blake.lean`](https://github.com/Layr-Labs/evm.fast/blob/4cd98a15dfd44a02a29bc9f357d82f7777f3e833/submission/InitECandidate/Solver/MemSafe/WaveHelpers/Blake.lean)
-- `analysis`: [`submission/InitECandidate/Solver/MemSafe/WaveHelpers/Common.lean`](https://github.com/Layr-Labs/evm.fast/blob/4cd98a15dfd44a02a29bc9f357d82f7777f3e833/submission/InitECandidate/Solver/MemSafe/WaveHelpers/Common.lean)
-- `computer-science-verification`: [`Tools/GenCompilerConfig.lean`](https://github.com/Layr-Labs/evm.fast/blob/4cd98a15dfd44a02a29bc9f357d82f7777f3e833/Tools/GenCompilerConfig.lean)
-- `computer-science-verification`: [`submission/InitECandidate/Proofs/CheckedCompilerConfig.lean`](https://github.com/Layr-Labs/evm.fast/blob/4cd98a15dfd44a02a29bc9f357d82f7777f3e833/submission/InitECandidate/Proofs/CheckedCompilerConfig.lean)
-- `computer-science-verification`: [`submission/InitECandidate/Proofs/CompilerArtifactComputation.lean`](https://github.com/Layr-Labs/evm.fast/blob/4cd98a15dfd44a02a29bc9f357d82f7777f3e833/submission/InitECandidate/Proofs/CompilerArtifactComputation.lean)
-- `formalized-papers-general`: [`Guest.lean`](https://github.com/Layr-Labs/evm.fast/blob/4cd98a15dfd44a02a29bc9f357d82f7777f3e833/Guest.lean)
-- `formalized-papers-general`: [`Guest/Accel.lean`](https://github.com/Layr-Labs/evm.fast/blob/4cd98a15dfd44a02a29bc9f357d82f7777f3e833/Guest/Accel.lean)
-- `formalized-papers-general`: [`Guest/AccelFfi.lean`](https://github.com/Layr-Labs/evm.fast/blob/4cd98a15dfd44a02a29bc9f357d82f7777f3e833/Guest/AccelFfi.lean)
-- `hardware-circuits-zk`: [`submission/InitECandidate/Solver/MemSafe/Aw/Zk.lean`](https://github.com/Layr-Labs/evm.fast/blob/4cd98a15dfd44a02a29bc9f357d82f7777f3e833/submission/InitECandidate/Solver/MemSafe/Aw/Zk.lean)
-- `hardware-circuits-zk`: [`submission/InitECandidate/Solver/MemSafe/Loc/Lookup.lean`](https://github.com/Layr-Labs/evm.fast/blob/4cd98a15dfd44a02a29bc9f357d82f7777f3e833/submission/InitECandidate/Solver/MemSafe/Loc/Lookup.lean)
-- `measure-dynamics`: [`submission/InitECandidate/Solver/Spec/Mpt/Measure.lean`](https://github.com/Layr-Labs/evm.fast/blob/4cd98a15dfd44a02a29bc9f357d82f7777f3e833/submission/InitECandidate/Solver/Spec/Mpt/Measure.lean)
-- `number-theory`: [`submission/InitECandidate/Solver/Spec/Fq12/Prime.lean`](https://github.com/Layr-Labs/evm.fast/blob/4cd98a15dfd44a02a29bc9f357d82f7777f3e833/submission/InitECandidate/Solver/Spec/Fq12/Prime.lean)
-- `optimization-numerical`: [`submission/InitECandidate/Solver/Spec/Mpt/DeleteDescent.lean`](https://github.com/Layr-Labs/evm.fast/blob/4cd98a15dfd44a02a29bc9f357d82f7777f3e833/submission/InitECandidate/Solver/Spec/Mpt/DeleteDescent.lean)
-- `tensors-ml-gpu`: [`Tools/KernelComputationCheck.lean`](https://github.com/Layr-Labs/evm.fast/blob/4cd98a15dfd44a02a29bc9f357d82f7777f3e833/Tools/KernelComputationCheck.lean)
+- `algebra`: [`submission/InitECandidate/Proofs/MachineConfigurationFields.lean`](https://github.com/Layr-Labs/evm.fast/blob/8debceb0dcad160ca23cad32f5a0fa8c4888665d/submission/InitECandidate/Proofs/MachineConfigurationFields.lean)
+- `algebra`: [`submission/InitECandidate/Solver/SourceCost/LoopExtra/GroupArith.lean`](https://github.com/Layr-Labs/evm.fast/blob/8debceb0dcad160ca23cad32f5a0fa8c4888665d/submission/InitECandidate/Solver/SourceCost/LoopExtra/GroupArith.lean)
+- `algebra`: [`submission/InitECandidate/Solver/SourceCost/LoopExtra/GroupData.lean`](https://github.com/Layr-Labs/evm.fast/blob/8debceb0dcad160ca23cad32f5a0fa8c4888665d/submission/InitECandidate/Solver/SourceCost/LoopExtra/GroupData.lean)
+- `analysis`: [`submission/InitECandidate/Solver/MemSafe/WaveHelpers/BitLen.lean`](https://github.com/Layr-Labs/evm.fast/blob/8debceb0dcad160ca23cad32f5a0fa8c4888665d/submission/InitECandidate/Solver/MemSafe/WaveHelpers/BitLen.lean)
+- `analysis`: [`submission/InitECandidate/Solver/MemSafe/WaveHelpers/Blake.lean`](https://github.com/Layr-Labs/evm.fast/blob/8debceb0dcad160ca23cad32f5a0fa8c4888665d/submission/InitECandidate/Solver/MemSafe/WaveHelpers/Blake.lean)
+- `analysis`: [`submission/InitECandidate/Solver/MemSafe/WaveHelpers/Common.lean`](https://github.com/Layr-Labs/evm.fast/blob/8debceb0dcad160ca23cad32f5a0fa8c4888665d/submission/InitECandidate/Solver/MemSafe/WaveHelpers/Common.lean)
+- `computer-science-verification`: [`Tools/GenCompilerConfig.lean`](https://github.com/Layr-Labs/evm.fast/blob/8debceb0dcad160ca23cad32f5a0fa8c4888665d/Tools/GenCompilerConfig.lean)
+- `computer-science-verification`: [`submission/InitECandidate/Proofs/CheckedCompilerConfig.lean`](https://github.com/Layr-Labs/evm.fast/blob/8debceb0dcad160ca23cad32f5a0fa8c4888665d/submission/InitECandidate/Proofs/CheckedCompilerConfig.lean)
+- `computer-science-verification`: [`submission/InitECandidate/Proofs/CompilerArtifactComputation.lean`](https://github.com/Layr-Labs/evm.fast/blob/8debceb0dcad160ca23cad32f5a0fa8c4888665d/submission/InitECandidate/Proofs/CompilerArtifactComputation.lean)
+- `formalized-papers-general`: [`Guest.lean`](https://github.com/Layr-Labs/evm.fast/blob/8debceb0dcad160ca23cad32f5a0fa8c4888665d/Guest.lean)
+- `formalized-papers-general`: [`Guest/Accel.lean`](https://github.com/Layr-Labs/evm.fast/blob/8debceb0dcad160ca23cad32f5a0fa8c4888665d/Guest/Accel.lean)
+- `formalized-papers-general`: [`Guest/AccelFfi.lean`](https://github.com/Layr-Labs/evm.fast/blob/8debceb0dcad160ca23cad32f5a0fa8c4888665d/Guest/AccelFfi.lean)
+- `hardware-circuits-zk`: [`submission/InitECandidate/Solver/MemSafe/Aw/Zk.lean`](https://github.com/Layr-Labs/evm.fast/blob/8debceb0dcad160ca23cad32f5a0fa8c4888665d/submission/InitECandidate/Solver/MemSafe/Aw/Zk.lean)
+- `hardware-circuits-zk`: [`submission/InitECandidate/Solver/MemSafe/Loc/Lookup.lean`](https://github.com/Layr-Labs/evm.fast/blob/8debceb0dcad160ca23cad32f5a0fa8c4888665d/submission/InitECandidate/Solver/MemSafe/Loc/Lookup.lean)
+- `measure-dynamics`: [`submission/InitECandidate/Solver/Spec/Mpt/Measure.lean`](https://github.com/Layr-Labs/evm.fast/blob/8debceb0dcad160ca23cad32f5a0fa8c4888665d/submission/InitECandidate/Solver/Spec/Mpt/Measure.lean)
+- `number-theory`: [`submission/InitECandidate/Solver/Spec/Fq12/Prime.lean`](https://github.com/Layr-Labs/evm.fast/blob/8debceb0dcad160ca23cad32f5a0fa8c4888665d/submission/InitECandidate/Solver/Spec/Fq12/Prime.lean)
+- `optimization-numerical`: [`submission/InitECandidate/Solver/Spec/Mpt/DeleteDescent.lean`](https://github.com/Layr-Labs/evm.fast/blob/8debceb0dcad160ca23cad32f5a0fa8c4888665d/submission/InitECandidate/Solver/Spec/Mpt/DeleteDescent.lean)
+- `tensors-ml-gpu`: [`Tools/KernelComputationCheck.lean`](https://github.com/Layr-Labs/evm.fast/blob/8debceb0dcad160ca23cad32f5a0fa8c4888665d/Tools/KernelComputationCheck.lean)

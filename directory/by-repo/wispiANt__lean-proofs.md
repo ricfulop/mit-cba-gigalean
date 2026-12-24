@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/wispiANt/lean-proofs
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e827f411f6ec5504a20213268756d26abbc56137`
+- **Pinned Commit (`main`):** `73d68d93085a7607ef8646c1733cb1281f3a14cc`
 - **Formal Proof Files:** `9,962` (out of `11,010` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/wispiANt__lean-proofs.jsonl.gz` (108.0 KB)
 - **Upstream Git Size:** `45.52 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T16:35:47Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T00:05:25Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (10 entries) — Packing directed 4-cycles in Eulerian bipartite tournaments and regular tournaments.
 
 ## Agent Commands
@@ -62,21 +62,21 @@ python3 scripts/gigalean.py fetch wispiANt/lean-proofs --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`alspach-cycle-decomposition/Alspach/AsymRing.lean`](https://github.com/wispiANt/lean-proofs/blob/e827f411f6ec5504a20213268756d26abbc56137/alspach-cycle-decomposition/Alspach/AsymRing.lean)
-- `algebra`: [`bukh-matousek/BM/Boolean.lean`](https://github.com/wispiANt/lean-proofs/blob/e827f411f6ec5504a20213268756d26abbc56137/bukh-matousek/BM/Boolean.lean)
-- `algebra`: [`bukh-matousek/EH26/FieldAdapter.lean`](https://github.com/wispiANt/lean-proofs/blob/e827f411f6ec5504a20213268756d26abbc56137/bukh-matousek/EH26/FieldAdapter.lean)
-- `analysis`: [`asymptotic-tt3-packing/Challenge.lean`](https://github.com/wispiANt/lean-proofs/blob/e827f411f6ec5504a20213268756d26abbc56137/asymptotic-tt3-packing/Challenge.lean)
-- `analysis`: [`asymptotic-tt3-packing/FracTT3/Basic.lean`](https://github.com/wispiANt/lean-proofs/blob/e827f411f6ec5504a20213268756d26abbc56137/asymptotic-tt3-packing/FracTT3/Basic.lean)
-- `analysis`: [`asymptotic-tt3-packing/LeanPool/AsymptoticTrianglePacking/Internal/Assembly.lean`](https://github.com/wispiANt/lean-proofs/blob/e827f411f6ec5504a20213268756d26abbc56137/asymptotic-tt3-packing/LeanPool/AsymptoticTrianglePacking/Internal/Assembly.lean)
-- `category-theory`: [`abelian-squares/AbelianSquares.lean`](https://github.com/wispiANt/lean-proofs/blob/e827f411f6ec5504a20213268756d26abbc56137/abelian-squares/AbelianSquares.lean)
-- `category-theory`: [`abelian-squares/AbelianSquares/Defs.lean`](https://github.com/wispiANt/lean-proofs/blob/e827f411f6ec5504a20213268756d26abbc56137/abelian-squares/AbelianSquares/Defs.lean)
-- `category-theory`: [`abelian-squares/AbelianSquares/Exponent.lean`](https://github.com/wispiANt/lean-proofs/blob/e827f411f6ec5504a20213268756d26abbc56137/abelian-squares/AbelianSquares/Exponent.lean)
-- `combinatorics`: [`alspach-cycle-decomposition/Alspach.lean`](https://github.com/wispiANt/lean-proofs/blob/e827f411f6ec5504a20213268756d26abbc56137/alspach-cycle-decomposition/Alspach.lean)
-- `combinatorics`: [`alspach-cycle-decomposition/Alspach/AsymChainLocal.lean`](https://github.com/wispiANt/lean-proofs/blob/e827f411f6ec5504a20213268756d26abbc56137/alspach-cycle-decomposition/Alspach/AsymChainLocal.lean)
-- `combinatorics`: [`alspach-cycle-decomposition/Alspach/AsymEquit.lean`](https://github.com/wispiANt/lean-proofs/blob/e827f411f6ec5504a20213268756d26abbc56137/alspach-cycle-decomposition/Alspach/AsymEquit.lean)
-- `computer-science-verification`: [`abelian-squares/AbelianSquares/Hash.lean`](https://github.com/wispiANt/lean-proofs/blob/e827f411f6ec5504a20213268756d26abbc56137/abelian-squares/AbelianSquares/Hash.lean)
-- `computer-science-verification`: [`crim-conway-pair/Q4/Automata.lean`](https://github.com/wispiANt/lean-proofs/blob/e827f411f6ec5504a20213268756d26abbc56137/crim-conway-pair/Q4/Automata.lean)
-- `computer-science-verification`: [`induced-planar-turan/PaperLib/Computability/Complexity/PlanarThreeColoring/Templates.lean`](https://github.com/wispiANt/lean-proofs/blob/e827f411f6ec5504a20213268756d26abbc56137/induced-planar-turan/PaperLib/Computability/Complexity/PlanarThreeColoring/Templates.lean)
-- `geometry-topology`: [`balan-wang-conjecture/OAI/Geometry/HeilbronnTriangle/ActualPointLaw.lean`](https://github.com/wispiANt/lean-proofs/blob/e827f411f6ec5504a20213268756d26abbc56137/balan-wang-conjecture/OAI/Geometry/HeilbronnTriangle/ActualPointLaw.lean)
-- `geometry-topology`: [`balan-wang-conjecture/OAI/Geometry/HeilbronnTriangle/ActualPointLawBounds.lean`](https://github.com/wispiANt/lean-proofs/blob/e827f411f6ec5504a20213268756d26abbc56137/balan-wang-conjecture/OAI/Geometry/HeilbronnTriangle/ActualPointLawBounds.lean)
-- `geometry-topology`: [`balan-wang-conjecture/OAI/Geometry/HeilbronnTriangle/ActualPointLawTriples.lean`](https://github.com/wispiANt/lean-proofs/blob/e827f411f6ec5504a20213268756d26abbc56137/balan-wang-conjecture/OAI/Geometry/HeilbronnTriangle/ActualPointLawTriples.lean)
+- `algebra`: [`alspach-cycle-decomposition/Alspach/AsymRing.lean`](https://github.com/wispiANt/lean-proofs/blob/73d68d93085a7607ef8646c1733cb1281f3a14cc/alspach-cycle-decomposition/Alspach/AsymRing.lean)
+- `algebra`: [`bukh-matousek/BM/Boolean.lean`](https://github.com/wispiANt/lean-proofs/blob/73d68d93085a7607ef8646c1733cb1281f3a14cc/bukh-matousek/BM/Boolean.lean)
+- `algebra`: [`bukh-matousek/EH26/FieldAdapter.lean`](https://github.com/wispiANt/lean-proofs/blob/73d68d93085a7607ef8646c1733cb1281f3a14cc/bukh-matousek/EH26/FieldAdapter.lean)
+- `analysis`: [`asymptotic-tt3-packing/Challenge.lean`](https://github.com/wispiANt/lean-proofs/blob/73d68d93085a7607ef8646c1733cb1281f3a14cc/asymptotic-tt3-packing/Challenge.lean)
+- `analysis`: [`asymptotic-tt3-packing/FracTT3/Basic.lean`](https://github.com/wispiANt/lean-proofs/blob/73d68d93085a7607ef8646c1733cb1281f3a14cc/asymptotic-tt3-packing/FracTT3/Basic.lean)
+- `analysis`: [`asymptotic-tt3-packing/LeanPool/AsymptoticTrianglePacking/Internal/Assembly.lean`](https://github.com/wispiANt/lean-proofs/blob/73d68d93085a7607ef8646c1733cb1281f3a14cc/asymptotic-tt3-packing/LeanPool/AsymptoticTrianglePacking/Internal/Assembly.lean)
+- `category-theory`: [`abelian-squares/AbelianSquares.lean`](https://github.com/wispiANt/lean-proofs/blob/73d68d93085a7607ef8646c1733cb1281f3a14cc/abelian-squares/AbelianSquares.lean)
+- `category-theory`: [`abelian-squares/AbelianSquares/Defs.lean`](https://github.com/wispiANt/lean-proofs/blob/73d68d93085a7607ef8646c1733cb1281f3a14cc/abelian-squares/AbelianSquares/Defs.lean)
+- `category-theory`: [`abelian-squares/AbelianSquares/Exponent.lean`](https://github.com/wispiANt/lean-proofs/blob/73d68d93085a7607ef8646c1733cb1281f3a14cc/abelian-squares/AbelianSquares/Exponent.lean)
+- `combinatorics`: [`alspach-cycle-decomposition/Alspach.lean`](https://github.com/wispiANt/lean-proofs/blob/73d68d93085a7607ef8646c1733cb1281f3a14cc/alspach-cycle-decomposition/Alspach.lean)
+- `combinatorics`: [`alspach-cycle-decomposition/Alspach/AsymChainLocal.lean`](https://github.com/wispiANt/lean-proofs/blob/73d68d93085a7607ef8646c1733cb1281f3a14cc/alspach-cycle-decomposition/Alspach/AsymChainLocal.lean)
+- `combinatorics`: [`alspach-cycle-decomposition/Alspach/AsymEquit.lean`](https://github.com/wispiANt/lean-proofs/blob/73d68d93085a7607ef8646c1733cb1281f3a14cc/alspach-cycle-decomposition/Alspach/AsymEquit.lean)
+- `computer-science-verification`: [`abelian-squares/AbelianSquares/Hash.lean`](https://github.com/wispiANt/lean-proofs/blob/73d68d93085a7607ef8646c1733cb1281f3a14cc/abelian-squares/AbelianSquares/Hash.lean)
+- `computer-science-verification`: [`crim-conway-pair/Q4/Automata.lean`](https://github.com/wispiANt/lean-proofs/blob/73d68d93085a7607ef8646c1733cb1281f3a14cc/crim-conway-pair/Q4/Automata.lean)
+- `computer-science-verification`: [`induced-planar-turan/PaperLib/Computability/Complexity/PlanarThreeColoring/Templates.lean`](https://github.com/wispiANt/lean-proofs/blob/73d68d93085a7607ef8646c1733cb1281f3a14cc/induced-planar-turan/PaperLib/Computability/Complexity/PlanarThreeColoring/Templates.lean)
+- `geometry-topology`: [`balan-wang-conjecture/OAI/Geometry/HeilbronnTriangle/ActualPointLaw.lean`](https://github.com/wispiANt/lean-proofs/blob/73d68d93085a7607ef8646c1733cb1281f3a14cc/balan-wang-conjecture/OAI/Geometry/HeilbronnTriangle/ActualPointLaw.lean)
+- `geometry-topology`: [`balan-wang-conjecture/OAI/Geometry/HeilbronnTriangle/ActualPointLawBounds.lean`](https://github.com/wispiANt/lean-proofs/blob/73d68d93085a7607ef8646c1733cb1281f3a14cc/balan-wang-conjecture/OAI/Geometry/HeilbronnTriangle/ActualPointLawBounds.lean)
+- `geometry-topology`: [`balan-wang-conjecture/OAI/Geometry/HeilbronnTriangle/ActualPointLawTriples.lean`](https://github.com/wispiANt/lean-proofs/blob/73d68d93085a7607ef8646c1733cb1281f3a14cc/balan-wang-conjecture/OAI/Geometry/HeilbronnTriangle/ActualPointLawTriples.lean)

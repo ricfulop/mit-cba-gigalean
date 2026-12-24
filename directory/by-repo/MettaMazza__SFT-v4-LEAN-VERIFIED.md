@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `25,897` (out of `123,127` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/MettaMazza__SFT-v4-LEAN-VERIFIED__part01.jsonl.gz`, `index/repos/MettaMazza__SFT-v4-LEAN-VERIFIED__part02.jsonl.gz` (232.4 KB)
 - **Upstream Git Size:** `819.97 MB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T08:39:51Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T00:13:33Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands

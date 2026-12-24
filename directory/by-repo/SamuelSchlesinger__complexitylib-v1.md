@@ -5,7 +5,7 @@
 - **Pinned Commit (`dev`):** `1d31cd7627ebca5290ae808c15ed74a49d227baa`
 - **Formal Proof Files:** `4,235` (out of `4,414` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SamuelSchlesinger__complexitylib-v1.jsonl.gz` (47.4 KB)
-- **Upstream Git Size:** `17.32 MB` | **Stars:** `34` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `17.32 MB` | **Stars:** `35` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-10-22T00:59:16Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c597eceb9b394614005208ea9c62fd4cfff7b589`
 - **Formal Proof Files:** `505` (out of `514` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AxiomMath__ClusterAlgebras.jsonl.gz` (5.7 KB)
-- **Upstream Git Size:** `6.96 MB` | **Stars:** `14` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `6.96 MB` | **Stars:** `15` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-17T01:12:32Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 

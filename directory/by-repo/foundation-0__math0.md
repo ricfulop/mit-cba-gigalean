@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Foundation-0/math0
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `12512b2943a6e6a6fe57e51dfb1937f4d0e9e73d`
+- **Pinned Commit (`main`):** `88c0af0bbb476a30c146c27de5e6e09dd660ebd9`
 - **Formal Proof Files:** `729` (out of `6,443` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/foundation-0__math0.jsonl.gz` (12.4 KB)
-- **Upstream Git Size:** `80.66 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T00:25:52Z`
+- **Upstream Git Size:** `80.75 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T00:26:33Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — All-r Fuss-Catalan Quasimodular Master Formula, Lagrange-Burgers Spectral-Gap Threshold, and k = 13 Ramanujan Delta Onse.
 
 ## Agent Commands
@@ -58,21 +58,21 @@ python3 scripts/gigalean.py fetch foundation-0/math0 --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`packages/quasimetric-holonomy-universal-jerk/IntRingZeroAxiom.lean`](https://github.com/foundation-0/math0/blob/12512b2943a6e6a6fe57e51dfb1937f4d0e9e73d/packages/quasimetric-holonomy-universal-jerk/IntRingZeroAxiom.lean)
-- `algebra`: [`studies/qldpc-exact-certifier/GroupAlgebra2BGA.lean`](https://github.com/foundation-0/math0/blob/12512b2943a6e6a6fe57e51dfb1937f4d0e9e73d/studies/qldpc-exact-certifier/GroupAlgebra2BGA.lean)
-- `algebra`: [`studies/s82-vpvnp-cross-field-propagation/VpVnpPropagationCerts.lean`](https://github.com/foundation-0/math0/blob/12512b2943a6e6a6fe57e51dfb1937f4d0e9e73d/studies/s82-vpvnp-cross-field-propagation/VpVnpPropagationCerts.lean)
-- `analysis`: [`master-key-spectral-defect-witt-threshold/CheckAxioms.lean`](https://github.com/foundation-0/math0/blob/12512b2943a6e6a6fe57e51dfb1937f4d0e9e73d/master-key-spectral-defect-witt-threshold/CheckAxioms.lean)
-- `analysis`: [`master-key-spectral-defect-witt-threshold/SparseRationalityAndWeighted.lean`](https://github.com/foundation-0/math0/blob/12512b2943a6e6a6fe57e51dfb1937f4d0e9e73d/master-key-spectral-defect-witt-threshold/SparseRationalityAndWeighted.lean)
-- `analysis`: [`master-key-spectral-defect-witt-threshold/SpectralDefectKey.lean`](https://github.com/foundation-0/math0/blob/12512b2943a6e6a6fe57e51dfb1937f4d0e9e73d/master-key-spectral-defect-witt-threshold/SpectralDefectKey.lean)
-- `combinatorics`: [`packages/graph-rayleigh-lean/GraphRayleigh.lean`](https://github.com/foundation-0/math0/blob/12512b2943a6e6a6fe57e51dfb1937f4d0e9e73d/packages/graph-rayleigh-lean/GraphRayleigh.lean)
-- `combinatorics`: [`packages/graph-rayleigh-lean/GraphRayleigh/Basic.lean`](https://github.com/foundation-0/math0/blob/12512b2943a6e6a6fe57e51dfb1937f4d0e9e73d/packages/graph-rayleigh-lean/GraphRayleigh/Basic.lean)
-- `combinatorics`: [`packages/graph-rayleigh-lean/GraphRayleigh/Bounds.lean`](https://github.com/foundation-0/math0/blob/12512b2943a6e6a6fe57e51dfb1937f4d0e9e73d/packages/graph-rayleigh-lean/GraphRayleigh/Bounds.lean)
-- `geometry-topology`: [`packages/geodesic-interp-operators-lean/GeodesicInterp.lean`](https://github.com/foundation-0/math0/blob/12512b2943a6e6a6fe57e51dfb1937f4d0e9e73d/packages/geodesic-interp-operators-lean/GeodesicInterp.lean)
-- `geometry-topology`: [`packages/geodesic-interp-operators-lean/GeodesicInterp/CovariantAccel.lean`](https://github.com/foundation-0/math0/blob/12512b2943a6e6a6fe57e51dfb1937f4d0e9e73d/packages/geodesic-interp-operators-lean/GeodesicInterp/CovariantAccel.lean)
-- `geometry-topology`: [`packages/geodesic-interp-operators-lean/GeodesicInterp/FiberwiseDomain.lean`](https://github.com/foundation-0/math0/blob/12512b2943a6e6a6fe57e51dfb1937f4d0e9e73d/packages/geodesic-interp-operators-lean/GeodesicInterp/FiberwiseDomain.lean)
-- `hardware-circuits-zk`: [`studies/petersen-snark-unit-dials-had163/PetersenAndDials.lean`](https://github.com/foundation-0/math0/blob/12512b2943a6e6a6fe57e51dfb1937f4d0e9e73d/studies/petersen-snark-unit-dials-had163/PetersenAndDials.lean)
-- `hardware-circuits-zk`: [`studies/petersen-snark-unit-dials-had163/VerifyAxioms.lean`](https://github.com/foundation-0/math0/blob/12512b2943a6e6a6fe57e51dfb1937f4d0e9e73d/studies/petersen-snark-unit-dials-had163/VerifyAxioms.lean)
-- `information-game-theory`: [`studies/s75-vp-vnp-mechanism-tomography/VpVnpMechanismCerts.lean`](https://github.com/foundation-0/math0/blob/12512b2943a6e6a6fe57e51dfb1937f4d0e9e73d/studies/s75-vp-vnp-mechanism-tomography/VpVnpMechanismCerts.lean)
-- `linear-representation`: [`dec12_engines/erh_tensor/ErhTensor.lean`](https://github.com/foundation-0/math0/blob/12512b2943a6e6a6fe57e51dfb1937f4d0e9e73d/dec12_engines/erh_tensor/ErhTensor.lean)
-- `linear-representation`: [`dec12_engines/erh_tensor/VerifyAxioms.lean`](https://github.com/foundation-0/math0/blob/12512b2943a6e6a6fe57e51dfb1937f4d0e9e73d/dec12_engines/erh_tensor/VerifyAxioms.lean)
-- `linear-representation`: [`studies/hypersphere-tensors-torus/HypersphereTensorsTorus.lean`](https://github.com/foundation-0/math0/blob/12512b2943a6e6a6fe57e51dfb1937f4d0e9e73d/studies/hypersphere-tensors-torus/HypersphereTensorsTorus.lean)
+- `algebra`: [`packages/quasimetric-holonomy-universal-jerk/IntRingZeroAxiom.lean`](https://github.com/foundation-0/math0/blob/88c0af0bbb476a30c146c27de5e6e09dd660ebd9/packages/quasimetric-holonomy-universal-jerk/IntRingZeroAxiom.lean)
+- `algebra`: [`studies/qldpc-exact-certifier/GroupAlgebra2BGA.lean`](https://github.com/foundation-0/math0/blob/88c0af0bbb476a30c146c27de5e6e09dd660ebd9/studies/qldpc-exact-certifier/GroupAlgebra2BGA.lean)
+- `algebra`: [`studies/s82-vpvnp-cross-field-propagation/VpVnpPropagationCerts.lean`](https://github.com/foundation-0/math0/blob/88c0af0bbb476a30c146c27de5e6e09dd660ebd9/studies/s82-vpvnp-cross-field-propagation/VpVnpPropagationCerts.lean)
+- `analysis`: [`master-key-spectral-defect-witt-threshold/CheckAxioms.lean`](https://github.com/foundation-0/math0/blob/88c0af0bbb476a30c146c27de5e6e09dd660ebd9/master-key-spectral-defect-witt-threshold/CheckAxioms.lean)
+- `analysis`: [`master-key-spectral-defect-witt-threshold/SparseRationalityAndWeighted.lean`](https://github.com/foundation-0/math0/blob/88c0af0bbb476a30c146c27de5e6e09dd660ebd9/master-key-spectral-defect-witt-threshold/SparseRationalityAndWeighted.lean)
+- `analysis`: [`master-key-spectral-defect-witt-threshold/SpectralDefectKey.lean`](https://github.com/foundation-0/math0/blob/88c0af0bbb476a30c146c27de5e6e09dd660ebd9/master-key-spectral-defect-witt-threshold/SpectralDefectKey.lean)
+- `combinatorics`: [`packages/graph-rayleigh-lean/GraphRayleigh.lean`](https://github.com/foundation-0/math0/blob/88c0af0bbb476a30c146c27de5e6e09dd660ebd9/packages/graph-rayleigh-lean/GraphRayleigh.lean)
+- `combinatorics`: [`packages/graph-rayleigh-lean/GraphRayleigh/Basic.lean`](https://github.com/foundation-0/math0/blob/88c0af0bbb476a30c146c27de5e6e09dd660ebd9/packages/graph-rayleigh-lean/GraphRayleigh/Basic.lean)
+- `combinatorics`: [`packages/graph-rayleigh-lean/GraphRayleigh/Bounds.lean`](https://github.com/foundation-0/math0/blob/88c0af0bbb476a30c146c27de5e6e09dd660ebd9/packages/graph-rayleigh-lean/GraphRayleigh/Bounds.lean)
+- `geometry-topology`: [`packages/geodesic-interp-operators-lean/GeodesicInterp.lean`](https://github.com/foundation-0/math0/blob/88c0af0bbb476a30c146c27de5e6e09dd660ebd9/packages/geodesic-interp-operators-lean/GeodesicInterp.lean)
+- `geometry-topology`: [`packages/geodesic-interp-operators-lean/GeodesicInterp/CovariantAccel.lean`](https://github.com/foundation-0/math0/blob/88c0af0bbb476a30c146c27de5e6e09dd660ebd9/packages/geodesic-interp-operators-lean/GeodesicInterp/CovariantAccel.lean)
+- `geometry-topology`: [`packages/geodesic-interp-operators-lean/GeodesicInterp/FiberwiseDomain.lean`](https://github.com/foundation-0/math0/blob/88c0af0bbb476a30c146c27de5e6e09dd660ebd9/packages/geodesic-interp-operators-lean/GeodesicInterp/FiberwiseDomain.lean)
+- `hardware-circuits-zk`: [`studies/petersen-snark-unit-dials-had163/PetersenAndDials.lean`](https://github.com/foundation-0/math0/blob/88c0af0bbb476a30c146c27de5e6e09dd660ebd9/studies/petersen-snark-unit-dials-had163/PetersenAndDials.lean)
+- `hardware-circuits-zk`: [`studies/petersen-snark-unit-dials-had163/VerifyAxioms.lean`](https://github.com/foundation-0/math0/blob/88c0af0bbb476a30c146c27de5e6e09dd660ebd9/studies/petersen-snark-unit-dials-had163/VerifyAxioms.lean)
+- `information-game-theory`: [`studies/s75-vp-vnp-mechanism-tomography/VpVnpMechanismCerts.lean`](https://github.com/foundation-0/math0/blob/88c0af0bbb476a30c146c27de5e6e09dd660ebd9/studies/s75-vp-vnp-mechanism-tomography/VpVnpMechanismCerts.lean)
+- `linear-representation`: [`dec12_engines/erh_tensor/ErhTensor.lean`](https://github.com/foundation-0/math0/blob/88c0af0bbb476a30c146c27de5e6e09dd660ebd9/dec12_engines/erh_tensor/ErhTensor.lean)
+- `linear-representation`: [`dec12_engines/erh_tensor/VerifyAxioms.lean`](https://github.com/foundation-0/math0/blob/88c0af0bbb476a30c146c27de5e6e09dd660ebd9/dec12_engines/erh_tensor/VerifyAxioms.lean)
+- `linear-representation`: [`studies/hypersphere-tensors-torus/HypersphereTensorsTorus.lean`](https://github.com/foundation-0/math0/blob/88c0af0bbb476a30c146c27de5e6e09dd660ebd9/studies/hypersphere-tensors-torus/HypersphereTensorsTorus.lean)

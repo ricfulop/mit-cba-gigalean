@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2ceeb74a2a7de54de850ad9f7ebede0d99238413`
 - **Formal Proof Files:** `14,973` (out of `15,115` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kirill-kondrashov__mlc.jsonl.gz` (90.1 KB)
-- **Upstream Git Size:** `781.62 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-23T17:41:28Z`
+- **Upstream Git Size:** `796.92 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-23T23:13:01Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
