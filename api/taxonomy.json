@@ -1,13 +1,13 @@
 {
   "domain_count": 27,
-  "total_formal_files": 8675356,
+  "total_formal_files": 8716460,
   "domains": [
     {
       "slug": "tactics-meta-infrastructure",
       "label": "Tactics, Meta-Programming & Core Infrastructure",
       "description": "Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build tooling.",
-      "formal_files": 2692314,
-      "repo_count": 930,
+      "formal_files": 2697871,
+      "repo_count": 959,
       "top_repos": [
         {
           "repo": "pj-mathematician/square-packing-proofs",
@@ -67,7 +67,7 @@
         },
         {
           "repo": "VladimirReshetnikov/RH",
-          "count": 28050
+          "count": 28158
         },
         {
           "repo": "rainwangphy/aftd-platform",
@@ -79,7 +79,7 @@
         },
         {
           "repo": "litlfred/qou",
-          "count": 24209
+          "count": 24242
         },
         {
           "repo": "takkyu2/honeycomb-neel-lean",
@@ -93,7 +93,7 @@
       "top_subareas": [
         {
           "subarea": "lean",
-          "count": 718362
+          "count": 720034
         },
         {
           "subarea": "k2minus7-cells",
@@ -129,7 +129,7 @@
         },
         {
           "subarea": "pra",
-          "count": 26655
+          "count": 26763
         },
         {
           "subarea": "efx_4agents_11goods",
@@ -137,7 +137,7 @@
         },
         {
           "subarea": "folio",
-          "count": 24203
+          "count": 24236
         },
         {
           "subarea": "HoneycombLean",
@@ -269,8 +269,8 @@
       "slug": "formalized-papers-general",
       "label": "Formalized Research Papers (General / Multi-Domain)",
       "description": "Standalone paper modules classified by period/arXiv/journal identifier lacking narrower token cues.",
-      "formal_files": 1298937,
-      "repo_count": 1181,
+      "formal_files": 1299750,
+      "repo_count": 1201,
       "top_repos": [
         {
           "repo": "AxiomMath/LeanEval-solutions",
@@ -278,7 +278,7 @@
         },
         {
           "repo": "humanfia/math",
-          "count": 69063
+          "count": 69109
         },
         {
           "repo": "crowdsharp/slices",
@@ -294,7 +294,7 @@
         },
         {
           "repo": "LeanPool/lean-pool",
-          "count": 55972
+          "count": 55978
         },
         {
           "repo": "firstpair/verifiedtalmud",
@@ -368,7 +368,7 @@
         },
         {
           "subarea": "LeanPool",
-          "count": 55962
+          "count": 55968
         },
         {
           "subarea": "VerifiedTalmud",
@@ -392,7 +392,7 @@
         },
         {
           "subarea": "_ports",
-          "count": 23641
+          "count": 23687
         },
         {
           "subarea": "openai",
@@ -532,8 +532,8 @@
       "slug": "number-theory",
       "label": "Number Theory",
       "description": "Analytic and algebraic number theory, primes, zeta functions, and Diophantine geometry.",
-      "formal_files": 776700,
-      "repo_count": 1134,
+      "formal_files": 781657,
+      "repo_count": 1181,
       "top_repos": [
         {
           "repo": "Deicyde/alpoge-dec14",
@@ -541,7 +541,7 @@
         },
         {
           "repo": "math-yiluo/Langlands-lib",
-          "count": 74609
+          "count": 74675
         },
         {
           "repo": "michael-haufschild-gib/hgt",
@@ -623,7 +623,7 @@
         },
         {
           "subarea": "Langlands",
-          "count": 65303
+          "count": 65369
         },
         {
           "subarea": "formal",
@@ -643,7 +643,7 @@
         },
         {
           "subarea": "OAI",
-          "count": 25980
+          "count": 28908
         },
         {
           "subarea": "fermats-last-theorem",
@@ -667,7 +667,7 @@
         },
         {
           "subarea": "LeanPool",
-          "count": 15523
+          "count": 15528
         },
         {
           "subarea": "Edition",
@@ -683,7 +683,7 @@
         },
         {
           "subarea": "vendor",
-          "count": 10143
+          "count": 10178
         },
         {
           "subarea": "NumberTheory",
@@ -795,8 +795,8 @@
       "slug": "algebra",
       "label": "Algebra, Rings, Groups & Fields",
       "description": "Abstract algebra, groups, rings, fields, order theory, and equational theories.",
-      "formal_files": 596490,
-      "repo_count": 1086,
+      "formal_files": 597054,
+      "repo_count": 1111,
       "top_repos": [
         {
           "repo": "AxiomMath/CFSG",
@@ -832,7 +832,7 @@
         },
         {
           "repo": "humanfia/math",
-          "count": 11635
+          "count": 11636
         },
         {
           "repo": "CBirkbeck/resolutionOfSingularities",
@@ -942,7 +942,7 @@
         },
         {
           "subarea": "_ports",
-          "count": 7704
+          "count": 7705
         },
         {
           "subarea": "DartLean",
@@ -1058,8 +1058,8 @@
       "slug": "combinatorics",
       "label": "Combinatorics & Graph Theory",
       "description": "Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids.",
-      "formal_files": 489315,
-      "repo_count": 1149,
+      "formal_files": 495041,
+      "repo_count": 1209,
       "top_repos": [
         {
           "repo": "epoch-research/LeanOpenProblems-results",
@@ -1067,7 +1067,7 @@
         },
         {
           "repo": "lefttosolve2/open-math-agents",
-          "count": 49381
+          "count": 49465
         },
         {
           "repo": "slitsey/catalan-irrationality-measure",
@@ -1153,11 +1153,11 @@
         },
         {
           "subarea": "proofs",
-          "count": 27059
+          "count": 27205
         },
         {
           "subarea": "reductions",
-          "count": 22573
+          "count": 22595
         },
         {
           "subarea": "Erdos64",
@@ -1185,7 +1185,7 @@
         },
         {
           "subarea": "LeanPool",
-          "count": 10566
+          "count": 10568
         },
         {
           "subarea": "D5",
@@ -1321,8 +1321,8 @@
       "slug": "algebraic-geometry",
       "label": "Algebraic Geometry & Commutative Algebra",
       "description": "Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomology.",
-      "formal_files": 381257,
-      "repo_count": 320,
+      "formal_files": 381280,
+      "repo_count": 325,
       "top_repos": [
         {
           "repo": "humanfia/math",
@@ -1584,8 +1584,8 @@
       "slug": "theoretical-physics-quantum-gravity",
       "label": "Theoretical Physics & Quantum Gravity",
       "description": "Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, and entanglement.",
-      "formal_files": 360682,
-      "repo_count": 587,
+      "formal_files": 361149,
+      "repo_count": 602,
       "top_repos": [
         {
           "repo": "formal-math-library/quantum-topology",
@@ -1609,7 +1609,7 @@
         },
         {
           "repo": "the-omega-institute/trureturing",
-          "count": 7437
+          "count": 7441
         },
         {
           "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
@@ -1633,7 +1633,7 @@
         },
         {
           "repo": "humanfia/math",
-          "count": 3412
+          "count": 3414
         },
         {
           "repo": "nickgou-nuke/info-geometry-lean",
@@ -1699,7 +1699,7 @@
         },
         {
           "subarea": "D5",
-          "count": 5591
+          "count": 5594
         },
         {
           "subarea": "sylva_formalization",
@@ -1731,23 +1731,23 @@
         },
         {
           "subarea": "Root",
-          "count": 1907
+          "count": 1922
         },
         {
           "subarea": "Reg",
-          "count": 1846
+          "count": 1847
         },
         {
           "subarea": "projects",
           "count": 1785
         },
         {
-          "subarea": "quantum-sk-gap-ohmic",
-          "count": 1750
+          "subarea": "proofs",
+          "count": 1768
         },
         {
-          "subarea": "_ports",
-          "count": 1627
+          "subarea": "quantum-sk-gap-ohmic",
+          "count": 1750
         }
       ],
       "sample_modules": [
@@ -1847,8 +1847,8 @@
       "slug": "computer-science-verification",
       "label": "Computer Science, Complexity & Verification",
       "description": "Automata, algorithms, complexity, compilers, cryptography, concurrency, and formal verification.",
-      "formal_files": 346135,
-      "repo_count": 803,
+      "formal_files": 346323,
+      "repo_count": 830,
       "top_repos": [
         {
           "repo": "VladimirReshetnikov/ProveIt",
@@ -1860,7 +1860,7 @@
         },
         {
           "repo": "cslib-community/cslib-frontier",
-          "count": 19379
+          "count": 19388
         },
         {
           "repo": "anthropics/crypto-notes",
@@ -1934,7 +1934,7 @@
       "top_subareas": [
         {
           "subarea": "Computability",
-          "count": 103665
+          "count": 103668
         },
         {
           "subarea": "Silmaril",
@@ -1942,7 +1942,7 @@
         },
         {
           "subarea": "proofs",
-          "count": 13532
+          "count": 13533
         },
         {
           "subarea": "notes",
@@ -1962,7 +1962,7 @@
         },
         {
           "subarea": "verification",
-          "count": 6274
+          "count": 6293
         },
         {
           "subarea": "model",
@@ -1986,7 +1986,7 @@
         },
         {
           "subarea": "Crypto",
-          "count": 3206
+          "count": 3209
         },
         {
           "subarea": "IxCC",
@@ -1994,11 +1994,11 @@
         },
         {
           "subarea": "CslibFrontierTests",
-          "count": 2731
+          "count": 2732
         },
         {
           "subarea": "tests",
-          "count": 2668
+          "count": 2673
         },
         {
           "subarea": "Computational",
@@ -2110,12 +2110,12 @@
       "slug": "analysis",
       "label": "Analysis & PDEs",
       "description": "Real, complex, functional, harmonic, and PDE analysis.",
-      "formal_files": 265648,
-      "repo_count": 845,
+      "formal_files": 279117,
+      "repo_count": 874,
       "top_repos": [
         {
           "repo": "humanfia/math",
-          "count": 37398
+          "count": 37399
         },
         {
           "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
@@ -2128,6 +2128,10 @@
         {
           "repo": "TauCetiProject/TauCeti",
           "count": 13713
+        },
+        {
+          "repo": "scottnarmstrong/WaveTurbulence-dev",
+          "count": 12763
         },
         {
           "repo": "LeanPool/lean-pool",
@@ -2188,10 +2192,6 @@
         {
           "repo": "frenzymath/FormalPantheon",
           "count": 3078
-        },
-        {
-          "repo": "crowdsharp/slices",
-          "count": 3058
         }
       ],
       "top_subareas": [
@@ -2212,8 +2212,12 @@
           "count": 12054
         },
         {
+          "subarea": "WaveTurbulence",
+          "count": 10958
+        },
+        {
           "subarea": "LeanPool",
-          "count": 10764
+          "count": 10766
         },
         {
           "subarea": "formal-papers",
@@ -2237,7 +2241,7 @@
         },
         {
           "subarea": "_ports",
-          "count": 6134
+          "count": 6135
         },
         {
           "subarea": "HlawkaSchatten",
@@ -2270,10 +2274,6 @@
         {
           "subarea": "Langlands",
           "count": 2857
-        },
-        {
-          "subarea": "1,zeta(2),L(2,chi_-3)",
-          "count": 2719
         }
       ],
       "sample_modules": [
@@ -2373,8 +2373,8 @@
       "slug": "geometry-topology",
       "label": "Geometry & Topology",
       "description": "Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebraic topology.",
-      "formal_files": 252202,
-      "repo_count": 664,
+      "formal_files": 252721,
+      "repo_count": 687,
       "top_repos": [
         {
           "repo": "formal-math-library/quantum-topology",
@@ -2398,7 +2398,7 @@
         },
         {
           "repo": "math-yiluo/Langlands-lib",
-          "count": 9242
+          "count": 9244
         },
         {
           "repo": "manolesc/ExoticFourSphere",
@@ -2446,7 +2446,7 @@
         },
         {
           "repo": "the-omega-institute/trureturing",
-          "count": 2547
+          "count": 2548
         },
         {
           "repo": "kanicoro0/triangle-square-dissection",
@@ -2484,7 +2484,7 @@
         },
         {
           "subarea": "Langlands",
-          "count": 5594
+          "count": 5596
         },
         {
           "subarea": "LowDimensionalTopology",
@@ -2636,8 +2636,8 @@
       "slug": "tensors-ml-gpu",
       "label": "Tensors, GPU Kernels & Verified ML",
       "description": "GPU/PTX kernel verification, verified neural networks, autograd, tensor compilers, and tensor networks.",
-      "formal_files": 204477,
-      "repo_count": 728,
+      "formal_files": 205034,
+      "repo_count": 752,
       "top_repos": [
         {
           "repo": "latticedefect/rh-lean",
@@ -2775,11 +2775,11 @@
         },
         {
           "subarea": "proofs",
-          "count": 2381
+          "count": 2389
         },
         {
           "subarea": "vendor",
-          "count": 2334
+          "count": 2385
         },
         {
           "subarea": "Theory",
@@ -2899,8 +2899,8 @@
       "slug": "linear-representation",
       "label": "Linear Algebra & Representation Theory",
       "description": "Matrices, spectral theory, Lie/group representations, and quantum groups.",
-      "formal_files": 191567,
-      "repo_count": 771,
+      "formal_files": 191703,
+      "repo_count": 790,
       "top_repos": [
         {
           "repo": "primaryhosting/brockian-mathematics",
@@ -2928,7 +2928,7 @@
         },
         {
           "repo": "humanfia/math",
-          "count": 6722
+          "count": 6723
         },
         {
           "repo": "AndrewVSutherland/alpoge-anon-claude",
@@ -2944,11 +2944,11 @@
         },
         {
           "repo": "shencebebetterme/CatLib",
-          "count": 4512
+          "count": 4533
         },
         {
           "repo": "math-yiluo/Langlands-lib",
-          "count": 4439
+          "count": 4440
         },
         {
           "repo": "math-proof/lemma",
@@ -3018,7 +3018,7 @@
         },
         {
           "subarea": "_ports",
-          "count": 4643
+          "count": 4644
         },
         {
           "subarea": "RepresentationTheory",
@@ -3026,7 +3026,7 @@
         },
         {
           "subarea": "CatLib",
-          "count": 4415
+          "count": 4436
         },
         {
           "subarea": "GRWTSK",
@@ -3042,7 +3042,7 @@
         },
         {
           "subarea": "Langlands",
-          "count": 2792
+          "count": 2793
         },
         {
           "subarea": "Tengoku",
@@ -3162,12 +3162,12 @@
       "slug": "open-conjectures",
       "label": "Open Mathematical Conjectures",
       "description": "Open conjecture statements across Erdos problems, OEIS, and benchmark challenge suites.",
-      "formal_files": 160377,
-      "repo_count": 171,
+      "formal_files": 162040,
+      "repo_count": 180,
       "top_repos": [
         {
           "repo": "lefttosolve2/open-math-agents",
-          "count": 138492
+          "count": 139162
         },
         {
           "repo": "isitsolved/lean-receipts",
@@ -3188,6 +3188,10 @@
         {
           "repo": "1337isnot1337/solved-conjectures",
           "count": 799
+        },
+        {
+          "repo": "Svyable/formal-conjectures",
+          "count": 757
         },
         {
           "repo": "frido22/formal-conjectures",
@@ -3240,24 +3244,20 @@
         {
           "repo": "GurdjieffTrader/lean-aportes",
           "count": 137
-        },
-        {
-          "repo": "miraleung/formal-conjectures-proofs",
-          "count": 136
         }
       ],
       "top_subareas": [
         {
           "subarea": "proofs",
-          "count": 58982
+          "count": 59299
         },
         {
           "subarea": "statements",
-          "count": 50138
+          "count": 50360
         },
         {
           "subarea": "reductions",
-          "count": 20555
+          "count": 20619
         },
         {
           "subarea": "receipts",
@@ -3265,7 +3265,7 @@
         },
         {
           "subarea": "FormalConjectures",
-          "count": 1427
+          "count": 2130
         },
         {
           "subarea": "Proofs",
@@ -3277,11 +3277,11 @@
         },
         {
           "subarea": "Zeta23",
-          "count": 698
+          "count": 713
         },
         {
           "subarea": "Root",
-          "count": 571
+          "count": 670
         },
         {
           "subarea": "OEIS",
@@ -3289,7 +3289,7 @@
         },
         {
           "subarea": "LeanClassics",
-          "count": 412
+          "count": 417
         },
         {
           "subarea": "Erdos302",
@@ -3305,7 +3305,7 @@
         },
         {
           "subarea": "FormalConjecturesProofs",
-          "count": 245
+          "count": 263
         },
         {
           "subarea": "arXiv:0805.3777",
@@ -3313,7 +3313,7 @@
         },
         {
           "subarea": "research",
-          "count": 240
+          "count": 243
         },
         {
           "subarea": "Wikipedia",
@@ -3333,91 +3333,91 @@
           "repo": "lefttosolve2/open-math-agents",
           "path": "docs/oeis-v2/Models.lean",
           "module": "docs.oeis-v2.Models",
-          "head_sha": "f0899763aed5178bb23374af6698d5d52f5c0e33"
+          "head_sha": "85694cb3759a81a1d1e17a7d907b8ccb06be44a7"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "docs/oeis-v2/Stanley.lean",
           "module": "docs.oeis-v2.Stanley",
-          "head_sha": "f0899763aed5178bb23374af6698d5d52f5c0e33"
+          "head_sha": "85694cb3759a81a1d1e17a7d907b8ccb06be44a7"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "docs/oeis-v2/preserved/A079156.lean",
           "module": "docs.oeis-v2.preserved.A079156",
-          "head_sha": "f0899763aed5178bb23374af6698d5d52f5c0e33"
+          "head_sha": "85694cb3759a81a1d1e17a7d907b8ccb06be44a7"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "docs/oeis-v2/preserved/A101248.lean",
           "module": "docs.oeis-v2.preserved.A101248",
-          "head_sha": "f0899763aed5178bb23374af6698d5d52f5c0e33"
+          "head_sha": "85694cb3759a81a1d1e17a7d907b8ccb06be44a7"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "docs/oeis-v2/preserved/A111338.lean",
           "module": "docs.oeis-v2.preserved.A111338",
-          "head_sha": "f0899763aed5178bb23374af6698d5d52f5c0e33"
+          "head_sha": "85694cb3759a81a1d1e17a7d907b8ccb06be44a7"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "docs/oeis-v2/preserved/A143105.lean",
           "module": "docs.oeis-v2.preserved.A143105",
-          "head_sha": "f0899763aed5178bb23374af6698d5d52f5c0e33"
+          "head_sha": "85694cb3759a81a1d1e17a7d907b8ccb06be44a7"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "docs/oeis-v2/preserved/A205494.lean",
           "module": "docs.oeis-v2.preserved.A205494",
-          "head_sha": "f0899763aed5178bb23374af6698d5d52f5c0e33"
+          "head_sha": "85694cb3759a81a1d1e17a7d907b8ccb06be44a7"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "docs/oeis-v2/preserved/A276817.lean",
           "module": "docs.oeis-v2.preserved.A276817",
-          "head_sha": "f0899763aed5178bb23374af6698d5d52f5c0e33"
+          "head_sha": "85694cb3759a81a1d1e17a7d907b8ccb06be44a7"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "docs/oeis-v2/preserved/A304321.lean",
           "module": "docs.oeis-v2.preserved.A304321",
-          "head_sha": "f0899763aed5178bb23374af6698d5d52f5c0e33"
+          "head_sha": "85694cb3759a81a1d1e17a7d907b8ccb06be44a7"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "docs/oeis-v2/preserved/A316984.lean",
           "module": "docs.oeis-v2.preserved.A316984",
-          "head_sha": "f0899763aed5178bb23374af6698d5d52f5c0e33"
+          "head_sha": "85694cb3759a81a1d1e17a7d907b8ccb06be44a7"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "docs/oeis-v2/preserved/A340706.lean",
           "module": "docs.oeis-v2.preserved.A340706",
-          "head_sha": "f0899763aed5178bb23374af6698d5d52f5c0e33"
+          "head_sha": "85694cb3759a81a1d1e17a7d907b8ccb06be44a7"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "docs/oeis-v2/preserved/A347186.lean",
           "module": "docs.oeis-v2.preserved.A347186",
-          "head_sha": "f0899763aed5178bb23374af6698d5d52f5c0e33"
+          "head_sha": "85694cb3759a81a1d1e17a7d907b8ccb06be44a7"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "docs/oeis-v2/preserved/A356730.lean",
           "module": "docs.oeis-v2.preserved.A356730",
-          "head_sha": "f0899763aed5178bb23374af6698d5d52f5c0e33"
+          "head_sha": "85694cb3759a81a1d1e17a7d907b8ccb06be44a7"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "docs/oeis-v2/preserved/A356731.lean",
           "module": "docs.oeis-v2.preserved.A356731",
-          "head_sha": "f0899763aed5178bb23374af6698d5d52f5c0e33"
+          "head_sha": "85694cb3759a81a1d1e17a7d907b8ccb06be44a7"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "docs/oeis-v2/successors/A006848.lean",
           "module": "docs.oeis-v2.successors.A006848",
-          "head_sha": "f0899763aed5178bb23374af6698d5d52f5c0e33"
+          "head_sha": "85694cb3759a81a1d1e17a7d907b8ccb06be44a7"
         }
       ]
     },
@@ -3425,8 +3425,8 @@
       "slug": "probability-statistics",
       "label": "Probability & Statistics",
       "description": "Stochastic processes, martingales, Markov diffusions, concentration, and statistical theory.",
-      "formal_files": 149765,
-      "repo_count": 750,
+      "formal_files": 152968,
+      "repo_count": 770,
       "top_repos": [
         {
           "repo": "leobon12/lean-formalizations",
@@ -3481,12 +3481,16 @@
           "count": 2127
         },
         {
-          "repo": "competemath/tengoku",
-          "count": 1908
+          "repo": "nitromannitol/FPP-Geodesics",
+          "count": 2044
         },
         {
           "repo": "graviterra/reconstruction-proofs",
-          "count": 1893
+          "count": 1941
+        },
+        {
+          "repo": "competemath/tengoku",
+          "count": 1908
         },
         {
           "repo": "sarveshkapre/discoveries",
@@ -3503,10 +3507,6 @@
         {
           "repo": "klezh1/sfm-palomar",
           "count": 1598
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2026",
-          "count": 1536
         }
       ],
       "top_subareas": [
@@ -3527,12 +3527,12 @@
           "count": 7993
         },
         {
-          "subarea": "library",
-          "count": 6675
+          "subarea": "LeanPool",
+          "count": 6677
         },
         {
-          "subarea": "LeanPool",
-          "count": 6674
+          "subarea": "library",
+          "count": 6675
         },
         {
           "subarea": "formal-papers",
@@ -3567,6 +3567,10 @@
           "count": 2111
         },
         {
+          "subarea": "AhlbergHoffman",
+          "count": 1998
+        },
+        {
           "subarea": "PositiveQMetric",
           "count": 1947
         },
@@ -3585,10 +3589,6 @@
         {
           "subarea": "SFM",
           "count": 1594
-        },
-        {
-          "subarea": "BipolarBusemann",
-          "count": 1351
         }
       ],
       "sample_modules": [
@@ -3919,8 +3919,8 @@
       "slug": "category-theory",
       "label": "Category Theory & Homological Algebra",
       "description": "Categories, functors, monads, topoi, infinity-categories, and noncommutative geometry.",
-      "formal_files": 80816,
-      "repo_count": 288,
+      "formal_files": 80918,
+      "repo_count": 291,
       "top_repos": [
         {
           "repo": "formal-math-library/quantum-topology",
@@ -3952,7 +3952,7 @@
         },
         {
           "repo": "shencebebetterme/CatLib",
-          "count": 3926
+          "count": 3978
         },
         {
           "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
@@ -4034,7 +4034,7 @@
         },
         {
           "subarea": "CatLib",
-          "count": 3843
+          "count": 3895
         },
         {
           "subarea": "Omega",
@@ -4182,8 +4182,8 @@
       "slug": "optimization-numerical",
       "label": "Optimization & Numerical Analysis",
       "description": "Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scientific computing.",
-      "formal_files": 72798,
-      "repo_count": 668,
+      "formal_files": 75411,
+      "repo_count": 687,
       "top_repos": [
         {
           "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
@@ -4212,6 +4212,10 @@
         {
           "repo": "google-deepmind/formal-papers",
           "count": 3175
+        },
+        {
+          "repo": "MColbrook/forsythe-restarted-cg",
+          "count": 2359
         },
         {
           "repo": "formal-math-library/quantum-topology",
@@ -4260,10 +4264,6 @@
         {
           "repo": "facebookresearch/atlas-lean",
           "count": 713
-        },
-        {
-          "repo": "1337isnot1337/alpoge-lean-deobfuscated",
-          "count": 671
         }
       ],
       "top_subareas": [
@@ -4332,6 +4332,10 @@
           "count": 1480
         },
         {
+          "subarea": "ProofProject",
+          "count": 1161
+        },
+        {
           "subarea": "Tengoku",
           "count": 1033
         },
@@ -4342,10 +4346,6 @@
         {
           "subarea": "w1",
           "count": 860
-        },
-        {
-          "subarea": "PF_Lean4_Code",
-          "count": 780
         }
       ],
       "sample_modules": [
@@ -4445,8 +4445,8 @@
       "slug": "measure-dynamics",
       "label": "Measure Theory & Dynamical Systems",
       "description": "Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integration.",
-      "formal_files": 68797,
-      "repo_count": 555,
+      "formal_files": 69015,
+      "repo_count": 566,
       "top_repos": [
         {
           "repo": "gexahedron/unit-vector-flows-lean",
@@ -4462,7 +4462,7 @@
         },
         {
           "repo": "humanfia/math",
-          "count": 5938
+          "count": 5942
         },
         {
           "repo": "mahdi-jfri/MinCostFlowAlmostLinear",
@@ -4596,15 +4596,15 @@
         },
         {
           "subarea": "Proofs",
-          "count": 527
+          "count": 528
+        },
+        {
+          "subarea": "_ports",
+          "count": 526
         },
         {
           "subarea": "fermats-last-theorem",
           "count": 524
-        },
-        {
-          "subarea": "_ports",
-          "count": 522
         },
         {
           "subarea": "projects",
@@ -4708,8 +4708,8 @@
       "slug": "hardware-circuits-zk",
       "label": "Hardware, Circuit Design & ZK Systems",
       "description": "Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STARK, and zkVM verification.",
-      "formal_files": 54182,
-      "repo_count": 400,
+      "formal_files": 54210,
+      "repo_count": 406,
       "top_repos": [
         {
           "repo": "latticedefect/rh-lean",
@@ -4971,8 +4971,8 @@
       "slug": "quantum-computation-info",
       "label": "Quantum Computing, Information & Error Correction",
       "description": "Quantum circuits, quantum information theory, quantum error correction, and quantum algorithms.",
-      "formal_files": 40883,
-      "repo_count": 196,
+      "formal_files": 40924,
+      "repo_count": 202,
       "top_repos": [
         {
           "repo": "quantum-atlas-ai/qatlib",
@@ -5114,7 +5114,7 @@
         },
         {
           "subarea": "LeanPool",
-          "count": 425
+          "count": 429
         },
         {
           "subarea": "QuantumLib",
@@ -5234,8 +5234,8 @@
       "slug": "information-game-theory",
       "label": "Information Theory & Game Theory",
       "description": "Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer duality.",
-      "formal_files": 39026,
-      "repo_count": 549,
+      "formal_files": 39233,
+      "repo_count": 560,
       "top_repos": [
         {
           "repo": "facebookresearch/atlas-lean",
@@ -5287,7 +5287,7 @@
         },
         {
           "repo": "humanfia/math",
-          "count": 693
+          "count": 694
         },
         {
           "repo": "tomato414941/truth-mines",
@@ -5368,16 +5368,16 @@
           "count": 729
         },
         {
+          "subarea": "LeanPool",
+          "count": 702
+        },
+        {
           "subarea": "TruthMines",
           "count": 665
         },
         {
           "subarea": "deletion-channel",
           "count": 626
-        },
-        {
-          "subarea": "LeanPool",
-          "count": 613
         },
         {
           "subarea": "Hat720",
@@ -5389,7 +5389,7 @@
         },
         {
           "subarea": "Root",
-          "count": 450
+          "count": 457
         },
         {
           "subarea": "lean-eval",
@@ -5497,8 +5497,8 @@
       "slug": "logic-foundations",
       "label": "Logic, Set Theory & Model Theory",
       "description": "Mathematical logic, proof theory, computability theory, ZFC sets, and model theory.",
-      "formal_files": 37101,
-      "repo_count": 354,
+      "formal_files": 37154,
+      "repo_count": 359,
       "top_repos": [
         {
           "repo": "hiloopai/silmaril-lean",
