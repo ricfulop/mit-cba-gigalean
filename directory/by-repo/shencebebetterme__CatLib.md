@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/shencebebetterme/CatLib
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1304b15e9f44c4f9a89a8e96b6f9aeffef560c43`
-- **Formal Proof Files:** `14,343` (out of `14,501` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/shencebebetterme__CatLib.jsonl.gz` (163.8 KB)
-- **Upstream Git Size:** `52.87 MB` | **Stars:** `21` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-24T04:43:52Z`
+- **Pinned Commit (`main`):** `6e9fc1d36c4ec8c0ffe0dd5c658ae272e1ba6f9a`
+- **Formal Proof Files:** `14,953` (out of `15,111` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/shencebebetterme__CatLib.jsonl.gz` (170.2 KB)
+- **Upstream Git Size:** `51.14 MB` | **Stars:** `21` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-24T18:14:51Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,20 +18,20 @@ python3 scripts/gigalean.py fetch shencebebetterme/CatLib --dest .cache/checkout
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`linear-representation`](../by-domain/linear-representation.md) | 4,280 |
-| [`category-theory`](../by-domain/category-theory.md) | 3,694 |
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 1,852 |
-| [`number-theory`](../by-domain/number-theory.md) | 1,779 |
-| [`algebra`](../by-domain/algebra.md) | 1,356 |
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 530 |
-| [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 237 |
-| [`geometry-topology`](../by-domain/geometry-topology.md) | 219 |
-| [`analysis`](../by-domain/analysis.md) | 107 |
-| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 99 |
+| [`linear-representation`](../by-domain/linear-representation.md) | 4,512 |
+| [`category-theory`](../by-domain/category-theory.md) | 3,926 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 1,866 |
+| [`number-theory`](../by-domain/number-theory.md) | 1,787 |
+| [`algebra`](../by-domain/algebra.md) | 1,366 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 531 |
+| [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 238 |
+| [`geometry-topology`](../by-domain/geometry-topology.md) | 221 |
+| [`analysis`](../by-domain/analysis.md) | 211 |
+| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 100 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 63 |
-| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 57 |
-| [`quantum-computation-info`](../by-domain/quantum-computation-info.md) | 43 |
-| [`information-game-theory`](../by-domain/information-game-theory.md) | 9 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 58 |
+| [`quantum-computation-info`](../by-domain/quantum-computation-info.md) | 46 |
+| [`information-game-theory`](../by-domain/information-game-theory.md) | 10 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 9 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 7 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 2 |
@@ -39,44 +39,44 @@ python3 scripts/gigalean.py fetch shencebebetterme/CatLib --dest .cache/checkout
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `linear-representation` | `CatLib` | 4,183 |
-| `category-theory` | `CatLib` | 3,613 |
-| `number-theory` | `CatLib` | 1,267 |
-| `algebra` | `CatLib` | 1,199 |
-| `formalized-papers-general` | `Tests` | 987 |
+| `linear-representation` | `CatLib` | 4,415 |
+| `category-theory` | `CatLib` | 3,843 |
+| `number-theory` | `CatLib` | 1,275 |
+| `algebra` | `CatLib` | 1,209 |
+| `formalized-papers-general` | `Tests` | 1,001 |
 | `formalized-papers-general` | `CatLib` | 716 |
 | `theoretical-physics-quantum-gravity` | `CatLib` | 488 |
 | `number-theory` | `papers` | 329 |
-| `geometry-topology` | `CatLib` | 194 |
-| `algebraic-geometry` | `CatLib` | 171 |
+| `analysis` | `CatLib` | 198 |
+| `geometry-topology` | `CatLib` | 196 |
+| `algebraic-geometry` | `CatLib` | 172 |
 | `number-theory` | `vendor` | 145 |
 | `formalized-papers-general` | `papers` | 118 |
-| `analysis` | `CatLib` | 97 |
-| `optimization-numerical` | `CatLib` | 80 |
+| `optimization-numerical` | `CatLib` | 81 |
 | `algebra` | `vendor` | 78 |
 | `algebraic-geometry` | `papers` | 62 |
 | `combinatorics` | `CatLib` | 58 |
-| `tensors-ml-gpu` | `CatLib` | 54 |
+| `tensors-ml-gpu` | `CatLib` | 55 |
 | `algebra` | `Tests` | 53 |
 | `linear-representation` | `Tests` | 50 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`CatLib/Algebra/Bicharacter.lean`](https://github.com/shencebebetterme/CatLib/blob/1304b15e9f44c4f9a89a8e96b6f9aeffef560c43/CatLib/Algebra/Bicharacter.lean)
-- `algebra`: [`CatLib/Algebra/Bicharacter/CyclicOrthogonal.lean`](https://github.com/shencebebetterme/CatLib/blob/1304b15e9f44c4f9a89a8e96b6f9aeffef560c43/CatLib/Algebra/Bicharacter/CyclicOrthogonal.lean)
-- `algebra`: [`CatLib/Algebra/Bicharacter/FourSquares.lean`](https://github.com/shencebebetterme/CatLib/blob/1304b15e9f44c4f9a89a8e96b6f9aeffef560c43/CatLib/Algebra/Bicharacter/FourSquares.lean)
-- `algebraic-geometry`: [`CatLib/AlgebraicGeometry/CharacterCover.lean`](https://github.com/shencebebetterme/CatLib/blob/1304b15e9f44c4f9a89a8e96b6f9aeffef560c43/CatLib/AlgebraicGeometry/CharacterCover.lean)
-- `algebraic-geometry`: [`CatLib/AlgebraicGeometry/CharacterDescent.lean`](https://github.com/shencebebetterme/CatLib/blob/1304b15e9f44c4f9a89a8e96b6f9aeffef560c43/CatLib/AlgebraicGeometry/CharacterDescent.lean)
-- `algebraic-geometry`: [`CatLib/AlgebraicGeometry/CharacterGluing.lean`](https://github.com/shencebebetterme/CatLib/blob/1304b15e9f44c4f9a89a8e96b6f9aeffef560c43/CatLib/AlgebraicGeometry/CharacterGluing.lean)
-- `analysis`: [`CatLib/Analysis/SphericalLaplacian.lean`](https://github.com/shencebebetterme/CatLib/blob/1304b15e9f44c4f9a89a8e96b6f9aeffef560c43/CatLib/Analysis/SphericalLaplacian.lean)
-- `analysis`: [`CatLib/Classification/RankFour/QuarticFourierCharacters.lean`](https://github.com/shencebebetterme/CatLib/blob/1304b15e9f44c4f9a89a8e96b6f9aeffef560c43/CatLib/Classification/RankFour/QuarticFourierCharacters.lean)
-- `analysis`: [`CatLib/FusionCategory/Braid/Tower/Spectral.lean`](https://github.com/shencebebetterme/CatLib/blob/1304b15e9f44c4f9a89a8e96b6f9aeffef560c43/CatLib/FusionCategory/Braid/Tower/Spectral.lean)
-- `category-theory`: [`CatLib/CategoryTheory.lean`](https://github.com/shencebebetterme/CatLib/blob/1304b15e9f44c4f9a89a8e96b6f9aeffef560c43/CatLib/CategoryTheory.lean)
-- `category-theory`: [`CatLib/CategoryTheory/Abelian.lean`](https://github.com/shencebebetterme/CatLib/blob/1304b15e9f44c4f9a89a8e96b6f9aeffef560c43/CatLib/CategoryTheory/Abelian.lean)
-- `category-theory`: [`CatLib/CategoryTheory/Abelian/BalancedTensorFunctor.lean`](https://github.com/shencebebetterme/CatLib/blob/1304b15e9f44c4f9a89a8e96b6f9aeffef560c43/CatLib/CategoryTheory/Abelian/BalancedTensorFunctor.lean)
-- `combinatorics`: [`CatLib/FusionCategory/Braid/NeutralPermutation.lean`](https://github.com/shencebebetterme/CatLib/blob/1304b15e9f44c4f9a89a8e96b6f9aeffef560c43/CatLib/FusionCategory/Braid/NeutralPermutation.lean)
-- `combinatorics`: [`CatLib/FusionCategory/Dimension/EffectiveGraphIndex.lean`](https://github.com/shencebebetterme/CatLib/blob/1304b15e9f44c4f9a89a8e96b6f9aeffef560c43/CatLib/FusionCategory/Dimension/EffectiveGraphIndex.lean)
-- `combinatorics`: [`CatLib/FusionCategory/Dimension/GraphIndex.lean`](https://github.com/shencebebetterme/CatLib/blob/1304b15e9f44c4f9a89a8e96b6f9aeffef560c43/CatLib/FusionCategory/Dimension/GraphIndex.lean)
-- `computer-science-verification`: [`CatLib/FusionCategory/Frobenius/OrbitCompression.lean`](https://github.com/shencebebetterme/CatLib/blob/1304b15e9f44c4f9a89a8e96b6f9aeffef560c43/CatLib/FusionCategory/Frobenius/OrbitCompression.lean)
-- `computer-science-verification`: [`CatLib/FusionRing/BrauerCompression.lean`](https://github.com/shencebebetterme/CatLib/blob/1304b15e9f44c4f9a89a8e96b6f9aeffef560c43/CatLib/FusionRing/BrauerCompression.lean)
-- `formalized-papers-general`: [`CatLib.lean`](https://github.com/shencebebetterme/CatLib/blob/1304b15e9f44c4f9a89a8e96b6f9aeffef560c43/CatLib.lean)
+- `algebra`: [`CatLib/Algebra/Bicharacter.lean`](https://github.com/shencebebetterme/CatLib/blob/6e9fc1d36c4ec8c0ffe0dd5c658ae272e1ba6f9a/CatLib/Algebra/Bicharacter.lean)
+- `algebra`: [`CatLib/Algebra/Bicharacter/CyclicOrthogonal.lean`](https://github.com/shencebebetterme/CatLib/blob/6e9fc1d36c4ec8c0ffe0dd5c658ae272e1ba6f9a/CatLib/Algebra/Bicharacter/CyclicOrthogonal.lean)
+- `algebra`: [`CatLib/Algebra/Bicharacter/FourSquares.lean`](https://github.com/shencebebetterme/CatLib/blob/6e9fc1d36c4ec8c0ffe0dd5c658ae272e1ba6f9a/CatLib/Algebra/Bicharacter/FourSquares.lean)
+- `algebraic-geometry`: [`CatLib/AlgebraicGeometry/CharacterCover.lean`](https://github.com/shencebebetterme/CatLib/blob/6e9fc1d36c4ec8c0ffe0dd5c658ae272e1ba6f9a/CatLib/AlgebraicGeometry/CharacterCover.lean)
+- `algebraic-geometry`: [`CatLib/AlgebraicGeometry/CharacterDescent.lean`](https://github.com/shencebebetterme/CatLib/blob/6e9fc1d36c4ec8c0ffe0dd5c658ae272e1ba6f9a/CatLib/AlgebraicGeometry/CharacterDescent.lean)
+- `algebraic-geometry`: [`CatLib/AlgebraicGeometry/CharacterGluing.lean`](https://github.com/shencebebetterme/CatLib/blob/6e9fc1d36c4ec8c0ffe0dd5c658ae272e1ba6f9a/CatLib/AlgebraicGeometry/CharacterGluing.lean)
+- `analysis`: [`CatLib/Analysis/SphericalLaplacian.lean`](https://github.com/shencebebetterme/CatLib/blob/6e9fc1d36c4ec8c0ffe0dd5c658ae272e1ba6f9a/CatLib/Analysis/SphericalLaplacian.lean)
+- `analysis`: [`CatLib/Classification/RankFour/QuarticFourierCharacters.lean`](https://github.com/shencebebetterme/CatLib/blob/6e9fc1d36c4ec8c0ffe0dd5c658ae272e1ba6f9a/CatLib/Classification/RankFour/QuarticFourierCharacters.lean)
+- `analysis`: [`CatLib/FusionCategory/Braid/Tower/Spectral.lean`](https://github.com/shencebebetterme/CatLib/blob/6e9fc1d36c4ec8c0ffe0dd5c658ae272e1ba6f9a/CatLib/FusionCategory/Braid/Tower/Spectral.lean)
+- `category-theory`: [`CatLib/CategoryTheory.lean`](https://github.com/shencebebetterme/CatLib/blob/6e9fc1d36c4ec8c0ffe0dd5c658ae272e1ba6f9a/CatLib/CategoryTheory.lean)
+- `category-theory`: [`CatLib/CategoryTheory/Abelian.lean`](https://github.com/shencebebetterme/CatLib/blob/6e9fc1d36c4ec8c0ffe0dd5c658ae272e1ba6f9a/CatLib/CategoryTheory/Abelian.lean)
+- `category-theory`: [`CatLib/CategoryTheory/Abelian/BalancedTensorFunctor.lean`](https://github.com/shencebebetterme/CatLib/blob/6e9fc1d36c4ec8c0ffe0dd5c658ae272e1ba6f9a/CatLib/CategoryTheory/Abelian/BalancedTensorFunctor.lean)
+- `combinatorics`: [`CatLib/FusionCategory/Braid/NeutralPermutation.lean`](https://github.com/shencebebetterme/CatLib/blob/6e9fc1d36c4ec8c0ffe0dd5c658ae272e1ba6f9a/CatLib/FusionCategory/Braid/NeutralPermutation.lean)
+- `combinatorics`: [`CatLib/FusionCategory/Dimension/EffectiveGraphIndex.lean`](https://github.com/shencebebetterme/CatLib/blob/6e9fc1d36c4ec8c0ffe0dd5c658ae272e1ba6f9a/CatLib/FusionCategory/Dimension/EffectiveGraphIndex.lean)
+- `combinatorics`: [`CatLib/FusionCategory/Dimension/GraphIndex.lean`](https://github.com/shencebebetterme/CatLib/blob/6e9fc1d36c4ec8c0ffe0dd5c658ae272e1ba6f9a/CatLib/FusionCategory/Dimension/GraphIndex.lean)
+- `computer-science-verification`: [`CatLib/FusionCategory/Frobenius/OrbitCompression.lean`](https://github.com/shencebebetterme/CatLib/blob/6e9fc1d36c4ec8c0ffe0dd5c658ae272e1ba6f9a/CatLib/FusionCategory/Frobenius/OrbitCompression.lean)
+- `computer-science-verification`: [`CatLib/FusionRing/BrauerCompression.lean`](https://github.com/shencebebetterme/CatLib/blob/6e9fc1d36c4ec8c0ffe0dd5c658ae272e1ba6f9a/CatLib/FusionRing/BrauerCompression.lean)
+- `formalized-papers-general`: [`CatLib.lean`](https://github.com/shencebebetterme/CatLib/blob/6e9fc1d36c4ec8c0ffe0dd5c658ae272e1ba6f9a/CatLib.lean)
