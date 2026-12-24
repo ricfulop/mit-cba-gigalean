@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/david44hello/paper_optical-cavity-chemistry-paradox
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `2ef135c1704f9b312739d4ee826e24e7321332e3`
-- **Formal Proof Files:** `67` (out of `124` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `50f4a7764a80107aa4cd95ae9fab5e9ab1fc6c6f`
+- **Formal Proof Files:** `67` (out of `125` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_optical-cavity-chemistry-paradox.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `4.05 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T00:20:31Z`
+- **Upstream Git Size:** `5.90 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T04:35:52Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Multimode Pauli-Fierz cavity chemistry: classical invariance, Matsubara effective action, condensation no-go, barrier an.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch david44hello/paper_optical-cavity-chemistry-pa
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/OpticalCavityChemistryParadox.lean`](https://github.com/david44hello/paper_optical-cavity-chemistry-paradox/blob/2ef135c1704f9b312739d4ee826e24e7321332e3/lean/OpticalCavityChemistryParadox.lean)
-- `tactics-meta-infrastructure`: [`lean/OpticalCavityChemistryParadox/Defs/Conditions.lean`](https://github.com/david44hello/paper_optical-cavity-chemistry-paradox/blob/2ef135c1704f9b312739d4ee826e24e7321332e3/lean/OpticalCavityChemistryParadox/Defs/Conditions.lean)
-- `tactics-meta-infrastructure`: [`lean/OpticalCavityChemistryParadox/Defs/Core.lean`](https://github.com/david44hello/paper_optical-cavity-chemistry-paradox/blob/2ef135c1704f9b312739d4ee826e24e7321332e3/lean/OpticalCavityChemistryParadox/Defs/Core.lean)
-- `theoretical-physics-quantum-gravity`: [`comparator/Challenge.lean`](https://github.com/david44hello/paper_optical-cavity-chemistry-paradox/blob/2ef135c1704f9b312739d4ee826e24e7321332e3/comparator/Challenge.lean)
+- `tactics-meta-infrastructure`: [`lean/OpticalCavityChemistryParadox.lean`](https://github.com/david44hello/paper_optical-cavity-chemistry-paradox/blob/50f4a7764a80107aa4cd95ae9fab5e9ab1fc6c6f/lean/OpticalCavityChemistryParadox.lean)
+- `tactics-meta-infrastructure`: [`lean/OpticalCavityChemistryParadox/Defs/Conditions.lean`](https://github.com/david44hello/paper_optical-cavity-chemistry-paradox/blob/50f4a7764a80107aa4cd95ae9fab5e9ab1fc6c6f/lean/OpticalCavityChemistryParadox/Defs/Conditions.lean)
+- `tactics-meta-infrastructure`: [`lean/OpticalCavityChemistryParadox/Defs/Core.lean`](https://github.com/david44hello/paper_optical-cavity-chemistry-paradox/blob/50f4a7764a80107aa4cd95ae9fab5e9ab1fc6c6f/lean/OpticalCavityChemistryParadox/Defs/Core.lean)
+- `theoretical-physics-quantum-gravity`: [`comparator/Challenge.lean`](https://github.com/david44hello/paper_optical-cavity-chemistry-paradox/blob/50f4a7764a80107aa4cd95ae9fab5e9ab1fc6c6f/comparator/Challenge.lean)

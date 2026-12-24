@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/optsuite/optlib
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `5da27c5f95aa6a8a45b8c14b968ade4c13ff18c3`
+- **Pinned Commit (`main`):** `af1328b70b766cae75e199047a2c633ecdc5e09a`
 - **Formal Proof Files:** `43` (out of `50` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/optsuite__optlib.jsonl.gz` (824 B)
-- **Upstream Git Size:** `6.81 MB` | **Stars:** `120` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.13.0` | **Last Pushed:** `2026-08-05T07:00:18Z`
+- **Upstream Git Size:** `6.82 MB` | **Stars:** `120` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.13.0` | **Last Pushed:** `2026-12-24T02:14:15Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -32,11 +32,11 @@ python3 scripts/gigalean.py fetch optsuite/optlib --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebraic-geometry`: [`Optlib/Algorithm/ADMM/Scheme.lean`](https://github.com/optsuite/optlib/blob/5da27c5f95aa6a8a45b8c14b968ade4c13ff18c3/Optlib/Algorithm/ADMM/Scheme.lean)
-- `algebraic-geometry`: [`Optlib/Algorithm/BCD/Scheme.lean`](https://github.com/optsuite/optlib/blob/5da27c5f95aa6a8a45b8c14b968ade4c13ff18c3/Optlib/Algorithm/BCD/Scheme.lean)
-- `formalized-papers-general`: [`Optlib.lean`](https://github.com/optsuite/optlib/blob/5da27c5f95aa6a8a45b8c14b968ade4c13ff18c3/Optlib.lean)
-- `formalized-papers-general`: [`Optlib/Algorithm.lean`](https://github.com/optsuite/optlib/blob/5da27c5f95aa6a8a45b8c14b968ade4c13ff18c3/Optlib/Algorithm.lean)
-- `formalized-papers-general`: [`Optlib/Algorithm/ADMM/Inv_bounded.lean`](https://github.com/optsuite/optlib/blob/5da27c5f95aa6a8a45b8c14b968ade4c13ff18c3/Optlib/Algorithm/ADMM/Inv_bounded.lean)
-- `optimization-numerical`: [`Optlib/Algorithm/GD/GradientDescent.lean`](https://github.com/optsuite/optlib/blob/5da27c5f95aa6a8a45b8c14b968ade4c13ff18c3/Optlib/Algorithm/GD/GradientDescent.lean)
-- `optimization-numerical`: [`Optlib/Algorithm/GD/GradientDescentStronglyConvex.lean`](https://github.com/optsuite/optlib/blob/5da27c5f95aa6a8a45b8c14b968ade4c13ff18c3/Optlib/Algorithm/GD/GradientDescentStronglyConvex.lean)
-- `optimization-numerical`: [`Optlib/Algorithm/ProximalGradient.lean`](https://github.com/optsuite/optlib/blob/5da27c5f95aa6a8a45b8c14b968ade4c13ff18c3/Optlib/Algorithm/ProximalGradient.lean)
+- `algebraic-geometry`: [`Optlib/Algorithm/ADMM/Scheme.lean`](https://github.com/optsuite/optlib/blob/af1328b70b766cae75e199047a2c633ecdc5e09a/Optlib/Algorithm/ADMM/Scheme.lean)
+- `algebraic-geometry`: [`Optlib/Algorithm/BCD/Scheme.lean`](https://github.com/optsuite/optlib/blob/af1328b70b766cae75e199047a2c633ecdc5e09a/Optlib/Algorithm/BCD/Scheme.lean)
+- `formalized-papers-general`: [`Optlib.lean`](https://github.com/optsuite/optlib/blob/af1328b70b766cae75e199047a2c633ecdc5e09a/Optlib.lean)
+- `formalized-papers-general`: [`Optlib/Algorithm.lean`](https://github.com/optsuite/optlib/blob/af1328b70b766cae75e199047a2c633ecdc5e09a/Optlib/Algorithm.lean)
+- `formalized-papers-general`: [`Optlib/Algorithm/ADMM/Inv_bounded.lean`](https://github.com/optsuite/optlib/blob/af1328b70b766cae75e199047a2c633ecdc5e09a/Optlib/Algorithm/ADMM/Inv_bounded.lean)
+- `optimization-numerical`: [`Optlib/Algorithm/GD/GradientDescent.lean`](https://github.com/optsuite/optlib/blob/af1328b70b766cae75e199047a2c633ecdc5e09a/Optlib/Algorithm/GD/GradientDescent.lean)
+- `optimization-numerical`: [`Optlib/Algorithm/GD/GradientDescentStronglyConvex.lean`](https://github.com/optsuite/optlib/blob/af1328b70b766cae75e199047a2c633ecdc5e09a/Optlib/Algorithm/GD/GradientDescentStronglyConvex.lean)
+- `optimization-numerical`: [`Optlib/Algorithm/ProximalGradient.lean`](https://github.com/optsuite/optlib/blob/af1328b70b766cae75e199047a2c633ecdc5e09a/Optlib/Algorithm/ProximalGradient.lean)

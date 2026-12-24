@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `129` (out of `171` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Sinity__square-free-large-lists.jsonl.gz` (1.5 KB)
 - **Upstream Git Size:** `1.81 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-23T16:01:09Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-24T04:58:48Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Square-free words from large lists.
 
 ## Agent Commands

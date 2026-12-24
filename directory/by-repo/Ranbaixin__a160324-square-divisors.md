@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Ranbaixin/a160324-square-divisors
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `844d0c67589e03e1e88839d57ec3409f386eb1bb`
-- **Formal Proof Files:** `14` (out of `24` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `7972b4cc88dc303c4d0cea39d38edcee0388410a`
+- **Formal Proof Files:** `14` (out of `25` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Ranbaixin__a160324-square-divisors.jsonl.gz` (387 B)
-- **Upstream Git Size:** `150.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-12T18:23:00Z`
+- **Upstream Git Size:** `155.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-24T03:41:56Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Square divisors and nonnegative square–pentagonal–hexagonal representations.
 
 ## Agent Commands
@@ -31,9 +31,9 @@ python3 scripts/gigalean.py fetch Ranbaixin/a160324-square-divisors --dest .cach
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`QuaternionCertificates.lean`](https://github.com/Ranbaixin/a160324-square-divisors/blob/844d0c67589e03e1e88839d57ec3409f386eb1bb/QuaternionCertificates.lean)
-- `algebra`: [`QuaternionCones.lean`](https://github.com/Ranbaixin/a160324-square-divisors/blob/844d0c67589e03e1e88839d57ec3409f386eb1bb/QuaternionCones.lean)
-- `algebraic-geometry`: [`Challenge.lean`](https://github.com/Ranbaixin/a160324-square-divisors/blob/844d0c67589e03e1e88839d57ec3409f386eb1bb/Challenge.lean)
-- `algebraic-geometry`: [`CountingBridge.lean`](https://github.com/Ranbaixin/a160324-square-divisors/blob/844d0c67589e03e1e88839d57ec3409f386eb1bb/CountingBridge.lean)
-- `algebraic-geometry`: [`ExceptionalSeeds.lean`](https://github.com/Ranbaixin/a160324-square-divisors/blob/844d0c67589e03e1e88839d57ec3409f386eb1bb/ExceptionalSeeds.lean)
-- `linear-representation`: [`MatrixExceptions.lean`](https://github.com/Ranbaixin/a160324-square-divisors/blob/844d0c67589e03e1e88839d57ec3409f386eb1bb/MatrixExceptions.lean)
+- `algebra`: [`QuaternionCertificates.lean`](https://github.com/Ranbaixin/a160324-square-divisors/blob/7972b4cc88dc303c4d0cea39d38edcee0388410a/QuaternionCertificates.lean)
+- `algebra`: [`QuaternionCones.lean`](https://github.com/Ranbaixin/a160324-square-divisors/blob/7972b4cc88dc303c4d0cea39d38edcee0388410a/QuaternionCones.lean)
+- `algebraic-geometry`: [`Challenge.lean`](https://github.com/Ranbaixin/a160324-square-divisors/blob/7972b4cc88dc303c4d0cea39d38edcee0388410a/Challenge.lean)
+- `algebraic-geometry`: [`CountingBridge.lean`](https://github.com/Ranbaixin/a160324-square-divisors/blob/7972b4cc88dc303c4d0cea39d38edcee0388410a/CountingBridge.lean)
+- `algebraic-geometry`: [`ExceptionalSeeds.lean`](https://github.com/Ranbaixin/a160324-square-divisors/blob/7972b4cc88dc303c4d0cea39d38edcee0388410a/ExceptionalSeeds.lean)
+- `linear-representation`: [`MatrixExceptions.lean`](https://github.com/Ranbaixin/a160324-square-divisors/blob/7972b4cc88dc303c4d0cea39d38edcee0388410a/MatrixExceptions.lean)

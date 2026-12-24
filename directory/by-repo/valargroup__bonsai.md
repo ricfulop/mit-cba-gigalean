@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/valargroup/bonsai
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3ce1dfa1cc090d833f27d2688ff4b81e4e7676ec`
-- **Formal Proof Files:** `289` (out of `362` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/valargroup__bonsai.jsonl.gz` (3.3 KB)
-- **Upstream Git Size:** `8.81 MB` | **Stars:** `13` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T23:42:06Z`
+- **Pinned Commit (`main`):** `862d326fe7866782465a610176bed8784dc75123`
+- **Formal Proof Files:** `311` (out of `405` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/valargroup__bonsai.jsonl.gz` (3.5 KB)
+- **Upstream Git Size:** `8.96 MB` | **Stars:** `13` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T04:58:49Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,8 +18,8 @@ python3 scripts/gigalean.py fetch valargroup/bonsai --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 128 |
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 107 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 129 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 128 |
 | [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 46 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 5 |
 | [`algebra`](../by-domain/algebra.md) | 1 |
@@ -29,8 +29,8 @@ python3 scripts/gigalean.py fetch valargroup/bonsai --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `computer-science-verification` | `fv` | 128 |
-| `theoretical-physics-quantum-gravity` | `fv` | 107 |
+| `computer-science-verification` | `fv` | 129 |
+| `theoretical-physics-quantum-gravity` | `fv` | 128 |
 | `algebraic-geometry` | `fv` | 46 |
 | `optimization-numerical` | `fv` | 5 |
 | `probability-statistics` | `fv` | 1 |
@@ -39,18 +39,18 @@ python3 scripts/gigalean.py fetch valargroup/bonsai --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`fv/BonsaiProof/ROM/CoverageIdeal.lean`](https://github.com/valargroup/bonsai/blob/3ce1dfa1cc090d833f27d2688ff4b81e4e7676ec/fv/BonsaiProof/ROM/CoverageIdeal.lean)
-- `algebraic-geometry`: [`fv/BonsaiProof/Scheme/Bits.lean`](https://github.com/valargroup/bonsai/blob/3ce1dfa1cc090d833f27d2688ff4b81e4e7676ec/fv/BonsaiProof/Scheme/Bits.lean)
-- `algebraic-geometry`: [`fv/BonsaiProof/Scheme/Calls.lean`](https://github.com/valargroup/bonsai/blob/3ce1dfa1cc090d833f27d2688ff4b81e4e7676ec/fv/BonsaiProof/Scheme/Calls.lean)
-- `algebraic-geometry`: [`fv/BonsaiProof/Scheme/CellNames.lean`](https://github.com/valargroup/bonsai/blob/3ce1dfa1cc090d833f27d2688ff4b81e4e7676ec/fv/BonsaiProof/Scheme/CellNames.lean)
-- `computer-science-verification`: [`fv/BonsaiProof/Compression/AdvantageZero.lean`](https://github.com/valargroup/bonsai/blob/3ce1dfa1cc090d833f27d2688ff4b81e4e7676ec/fv/BonsaiProof/Compression/AdvantageZero.lean)
-- `computer-science-verification`: [`fv/BonsaiProof/Compression/Averaging.lean`](https://github.com/valargroup/bonsai/blob/3ce1dfa1cc090d833f27d2688ff4b81e4e7676ec/fv/BonsaiProof/Compression/Averaging.lean)
-- `computer-science-verification`: [`fv/BonsaiProof/Compression/Blake2Composition.lean`](https://github.com/valargroup/bonsai/blob/3ce1dfa1cc090d833f27d2688ff4b81e4e7676ec/fv/BonsaiProof/Compression/Blake2Composition.lean)
-- `information-game-theory`: [`fv/BonsaiProof/StandardModel/PresampledGame.lean`](https://github.com/valargroup/bonsai/blob/3ce1dfa1cc090d833f27d2688ff4b81e4e7676ec/fv/BonsaiProof/StandardModel/PresampledGame.lean)
-- `optimization-numerical`: [`fv/BonsaiProof/Numerics/CompositionalConstants.lean`](https://github.com/valargroup/bonsai/blob/3ce1dfa1cc090d833f27d2688ff4b81e4e7676ec/fv/BonsaiProof/Numerics/CompositionalConstants.lean)
-- `optimization-numerical`: [`fv/BonsaiProof/Numerics/FinishConstants.lean`](https://github.com/valargroup/bonsai/blob/3ce1dfa1cc090d833f27d2688ff4b81e4e7676ec/fv/BonsaiProof/Numerics/FinishConstants.lean)
-- `optimization-numerical`: [`fv/BonsaiProof/Numerics/ForsCoverage.lean`](https://github.com/valargroup/bonsai/blob/3ce1dfa1cc090d833f27d2688ff4b81e4e7676ec/fv/BonsaiProof/Numerics/ForsCoverage.lean)
-- `probability-statistics`: [`fv/BonsaiProof/ROM/AcceptanceProbability.lean`](https://github.com/valargroup/bonsai/blob/3ce1dfa1cc090d833f27d2688ff4b81e4e7676ec/fv/BonsaiProof/ROM/AcceptanceProbability.lean)
-- `theoretical-physics-quantum-gravity`: [`fv/Audit.lean`](https://github.com/valargroup/bonsai/blob/3ce1dfa1cc090d833f27d2688ff4b81e4e7676ec/fv/Audit.lean)
-- `theoretical-physics-quantum-gravity`: [`fv/BonsaiProof/Generic/ChainComposition.lean`](https://github.com/valargroup/bonsai/blob/3ce1dfa1cc090d833f27d2688ff4b81e4e7676ec/fv/BonsaiProof/Generic/ChainComposition.lean)
-- `theoretical-physics-quantum-gravity`: [`fv/BonsaiProof/Generic/ChainExtraction.lean`](https://github.com/valargroup/bonsai/blob/3ce1dfa1cc090d833f27d2688ff4b81e4e7676ec/fv/BonsaiProof/Generic/ChainExtraction.lean)
+- `algebra`: [`fv/BonsaiProof/ROM/CoverageIdeal.lean`](https://github.com/valargroup/bonsai/blob/862d326fe7866782465a610176bed8784dc75123/fv/BonsaiProof/ROM/CoverageIdeal.lean)
+- `algebraic-geometry`: [`fv/BonsaiProof/Scheme/Bits.lean`](https://github.com/valargroup/bonsai/blob/862d326fe7866782465a610176bed8784dc75123/fv/BonsaiProof/Scheme/Bits.lean)
+- `algebraic-geometry`: [`fv/BonsaiProof/Scheme/Calls.lean`](https://github.com/valargroup/bonsai/blob/862d326fe7866782465a610176bed8784dc75123/fv/BonsaiProof/Scheme/Calls.lean)
+- `algebraic-geometry`: [`fv/BonsaiProof/Scheme/CellNames.lean`](https://github.com/valargroup/bonsai/blob/862d326fe7866782465a610176bed8784dc75123/fv/BonsaiProof/Scheme/CellNames.lean)
+- `computer-science-verification`: [`fv/BonsaiProof/Compression/AdvantageZero.lean`](https://github.com/valargroup/bonsai/blob/862d326fe7866782465a610176bed8784dc75123/fv/BonsaiProof/Compression/AdvantageZero.lean)
+- `computer-science-verification`: [`fv/BonsaiProof/Compression/Averaging.lean`](https://github.com/valargroup/bonsai/blob/862d326fe7866782465a610176bed8784dc75123/fv/BonsaiProof/Compression/Averaging.lean)
+- `computer-science-verification`: [`fv/BonsaiProof/Compression/Blake2Composition.lean`](https://github.com/valargroup/bonsai/blob/862d326fe7866782465a610176bed8784dc75123/fv/BonsaiProof/Compression/Blake2Composition.lean)
+- `information-game-theory`: [`fv/BonsaiProof/StandardModel/PresampledGame.lean`](https://github.com/valargroup/bonsai/blob/862d326fe7866782465a610176bed8784dc75123/fv/BonsaiProof/StandardModel/PresampledGame.lean)
+- `optimization-numerical`: [`fv/BonsaiProof/Numerics/CompositionalConstants.lean`](https://github.com/valargroup/bonsai/blob/862d326fe7866782465a610176bed8784dc75123/fv/BonsaiProof/Numerics/CompositionalConstants.lean)
+- `optimization-numerical`: [`fv/BonsaiProof/Numerics/FinishConstants.lean`](https://github.com/valargroup/bonsai/blob/862d326fe7866782465a610176bed8784dc75123/fv/BonsaiProof/Numerics/FinishConstants.lean)
+- `optimization-numerical`: [`fv/BonsaiProof/Numerics/ForsCoverage.lean`](https://github.com/valargroup/bonsai/blob/862d326fe7866782465a610176bed8784dc75123/fv/BonsaiProof/Numerics/ForsCoverage.lean)
+- `probability-statistics`: [`fv/BonsaiProof/ROM/AcceptanceProbability.lean`](https://github.com/valargroup/bonsai/blob/862d326fe7866782465a610176bed8784dc75123/fv/BonsaiProof/ROM/AcceptanceProbability.lean)
+- `theoretical-physics-quantum-gravity`: [`fv/Audit.lean`](https://github.com/valargroup/bonsai/blob/862d326fe7866782465a610176bed8784dc75123/fv/Audit.lean)
+- `theoretical-physics-quantum-gravity`: [`fv/BonsaiProof/Generic/ChainComposition.lean`](https://github.com/valargroup/bonsai/blob/862d326fe7866782465a610176bed8784dc75123/fv/BonsaiProof/Generic/ChainComposition.lean)
+- `theoretical-physics-quantum-gravity`: [`fv/BonsaiProof/Generic/ChainExtraction.lean`](https://github.com/valargroup/bonsai/blob/862d326fe7866782465a610176bed8784dc75123/fv/BonsaiProof/Generic/ChainExtraction.lean)

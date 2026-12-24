@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `97` (out of `161` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_boundary-insensitivity-quantum-thermalization.jsonl.gz` (1.4 KB)
 - **Upstream Git Size:** `5.40 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T12:09:05Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T01:09:30Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Boundary insensitivity, logarithmic-time quantum thermalization, tensor-power L² LSI, and first-transport frames for the.
 
 ## Agent Commands

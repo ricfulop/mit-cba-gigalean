@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/david44hello/paper_lebedeva-2015-conjecture-flat-orbifolds
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `17b1bbb572ef882eead07a54704554fdcf7b0212`
-- **Formal Proof Files:** `33` (out of `92` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `4227b4bdf5c3294f02dbe3d604ac25ba07ecf6d1`
+- **Formal Proof Files:** `33` (out of `93` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_lebedeva-2015-conjecture-flat-orbifolds.jsonl.gz` (678 B)
-- **Upstream Git Size:** `7.37 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T16:52:43Z`
+- **Upstream Git Size:** `7.37 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T04:39:10Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Lebedeva's Conjecture for Flat Orbifolds up to Dimension 3, Abelian Point Groups, and Cocompact Reduction.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch david44hello/paper_lebedeva-2015-conjecture-fl
 
 ## Sample Module Links (Pinned SHA)
 
-- `category-theory`: [`comparator/Challenge.lean`](https://github.com/david44hello/paper_lebedeva-2015-conjecture-flat-orbifolds/blob/17b1bbb572ef882eead07a54704554fdcf7b0212/comparator/Challenge.lean)
-- `tactics-meta-infrastructure`: [`lean/LebedevaOrbifolds.lean`](https://github.com/david44hello/paper_lebedeva-2015-conjecture-flat-orbifolds/blob/17b1bbb572ef882eead07a54704554fdcf7b0212/lean/LebedevaOrbifolds.lean)
-- `tactics-meta-infrastructure`: [`lean/LebedevaOrbifolds/Defs/Basic.lean`](https://github.com/david44hello/paper_lebedeva-2015-conjecture-flat-orbifolds/blob/17b1bbb572ef882eead07a54704554fdcf7b0212/lean/LebedevaOrbifolds/Defs/Basic.lean)
-- `tactics-meta-infrastructure`: [`lean/LebedevaOrbifolds/Defs/Constructions.lean`](https://github.com/david44hello/paper_lebedeva-2015-conjecture-flat-orbifolds/blob/17b1bbb572ef882eead07a54704554fdcf7b0212/lean/LebedevaOrbifolds/Defs/Constructions.lean)
+- `category-theory`: [`comparator/Challenge.lean`](https://github.com/david44hello/paper_lebedeva-2015-conjecture-flat-orbifolds/blob/4227b4bdf5c3294f02dbe3d604ac25ba07ecf6d1/comparator/Challenge.lean)
+- `tactics-meta-infrastructure`: [`lean/LebedevaOrbifolds.lean`](https://github.com/david44hello/paper_lebedeva-2015-conjecture-flat-orbifolds/blob/4227b4bdf5c3294f02dbe3d604ac25ba07ecf6d1/lean/LebedevaOrbifolds.lean)
+- `tactics-meta-infrastructure`: [`lean/LebedevaOrbifolds/Defs/Basic.lean`](https://github.com/david44hello/paper_lebedeva-2015-conjecture-flat-orbifolds/blob/4227b4bdf5c3294f02dbe3d604ac25ba07ecf6d1/lean/LebedevaOrbifolds/Defs/Basic.lean)
+- `tactics-meta-infrastructure`: [`lean/LebedevaOrbifolds/Defs/Constructions.lean`](https://github.com/david44hello/paper_lebedeva-2015-conjecture-flat-orbifolds/blob/4227b4bdf5c3294f02dbe3d604ac25ba07ecf6d1/lean/LebedevaOrbifolds/Defs/Constructions.lean)
