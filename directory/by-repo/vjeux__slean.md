@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2b3cb499654a89abff0e869b31f238f097e89f27`
 - **Formal Proof Files:** `4,779` (out of `11,233` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/vjeux__slean.jsonl.gz` (54.9 KB)
-- **Upstream Git Size:** `219.00 MB` | **Stars:** `176` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T17:39:32Z`
+- **Upstream Git Size:** `220.18 MB` | **Stars:** `177` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T18:56:02Z`
 - **Notes:** Fast, experimental Lean 4-compatible implementation and test suite in Rust.
 
 ## Agent Commands

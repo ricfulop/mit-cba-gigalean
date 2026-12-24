@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/luong-anh/linial-counterexamples
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9a88064a6282daecf3de8b2aee2810a0e85ca2c7`
+- **Pinned Commit (`main`):** `0e843fa6c501c04c29bef802fd647496a832e4e4`
 - **Formal Proof Files:** `16` (out of `34` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/luong-anh__linial-counterexamples.jsonl.gz` (463 B)
 - **Upstream Git Size:** `673.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -31,8 +31,8 @@ python3 scripts/gigalean.py fetch luong-anh/linial-counterexamples --dest .cache
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`LinialCounterexamples/CliqueFamily.lean`](https://github.com/luong-anh/linial-counterexamples/blob/9a88064a6282daecf3de8b2aee2810a0e85ca2c7/LinialCounterexamples/CliqueFamily.lean)
-- `combinatorics`: [`LinialCounterexamples/CoveringFamily.lean`](https://github.com/luong-anh/linial-counterexamples/blob/9a88064a6282daecf3de8b2aee2810a0e85ca2c7/LinialCounterexamples/CoveringFamily.lean)
-- `combinatorics`: [`LinialCounterexamples/Defs.lean`](https://github.com/luong-anh/linial-counterexamples/blob/9a88064a6282daecf3de8b2aee2810a0e85ca2c7/LinialCounterexamples/Defs.lean)
-- `tactics-meta-infrastructure`: [`LinialCounterexamples/Basic/Combinatorics/SimpleGraph/AlmostRegular.lean`](https://github.com/luong-anh/linial-counterexamples/blob/9a88064a6282daecf3de8b2aee2810a0e85ca2c7/LinialCounterexamples/Basic/Combinatorics/SimpleGraph/AlmostRegular.lean)
-- `tactics-meta-infrastructure`: [`LinialCounterexamples/Basic/Combinatorics/SimpleGraph/Multigraph.lean`](https://github.com/luong-anh/linial-counterexamples/blob/9a88064a6282daecf3de8b2aee2810a0e85ca2c7/LinialCounterexamples/Basic/Combinatorics/SimpleGraph/Multigraph.lean)
+- `combinatorics`: [`LinialCounterexamples/CliqueFamily.lean`](https://github.com/luong-anh/linial-counterexamples/blob/0e843fa6c501c04c29bef802fd647496a832e4e4/LinialCounterexamples/CliqueFamily.lean)
+- `combinatorics`: [`LinialCounterexamples/CoveringFamily.lean`](https://github.com/luong-anh/linial-counterexamples/blob/0e843fa6c501c04c29bef802fd647496a832e4e4/LinialCounterexamples/CoveringFamily.lean)
+- `combinatorics`: [`LinialCounterexamples/Defs.lean`](https://github.com/luong-anh/linial-counterexamples/blob/0e843fa6c501c04c29bef802fd647496a832e4e4/LinialCounterexamples/Defs.lean)
+- `tactics-meta-infrastructure`: [`LinialCounterexamples/Basic/Combinatorics/SimpleGraph/AlmostRegular.lean`](https://github.com/luong-anh/linial-counterexamples/blob/0e843fa6c501c04c29bef802fd647496a832e4e4/LinialCounterexamples/Basic/Combinatorics/SimpleGraph/AlmostRegular.lean)
+- `tactics-meta-infrastructure`: [`LinialCounterexamples/Basic/Combinatorics/SimpleGraph/Multigraph.lean`](https://github.com/luong-anh/linial-counterexamples/blob/0e843fa6c501c04c29bef802fd647496a832e4e4/LinialCounterexamples/Basic/Combinatorics/SimpleGraph/Multigraph.lean)

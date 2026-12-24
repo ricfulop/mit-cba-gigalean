@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `870` (out of `969` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/CoyStan__lean-mexican-law.jsonl.gz` (13.0 KB)
 - **Upstream Git Size:** `26.96 MB` | **Stars:** `99` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-24T05:41:55Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-24T19:12:58Z`
 - **Notes:** Mexican statutory law structure and extracted citations in Lean 4.
 
 ## Agent Commands

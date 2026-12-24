@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `25c1ef556d896db530e0aec65791ab985abbfff1`
 - **Formal Proof Files:** `28` (out of `39` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ben-cresswell4-crypto__erdos-1110.jsonl.gz` (500 B)
-- **Upstream Git Size:** `552.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `560.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-24T18:04:38Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Natural densities of sums of divisibility antichains.
 

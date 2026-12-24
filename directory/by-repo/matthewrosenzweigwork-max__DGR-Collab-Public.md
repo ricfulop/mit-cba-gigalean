@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `4,126` (out of `4,271` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/matthewrosenzweigwork-max__DGR-Collab-Public.jsonl.gz` (49.7 KB)
 - **Upstream Git Size:** `21.33 MB` | **Stars:** `2` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T06:57:18Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T18:23:05Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The mean-field limit of the log Sobolev constant.
 
 ## Agent Commands

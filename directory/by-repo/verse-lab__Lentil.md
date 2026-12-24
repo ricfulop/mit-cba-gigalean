@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `4b5b3b5b5a4ea056c1e9c5437e9b99c1777f0bd3`
 - **Formal Proof Files:** `90` (out of `101` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/verse-lab__Lentil.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `689.0 KB` | **Stars:** `56` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `689.0 KB` | **Stars:** `57` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-21T07:42:46Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

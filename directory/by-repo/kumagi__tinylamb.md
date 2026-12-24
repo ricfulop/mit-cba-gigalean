@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `228` (out of `2,396` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kumagi__tinylamb.jsonl.gz` (4.0 KB)
 - **Upstream Git Size:** `73.39 MB` | **Stars:** `25` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T09:27:13Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T18:49:33Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

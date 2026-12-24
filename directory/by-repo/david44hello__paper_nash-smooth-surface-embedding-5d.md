@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `fffafdd122137ec4fc20376c654e6a8dcef6e8a0`
 - **Formal Proof Files:** `284` (out of `334` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_nash-smooth-surface-embedding-5d.jsonl.gz` (3.3 KB)
-- **Upstream Git Size:** `3.22 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `3.23 MB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T18:03:07Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Smooth isometric embeddings of surfaces in dimensions four and five.
 

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `5c1d77275762d567ca558a096746e263df3616cf`
 - **Formal Proof Files:** `4` (out of `23` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Theodore-Liu__erdos-603-lean.jsonl.gz` (198 B)
-- **Upstream Git Size:** `34.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `41.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-24T17:15:44Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem 603: no cardinal bound for colouring families with no 2-element intersections.
 

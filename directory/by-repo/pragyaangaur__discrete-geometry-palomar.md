@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a3bfec7afda095c2ff648f55d8e080aec2c8e83a`
 - **Formal Proof Files:** `104` (out of `158` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pragyaangaur__discrete-geometry-palomar.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `654.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `856.0 KB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-24T17:54:56Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (6 entries) — Maximum-volume polycubes with one more cell than a simplex.
 
