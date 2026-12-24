@@ -131,35 +131,22 @@ def run_backfill(
     # Phase 1: Uncapped Reservoir + Uncapped Palomar + Transitive Lake/submodules
     if 1 in phases and (max_new <= 0 or len(new_items) < max_new):
         try:
-            res_rows = discover_from_reservoir_index(min_stars=0, max_repos=0, exclude=set())
-            _admit(
-                [
-                    {
-                        "full_name": r["full_name"],
-                        "stars": r.get("stars", 0),
-                        "notes": f"Queued via uncapped Lean Reservoir ({r.get('stars', 0)}★).",
-                        "discovery_source": "reservoir_index",
-                    }
-                    for r in res_rows
-                ],
-                "reservoir_index",
+            res_rows, res_meta = discover_from_reservoir_index(
+                {"min_stars": 0, "max_repos": 0, "exclude": [], "tier": "community-discovered"}
             )
+            for row in res_rows:
+                meta = res_meta.get(row.get("full_name", "")) or {}
+                if "stargazers_count" in meta:
+                    row["stars"] = int(meta["stargazers_count"] or 0)
+            _admit(res_rows, "reservoir_index")
         except Exception as exc:
             print(f"[backfill] reservoir warning: {exc}", file=sys.stderr)
 
         try:
-            pal_rows = discover_from_palomar_registry(max_repos=0, exclude=set(), max_api_pages=0)
-            _admit(
-                [
-                    {
-                        "full_name": r["full_name"],
-                        "notes": f"Queued via uncapped Palomar registry ({r.get('palomar_package', r['full_name'])}).",
-                        "discovery_source": "palomar_registry",
-                    }
-                    for r in pal_rows
-                ],
-                "palomar_registry",
+            pal_rows, _pal_meta = discover_from_palomar_registry(
+                {"max_api_pages": 0, "max_repos": 0, "exclude": [], "tier": "community-discovered"}
             )
+            _admit(pal_rows, "palomar_registry")
         except Exception as exc:
             print(f"[backfill] palomar warning: {exc}", file=sys.stderr)
 
