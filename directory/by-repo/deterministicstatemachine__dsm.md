@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/deterministicstatemachine/dsm
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `413a05832c925b61eeb6b63d3bf86d0852af2aa6`
-- **Formal Proof Files:** `3,407` (out of `7,053` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `eb44fb51f1f1b2c17785ee666357999f3e33e2b7`
+- **Formal Proof Files:** `3,408` (out of `7,057` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/deterministicstatemachine__dsm.jsonl.gz` (35.2 KB)
-- **Upstream Git Size:** `429.29 MB` | **Stars:** `12` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T04:00:38Z`
+- **Upstream Git Size:** `431.98 MB` | **Stars:** `12` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T10:35:33Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch deterministicstatemachine/dsm --dest .cache/ch
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 3,269 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 3,270 |
 | [`algebra`](../by-domain/algebra.md) | 37 |
 | [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 24 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 20 |
@@ -37,7 +37,7 @@ python3 scripts/gigalean.py fetch deterministicstatemachine/dsm --dest .cache/ch
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `computer-science-verification` | `research` | 3,148 |
+| `computer-science-verification` | `research` | 3,149 |
 | `computer-science-verification` | `lean4` | 121 |
 | `algebra` | `research` | 37 |
 | `algebraic-geometry` | `research` | 24 |
@@ -57,21 +57,21 @@ python3 scripts/gigalean.py fetch deterministicstatemachine/dsm --dest .cache/ch
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`research/leanvm/formal/Statement/Fast/FieldWords.lean`](https://github.com/deterministicstatemachine/dsm/blob/413a05832c925b61eeb6b63d3bf86d0852af2aa6/research/leanvm/formal/Statement/Fast/FieldWords.lean)
-- `algebra`: [`research/leanvm/formal/Statement/Field.lean`](https://github.com/deterministicstatemachine/dsm/blob/413a05832c925b61eeb6b63d3bf86d0852af2aa6/research/leanvm/formal/Statement/Field.lean)
-- `algebra`: [`research/leanvm/formal/common/Common/Indiff/Ideal.lean`](https://github.com/deterministicstatemachine/dsm/blob/413a05832c925b61eeb6b63d3bf86d0852af2aa6/research/leanvm/formal/common/Common/Indiff/Ideal.lean)
-- `algebraic-geometry`: [`research/leanvm/formal/Statement/Fast/Schemes.lean`](https://github.com/deterministicstatemachine/dsm/blob/413a05832c925b61eeb6b63d3bf86d0852af2aa6/research/leanvm/formal/Statement/Fast/Schemes.lean)
-- `algebraic-geometry`: [`research/leanvm/formal/lean_da/LeanDa/RpmScheme.lean`](https://github.com/deterministicstatemachine/dsm/blob/413a05832c925b61eeb6b63d3bf86d0852af2aa6/research/leanvm/formal/lean_da/LeanDa/RpmScheme.lean)
-- `algebraic-geometry`: [`research/leanvm/formal/lean_da/LeanDa/Scheme.lean`](https://github.com/deterministicstatemachine/dsm/blob/413a05832c925b61eeb6b63d3bf86d0852af2aa6/research/leanvm/formal/lean_da/LeanDa/Scheme.lean)
-- `analysis`: [`research/leanvm/formal/lean_vm/LeanVM/Guest/B1/Place/Lp.lean`](https://github.com/deterministicstatemachine/dsm/blob/413a05832c925b61eeb6b63d3bf86d0852af2aa6/research/leanvm/formal/lean_vm/LeanVM/Guest/B1/Place/Lp.lean)
-- `analysis`: [`research/leanvm/formal/lean_vm/LeanVM/Guest/B1/Place/LpAtE.lean`](https://github.com/deterministicstatemachine/dsm/blob/413a05832c925b61eeb6b63d3bf86d0852af2aa6/research/leanvm/formal/lean_vm/LeanVM/Guest/B1/Place/LpAtE.lean)
-- `analysis`: [`research/leanvm/formal/lean_vm/LeanVM/Guest/B1/Place/LpBound.lean`](https://github.com/deterministicstatemachine/dsm/blob/413a05832c925b61eeb6b63d3bf86d0852af2aa6/research/leanvm/formal/lean_vm/LeanVM/Guest/B1/Place/LpBound.lean)
-- `combinatorics`: [`research/leanvm/formal/lean_sphincs/FORS/GraphView/Cache.lean`](https://github.com/deterministicstatemachine/dsm/blob/413a05832c925b61eeb6b63d3bf86d0852af2aa6/research/leanvm/formal/lean_sphincs/FORS/GraphView/Cache.lean)
-- `combinatorics`: [`research/leanvm/formal/lean_sphincs/FORS/GraphView/Correctness.lean`](https://github.com/deterministicstatemachine/dsm/blob/413a05832c925b61eeb6b63d3bf86d0852af2aa6/research/leanvm/formal/lean_sphincs/FORS/GraphView/Correctness.lean)
-- `combinatorics`: [`research/leanvm/formal/lean_sphincs/FORS/GraphView/Cost.lean`](https://github.com/deterministicstatemachine/dsm/blob/413a05832c925b61eeb6b63d3bf86d0852af2aa6/research/leanvm/formal/lean_sphincs/FORS/GraphView/Cost.lean)
-- `computer-science-verification`: [`lean4/DSMApplicationCell.lean`](https://github.com/deterministicstatemachine/dsm/blob/413a05832c925b61eeb6b63d3bf86d0852af2aa6/lean4/DSMApplicationCell.lean)
-- `computer-science-verification`: [`lean4/DSMCardinality.lean`](https://github.com/deterministicstatemachine/dsm/blob/413a05832c925b61eeb6b63d3bf86d0852af2aa6/lean4/DSMCardinality.lean)
-- `computer-science-verification`: [`lean4/DSMCertChain.lean`](https://github.com/deterministicstatemachine/dsm/blob/413a05832c925b61eeb6b63d3bf86d0852af2aa6/lean4/DSMCertChain.lean)
-- `geometry-topology`: [`research/leanvm/formal/lean_vm/LeanVM/Guest/B1/Digest/MonoCW.lean`](https://github.com/deterministicstatemachine/dsm/blob/413a05832c925b61eeb6b63d3bf86d0852af2aa6/research/leanvm/formal/lean_vm/LeanVM/Guest/B1/Digest/MonoCW.lean)
-- `geometry-topology`: [`research/leanvm/formal/lean_vm/LeanVM/Guest/B1/KeccakGkr/VkCW.lean`](https://github.com/deterministicstatemachine/dsm/blob/413a05832c925b61eeb6b63d3bf86d0852af2aa6/research/leanvm/formal/lean_vm/LeanVM/Guest/B1/KeccakGkr/VkCW.lean)
-- `geometry-topology`: [`research/leanvm/formal/lean_vm/LeanVM/Guest/B1/Sig/CwComplete.lean`](https://github.com/deterministicstatemachine/dsm/blob/413a05832c925b61eeb6b63d3bf86d0852af2aa6/research/leanvm/formal/lean_vm/LeanVM/Guest/B1/Sig/CwComplete.lean)
+- `algebra`: [`research/leanvm/formal/Statement/Fast/FieldWords.lean`](https://github.com/deterministicstatemachine/dsm/blob/eb44fb51f1f1b2c17785ee666357999f3e33e2b7/research/leanvm/formal/Statement/Fast/FieldWords.lean)
+- `algebra`: [`research/leanvm/formal/Statement/Field.lean`](https://github.com/deterministicstatemachine/dsm/blob/eb44fb51f1f1b2c17785ee666357999f3e33e2b7/research/leanvm/formal/Statement/Field.lean)
+- `algebra`: [`research/leanvm/formal/common/Common/Indiff/Ideal.lean`](https://github.com/deterministicstatemachine/dsm/blob/eb44fb51f1f1b2c17785ee666357999f3e33e2b7/research/leanvm/formal/common/Common/Indiff/Ideal.lean)
+- `algebraic-geometry`: [`research/leanvm/formal/Statement/Fast/Schemes.lean`](https://github.com/deterministicstatemachine/dsm/blob/eb44fb51f1f1b2c17785ee666357999f3e33e2b7/research/leanvm/formal/Statement/Fast/Schemes.lean)
+- `algebraic-geometry`: [`research/leanvm/formal/lean_da/LeanDa/RpmScheme.lean`](https://github.com/deterministicstatemachine/dsm/blob/eb44fb51f1f1b2c17785ee666357999f3e33e2b7/research/leanvm/formal/lean_da/LeanDa/RpmScheme.lean)
+- `algebraic-geometry`: [`research/leanvm/formal/lean_da/LeanDa/Scheme.lean`](https://github.com/deterministicstatemachine/dsm/blob/eb44fb51f1f1b2c17785ee666357999f3e33e2b7/research/leanvm/formal/lean_da/LeanDa/Scheme.lean)
+- `analysis`: [`research/leanvm/formal/lean_vm/LeanVM/Guest/B1/Place/Lp.lean`](https://github.com/deterministicstatemachine/dsm/blob/eb44fb51f1f1b2c17785ee666357999f3e33e2b7/research/leanvm/formal/lean_vm/LeanVM/Guest/B1/Place/Lp.lean)
+- `analysis`: [`research/leanvm/formal/lean_vm/LeanVM/Guest/B1/Place/LpAtE.lean`](https://github.com/deterministicstatemachine/dsm/blob/eb44fb51f1f1b2c17785ee666357999f3e33e2b7/research/leanvm/formal/lean_vm/LeanVM/Guest/B1/Place/LpAtE.lean)
+- `analysis`: [`research/leanvm/formal/lean_vm/LeanVM/Guest/B1/Place/LpBound.lean`](https://github.com/deterministicstatemachine/dsm/blob/eb44fb51f1f1b2c17785ee666357999f3e33e2b7/research/leanvm/formal/lean_vm/LeanVM/Guest/B1/Place/LpBound.lean)
+- `combinatorics`: [`research/leanvm/formal/lean_sphincs/FORS/GraphView/Cache.lean`](https://github.com/deterministicstatemachine/dsm/blob/eb44fb51f1f1b2c17785ee666357999f3e33e2b7/research/leanvm/formal/lean_sphincs/FORS/GraphView/Cache.lean)
+- `combinatorics`: [`research/leanvm/formal/lean_sphincs/FORS/GraphView/Correctness.lean`](https://github.com/deterministicstatemachine/dsm/blob/eb44fb51f1f1b2c17785ee666357999f3e33e2b7/research/leanvm/formal/lean_sphincs/FORS/GraphView/Correctness.lean)
+- `combinatorics`: [`research/leanvm/formal/lean_sphincs/FORS/GraphView/Cost.lean`](https://github.com/deterministicstatemachine/dsm/blob/eb44fb51f1f1b2c17785ee666357999f3e33e2b7/research/leanvm/formal/lean_sphincs/FORS/GraphView/Cost.lean)
+- `computer-science-verification`: [`lean4/DSMApplicationCell.lean`](https://github.com/deterministicstatemachine/dsm/blob/eb44fb51f1f1b2c17785ee666357999f3e33e2b7/lean4/DSMApplicationCell.lean)
+- `computer-science-verification`: [`lean4/DSMCardinality.lean`](https://github.com/deterministicstatemachine/dsm/blob/eb44fb51f1f1b2c17785ee666357999f3e33e2b7/lean4/DSMCardinality.lean)
+- `computer-science-verification`: [`lean4/DSMCertChain.lean`](https://github.com/deterministicstatemachine/dsm/blob/eb44fb51f1f1b2c17785ee666357999f3e33e2b7/lean4/DSMCertChain.lean)
+- `geometry-topology`: [`research/leanvm/formal/lean_vm/LeanVM/Guest/B1/Digest/MonoCW.lean`](https://github.com/deterministicstatemachine/dsm/blob/eb44fb51f1f1b2c17785ee666357999f3e33e2b7/research/leanvm/formal/lean_vm/LeanVM/Guest/B1/Digest/MonoCW.lean)
+- `geometry-topology`: [`research/leanvm/formal/lean_vm/LeanVM/Guest/B1/KeccakGkr/VkCW.lean`](https://github.com/deterministicstatemachine/dsm/blob/eb44fb51f1f1b2c17785ee666357999f3e33e2b7/research/leanvm/formal/lean_vm/LeanVM/Guest/B1/KeccakGkr/VkCW.lean)
+- `geometry-topology`: [`research/leanvm/formal/lean_vm/LeanVM/Guest/B1/Sig/CwComplete.lean`](https://github.com/deterministicstatemachine/dsm/blob/eb44fb51f1f1b2c17785ee666357999f3e33e2b7/research/leanvm/formal/lean_vm/LeanVM/Guest/B1/Sig/CwComplete.lean)

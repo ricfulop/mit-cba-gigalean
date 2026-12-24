@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `5aee75e7cf95b54a6c07aa52f3e7a9399f1d9a12`
 - **Formal Proof Files:** `6,174` (out of `6,243` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/M32026__3d-sticky-kakeya.jsonl.gz` (82.7 KB)
-- **Upstream Git Size:** `25.61 MB` | **Stars:** `38` | **License:** `Unknown`
+- **Upstream Git Size:** `27.48 MB` | **Stars:** `38` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `2026-12-24T06:10:43Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

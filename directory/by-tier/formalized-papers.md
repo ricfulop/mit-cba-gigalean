@@ -2,13 +2,13 @@
 
 Standalone machine-checked research papers grouped by period and monograph.
 
-- **Repositories:** `86` | **Total Formal Files:** `482,297`
+- **Repositories:** `86` | **Total Formal Files:** `482,313`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
 | [`openai/math`](../by-repo/openai__math.md) | `lean4` | `curated` | 235,903 | `tactics-meta-infrastructure` | `25d68c071b` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | `lean4` | `community` | 43,827 | `formalized-papers-general` | `f9d1bd914e` |
-| [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | `lean4` | `community` | 37,000 | `formalized-papers-general` | `fde6d4f5b0` |
+| [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | `lean4` | `community` | 37,007 | `formalized-papers-general` | `2b76adaaed` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | `lean4` | `community` | 35,133 | `formalized-papers-general` | `386f845dce` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | `lean4` | `community` | 30,732 | `formalized-papers-general` | `b88130070f` |
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | `lean4` | `community` | 26,495 | `formalized-papers-general` | `3945eb921d` |
@@ -36,8 +36,8 @@ Standalone machine-checked research papers grouped by period and monograph.
 | [`Apsiape/work-price-of-letting-go`](../by-repo/Apsiape__work-price-of-letting-go.md) | `lean4` | `curated` | 452 | `tactics-meta-infrastructure` | `c8dc5d267e` |
 | [`Apsiape/uncomputable-dimension-exponent`](../by-repo/Apsiape__uncomputable-dimension-exponent.md) | `lean4` | `curated` | 411 | `tactics-meta-infrastructure` | `1adb40286b` |
 | [`AxiomMath/AreaLaw2D`](../by-repo/AxiomMath__AreaLaw2D.md) | `lean4` | `curated` | 335 | `theoretical-physics-quantum-gravity` | `7768136b2e` |
+| [`google-deepmind/formal-papers-2008`](../by-repo/google-deepmind__formal-papers-2008.md) | `lean4` | `community` | 323 | `formalized-papers-general` | `fccc872ec0` |
 | [`Apsiape/fixed-noise-ergodicity`](../by-repo/Apsiape__fixed-noise-ergodicity.md) | `lean4` | `curated` | 322 | `measure-dynamics` | `7d7eeb1aa7` |
-| [`google-deepmind/formal-papers-2008`](../by-repo/google-deepmind__formal-papers-2008.md) | `lean4` | `community` | 314 | `formalized-papers-general` | `4de6cb4f96` |
 | [`apgoucher/z2_eq_bm4`](../by-repo/apgoucher__z2_eq_bm4.md) | `lean4` | `curated` | 217 | `logic-foundations` | `9bd7bb00bf` |
 | [`Apsiape/kaplansky-conjectures-hyperbolic-groups`](../by-repo/Apsiape__kaplansky-conjectures-hyperbolic-groups.md) | `lean4` | `curated` | 199 | `tactics-meta-infrastructure` | `a3b05d9107` |
 | [`Apsiape/configuration-lamps`](../by-repo/Apsiape__configuration-lamps.md) | `lean4` | `curated` | 134 | `tactics-meta-infrastructure` | `f49330463f` |

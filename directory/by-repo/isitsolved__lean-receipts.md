@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3aab7db027ba75ef9e77783935b37e0e7e74a478`
 - **Formal Proof Files:** `18,598` (out of `23,886` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/isitsolved__lean-receipts.jsonl.gz` (246.7 KB)
-- **Upstream Git Size:** `44.07 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `44.13 MB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T06:06:29Z`
 - **Notes:** Machine-checked Lean 4 proof receipts built from source on isitsolved.com.
 
