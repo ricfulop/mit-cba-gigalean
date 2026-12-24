@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `359208f9f35697b6569cebd725b2141319261c36`
 - **Formal Proof Files:** `5,841` (out of `6,218` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sthubbar__goldbach-lean.jsonl.gz` (74.0 KB)
-- **Upstream Git Size:** `10.67 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T17:38:51Z`
+- **Upstream Git Size:** `10.69 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T19:10:08Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — CONDITIONAL on RH: Goldbach numbers in intervals of length 2.19 log^2 x.
 
 ## Agent Commands

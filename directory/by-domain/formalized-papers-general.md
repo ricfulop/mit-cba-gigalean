@@ -2,19 +2,19 @@
 
 Standalone paper modules classified by period/arXiv/journal identifier lacking narrower token cues.
 
-- **Total Formal Files:** `1,298,937`
-- **Contributing Repositories:** `1181`
+- **Total Formal Files:** `1,299,750`
+- **Contributing Repositories:** `1201`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain formalized-papers-general`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`AxiomMath/LeanEval-solutions`](../by-repo/AxiomMath__LeanEval-solutions.md) | 77,009 | 89,563 | `88fe48fb` |
-| [`humanfia/math`](../by-repo/humanfia__math.md) | 69,063 | 306,430 | `b40996c5` |
+| [`humanfia/math`](../by-repo/humanfia__math.md) | 69,109 | 306,489 | `eb1e634a` |
 | [`crowdsharp/slices`](../by-repo/crowdsharp__slices.md) | 66,285 | 95,637 | `9a9dc14e` |
 | [`Layr-Labs/evm.fast`](../by-repo/Layr-Labs__evm.fast.md) | 59,324 | 59,707 | `e7a11378` |
 | [`reaganm99/China-Local-Law-in-Lean`](../by-repo/reaganm99__China-Local-Law-in-Lean.md) | 57,600 | 57,633 | `36895c3e` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 55,972 | 119,898 | `7cac3279` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 55,978 | 119,904 | `56396d99` |
 | [`firstpair/verifiedtalmud`](../by-repo/firstpair__verifiedtalmud.md) | 49,054 | 50,363 | `013feaff` |
 | [`willdguo/levine_hat_problem`](../by-repo/willdguo__levine_hat_problem.md) | 43,528 | 43,863 | `38f200ce` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 35,097 | 43,827 | `f9d1bd91` |
@@ -36,13 +36,13 @@ Standalone paper modules classified by period/arXiv/journal identifier lacking n
 | `cfsg` | 75,157 |
 | `submission` | 58,850 |
 | `LocalLaw` | 57,598 |
-| `LeanPool` | 55,962 |
+| `LeanPool` | 55,968 |
 | `VerifiedTalmud` | 49,049 |
 | `lean formalization` | 43,528 |
 | `tests` | 33,418 |
 | `projects` | 26,386 |
 | `runs` | 25,332 |
-| `_ports` | 23,641 |
+| `_ports` | 23,687 |
 | `openai` | 18,972 |
 | `library` | 18,610 |
 | `lean-eval` | 18,069 |

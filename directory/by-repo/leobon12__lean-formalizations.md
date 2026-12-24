@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `4e8bf32c0788b67d16c957304733b784f3794932`
 - **Formal Proof Files:** `26,549` (out of `26,651` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leobon12__lean-formalizations__part01.jsonl.gz`, `index/repos/leobon12__lean-formalizations__part02.jsonl.gz` (271.8 KB)
-- **Upstream Git Size:** `94.33 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `97.29 MB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-12-24T17:45:13Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 

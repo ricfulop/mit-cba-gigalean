@@ -2,18 +2,19 @@
 
 Real, complex, functional, harmonic, and PDE analysis.
 
-- **Total Formal Files:** `265,648`
-- **Contributing Repositories:** `845`
+- **Total Formal Files:** `279,117`
+- **Contributing Repositories:** `874`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain analysis`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`humanfia/math`](../by-repo/humanfia__math.md) | 37,398 | 306,430 | `b40996c5` |
+| [`humanfia/math`](../by-repo/humanfia__math.md) | 37,399 | 306,489 | `eb1e634a` |
 | [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 33,294 | 348,186 | `024f2b20` |
 | [`lean-dojo/BlowupZoo`](../by-repo/lean-dojo__BlowupZoo.md) | 22,607 | 25,011 | `4b2cf4d4` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 13,713 | 85,536 | `4cab2744` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 10,762 | 119,898 | `7cac3279` |
+| [`scottnarmstrong/WaveTurbulence-dev`](../by-repo/scottnarmstrong__WaveTurbulence-dev.md) | 12,763 | 13,356 | `139ea3aa` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 10,762 | 119,904 | `56396d99` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 9,690 | 43,617 | `da9b15ab` |
 | [`MColbrook/lean-spectral-regularisation`](../by-repo/MColbrook__lean-spectral-regularisation.md) | 7,630 | 8,041 | `104ca447` |
 | [`lean-dojo/PDEAtlas`](../by-repo/lean-dojo__PDEAtlas.md) | 6,610 | 6,885 | `214af299` |
@@ -25,10 +26,9 @@ Real, complex, functional, harmonic, and PDE analysis.
 | [`FractalDevTeam/Principia-Fractalis`](../by-repo/FractalDevTeam__Principia-Fractalis.md) | 4,457 | 11,206 | `d7e06e6f` |
 | [`competemath/tengoku`](../by-repo/competemath__tengoku.md) | 4,238 | 48,770 | `f36978f2` |
 | [`grwtsk/math`](../by-repo/grwtsk__math.md) | 3,748 | 78,648 | `6c564e59` |
-| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 3,481 | 121,504 | `5e5df2fa` |
+| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 3,481 | 121,574 | `dda762d0` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 3,477 | 74,857 | `59c15124` |
 | [`frenzymath/FormalPantheon`](../by-repo/frenzymath__FormalPantheon.md) | 3,078 | 12,734 | `5b7e1288` |
-| [`crowdsharp/slices`](../by-repo/crowdsharp__slices.md) | 3,058 | 95,637 | `9a9dc14e` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -37,13 +37,14 @@ Real, complex, functional, harmonic, and PDE analysis.
 | `lean-eval` | 25,992 |
 | `NavierStokes` | 18,618 |
 | `TauCeti` | 12,054 |
-| `LeanPool` | 10,764 |
+| `WaveTurbulence` | 10,958 |
+| `LeanPool` | 10,766 |
 | `formal-papers` | 9,698 |
 | `library` | 8,201 |
 | `SpectralRegularisation` | 7,575 |
 | `openai-math` | 7,462 |
 | `PDE` | 6,492 |
-| `_ports` | 6,134 |
+| `_ports` | 6,135 |
 | `HlawkaSchatten` | 5,075 |
 | `DifferentialGeometry` | 4,973 |
 | `PF_Lean4_Code` | 4,437 |
@@ -52,7 +53,6 @@ Real, complex, functional, harmonic, and PDE analysis.
 | `Euler` | 3,537 |
 | `openai` | 3,304 |
 | `Langlands` | 2,857 |
-| `1,zeta(2),L(2,chi_-3)` | 2,719 |
 
 ## Sample Indexed Modules
 

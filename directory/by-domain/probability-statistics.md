@@ -2,8 +2,8 @@
 
 Stochastic processes, martingales, Markov diffusions, concentration, and statistical theory.
 
-- **Total Formal Files:** `149,765`
-- **Contributing Repositories:** `750`
+- **Total Formal Files:** `152,968`
+- **Contributing Repositories:** `770`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain probability-statistics`
 
 ## Contributing Repositories
@@ -12,23 +12,23 @@ Stochastic processes, martingales, Markov diffusions, concentration, and statist
 | [`leobon12/lean-formalizations`](../by-repo/leobon12__lean-formalizations.md) | 21,022 | 26,549 | `4e8bf32c` |
 | [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 20,749 | 348,186 | `024f2b20` |
 | [`AndrewVSutherland/alpoge-anon-claude`](../by-repo/AndrewVSutherland__alpoge-anon-claude.md) | 7,421 | 100,752 | `d4095ece` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 6,667 | 119,898 | `7cac3279` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 6,667 | 119,904 | `56396d99` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 5,697 | 74,857 | `59c15124` |
 | [`leochlon/tiny-bayes`](../by-repo/leochlon__tiny-bayes.md) | 4,513 | 4,514 | `c7f2ae61` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 4,464 | 43,617 | `da9b15ab` |
 | [`cenozoic-works/rhone-theory`](../by-repo/cenozoic-works__rhone-theory.md) | 3,720 | 4,675 | `d99f66a7` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 3,460 | 85,536 | `4cab2744` |
 | [`int-y1/proofs`](../by-repo/int-y1__proofs.md) | 2,913 | 2,915 | `a730c63b` |
-| [`humanfia/math`](../by-repo/humanfia__math.md) | 2,410 | 306,430 | `b40996c5` |
+| [`humanfia/math`](../by-repo/humanfia__math.md) | 2,410 | 306,489 | `eb1e634a` |
 | [`crowdsharp/slices`](../by-repo/crowdsharp__slices.md) | 2,232 | 95,637 | `9a9dc14e` |
-| [`jacopoborga/DLQG1-bipolar-triangulations-Lean`](../by-repo/jacopoborga__DLQG1-bipolar-triangulations-Lean.md) | 2,127 | 2,786 | `a170514a` |
+| [`jacopoborga/DLQG1-bipolar-triangulations-Lean`](../by-repo/jacopoborga__DLQG1-bipolar-triangulations-Lean.md) | 2,127 | 2,786 | `93882847` |
+| [`nitromannitol/FPP-Geodesics`](../by-repo/nitromannitol__FPP-Geodesics.md) | 2,044 | 2,353 | `9e730be7` |
+| [`graviterra/reconstruction-proofs`](../by-repo/graviterra__reconstruction-proofs.md) | 1,941 | 2,020 | `19fb24a7` |
 | [`competemath/tengoku`](../by-repo/competemath__tengoku.md) | 1,908 | 48,770 | `f36978f2` |
-| [`graviterra/reconstruction-proofs`](../by-repo/graviterra__reconstruction-proofs.md) | 1,893 | 1,969 | `89f7eba7` |
 | [`sarveshkapre/discoveries`](../by-repo/sarveshkapre__discoveries.md) | 1,846 | 2,416 | `35df62fe` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 1,711 | 40,067 | `1eee29d4` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 1,711 | 40,077 | `56e4096a` |
 | [`math-proof/lemma`](../by-repo/math-proof__lemma.md) | 1,610 | 72,286 | `992cb608` |
 | [`klezh1/sfm-palomar`](../by-repo/klezh1__sfm-palomar.md) | 1,598 | 1,790 | `05b99ad6` |
-| [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 1,536 | 43,827 | `f9d1bd91` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -37,8 +37,8 @@ Stochastic processes, martingales, Markov diffusions, concentration, and statist
 | `projects` | 8,071 |
 | `InteractingSLE` | 8,014 |
 | `Probability` | 7,993 |
+| `LeanPool` | 6,677 |
 | `library` | 6,675 |
-| `LeanPool` | 6,674 |
 | `formal-papers` | 4,461 |
 | `Rhone` | 3,617 |
 | `TauCeti` | 2,970 |
@@ -47,12 +47,12 @@ Stochastic processes, martingales, Markov diffusions, concentration, and statist
 | `SupercriticalLQGUniqueness` | 2,320 |
 | `DirectedDistances` | 2,117 |
 | `LQGMetric` | 2,111 |
+| `AhlbergHoffman` | 1,998 |
 | `PositiveQMetric` | 1,947 |
 | `Tengoku` | 1,908 |
 | `pythia` | 1,842 |
 | `preprints` | 1,732 |
 | `SFM` | 1,594 |
-| `BipolarBusemann` | 1,351 |
 
 ## Sample Indexed Modules
 

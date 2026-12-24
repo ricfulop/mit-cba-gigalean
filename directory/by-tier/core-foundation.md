@@ -2,18 +2,18 @@
 
 Canonical foundation libraries (Mathlib4, Batteries), upstreaming bridges (TauCeti), CS foundations (cslib), and shared PaperLib.
 
-- **Repositories:** `30` | **Total Formal Files:** `263,160`
+- **Repositories:** `30` | **Total Formal Files:** `263,173`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | `lean4` | `verified_core` | 85,536 | `algebra` | `4cab27443e` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | `lean4` | `verified_core` | 74,857 | `formalized-papers-general` | `59c15124e5` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | `lean4` | `verified_core` | 43,617 | `analysis` | `da9b15ab8c` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | `lean4` | `verified_core` | 26,401 | `computer-science-verification` | `8410735230` |
-| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | `lean4` | `verified_core` | 9,416 | `algebra` | `d2baeeda6a` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | `lean4` | `verified_core` | 26,412 | `computer-science-verification` | `fe2583e198` |
+| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | `lean4` | `verified_core` | 9,416 | `algebra` | `7fc2a8477b` |
 | [`leanprover/lean4`](../by-repo/leanprover__lean4.md) | `lean4` | `verified_core` | 8,822 | `tactics-meta-infrastructure` | `a51ccb8d23` |
-| [`kim-em/hex-dev`](../by-repo/kim-em__hex-dev.md) | `lean4` | `verified_core` | 5,726 | `algebra` | `b8f60ec206` |
-| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | `lean4` | `verified_core` | 1,422 | `formalized-papers-general` | `ffc5f9e23e` |
+| [`kim-em/hex-dev`](../by-repo/kim-em__hex-dev.md) | `lean4` | `verified_core` | 5,726 | `algebra` | `968f1e3111` |
+| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | `lean4` | `verified_core` | 1,422 | `formalized-papers-general` | `721a307d2d` |
 | [`leanprover/con-leche`](../by-repo/leanprover__con-leche.md) | `lean4` | `verified_core` | 1,298 | `tactics-meta-infrastructure` | `441d63e48b` |
 | [`flamingoponderado/con-panqueque`](../by-repo/flamingoponderado__con-panqueque.md) | `lean4` | `verified_core` | 1,000 | `tactics-meta-infrastructure` | `73f2c16962` |
 | [`leanprover/verso`](../by-repo/leanprover__verso.md) | `lean4` | `verified_core` | 842 | `tactics-meta-infrastructure` | `95df61b455` |
@@ -22,7 +22,7 @@ Canonical foundation libraries (Mathlib4, Batteries), upstreaming bridges (TauCe
 | [`leanprover/con-ron`](../by-repo/leanprover__con-ron.md) | `lean4` | `verified_core` | 525 | `tactics-meta-infrastructure` | `204009c7a6` |
 | [`matheconlib/matheconlib`](../by-repo/matheconlib__matheconlib.md) | `lean4` | `verified_core` | 512 | `information-game-theory` | `5c63ff27a6` |
 | [`leanprover/cslib`](../by-repo/leanprover__cslib.md) | `lean4` | `verified_core` | 405 | `computer-science-verification` | `b4c4db6e49` |
-| [`TauCetiProject/TauCetiRoadmapJobs`](../by-repo/TauCetiProject__TauCetiRoadmapJobs.md) | `lean4` | `verified_core` | 390 | `formalized-papers-general` | `c7036aa6dc` |
+| [`TauCetiProject/TauCetiRoadmapJobs`](../by-repo/TauCetiProject__TauCetiRoadmapJobs.md) | `lean4` | `verified_core` | 392 | `formalized-papers-general` | `52b8cb77fb` |
 | [`leanprover-community/batteries`](../by-repo/leanprover-community__batteries.md) | `lean4` | `verified_core` | 297 | `tactics-meta-infrastructure` | `4530ec10e0` |
 | [`leanprover-community/aesop`](../by-repo/leanprover-community__aesop.md) | `lean4` | `verified_core` | 250 | `tactics-meta-infrastructure` | `f87ccd51e2` |
 | [`vjeux/lean-bench`](../by-repo/vjeux__lean-bench.md) | `lean4` | `verified_core` | 185 | `tactics-meta-infrastructure` | `1a590418a2` |

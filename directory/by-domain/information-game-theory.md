@@ -2,8 +2,8 @@
 
 Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer duality.
 
-- **Total Formal Files:** `39,026`
-- **Contributing Repositories:** `549`
+- **Total Formal Files:** `39,233`
+- **Contributing Repositories:** `560`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain information-game-theory`
 
 ## Contributing Repositories
@@ -21,11 +21,11 @@ Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer 
 | [`elazarg/GameTheory`](../by-repo/elazarg__GameTheory.md) | 807 | 1,247 | `a17db707` |
 | [`anadim/information-theory`](../by-repo/anadim__information-theory.md) | 791 | 847 | `afdd40a1` |
 | [`mathdiscoveries/run-game-on-the-integers`](../by-repo/mathdiscoveries__run-game-on-the-integers.md) | 730 | 735 | `70dbb720` |
-| [`humanfia/math`](../by-repo/humanfia__math.md) | 693 | 306,430 | `b40996c5` |
-| [`tomato414941/truth-mines`](../by-repo/tomato414941__truth-mines.md) | 665 | 16,823 | `e92bbcc1` |
+| [`humanfia/math`](../by-repo/humanfia__math.md) | 694 | 306,489 | `eb1e634a` |
+| [`tomato414941/truth-mines`](../by-repo/tomato414941__truth-mines.md) | 665 | 16,878 | `a03af2d7` |
 | [`tokengr1nder/LevineHatGame`](../by-repo/tokengr1nder__LevineHatGame.md) | 617 | 628 | `5e672526` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 607 | 119,898 | `7cac3279` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 595 | 26,401 | `84107352` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 607 | 119,904 | `56396d99` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 595 | 26,412 | `fe2583e1` |
 | [`formal-math-library/quantum-topology`](../by-repo/formal-math-library__quantum-topology.md) | 594 | 356,344 | `4934c65b` |
 | [`google-research/symmetric-q-stability-lean`](../by-repo/google-research__symmetric-q-stability-lean.md) | 507 | 546 | `d891d0d7` |
 | [`LeanEconomics/LeanMicroeconomics`](../by-repo/LeanEconomics__LeanMicroeconomics.md) | 504 | 2,167 | `aa8964c5` |
@@ -45,12 +45,12 @@ Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer 
 | `Silmaril` | 993 |
 | `formal-papers` | 985 |
 | `RunGameZ` | 729 |
+| `LeanPool` | 702 |
 | `TruthMines` | 665 |
 | `deletion-channel` | 626 |
-| `LeanPool` | 613 |
 | `Hat720` | 589 |
 | `browse` | 477 |
-| `Root` | 450 |
+| `Root` | 457 |
 | `lean-eval` | 448 |
 | `lemmas` | 444 |
 

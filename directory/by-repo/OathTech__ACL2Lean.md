@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `2aeef1b7213ddfff44a0a4c72f02db5daf2af721`
 - **Formal Proof Files:** `238` (out of `594` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/OathTech__ACL2Lean.jsonl.gz` (3.0 KB)
-- **Upstream Git Size:** `12.23 MB` | **Stars:** `13` | **License:** `BSD-3-Clause`
+- **Upstream Git Size:** `12.50 MB` | **Stars:** `13` | **License:** `BSD-3-Clause`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-24T18:04:36Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

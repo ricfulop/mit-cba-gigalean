@@ -2,25 +2,25 @@
 
 Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids.
 
-- **Total Formal Files:** `489,315`
-- **Contributing Repositories:** `1149`
+- **Total Formal Files:** `495,041`
+- **Contributing Repositories:** `1209`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain combinatorics`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`epoch-research/LeanOpenProblems-results`](../by-repo/epoch-research__LeanOpenProblems-results.md) | 60,485 | 90,786 | `92d87bf2` |
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 49,381 | 192,852 | `f0899763` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 49,465 | 193,619 | `85694cb3` |
 | [`slitsey/catalan-irrationality-measure`](../by-repo/slitsey__catalan-irrationality-measure.md) | 30,781 | 32,178 | `da30a70c` |
 | [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 25,633 | 348,186 | `024f2b20` |
 | [`jklaise/erdos-gyarfas-cubic-planar`](../by-repo/jklaise__erdos-gyarfas-cubic-planar.md) | 20,099 | 20,100 | `e7a195f3` |
-| [`humanfia/math`](../by-repo/humanfia__math.md) | 16,413 | 306,430 | `b40996c5` |
+| [`humanfia/math`](../by-repo/humanfia__math.md) | 16,413 | 306,489 | `eb1e634a` |
 | [`methuku-git-hub/erdos-nesetril-lean-blocks-000-325`](../by-repo/methuku-git-hub__erdos-nesetril-lean-blocks-000-325.md) | 15,938 | 16,979 | `7bc2daf0` |
 | [`methuku-git-hub/erdos-nesetril-lean-blocks-326-337`](../by-repo/methuku-git-hub__erdos-nesetril-lean-blocks-326-337.md) | 12,663 | 12,973 | `83539b6f` |
 | [`methuku-git-hub/erdos-nesetril-lean-blocks-338-345`](../by-repo/methuku-git-hub__erdos-nesetril-lean-blocks-338-345.md) | 12,200 | 12,480 | `bd6ceecb` |
 | [`formal-math-library/quantum-topology`](../by-repo/formal-math-library__quantum-topology.md) | 11,950 | 356,344 | `4934c65b` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 11,262 | 40,067 | `1eee29d4` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 10,113 | 119,898 | `7cac3279` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 11,262 | 40,077 | `56e4096a` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 10,113 | 119,904 | `56396d99` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 9,984 | 175,187 | `7cbf7a0c` |
 | [`methuku-git-hub/erdos-nesetril-lean`](../by-repo/methuku-git-hub__erdos-nesetril-lean.md) | 9,951 | 9,958 | `9b8a972a` |
 | [`methuku-git-hub/erdos-nesetril-lean-blocks-346-350`](../by-repo/methuku-git-hub__erdos-nesetril-lean-blocks-346-350.md) | 9,844 | 10,095 | `10d89638` |
@@ -35,15 +35,15 @@ Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids
 |---|---:|
 | `EN` | 65,068 |
 | `runs` | 60,485 |
-| `proofs` | 27,059 |
-| `reductions` | 22,573 |
+| `proofs` | 27,205 |
+| `reductions` | 22,595 |
 | `Erdos64` | 20,099 |
 | `library` | 19,671 |
 | `archive` | 17,151 |
 | `openai-math` | 14,832 |
 | `Combinatorics` | 12,142 |
 | `_ports` | 10,573 |
-| `LeanPool` | 10,566 |
+| `LeanPool` | 10,568 |
 | `D5` | 9,633 |
 | `Development` | 7,889 |
 | `formal-papers` | 7,750 |

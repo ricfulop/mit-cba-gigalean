@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9c429becc82beb7348e1d6a5d2b181c58939ef9b`
 - **Formal Proof Files:** `2,051` (out of `4,521` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/iQua__days.jsonl.gz` (19.1 KB)
-- **Upstream Git Size:** `40.58 MB` | **Stars:** `18` | **License:** `AGPL-3.0`
+- **Upstream Git Size:** `42.24 MB` | **Stars:** `18` | **License:** `AGPL-3.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T17:50:55Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

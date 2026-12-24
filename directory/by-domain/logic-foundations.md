@@ -2,8 +2,8 @@
 
 Mathematical logic, proof theory, computability theory, ZFC sets, and model theory.
 
-- **Total Formal Files:** `37,101`
-- **Contributing Repositories:** `354`
+- **Total Formal Files:** `37,154`
+- **Contributing Repositories:** `359`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain logic-foundations`
 
 ## Contributing Repositories
@@ -19,9 +19,9 @@ Mathematical logic, proof theory, computability theory, ZFC sets, and model theo
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 982 | 43,617 | `da9b15ab` |
 | [`cameronfreer/vaught-conjecture-palomar`](../by-repo/cameronfreer__vaught-conjecture-palomar.md) | 860 | 915 | `c69ad137` |
 | [`Mira-Cult/math`](../by-repo/Mira-Cult__math.md) | 731 | 15,491 | `85b63806` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 649 | 119,898 | `7cac3279` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 649 | 119,904 | `56396d99` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 626 | 74,857 | `59c15124` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 558 | 26,401 | `84107352` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 558 | 26,412 | `fe2583e1` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 490 | 85,536 | `4cab2744` |
 | [`crowdsharp/slices`](../by-repo/crowdsharp__slices.md) | 488 | 95,637 | `9a9dc14e` |
 | [`AndrewVSutherland/alpoge-anon-claude`](../by-repo/AndrewVSutherland__alpoge-anon-claude.md) | 463 | 100,752 | `d4095ece` |

@@ -2,8 +2,8 @@
 
 Automata, algorithms, complexity, compilers, cryptography, concurrency, and formal verification.
 
-- **Total Formal Files:** `346,135`
-- **Contributing Repositories:** `803`
+- **Total Formal Files:** `346,323`
+- **Contributing Repositories:** `830`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain computer-science-verification`
 
 ## Contributing Repositories
@@ -11,7 +11,7 @@ Automata, algorithms, complexity, compilers, cryptography, concurrency, and form
 |---|---:|---:|---|
 | [`VladimirReshetnikov/ProveIt`](../by-repo/VladimirReshetnikov__ProveIt.md) | 93,226 | 108,508 | `94c980c0` |
 | [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 44,752 | 83,431 | `bde6f2f4` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 19,379 | 26,401 | `84107352` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 19,388 | 26,412 | `fe2583e1` |
 | [`anthropics/crypto-notes`](../by-repo/anthropics__crypto-notes.md) | 13,043 | 139,383 | `a9d52cd5` |
 | [`platypii/integer-mult-bounds-lean`](../by-repo/platypii__integer-mult-bounds-lean.md) | 12,957 | 13,585 | `47580a68` |
 | [`DJBarker87/aspisZK`](../by-repo/DJBarker87__aspisZK.md) | 12,654 | 13,302 | `62af32d6` |
@@ -26,30 +26,30 @@ Automata, algorithms, complexity, compilers, cryptography, concurrency, and form
 | [`chainreactors/vulnology`](../by-repo/chainreactors__vulnology.md) | 4,235 | 4,461 | `5aaa33bf` |
 | [`mit-pdos/perennial`](../by-repo/mit-pdos__perennial.md) | 3,589 | 3,895 | `cef3bd01` |
 | [`deterministicstatemachine/dsm`](../by-repo/deterministicstatemachine__dsm.md) | 3,270 | 3,408 | `00f013fe` |
-| [`NON-OS/microkernel`](../by-repo/NON-OS__microkernel.md) | 3,097 | 3,485 | `c8acdfd7` |
+| [`NON-OS/microkernel`](../by-repo/NON-OS__microkernel.md) | 3,097 | 3,485 | `b7bb0559` |
 | [`PierreSenellart/descriptive-complexity`](../by-repo/PierreSenellart__descriptive-complexity.md) | 2,777 | 3,209 | `675b4309` |
 | [`strata-org/Strata`](../by-repo/strata-org__Strata.md) | 2,711 | 2,896 | `c889a287` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `Computability` | 103,665 |
+| `Computability` | 103,668 |
 | `Silmaril` | 43,190 |
-| `proofs` | 13,532 |
+| `proofs` | 13,533 |
 | `notes` | 13,046 |
 | `IntegerMultBounds` | 12,951 |
 | `library` | 9,803 |
 | `Flapjack` | 7,340 |
-| `verification` | 6,274 |
+| `verification` | 6,293 |
 | `model` | 5,712 |
 | `openai-math` | 5,246 |
 | `turing-machines` | 4,733 |
 | `Perennial` | 3,580 |
 | `research` | 3,319 |
-| `Crypto` | 3,206 |
+| `Crypto` | 3,209 |
 | `IxCC` | 2,918 |
-| `CslibFrontierTests` | 2,731 |
-| `tests` | 2,668 |
+| `CslibFrontierTests` | 2,732 |
+| `tests` | 2,673 |
 | `Computational` | 2,582 |
 | `Vulnology` | 2,450 |
 | `kernel` | 2,004 |

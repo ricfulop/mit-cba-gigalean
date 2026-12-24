@@ -2,8 +2,8 @@
 
 Abstract algebra, groups, rings, fields, order theory, and equational theories.
 
-- **Total Formal Files:** `596,490`
-- **Contributing Repositories:** `1086`
+- **Total Formal Files:** `597,054`
+- **Contributing Repositories:** `1111`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain algebra`
 
 ## Contributing Repositories
@@ -15,14 +15,14 @@ Abstract algebra, groups, rings, fields, order theory, and equational theories.
 | [`AndrewVSutherland/alpoge-anon-claude`](../by-repo/AndrewVSutherland__alpoge-anon-claude.md) | 18,919 | 100,752 | `d4095ece` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 18,217 | 85,536 | `4cab2744` |
 | [`formal-math-library/quantum-topology`](../by-repo/formal-math-library__quantum-topology.md) | 17,738 | 356,344 | `4934c65b` |
-| [`bramcohen/shrincsplus-ring-golf`](../by-repo/bramcohen__shrincsplus-ring-golf.md) | 15,347 | 15,999 | `db2d411a` |
+| [`bramcohen/shrincsplus-ring-golf`](../by-repo/bramcohen__shrincsplus-ring-golf.md) | 15,347 | 15,999 | `ce68a3ff` |
 | [`SauersML/group-approximation`](../by-repo/SauersML__group-approximation.md) | 13,254 | 16,596 | `8e2f9299` |
-| [`humanfia/math`](../by-repo/humanfia__math.md) | 11,635 | 306,430 | `b40996c5` |
+| [`humanfia/math`](../by-repo/humanfia__math.md) | 11,636 | 306,489 | `eb1e634a` |
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 10,371 | 38,418 | `35194a3e` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 9,625 | 60,478 | `6e837e75` |
 | [`lankp/Formalization-Project`](../by-repo/lankp__Formalization-Project.md) | 8,360 | 65,193 | `7c13334d` |
 | [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | 8,086 | 64,216 | `d759079e` |
-| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 7,892 | 121,504 | `5e5df2fa` |
+| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 7,892 | 121,574 | `dda762d0` |
 | [`competemath/tengoku`](../by-repo/competemath__tengoku.md) | 7,829 | 48,770 | `f36978f2` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 7,232 | 175,187 | `7cbf7a0c` |
 | [`vlad902/dart-lean`](../by-repo/vlad902__dart-lean.md) | 6,554 | 6,971 | `744a318d` |
@@ -48,7 +48,7 @@ Abstract algebra, groups, rings, fields, order theory, and equational theories.
 | `StacksProject` | 8,128 |
 | `RingTheory` | 7,916 |
 | `Tengoku` | 7,829 |
-| `_ports` | 7,704 |
+| `_ports` | 7,705 |
 | `DartLean` | 6,457 |
 | `openai-math` | 5,941 |
 | `vendor` | 5,329 |
