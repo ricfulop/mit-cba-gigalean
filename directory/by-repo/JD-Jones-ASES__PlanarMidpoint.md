@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `f277b89a3b0db20872101fd61580ecced748e7c1`
 - **Formal Proof Files:** `32` (out of `43` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/JD-Jones-ASES__PlanarMidpoint.jsonl.gz` (574 B)
-- **Upstream Git Size:** `70.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Upstream Git Size:** `70.0 KB` | **Stars:** `3` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-10-11T19:41:04Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

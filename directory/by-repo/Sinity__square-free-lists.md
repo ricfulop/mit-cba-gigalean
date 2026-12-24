@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Sinity/square-free-lists
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a38624593dd42df9d4182540900a75b01722b227`
+- **Pinned Commit (`main`):** `c01c070a61cddcb96ac2ce8272bcda01407e3d64`
 - **Formal Proof Files:** `295` (out of `339` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Sinity__square-free-lists.jsonl.gz` (2.3 KB)
 - **Upstream Git Size:** `37.38 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T16:01:21Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T07:15:57Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Square-free words from three-letter lists.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch Sinity/square-free-lists --dest .cache/checkou
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`rigidity/Rigidity.lean`](https://github.com/Sinity/square-free-lists/blob/a38624593dd42df9d4182540900a75b01722b227/rigidity/Rigidity.lean)
-- `tactics-meta-infrastructure`: [`lean/Challenge.lean`](https://github.com/Sinity/square-free-lists/blob/a38624593dd42df9d4182540900a75b01722b227/lean/Challenge.lean)
-- `tactics-meta-infrastructure`: [`lean/Check.lean`](https://github.com/Sinity/square-free-lists/blob/a38624593dd42df9d4182540900a75b01722b227/lean/Check.lean)
-- `tactics-meta-infrastructure`: [`lean/CheckChain.lean`](https://github.com/Sinity/square-free-lists/blob/a38624593dd42df9d4182540900a75b01722b227/lean/CheckChain.lean)
+- `formalized-papers-general`: [`rigidity/Rigidity.lean`](https://github.com/Sinity/square-free-lists/blob/c01c070a61cddcb96ac2ce8272bcda01407e3d64/rigidity/Rigidity.lean)
+- `tactics-meta-infrastructure`: [`lean/Challenge.lean`](https://github.com/Sinity/square-free-lists/blob/c01c070a61cddcb96ac2ce8272bcda01407e3d64/lean/Challenge.lean)
+- `tactics-meta-infrastructure`: [`lean/Check.lean`](https://github.com/Sinity/square-free-lists/blob/c01c070a61cddcb96ac2ce8272bcda01407e3d64/lean/Check.lean)
+- `tactics-meta-infrastructure`: [`lean/CheckChain.lean`](https://github.com/Sinity/square-free-lists/blob/c01c070a61cddcb96ac2ce8272bcda01407e3d64/lean/CheckChain.lean)

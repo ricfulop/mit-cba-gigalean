@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c5c569317360a664480c4e208f0154b4923b8a01`
 - **Formal Proof Files:** `6` (out of `14` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/VanGogh7777__c110-lean.jsonl.gz` (258 B)
-- **Upstream Git Size:** `380.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-22T10:34:36Z`
+- **Upstream Git Size:** `554.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-24T07:14:11Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Six-state reconstruction of Kramers ground-space geometry from energy minima.
 
 ## Agent Commands

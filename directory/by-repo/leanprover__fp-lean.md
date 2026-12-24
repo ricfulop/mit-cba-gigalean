@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `b777f3371d8b4323e892403314a0bf34d8059fad`
 - **Formal Proof Files:** `145` (out of `460` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__fp-lean.jsonl.gz` (1.9 KB)
-- **Upstream Git Size:** `29.77 MB` | **Stars:** `223` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `29.77 MB` | **Stars:** `224` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T01:31:14Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 

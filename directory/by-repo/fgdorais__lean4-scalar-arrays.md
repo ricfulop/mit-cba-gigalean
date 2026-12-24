@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ad8512e3e00bb10190db79e9f77140d2c3a9f9ad`
 - **Formal Proof Files:** `247` (out of `275` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fgdorais__lean4-scalar-arrays.jsonl.gz` (2.1 KB)
-- **Upstream Git Size:** `23.31 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `23.32 MB` | **Stars:** `3` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-24T06:00:56Z`
 - **Notes:** Auto-discovered via Lean Zulip (#AI authored projects).
 

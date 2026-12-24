@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3b13fb04598de5655fbcc8b678efd43d6eff6ad1`
 - **Formal Proof Files:** `10` (out of `18` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/JOSHCLUNE__LeanHammer.jsonl.gz` (307 B)
-- **Upstream Git Size:** `262.0 KB` | **Stars:** `108` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `262.0 KB` | **Stars:** `109` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-20T06:51:05Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

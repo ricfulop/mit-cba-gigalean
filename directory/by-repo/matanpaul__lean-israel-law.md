@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9030f29a795bf76bc80e350dbb9048bb42942e7c`
 - **Formal Proof Files:** `79` (out of `3,546` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/matanpaul__lean-israel-law.jsonl.gz` (792 B)
-- **Upstream Git Size:** `69.60 MB` | **Stars:** `5` | **License:** `MIT`
+- **Upstream Git Size:** `69.61 MB` | **Stars:** `5` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-24T05:29:41Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/VictorLiwentao/witsenhausen-counterexample
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f9d61caa5e6c3e0edd9830ac9f03cc2c88253e7b`
+- **Pinned Commit (`main`):** `cdc75e72cbf70797867eb070e0542a5653f36fc2`
 - **Formal Proof Files:** `98` (out of `117` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/VictorLiwentao__witsenhausen-counterexample.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `782.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-22T01:03:15Z`
+- **Upstream Git Size:** `783.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-24T08:18:15Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The minimum cost and all optimal controls in Witsenhausen's counterexample.
 
 ## Agent Commands
@@ -40,14 +40,14 @@ python3 scripts/gigalean.py fetch VictorLiwentao/witsenhausen-counterexample --d
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`SolvedProblems/WitsenhausenCauchy.lean`](https://github.com/VictorLiwentao/witsenhausen-counterexample/blob/f9d61caa5e6c3e0edd9830ac9f03cc2c88253e7b/SolvedProblems/WitsenhausenCauchy.lean)
-- `computer-science-verification`: [`verification/Controls.lean`](https://github.com/VictorLiwentao/witsenhausen-counterexample/blob/f9d61caa5e6c3e0edd9830ac9f03cc2c88253e7b/verification/Controls.lean)
-- `computer-science-verification`: [`verification/Statement.lean`](https://github.com/VictorLiwentao/witsenhausen-counterexample/blob/f9d61caa5e6c3e0edd9830ac9f03cc2c88253e7b/verification/Statement.lean)
-- `computer-science-verification`: [`verification/Witsenhausen.lean`](https://github.com/VictorLiwentao/witsenhausen-counterexample/blob/f9d61caa5e6c3e0edd9830ac9f03cc2c88253e7b/verification/Witsenhausen.lean)
-- `geometry-topology`: [`SolvedProblems/WitsenhausenCurvature.lean`](https://github.com/VictorLiwentao/witsenhausen-counterexample/blob/f9d61caa5e6c3e0edd9830ac9f03cc2c88253e7b/SolvedProblems/WitsenhausenCurvature.lean)
-- `linear-representation`: [`SolvedProblems/WitsenhausenRepresentation.lean`](https://github.com/VictorLiwentao/witsenhausen-counterexample/blob/f9d61caa5e6c3e0edd9830ac9f03cc2c88253e7b/SolvedProblems/WitsenhausenRepresentation.lean)
-- `number-theory`: [`SolvedProblems/WitsenhausenPartition.lean`](https://github.com/VictorLiwentao/witsenhausen-counterexample/blob/f9d61caa5e6c3e0edd9830ac9f03cc2c88253e7b/SolvedProblems/WitsenhausenPartition.lean)
-- `probability-statistics`: [`Challenge.lean`](https://github.com/VictorLiwentao/witsenhausen-counterexample/blob/f9d61caa5e6c3e0edd9830ac9f03cc2c88253e7b/Challenge.lean)
-- `probability-statistics`: [`Solution.lean`](https://github.com/VictorLiwentao/witsenhausen-counterexample/blob/f9d61caa5e6c3e0edd9830ac9f03cc2c88253e7b/Solution.lean)
-- `probability-statistics`: [`SolvedProblems/Witsenhausen.lean`](https://github.com/VictorLiwentao/witsenhausen-counterexample/blob/f9d61caa5e6c3e0edd9830ac9f03cc2c88253e7b/SolvedProblems/Witsenhausen.lean)
-- `tensors-ml-gpu`: [`SolvedProblems/WitsenhausenKernelSeries.lean`](https://github.com/VictorLiwentao/witsenhausen-counterexample/blob/f9d61caa5e6c3e0edd9830ac9f03cc2c88253e7b/SolvedProblems/WitsenhausenKernelSeries.lean)
+- `analysis`: [`SolvedProblems/WitsenhausenCauchy.lean`](https://github.com/VictorLiwentao/witsenhausen-counterexample/blob/cdc75e72cbf70797867eb070e0542a5653f36fc2/SolvedProblems/WitsenhausenCauchy.lean)
+- `computer-science-verification`: [`verification/Controls.lean`](https://github.com/VictorLiwentao/witsenhausen-counterexample/blob/cdc75e72cbf70797867eb070e0542a5653f36fc2/verification/Controls.lean)
+- `computer-science-verification`: [`verification/Statement.lean`](https://github.com/VictorLiwentao/witsenhausen-counterexample/blob/cdc75e72cbf70797867eb070e0542a5653f36fc2/verification/Statement.lean)
+- `computer-science-verification`: [`verification/Witsenhausen.lean`](https://github.com/VictorLiwentao/witsenhausen-counterexample/blob/cdc75e72cbf70797867eb070e0542a5653f36fc2/verification/Witsenhausen.lean)
+- `geometry-topology`: [`SolvedProblems/WitsenhausenCurvature.lean`](https://github.com/VictorLiwentao/witsenhausen-counterexample/blob/cdc75e72cbf70797867eb070e0542a5653f36fc2/SolvedProblems/WitsenhausenCurvature.lean)
+- `linear-representation`: [`SolvedProblems/WitsenhausenRepresentation.lean`](https://github.com/VictorLiwentao/witsenhausen-counterexample/blob/cdc75e72cbf70797867eb070e0542a5653f36fc2/SolvedProblems/WitsenhausenRepresentation.lean)
+- `number-theory`: [`SolvedProblems/WitsenhausenPartition.lean`](https://github.com/VictorLiwentao/witsenhausen-counterexample/blob/cdc75e72cbf70797867eb070e0542a5653f36fc2/SolvedProblems/WitsenhausenPartition.lean)
+- `probability-statistics`: [`Challenge.lean`](https://github.com/VictorLiwentao/witsenhausen-counterexample/blob/cdc75e72cbf70797867eb070e0542a5653f36fc2/Challenge.lean)
+- `probability-statistics`: [`Solution.lean`](https://github.com/VictorLiwentao/witsenhausen-counterexample/blob/cdc75e72cbf70797867eb070e0542a5653f36fc2/Solution.lean)
+- `probability-statistics`: [`SolvedProblems/Witsenhausen.lean`](https://github.com/VictorLiwentao/witsenhausen-counterexample/blob/cdc75e72cbf70797867eb070e0542a5653f36fc2/SolvedProblems/Witsenhausen.lean)
+- `tensors-ml-gpu`: [`SolvedProblems/WitsenhausenKernelSeries.lean`](https://github.com/VictorLiwentao/witsenhausen-counterexample/blob/cdc75e72cbf70797867eb070e0542a5653f36fc2/SolvedProblems/WitsenhausenKernelSeries.lean)

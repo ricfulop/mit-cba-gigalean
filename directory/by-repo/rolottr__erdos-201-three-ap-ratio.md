@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `93c81124b5518b757363fb8ff12aed23affa742f`
 - **Formal Proof Files:** `23` (out of `42` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rolottr__erdos-201-three-ap-ratio.jsonl.gz` (434 B)
-- **Upstream Git Size:** `68.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `153.0 KB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-24T06:05:06Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem #201: uniform k = 3 lower bounds 1242209/5120000 and 31/128 for G 3 N / R 3 N.
 

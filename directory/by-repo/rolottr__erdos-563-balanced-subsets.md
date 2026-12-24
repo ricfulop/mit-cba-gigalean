@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `0ec06e78c56fc9fb17a34bb99752b3743c631684`
 - **Formal Proof Files:** `14` (out of `50` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rolottr__erdos-563-balanced-subsets.jsonl.gz` (387 B)
-- **Upstream Git Size:** `150.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `232.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-24T05:58:43Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem #563 (Balanced 2-Colourings of K_n): Window-Propagation Lower Bounds and the Values of F(n, α) for n ≤ 8 w.
 

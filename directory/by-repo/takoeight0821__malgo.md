@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `378a48d46f6554bbf6175ee07a94c190239b164f`
 - **Formal Proof Files:** `63` (out of `999` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/takoeight0821__malgo.jsonl.gz` (994 B)
-- **Upstream Git Size:** `47.57 MB` | **Stars:** `46` | **License:** `BSD-3-Clause`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-24T04:20:15Z`
+- **Upstream Git Size:** `47.58 MB` | **Stars:** `46` | **License:** `BSD-3-Clause`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-24T06:28:36Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

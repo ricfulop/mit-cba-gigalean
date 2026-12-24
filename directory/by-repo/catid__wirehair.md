@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `7ab139673286f90a646cd171a4025dcf769aa59d`
 - **Formal Proof Files:** `10` (out of `177` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/catid__wirehair.jsonl.gz` (331 B)
-- **Upstream Git Size:** `123.87 MB` | **Stars:** `399` | **License:** `BSD-3-Clause`
+- **Upstream Git Size:** `124.76 MB` | **Stars:** `399` | **License:** `BSD-3-Clause`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T06:13:58Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — WirehairV3Bounds.
 

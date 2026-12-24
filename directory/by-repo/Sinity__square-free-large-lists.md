@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Sinity/square-free-large-lists
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `44e2f4ec27770ef881b02af668d405dad3edffc3`
+- **Pinned Commit (`main`):** `36ffdc37e79c4f74a35dd040e3361e2f528847f4`
 - **Formal Proof Files:** `129` (out of `171` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Sinity__square-free-large-lists.jsonl.gz` (1.5 KB)
 - **Upstream Git Size:** `1.81 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-24T04:58:48Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-24T07:16:04Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Square-free words from large lists.
 
 ## Agent Commands
@@ -31,9 +31,9 @@ python3 scripts/gigalean.py fetch Sinity/square-free-large-lists --dest .cache/c
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`Challenge.lean`](https://github.com/Sinity/square-free-large-lists/blob/44e2f4ec27770ef881b02af668d405dad3edffc3/Challenge.lean)
-- `formalized-papers-general`: [`Check.lean`](https://github.com/Sinity/square-free-large-lists/blob/44e2f4ec27770ef881b02af668d405dad3edffc3/Check.lean)
-- `formalized-papers-general`: [`LargeLists.lean`](https://github.com/Sinity/square-free-large-lists/blob/44e2f4ec27770ef881b02af668d405dad3edffc3/LargeLists.lean)
-- `probability-statistics`: [`lean-4.33/square-free-random/CheckSquareFree.lean`](https://github.com/Sinity/square-free-large-lists/blob/44e2f4ec27770ef881b02af668d405dad3edffc3/lean-4.33/square-free-random/CheckSquareFree.lean)
-- `probability-statistics`: [`lean-4.33/square-free-random/RandomLetters.lean`](https://github.com/Sinity/square-free-large-lists/blob/44e2f4ec27770ef881b02af668d405dad3edffc3/lean-4.33/square-free-random/RandomLetters.lean)
-- `probability-statistics`: [`lean-4.33/square-free-random/RandomLetters/Average.lean`](https://github.com/Sinity/square-free-large-lists/blob/44e2f4ec27770ef881b02af668d405dad3edffc3/lean-4.33/square-free-random/RandomLetters/Average.lean)
+- `formalized-papers-general`: [`Challenge.lean`](https://github.com/Sinity/square-free-large-lists/blob/36ffdc37e79c4f74a35dd040e3361e2f528847f4/Challenge.lean)
+- `formalized-papers-general`: [`Check.lean`](https://github.com/Sinity/square-free-large-lists/blob/36ffdc37e79c4f74a35dd040e3361e2f528847f4/Check.lean)
+- `formalized-papers-general`: [`LargeLists.lean`](https://github.com/Sinity/square-free-large-lists/blob/36ffdc37e79c4f74a35dd040e3361e2f528847f4/LargeLists.lean)
+- `probability-statistics`: [`lean-4.33/square-free-random/CheckSquareFree.lean`](https://github.com/Sinity/square-free-large-lists/blob/36ffdc37e79c4f74a35dd040e3361e2f528847f4/lean-4.33/square-free-random/CheckSquareFree.lean)
+- `probability-statistics`: [`lean-4.33/square-free-random/RandomLetters.lean`](https://github.com/Sinity/square-free-large-lists/blob/36ffdc37e79c4f74a35dd040e3361e2f528847f4/lean-4.33/square-free-random/RandomLetters.lean)
+- `probability-statistics`: [`lean-4.33/square-free-random/RandomLetters/Average.lean`](https://github.com/Sinity/square-free-large-lists/blob/36ffdc37e79c4f74a35dd040e3361e2f528847f4/lean-4.33/square-free-random/RandomLetters/Average.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `46b0b7e5ee24dbf679495bb92bd6e54f9b64cf3c`
 - **Formal Proof Files:** `88` (out of `381` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/androidpoeple-research-bot__aixiv-research.jsonl.gz` (1.8 KB)
-- **Upstream Git Size:** `21.86 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `25.62 MB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T06:18:12Z`
 - **Notes:** Auto-discovered via Lean Zulip (#maths).
 

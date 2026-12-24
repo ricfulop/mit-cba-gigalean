@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/pyca/verified-garbage
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `5a14bc2af6b9541f6e53f946ff12fe0cdf09d50b`
+- **Pinned Commit (`main`):** `b4a25b81e832a50c40038029f841ddeff2fc686c`
 - **Formal Proof Files:** `18,301` (out of `31,210` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pyca__verified-garbage.jsonl.gz` (172.2 KB)
-- **Upstream Git Size:** `611.89 MB` | **Stars:** `151` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T06:11:58Z`
+- **Upstream Git Size:** `612.84 MB` | **Stars:** `151` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T12:12:25Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -31,9 +31,9 @@ python3 scripts/gigalean.py fetch pyca/verified-garbage --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`ci/lean_module_uses.lean`](https://github.com/pyca/verified-garbage/blob/5a14bc2af6b9541f6e53f946ff12fe0cdf09d50b/ci/lean_module_uses.lean)
-- `formalized-papers-general`: [`ci/lean_unique_decls.lean`](https://github.com/pyca/verified-garbage/blob/5a14bc2af6b9541f6e53f946ff12fe0cdf09d50b/ci/lean_unique_decls.lean)
-- `formalized-papers-general`: [`ci/lit_imports.lean`](https://github.com/pyca/verified-garbage/blob/5a14bc2af6b9541f6e53f946ff12fe0cdf09d50b/ci/lit_imports.lean)
-- `tactics-meta-infrastructure`: [`lean/Emit.lean`](https://github.com/pyca/verified-garbage/blob/5a14bc2af6b9541f6e53f946ff12fe0cdf09d50b/lean/Emit.lean)
-- `tactics-meta-infrastructure`: [`lean/EmitOne.lean`](https://github.com/pyca/verified-garbage/blob/5a14bc2af6b9541f6e53f946ff12fe0cdf09d50b/lean/EmitOne.lean)
-- `tactics-meta-infrastructure`: [`lean/VerifiedGarbage/Artifacts/Aes/AArch64.lean`](https://github.com/pyca/verified-garbage/blob/5a14bc2af6b9541f6e53f946ff12fe0cdf09d50b/lean/VerifiedGarbage/Artifacts/Aes/AArch64.lean)
+- `algebra`: [`ci/lean_module_uses.lean`](https://github.com/pyca/verified-garbage/blob/b4a25b81e832a50c40038029f841ddeff2fc686c/ci/lean_module_uses.lean)
+- `formalized-papers-general`: [`ci/lean_unique_decls.lean`](https://github.com/pyca/verified-garbage/blob/b4a25b81e832a50c40038029f841ddeff2fc686c/ci/lean_unique_decls.lean)
+- `formalized-papers-general`: [`ci/lit_imports.lean`](https://github.com/pyca/verified-garbage/blob/b4a25b81e832a50c40038029f841ddeff2fc686c/ci/lit_imports.lean)
+- `tactics-meta-infrastructure`: [`lean/Emit.lean`](https://github.com/pyca/verified-garbage/blob/b4a25b81e832a50c40038029f841ddeff2fc686c/lean/Emit.lean)
+- `tactics-meta-infrastructure`: [`lean/EmitOne.lean`](https://github.com/pyca/verified-garbage/blob/b4a25b81e832a50c40038029f841ddeff2fc686c/lean/EmitOne.lean)
+- `tactics-meta-infrastructure`: [`lean/VerifiedGarbage/Artifacts/Aes/AArch64.lean`](https://github.com/pyca/verified-garbage/blob/b4a25b81e832a50c40038029f841ddeff2fc686c/lean/VerifiedGarbage/Artifacts/Aes/AArch64.lean)

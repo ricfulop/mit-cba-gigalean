@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9f1f001f0a79e1722d2279ce35ffb5400c7c3461`
 - **Formal Proof Files:** `50` (out of `58` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lean-machines-central__lean-machines.jsonl.gz` (709 B)
-- **Upstream Git Size:** `844.0 KB` | **Stars:** `40` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `844.0 KB` | **Stars:** `41` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-11-04T15:20:00Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

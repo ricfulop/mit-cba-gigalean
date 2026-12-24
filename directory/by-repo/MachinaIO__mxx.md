@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1ddf8d93ce471bb9fec31de179604b6c613d8115`
 - **Formal Proof Files:** `607` (out of `1,157` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/MachinaIO__mxx.jsonl.gz` (6.3 KB)
-- **Upstream Git Size:** `297.67 MB` | **Stars:** `26` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T19:40:51Z`
+- **Upstream Git Size:** `297.71 MB` | **Stars:** `26` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T10:41:53Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `7149c2875f54520c1f956ad7999006d0bab5af65`
 - **Formal Proof Files:** `89` (out of `124` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_3d-critical-ising-glauber-mixing.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `2.23 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `2.24 MB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T05:57:04Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Conditional polynomial mixing of 3D Ising Glauber dynamics on finite box subsets.
 

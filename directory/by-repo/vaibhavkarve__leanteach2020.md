@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `63b360f13c8c9258547165ed346e7f32c51929fd`
 - **Formal Proof Files:** `8` (out of `30` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/vaibhavkarve__leanteach2020.jsonl.gz` (272 B)
-- **Upstream Git Size:** `64.87 MB` | **Stars:** `35` | **License:** `Unknown`
+- **Upstream Git Size:** `64.89 MB` | **Stars:** `35` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T06:02:07Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

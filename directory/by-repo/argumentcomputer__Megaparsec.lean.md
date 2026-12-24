@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `8fe9efef4d0ab1f18838aa71f1d2df9906f5212a`
 - **Formal Proof Files:** `25` (out of `36` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/argumentcomputer__Megaparsec.lean.jsonl.gz` (482 B)
-- **Upstream Git Size:** `371.0 KB` | **Stars:** `37` | **License:** `MIT`
+- **Upstream Git Size:** `371.0 KB` | **Stars:** `38` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.0.0` | **Last Pushed:** `2024-01-11T21:34:12Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
