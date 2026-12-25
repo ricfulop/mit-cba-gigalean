@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `1,803` (out of `1,841` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/matthewrosenzweigwork-max__DGR-Singular-LSI-Lean-Public.jsonl.gz` (23.6 KB)
 - **Upstream Git Size:** `11.00 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T20:02:59Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T11:53:56Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Uniform logarithmic Sobolev inequalities for periodic gases with measurable reference densities.
 
 ## Agent Commands

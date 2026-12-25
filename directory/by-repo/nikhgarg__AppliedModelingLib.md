@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `f9b47f656921c06305b8d61ca1b076e20e18ed4c`
 - **Formal Proof Files:** `2,232` (out of `3,327` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nikhgarg__AppliedModelingLib.jsonl.gz` (30.4 KB)
-- **Upstream Git Size:** `26.43 MB` | **Stars:** `39` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `26.43 MB` | **Stars:** `40` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `2026-12-17T00:42:43Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a9d52cd52f439085d5bcb306a8c318cd258878e9`
 - **Formal Proof Files:** `139,383` (out of `193,143` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/anthropics__crypto-notes__part01.jsonl.gz`, `index/repos/anthropics__crypto-notes__part02.jsonl.gz`, `index/repos/anthropics__crypto-notes__part03.jsonl.gz`, `index/repos/anthropics__crypto-notes__part04.jsonl.gz`, `index/repos/anthropics__crypto-notes__part05.jsonl.gz`, `index/repos/anthropics__crypto-notes__part06.jsonl.gz` (1.37 MB)
-- **Upstream Git Size:** `691.98 MB` | **Stars:** `2,511` | **License:** `CC0-1.0`
+- **Upstream Git Size:** `691.98 MB` | **Stars:** `2,615` | **License:** `CC0-1.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T19:17:42Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
