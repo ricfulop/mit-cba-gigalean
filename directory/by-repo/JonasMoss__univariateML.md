@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/JonasMoss/univariateML
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `353fd77714f6ea8b7bc36565e25adaf211f80f11`
+- **Pinned Commit (`main`):** `33ad9a17799cd819b5dd0494767da2af58853f70`
 - **Formal Proof Files:** `4,643` (out of `18,727` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/JonasMoss__univariateML.jsonl.gz` (45.4 KB)
-- **Upstream Git Size:** `168.88 MB` | **Stars:** `10` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T06:19:42Z`
+- **Upstream Git Size:** `169.00 MB` | **Stars:** `10` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T07:41:17Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -31,10 +31,10 @@ python3 scripts/gigalean.py fetch JonasMoss/univariateML --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`dev/validation/rounding/CauchyDiskChecks.lean`](https://github.com/JonasMoss/univariateML/blob/353fd77714f6ea8b7bc36565e25adaf211f80f11/dev/validation/rounding/CauchyDiskChecks.lean)
-- `formalized-papers-general`: [`dev/research/regular-mle/contrast/CheckChart.lean`](https://github.com/JonasMoss/univariateML/blob/353fd77714f6ea8b7bc36565e25adaf211f80f11/dev/research/regular-mle/contrast/CheckChart.lean)
-- `formalized-papers-general`: [`dev/research/regular-mle/contrast/CheckRoots.lean`](https://github.com/JonasMoss/univariateML/blob/353fd77714f6ea8b7bc36565e25adaf211f80f11/dev/research/regular-mle/contrast/CheckRoots.lean)
-- `formalized-papers-general`: [`dev/research/regular-mle/contrast/Contrast.lean`](https://github.com/JonasMoss/univariateML/blob/353fd77714f6ea8b7bc36565e25adaf211f80f11/dev/research/regular-mle/contrast/Contrast.lean)
-- `tactics-meta-infrastructure`: [`dev/lean/Asymptotics.lean`](https://github.com/JonasMoss/univariateML/blob/353fd77714f6ea8b7bc36565e25adaf211f80f11/dev/lean/Asymptotics.lean)
-- `tactics-meta-infrastructure`: [`dev/lean/Asymptotics/Argmax/Window.lean`](https://github.com/JonasMoss/univariateML/blob/353fd77714f6ea8b7bc36565e25adaf211f80f11/dev/lean/Asymptotics/Argmax/Window.lean)
-- `tactics-meta-infrastructure`: [`dev/lean/Asymptotics/Basic/AffinityTest.lean`](https://github.com/JonasMoss/univariateML/blob/353fd77714f6ea8b7bc36565e25adaf211f80f11/dev/lean/Asymptotics/Basic/AffinityTest.lean)
+- `analysis`: [`dev/validation/rounding/CauchyDiskChecks.lean`](https://github.com/JonasMoss/univariateML/blob/33ad9a17799cd819b5dd0494767da2af58853f70/dev/validation/rounding/CauchyDiskChecks.lean)
+- `formalized-papers-general`: [`dev/research/regular-mle/contrast/CheckChart.lean`](https://github.com/JonasMoss/univariateML/blob/33ad9a17799cd819b5dd0494767da2af58853f70/dev/research/regular-mle/contrast/CheckChart.lean)
+- `formalized-papers-general`: [`dev/research/regular-mle/contrast/CheckRoots.lean`](https://github.com/JonasMoss/univariateML/blob/33ad9a17799cd819b5dd0494767da2af58853f70/dev/research/regular-mle/contrast/CheckRoots.lean)
+- `formalized-papers-general`: [`dev/research/regular-mle/contrast/Contrast.lean`](https://github.com/JonasMoss/univariateML/blob/33ad9a17799cd819b5dd0494767da2af58853f70/dev/research/regular-mle/contrast/Contrast.lean)
+- `tactics-meta-infrastructure`: [`dev/lean/Asymptotics.lean`](https://github.com/JonasMoss/univariateML/blob/33ad9a17799cd819b5dd0494767da2af58853f70/dev/lean/Asymptotics.lean)
+- `tactics-meta-infrastructure`: [`dev/lean/Asymptotics/Argmax/Window.lean`](https://github.com/JonasMoss/univariateML/blob/33ad9a17799cd819b5dd0494767da2af58853f70/dev/lean/Asymptotics/Argmax/Window.lean)
+- `tactics-meta-infrastructure`: [`dev/lean/Asymptotics/Basic/AffinityTest.lean`](https://github.com/JonasMoss/univariateML/blob/33ad9a17799cd819b5dd0494767da2af58853f70/dev/lean/Asymptotics/Basic/AffinityTest.lean)

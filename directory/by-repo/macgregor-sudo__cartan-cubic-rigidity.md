@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `93` (out of `105` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/macgregor-sudo__cartan-cubic-rigidity.jsonl.gz` (1.4 KB)
 - **Upstream Git Size:** `415.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T05:10:17Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T06:50:12Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — On Chebyshev's problem and the rigidity of Cartan's cubics.
 
 ## Agent Commands

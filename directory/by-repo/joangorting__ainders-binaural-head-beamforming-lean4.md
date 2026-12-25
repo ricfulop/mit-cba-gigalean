@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/joangorting/ainders-binaural-head-beamforming-lean4
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `0a0174e52a3e93fabdb908805587a2ee056226b5`
+- **Pinned Commit (`main`):** `648fb8a157c2526b849a2bb5968eb9d3e70a7752`
 - **Formal Proof Files:** `21` (out of `31` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/joangorting__ainders-binaural-head-beamforming-lean4.jsonl.gz` (414 B)
-- **Upstream Git Size:** `131.0 KB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-23T14:37:04Z`
+- **Upstream Git Size:** `132.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T07:48:24Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Verified Directivity Ceilings for Binaural Beamforming on a Rigid Spherical Head.
 
 ## Agent Commands
@@ -32,8 +32,8 @@ python3 scripts/gigalean.py fetch joangorting/ainders-binaural-head-beamforming-
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`BinauralHead.lean`](https://github.com/joangorting/ainders-binaural-head-beamforming-lean4/blob/0a0174e52a3e93fabdb908805587a2ee056226b5/BinauralHead.lean)
-- `algebra`: [`BinauralHead/Ceiling.lean`](https://github.com/joangorting/ainders-binaural-head-beamforming-lean4/blob/0a0174e52a3e93fabdb908805587a2ee056226b5/BinauralHead/Ceiling.lean)
-- `algebra`: [`BinauralHead/Certs.lean`](https://github.com/joangorting/ainders-binaural-head-beamforming-lean4/blob/0a0174e52a3e93fabdb908805587a2ee056226b5/BinauralHead/Certs.lean)
-- `logic-foundations`: [`BinauralHead/Modal.lean`](https://github.com/joangorting/ainders-binaural-head-beamforming-lean4/blob/0a0174e52a3e93fabdb908805587a2ee056226b5/BinauralHead/Modal.lean)
-- `tensors-ml-gpu`: [`BinauralHead/SosKernel.lean`](https://github.com/joangorting/ainders-binaural-head-beamforming-lean4/blob/0a0174e52a3e93fabdb908805587a2ee056226b5/BinauralHead/SosKernel.lean)
+- `algebra`: [`BinauralHead.lean`](https://github.com/joangorting/ainders-binaural-head-beamforming-lean4/blob/648fb8a157c2526b849a2bb5968eb9d3e70a7752/BinauralHead.lean)
+- `algebra`: [`BinauralHead/Ceiling.lean`](https://github.com/joangorting/ainders-binaural-head-beamforming-lean4/blob/648fb8a157c2526b849a2bb5968eb9d3e70a7752/BinauralHead/Ceiling.lean)
+- `algebra`: [`BinauralHead/Certs.lean`](https://github.com/joangorting/ainders-binaural-head-beamforming-lean4/blob/648fb8a157c2526b849a2bb5968eb9d3e70a7752/BinauralHead/Certs.lean)
+- `logic-foundations`: [`BinauralHead/Modal.lean`](https://github.com/joangorting/ainders-binaural-head-beamforming-lean4/blob/648fb8a157c2526b849a2bb5968eb9d3e70a7752/BinauralHead/Modal.lean)
+- `tensors-ml-gpu`: [`BinauralHead/SosKernel.lean`](https://github.com/joangorting/ainders-binaural-head-beamforming-lean4/blob/648fb8a157c2526b849a2bb5968eb9d3e70a7752/BinauralHead/SosKernel.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/joangorting/ainders-sound-ciris-ur5e-palomar
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3bdd461e444e9a918fa8bdf97b84681972aa9d49`
+- **Pinned Commit (`main`):** `01acc5c75acc3f49d6a4f2a34cc69074b0abea0b`
 - **Formal Proof Files:** `21` (out of `30` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/joangorting__ainders-sound-ciris-ur5e-palomar.jsonl.gz` (436 B)
-- **Upstream Git Size:** `94.0 KB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-23T01:58:05Z`
+- **Upstream Git Size:** `98.0 KB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T07:48:42Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Sound C-IRIS: Exact Rational-SOS and Lean 4.36.0 Certified Joint Collision-Free and Singularity-Free 6-DOF UR5e Motion P.
 
 ## Agent Commands
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch joangorting/ainders-sound-ciris-ur5e-palomar -
 
 ## Sample Module Links (Pinned SHA)
 
-- `optimization-numerical`: [`SoundCIRIS/CholeskyNat.lean`](https://github.com/joangorting/ainders-sound-ciris-ur5e-palomar/blob/3bdd461e444e9a918fa8bdf97b84681972aa9d49/SoundCIRIS/CholeskyNat.lean)
-- `tensors-ml-gpu`: [`Challenge.lean`](https://github.com/joangorting/ainders-sound-ciris-ur5e-palomar/blob/3bdd461e444e9a918fa8bdf97b84681972aa9d49/Challenge.lean)
-- `tensors-ml-gpu`: [`Solution.lean`](https://github.com/joangorting/ainders-sound-ciris-ur5e-palomar/blob/3bdd461e444e9a918fa8bdf97b84681972aa9d49/Solution.lean)
-- `tensors-ml-gpu`: [`SoundCIRIS.lean`](https://github.com/joangorting/ainders-sound-ciris-ur5e-palomar/blob/3bdd461e444e9a918fa8bdf97b84681972aa9d49/SoundCIRIS.lean)
+- `optimization-numerical`: [`SoundCIRIS/CholeskyNat.lean`](https://github.com/joangorting/ainders-sound-ciris-ur5e-palomar/blob/01acc5c75acc3f49d6a4f2a34cc69074b0abea0b/SoundCIRIS/CholeskyNat.lean)
+- `tensors-ml-gpu`: [`Challenge.lean`](https://github.com/joangorting/ainders-sound-ciris-ur5e-palomar/blob/01acc5c75acc3f49d6a4f2a34cc69074b0abea0b/Challenge.lean)
+- `tensors-ml-gpu`: [`Solution.lean`](https://github.com/joangorting/ainders-sound-ciris-ur5e-palomar/blob/01acc5c75acc3f49d6a4f2a34cc69074b0abea0b/Solution.lean)
+- `tensors-ml-gpu`: [`SoundCIRIS.lean`](https://github.com/joangorting/ainders-sound-ciris-ur5e-palomar/blob/01acc5c75acc3f49d6a4f2a34cc69074b0abea0b/SoundCIRIS.lean)

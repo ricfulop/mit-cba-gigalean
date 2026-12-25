@@ -2,10 +2,10 @@
 
 - **Upstream URL:** https://github.com/intgrah/metalean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `7739a1e4edfded6f2c9fa7f6e98fe4464e694104`
+- **Pinned Commit (`master`):** `24021a672791018107733fd5fe70b2b4810c5675`
 - **Formal Proof Files:** `242` (out of `584` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/intgrah__metalean.jsonl.gz` (3.1 KB)
-- **Upstream Git Size:** `7.61 MB` | **Stars:** `22` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `7.61 MB` | **Stars:** `23` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-25T01:06:49Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
@@ -45,21 +45,21 @@ python3 scripts/gigalean.py fetch intgrah/metalean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Metalean/Checker/Frontend/FieldOrder.lean`](https://github.com/intgrah/metalean/blob/7739a1e4edfded6f2c9fa7f6e98fe4464e694104/Metalean/Checker/Frontend/FieldOrder.lean)
-- `algebra`: [`Metalean/Order/FixedPoint.lean`](https://github.com/intgrah/metalean/blob/7739a1e4edfded6f2c9fa7f6e98fe4464e694104/Metalean/Order/FixedPoint.lean)
-- `algebra`: [`Metalean/Order/OmegaCompletePartialOrder.lean`](https://github.com/intgrah/metalean/blob/7739a1e4edfded6f2c9fa7f6e98fe4464e694104/Metalean/Order/OmegaCompletePartialOrder.lean)
-- `combinatorics`: [`Metalean/Checker/Frontend/Intrinsic/Permutation.lean`](https://github.com/intgrah/metalean/blob/7739a1e4edfded6f2c9fa7f6e98fe4464e694104/Metalean/Checker/Frontend/Intrinsic/Permutation.lean)
-- `computer-science-verification`: [`Metalean/Checker/Export/Parser.lean`](https://github.com/intgrah/metalean/blob/7739a1e4edfded6f2c9fa7f6e98fe4464e694104/Metalean/Checker/Export/Parser.lean)
-- `formalized-papers-general`: [`Main.lean`](https://github.com/intgrah/metalean/blob/7739a1e4edfded6f2c9fa7f6e98fe4464e694104/Main.lean)
-- `formalized-papers-general`: [`Metalean.lean`](https://github.com/intgrah/metalean/blob/7739a1e4edfded6f2c9fa7f6e98fe4464e694104/Metalean.lean)
-- `formalized-papers-general`: [`Metalean/Checker/Acceleration/ByteArray/Observe.lean`](https://github.com/intgrah/metalean/blob/7739a1e4edfded6f2c9fa7f6e98fe4464e694104/Metalean/Checker/Acceleration/ByteArray/Observe.lean)
-- `geometry-topology`: [`Metalean/Injectivity/Fundamental.lean`](https://github.com/intgrah/metalean/blob/7739a1e4edfded6f2c9fa7f6e98fe4464e694104/Metalean/Injectivity/Fundamental.lean)
-- `geometry-topology`: [`Metalean/Normalisation/Fundamental.lean`](https://github.com/intgrah/metalean/blob/7739a1e4edfded6f2c9fa7f6e98fe4464e694104/Metalean/Normalisation/Fundamental.lean)
-- `geometry-topology`: [`Metalean/SetSemantics/Fundamental.lean`](https://github.com/intgrah/metalean/blob/7739a1e4edfded6f2c9fa7f6e98fe4464e694104/Metalean/SetSemantics/Fundamental.lean)
-- `hardware-circuits-zk`: [`Metalean/Syntax/Lookup.lean`](https://github.com/intgrah/metalean/blob/7739a1e4edfded6f2c9fa7f6e98fe4464e694104/Metalean/Syntax/Lookup.lean)
-- `logic-foundations`: [`Metalean/SetTheory/Cardinal/Inaccessible.lean`](https://github.com/intgrah/metalean/blob/7739a1e4edfded6f2c9fa7f6e98fe4464e694104/Metalean/SetTheory/Cardinal/Inaccessible.lean)
-- `logic-foundations`: [`Metalean/SetTheory/ZFC/Aczel.lean`](https://github.com/intgrah/metalean/blob/7739a1e4edfded6f2c9fa7f6e98fe4464e694104/Metalean/SetTheory/ZFC/Aczel.lean)
-- `logic-foundations`: [`Metalean/SetTheory/ZFC/Aczel/Spine.lean`](https://github.com/intgrah/metalean/blob/7739a1e4edfded6f2c9fa7f6e98fe4464e694104/Metalean/SetTheory/ZFC/Aczel/Spine.lean)
-- `number-theory`: [`Metalean/Checker/Acceleration/Nat/Arithmetic.lean`](https://github.com/intgrah/metalean/blob/7739a1e4edfded6f2c9fa7f6e98fe4464e694104/Metalean/Checker/Acceleration/Nat/Arithmetic.lean)
-- `number-theory`: [`Metalean/Checker/UnsafeFast/Acceleration/Nat/Arithmetic.lean`](https://github.com/intgrah/metalean/blob/7739a1e4edfded6f2c9fa7f6e98fe4464e694104/Metalean/Checker/UnsafeFast/Acceleration/Nat/Arithmetic.lean)
-- `number-theory`: [`Metalean/Syntax/Expr/Zeta.lean`](https://github.com/intgrah/metalean/blob/7739a1e4edfded6f2c9fa7f6e98fe4464e694104/Metalean/Syntax/Expr/Zeta.lean)
+- `algebra`: [`Metalean/Checker/Frontend/FieldOrder.lean`](https://github.com/intgrah/metalean/blob/24021a672791018107733fd5fe70b2b4810c5675/Metalean/Checker/Frontend/FieldOrder.lean)
+- `algebra`: [`Metalean/Order/FixedPoint.lean`](https://github.com/intgrah/metalean/blob/24021a672791018107733fd5fe70b2b4810c5675/Metalean/Order/FixedPoint.lean)
+- `algebra`: [`Metalean/Order/OmegaCompletePartialOrder.lean`](https://github.com/intgrah/metalean/blob/24021a672791018107733fd5fe70b2b4810c5675/Metalean/Order/OmegaCompletePartialOrder.lean)
+- `combinatorics`: [`Metalean/Checker/Frontend/Intrinsic/Permutation.lean`](https://github.com/intgrah/metalean/blob/24021a672791018107733fd5fe70b2b4810c5675/Metalean/Checker/Frontend/Intrinsic/Permutation.lean)
+- `computer-science-verification`: [`Metalean/Checker/Export/Parser.lean`](https://github.com/intgrah/metalean/blob/24021a672791018107733fd5fe70b2b4810c5675/Metalean/Checker/Export/Parser.lean)
+- `formalized-papers-general`: [`Main.lean`](https://github.com/intgrah/metalean/blob/24021a672791018107733fd5fe70b2b4810c5675/Main.lean)
+- `formalized-papers-general`: [`Metalean.lean`](https://github.com/intgrah/metalean/blob/24021a672791018107733fd5fe70b2b4810c5675/Metalean.lean)
+- `formalized-papers-general`: [`Metalean/Checker/Acceleration/ByteArray/Observe.lean`](https://github.com/intgrah/metalean/blob/24021a672791018107733fd5fe70b2b4810c5675/Metalean/Checker/Acceleration/ByteArray/Observe.lean)
+- `geometry-topology`: [`Metalean/Injectivity/Fundamental.lean`](https://github.com/intgrah/metalean/blob/24021a672791018107733fd5fe70b2b4810c5675/Metalean/Injectivity/Fundamental.lean)
+- `geometry-topology`: [`Metalean/Normalisation/Fundamental.lean`](https://github.com/intgrah/metalean/blob/24021a672791018107733fd5fe70b2b4810c5675/Metalean/Normalisation/Fundamental.lean)
+- `geometry-topology`: [`Metalean/SetSemantics/Fundamental.lean`](https://github.com/intgrah/metalean/blob/24021a672791018107733fd5fe70b2b4810c5675/Metalean/SetSemantics/Fundamental.lean)
+- `hardware-circuits-zk`: [`Metalean/Syntax/Lookup.lean`](https://github.com/intgrah/metalean/blob/24021a672791018107733fd5fe70b2b4810c5675/Metalean/Syntax/Lookup.lean)
+- `logic-foundations`: [`Metalean/SetTheory/Cardinal/Inaccessible.lean`](https://github.com/intgrah/metalean/blob/24021a672791018107733fd5fe70b2b4810c5675/Metalean/SetTheory/Cardinal/Inaccessible.lean)
+- `logic-foundations`: [`Metalean/SetTheory/ZFC/Aczel.lean`](https://github.com/intgrah/metalean/blob/24021a672791018107733fd5fe70b2b4810c5675/Metalean/SetTheory/ZFC/Aczel.lean)
+- `logic-foundations`: [`Metalean/SetTheory/ZFC/Aczel/Spine.lean`](https://github.com/intgrah/metalean/blob/24021a672791018107733fd5fe70b2b4810c5675/Metalean/SetTheory/ZFC/Aczel/Spine.lean)
+- `number-theory`: [`Metalean/Checker/Acceleration/Nat/Arithmetic.lean`](https://github.com/intgrah/metalean/blob/24021a672791018107733fd5fe70b2b4810c5675/Metalean/Checker/Acceleration/Nat/Arithmetic.lean)
+- `number-theory`: [`Metalean/Checker/UnsafeFast/Acceleration/Nat/Arithmetic.lean`](https://github.com/intgrah/metalean/blob/24021a672791018107733fd5fe70b2b4810c5675/Metalean/Checker/UnsafeFast/Acceleration/Nat/Arithmetic.lean)
+- `number-theory`: [`Metalean/Syntax/Expr/Zeta.lean`](https://github.com/intgrah/metalean/blob/24021a672791018107733fd5fe70b2b4810c5675/Metalean/Syntax/Expr/Zeta.lean)

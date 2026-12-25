@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/joangorting/ainders-dual-phosphorylation-hopf-lean4
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `7f9cc7e09f9ec2cb80ff6810f98bace045c77965`
+- **Pinned Commit (`main`):** `d641ce5b8d95bfaea1d3c23358dc2661b9bd2e15`
 - **Formal Proof Files:** `12` (out of `21` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/joangorting__ainders-dual-phosphorylation-hopf-lean4.jsonl.gz` (297 B)
-- **Upstream Git Size:** `146.0 KB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-24T08:19:07Z`
+- **Upstream Git Size:** `149.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T07:48:44Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Parameter-Rich Hurwitz Stability, Mass-Action Spectral Exclusion, and a GMA Spectral Hopf Witness for Three-Intermediate.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch joangorting/ainders-dual-phosphorylation-hopf-
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`Challenge.lean`](https://github.com/joangorting/ainders-dual-phosphorylation-hopf-lean4/blob/7f9cc7e09f9ec2cb80ff6810f98bace045c77965/Challenge.lean)
-- `analysis`: [`HopfCRNT.lean`](https://github.com/joangorting/ainders-dual-phosphorylation-hopf-lean4/blob/7f9cc7e09f9ec2cb80ff6810f98bace045c77965/HopfCRNT.lean)
-- `analysis`: [`HopfCRNT/CertG1.lean`](https://github.com/joangorting/ainders-dual-phosphorylation-hopf-lean4/blob/7f9cc7e09f9ec2cb80ff6810f98bace045c77965/HopfCRNT/CertG1.lean)
+- `analysis`: [`Challenge.lean`](https://github.com/joangorting/ainders-dual-phosphorylation-hopf-lean4/blob/d641ce5b8d95bfaea1d3c23358dc2661b9bd2e15/Challenge.lean)
+- `analysis`: [`HopfCRNT.lean`](https://github.com/joangorting/ainders-dual-phosphorylation-hopf-lean4/blob/d641ce5b8d95bfaea1d3c23358dc2661b9bd2e15/HopfCRNT.lean)
+- `analysis`: [`HopfCRNT/CertG1.lean`](https://github.com/joangorting/ainders-dual-phosphorylation-hopf-lean4/blob/d641ce5b8d95bfaea1d3c23358dc2661b9bd2e15/HopfCRNT/CertG1.lean)

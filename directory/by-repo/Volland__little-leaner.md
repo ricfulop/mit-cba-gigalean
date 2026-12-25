@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `590f325d68bf6fdc8235aff56a1b3b45a9a3ce11`
 - **Formal Proof Files:** `86` (out of `178` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Volland__little-leaner.jsonl.gz` (969 B)
-- **Upstream Git Size:** `1.35 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.35 MB` | **Stars:** `5` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-08T12:59:11Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

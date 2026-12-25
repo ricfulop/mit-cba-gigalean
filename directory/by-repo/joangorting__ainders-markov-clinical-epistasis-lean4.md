@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/joangorting/ainders-markov-clinical-epistasis-lean4
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `de1491be3030144ae3331a7465bbf2b90bc3d3f0`
+- **Pinned Commit (`main`):** `f1d829c8f78933678cdc80b3619a14733aa5ea4a`
 - **Formal Proof Files:** `11` (out of `19` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/joangorting__ainders-markov-clinical-epistasis-lean4.jsonl.gz` (302 B)
-- **Upstream Git Size:** `58.0 KB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-23T05:35:17Z`
+- **Upstream Git Size:** `60.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T07:48:41Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — DK10 MarkovClinical: Certified Degree-Optimal Markov Bases, Exact Markov Degrees, and Sharp Positive-Margin Fiber-Connec.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch joangorting/ainders-markov-clinical-epistasis-
 
 ## Sample Module Links (Pinned SHA)
 
-- `probability-statistics`: [`Challenge.lean`](https://github.com/joangorting/ainders-markov-clinical-epistasis-lean4/blob/de1491be3030144ae3331a7465bbf2b90bc3d3f0/Challenge.lean)
-- `probability-statistics`: [`MarkovClinical.lean`](https://github.com/joangorting/ainders-markov-clinical-epistasis-lean4/blob/de1491be3030144ae3331a7465bbf2b90bc3d3f0/MarkovClinical.lean)
-- `probability-statistics`: [`MarkovClinical/Core.lean`](https://github.com/joangorting/ainders-markov-clinical-epistasis-lean4/blob/de1491be3030144ae3331a7465bbf2b90bc3d3f0/MarkovClinical/Core.lean)
+- `probability-statistics`: [`Challenge.lean`](https://github.com/joangorting/ainders-markov-clinical-epistasis-lean4/blob/f1d829c8f78933678cdc80b3619a14733aa5ea4a/Challenge.lean)
+- `probability-statistics`: [`MarkovClinical.lean`](https://github.com/joangorting/ainders-markov-clinical-epistasis-lean4/blob/f1d829c8f78933678cdc80b3619a14733aa5ea4a/MarkovClinical.lean)
+- `probability-statistics`: [`MarkovClinical/Core.lean`](https://github.com/joangorting/ainders-markov-clinical-epistasis-lean4/blob/f1d829c8f78933678cdc80b3619a14733aa5ea4a/MarkovClinical/Core.lean)

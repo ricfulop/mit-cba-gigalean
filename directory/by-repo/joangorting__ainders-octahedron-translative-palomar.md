@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/joangorting/ainders-octahedron-translative-palomar
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `00c02be3c95cd070de739cb606ba8c74fc795bd7`
+- **Pinned Commit (`main`):** `65fd61251f0882686e307724f3787fac0f2c9e08`
 - **Formal Proof Files:** `41` (out of `49` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/joangorting__ainders-octahedron-translative-palomar.jsonl.gz` (646 B)
 - **Upstream Git Size:** `2.69 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-22T19:50:09Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T07:48:39Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Upper Bound on the 3D Translative Packing Density of the Regular Octahedron (delta_T(Oct) <= 950481232 / 1000000000).
 
 ## Agent Commands
@@ -34,11 +34,11 @@ python3 scripts/gigalean.py fetch joangorting/ainders-octahedron-translative-pal
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`Octahedron/HermiteFourier.lean`](https://github.com/joangorting/ainders-octahedron-translative-palomar/blob/00c02be3c95cd070de739cb606ba8c74fc795bd7/Octahedron/HermiteFourier.lean)
-- `linear-representation`: [`Octahedron/GramCore.lean`](https://github.com/joangorting/ainders-octahedron-translative-palomar/blob/00c02be3c95cd070de739cb606ba8c74fc795bd7/Octahedron/GramCore.lean)
-- `linear-representation`: [`Octahedron/GramTail.lean`](https://github.com/joangorting/ainders-octahedron-translative-palomar/blob/00c02be3c95cd070de739cb606ba8c74fc795bd7/Octahedron/GramTail.lean)
-- `linear-representation`: [`Octahedron/GramW.lean`](https://github.com/joangorting/ainders-octahedron-translative-palomar/blob/00c02be3c95cd070de739cb606ba8c74fc795bd7/Octahedron/GramW.lean)
-- `optimization-numerical`: [`Octahedron/CholeskyNat.lean`](https://github.com/joangorting/ainders-octahedron-translative-palomar/blob/00c02be3c95cd070de739cb606ba8c74fc795bd7/Octahedron/CholeskyNat.lean)
-- `theoretical-physics-quantum-gravity`: [`Challenge.lean`](https://github.com/joangorting/ainders-octahedron-translative-palomar/blob/00c02be3c95cd070de739cb606ba8c74fc795bd7/Challenge.lean)
-- `theoretical-physics-quantum-gravity`: [`Octahedron.lean`](https://github.com/joangorting/ainders-octahedron-translative-palomar/blob/00c02be3c95cd070de739cb606ba8c74fc795bd7/Octahedron.lean)
-- `theoretical-physics-quantum-gravity`: [`Octahedron/BernBridge.lean`](https://github.com/joangorting/ainders-octahedron-translative-palomar/blob/00c02be3c95cd070de739cb606ba8c74fc795bd7/Octahedron/BernBridge.lean)
+- `analysis`: [`Octahedron/HermiteFourier.lean`](https://github.com/joangorting/ainders-octahedron-translative-palomar/blob/65fd61251f0882686e307724f3787fac0f2c9e08/Octahedron/HermiteFourier.lean)
+- `linear-representation`: [`Octahedron/GramCore.lean`](https://github.com/joangorting/ainders-octahedron-translative-palomar/blob/65fd61251f0882686e307724f3787fac0f2c9e08/Octahedron/GramCore.lean)
+- `linear-representation`: [`Octahedron/GramTail.lean`](https://github.com/joangorting/ainders-octahedron-translative-palomar/blob/65fd61251f0882686e307724f3787fac0f2c9e08/Octahedron/GramTail.lean)
+- `linear-representation`: [`Octahedron/GramW.lean`](https://github.com/joangorting/ainders-octahedron-translative-palomar/blob/65fd61251f0882686e307724f3787fac0f2c9e08/Octahedron/GramW.lean)
+- `optimization-numerical`: [`Octahedron/CholeskyNat.lean`](https://github.com/joangorting/ainders-octahedron-translative-palomar/blob/65fd61251f0882686e307724f3787fac0f2c9e08/Octahedron/CholeskyNat.lean)
+- `theoretical-physics-quantum-gravity`: [`Challenge.lean`](https://github.com/joangorting/ainders-octahedron-translative-palomar/blob/65fd61251f0882686e307724f3787fac0f2c9e08/Challenge.lean)
+- `theoretical-physics-quantum-gravity`: [`Octahedron.lean`](https://github.com/joangorting/ainders-octahedron-translative-palomar/blob/65fd61251f0882686e307724f3787fac0f2c9e08/Octahedron.lean)
+- `theoretical-physics-quantum-gravity`: [`Octahedron/BernBridge.lean`](https://github.com/joangorting/ainders-octahedron-translative-palomar/blob/65fd61251f0882686e307724f3787fac0f2c9e08/Octahedron/BernBridge.lean)

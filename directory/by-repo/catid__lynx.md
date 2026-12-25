@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/catid/lynx
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `641011333271816b308d8e105d50c26fc8ad1cfd`
-- **Formal Proof Files:** `12` (out of `265` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `797335ca673d6db5e56ad47b0a4bc4526f7b7a32`
+- **Formal Proof Files:** `12` (out of `272` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/catid__lynx.jsonl.gz` (357 B)
-- **Upstream Git Size:** `22.09 MB` | **Stars:** `1` | **License:** `BSD-3-Clause`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T03:36:38Z`
+- **Upstream Git Size:** `22.83 MB` | **Stars:** `1` | **License:** `BSD-3-Clause`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T10:32:59Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — TransposedParityMds.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch catid/lynx --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `linear-representation`: [`proofs/transposed_parity_mds/AxiomAudit.lean`](https://github.com/catid/lynx/blob/641011333271816b308d8e105d50c26fc8ad1cfd/proofs/transposed_parity_mds/AxiomAudit.lean)
-- `linear-representation`: [`proofs/transposed_parity_mds/Challenge.lean`](https://github.com/catid/lynx/blob/641011333271816b308d8e105d50c26fc8ad1cfd/proofs/transposed_parity_mds/Challenge.lean)
-- `linear-representation`: [`proofs/transposed_parity_mds/Solution.lean`](https://github.com/catid/lynx/blob/641011333271816b308d8e105d50c26fc8ad1cfd/proofs/transposed_parity_mds/Solution.lean)
-- `optimization-numerical`: [`proofs/transposed_parity_mds/TransposedParityMds/EigenvalueObstruction.lean`](https://github.com/catid/lynx/blob/641011333271816b308d8e105d50c26fc8ad1cfd/proofs/transposed_parity_mds/TransposedParityMds/EigenvalueObstruction.lean)
+- `linear-representation`: [`proofs/transposed_parity_mds/AxiomAudit.lean`](https://github.com/catid/lynx/blob/797335ca673d6db5e56ad47b0a4bc4526f7b7a32/proofs/transposed_parity_mds/AxiomAudit.lean)
+- `linear-representation`: [`proofs/transposed_parity_mds/Challenge.lean`](https://github.com/catid/lynx/blob/797335ca673d6db5e56ad47b0a4bc4526f7b7a32/proofs/transposed_parity_mds/Challenge.lean)
+- `linear-representation`: [`proofs/transposed_parity_mds/Solution.lean`](https://github.com/catid/lynx/blob/797335ca673d6db5e56ad47b0a4bc4526f7b7a32/proofs/transposed_parity_mds/Solution.lean)
+- `optimization-numerical`: [`proofs/transposed_parity_mds/TransposedParityMds/EigenvalueObstruction.lean`](https://github.com/catid/lynx/blob/797335ca673d6db5e56ad47b0a4bc4526f7b7a32/proofs/transposed_parity_mds/TransposedParityMds/EigenvalueObstruction.lean)

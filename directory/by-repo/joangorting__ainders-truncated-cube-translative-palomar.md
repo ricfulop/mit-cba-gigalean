@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/joangorting/ainders-truncated-cube-translative-palomar
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `729799d0c89bf00cb423de5de43d1aca81af81f3`
+- **Pinned Commit (`main`):** `ab79c3c480179e41344e7015f23b1871abf74b71`
 - **Formal Proof Files:** `38` (out of `46` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/joangorting__ainders-truncated-cube-translative-palomar.jsonl.gz` (618 B)
-- **Upstream Git Size:** `4.39 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-22T18:37:31Z`
+- **Upstream Git Size:** `4.40 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T07:48:44Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Upper Bound on the 3D Translative Packing Density of the Regular Truncated Cube (delta_T(TC) <= 976556065 / 1000000000).
 
 ## Agent Commands
@@ -34,10 +34,10 @@ python3 scripts/gigalean.py fetch joangorting/ainders-truncated-cube-translative
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`TruncatedCube/HermiteFourier.lean`](https://github.com/joangorting/ainders-truncated-cube-translative-palomar/blob/729799d0c89bf00cb423de5de43d1aca81af81f3/TruncatedCube/HermiteFourier.lean)
-- `linear-representation`: [`TruncatedCube/GramCore.lean`](https://github.com/joangorting/ainders-truncated-cube-translative-palomar/blob/729799d0c89bf00cb423de5de43d1aca81af81f3/TruncatedCube/GramCore.lean)
-- `linear-representation`: [`TruncatedCube/GramW.lean`](https://github.com/joangorting/ainders-truncated-cube-translative-palomar/blob/729799d0c89bf00cb423de5de43d1aca81af81f3/TruncatedCube/GramW.lean)
-- `optimization-numerical`: [`TruncatedCube/CholeskyNat.lean`](https://github.com/joangorting/ainders-truncated-cube-translative-palomar/blob/729799d0c89bf00cb423de5de43d1aca81af81f3/TruncatedCube/CholeskyNat.lean)
-- `theoretical-physics-quantum-gravity`: [`Challenge.lean`](https://github.com/joangorting/ainders-truncated-cube-translative-palomar/blob/729799d0c89bf00cb423de5de43d1aca81af81f3/Challenge.lean)
-- `theoretical-physics-quantum-gravity`: [`Solution.lean`](https://github.com/joangorting/ainders-truncated-cube-translative-palomar/blob/729799d0c89bf00cb423de5de43d1aca81af81f3/Solution.lean)
-- `theoretical-physics-quantum-gravity`: [`TruncatedCube.lean`](https://github.com/joangorting/ainders-truncated-cube-translative-palomar/blob/729799d0c89bf00cb423de5de43d1aca81af81f3/TruncatedCube.lean)
+- `analysis`: [`TruncatedCube/HermiteFourier.lean`](https://github.com/joangorting/ainders-truncated-cube-translative-palomar/blob/ab79c3c480179e41344e7015f23b1871abf74b71/TruncatedCube/HermiteFourier.lean)
+- `linear-representation`: [`TruncatedCube/GramCore.lean`](https://github.com/joangorting/ainders-truncated-cube-translative-palomar/blob/ab79c3c480179e41344e7015f23b1871abf74b71/TruncatedCube/GramCore.lean)
+- `linear-representation`: [`TruncatedCube/GramW.lean`](https://github.com/joangorting/ainders-truncated-cube-translative-palomar/blob/ab79c3c480179e41344e7015f23b1871abf74b71/TruncatedCube/GramW.lean)
+- `optimization-numerical`: [`TruncatedCube/CholeskyNat.lean`](https://github.com/joangorting/ainders-truncated-cube-translative-palomar/blob/ab79c3c480179e41344e7015f23b1871abf74b71/TruncatedCube/CholeskyNat.lean)
+- `theoretical-physics-quantum-gravity`: [`Challenge.lean`](https://github.com/joangorting/ainders-truncated-cube-translative-palomar/blob/ab79c3c480179e41344e7015f23b1871abf74b71/Challenge.lean)
+- `theoretical-physics-quantum-gravity`: [`Solution.lean`](https://github.com/joangorting/ainders-truncated-cube-translative-palomar/blob/ab79c3c480179e41344e7015f23b1871abf74b71/Solution.lean)
+- `theoretical-physics-quantum-gravity`: [`TruncatedCube.lean`](https://github.com/joangorting/ainders-truncated-cube-translative-palomar/blob/ab79c3c480179e41344e7015f23b1871abf74b71/TruncatedCube.lean)

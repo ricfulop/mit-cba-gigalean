@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `168` (out of `180` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/macgregor-sudo__entangled-quantum-loops.jsonl.gz` (2.3 KB)
 - **Upstream Git Size:** `674.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T05:10:32Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T07:10:37Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — On entangled quantum loops and the Cayley plane.
 
 ## Agent Commands

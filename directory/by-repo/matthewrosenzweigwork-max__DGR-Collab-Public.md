@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `7445bf2d307457c49155c388455cf236e612b22f`
 - **Formal Proof Files:** `4,126` (out of `4,271` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/matthewrosenzweigwork-max__DGR-Collab-Public.jsonl.gz` (49.7 KB)
-- **Upstream Git Size:** `21.47 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Upstream Git Size:** `21.48 MB` | **Stars:** `2` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T06:14:58Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The mean-field limit of the log Sobolev constant.
 

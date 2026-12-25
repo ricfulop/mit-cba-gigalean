@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/stave-lang/stave
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f6febca1bc6b9c65aee0eb4267acc72b8d4bd78e`
-- **Formal Proof Files:** `227` (out of `5,485` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `784db15e438ac3e45f5d7cd7874b4c130010e929`
+- **Formal Proof Files:** `227` (out of `5,723` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/stave-lang__stave.jsonl.gz` (2.3 KB)
-- **Upstream Git Size:** `32.21 MB` | **Stars:** `7` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T23:44:15Z`
+- **Upstream Git Size:** `34.00 MB` | **Stars:** `7` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T10:05:35Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -33,12 +33,12 @@ python3 scripts/gigalean.py fetch stave-lang/stave --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`formal/Core/Hash.lean`](https://github.com/stave-lang/stave/blob/f6febca1bc6b9c65aee0eb4267acc72b8d4bd78e/formal/Core/Hash.lean)
-- `computer-science-verification`: [`formal/Core/HashCut.lean`](https://github.com/stave-lang/stave/blob/f6febca1bc6b9c65aee0eb4267acc72b8d4bd78e/formal/Core/HashCut.lean)
-- `computer-science-verification`: [`formal/Core/HashMisuse.lean`](https://github.com/stave-lang/stave/blob/f6febca1bc6b9c65aee0eb4267acc72b8d4bd78e/formal/Core/HashMisuse.lean)
-- `formalized-papers-general`: [`formal/StaveCore/Examples/Reject.lean`](https://github.com/stave-lang/stave/blob/f6febca1bc6b9c65aee0eb4267acc72b8d4bd78e/formal/StaveCore/Examples/Reject.lean)
-- `formalized-papers-general`: [`formal/StaveCore/Examples/TyTac.lean`](https://github.com/stave-lang/stave/blob/f6febca1bc6b9c65aee0eb4267acc72b8d4bd78e/formal/StaveCore/Examples/TyTac.lean)
-- `measure-dynamics`: [`formal/Invariants/Flow.lean`](https://github.com/stave-lang/stave/blob/f6febca1bc6b9c65aee0eb4267acc72b8d4bd78e/formal/Invariants/Flow.lean)
-- `tensors-ml-gpu`: [`formal/Axioms.lean`](https://github.com/stave-lang/stave/blob/f6febca1bc6b9c65aee0eb4267acc72b8d4bd78e/formal/Axioms.lean)
-- `tensors-ml-gpu`: [`formal/Boundary.lean`](https://github.com/stave-lang/stave/blob/f6febca1bc6b9c65aee0eb4267acc72b8d4bd78e/formal/Boundary.lean)
-- `tensors-ml-gpu`: [`formal/Boundary/Accepts.lean`](https://github.com/stave-lang/stave/blob/f6febca1bc6b9c65aee0eb4267acc72b8d4bd78e/formal/Boundary/Accepts.lean)
+- `computer-science-verification`: [`formal/Core/Hash.lean`](https://github.com/stave-lang/stave/blob/784db15e438ac3e45f5d7cd7874b4c130010e929/formal/Core/Hash.lean)
+- `computer-science-verification`: [`formal/Core/HashCut.lean`](https://github.com/stave-lang/stave/blob/784db15e438ac3e45f5d7cd7874b4c130010e929/formal/Core/HashCut.lean)
+- `computer-science-verification`: [`formal/Core/HashMisuse.lean`](https://github.com/stave-lang/stave/blob/784db15e438ac3e45f5d7cd7874b4c130010e929/formal/Core/HashMisuse.lean)
+- `formalized-papers-general`: [`formal/StaveCore/Examples/Reject.lean`](https://github.com/stave-lang/stave/blob/784db15e438ac3e45f5d7cd7874b4c130010e929/formal/StaveCore/Examples/Reject.lean)
+- `formalized-papers-general`: [`formal/StaveCore/Examples/TyTac.lean`](https://github.com/stave-lang/stave/blob/784db15e438ac3e45f5d7cd7874b4c130010e929/formal/StaveCore/Examples/TyTac.lean)
+- `measure-dynamics`: [`formal/Invariants/Flow.lean`](https://github.com/stave-lang/stave/blob/784db15e438ac3e45f5d7cd7874b4c130010e929/formal/Invariants/Flow.lean)
+- `tensors-ml-gpu`: [`formal/Axioms.lean`](https://github.com/stave-lang/stave/blob/784db15e438ac3e45f5d7cd7874b4c130010e929/formal/Axioms.lean)
+- `tensors-ml-gpu`: [`formal/Boundary.lean`](https://github.com/stave-lang/stave/blob/784db15e438ac3e45f5d7cd7874b4c130010e929/formal/Boundary.lean)
+- `tensors-ml-gpu`: [`formal/Boundary/Accepts.lean`](https://github.com/stave-lang/stave/blob/784db15e438ac3e45f5d7cd7874b4c130010e929/formal/Boundary/Accepts.lean)

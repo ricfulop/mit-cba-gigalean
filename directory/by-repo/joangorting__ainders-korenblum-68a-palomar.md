@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/joangorting/ainders-korenblum-68a-palomar
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `aab670252e15acedeefa7036daa9fdb853617a6f`
-- **Formal Proof Files:** `16` (out of `25` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `60d79cce2179c336fcdde98471a03745063ae9d8`
+- **Formal Proof Files:** `16` (out of `26` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/joangorting__ainders-korenblum-68a-palomar.jsonl.gz` (401 B)
-- **Upstream Git Size:** `120.0 KB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-22T23:09:55Z`
+- **Upstream Git Size:** `122.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T07:48:11Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Korenblum68a: Machine-Checked Bounds 211/400 <= C_68 <= 1/sqrt(2) on Korenblum's Constant.
 
 ## Agent Commands
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch joangorting/ainders-korenblum-68a-palomar --de
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`Challenge.lean`](https://github.com/joangorting/ainders-korenblum-68a-palomar/blob/aab670252e15acedeefa7036daa9fdb853617a6f/Challenge.lean)
-- `tactics-meta-infrastructure`: [`Korenblum68a.lean`](https://github.com/joangorting/ainders-korenblum-68a-palomar/blob/aab670252e15acedeefa7036daa9fdb853617a6f/Korenblum68a.lean)
-- `tactics-meta-infrastructure`: [`Korenblum68a/BlockCheckers.lean`](https://github.com/joangorting/ainders-korenblum-68a-palomar/blob/aab670252e15acedeefa7036daa9fdb853617a6f/Korenblum68a/BlockCheckers.lean)
-- `tensors-ml-gpu`: [`Korenblum68a/KernelIneq.lean`](https://github.com/joangorting/ainders-korenblum-68a-palomar/blob/aab670252e15acedeefa7036daa9fdb853617a6f/Korenblum68a/KernelIneq.lean)
+- `tactics-meta-infrastructure`: [`Challenge.lean`](https://github.com/joangorting/ainders-korenblum-68a-palomar/blob/60d79cce2179c336fcdde98471a03745063ae9d8/Challenge.lean)
+- `tactics-meta-infrastructure`: [`Korenblum68a.lean`](https://github.com/joangorting/ainders-korenblum-68a-palomar/blob/60d79cce2179c336fcdde98471a03745063ae9d8/Korenblum68a.lean)
+- `tactics-meta-infrastructure`: [`Korenblum68a/BlockCheckers.lean`](https://github.com/joangorting/ainders-korenblum-68a-palomar/blob/60d79cce2179c336fcdde98471a03745063ae9d8/Korenblum68a/BlockCheckers.lean)
+- `tensors-ml-gpu`: [`Korenblum68a/KernelIneq.lean`](https://github.com/joangorting/ainders-korenblum-68a-palomar/blob/60d79cce2179c336fcdde98471a03745063ae9d8/Korenblum68a/KernelIneq.lean)

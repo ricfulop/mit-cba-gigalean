@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/joangorting/ainders-tetrahedron-translative-palomar
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ddef4fb033bf03bdf1c40950f9eba33886c5857e`
+- **Pinned Commit (`main`):** `a77b5cfcc72d73f662d4ac92bd23043383a59105`
 - **Formal Proof Files:** `38` (out of `46` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/joangorting__ainders-tetrahedron-translative-palomar.jsonl.gz` (596 B)
 - **Upstream Git Size:** `2.51 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-22T15:44:50Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T07:48:46Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Upper Bound on the 3D Translative Packing Density of the Regular Tetrahedron (delta_T(T) <= 367565074 / 1000000000).
 
 ## Agent Commands
@@ -34,10 +34,10 @@ python3 scripts/gigalean.py fetch joangorting/ainders-tetrahedron-translative-pa
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`Tet/HermiteFourier.lean`](https://github.com/joangorting/ainders-tetrahedron-translative-palomar/blob/ddef4fb033bf03bdf1c40950f9eba33886c5857e/Tet/HermiteFourier.lean)
-- `linear-representation`: [`Tet/GramCore.lean`](https://github.com/joangorting/ainders-tetrahedron-translative-palomar/blob/ddef4fb033bf03bdf1c40950f9eba33886c5857e/Tet/GramCore.lean)
-- `linear-representation`: [`Tet/GramW.lean`](https://github.com/joangorting/ainders-tetrahedron-translative-palomar/blob/ddef4fb033bf03bdf1c40950f9eba33886c5857e/Tet/GramW.lean)
-- `optimization-numerical`: [`Tet/CholeskyNat.lean`](https://github.com/joangorting/ainders-tetrahedron-translative-palomar/blob/ddef4fb033bf03bdf1c40950f9eba33886c5857e/Tet/CholeskyNat.lean)
-- `theoretical-physics-quantum-gravity`: [`Challenge.lean`](https://github.com/joangorting/ainders-tetrahedron-translative-palomar/blob/ddef4fb033bf03bdf1c40950f9eba33886c5857e/Challenge.lean)
-- `theoretical-physics-quantum-gravity`: [`Solution.lean`](https://github.com/joangorting/ainders-tetrahedron-translative-palomar/blob/ddef4fb033bf03bdf1c40950f9eba33886c5857e/Solution.lean)
-- `theoretical-physics-quantum-gravity`: [`Tet.lean`](https://github.com/joangorting/ainders-tetrahedron-translative-palomar/blob/ddef4fb033bf03bdf1c40950f9eba33886c5857e/Tet.lean)
+- `analysis`: [`Tet/HermiteFourier.lean`](https://github.com/joangorting/ainders-tetrahedron-translative-palomar/blob/a77b5cfcc72d73f662d4ac92bd23043383a59105/Tet/HermiteFourier.lean)
+- `linear-representation`: [`Tet/GramCore.lean`](https://github.com/joangorting/ainders-tetrahedron-translative-palomar/blob/a77b5cfcc72d73f662d4ac92bd23043383a59105/Tet/GramCore.lean)
+- `linear-representation`: [`Tet/GramW.lean`](https://github.com/joangorting/ainders-tetrahedron-translative-palomar/blob/a77b5cfcc72d73f662d4ac92bd23043383a59105/Tet/GramW.lean)
+- `optimization-numerical`: [`Tet/CholeskyNat.lean`](https://github.com/joangorting/ainders-tetrahedron-translative-palomar/blob/a77b5cfcc72d73f662d4ac92bd23043383a59105/Tet/CholeskyNat.lean)
+- `theoretical-physics-quantum-gravity`: [`Challenge.lean`](https://github.com/joangorting/ainders-tetrahedron-translative-palomar/blob/a77b5cfcc72d73f662d4ac92bd23043383a59105/Challenge.lean)
+- `theoretical-physics-quantum-gravity`: [`Solution.lean`](https://github.com/joangorting/ainders-tetrahedron-translative-palomar/blob/a77b5cfcc72d73f662d4ac92bd23043383a59105/Solution.lean)
+- `theoretical-physics-quantum-gravity`: [`Tet.lean`](https://github.com/joangorting/ainders-tetrahedron-translative-palomar/blob/a77b5cfcc72d73f662d4ac92bd23043383a59105/Tet.lean)

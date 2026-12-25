@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/jjtripodo-lgtm/oracle-ordered-counts-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `7bf9b02be50bbac993e99536feaf3207fd12e96a`
+- **Pinned Commit (`main`):** `3f7a42516565738a2753f3043cf0dbb8bdf130f3`
 - **Formal Proof Files:** `31` (out of `40` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jjtripodo-lgtm__oracle-ordered-counts-lean.jsonl.gz` (626 B)
-- **Upstream Git Size:** `167.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-24T16:33:40Z`
+- **Upstream Git Size:** `171.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T07:42:16Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Two count windows determine a hidden Markov generator.
 
 ## Agent Commands
@@ -32,11 +32,11 @@ python3 scripts/gigalean.py fetch jjtripodo-lgtm/oracle-ordered-counts-lean --de
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Solution/ActualRankTransportModule.lean`](https://github.com/jjtripodo-lgtm/oracle-ordered-counts-lean/blob/7bf9b02be50bbac993e99536feaf3207fd12e96a/Solution/ActualRankTransportModule.lean)
-- `algebra`: [`Solution/FourPencilRegularityModule.lean`](https://github.com/jjtripodo-lgtm/oracle-ordered-counts-lean/blob/7bf9b02be50bbac993e99536feaf3207fd12e96a/Solution/FourPencilRegularityModule.lean)
-- `probability-statistics`: [`Challenge.lean`](https://github.com/jjtripodo-lgtm/oracle-ordered-counts-lean/blob/7bf9b02be50bbac993e99536feaf3207fd12e96a/Challenge.lean)
-- `probability-statistics`: [`Solution.lean`](https://github.com/jjtripodo-lgtm/oracle-ordered-counts-lean/blob/7bf9b02be50bbac993e99536feaf3207fd12e96a/Solution.lean)
-- `probability-statistics`: [`Solution/ActualCutoffCap.lean`](https://github.com/jjtripodo-lgtm/oracle-ordered-counts-lean/blob/7bf9b02be50bbac993e99536feaf3207fd12e96a/Solution/ActualCutoffCap.lean)
-- `theoretical-physics-quantum-gravity`: [`Solution/ActualChartGauge.lean`](https://github.com/jjtripodo-lgtm/oracle-ordered-counts-lean/blob/7bf9b02be50bbac993e99536feaf3207fd12e96a/Solution/ActualChartGauge.lean)
-- `theoretical-physics-quantum-gravity`: [`Solution/ChartLocalGauge.lean`](https://github.com/jjtripodo-lgtm/oracle-ordered-counts-lean/blob/7bf9b02be50bbac993e99536feaf3207fd12e96a/Solution/ChartLocalGauge.lean)
-- `theoretical-physics-quantum-gravity`: [`Solution/LocalGauge.lean`](https://github.com/jjtripodo-lgtm/oracle-ordered-counts-lean/blob/7bf9b02be50bbac993e99536feaf3207fd12e96a/Solution/LocalGauge.lean)
+- `algebra`: [`Solution/ActualRankTransportModule.lean`](https://github.com/jjtripodo-lgtm/oracle-ordered-counts-lean/blob/3f7a42516565738a2753f3043cf0dbb8bdf130f3/Solution/ActualRankTransportModule.lean)
+- `algebra`: [`Solution/FourPencilRegularityModule.lean`](https://github.com/jjtripodo-lgtm/oracle-ordered-counts-lean/blob/3f7a42516565738a2753f3043cf0dbb8bdf130f3/Solution/FourPencilRegularityModule.lean)
+- `probability-statistics`: [`Challenge.lean`](https://github.com/jjtripodo-lgtm/oracle-ordered-counts-lean/blob/3f7a42516565738a2753f3043cf0dbb8bdf130f3/Challenge.lean)
+- `probability-statistics`: [`Solution.lean`](https://github.com/jjtripodo-lgtm/oracle-ordered-counts-lean/blob/3f7a42516565738a2753f3043cf0dbb8bdf130f3/Solution.lean)
+- `probability-statistics`: [`Solution/ActualCutoffCap.lean`](https://github.com/jjtripodo-lgtm/oracle-ordered-counts-lean/blob/3f7a42516565738a2753f3043cf0dbb8bdf130f3/Solution/ActualCutoffCap.lean)
+- `theoretical-physics-quantum-gravity`: [`Solution/ActualChartGauge.lean`](https://github.com/jjtripodo-lgtm/oracle-ordered-counts-lean/blob/3f7a42516565738a2753f3043cf0dbb8bdf130f3/Solution/ActualChartGauge.lean)
+- `theoretical-physics-quantum-gravity`: [`Solution/ChartLocalGauge.lean`](https://github.com/jjtripodo-lgtm/oracle-ordered-counts-lean/blob/3f7a42516565738a2753f3043cf0dbb8bdf130f3/Solution/ChartLocalGauge.lean)
+- `theoretical-physics-quantum-gravity`: [`Solution/LocalGauge.lean`](https://github.com/jjtripodo-lgtm/oracle-ordered-counts-lean/blob/3f7a42516565738a2753f3043cf0dbb8bdf130f3/Solution/LocalGauge.lean)

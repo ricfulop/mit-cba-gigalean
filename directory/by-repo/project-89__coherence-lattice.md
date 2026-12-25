@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `1e673812bb50a6284df8d13dd5aeaa1b5f62dba7`
 - **Formal Proof Files:** `12` (out of `1,099` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/project-89__coherence-lattice.jsonl.gz` (345 B)
-- **Upstream Git Size:** `172.38 MB` | **Stars:** `35` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `172.38 MB` | **Stars:** `36` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T00:31:52Z`
 - **Notes:** Project 89 Coherence Lattice (polyglot JS/Lean repository with Foundation submodule).
 

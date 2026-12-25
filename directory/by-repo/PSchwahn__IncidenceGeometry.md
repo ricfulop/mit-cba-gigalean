@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `886de30f0da78ad8e18d5ea1cf148a429c352c51`
 - **Formal Proof Files:** `10` (out of `14` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/PSchwahn__IncidenceGeometry.jsonl.gz` (327 B)
-- **Upstream Git Size:** `62.0 KB` | **Stars:** `0` | **License:** `Unknown`
+- **Upstream Git Size:** `62.0 KB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.24.0-rc1` | **Last Pushed:** `2025-10-11T16:51:03Z`
 - **Notes:** Auto-discovered via Lean Zulip (#maths).
 

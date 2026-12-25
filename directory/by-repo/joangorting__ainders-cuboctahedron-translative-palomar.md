@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/joangorting/ainders-cuboctahedron-translative-palomar
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `835a1817f7e5f531f1fbe2b19062e2d828890561`
+- **Pinned Commit (`main`):** `3ff6155a1bdb2613ae02728971f592bcebf8fdd5`
 - **Formal Proof Files:** `38` (out of `46` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/joangorting__ainders-cuboctahedron-translative-palomar.jsonl.gz` (619 B)
 - **Upstream Git Size:** `2.51 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-23T01:15:24Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T07:48:43Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Upper Bound on the 3D Translative Packing Density of the Regular Cuboctahedron (delta_T(CO) <= 918912684 / 1000000000).
 
 ## Agent Commands
@@ -34,10 +34,10 @@ python3 scripts/gigalean.py fetch joangorting/ainders-cuboctahedron-translative-
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`Cuboctahedron/HermiteFourier.lean`](https://github.com/joangorting/ainders-cuboctahedron-translative-palomar/blob/835a1817f7e5f531f1fbe2b19062e2d828890561/Cuboctahedron/HermiteFourier.lean)
-- `linear-representation`: [`Cuboctahedron/GramCore.lean`](https://github.com/joangorting/ainders-cuboctahedron-translative-palomar/blob/835a1817f7e5f531f1fbe2b19062e2d828890561/Cuboctahedron/GramCore.lean)
-- `linear-representation`: [`Cuboctahedron/GramW.lean`](https://github.com/joangorting/ainders-cuboctahedron-translative-palomar/blob/835a1817f7e5f531f1fbe2b19062e2d828890561/Cuboctahedron/GramW.lean)
-- `optimization-numerical`: [`Cuboctahedron/CholeskyNat.lean`](https://github.com/joangorting/ainders-cuboctahedron-translative-palomar/blob/835a1817f7e5f531f1fbe2b19062e2d828890561/Cuboctahedron/CholeskyNat.lean)
-- `theoretical-physics-quantum-gravity`: [`Challenge.lean`](https://github.com/joangorting/ainders-cuboctahedron-translative-palomar/blob/835a1817f7e5f531f1fbe2b19062e2d828890561/Challenge.lean)
-- `theoretical-physics-quantum-gravity`: [`Cuboctahedron.lean`](https://github.com/joangorting/ainders-cuboctahedron-translative-palomar/blob/835a1817f7e5f531f1fbe2b19062e2d828890561/Cuboctahedron.lean)
-- `theoretical-physics-quantum-gravity`: [`Cuboctahedron/BernBridge.lean`](https://github.com/joangorting/ainders-cuboctahedron-translative-palomar/blob/835a1817f7e5f531f1fbe2b19062e2d828890561/Cuboctahedron/BernBridge.lean)
+- `analysis`: [`Cuboctahedron/HermiteFourier.lean`](https://github.com/joangorting/ainders-cuboctahedron-translative-palomar/blob/3ff6155a1bdb2613ae02728971f592bcebf8fdd5/Cuboctahedron/HermiteFourier.lean)
+- `linear-representation`: [`Cuboctahedron/GramCore.lean`](https://github.com/joangorting/ainders-cuboctahedron-translative-palomar/blob/3ff6155a1bdb2613ae02728971f592bcebf8fdd5/Cuboctahedron/GramCore.lean)
+- `linear-representation`: [`Cuboctahedron/GramW.lean`](https://github.com/joangorting/ainders-cuboctahedron-translative-palomar/blob/3ff6155a1bdb2613ae02728971f592bcebf8fdd5/Cuboctahedron/GramW.lean)
+- `optimization-numerical`: [`Cuboctahedron/CholeskyNat.lean`](https://github.com/joangorting/ainders-cuboctahedron-translative-palomar/blob/3ff6155a1bdb2613ae02728971f592bcebf8fdd5/Cuboctahedron/CholeskyNat.lean)
+- `theoretical-physics-quantum-gravity`: [`Challenge.lean`](https://github.com/joangorting/ainders-cuboctahedron-translative-palomar/blob/3ff6155a1bdb2613ae02728971f592bcebf8fdd5/Challenge.lean)
+- `theoretical-physics-quantum-gravity`: [`Cuboctahedron.lean`](https://github.com/joangorting/ainders-cuboctahedron-translative-palomar/blob/3ff6155a1bdb2613ae02728971f592bcebf8fdd5/Cuboctahedron.lean)
+- `theoretical-physics-quantum-gravity`: [`Cuboctahedron/BernBridge.lean`](https://github.com/joangorting/ainders-cuboctahedron-translative-palomar/blob/3ff6155a1bdb2613ae02728971f592bcebf8fdd5/Cuboctahedron/BernBridge.lean)

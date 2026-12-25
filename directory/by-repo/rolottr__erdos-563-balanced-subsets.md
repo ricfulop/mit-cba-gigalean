@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/rolottr/erdos-563-balanced-subsets
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `0ec06e78c56fc9fb17a34bb99752b3743c631684`
-- **Formal Proof Files:** `14` (out of `50` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/rolottr__erdos-563-balanced-subsets.jsonl.gz` (387 B)
-- **Upstream Git Size:** `232.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-24T05:58:43Z`
+- **Pinned Commit (`main`):** `8229bf8580468baaef824d4bb55e309a14a871d7`
+- **Formal Proof Files:** `17` (out of `59` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/rolottr__erdos-563-balanced-subsets.jsonl.gz` (439 B)
+- **Upstream Git Size:** `309.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-25T08:57:05Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem #563 (Balanced 2-Colourings of K_n): Window-Propagation Lower Bounds and the Values of F(n, α) for n ≤ 8 w.
 
 ## Agent Commands
@@ -18,22 +18,25 @@ python3 scripts/gigalean.py fetch rolottr/erdos-563-balanced-subsets --dest .cac
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`open-conjectures`](../by-domain/open-conjectures.md) | 12 |
+| [`open-conjectures`](../by-domain/open-conjectures.md) | 14 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 1 |
+| [`probability-statistics`](../by-domain/probability-statistics.md) | 1 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `open-conjectures` | `Erdos563` | 9 |
+| `open-conjectures` | `Erdos563` | 11 |
 | `open-conjectures` | `Root` | 3 |
 | `combinatorics` | `Erdos563` | 1 |
+| `probability-statistics` | `Erdos563` | 1 |
 | `tactics-meta-infrastructure` | `scripts` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`Erdos563/Ramsey.lean`](https://github.com/rolottr/erdos-563-balanced-subsets/blob/0ec06e78c56fc9fb17a34bb99752b3743c631684/Erdos563/Ramsey.lean)
-- `open-conjectures`: [`Challenge.lean`](https://github.com/rolottr/erdos-563-balanced-subsets/blob/0ec06e78c56fc9fb17a34bb99752b3743c631684/Challenge.lean)
-- `open-conjectures`: [`Erdos563.lean`](https://github.com/rolottr/erdos-563-balanced-subsets/blob/0ec06e78c56fc9fb17a34bb99752b3743c631684/Erdos563.lean)
-- `open-conjectures`: [`Erdos563/Definitions.lean`](https://github.com/rolottr/erdos-563-balanced-subsets/blob/0ec06e78c56fc9fb17a34bb99752b3743c631684/Erdos563/Definitions.lean)
-- `tactics-meta-infrastructure`: [`scripts/lean/GateAudit.lean`](https://github.com/rolottr/erdos-563-balanced-subsets/blob/0ec06e78c56fc9fb17a34bb99752b3743c631684/scripts/lean/GateAudit.lean)
+- `combinatorics`: [`Erdos563/Ramsey.lean`](https://github.com/rolottr/erdos-563-balanced-subsets/blob/8229bf8580468baaef824d4bb55e309a14a871d7/Erdos563/Ramsey.lean)
+- `open-conjectures`: [`Challenge.lean`](https://github.com/rolottr/erdos-563-balanced-subsets/blob/8229bf8580468baaef824d4bb55e309a14a871d7/Challenge.lean)
+- `open-conjectures`: [`Erdos563.lean`](https://github.com/rolottr/erdos-563-balanced-subsets/blob/8229bf8580468baaef824d4bb55e309a14a871d7/Erdos563.lean)
+- `open-conjectures`: [`Erdos563/Definitions.lean`](https://github.com/rolottr/erdos-563-balanced-subsets/blob/8229bf8580468baaef824d4bb55e309a14a871d7/Erdos563/Definitions.lean)
+- `probability-statistics`: [`Erdos563/Variance.lean`](https://github.com/rolottr/erdos-563-balanced-subsets/blob/8229bf8580468baaef824d4bb55e309a14a871d7/Erdos563/Variance.lean)
+- `tactics-meta-infrastructure`: [`scripts/lean/GateAudit.lean`](https://github.com/rolottr/erdos-563-balanced-subsets/blob/8229bf8580468baaef824d4bb55e309a14a871d7/scripts/lean/GateAudit.lean)
