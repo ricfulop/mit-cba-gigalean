@@ -445,6 +445,8 @@ def _publish_staging_snapshot(
     snapshots_root: Path,
     snap_id: str,
     manifest: dict[str, Any],
+    *,
+    changed_repos: set[str] | None = None,
 ) -> Path:
     """Atomically publish finalized staging DB into a private, read-only versioned snapshot directory.
 
@@ -455,6 +457,8 @@ def _publish_staging_snapshot(
     snap_dir.mkdir(parents=True, exist_ok=True)
     snap_decls = snap_dir / "decls.db"
     snap_lookup = snap_dir / "lookup.db"
+    prev_lookup = snapshots_root / "current" / "lookup.db"
+    prev_lookup_arg = prev_lookup.resolve() if prev_lookup.is_file() else None
     _remove_wal_sidecars(db_path)
     if snap_decls.exists():
         try:
@@ -467,7 +471,14 @@ def _publish_staging_snapshot(
     except OSError:
         shutil.copy2(db_path, snap_decls)
         db_path.unlink(missing_ok=True)
-    build_lookup_sidecar(snap_decls, snap_lookup, snapshot_id=snap_id)
+    build_lookup_sidecar(
+        snap_decls,
+        snap_lookup,
+        snapshot_id=snap_id,
+        prev_lookup_db=prev_lookup_arg,
+        changed_repos=changed_repos,
+        progress_cb=True,
+    )
     for ro_file in (snap_decls, snap_lookup):
         if ro_file.is_file():
             try:
@@ -645,6 +656,7 @@ def main() -> None:
             db_lock = threading.Lock()
             done_count = 0
             errors = 0
+            wave_changed_repos: set[str] = set()
 
             def _worker(fn: str) -> tuple[str, int, int, float, str | None]:
                 wt0 = time.monotonic()
@@ -711,6 +723,7 @@ def main() -> None:
                         failed_repos.add(fn)
                         print(f"  [{done_count:3d}/{len(todo)}] {fn:44s} -> ERR: {err}", flush=True)
                     else:
+                        wave_changed_repos.add(fn)
                         if done_count <= 20 or done_count % 25 == 0 or ndecls >= 5000 or done_count == len(todo):
                             print(
                                 f"  [{done_count:3d}/{len(todo)}] {fn:44s} -> {ndecls:7,d} decls ({nfiles:6,d} files, {sec}s)",
@@ -738,7 +751,13 @@ def main() -> None:
                 snapshots_root = (args.snapshots_dir or (db_path.parent / "snapshots")).resolve()
                 repo_commits = {r["repo"]: str(r.get("head_sha") or "") for r in manifest["repositories"] if r.get("head_sha")}
                 snap_id = compute_snapshot_id(db_path, None, manifest, repo_commits)
-                snap_dir = _publish_staging_snapshot(db_path, snapshots_root, snap_id, manifest)
+                snap_dir = _publish_staging_snapshot(
+                    db_path,
+                    snapshots_root,
+                    snap_id,
+                    manifest,
+                    changed_repos=wave_changed_repos,
+                )
                 print(f"[staging-swap] Activated atomic read-only snapshot {snap_id} -> {snap_dir}", flush=True)
             print(
                 f"=== Declaration Index Wave {wave} Complete: {manifest['decl_count']:,} decls across "

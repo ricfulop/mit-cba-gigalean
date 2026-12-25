@@ -471,3 +471,169 @@ def test_limit_sync_io_degrades_gracefully_without_cgroup_v1(tmp_path: Path):
     db.write_bytes(b"")
     # Missing cgroup v1 blkio directory (e.g., Ubuntu 24.04 / cgroup v2) must not raise
     _limit_sync_io(db, 250, controller=tmp_path / "nonexistent_cgroup_v1_blkio")
+
+
+def test_build_lookup_sidecar_incremental_update_matches_full_rebuild(tmp_path: Path):
+    decls_db = tmp_path / "decls.db"
+    prev_lookup = tmp_path / "prev_lookup.db"
+    inc_lookup = tmp_path / "inc_lookup.db"
+    full_lookup = tmp_path / "full_lookup.db"
+
+    # Initial state: 3 repos (including sorry & private decls)
+    upsert_repo_decls(
+        decls_db,
+        "org/unchanged",
+        "sha-u1",
+        1,
+        [
+            {"r": "org/unchanged", "n": "U.thm1", "k": "theorem", "t": "a = b", "c": "a = b", "p": "U/A.lean", "l": 10, "d": "algebra", "sf": 1},
+            {"r": "org/unchanged", "n": "U.sorry1", "k": "lemma", "t": "False", "c": "False", "p": "U/B.lean", "l": 20, "d": "algebra", "sf": 0, "priv": True},
+        ],
+        skip_inline_index=True,
+    )
+    upsert_repo_decls(
+        decls_db,
+        "org/updated",
+        "sha-old",
+        1,
+        [
+            {"r": "org/updated", "n": "Upd.old_thm", "k": "theorem", "t": "True", "c": "True", "p": "Upd/Old.lean", "l": 5, "d": "algebra", "sf": 0},
+        ],
+        skip_inline_index=True,
+    )
+    upsert_repo_decls(
+        decls_db,
+        "org/highest",
+        "sha-h1",
+        1,
+        [
+            {"r": "org/highest", "n": "Hi.v1", "k": "theorem", "t": "x ≤ y", "c": "x ≤ y", "p": "Hi/A.lean", "l": 3, "d": "analysis", "sf": 1},
+        ],
+        skip_inline_index=True,
+    )
+
+    res0 = build_lookup_sidecar(decls_db, prev_lookup, snapshot_id="snap-v1")
+    assert res0["incremental"] is False
+    assert res0["rows_indexed"] == 4
+
+    # Wave 2: update an interior repo, update the highest-rowid repo, and add a brand-new repo
+    upsert_repo_decls(
+        decls_db,
+        "org/updated",
+        "sha-new",
+        2,
+        [
+            {"r": "org/updated", "n": "Upd.new_clean", "k": "theorem", "t": "a + b = b + a", "c": "a + b = b + a", "p": "Upd/New.lean", "l": 7, "d": "algebra", "sf": 1},
+            {"r": "org/updated", "n": "Upd.new_priv", "k": "def", "t": "Nat", "c": "Nat", "p": "Upd/New.lean", "l": 12, "d": "algebra", "sf": 1, "priv": True},
+        ],
+        skip_inline_index=True,
+    )
+    upsert_repo_decls(
+        decls_db,
+        "org/highest",
+        "sha-h2",
+        1,
+        [
+            {"r": "org/highest", "n": "Hi.v2_sorry", "k": "theorem", "t": "x < y", "c": "x < y", "p": "Hi/B.lean", "l": 9, "d": "analysis", "sf": 0},
+        ],
+        skip_inline_index=True,
+    )
+    upsert_repo_decls(
+        decls_db,
+        "org/brand-new",
+        "sha-bn1",
+        1,
+        [
+            {"r": "org/brand-new", "n": "BN.main", "k": "theorem", "t": "P ↔ Q", "c": "P ↔ Q", "p": "BN/Main.lean", "l": 15, "d": "logic", "sf": 1},
+            {"r": "org/brand-new", "n": "BN.todo", "k": "lemma", "t": "False", "c": "False", "p": "BN/Todo.lean", "l": 22, "d": "logic", "sf": 0},
+        ],
+        skip_inline_index=True,
+    )
+
+    changed = {"org/updated", "org/highest", "org/brand-new"}
+    res_inc = build_lookup_sidecar(
+        decls_db,
+        inc_lookup,
+        snapshot_id="snap-v2",
+        prev_lookup_db=prev_lookup,
+        changed_repos=changed,
+        cache_mib=64,
+        threads=2,
+    )
+    assert res_inc["incremental"] is True
+    assert res_inc["rows_indexed"] == 7
+
+    res_full = build_lookup_sidecar(decls_db, full_lookup, snapshot_id="snap-v2", cache_mib=64, threads=2)
+    assert res_full["incremental"] is False
+    assert res_full["rows_indexed"] == 7
+
+    def _dump(db_p: Path) -> dict[str, list[tuple]]:
+        c = sqlite3.connect(str(db_p))
+        try:
+            return {
+                "decls_index": c.execute(
+                    """
+                    SELECT di.decl_rowid, r.repo, di.qualified_name, di.short_name, di.kind,
+                           di.is_private, di.conclusion_head, di.sorry_free
+                    FROM decls_index di
+                    JOIN decls_repos r ON r.repo_id = di.repo_id
+                    ORDER BY di.decl_rowid
+                    """
+                ).fetchall(),
+                "sorry_files": c.execute(
+                    "SELECT repo, path, sorry_count FROM sorry_files ORDER BY repo, path"
+                ).fetchall(),
+                "repo_sorry_stats": c.execute(
+                    "SELECT repo, total_decls, sorry_decls, sorry_files FROM repo_sorry_stats ORDER BY repo"
+                ).fetchall(),
+                "repo_state": c.execute(
+                    "SELECT repo, head_sha, decl_count, files_parsed FROM repo_state ORDER BY repo"
+                ).fetchall(),
+            }
+        finally:
+            c.close()
+
+    assert _dump(inc_lookup) == _dump(full_lookup)
+
+
+def test_build_lookup_sidecar_incremental_falls_back_on_legacy_schema(tmp_path: Path):
+    decls_db = tmp_path / "decls.db"
+    legacy_lookup = tmp_path / "legacy_lookup.db"
+    out_lookup = tmp_path / "out_lookup.db"
+
+    upsert_repo_decls(
+        decls_db,
+        "org/demo",
+        "sha-1",
+        1,
+        [
+            {"r": "org/demo", "n": "Demo.thm", "k": "theorem", "t": "True", "c": "True", "p": "Demo.lean", "l": 1, "d": "algebra", "sf": 0},
+        ],
+        skip_inline_index=True,
+    )
+    # Create a legacy lookup.db missing sorry_files & repo_sorry_stats
+    conn = sqlite3.connect(str(legacy_lookup))
+    try:
+        conn.execute("CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT)")
+        conn.execute("CREATE TABLE decls_index (decl_rowid INTEGER PRIMARY KEY, repo_id INTEGER, qualified_name TEXT)")
+        conn.commit()
+    finally:
+        conn.close()
+
+    res = build_lookup_sidecar(
+        decls_db,
+        out_lookup,
+        snapshot_id="snap-legacy-upgrade",
+        prev_lookup_db=legacy_lookup,
+        changed_repos={"org/demo"},
+    )
+    assert res["incremental"] is False
+    assert res["rows_indexed"] == 1
+    chk = sqlite3.connect(str(out_lookup))
+    try:
+        assert chk.execute("SELECT repo, path, sorry_count FROM sorry_files").fetchall() == [("org/demo", "Demo.lean", 1)]
+        assert chk.execute("SELECT repo, total_decls, sorry_decls, sorry_files FROM repo_sorry_stats").fetchall() == [
+            ("org/demo", 1, 1, 1)
+        ]
+    finally:
+        chk.close()
