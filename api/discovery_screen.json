@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-25T06:29:41Z",
-  "reference_count": 1789,
+  "checked_at_utc": "2026-12-25T12:28:31Z",
+  "reference_count": 1836,
   "repositories": [
     {
       "full_name": "0thernes/erdos-142-atlas",
@@ -508,14 +508,14 @@
     },
     {
       "full_name": "agenticsnz/unsorry",
-      "head_sha": "4d0959cf73100c5275c187cd3b7315b1fb02da13",
+      "head_sha": "292068116a662549c775498858cf85311ef12d07",
       "status": "review_overlap",
       "default_branch": "main",
       "stars": 52,
-      "pushed_at": "2026-12-25T05:03:20Z",
-      "formal_files": 11330,
-      "distinct_files": 10549,
-      "source_files": 10549,
+      "pushed_at": "2026-12-25T10:59:52Z",
+      "formal_files": 11331,
+      "distinct_files": 10550,
+      "source_files": 10550,
       "overlaps": "eureka-aii/eureka",
       "reference_sha": "dd28768083f264b0ff5114ecdf420323be1bc14d",
       "estimated_jaccard": 0.96875
@@ -832,16 +832,16 @@
     },
     {
       "full_name": "dsanchezp18/montecristi-lean",
-      "head_sha": "a2c8fad0df8eaae113c7c74361177ceced79a902",
+      "head_sha": "313ef10beac842363f57413e5a37f7770be7dd7f",
       "status": "duplicate",
       "default_branch": "main",
       "stars": 10,
-      "pushed_at": "2026-12-25T06:18:09Z",
+      "pushed_at": "2026-12-25T07:06:00Z",
       "formal_files": 355,
       "distinct_files": 355,
       "source_files": 355,
       "duplicate_of": "dsanchezp18/leyes-ecuador-lean",
-      "reference_sha": "a2c8fad0df8eaae113c7c74361177ceced79a902"
+      "reference_sha": "313ef10beac842363f57413e5a37f7770be7dd7f"
     },
     {
       "full_name": "edemaine/lean-rubik",
@@ -957,16 +957,16 @@
     },
     {
       "full_name": "formal-applied-math/mathfinlib",
-      "head_sha": "4460a9997269ca36ee6c5c1498abeffc2493b2ac",
+      "head_sha": "01eb42bab7bf56bebcf56877094f72120dc58a34",
       "status": "duplicate",
       "default_branch": "main",
       "stars": 69,
-      "pushed_at": "2026-12-25T06:09:46Z",
-      "formal_files": 1969,
-      "distinct_files": 1969,
-      "source_files": 1969,
+      "pushed_at": "2026-12-25T07:43:29Z",
+      "formal_files": 2008,
+      "distinct_files": 2008,
+      "source_files": 2008,
       "duplicate_of": "formal-applied-math/formal-mathfin",
-      "reference_sha": "4460a9997269ca36ee6c5c1498abeffc2493b2ac"
+      "reference_sha": "01eb42bab7bf56bebcf56877094f72120dc58a34"
     },
     {
       "full_name": "fxeqxmulfx/transformer",
@@ -1036,7 +1036,7 @@
       "formal_files": 27952,
       "distinct_files": 27025,
       "source_files": 27025,
-      "failed_rechecks": 42
+      "failed_rechecks": 43
     },
     {
       "full_name": "hodge-computer/sextics",
@@ -1664,16 +1664,16 @@
     },
     {
       "full_name": "userfypp/loose-ends",
-      "head_sha": "f3d7d8c3f59fade54ef53d7bb290eac92c3f6e26",
+      "head_sha": "53c791e4690aeecb7b9ce49ae396da1fb023bd81",
       "status": "duplicate",
       "default_branch": "main",
       "stars": 2,
-      "pushed_at": "2026-12-25T02:13:15Z",
-      "formal_files": 1280,
-      "distinct_files": 1280,
-      "source_files": 1280,
+      "pushed_at": "2026-12-25T11:23:51Z",
+      "formal_files": 1342,
+      "distinct_files": 1342,
+      "source_files": 1342,
       "duplicate_of": "73is37backwards/loose-ends",
-      "reference_sha": "f3d7d8c3f59fade54ef53d7bb290eac92c3f6e26"
+      "reference_sha": "53c791e4690aeecb7b9ce49ae396da1fb023bd81"
     },
     {
       "full_name": "vltanh/lean4-heilbronn",
