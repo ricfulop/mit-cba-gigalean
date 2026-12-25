@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-25T18:30:47Z",
+  "checked_at_utc": "2026-12-25T20:37:41Z",
   "lookback_days": 14,
-  "candidate_count": 61,
+  "candidate_count": 63,
   "candidates": [
     {
       "full_name": "agenticsnz/unsorry",
@@ -141,11 +141,11 @@
       "html_url": "https://github.com/Layr-Labs/shrincs.golf",
       "stars": 7,
       "default_branch": "master",
-      "pushed_at": "2026-12-25T15:53:45Z",
+      "pushed_at": "2026-12-25T20:27:23Z",
       "description": "Minimize signature bytes, breaking ties by total program bytes for a Lean-certified stateless post-quantum signature scheme designed for Bitcoin, subject to keygen/signing compression tail bounds and universal verification cycle and compression ceilings.",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "4d497b44bc6354aca5ef664e1e633a89caacd7d6"
+      "head_sha": "35d3765fcc1fe8ae69c05d79f5808b24cf34794b"
     },
     {
       "full_name": "emberian/qsag",
@@ -302,26 +302,26 @@
       "head_sha": "6910048061b87a7e5b8bdfbd924239854425dc71"
     },
     {
-      "full_name": "SimonVitzethum/Gabbro",
-      "html_url": "https://github.com/SimonVitzethum/Gabbro",
-      "stars": 3,
-      "default_branch": "master",
-      "pushed_at": "2026-12-25T18:08:28Z",
-      "description": "Gabbro is a systems programming language designed so that the user proves only their own logic and named hardware assumptions. Memory safety, race freedom, contracts and time are meant to be carried by the language.",
-      "suggested_domain": "hardware-circuits-zk",
-      "discovery_source": "github_search",
-      "head_sha": "c286a004a6ceab8d531aa271158df1b468a3e571"
-    },
-    {
       "full_name": "LionSR/FTQCLean",
       "html_url": "https://github.com/LionSR/FTQCLean",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-25T18:27:38Z",
+      "pushed_at": "2026-12-25T19:50:02Z",
       "description": "Quantum error correction and fault-tolerant quantum computation, formalized in Lean 4 on top of QICLean and TNLean.",
       "suggested_domain": "quantum-computation-info",
       "discovery_source": "github_search",
-      "head_sha": "841b452d4f338842e381fc27500dde39bed1c0d7"
+      "head_sha": "6ea69e9b10c98de166f442fed7ad82cd116bfd25"
+    },
+    {
+      "full_name": "SimonVitzethum/Gabbro",
+      "html_url": "https://github.com/SimonVitzethum/Gabbro",
+      "stars": 3,
+      "default_branch": "master",
+      "pushed_at": "2026-12-25T19:59:11Z",
+      "description": "Gabbro is a systems programming language designed so that the user proves only their own logic and named hardware assumptions. Memory safety, race freedom, contracts and time are meant to be carried by the language.",
+      "suggested_domain": "hardware-circuits-zk",
+      "discovery_source": "github_search",
+      "head_sha": "e92abbd770bd508c29f084f7e952df958e892f62"
     },
     {
       "full_name": "anotb/collatz-density-87",
@@ -491,11 +491,36 @@
       "html_url": "https://github.com/LionSR/LGTLean",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-25T18:27:23Z",
+      "pushed_at": "2026-12-25T20:29:30Z",
       "description": "Hamiltonian lattice gauge theory and gauge-invariant tensor-network states, formalized in Lean 4 on top of TNLean and QICLean.",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
       "head_sha": "a2210bf660ae12d111ce5e699b236bf871e76f65"
+    },
+    {
+      "full_name": "RBarish-UTokyo/PlanarMaxFlow-WordRAM-Lean4",
+      "html_url": "https://github.com/RBarish-UTokyo/PlanarMaxFlow-WordRAM-Lean4",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-11-24T16:58:09Z",
+      "description": "",
+      "suggested_domain": "combinatorics",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "RBarish-UTokyo/PlanarMaxFlow-WordRAM-Lean4",
+        "head_sha": "a1e6317d379477a08425be578ab9c0f855143afb",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 1,
+        "pushed_at": "2026-11-24T16:58:09Z",
+        "formal_files": 1333,
+        "distinct_files": 1333,
+        "source_files": 1333,
+        "overlaps": "RBarish-UTokyo/StrongClarFries-ConjugatedCircuits-WordRAM-Lean4",
+        "reference_sha": "67fe3333aa7d8b9eef3915b94b9bd800abda7f61",
+        "estimated_jaccard": 0.9375
+      },
+      "head_sha": "a1e6317d379477a08425be578ab9c0f855143afb"
     },
     {
       "full_name": "maxencefaldor/formal-conjectures",
@@ -1107,6 +1132,31 @@
         "estimated_jaccard": 0.859375
       },
       "head_sha": "2012fe1d75b4e17524b119ebb0bbc58f7b889a06"
+    },
+    {
+      "full_name": "ad-he-nx/sharp-shifts-lean",
+      "html_url": "https://github.com/ad-he-nx/sharp-shifts-lean",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-25T13:58:08Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "ad-he-nx/sharp-shifts-lean",
+        "head_sha": "aaeb5249852f182a131920b19d3b046982870a63",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 1,
+        "pushed_at": "2026-12-25T13:58:08Z",
+        "formal_files": 840,
+        "distinct_files": 840,
+        "source_files": 840,
+        "overlaps": "evnsnclr/alaoglu-erdos-palomar",
+        "reference_sha": "718922c74061d83e54d24dcba6246f2320d7128b",
+        "estimated_jaccard": 0.96875
+      },
+      "head_sha": "aaeb5249852f182a131920b19d3b046982870a63"
     }
   ]
 }
