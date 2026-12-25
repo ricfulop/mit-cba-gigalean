@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `38db4c9bbf0bf893c633ebcb0fa54ee1cd43f241`
 - **Formal Proof Files:** `108` (out of `174` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dtq1997__regular-polygons-in-four.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `90.78 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `90.78 MB` | **Stars:** `4` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-25T07:07:08Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (2 entries) — Dissection of Regular Polygons into Four Congruent Parts.
 

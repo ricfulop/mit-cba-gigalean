@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `6` (out of `15` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rkirov__category-theory-in-context-lean.jsonl.gz` (220 B)
 - **Upstream Git Size:** `43.0 KB` | **Stars:** `40` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0-rc1` | **Last Pushed:** `2026-05-02T02:54:13Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0-rc1` | **Last Pushed:** `2026-12-05T20:59:53Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

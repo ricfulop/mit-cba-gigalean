@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `37` (out of `47` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Ranbaixin__tribonacci-shift-complexity.jsonl.gz` (436 B)
 - **Upstream Git Size:** `1016.0 KB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T10:17:33Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T13:36:55Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Exact state complexity of the first 33 shifts of the Tribonacci word.
 
 ## Agent Commands

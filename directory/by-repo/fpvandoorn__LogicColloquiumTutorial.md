@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `9bb5d375ca1fb90e0673b6a86b328670c871ecc5`
 - **Formal Proof Files:** `21` (out of `41` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fpvandoorn__LogicColloquiumTutorial.jsonl.gz` (500 B)
-- **Upstream Git Size:** `827.0 KB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `827.0 KB` | **Stars:** `5` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:nightly-2023-06-20` | **Last Pushed:** `2023-07-08T17:46:31Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

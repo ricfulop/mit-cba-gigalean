@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a226cc8e3851e869d7678ab7f8dfe05c994915cc`
 - **Formal Proof Files:** `19` (out of `265` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/catid__cheetah.jsonl.gz` (471 B)
-- **Upstream Git Size:** `88.70 MB` | **Stars:** `6` | **License:** `BSD-3-Clause`
+- **Upstream Git Size:** `90.13 MB` | **Stars:** `6` | **License:** `BSD-3-Clause`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T11:48:27Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — TowerLchShardEc.
 

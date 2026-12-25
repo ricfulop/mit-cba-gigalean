@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/jrusakie/erdos-1176
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b2f0c45ffa9ea683544ee1d1499414377af904cd`
-- **Formal Proof Files:** `105` (out of `132` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `495651ea9b38b0b8c4b0800fd67cf4cb9d093890`
+- **Formal Proof Files:** `105` (out of `133` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jrusakie__erdos-1176.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `921.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T09:56:00Z`
+- **Upstream Git Size:** `940.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T16:25:35Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős 1176 and the simultaneous chromatic number.
 
 ## Agent Commands
@@ -31,10 +31,10 @@ python3 scripts/gigalean.py fetch jrusakie/erdos-1176 --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `information-game-theory`: [`checks/reduced/Capacity.lean`](https://github.com/jrusakie/erdos-1176/blob/b2f0c45ffa9ea683544ee1d1499414377af904cd/checks/reduced/Capacity.lean)
-- `open-conjectures`: [`checks/Audit.lean`](https://github.com/jrusakie/erdos-1176/blob/b2f0c45ffa9ea683544ee1d1499414377af904cd/checks/Audit.lean)
-- `open-conjectures`: [`checks/Esquemas.lean`](https://github.com/jrusakie/erdos-1176/blob/b2f0c45ffa9ea683544ee1d1499414377af904cd/checks/Esquemas.lean)
-- `open-conjectures`: [`checks/Independent.lean`](https://github.com/jrusakie/erdos-1176/blob/b2f0c45ffa9ea683544ee1d1499414377af904cd/checks/Independent.lean)
-- `tactics-meta-infrastructure`: [`lean/Check.lean`](https://github.com/jrusakie/erdos-1176/blob/b2f0c45ffa9ea683544ee1d1499414377af904cd/lean/Check.lean)
-- `tactics-meta-infrastructure`: [`lean/Conjunta.lean`](https://github.com/jrusakie/erdos-1176/blob/b2f0c45ffa9ea683544ee1d1499414377af904cd/lean/Conjunta.lean)
-- `tactics-meta-infrastructure`: [`lean/Erdos1176.lean`](https://github.com/jrusakie/erdos-1176/blob/b2f0c45ffa9ea683544ee1d1499414377af904cd/lean/Erdos1176.lean)
+- `information-game-theory`: [`checks/reduced/Capacity.lean`](https://github.com/jrusakie/erdos-1176/blob/495651ea9b38b0b8c4b0800fd67cf4cb9d093890/checks/reduced/Capacity.lean)
+- `open-conjectures`: [`checks/Audit.lean`](https://github.com/jrusakie/erdos-1176/blob/495651ea9b38b0b8c4b0800fd67cf4cb9d093890/checks/Audit.lean)
+- `open-conjectures`: [`checks/Esquemas.lean`](https://github.com/jrusakie/erdos-1176/blob/495651ea9b38b0b8c4b0800fd67cf4cb9d093890/checks/Esquemas.lean)
+- `open-conjectures`: [`checks/Independent.lean`](https://github.com/jrusakie/erdos-1176/blob/495651ea9b38b0b8c4b0800fd67cf4cb9d093890/checks/Independent.lean)
+- `tactics-meta-infrastructure`: [`lean/Check.lean`](https://github.com/jrusakie/erdos-1176/blob/495651ea9b38b0b8c4b0800fd67cf4cb9d093890/lean/Check.lean)
+- `tactics-meta-infrastructure`: [`lean/Conjunta.lean`](https://github.com/jrusakie/erdos-1176/blob/495651ea9b38b0b8c4b0800fd67cf4cb9d093890/lean/Conjunta.lean)
+- `tactics-meta-infrastructure`: [`lean/Erdos1176.lean`](https://github.com/jrusakie/erdos-1176/blob/495651ea9b38b0b8c4b0800fd67cf4cb9d093890/lean/Erdos1176.lean)

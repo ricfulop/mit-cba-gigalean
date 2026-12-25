@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `29ab37cf02e57e436e309c8f5af9cd84c417c5aa`
 - **Formal Proof Files:** `9` (out of `26` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/seefun__sleep-is-all-you-need.jsonl.gz` (250 B)
-- **Upstream Git Size:** `1.28 MB` | **Stars:** `51` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `1.28 MB` | **Stars:** `52` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-21T08:39:42Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

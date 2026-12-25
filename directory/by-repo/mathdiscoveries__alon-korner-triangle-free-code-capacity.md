@@ -1,0 +1,39 @@
+# mathdiscoveries/alon-korner-triangle-free-code-capacity
+
+- **Upstream URL:** https://github.com/mathdiscoveries/alon-korner-triangle-free-code-capacity
+- **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Pinned Commit (`main`):** `1c31723440431a83768667d8fd5733c613ed0fae`
+- **Formal Proof Files:** `18` (out of `50` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/mathdiscoveries__alon-korner-triangle-free-code-capacity.jsonl.gz` (449 B)
+- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Triangle Codes of Graphs: Exact Values on Seven and Eight Vertices, and the Dual Problem on n Vertices.
+
+## Agent Commands
+```bash
+python3 scripts/gigalean.py search "<query>" --repo mathdiscoveries/alon-korner-triangle-free-code-capacity
+python3 scripts/gigalean.py fetch mathdiscoveries/alon-korner-triangle-free-code-capacity --dest .cache/checkouts
+```
+
+## Auto-Classified Domains
+| Domain | Files |
+|---|---:|
+| [`combinatorics`](../by-domain/combinatorics.md) | 16 |
+| [`information-game-theory`](../by-domain/information-game-theory.md) | 1 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 1 |
+
+## Top Subareas
+| Domain | Subarea | Files |
+|---|---|---:|
+| `combinatorics` | `TriangleFreeCodeCap` | 13 |
+| `combinatorics` | `Root` | 3 |
+| `information-game-theory` | `TriangleFreeCodeCap` | 1 |
+| `tactics-meta-infrastructure` | `paper` | 1 |
+
+## Sample Module Links (Pinned SHA)
+
+- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/alon-korner-triangle-free-code-capacity/blob/1c31723440431a83768667d8fd5733c613ed0fae/Challenge.lean)
+- `combinatorics`: [`Solution.lean`](https://github.com/mathdiscoveries/alon-korner-triangle-free-code-capacity/blob/1c31723440431a83768667d8fd5733c613ed0fae/Solution.lean)
+- `combinatorics`: [`TriangleFreeCodeCap.lean`](https://github.com/mathdiscoveries/alon-korner-triangle-free-code-capacity/blob/1c31723440431a83768667d8fd5733c613ed0fae/TriangleFreeCodeCap.lean)
+- `information-game-theory`: [`TriangleFreeCodeCap/DualCapacity.lean`](https://github.com/mathdiscoveries/alon-korner-triangle-free-code-capacity/blob/1c31723440431a83768667d8fd5733c613ed0fae/TriangleFreeCodeCap/DualCapacity.lean)
+- `tactics-meta-infrastructure`: [`paper/data/Witnesses.lean`](https://github.com/mathdiscoveries/alon-korner-triangle-free-code-capacity/blob/1c31723440431a83768667d8fd5733c613ed0fae/paper/data/Witnesses.lean)

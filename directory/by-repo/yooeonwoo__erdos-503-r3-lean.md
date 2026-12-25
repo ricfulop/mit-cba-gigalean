@@ -1,0 +1,33 @@
+# yooeonwoo/erdos-503-r3-lean
+
+- **Upstream URL:** https://github.com/yooeonwoo/erdos-503-r3-lean
+- **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Pinned Commit (`main`):** `ce2d79f4d4320d679d6198a115e4347d50d20b21`
+- **Formal Proof Files:** `5` (out of `19` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/yooeonwoo__erdos-503-r3-lean.jsonl.gz` (208 B)
+- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem 503 in ℝ³ (Croft's Theorem on 3D Isosceles Sets, 1962) in Lean 4.
+
+## Agent Commands
+```bash
+python3 scripts/gigalean.py search "<query>" --repo yooeonwoo/erdos-503-r3-lean
+python3 scripts/gigalean.py fetch yooeonwoo/erdos-503-r3-lean --dest .cache/checkouts
+```
+
+## Auto-Classified Domains
+| Domain | Files |
+|---|---:|
+| [`open-conjectures`](../by-domain/open-conjectures.md) | 5 |
+
+## Top Subareas
+| Domain | Subarea | Files |
+|---|---|---:|
+| `open-conjectures` | `Root` | 3 |
+| `open-conjectures` | `Erdos503R3` | 2 |
+
+## Sample Module Links (Pinned SHA)
+
+- `open-conjectures`: [`Challenge.lean`](https://github.com/yooeonwoo/erdos-503-r3-lean/blob/ce2d79f4d4320d679d6198a115e4347d50d20b21/Challenge.lean)
+- `open-conjectures`: [`Erdos503R3.lean`](https://github.com/yooeonwoo/erdos-503-r3-lean/blob/ce2d79f4d4320d679d6198a115e4347d50d20b21/Erdos503R3.lean)
+- `open-conjectures`: [`Erdos503R3/Defs.lean`](https://github.com/yooeonwoo/erdos-503-r3-lean/blob/ce2d79f4d4320d679d6198a115e4347d50d20b21/Erdos503R3/Defs.lean)

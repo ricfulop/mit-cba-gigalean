@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/TomaszHoogendijk/palomar-proofs
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `898b76d8698a9e448d2ada4ca0aa257382d52847`
+- **Pinned Commit (`main`):** `ad2784c358d204855128fdb9ac15801dd2c8634a`
 - **Formal Proof Files:** `78` (out of `138` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TomaszHoogendijk__palomar-proofs.jsonl.gz` (1.0 KB)
 - **Upstream Git Size:** `378.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -31,6 +31,6 @@ python3 scripts/gigalean.py fetch TomaszHoogendijk/palomar-proofs --dest .cache/
 
 ## Sample Module Links (Pinned SHA)
 
-- `information-game-theory`: [`fashion-game-palomar/Challenge.lean`](https://github.com/TomaszHoogendijk/palomar-proofs/blob/898b76d8698a9e448d2ada4ca0aa257382d52847/fashion-game-palomar/Challenge.lean)
-- `information-game-theory`: [`fashion-game-palomar/Fashion.lean`](https://github.com/TomaszHoogendijk/palomar-proofs/blob/898b76d8698a9e448d2ada4ca0aa257382d52847/fashion-game-palomar/Fashion.lean)
-- `information-game-theory`: [`fashion-game-palomar/Solution.lean`](https://github.com/TomaszHoogendijk/palomar-proofs/blob/898b76d8698a9e448d2ada4ca0aa257382d52847/fashion-game-palomar/Solution.lean)
+- `information-game-theory`: [`fashion-game-palomar/Challenge.lean`](https://github.com/TomaszHoogendijk/palomar-proofs/blob/ad2784c358d204855128fdb9ac15801dd2c8634a/fashion-game-palomar/Challenge.lean)
+- `information-game-theory`: [`fashion-game-palomar/Fashion.lean`](https://github.com/TomaszHoogendijk/palomar-proofs/blob/ad2784c358d204855128fdb9ac15801dd2c8634a/fashion-game-palomar/Fashion.lean)
+- `information-game-theory`: [`fashion-game-palomar/Solution.lean`](https://github.com/TomaszHoogendijk/palomar-proofs/blob/ad2784c358d204855128fdb9ac15801dd2c8634a/fashion-game-palomar/Solution.lean)

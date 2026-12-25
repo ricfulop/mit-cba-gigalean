@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `28bb0be908f3be98a86620fb62ebc7a159adfbbe`
 - **Formal Proof Files:** `10` (out of `32` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__strong-dirac.jsonl.gz` (305 B)
-- **Upstream Git Size:** `374.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `389.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T12:20:05Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Planar Point Sets with at Most floor(n/2) Lines Through Every Point for All n >= 8 and an Infinite Refutation of Grunbau.
 

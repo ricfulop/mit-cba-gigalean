@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `4` (out of `40` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/wellecks__llmstep.jsonl.gz` (196 B)
 - **Upstream Git Size:** `1.60 MB` | **Stars:** `158` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.1.0` | **Last Pushed:** `2023-11-11T01:30:11Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.1.0` | **Last Pushed:** `2026-12-14T15:35:31Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

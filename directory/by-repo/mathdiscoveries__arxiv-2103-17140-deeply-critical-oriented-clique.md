@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `951a6f4714eb522bd2c0dd4ae462bce0aa00a5bb`
 - **Formal Proof Files:** `7` (out of `33` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__arxiv-2103-17140-deeply-critical-oriented-clique.jsonl.gz` (286 B)
-- **Upstream Git Size:** `48.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `75.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T12:00:28Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Disproof of Conjecture 4 of arXiv:2103.17140v1 (Even-Order Deeply Critical Oriented Cliques).
 

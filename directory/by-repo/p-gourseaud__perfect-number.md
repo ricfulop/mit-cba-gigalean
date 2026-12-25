@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `b4a5efc2bdbc0ed5b9d73a5ae250ab6b984eff72`
 - **Formal Proof Files:** `201` (out of `269` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/p-gourseaud__perfect-number.jsonl.gz` (3.1 KB)
-- **Upstream Git Size:** `7.67 MB` | **Stars:** `0` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `7.75 MB` | **Stars:** `0` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-25T12:11:54Z`
 - **Notes:** Auto-discovered via Lean Zulip (#AI authored projects).
 

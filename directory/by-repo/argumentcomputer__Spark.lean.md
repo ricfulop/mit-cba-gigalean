@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `4` (out of `8` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/argumentcomputer__Spark.lean.jsonl.gz` (189 B)
 - **Upstream Git Size:** `2.0 KB` | **Stars:** `3` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:nightly-2022-05-29` | **Last Pushed:** `2022-06-06T14:23:20Z`
+- **Lean Toolchain:** `leanprover/lean4:nightly-2022-05-29` | **Last Pushed:** `2024-03-03T15:30:48Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

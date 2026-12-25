@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Presencis-com/formal-proofs
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f7835068a45b0f01cc57f9d53e694ad43da2fedc`
+- **Pinned Commit (`main`):** `3a6cc7b0c0726efc1941506122fa76ff173d93aa`
 - **Formal Proof Files:** `57` (out of `91` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Presencis-com__formal-proofs.jsonl.gz` (807 B)
-- **Upstream Git Size:** `434.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T11:44:55Z`
+- **Upstream Git Size:** `437.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T16:03:28Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (2 entries) — No finite non-complete chordal graph is minimally t-tough for any t > 1.
 
 ## Agent Commands
@@ -30,8 +30,8 @@ python3 scripts/gigalean.py fetch Presencis-com/formal-proofs --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`PresencisProofs/Arxiv240813346/Analytic.lean`](https://github.com/Presencis-com/formal-proofs/blob/f7835068a45b0f01cc57f9d53e694ad43da2fedc/PresencisProofs/Arxiv240813346/Analytic.lean)
-- `analysis`: [`PresencisProofs/Erdos811Cliques/Analytic.lean`](https://github.com/Presencis-com/formal-proofs/blob/f7835068a45b0f01cc57f9d53e694ad43da2fedc/PresencisProofs/Erdos811Cliques/Analytic.lean)
-- `open-conjectures`: [`ChallengeArxiv220104225.lean`](https://github.com/Presencis-com/formal-proofs/blob/f7835068a45b0f01cc57f9d53e694ad43da2fedc/ChallengeArxiv220104225.lean)
-- `open-conjectures`: [`ChallengeArxiv240813346.lean`](https://github.com/Presencis-com/formal-proofs/blob/f7835068a45b0f01cc57f9d53e694ad43da2fedc/ChallengeArxiv240813346.lean)
-- `open-conjectures`: [`ChallengeArxiv260305100.lean`](https://github.com/Presencis-com/formal-proofs/blob/f7835068a45b0f01cc57f9d53e694ad43da2fedc/ChallengeArxiv260305100.lean)
+- `analysis`: [`PresencisProofs/Arxiv240813346/Analytic.lean`](https://github.com/Presencis-com/formal-proofs/blob/3a6cc7b0c0726efc1941506122fa76ff173d93aa/PresencisProofs/Arxiv240813346/Analytic.lean)
+- `analysis`: [`PresencisProofs/Erdos811Cliques/Analytic.lean`](https://github.com/Presencis-com/formal-proofs/blob/3a6cc7b0c0726efc1941506122fa76ff173d93aa/PresencisProofs/Erdos811Cliques/Analytic.lean)
+- `open-conjectures`: [`ChallengeArxiv220104225.lean`](https://github.com/Presencis-com/formal-proofs/blob/3a6cc7b0c0726efc1941506122fa76ff173d93aa/ChallengeArxiv220104225.lean)
+- `open-conjectures`: [`ChallengeArxiv240813346.lean`](https://github.com/Presencis-com/formal-proofs/blob/3a6cc7b0c0726efc1941506122fa76ff173d93aa/ChallengeArxiv240813346.lean)
+- `open-conjectures`: [`ChallengeArxiv260305100.lean`](https://github.com/Presencis-com/formal-proofs/blob/3a6cc7b0c0726efc1941506122fa76ff173d93aa/ChallengeArxiv260305100.lean)

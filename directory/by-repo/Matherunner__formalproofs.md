@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `4` (out of `13` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Matherunner__formalproofs.jsonl.gz` (201 B)
 - **Upstream Git Size:** `48.0 KB` | **Stars:** `6` | **License:** `GPL-3.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-09-01T12:32:57Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-10-24T09:40:59Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

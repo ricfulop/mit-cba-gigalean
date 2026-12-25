@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `4` (out of `497` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rahul3613__miniF2F-lean4.jsonl.gz` (201 B)
 - **Upstream Git Size:** `218.0 KB` | **Stars:** `7` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.6.0` | **Last Pushed:** `2024-03-05T14:54:27Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.6.0` | **Last Pushed:** `2025-12-16T08:47:16Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

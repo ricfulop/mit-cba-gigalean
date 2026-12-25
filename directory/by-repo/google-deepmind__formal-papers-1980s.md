@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `31b568c55ceea0eb666bd563cb1c7697a342f4d3`
 - **Formal Proof Files:** `8` (out of `28` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/google-deepmind__formal-papers-1980s.jsonl.gz` (379 B)
-- **Upstream Git Size:** `74.0 KB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `74.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T16:31:56Z`
 - **Notes:** Auto-discovered period archive from google-deepmind/formal-papers-*.
 

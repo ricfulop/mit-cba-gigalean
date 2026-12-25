@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `5` (out of `41` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Antoine-dSG__frieze_patterns.jsonl.gz` (213 B)
 - **Upstream Git Size:** `6.80 MB` | **Stars:** `7` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.10.0-rc2` | **Last Pushed:** `2026-05-24T01:43:06Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.10.0-rc2` | **Last Pushed:** `2026-10-24T04:52:52Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `4` (out of `171` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ulfjack__ryu.jsonl.gz` (207 B)
 - **Upstream Git Size:** `8.81 MB` | **Stars:** `1,368` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `2026-02-09T23:30:21Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `2026-12-24T19:28:21Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

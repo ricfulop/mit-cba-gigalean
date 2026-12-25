@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `739704b88bc49788564349f33eab38877b97d1ca`
 - **Formal Proof Files:** `130` (out of `157` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__the-ouroboros-conjecture.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `2.32 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `2.64 MB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T12:12:41Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Ouroboros Conjecture: Competing Attractors in Base 10 Among Last-Digit Collatz Maps.
 

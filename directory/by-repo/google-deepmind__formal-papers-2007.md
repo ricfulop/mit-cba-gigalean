@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `d18368a88b308bb854b004364d28440d7a7f20a6`
 - **Formal Proof Files:** `20` (out of `44` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/google-deepmind__formal-papers-2007.jsonl.gz` (634 B)
-- **Upstream Git Size:** `32.0 KB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `32.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T16:30:37Z`
 - **Notes:** Auto-discovered period archive from google-deepmind/formal-papers-*.
 
