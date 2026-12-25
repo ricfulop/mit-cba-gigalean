@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `57e1cbb71dc89b7a9d47c0560f742620fe6dc895`
 - **Formal Proof Files:** `667` (out of `679` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/macgregor-sudo__cartan-cubic-planes.jsonl.gz` (8.4 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.77 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T08:56:50Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — On the planes of Cartan's cubics and the missing seven.
 
 ## Agent Commands

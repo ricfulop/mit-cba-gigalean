@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `34113823f6289aa6a6931e5570527a12e3a603f4`
 - **Formal Proof Files:** `29,205` (out of `29,227` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Edward388__totality-chain__part01.jsonl.gz`, `index/repos/Edward388__totality-chain__part02.jsonl.gz` (211.1 KB)
-- **Upstream Git Size:** `1.66 GB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.66 GB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T19:28:57Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 

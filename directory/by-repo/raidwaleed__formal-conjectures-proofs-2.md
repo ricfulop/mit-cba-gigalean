@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1bbe9eb97ec41b709da81402cd2310175d5887ea`
 - **Formal Proof Files:** `9` (out of `17` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/raidwaleed__formal-conjectures-proofs-2.jsonl.gz` (405 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `57.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-22T13:53:45Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Lean 4 Proofs of Written on the Wall II Conjectures 111, 157, 169, 356 and Ciobanu–Turaev (2026) Theorem 2 & Conjecture .
 
 ## Agent Commands

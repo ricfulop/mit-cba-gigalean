@@ -2,15 +2,15 @@
 
 Standalone paper modules classified by period/arXiv/journal identifier lacking narrower token cues.
 
-- **Total Formal Files:** `1,315,703`
-- **Contributing Repositories:** `1233`
+- **Total Formal Files:** `1,316,362`
+- **Contributing Repositories:** `1243`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain formalized-papers-general`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`AxiomMath/LeanEval-solutions`](../by-repo/AxiomMath__LeanEval-solutions.md) | 77,009 | 89,563 | `88fe48fb` |
-| [`humanfia/math`](../by-repo/humanfia__math.md) | 71,082 | 335,940 | `158f9f38` |
+| [`humanfia/math`](../by-repo/humanfia__math.md) | 71,283 | 336,141 | `ec2eac17` |
 | [`crowdsharp/slices`](../by-repo/crowdsharp__slices.md) | 66,285 | 95,637 | `9a9dc14e` |
 | [`Layr-Labs/evm.fast`](../by-repo/Layr-Labs__evm.fast.md) | 59,324 | 59,707 | `e7a11378` |
 | [`reaganm99/China-Local-Law-in-Lean`](../by-repo/reaganm99__China-Local-Law-in-Lean.md) | 57,600 | 57,633 | `36895c3e` |
@@ -41,7 +41,7 @@ Standalone paper modules classified by period/arXiv/journal identifier lacking n
 | `VerifiedTalmud` | 49,049 |
 | `tests` | 33,420 |
 | `projects` | 26,386 |
-| `_ports` | 25,660 |
+| `_ports` | 25,861 |
 | `runs` | 25,332 |
 | `openai` | 18,972 |
 | `library` | 18,610 |

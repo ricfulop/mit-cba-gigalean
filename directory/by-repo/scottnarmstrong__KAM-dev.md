@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `29,910` (out of `39,317` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/scottnarmstrong__KAM-dev__part01.jsonl.gz`, `index/repos/scottnarmstrong__KAM-dev__part02.jsonl.gz` (214.9 KB)
 - **Upstream Git Size:** `388.07 MB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T12:15:17Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T17:21:13Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands

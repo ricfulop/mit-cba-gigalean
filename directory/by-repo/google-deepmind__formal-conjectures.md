@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/google-deepmind/formal-conjectures
 - **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a5a0ecbe95565a0f9eed1b436f6867be973f6b75`
-- **Formal Proof Files:** `2,781` (out of `2,879` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/google-deepmind__formal-conjectures.jsonl.gz` (31.4 KB)
-- **Upstream Git Size:** `19.83 MB` | **Stars:** `1,573` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T16:40:23Z`
+- **Pinned Commit (`main`):** `ee0de09685c320e7a3fd84291b2777d93e2db83c`
+- **Formal Proof Files:** `2,795` (out of `2,893` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/google-deepmind__formal-conjectures.jsonl.gz` (31.9 KB)
+- **Upstream Git Size:** `19.94 MB` | **Stars:** `1,573` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T18:14:37Z`
 - **Notes:** Open mathematical conjectures (Erdos, OEIS, arXiv, Millennium problems) formalized in Lean 4.
 
 ## Agent Commands
@@ -18,10 +18,10 @@ python3 scripts/gigalean.py fetch google-deepmind/formal-conjectures --dest .cac
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`combinatorics`](../by-domain/combinatorics.md) | 1,380 |
-| [`open-conjectures`](../by-domain/open-conjectures.md) | 1,064 |
-| [`number-theory`](../by-domain/number-theory.md) | 100 |
-| [`algebra`](../by-domain/algebra.md) | 64 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 1,382 |
+| [`open-conjectures`](../by-domain/open-conjectures.md) | 1,070 |
+| [`number-theory`](../by-domain/number-theory.md) | 104 |
+| [`algebra`](../by-domain/algebra.md) | 65 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 42 |
 | [`analysis`](../by-domain/analysis.md) | 25 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 19 |
@@ -33,7 +33,7 @@ python3 scripts/gigalean.py fetch google-deepmind/formal-conjectures --dest .cac
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 8 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 6 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 5 |
-| [`category-theory`](../by-domain/category-theory.md) | 3 |
+| [`category-theory`](../by-domain/category-theory.md) | 4 |
 | [`information-game-theory`](../by-domain/information-game-theory.md) | 3 |
 | [`quantum-computation-info`](../by-domain/quantum-computation-info.md) | 2 |
 
@@ -63,21 +63,21 @@ python3 scripts/gigalean.py fetch google-deepmind/formal-conjectures --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`FormalConjectures/Arxiv/2408.12441/MinimalRamificationAutomorphismGroups.lean`](https://github.com/google-deepmind/formal-conjectures/blob/a5a0ecbe95565a0f9eed1b436f6867be973f6b75/FormalConjectures/Arxiv/2408.12441/MinimalRamificationAutomorphismGroups.lean)
-- `algebra`: [`FormalConjectures/Arxiv/2604.22375/VisiblyPushdownGroups.lean`](https://github.com/google-deepmind/formal-conjectures/blob/a5a0ecbe95565a0f9eed1b436f6867be973f6b75/FormalConjectures/Arxiv/2604.22375/VisiblyPushdownGroups.lean)
-- `algebra`: [`FormalConjectures/Arxiv/2610.41843/GaloisGroupsAndLargeFields.lean`](https://github.com/google-deepmind/formal-conjectures/blob/a5a0ecbe95565a0f9eed1b436f6867be973f6b75/FormalConjectures/Arxiv/2610.41843/GaloisGroupsAndLargeFields.lean)
-- `algebraic-geometry`: [`FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean`](https://github.com/google-deepmind/formal-conjectures/blob/a5a0ecbe95565a0f9eed1b436f6867be973f6b75/FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean)
-- `algebraic-geometry`: [`FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean`](https://github.com/google-deepmind/formal-conjectures/blob/a5a0ecbe95565a0f9eed1b436f6867be973f6b75/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean)
-- `algebraic-geometry`: [`FormalConjectures/Wikipedia/PiltzDivisorProblem.lean`](https://github.com/google-deepmind/formal-conjectures/blob/a5a0ecbe95565a0f9eed1b436f6867be973f6b75/FormalConjectures/Wikipedia/PiltzDivisorProblem.lean)
-- `analysis`: [`FormalConjectures/Arxiv/2303.02832/IteratedHarmonic.lean`](https://github.com/google-deepmind/formal-conjectures/blob/a5a0ecbe95565a0f9eed1b436f6867be973f6b75/FormalConjectures/Arxiv/2303.02832/IteratedHarmonic.lean)
-- `analysis`: [`FormalConjectures/Arxiv/2607.03582/LpRogersShephard.lean`](https://github.com/google-deepmind/formal-conjectures/blob/a5a0ecbe95565a0f9eed1b436f6867be973f6b75/FormalConjectures/Arxiv/2607.03582/LpRogersShephard.lean)
-- `analysis`: [`FormalConjectures/Arxiv/math.0110202/BanachMazurRotation.lean`](https://github.com/google-deepmind/formal-conjectures/blob/a5a0ecbe95565a0f9eed1b436f6867be973f6b75/FormalConjectures/Arxiv/math.0110202/BanachMazurRotation.lean)
-- `category-theory`: [`FormalConjecturesUtil/Linters/CategoryDocstringLinter.lean`](https://github.com/google-deepmind/formal-conjectures/blob/a5a0ecbe95565a0f9eed1b436f6867be973f6b75/FormalConjecturesUtil/Linters/CategoryDocstringLinter.lean)
-- `category-theory`: [`FormalConjecturesUtil/Linters/CategoryDocstringLinterTest.lean`](https://github.com/google-deepmind/formal-conjectures/blob/a5a0ecbe95565a0f9eed1b436f6867be973f6b75/FormalConjecturesUtil/Linters/CategoryDocstringLinterTest.lean)
-- `category-theory`: [`FormalConjecturesUtil/Linters/CategoryLinter.lean`](https://github.com/google-deepmind/formal-conjectures/blob/a5a0ecbe95565a0f9eed1b436f6867be973f6b75/FormalConjecturesUtil/Linters/CategoryLinter.lean)
-- `combinatorics`: [`FormalConjectures/Arxiv/1903.07334/CirculantButson.lean`](https://github.com/google-deepmind/formal-conjectures/blob/a5a0ecbe95565a0f9eed1b436f6867be973f6b75/FormalConjectures/Arxiv/1903.07334/CirculantButson.lean)
-- `combinatorics`: [`FormalConjectures/Arxiv/2209.04540/SpectralSetsAndWeakTiling.lean`](https://github.com/google-deepmind/formal-conjectures/blob/a5a0ecbe95565a0f9eed1b436f6867be973f6b75/FormalConjectures/Arxiv/2209.04540/SpectralSetsAndWeakTiling.lean)
-- `combinatorics`: [`FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean`](https://github.com/google-deepmind/formal-conjectures/blob/a5a0ecbe95565a0f9eed1b436f6867be973f6b75/FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean)
-- `computer-science-verification`: [`FormalConjectures/Paper/SampleCompression.lean`](https://github.com/google-deepmind/formal-conjectures/blob/a5a0ecbe95565a0f9eed1b436f6867be973f6b75/FormalConjectures/Paper/SampleCompression.lean)
-- `computer-science-verification`: [`FormalConjecturesForMathlib/Computability/AutomaticSequence.lean`](https://github.com/google-deepmind/formal-conjectures/blob/a5a0ecbe95565a0f9eed1b436f6867be973f6b75/FormalConjecturesForMathlib/Computability/AutomaticSequence.lean)
-- `computer-science-verification`: [`FormalConjecturesForMathlib/Computability/BitstringEncoding.lean`](https://github.com/google-deepmind/formal-conjectures/blob/a5a0ecbe95565a0f9eed1b436f6867be973f6b75/FormalConjecturesForMathlib/Computability/BitstringEncoding.lean)
+- `algebra`: [`FormalConjectures/Arxiv/2408.12441/MinimalRamificationAutomorphismGroups.lean`](https://github.com/google-deepmind/formal-conjectures/blob/ee0de09685c320e7a3fd84291b2777d93e2db83c/FormalConjectures/Arxiv/2408.12441/MinimalRamificationAutomorphismGroups.lean)
+- `algebra`: [`FormalConjectures/Arxiv/2504.10927/NIPLocalRingsHenselian.lean`](https://github.com/google-deepmind/formal-conjectures/blob/ee0de09685c320e7a3fd84291b2777d93e2db83c/FormalConjectures/Arxiv/2504.10927/NIPLocalRingsHenselian.lean)
+- `algebra`: [`FormalConjectures/Arxiv/2604.22375/VisiblyPushdownGroups.lean`](https://github.com/google-deepmind/formal-conjectures/blob/ee0de09685c320e7a3fd84291b2777d93e2db83c/FormalConjectures/Arxiv/2604.22375/VisiblyPushdownGroups.lean)
+- `algebraic-geometry`: [`FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean`](https://github.com/google-deepmind/formal-conjectures/blob/ee0de09685c320e7a3fd84291b2777d93e2db83c/FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean)
+- `algebraic-geometry`: [`FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean`](https://github.com/google-deepmind/formal-conjectures/blob/ee0de09685c320e7a3fd84291b2777d93e2db83c/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean)
+- `algebraic-geometry`: [`FormalConjectures/Wikipedia/PiltzDivisorProblem.lean`](https://github.com/google-deepmind/formal-conjectures/blob/ee0de09685c320e7a3fd84291b2777d93e2db83c/FormalConjectures/Wikipedia/PiltzDivisorProblem.lean)
+- `analysis`: [`FormalConjectures/Arxiv/2303.02832/IteratedHarmonic.lean`](https://github.com/google-deepmind/formal-conjectures/blob/ee0de09685c320e7a3fd84291b2777d93e2db83c/FormalConjectures/Arxiv/2303.02832/IteratedHarmonic.lean)
+- `analysis`: [`FormalConjectures/Arxiv/2607.03582/LpRogersShephard.lean`](https://github.com/google-deepmind/formal-conjectures/blob/ee0de09685c320e7a3fd84291b2777d93e2db83c/FormalConjectures/Arxiv/2607.03582/LpRogersShephard.lean)
+- `analysis`: [`FormalConjectures/Arxiv/math.0110202/BanachMazurRotation.lean`](https://github.com/google-deepmind/formal-conjectures/blob/ee0de09685c320e7a3fd84291b2777d93e2db83c/FormalConjectures/Arxiv/math.0110202/BanachMazurRotation.lean)
+- `category-theory`: [`FormalConjectures/Arxiv/2604.23188/AbelianSquares.lean`](https://github.com/google-deepmind/formal-conjectures/blob/ee0de09685c320e7a3fd84291b2777d93e2db83c/FormalConjectures/Arxiv/2604.23188/AbelianSquares.lean)
+- `category-theory`: [`FormalConjecturesUtil/Linters/CategoryDocstringLinter.lean`](https://github.com/google-deepmind/formal-conjectures/blob/ee0de09685c320e7a3fd84291b2777d93e2db83c/FormalConjecturesUtil/Linters/CategoryDocstringLinter.lean)
+- `category-theory`: [`FormalConjecturesUtil/Linters/CategoryDocstringLinterTest.lean`](https://github.com/google-deepmind/formal-conjectures/blob/ee0de09685c320e7a3fd84291b2777d93e2db83c/FormalConjecturesUtil/Linters/CategoryDocstringLinterTest.lean)
+- `combinatorics`: [`FormalConjectures/Arxiv/1903.07334/CirculantButson.lean`](https://github.com/google-deepmind/formal-conjectures/blob/ee0de09685c320e7a3fd84291b2777d93e2db83c/FormalConjectures/Arxiv/1903.07334/CirculantButson.lean)
+- `combinatorics`: [`FormalConjectures/Arxiv/2209.04540/SpectralSetsAndWeakTiling.lean`](https://github.com/google-deepmind/formal-conjectures/blob/ee0de09685c320e7a3fd84291b2777d93e2db83c/FormalConjectures/Arxiv/2209.04540/SpectralSetsAndWeakTiling.lean)
+- `combinatorics`: [`FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean`](https://github.com/google-deepmind/formal-conjectures/blob/ee0de09685c320e7a3fd84291b2777d93e2db83c/FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean)
+- `computer-science-verification`: [`FormalConjectures/Paper/SampleCompression.lean`](https://github.com/google-deepmind/formal-conjectures/blob/ee0de09685c320e7a3fd84291b2777d93e2db83c/FormalConjectures/Paper/SampleCompression.lean)
+- `computer-science-verification`: [`FormalConjecturesForMathlib/Computability/AutomaticSequence.lean`](https://github.com/google-deepmind/formal-conjectures/blob/ee0de09685c320e7a3fd84291b2777d93e2db83c/FormalConjecturesForMathlib/Computability/AutomaticSequence.lean)
+- `computer-science-verification`: [`FormalConjecturesForMathlib/Computability/BitstringEncoding.lean`](https://github.com/google-deepmind/formal-conjectures/blob/ee0de09685c320e7a3fd84291b2777d93e2db83c/FormalConjecturesForMathlib/Computability/BitstringEncoding.lean)

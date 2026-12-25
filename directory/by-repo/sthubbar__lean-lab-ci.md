@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `14,026` (out of `15,946` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sthubbar__lean-lab-ci.jsonl.gz` (147.4 KB)
 - **Upstream Git Size:** `119.50 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T16:44:48Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T17:20:09Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
