@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8f29e2141d27ccdb877eca1e1f7b380eb45de153`
 - **Formal Proof Files:** `2` (out of `9` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/avivorly__erdos-189-parallelogram.jsonl.gz` (168 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `27.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-30T11:09:25Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem 189, parallelogram variant: in every finite colouring of the plane, one colour class contains parallelogra.
 
 ## Agent Commands

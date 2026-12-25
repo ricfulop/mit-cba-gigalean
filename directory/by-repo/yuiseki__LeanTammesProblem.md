@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1dd8f49c74d82f730a890fc04d494f73797b311b`
 - **Formal Proof Files:** `24` (out of `117` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yuiseki__LeanTammesProblem.jsonl.gz` (418 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `8.07 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-29T02:56:32Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Tammes problem for 18 points: T(18) <= 50.6542 degrees.
 
 ## Agent Commands

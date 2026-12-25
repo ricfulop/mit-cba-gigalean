@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `99ff2f4de79a9ebe9fa315fc612185d463c07b37`
 - **Formal Proof Files:** `2` (out of `21` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Govindest__bala-supercongruence.jsonl.gz` (188 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `72.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-11-29T15:57:25Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Bala's generalized binomial supercongruence.
 
 ## Agent Commands

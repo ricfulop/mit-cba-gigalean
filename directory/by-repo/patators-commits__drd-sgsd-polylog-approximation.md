@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b5c3910e4f64b901e14709eb1d4566c83f6ca07d`
 - **Formal Proof Files:** `5` (out of `26` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/patators-commits__drd-sgsd-polylog-approximation.jsonl.gz` (221 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `118.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-25T09:01:23Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Polylogarithmic Decision Region Determination: Operational SGSD Minimax and Expected-Cost Policy Guarantees, Universal C.
 
 ## Agent Commands

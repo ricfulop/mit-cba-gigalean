@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `27e1930a7a6cd7037c0a9a6ce4fa5e021f7f886e`
 - **Formal Proof Files:** `2` (out of `11` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/duggiephresh__palomar-ua-derivative.jsonl.gz` (170 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `12.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-11-28T19:02:51Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Counterexample to two Ufnarovski–Åhlander conjectures on the arithmetic derivative.
 
 ## Agent Commands

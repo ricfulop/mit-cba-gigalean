@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `bdbd618b500525da6be2bd2d7caf3079908b1eb7`
 - **Formal Proof Files:** `19` (out of `65` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sarveshkapre__exact-dilation-valuations.jsonl.gz` (397 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `27.03 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-11-29T05:22:30Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Exact Dilation Valuations for Colored Binary Partitions.
 
 ## Agent Commands

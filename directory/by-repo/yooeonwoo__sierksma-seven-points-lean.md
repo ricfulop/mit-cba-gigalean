@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9750d4225180540bd198dac26fb9ad9420012b74`
 - **Formal Proof Files:** `34` (out of `47` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yooeonwoo__sierksma-seven-points-lean.jsonl.gz` (500 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `147.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-29T07:32:48Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Sierksma's conjecture for seven points in the plane.
 
 ## Agent Commands

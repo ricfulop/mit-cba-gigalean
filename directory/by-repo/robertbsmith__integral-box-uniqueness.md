@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `cd46b1f1f74798360c37f30d2eee985f9af66460`
 - **Formal Proof Files:** `7` (out of `31` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/robertbsmith__integral-box-uniqueness.jsonl.gz` (276 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `282.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-29T18:21:53Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Minimum-surface integral boxes are not always unique.
 
 ## Agent Commands

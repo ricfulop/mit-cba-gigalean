@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ce5dc73b0ab4fc0c107ee5e5e20d44e6c5e18705`
 - **Formal Proof Files:** `5` (out of `17` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yooeonwoo__green-open-problem-18-bmz-lean.jsonl.gz` (215 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `20.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-29T02:04:12Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Ben Green's Open Problem 18: Solymosi's (2013) BMZ Corners Theorem in Lean 4.
 
 ## Agent Commands

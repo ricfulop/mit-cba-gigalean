@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ea47af72eb458af7b1d851598a050f8602ba5fd3`
 - **Formal Proof Files:** `30` (out of `42` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yooeonwoo__erdos-118-larson-lean.jsonl.gz` (451 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `146.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-29T12:44:52Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem 118 and Larson's Ordinal Partition Theorem at ω^(ω²) in Lean 4.
 
 ## Agent Commands

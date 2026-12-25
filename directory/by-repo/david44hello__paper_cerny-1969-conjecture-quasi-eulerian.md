@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1b27dba8110af09039be805ce5d6e23ff1196053`
 - **Formal Proof Files:** `55` (out of `109` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_cerny-1969-conjecture-quasi-eulerian.jsonl.gz` (745 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.43 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T16:55:38Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Černý (1969) conjecture holds for quasi-Eulerian automata of degree one.
 
 ## Agent Commands

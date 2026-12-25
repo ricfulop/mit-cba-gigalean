@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ca94f948ff0c9e459373d661a0165861870eff0c`
 - **Formal Proof Files:** `10` (out of `22` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yooeonwoo__erdos-similarity-yip-lean.jsonl.gz` (275 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `32.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-29T10:09:44Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Erdős similarity problem in the large.
 
 ## Agent Commands

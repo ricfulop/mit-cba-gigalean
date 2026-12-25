@@ -5,7 +5,7 @@
 - **Pinned Commit (`v4`):** `5f63c8593d7b282240ccbe407620d7b11344b85f`
 - **Formal Proof Files:** `67` (out of `364` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pierrec__lz4.jsonl.gz` (779 B)
-- **Upstream Git Size:** `75.18 MB` | **Stars:** `979` | **License:** `BSD-3-Clause`
+- **Upstream Git Size:** `75.32 MB` | **Stars:** `979` | **License:** `BSD-3-Clause`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T16:51:04Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

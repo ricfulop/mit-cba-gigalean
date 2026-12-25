@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `02d78bc73f6fd523db03119115bd6e490e0b089d`
 - **Formal Proof Files:** `15` (out of `34` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__cayley-graphs-second-eigenvalue.jsonl.gz` (373 B)
-- **Upstream Git Size:** `425.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `390.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T16:04:49Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Closed-Form Character-Sum Theorems for Li-Xia-Zhou (JCTA 2024) Conjectures 4.1 and 6.1 and Direct Adjacency Spectrum of .
 

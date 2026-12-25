@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d0069f35cd7175a839caf2168a46272baf71621b`
 - **Formal Proof Files:** `370` (out of `480` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_smale-1981-mean-value-rate.jsonl.gz` (3.6 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `7.80 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T16:55:54Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — How fast Smale's mean value constants (1981) approach 4.
 
 ## Agent Commands

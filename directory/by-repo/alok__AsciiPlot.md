@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `3` (out of `10` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alok__AsciiPlot.jsonl.gz` (178 B)
 - **Upstream Git Size:** `9.0 KB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4-nightly:nightly-2025-01-31` | **Last Pushed:** `2026-12-02T06:40:25Z`
+- **Lean Toolchain:** `leanprover/lean4-nightly:nightly-2025-01-31` | **Last Pushed:** `2025-01-31T10:22:19Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

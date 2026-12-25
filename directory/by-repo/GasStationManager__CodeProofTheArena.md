@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `2` (out of `68` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/GasStationManager__CodeProofTheArena.jsonl.gz` (185 B)
 - **Upstream Git Size:** `107.0 KB` | **Stars:** `13` | **License:** `GPL-3.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.14.0-rc2` | **Last Pushed:** `2026-02-08T04:55:34Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.14.0-rc2` | **Last Pushed:** `2025-07-08T22:28:44Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

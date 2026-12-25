@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `24` (out of `47` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/RoaminS__monomial-cayley-disproof-lean4.jsonl.gz` (377 B)
 - **Upstream Git Size:** `643.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-24T16:48:59Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T17:49:54Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Formal Disproof of Davidson's Conjecture 4.3 on Coloring Monomial Cayley Graphs in Lean 4.
 
 ## Agent Commands

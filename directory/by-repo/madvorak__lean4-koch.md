@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `4` (out of `9` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/madvorak__lean4-koch.jsonl.gz` (198 B)
 - **Upstream Git Size:** `4.0 KB` | **Stars:** `4` | **License:** `Unlicense`
-- **Lean Toolchain:** `leanprover/lean4:v4.7.0` | **Last Pushed:** `2025-08-25T15:57:16Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.7.0` | **Last Pushed:** `2024-05-07T20:30:29Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

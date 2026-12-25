@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `5` (out of `15` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AeneasVerif__icfp-tutorial.jsonl.gz` (214 B)
 - **Upstream Git Size:** `49.0 KB` | **Stars:** `12` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.11.0-rc2` | **Last Pushed:** `2026-12-02T17:19:00Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.11.0-rc2` | **Last Pushed:** `2024-11-27T16:13:28Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `4` (out of `9` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/austinletson__use-lean-standard-action-with-bare-project.jsonl.gz` (238 B)
 - **Upstream Git Size:** `65.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.13.0` | **Last Pushed:** `2026-08-22T14:38:35Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.13.0` | **Last Pushed:** `2026-08-22T14:38:04Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `4` (out of `10` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kmill__LeanTeX-mathlib.jsonl.gz` (210 B)
 - **Upstream Git Size:** `24.0 KB` | **Stars:** `11` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.18.0-rc1` | **Last Pushed:** `2026-11-18T14:28:06Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.18.0-rc1` | **Last Pushed:** `2025-04-17T16:47:58Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

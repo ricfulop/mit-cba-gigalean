@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/jjtripodo-lgtm/erdos-708-sharp-blocks
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9bd6d42bc80577ccd3edebdc87960b2f7c2cfb58`
+- **Pinned Commit (`main`):** `ab6c68c8c0b55fc2f2ce238fc562b3d83d8691f3`
 - **Formal Proof Files:** `39` (out of `47` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jjtripodo-lgtm__erdos-708-sharp-blocks.jsonl.gz` (736 B)
 - **Upstream Git Size:** `112.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-05T06:36:33Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-25T18:05:33Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The sharp block envelope for the Erdős–Surányi interval product problem.
 
 ## Agent Commands
@@ -32,8 +32,8 @@ python3 scripts/gigalean.py fetch jjtripodo-lgtm/erdos-708-sharp-blocks --dest .
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`Challenge.lean`](https://github.com/jjtripodo-lgtm/erdos-708-sharp-blocks/blob/9bd6d42bc80577ccd3edebdc87960b2f7c2cfb58/Challenge.lean)
-- `combinatorics`: [`Erdos708/Clipped/Retention.lean`](https://github.com/jjtripodo-lgtm/erdos-708-sharp-blocks/blob/9bd6d42bc80577ccd3edebdc87960b2f7c2cfb58/Erdos708/Clipped/Retention.lean)
-- `combinatorics`: [`SharpBlocks/AttainmentPeriod.lean`](https://github.com/jjtripodo-lgtm/erdos-708-sharp-blocks/blob/9bd6d42bc80577ccd3edebdc87960b2f7c2cfb58/SharpBlocks/AttainmentPeriod.lean)
-- `number-theory`: [`SharpBlocks/PrimeSupply.lean`](https://github.com/jjtripodo-lgtm/erdos-708-sharp-blocks/blob/9bd6d42bc80577ccd3edebdc87960b2f7c2cfb58/SharpBlocks/PrimeSupply.lean)
-- `number-theory`: [`SharpBlocks/SplitBandArithmetic.lean`](https://github.com/jjtripodo-lgtm/erdos-708-sharp-blocks/blob/9bd6d42bc80577ccd3edebdc87960b2f7c2cfb58/SharpBlocks/SplitBandArithmetic.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/jjtripodo-lgtm/erdos-708-sharp-blocks/blob/ab6c68c8c0b55fc2f2ce238fc562b3d83d8691f3/Challenge.lean)
+- `combinatorics`: [`Erdos708/Clipped/Retention.lean`](https://github.com/jjtripodo-lgtm/erdos-708-sharp-blocks/blob/ab6c68c8c0b55fc2f2ce238fc562b3d83d8691f3/Erdos708/Clipped/Retention.lean)
+- `combinatorics`: [`SharpBlocks/AttainmentPeriod.lean`](https://github.com/jjtripodo-lgtm/erdos-708-sharp-blocks/blob/ab6c68c8c0b55fc2f2ce238fc562b3d83d8691f3/SharpBlocks/AttainmentPeriod.lean)
+- `number-theory`: [`SharpBlocks/PrimeSupply.lean`](https://github.com/jjtripodo-lgtm/erdos-708-sharp-blocks/blob/ab6c68c8c0b55fc2f2ce238fc562b3d83d8691f3/SharpBlocks/PrimeSupply.lean)
+- `number-theory`: [`SharpBlocks/SplitBandArithmetic.lean`](https://github.com/jjtripodo-lgtm/erdos-708-sharp-blocks/blob/ab6c68c8c0b55fc2f2ce238fc562b3d83d8691f3/SharpBlocks/SplitBandArithmetic.lean)

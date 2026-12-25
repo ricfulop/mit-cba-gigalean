@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `3` (out of `13` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/juhp__curl-json-lean.jsonl.gz` (195 B)
 - **Upstream Git Size:** `12.0 KB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-11-11T16:38:35Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-03-29T11:01:20Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

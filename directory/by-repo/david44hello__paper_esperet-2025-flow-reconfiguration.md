@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c40976d98d8360942ffed78823295f854d752782`
 - **Formal Proof Files:** `29` (out of `80` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_esperet-2025-flow-reconfiguration.jsonl.gz` (595 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.03 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T16:55:20Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Esperet–Hendrey–Lagoutte–Marseloo–Norin–Steiner (2025) flow reconfiguration problem: a positive answer (k = 40).
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `eb3634eb3ea906a68c4dee1a4cc55f14910fa776`
 - **Formal Proof Files:** `22` (out of `34` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yooeonwoo__maxwell-conjecture-lean.jsonl.gz` (421 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `85.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-29T17:33:35Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Maxwell Conjecture is False (Arathoon–Ball–Kvalheim, Theorem 1, Lemma 2 and Proposition 1) in Lean 4.
 
 ## Agent Commands

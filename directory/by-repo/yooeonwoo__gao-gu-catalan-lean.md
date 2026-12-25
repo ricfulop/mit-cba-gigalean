@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `29fe81befe75a9c0beaefddd06c0cafbe2579b6c`
 - **Formal Proof Files:** `8` (out of `20` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yooeonwoo__gao-gu-catalan-lean.jsonl.gz` (251 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `38.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-29T08:56:08Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Counterexamples to a Conjecture of Gao and Gu on Weighted Catalan Numbers in Lean 4.
 
 ## Agent Commands

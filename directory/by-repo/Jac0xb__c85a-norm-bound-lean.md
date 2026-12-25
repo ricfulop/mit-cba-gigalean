@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7c12274da164abad86083eacdfd0a8f87063189d`
 - **Formal Proof Files:** `20` (out of `28` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Jac0xb__c85a-norm-bound-lean.jsonl.gz` (441 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `85.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-28T19:52:07Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Upper Bound C_85 <= 3 for Commutators Close to the Identity.
 
 ## Agent Commands

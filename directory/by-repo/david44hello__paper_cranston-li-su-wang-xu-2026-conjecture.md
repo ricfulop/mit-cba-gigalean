@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ebcd50d0d33ebd215f012df1ee27966e40d3d83c`
 - **Formal Proof Files:** `59` (out of `99` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_cranston-li-su-wang-xu-2026-conjecture.jsonl.gz` (863 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.51 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T16:55:38Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Cranston–Li–Su–Wang–Xu (2026) conjecture is true.
 
 ## Agent Commands

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `2` (out of `11` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/chantakan__lean4-devcontainer-template.jsonl.gz` (173 B)
 - **Upstream Git Size:** `18.0 KB` | **Stars:** `3` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-04-15T13:39:48Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-03-03T15:33:43Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

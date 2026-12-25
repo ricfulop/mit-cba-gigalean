@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3af2085179bbb41ac438fd3bc3c8ca2f3756a86e`
 - **Formal Proof Files:** `10` (out of `22` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yooeonwoo__eff-cover-free-lean.jsonl.gz` (299 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `32.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-29T04:25:17Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Strong Erdős–Frankl–Füredi Cover-Free Conjecture (Hu–Zhang 2026) in Lean 4.
 
 ## Agent Commands

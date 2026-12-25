@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `5` (out of `63` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ValorZard__lean-sdl-test.jsonl.gz` (213 B)
 - **Upstream Git Size:** `4.15 MB` | **Stars:** `3` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `2026-03-07T14:37:08Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `2025-09-29T20:21:51Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

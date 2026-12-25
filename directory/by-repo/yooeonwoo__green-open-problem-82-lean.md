@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `59134ab649b89e2449c67413c921daf0ef416a7b`
 - **Formal Proof Files:** `4` (out of `18` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yooeonwoo__green-open-problem-82-lean.jsonl.gz` (204 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `72.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-29T04:36:08Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Ben Green's Open Problem 82 (Littlewood's Cosine Polynomial Zero Lower Bound; Bedert 2025) in Lean 4.
 
 ## Agent Commands

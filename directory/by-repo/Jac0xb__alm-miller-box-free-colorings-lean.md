@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `fa8f0415aa544e4f5d18120215fb0f199c6bc57d`
 - **Formal Proof Files:** `8` (out of `16` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Jac0xb__alm-miller-box-free-colorings-lean.jsonl.gz` (290 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `31.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-29T00:48:37Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Box-Free 2-Colorings of 11 x 11 x 11 and 5 x 7 x 51 Grids and the 5 x 7 x 53 Upper Bound (arXiv:2611.19635).
 
 ## Agent Commands

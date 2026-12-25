@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `4` (out of `10` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hhu-adam__lean4web-tools.jsonl.gz` (210 B)
 - **Upstream Git Size:** `12.0 KB` | **Stars:** `4` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:nightly` | **Last Pushed:** `2026-05-19T09:11:30Z`
+- **Lean Toolchain:** `leanprover/lean4:nightly` | **Last Pushed:** `2024-07-26T10:23:47Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

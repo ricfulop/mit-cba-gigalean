@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `347422082799e7da2c71b4c4442040bed458f00c`
 - **Formal Proof Files:** `4` (out of `16` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yooeonwoo__green-open-problem-2-lean.jsonl.gz` (213 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `29.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-29T18:18:45Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Ruzsa, Choi, and Erdos Upper Bounds for Sum-Avoiding Subsets (Green's Open Problem 2) in Lean 4.
 
 ## Agent Commands

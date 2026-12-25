@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `2` (out of `10` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/argumentcomputer__OpenSSL.lean.jsonl.gz` (168 B)
 - **Upstream Git Size:** `28.0 KB` | **Stars:** `4` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:nightly-2022-09-11` | **Last Pushed:** `2023-05-19T22:56:09Z`
+- **Lean Toolchain:** `leanprover/lean4:nightly-2022-09-11` | **Last Pushed:** `2023-02-26T16:13:51Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

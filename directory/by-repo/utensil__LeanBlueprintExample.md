@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `4` (out of `21` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/utensil__LeanBlueprintExample.jsonl.gz` (211 B)
 - **Upstream Git Size:** `7.16 MB` | **Stars:** `5` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.2.0-rc1` | **Last Pushed:** `2024-12-05T21:15:56Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.2.0-rc1` | **Last Pushed:** `2024-02-27T11:34:29Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

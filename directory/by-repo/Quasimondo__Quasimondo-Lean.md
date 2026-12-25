@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ef8425521eef5c3e156de4c8c8189c0233567aa5`
 - **Formal Proof Files:** `10` (out of `39` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Quasimondo__Quasimondo-Lean.jsonl.gz` (304 B)
-- **Upstream Git Size:** `88.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `93.0 KB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T16:26:29Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Irrationality exponents of Ramanujan's third-order mock theta functions at q = 1/b.
 

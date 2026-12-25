@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `5` (out of `10` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alok__lean-autograd.jsonl.gz` (208 B)
 - **Upstream Git Size:** `5.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `nightly` | **Last Pushed:** `2026-12-02T06:39:28Z`
+- **Lean Toolchain:** `nightly` | **Last Pushed:** `2026-01-02T00:04:35Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

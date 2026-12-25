@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ad2784c358d204855128fdb9ac15801dd2c8634a`
 - **Formal Proof Files:** `78` (out of `138` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TomaszHoogendijk__palomar-proofs.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `378.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T04:19:06Z`
+- **Upstream Git Size:** `380.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T17:02:37Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The all-rebel fashion game with three actions and equal parts.
 
 ## Agent Commands

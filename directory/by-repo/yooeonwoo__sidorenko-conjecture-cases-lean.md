@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ff6b550885f9a64971bfdcb8572c1699ab5f6b01`
 - **Formal Proof Files:** `10` (out of `22` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yooeonwoo__sidorenko-conjecture-cases-lean.jsonl.gz` (296 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `53.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-29T08:22:24Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Classic Finite and Graphon Cases of Sidorenko's Conjecture (Trees, Paths, Even Cycles, Complete Bipartite Graphs) in Lea.
 
 ## Agent Commands

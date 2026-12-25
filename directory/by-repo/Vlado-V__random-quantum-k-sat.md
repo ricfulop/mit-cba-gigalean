@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5f13e78769c10463dfc8cb658e61a7f3d4bb7570`
 - **Formal Proof Files:** `250` (out of `260` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Vlado-V__random-quantum-k-sat.jsonl.gz` (2.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `657.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T08:46:17Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Leading Satisfiability Threshold and Entropy of Random Quantum k-SAT.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2a576565ac98a5e8150708ca73f56da808b0159e`
 - **Formal Proof Files:** `10` (out of `30` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sarveshkapre__initial-permutable-words.jsonl.gz` (310 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `161.0 KB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-04T03:57:20Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Parity and successive ratios of initial-permutable binary words.
 
 ## Agent Commands

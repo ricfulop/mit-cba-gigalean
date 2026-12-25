@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `be03328e103b8b70e05b627d421d2c9a4324c096`
 - **Formal Proof Files:** `9` (out of `17` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Jac0xb__matroid-qm-turan-disproof-lean.jsonl.gz` (292 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `65.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-30T00:43:48Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Disproof of the Universal First-Index Turan Inequality for Inverse Matroid Kazhdan-Lusztig Polynomials.
 
 ## Agent Commands

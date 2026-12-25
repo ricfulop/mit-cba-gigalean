@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `3` (out of `13` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/zer0-star__lean-ac-library.jsonl.gz` (188 B)
 - **Upstream Git Size:** `16.0 KB` | **Stars:** `3` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.22.0` | **Last Pushed:** `2026-09-05T03:04:25Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.22.0` | **Last Pushed:** `2026-09-05T03:04:21Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `5` (out of `63` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/utensil__ginac-lean.jsonl.gz` (271 B)
 - **Upstream Git Size:** `655.0 KB` | **Stars:** `5` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.8.0` | **Last Pushed:** `2024-10-09T05:33:24Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.8.0` | **Last Pushed:** `2024-10-09T05:33:20Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

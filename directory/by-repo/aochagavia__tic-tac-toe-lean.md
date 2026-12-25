@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `5` (out of `12` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/aochagavia__tic-tac-toe-lean.jsonl.gz` (206 B)
 - **Upstream Git Size:** `23.0 KB` | **Stars:** `13` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.22.0` | **Last Pushed:** `2026-08-20T13:58:23Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.22.0` | **Last Pushed:** `2025-08-30T23:05:06Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

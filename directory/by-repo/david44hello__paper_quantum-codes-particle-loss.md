@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `8dbc695f282dd77e41ce7a350b865ca268ae0233`
 - **Formal Proof Files:** `856` (out of `898` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_quantum-codes-particle-loss.jsonl.gz` (9.0 KB)
-- **Upstream Git Size:** `5.50 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `5.21 MB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T16:39:49Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Perfect Quantum Codes Against Particle Loss from Nested Designs (unconditional finite-N and design theorems; Theorem 1 a.
 

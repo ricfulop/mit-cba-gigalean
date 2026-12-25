@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b5fecc91612eccf44a4a5a92213bbc3c5f13f42a`
 - **Formal Proof Files:** `5` (out of `17` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yooeonwoo__microscopic-weighting-lean.jsonl.gz` (219 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `31.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-29T11:11:55Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Microscopic Weighting on a Metric Space (Roff–Willerton, Theorems 3.1(3) and 3.8) in Lean 4.
 
 ## Agent Commands

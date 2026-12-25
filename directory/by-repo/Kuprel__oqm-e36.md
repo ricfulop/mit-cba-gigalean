@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `21715e91cc8955c40a0bb4e71c49a7ef3a774a6a`
 - **Formal Proof Files:** `21` (out of `34` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Kuprel__oqm-e36.jsonl.gz` (361 B)
-- **Upstream Git Size:** `48.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T16:18:17Z`
+- **Upstream Git Size:** `131.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T17:33:25Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Resource independence of the log-negativity entangling capacity of bipartite unitaries (Brambilla and Perinotti).
 
 ## Agent Commands

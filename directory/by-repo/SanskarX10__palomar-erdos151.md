@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `71e8ad9a24d8239e4a28acc28155cf387be6a9dd`
 - **Formal Proof Files:** `11` (out of `20` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SanskarX10__palomar-erdos151.jsonl.gz` (313 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `111.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-28T23:09:01Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Partial progress on the K4-free case of Erdős Problem 151.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6d650fe316d1d3160f038f885e4b77d25a7e8c8a`
 - **Formal Proof Files:** `3` (out of `12` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sarveshkapre__eight-positive-roots.jsonl.gz` (183 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `84.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-11-29T03:54:44Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Eight positive roots for a shifted product of two trinomials.
 
 ## Agent Commands

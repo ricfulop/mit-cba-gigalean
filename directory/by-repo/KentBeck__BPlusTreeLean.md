@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `5` (out of `37` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/KentBeck__BPlusTreeLean.jsonl.gz` (207 B)
 - **Upstream Git Size:** `2.77 MB` | **Stars:** `3` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.12.0` | **Last Pushed:** `2026-02-23T01:02:44Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.12.0` | **Last Pushed:** `2025-07-21T15:42:52Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

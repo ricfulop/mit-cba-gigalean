@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c660bf80ddd9eea60d89fd5eb0f7fc00a81c8b6e`
 - **Formal Proof Files:** `5` (out of `17` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yooeonwoo__union-closed-yu-lean.jsonl.gz` (216 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `30.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-29T02:11:05Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Union-Closed Sets Conjecture: Yu's (2023) 0.38234 Bound in Lean 4.
 
 ## Agent Commands

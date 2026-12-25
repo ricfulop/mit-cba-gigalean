@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `2` (out of `6` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/arthurpaulino__LeanREPL.jsonl.gz` (168 B)
 - **Upstream Git Size:** `13.0 KB` | **Stars:** `14` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:nightly-2022-07-31` | **Last Pushed:** `2025-12-10T07:48:29Z`
+- **Lean Toolchain:** `leanprover/lean4:nightly-2022-07-31` | **Last Pushed:** `2022-08-01T20:38:28Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `3` (out of `13` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/guanyangwang__ktv-swap-lean-comparator.jsonl.gz` (189 B)
 - **Upstream Git Size:** `31.0 KB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-08-20T05:40:30Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-08-19T14:05:25Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

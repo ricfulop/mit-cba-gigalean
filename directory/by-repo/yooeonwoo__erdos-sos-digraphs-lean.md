@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3ac35b54b5579b621729c990f4a84b99d835667a`
 - **Formal Proof Files:** `17` (out of `30` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yooeonwoo__erdos-sos-digraphs-lean.jsonl.gz` (348 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `38.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-29T09:21:47Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős–Sós for digraphs.
 
 ## Agent Commands

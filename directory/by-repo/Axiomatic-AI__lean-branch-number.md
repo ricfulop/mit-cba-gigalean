@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `2` (out of `22` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Axiomatic-AI__lean-branch-number.jsonl.gz` (197 B)
 - **Upstream Git Size:** `772.0 KB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.25.0-rc2` | **Last Pushed:** `2026-11-07T17:37:31Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.25.0-rc2` | **Last Pushed:** `2025-12-02T14:25:59Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

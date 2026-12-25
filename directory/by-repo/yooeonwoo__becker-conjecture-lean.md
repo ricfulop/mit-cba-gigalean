@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `eaacf04511809b9cb1794ef98c71243932cf8070`
 - **Formal Proof Files:** `9` (out of `21` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yooeonwoo__becker-conjecture-lean.jsonl.gz` (300 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `44.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-29T09:35:52Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Becker's Conjecture on Compositions of Higher Degree Diagonal Forms in Lean 4.
 
 ## Agent Commands

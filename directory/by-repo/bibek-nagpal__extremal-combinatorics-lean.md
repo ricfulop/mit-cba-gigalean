@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7625bfed495600935d6e45ae0adbd4708486a1ef`
 - **Formal Proof Files:** `13` (out of `40` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bibek-nagpal__extremal-combinatorics-lean.jsonl.gz` (347 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `76.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-01T13:10:58Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Extremal Combinatorics in Lean.
 
 ## Agent Commands

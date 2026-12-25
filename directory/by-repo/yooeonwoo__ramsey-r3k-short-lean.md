@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e91e7dd9f968390db8767c33ab3908d65b33f0b0`
 - **Formal Proof Files:** `24` (out of `36` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yooeonwoo__ramsey-r3k-short-lean.jsonl.gz` (447 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `73.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-29T11:50:07Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A short proof that R(3,k) = Θ(k²/log k) in Lean 4.
 
 ## Agent Commands

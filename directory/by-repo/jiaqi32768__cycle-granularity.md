@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5e7b3f130f07ce22d2a70e83fb529cb95a430c75`
 - **Formal Proof Files:** `22` (out of `33` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jiaqi32768__cycle-granularity.jsonl.gz` (415 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `60.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-25T06:55:39Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Granularity of cycle graph Lie algebras.
 
 ## Agent Commands

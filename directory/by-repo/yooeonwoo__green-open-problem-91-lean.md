@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8efe7d898b796d7f41ffa921e6914747c8cda622`
 - **Formal Proof Files:** `4` (out of `16` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yooeonwoo__green-open-problem-91-lean.jsonl.gz` (213 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `42.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-29T12:45:27Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Friendly Bisections of Random Graphs G(n, 1/2) (Green's Open Problem 91 / FKNSS 2022) in Lean 4.
 
 ## Agent Commands

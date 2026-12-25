@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5f0a040e54e9768ba8f5fde6950f47b085667dc4`
 - **Formal Proof Files:** `12` (out of `21` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yohann-bearzi__kourovka-1-35c-lean.jsonl.gz` (292 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `41.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-29T08:52:09Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A simple pro-orderable group (Kourovka Notebook, Problem 1.35(c)).
 
 ## Agent Commands

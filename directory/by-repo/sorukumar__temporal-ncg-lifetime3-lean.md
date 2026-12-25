@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8fa48f1745dbbfcde9298a7c683dc76047d8f595`
 - **Formal Proof Files:** `9` (out of `21` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sorukumar__temporal-ncg-lifetime3-lean.jsonl.gz` (261 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `87.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-14T04:31:02Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Pure Nash Equilibrium Existence and Price of Stability for Lifetime-3 Temporal Network Creation Games.
 
 ## Agent Commands

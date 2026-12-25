@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0d01b3246482c4492b6bc99608cfdaac3e7366cb`
 - **Formal Proof Files:** `5` (out of `17` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yooeonwoo__erdos-148-upper-bound-lean.jsonl.gz` (212 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `39.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-29T12:44:56Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Upper Bound for Erdős Problem 148 (Elsholtz–Planitzer 2021) in Lean 4.
 
 ## Agent Commands

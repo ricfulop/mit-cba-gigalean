@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `abc3eb7c4fe06448ed85d8d1a9c5226ce10f7605`
 - **Formal Proof Files:** `4` (out of `18` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yooeonwoo__auslander-reiten-normal-lean.jsonl.gz` (211 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `40.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-29T04:35:49Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Auslander–Reiten Conjecture for Commutative Noetherian Normal Domains (Kimura 2023/2026) in Lean 4.
 
 ## Agent Commands

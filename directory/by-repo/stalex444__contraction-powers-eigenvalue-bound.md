@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `671a2b023389b9bf7c7e0420dad561c83b83ee63`
 - **Formal Proof Files:** `4` (out of `14` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/stalex444__contraction-powers-eigenvalue-bound.jsonl.gz` (199 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `42.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-29T15:10:12Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Norms of powers of a contraction with given spectrum: an explicit bound.
 
 ## Agent Commands

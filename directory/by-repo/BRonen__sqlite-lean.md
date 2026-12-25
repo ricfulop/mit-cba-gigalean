@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `5` (out of `16` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BRonen__sqlite-lean.jsonl.gz` (212 B)
 - **Upstream Git Size:** `2.82 MB` | **Stars:** `13` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.25.1` | **Last Pushed:** `2026-12-14T02:53:19Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.25.1` | **Last Pushed:** `2026-07-12T23:46:43Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

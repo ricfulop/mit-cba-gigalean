@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `daa06022fdd6b331e686707f2175ca5e1fadae3a`
 - **Formal Proof Files:** `4` (out of `16` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yooeonwoo__vcdim-convex-lean.jsonl.gz` (220 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `27.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-29T17:20:43Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Additive VC and VC_n Dimension of Convex Sets in R^2, R^3, and R^(n+2) in Lean 4.
 
 ## Agent Commands

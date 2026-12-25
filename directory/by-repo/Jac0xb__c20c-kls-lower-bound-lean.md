@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `de9b8d551c6c7bfa88e4f138c0da1b1347a5406a`
 - **Formal Proof Files:** `6` (out of `14` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Jac0xb__c20c-kls-lower-bound-lean.jsonl.gz` (231 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `75.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-29T00:48:39Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Explicit lower bounds for the KLS constant (C_20c >= sqrt(2*pi)).
 
 ## Agent Commands

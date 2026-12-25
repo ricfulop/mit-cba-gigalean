@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `92ae5fc3725cd80e9bdbdf3c37fcb40499331940`
 - **Formal Proof Files:** `23` (out of `81` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sarveshkapre__colored-partition-valuations.jsonl.gz` (480 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `42.25 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-11-28T17:06:43Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Odd parts of binary partitions and valuations of four-ary partitions.
 
 ## Agent Commands

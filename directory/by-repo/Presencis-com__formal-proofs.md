@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3a6cc7b0c0726efc1941506122fa76ff173d93aa`
 - **Formal Proof Files:** `57` (out of `91` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Presencis-com__formal-proofs.jsonl.gz` (807 B)
-- **Upstream Git Size:** `437.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `446.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T16:03:28Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (2 entries) — No finite non-complete chordal graph is minimally t-tough for any t > 1.
 

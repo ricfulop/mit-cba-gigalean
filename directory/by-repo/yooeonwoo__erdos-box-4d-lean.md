@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9703fd57e6e798564f61f11b3f7b79ba045c8fc0`
 - **Formal Proof Files:** `12` (out of `24` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yooeonwoo__erdos-box-4d-lean.jsonl.gz` (303 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `28.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-29T04:15:28Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A 19/5 lower bound for the four-dimensional Erdős box problem in Lean 4.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e925627199c659e5e2d1f5a2f95319e47c6cb89b`
 - **Formal Proof Files:** `5` (out of `17` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yooeonwoo__hedetniemi-el-zahar-sauer-lean.jsonl.gz` (220 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `20.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-29T12:45:37Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — El-Zahar–Sauer Theorem (1985): Hedetniemi's Conjecture for Chromatic Number at Most 4 in Lean 4.
 
 ## Agent Commands

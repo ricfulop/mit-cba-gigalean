@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8a4dee1073ead1491b8a077004de4291aac3e713`
 - **Formal Proof Files:** `6` (out of `16` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Stalex444__arithmetic-of-time-inverse-tick-pisot.jsonl.gz` (245 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `101.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-28T17:58:22Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Arithmetic of Time: forward and inverse-tick Pisot members of the family x^n - x - 1.
 
 ## Agent Commands

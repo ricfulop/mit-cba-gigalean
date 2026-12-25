@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `4` (out of `14` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/GasStationManager__FormalizeWithTest.jsonl.gz` (206 B)
 - **Upstream Git Size:** `54.0 KB` | **Stars:** `7` | **License:** `GPL-3.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.13.0` | **Last Pushed:** `2026-01-05T03:57:17Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.13.0` | **Last Pushed:** `2025-02-12T22:09:39Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

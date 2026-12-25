@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `cedbcd6b175399f2c52bb8301fb2686f7663c6e8`
 - **Formal Proof Files:** `18` (out of `32` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/prajaybasu__nikodym-higher-moments.jsonl.gz` (404 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `482.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-11-29T16:30:41Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Higher moments for the random-quadric Nikodym construction over finite fields.
 
 ## Agent Commands

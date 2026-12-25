@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5aad21d21100c320d0129796a4d7def401444565`
 - **Formal Proof Files:** `4` (out of `16` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yooeonwoo__erdos-628-alpha2-lean.jsonl.gz` (201 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `25.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-29T12:45:00Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem 628 (Independence Number 2): BKPS Theorem (2009) in Lean 4.
 
 ## Agent Commands

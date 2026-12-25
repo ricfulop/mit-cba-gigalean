@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a0c4d0ef5c0a93eb4d96055cb41225d4ceed7a7f`
 - **Formal Proof Files:** `17` (out of `29` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yooeonwoo__stein-equidissection-lean.jsonl.gz` (366 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `81.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-29T11:27:37Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Stein's Equidissection Conjecture (Krachun's Theorem) in Lean 4.
 
 ## Agent Commands

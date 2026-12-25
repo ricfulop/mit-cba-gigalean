@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c856aef1b5a703523d56068987eaf369d45b04da`
 - **Formal Proof Files:** `21` (out of `75` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_alon-tarsi-1992-congruences.jsonl.gz` (497 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.72 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T16:55:39Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Alon–Tarsi (1992) conjecture: for n > 2, congruences modulo divisors of (n!)^3 can prove it only at Drisko's orders.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `42f9915771facbd82915d371811617c074f6347f`
 - **Formal Proof Files:** `25` (out of `38` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Kuprel__oqm-e32.jsonl.gz` (407 B)
-- **Upstream Git Size:** `53.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T16:51:58Z`
+- **Upstream Git Size:** `149.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T17:03:54Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The squared negativity is monogamous on pure states of three parties (He-Vidal conjecture, Theorem 1 of Lyu).
 
 ## Agent Commands

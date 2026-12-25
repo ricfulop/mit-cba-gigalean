@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `fef7a1b8181c24bca7595c9f695b6a8e6fc361a2`
 - **Formal Proof Files:** `4` (out of `16` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yooeonwoo__erdos-628-k5-lean.jsonl.gz` (199 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `21.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-29T12:45:02Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem 628 (k = 5, a = b = 3): Brown–Jung Theorem (1969) in Lean 4.
 
 ## Agent Commands

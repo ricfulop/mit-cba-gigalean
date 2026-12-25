@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `dd747b330dceb330fb4c503a3f8fcf082a80e884`
 - **Formal Proof Files:** `44` (out of `93` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_matsaev-1971-conjecture.jsonl.gz` (666 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.53 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T16:55:40Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Disproof of Matsaev's (1971) conjecture for every p ≠ 2 and positive quadratic bound.
 
 ## Agent Commands

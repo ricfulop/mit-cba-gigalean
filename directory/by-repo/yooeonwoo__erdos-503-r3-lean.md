@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ce2d79f4d4320d679d6198a115e4347d50d20b21`
 - **Formal Proof Files:** `5` (out of `19` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yooeonwoo__erdos-503-r3-lean.jsonl.gz` (208 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `54.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-29T04:35:56Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem 503 in ℝ³ (Croft's Theorem on 3D Isosceles Sets, 1962) in Lean 4.
 
 ## Agent Commands

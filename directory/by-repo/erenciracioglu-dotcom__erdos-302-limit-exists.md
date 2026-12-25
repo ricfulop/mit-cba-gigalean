@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `fbaab12df069b636e64edb4e641f0069f908a983`
 - **Formal Proof Files:** `18` (out of `37` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/erenciracioglu-dotcom__erdos-302-limit-exists.jsonl.gz` (385 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `102.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-11-29T17:03:48Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem 302: the limit of f(N)/N exists.
 
 ## Agent Commands

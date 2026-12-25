@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3a04ea1fcaf5ad465d057878498dcc5752d99015`
 - **Formal Proof Files:** `4` (out of `16` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yooeonwoo__agoh-giuga-equivalence-lean.jsonl.gz` (211 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `22.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-29T19:24:58Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Agoh-Giuga Equivalence and Characterizations of Weak and Strong Giuga Numbers in Lean 4.
 
 ## Agent Commands

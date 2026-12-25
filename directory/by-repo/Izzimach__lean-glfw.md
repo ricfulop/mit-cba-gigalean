@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `5` (out of `16` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Izzimach__lean-glfw.jsonl.gz` (233 B)
 - **Upstream Git Size:** `115.0 KB` | **Stars:** `4` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:nightly-2022-02-21` | **Last Pushed:** `2026-10-03T20:17:00Z`
+- **Lean Toolchain:** `leanprover/lean4:nightly-2022-02-21` | **Last Pushed:** `2022-04-18T20:28:37Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

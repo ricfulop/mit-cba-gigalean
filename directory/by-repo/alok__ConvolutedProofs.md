@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `1` (out of `15` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alok__ConvolutedProofs.jsonl.gz` (142 B)
 - **Upstream Git Size:** `1.32 MB` | **Stars:** `3` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.22.0-rc4` | **Last Pushed:** `2026-01-30T12:56:02Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.22.0-rc4` | **Last Pushed:** `2025-07-26T09:13:42Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

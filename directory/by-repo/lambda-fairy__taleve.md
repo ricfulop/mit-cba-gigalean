@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `5` (out of `13` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lambda-fairy__taleve.jsonl.gz` (209 B)
 - **Upstream Git Size:** `24.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.23.0-rc2` | **Last Pushed:** `2026-03-07T22:45:12Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.23.0-rc2` | **Last Pushed:** `2025-09-07T13:43:55Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

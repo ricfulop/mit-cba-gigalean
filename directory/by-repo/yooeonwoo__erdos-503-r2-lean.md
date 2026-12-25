@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7b44ee2b6626a24ed597033ddc87c528718f1a55`
 - **Formal Proof Files:** `5` (out of `19` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yooeonwoo__erdos-503-r2-lean.jsonl.gz` (208 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `30.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-29T04:35:53Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem 503 in ℝ² (Kelly's Theorem on Planar Isosceles Sets, 1947) in Lean 4.
 
 ## Agent Commands

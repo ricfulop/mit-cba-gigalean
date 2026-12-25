@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8ffad0435afe6242861db27f26575a1fe916c532`
 - **Formal Proof Files:** `153` (out of `179` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/prajaybasu__gamma-measure.jsonl.gz` (1.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.74 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-11-29T16:30:45Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Effective irrationality measures for Gamma(1/4) and Gamma(1/3).
 
 ## Agent Commands

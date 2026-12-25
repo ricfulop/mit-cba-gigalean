@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9322ff9f557fb9ce0888f03ab0dc7e689bb52acf`
 - **Formal Proof Files:** `10` (out of `22` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yooeonwoo__chen-ma-equal-deg-path-lean.jsonl.gz` (307 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `31.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-29T10:34:30Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The density of graphs with no equal-degree path of a fixed length.
 
 ## Agent Commands

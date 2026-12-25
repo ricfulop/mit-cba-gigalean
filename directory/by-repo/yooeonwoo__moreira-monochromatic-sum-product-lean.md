@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `bb80234fe1e14e6c7e3316969cb267eff506a69e`
 - **Formal Proof Files:** `4` (out of `16` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yooeonwoo__moreira-monochromatic-sum-product-lean.jsonl.gz` (208 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `20.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-29T12:45:57Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Moreira's Monochromatic Sum-Product Theorem (Ann. of Math. 2017) in Lean 4.
 
 ## Agent Commands

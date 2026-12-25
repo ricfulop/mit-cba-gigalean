@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `2` (out of `42` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pitmonticone__Hochster.jsonl.gz` (171 B)
 - **Upstream Git Size:** `35.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.15.0-rc1` | **Last Pushed:** `2026-02-28T06:51:37Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.15.0-rc1` | **Last Pushed:** `2024-12-31T14:41:50Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

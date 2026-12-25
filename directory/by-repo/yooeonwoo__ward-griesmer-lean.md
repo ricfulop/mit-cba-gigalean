@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7eb00023856355cc9bafd39d8883a83454a45791`
 - **Formal Proof Files:** `16` (out of `28` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yooeonwoo__ward-griesmer-lean.jsonl.gz` (378 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `51.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-29T13:39:24Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Ward's conjecture on Griesmer codes.
 
 ## Agent Commands

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `4` (out of `12` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SnO2WMaN__lean4-mahjong.jsonl.gz` (211 B)
 - **Upstream Git Size:** `22.0 KB` | **Stars:** `4` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.18.0` | **Last Pushed:** `2025-04-28T21:03:49Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.18.0` | **Last Pushed:** `2025-04-25T22:15:16Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

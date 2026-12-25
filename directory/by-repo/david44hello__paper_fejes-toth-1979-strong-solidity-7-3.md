@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `78fb39c59dd80f005065d92ad5c0446f981be8c9`
 - **Formal Proof Files:** `27` (out of `86` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_fejes-toth-1979-strong-solidity-7-3.jsonl.gz` (585 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.76 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T16:55:41Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Strong solidity of the regular {7,3} hyperbolic circle packing.
 
 ## Agent Commands

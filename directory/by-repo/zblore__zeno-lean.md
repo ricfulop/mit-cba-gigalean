@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4f322e63688fef0597a8f5c0e4cb7118b093e704`
 - **Formal Proof Files:** `11` (out of `24` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/zblore__zeno-lean.jsonl.gz` (321 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `72.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-11-29T07:31:20Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The quantum Zeno effect and quantum Zeno dynamics, bounded case.
 
 ## Agent Commands

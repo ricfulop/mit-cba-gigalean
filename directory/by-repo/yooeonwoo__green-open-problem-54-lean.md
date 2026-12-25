@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e62de5fd889b06b1c8d7e2c93bc42fcb82722af7`
 - **Formal Proof Files:** `5` (out of `19` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yooeonwoo__green-open-problem-54-lean.jsonl.gz` (223 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `94.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-29T04:36:05Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Ben Green's Open Problem 54 (Talagrand's Convexity Conjecture; Hua–Song–Tudose 2026) in Lean 4.
 
 ## Agent Commands

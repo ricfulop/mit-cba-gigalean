@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `2` (out of `20` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hargoniX__crup.jsonl.gz` (158 B)
 - **Upstream Git Size:** `57.0 KB` | **Stars:** `3` | **License:** `GPL-3.0`
-- **Lean Toolchain:** `leanprover/lean4:4.3.0` | **Last Pushed:** `2024-11-26T23:31:30Z`
+- **Lean Toolchain:** `leanprover/lean4:4.3.0` | **Last Pushed:** `2023-12-16T12:31:43Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

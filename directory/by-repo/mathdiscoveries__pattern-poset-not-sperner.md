@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `fe227498fd44f9074e7dacf62a1c8d06e1dc951f`
 - **Formal Proof Files:** `9` (out of `20` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__pattern-poset-not-sperner.jsonl.gz` (274 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `122.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-21T17:42:01Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Non-Sperner Intervals and Exact Deficiency Family in the Permutation Pattern Poset.
 
 ## Agent Commands

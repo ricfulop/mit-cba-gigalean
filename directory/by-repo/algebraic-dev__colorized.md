@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `3` (out of `8` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/algebraic-dev__colorized.jsonl.gz` (177 B)
 - **Upstream Git Size:** `14.0 KB` | **Stars:** `5` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `stable` | **Last Pushed:** `2026-02-05T22:50:27Z`
+- **Lean Toolchain:** `stable` | **Last Pushed:** `2024-05-31T20:52:26Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
