@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/math-proof/lemma
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `992cb6080b5faa0ac984dbc77f41a92397a3695c`
-- **Formal Proof Files:** `72,286` (out of `72,983` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `fdff32fccd89d72698cb0e889da345e034ca5508`
+- **Formal Proof Files:** `72,286` (out of `72,985` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/math-proof__lemma__part01.jsonl.gz`, `index/repos/math-proof__lemma__part02.jsonl.gz`, `index/repos/math-proof__lemma__part03.jsonl.gz` (947.3 KB)
-- **Upstream Git Size:** `300.91 MB` | **Stars:** `5` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-24T15:32:00Z`
+- **Upstream Git Size:** `301.21 MB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T03:55:31Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -44,11 +44,11 @@ python3 scripts/gigalean.py fetch math-proof/lemma --dest .cache/checkouts
 |---|---|---:|
 | `theoretical-physics-quantum-gravity` | `Theorem` | 16,225 |
 | `theoretical-physics-quantum-gravity` | `Def` | 12,085 |
-| `formalized-papers-general` | `Lemma` | 10,612 |
+| `formalized-papers-general` | `Lemma` | 10,613 |
 | `combinatorics` | `Lemma` | 4,727 |
 | `linear-representation` | `Lemma` | 1,978 |
 | `formalized-papers-general` | `Def` | 1,796 |
-| `formalized-papers-general` | `Theorem` | 1,373 |
+| `formalized-papers-general` | `Theorem` | 1,371 |
 | `number-theory` | `Def` | 1,339 |
 | `algebra` | `Lemma` | 1,092 |
 | `analysis` | `Theorem` | 1,084 |
@@ -65,21 +65,21 @@ python3 scripts/gigalean.py fetch math-proof/lemma --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Abbrev/Algebra/AffineDilatation.lean`](https://github.com/math-proof/lemma/blob/992cb6080b5faa0ac984dbc77f41a92397a3695c/Abbrev/Algebra/AffineDilatation.lean)
-- `algebra`: [`Abbrev/Algebra/Lie/Ado.lean`](https://github.com/math-proof/lemma/blob/992cb6080b5faa0ac984dbc77f41a92397a3695c/Abbrev/Algebra/Lie/Ado.lean)
-- `algebra`: [`Abbrev/Algebra/Lie/Ado/Part2.lean`](https://github.com/math-proof/lemma/blob/992cb6080b5faa0ac984dbc77f41a92397a3695c/Abbrev/Algebra/Lie/Ado/Part2.lean)
-- `algebraic-geometry`: [`Abbrev/AlgebraicCurve_DivisorClassGroup.lean`](https://github.com/math-proof/lemma/blob/992cb6080b5faa0ac984dbc77f41a92397a3695c/Abbrev/AlgebraicCurve_DivisorClassGroup.lean)
-- `algebraic-geometry`: [`Abbrev/AlgebraicCurve_PoleDivisorPackage.lean`](https://github.com/math-proof/lemma/blob/992cb6080b5faa0ac984dbc77f41a92397a3695c/Abbrev/AlgebraicCurve_PoleDivisorPackage.lean)
-- `algebraic-geometry`: [`Abbrev/AlgebraicGeometry/Curve/Divisor.lean`](https://github.com/math-proof/lemma/blob/992cb6080b5faa0ac984dbc77f41a92397a3695c/Abbrev/AlgebraicGeometry/Curve/Divisor.lean)
-- `analysis`: [`Abbrev/Analysis/Appendix_A_7.lean`](https://github.com/math-proof/lemma/blob/992cb6080b5faa0ac984dbc77f41a92397a3695c/Abbrev/Analysis/Appendix_A_7.lean)
-- `analysis`: [`Abbrev/Analysis/Appendix_A_7/Part2.lean`](https://github.com/math-proof/lemma/blob/992cb6080b5faa0ac984dbc77f41a92397a3695c/Abbrev/Analysis/Appendix_A_7/Part2.lean)
-- `analysis`: [`Abbrev/Analysis/Appendix_B_1.lean`](https://github.com/math-proof/lemma/blob/992cb6080b5faa0ac984dbc77f41a92397a3695c/Abbrev/Analysis/Appendix_B_1.lean)
-- `category-theory`: [`Abbrev/AlgebraicGeometry_ModulesPullbackMonoidal.lean`](https://github.com/math-proof/lemma/blob/992cb6080b5faa0ac984dbc77f41a92397a3695c/Abbrev/AlgebraicGeometry_ModulesPullbackMonoidal.lean)
-- `category-theory`: [`Abbrev/AlgebraicGeometry_SymmRootFunctor.lean`](https://github.com/math-proof/lemma/blob/992cb6080b5faa0ac984dbc77f41a92397a3695c/Abbrev/AlgebraicGeometry_SymmRootFunctor.lean)
-- `category-theory`: [`Abbrev/CategoryTheory_OverTotalPresheaf.lean`](https://github.com/math-proof/lemma/blob/992cb6080b5faa0ac984dbc77f41a92397a3695c/Abbrev/CategoryTheory_OverTotalPresheaf.lean)
-- `combinatorics`: [`Abbrev/Combinatorics/Additive/ThreeSumset.lean`](https://github.com/math-proof/lemma/blob/992cb6080b5faa0ac984dbc77f41a92397a3695c/Abbrev/Combinatorics/Additive/ThreeSumset.lean)
-- `combinatorics`: [`Abbrev/Combinatorics/BellPermutationsSecondKind.lean`](https://github.com/math-proof/lemma/blob/992cb6080b5faa0ac984dbc77f41a92397a3695c/Abbrev/Combinatorics/BellPermutationsSecondKind.lean)
-- `combinatorics`: [`Abbrev/Combinatorics/Enumerative/BinomialTMotzkinPaths.lean`](https://github.com/math-proof/lemma/blob/992cb6080b5faa0ac984dbc77f41a92397a3695c/Abbrev/Combinatorics/Enumerative/BinomialTMotzkinPaths.lean)
-- `computer-science-verification`: [`Abbrev/Computability/Complexity.lean`](https://github.com/math-proof/lemma/blob/992cb6080b5faa0ac984dbc77f41a92397a3695c/Abbrev/Computability/Complexity.lean)
-- `computer-science-verification`: [`Abbrev/MathlibExtTest/Computability/RiceTheorem.lean`](https://github.com/math-proof/lemma/blob/992cb6080b5faa0ac984dbc77f41a92397a3695c/Abbrev/MathlibExtTest/Computability/RiceTheorem.lean)
-- `computer-science-verification`: [`Abbrev/v1/Atlas/TheoryOfComputation/code/TuringMachines.lean`](https://github.com/math-proof/lemma/blob/992cb6080b5faa0ac984dbc77f41a92397a3695c/Abbrev/v1/Atlas/TheoryOfComputation/code/TuringMachines.lean)
+- `algebra`: [`Abbrev/Algebra/AffineDilatation.lean`](https://github.com/math-proof/lemma/blob/fdff32fccd89d72698cb0e889da345e034ca5508/Abbrev/Algebra/AffineDilatation.lean)
+- `algebra`: [`Abbrev/Algebra/Lie/Ado.lean`](https://github.com/math-proof/lemma/blob/fdff32fccd89d72698cb0e889da345e034ca5508/Abbrev/Algebra/Lie/Ado.lean)
+- `algebra`: [`Abbrev/Algebra/Lie/Ado/Part2.lean`](https://github.com/math-proof/lemma/blob/fdff32fccd89d72698cb0e889da345e034ca5508/Abbrev/Algebra/Lie/Ado/Part2.lean)
+- `algebraic-geometry`: [`Abbrev/AlgebraicCurve_DivisorClassGroup.lean`](https://github.com/math-proof/lemma/blob/fdff32fccd89d72698cb0e889da345e034ca5508/Abbrev/AlgebraicCurve_DivisorClassGroup.lean)
+- `algebraic-geometry`: [`Abbrev/AlgebraicCurve_PoleDivisorPackage.lean`](https://github.com/math-proof/lemma/blob/fdff32fccd89d72698cb0e889da345e034ca5508/Abbrev/AlgebraicCurve_PoleDivisorPackage.lean)
+- `algebraic-geometry`: [`Abbrev/AlgebraicGeometry/Curve/Divisor.lean`](https://github.com/math-proof/lemma/blob/fdff32fccd89d72698cb0e889da345e034ca5508/Abbrev/AlgebraicGeometry/Curve/Divisor.lean)
+- `analysis`: [`Abbrev/Analysis/Appendix_A_7.lean`](https://github.com/math-proof/lemma/blob/fdff32fccd89d72698cb0e889da345e034ca5508/Abbrev/Analysis/Appendix_A_7.lean)
+- `analysis`: [`Abbrev/Analysis/Appendix_A_7/Part2.lean`](https://github.com/math-proof/lemma/blob/fdff32fccd89d72698cb0e889da345e034ca5508/Abbrev/Analysis/Appendix_A_7/Part2.lean)
+- `analysis`: [`Abbrev/Analysis/Appendix_B_1.lean`](https://github.com/math-proof/lemma/blob/fdff32fccd89d72698cb0e889da345e034ca5508/Abbrev/Analysis/Appendix_B_1.lean)
+- `category-theory`: [`Abbrev/AlgebraicGeometry_ModulesPullbackMonoidal.lean`](https://github.com/math-proof/lemma/blob/fdff32fccd89d72698cb0e889da345e034ca5508/Abbrev/AlgebraicGeometry_ModulesPullbackMonoidal.lean)
+- `category-theory`: [`Abbrev/AlgebraicGeometry_SymmRootFunctor.lean`](https://github.com/math-proof/lemma/blob/fdff32fccd89d72698cb0e889da345e034ca5508/Abbrev/AlgebraicGeometry_SymmRootFunctor.lean)
+- `category-theory`: [`Abbrev/CategoryTheory_OverTotalPresheaf.lean`](https://github.com/math-proof/lemma/blob/fdff32fccd89d72698cb0e889da345e034ca5508/Abbrev/CategoryTheory_OverTotalPresheaf.lean)
+- `combinatorics`: [`Abbrev/Combinatorics/Additive/ThreeSumset.lean`](https://github.com/math-proof/lemma/blob/fdff32fccd89d72698cb0e889da345e034ca5508/Abbrev/Combinatorics/Additive/ThreeSumset.lean)
+- `combinatorics`: [`Abbrev/Combinatorics/BellPermutationsSecondKind.lean`](https://github.com/math-proof/lemma/blob/fdff32fccd89d72698cb0e889da345e034ca5508/Abbrev/Combinatorics/BellPermutationsSecondKind.lean)
+- `combinatorics`: [`Abbrev/Combinatorics/Enumerative/BinomialTMotzkinPaths.lean`](https://github.com/math-proof/lemma/blob/fdff32fccd89d72698cb0e889da345e034ca5508/Abbrev/Combinatorics/Enumerative/BinomialTMotzkinPaths.lean)
+- `computer-science-verification`: [`Abbrev/Computability/Complexity.lean`](https://github.com/math-proof/lemma/blob/fdff32fccd89d72698cb0e889da345e034ca5508/Abbrev/Computability/Complexity.lean)
+- `computer-science-verification`: [`Abbrev/MathlibExtTest/Computability/RiceTheorem.lean`](https://github.com/math-proof/lemma/blob/fdff32fccd89d72698cb0e889da345e034ca5508/Abbrev/MathlibExtTest/Computability/RiceTheorem.lean)
+- `computer-science-verification`: [`Abbrev/v1/Atlas/TheoryOfComputation/code/TuringMachines.lean`](https://github.com/math-proof/lemma/blob/fdff32fccd89d72698cb0e889da345e034ca5508/Abbrev/v1/Atlas/TheoryOfComputation/code/TuringMachines.lean)

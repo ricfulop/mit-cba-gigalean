@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `93882847fc817e6920603a284a3cabc2a396e373`
 - **Formal Proof Files:** `2,786` (out of `2,819` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jacopoborga__DLQG1-bipolar-triangulations-Lean.jsonl.gz` (31.9 KB)
-- **Upstream Git Size:** `10.98 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `11.15 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `2026-12-24T18:44:43Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Busemann functions for directed distances in the uniform infinite bipolar-oriented triangulation.
 

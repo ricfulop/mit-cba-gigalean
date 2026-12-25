@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `45f5eec7cb99ce77184f13448005e822bca3db9c`
 - **Formal Proof Files:** `15,015` (out of `115,333` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/FlareZ123__sniper.jsonl.gz` (244.0 KB)
-- **Upstream Git Size:** `985.67 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `985.67 MB` | **Stars:** `2` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T23:26:46Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `88fe48fb09ede5083add0877f1b2247f68c7a5dd`
 - **Formal Proof Files:** `89,563` (out of `89,602` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AxiomMath__LeanEval-solutions__part01.jsonl.gz`, `index/repos/AxiomMath__LeanEval-solutions__part02.jsonl.gz`, `index/repos/AxiomMath__LeanEval-solutions__part03.jsonl.gz`, `index/repos/AxiomMath__LeanEval-solutions__part04.jsonl.gz` (634.9 KB)
-- **Upstream Git Size:** `271.51 MB` | **Stars:** `15` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `271.51 MB` | **Stars:** `16` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-05T11:00:32Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 

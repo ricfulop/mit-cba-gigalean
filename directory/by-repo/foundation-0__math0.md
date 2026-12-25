@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `88c0af0bbb476a30c146c27de5e6e09dd660ebd9`
 - **Formal Proof Files:** `729` (out of `6,443` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/foundation-0__math0.jsonl.gz` (12.4 KB)
-- **Upstream Git Size:** `80.80 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T14:43:48Z`
+- **Upstream Git Size:** `81.07 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T06:14:06Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — All-r Fuss-Catalan Quasimodular Master Formula, Lagrange-Burgers Spectral-Gap Threshold, and k = 13 Ramanujan Delta Onse.
 
 ## Agent Commands
