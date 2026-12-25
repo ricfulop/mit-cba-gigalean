@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/david44hello/paper_five-spherical-zones
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b8178f600b2c3b8e9d5884af58d184b19231a379`
+- **Pinned Commit (`main`):** `713753277342e3853fe24bd8f5b654b933e85681`
 - **Formal Proof Files:** `265` (out of `300` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_five-spherical-zones.jsonl.gz` (3.0 KB)
-- **Upstream Git Size:** `2.19 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T16:55:54Z`
+- **Upstream Git Size:** `2.20 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T09:25:10Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The spherical zone-inradius conjecture for a family of five zones, given two computer checks.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch david44hello/paper_five-spherical-zones --dest
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/Audit.lean`](https://github.com/david44hello/paper_five-spherical-zones/blob/b8178f600b2c3b8e9d5884af58d184b19231a379/lean/Audit.lean)
-- `tactics-meta-infrastructure`: [`lean/FiveZones.lean`](https://github.com/david44hello/paper_five-spherical-zones/blob/b8178f600b2c3b8e9d5884af58d184b19231a379/lean/FiveZones.lean)
-- `tactics-meta-infrastructure`: [`lean/FiveZones/Assembly.lean`](https://github.com/david44hello/paper_five-spherical-zones/blob/b8178f600b2c3b8e9d5884af58d184b19231a379/lean/FiveZones/Assembly.lean)
+- `tactics-meta-infrastructure`: [`lean/Audit.lean`](https://github.com/david44hello/paper_five-spherical-zones/blob/713753277342e3853fe24bd8f5b654b933e85681/lean/Audit.lean)
+- `tactics-meta-infrastructure`: [`lean/FiveZones.lean`](https://github.com/david44hello/paper_five-spherical-zones/blob/713753277342e3853fe24bd8f5b654b933e85681/lean/FiveZones.lean)
+- `tactics-meta-infrastructure`: [`lean/FiveZones/Assembly.lean`](https://github.com/david44hello/paper_five-spherical-zones/blob/713753277342e3853fe24bd8f5b654b933e85681/lean/FiveZones/Assembly.lean)

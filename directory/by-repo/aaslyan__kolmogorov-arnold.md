@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9fbe31c0aa76451f36635799e07a4dd193915e90`
 - **Formal Proof Files:** `8` (out of `19` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/aaslyan__kolmogorov-arnold.jsonl.gz` (270 B)
-- **Upstream Git Size:** `43.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `44.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T05:55:34Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Kolmogorov–Arnold representation theorem (Lorentz single-outer-function form).
 

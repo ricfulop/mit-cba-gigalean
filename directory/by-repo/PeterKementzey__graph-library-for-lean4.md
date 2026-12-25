@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `913d75d381c9e0f27fb8f98117b52e15573fd1d6`
 - **Formal Proof Files:** `16` (out of `21` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/PeterKementzey__graph-library-for-lean4.jsonl.gz` (360 B)
-- **Upstream Git Size:** `160.0 KB` | **Stars:** `22` | **License:** `MIT`
+- **Upstream Git Size:** `160.0 KB` | **Stars:** `23` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.12.0` | **Last Pushed:** `2026-01-02T14:57:54Z`
 - **Notes:** Lean 4 repository admitted from GigaLean reservoir_index discovery watchlist.
 

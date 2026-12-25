@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `d4faf80ae939c2a08156ff8cd516fef65a085f5e`
 - **Formal Proof Files:** `43` (out of `100` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/formal-audit__lean4-numpy-hypergeometric.jsonl.gz` (598 B)
-- **Upstream Git Size:** `674.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `674.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-23T05:47:38Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Reversals and missing mass in ratio-of-uniforms sampling.
 

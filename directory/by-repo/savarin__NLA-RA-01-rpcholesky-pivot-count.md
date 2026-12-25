@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c35e64f3d43b9a192a0778be37231ef4776f2a70`
 - **Formal Proof Files:** `31` (out of `82` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/savarin__NLA-RA-01-rpcholesky-pivot-count.jsonl.gz` (513 B)
-- **Upstream Git Size:** `1.58 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.72 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-25T06:04:51Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A universal pivot count for RPCholesky trace approximation.
 

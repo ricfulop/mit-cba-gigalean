@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3e007c0f2601df0a8a1eba645ef51dbc43f3cba3`
 - **Formal Proof Files:** `2` (out of `14` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/PhatDot1__quadratic-separation-lean.jsonl.gz` (168 B)
-- **Upstream Git Size:** `22.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `26.0 KB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T06:21:24Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Continuous quadratic separation and equal partition.
 

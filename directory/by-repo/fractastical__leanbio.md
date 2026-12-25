@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `23c38ad2d4b9c46a6f1b0158faae973751545635`
 - **Formal Proof Files:** `115` (out of `369` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fractastical__leanbio.jsonl.gz` (1.7 KB)
-- **Upstream Git Size:** `1.84 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.84 MB` | **Stars:** `4` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-09T21:17:25Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Physlib).
 
