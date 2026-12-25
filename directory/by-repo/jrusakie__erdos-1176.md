@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `495651ea9b38b0b8c4b0800fd67cf4cb9d093890`
 - **Formal Proof Files:** `105` (out of `133` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jrusakie__erdos-1176.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `940.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `956.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T16:25:35Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős 1176 and the simultaneous chromatic number.
 

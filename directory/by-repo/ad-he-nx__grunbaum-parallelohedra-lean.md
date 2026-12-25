@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c06b29e9d8350d6c75fa92147b37d06f4efe5d31`
 - **Formal Proof Files:** `63` (out of `83` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ad-he-nx__grunbaum-parallelohedra-lean.jsonl.gz` (776 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `682.0 KB` | **Stars:** `1` | **License:** `CC-BY-4.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T02:43:58Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A counterexample to Grünbaum's conjecture on nonconvex parallelohedra.
 
 ## Agent Commands

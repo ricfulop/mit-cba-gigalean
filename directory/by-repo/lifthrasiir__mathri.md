@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8fee136cde3fe701047b6041110ab3239953ad0f`
 - **Formal Proof Files:** `7,047` (out of `9,082` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lifthrasiir__mathri.jsonl.gz` (56.5 KB)
-- **Upstream Git Size:** `62.25 MB` | **Stars:** `14` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T16:53:13Z`
+- **Upstream Git Size:** `62.41 MB` | **Stars:** `14` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T18:08:13Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

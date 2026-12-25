@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7b7304a59932e7ff3f8dc1998934e7c0e883b24e`
 - **Formal Proof Files:** `88` (out of `95` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lukasliehr__Informational-Completeness.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `566.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-17T13:06:29Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Informational completeness for pure quantum states: minimality and stability.
 
 ## Agent Commands

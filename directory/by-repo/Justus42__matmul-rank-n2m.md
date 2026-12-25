@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Justus42/matmul-rank-n2m
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `bff7ec3286929870dc73ddd4bffdc3caab6aa98a`
-- **Formal Proof Files:** `657` (out of `8,575` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `214884153ce507c6d42c9ea62c279b5adf6a4398`
+- **Formal Proof Files:** `657` (out of `8,618` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Justus42__matmul-rank-n2m.jsonl.gz` (7.7 KB)
-- **Upstream Git Size:** `52.02 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T16:34:05Z`
+- **Upstream Git Size:** `52.67 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T18:08:08Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Two lower bounds for the tensor rank of 3x2xm matrix multiplication over every field: Yang's bound plus one for m >= 12,.
 
 ## Agent Commands
@@ -32,10 +32,10 @@ python3 scripts/gigalean.py fetch Justus42/matmul-rank-n2m --dest .cache/checkou
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`erkundung/steigung-bauplan/paket-a/SlopePolynomial.lean`](https://github.com/Justus42/matmul-rank-n2m/blob/bff7ec3286929870dc73ddd4bffdc3caab6aa98a/erkundung/steigung-bauplan/paket-a/SlopePolynomial.lean)
-- `linear-representation`: [`erkundung/defektklassifikation/e2-lean/R328E2.lean`](https://github.com/Justus42/matmul-rank-n2m/blob/bff7ec3286929870dc73ddd4bffdc3caab6aa98a/erkundung/defektklassifikation/e2-lean/R328E2.lean)
-- `linear-representation`: [`erkundung/moonshots/pappus64-schnitte/pruefer/PappusData13.lean`](https://github.com/Justus42/matmul-rank-n2m/blob/bff7ec3286929870dc73ddd4bffdc3caab6aa98a/erkundung/moonshots/pappus64-schnitte/pruefer/PappusData13.lean)
-- `linear-representation`: [`erkundung/steigung-bauplan/paket-b/SlopeFrame.lean`](https://github.com/Justus42/matmul-rank-n2m/blob/bff7ec3286929870dc73ddd4bffdc3caab6aa98a/erkundung/steigung-bauplan/paket-b/SlopeFrame.lean)
-- `tactics-meta-infrastructure`: [`erkundung/char2-allgemein/lean/paket-a10/A10Dict.lean`](https://github.com/Justus42/matmul-rank-n2m/blob/bff7ec3286929870dc73ddd4bffdc3caab6aa98a/erkundung/char2-allgemein/lean/paket-a10/A10Dict.lean)
-- `tactics-meta-infrastructure`: [`erkundung/char2-allgemein/lean/paket-a10/A10Fano.lean`](https://github.com/Justus42/matmul-rank-n2m/blob/bff7ec3286929870dc73ddd4bffdc3caab6aa98a/erkundung/char2-allgemein/lean/paket-a10/A10Fano.lean)
-- `tactics-meta-infrastructure`: [`erkundung/char2-allgemein/lean/paket-a10/A10Lower.lean`](https://github.com/Justus42/matmul-rank-n2m/blob/bff7ec3286929870dc73ddd4bffdc3caab6aa98a/erkundung/char2-allgemein/lean/paket-a10/A10Lower.lean)
+- `algebra`: [`erkundung/steigung-bauplan/paket-a/SlopePolynomial.lean`](https://github.com/Justus42/matmul-rank-n2m/blob/214884153ce507c6d42c9ea62c279b5adf6a4398/erkundung/steigung-bauplan/paket-a/SlopePolynomial.lean)
+- `linear-representation`: [`erkundung/defektklassifikation/e2-lean/R328E2.lean`](https://github.com/Justus42/matmul-rank-n2m/blob/214884153ce507c6d42c9ea62c279b5adf6a4398/erkundung/defektklassifikation/e2-lean/R328E2.lean)
+- `linear-representation`: [`erkundung/moonshots/pappus64-schnitte/pruefer/PappusData13.lean`](https://github.com/Justus42/matmul-rank-n2m/blob/214884153ce507c6d42c9ea62c279b5adf6a4398/erkundung/moonshots/pappus64-schnitte/pruefer/PappusData13.lean)
+- `linear-representation`: [`erkundung/steigung-bauplan/paket-b/SlopeFrame.lean`](https://github.com/Justus42/matmul-rank-n2m/blob/214884153ce507c6d42c9ea62c279b5adf6a4398/erkundung/steigung-bauplan/paket-b/SlopeFrame.lean)
+- `tactics-meta-infrastructure`: [`erkundung/char2-allgemein/lean/paket-a10/A10Dict.lean`](https://github.com/Justus42/matmul-rank-n2m/blob/214884153ce507c6d42c9ea62c279b5adf6a4398/erkundung/char2-allgemein/lean/paket-a10/A10Dict.lean)
+- `tactics-meta-infrastructure`: [`erkundung/char2-allgemein/lean/paket-a10/A10Fano.lean`](https://github.com/Justus42/matmul-rank-n2m/blob/214884153ce507c6d42c9ea62c279b5adf6a4398/erkundung/char2-allgemein/lean/paket-a10/A10Fano.lean)
+- `tactics-meta-infrastructure`: [`erkundung/char2-allgemein/lean/paket-a10/A10Lower.lean`](https://github.com/Justus42/matmul-rank-n2m/blob/214884153ce507c6d42c9ea62c279b5adf6a4398/erkundung/char2-allgemein/lean/paket-a10/A10Lower.lean)

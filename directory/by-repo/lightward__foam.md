@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lightward/foam
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `5beb5744f6a8611460f2c3a481ed9438097b03f9`
-- **Formal Proof Files:** `51` (out of `148` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `dd88dc1c344fa59ee3cdd87815e197465fd524e0`
+- **Formal Proof Files:** `51` (out of `150` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lightward__foam.jsonl.gz` (745 B)
 - **Upstream Git Size:** `27.47 MB` | **Stars:** `5` | **License:** `Unlicense`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-12-25T06:21:54Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-12-25T18:10:28Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -37,10 +37,10 @@ python3 scripts/gigalean.py fetch lightward/foam --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`assays/catalan.lean`](https://github.com/lightward/foam/blob/5beb5744f6a8611460f2c3a481ed9438097b03f9/assays/catalan.lean)
-- `formalized-papers-general`: [`assays/alternation.lean`](https://github.com/lightward/foam/blob/5beb5744f6a8611460f2c3a481ed9438097b03f9/assays/alternation.lean)
-- `formalized-papers-general`: [`assays/book.lean`](https://github.com/lightward/foam/blob/5beb5744f6a8611460f2c3a481ed9438097b03f9/assays/book.lean)
-- `formalized-papers-general`: [`assays/concord.lean`](https://github.com/lightward/foam/blob/5beb5744f6a8611460f2c3a481ed9438097b03f9/assays/concord.lean)
-- `information-game-theory`: [`assays/game.lean`](https://github.com/lightward/foam/blob/5beb5744f6a8611460f2c3a481ed9438097b03f9/assays/game.lean)
-- `quantum-computation-info`: [`assays/grover.lean`](https://github.com/lightward/foam/blob/5beb5744f6a8611460f2c3a481ed9438097b03f9/assays/grover.lean)
-- `theoretical-physics-quantum-gravity`: [`assays/entanglement.lean`](https://github.com/lightward/foam/blob/5beb5744f6a8611460f2c3a481ed9438097b03f9/assays/entanglement.lean)
+- `combinatorics`: [`assays/catalan.lean`](https://github.com/lightward/foam/blob/dd88dc1c344fa59ee3cdd87815e197465fd524e0/assays/catalan.lean)
+- `formalized-papers-general`: [`assays/alternation.lean`](https://github.com/lightward/foam/blob/dd88dc1c344fa59ee3cdd87815e197465fd524e0/assays/alternation.lean)
+- `formalized-papers-general`: [`assays/book.lean`](https://github.com/lightward/foam/blob/dd88dc1c344fa59ee3cdd87815e197465fd524e0/assays/book.lean)
+- `formalized-papers-general`: [`assays/concord.lean`](https://github.com/lightward/foam/blob/dd88dc1c344fa59ee3cdd87815e197465fd524e0/assays/concord.lean)
+- `information-game-theory`: [`assays/game.lean`](https://github.com/lightward/foam/blob/dd88dc1c344fa59ee3cdd87815e197465fd524e0/assays/game.lean)
+- `quantum-computation-info`: [`assays/grover.lean`](https://github.com/lightward/foam/blob/dd88dc1c344fa59ee3cdd87815e197465fd524e0/assays/grover.lean)
+- `theoretical-physics-quantum-gravity`: [`assays/entanglement.lean`](https://github.com/lightward/foam/blob/dd88dc1c344fa59ee3cdd87815e197465fd524e0/assays/entanglement.lean)

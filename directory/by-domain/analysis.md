@@ -2,20 +2,20 @@
 
 Real, complex, functional, harmonic, and PDE analysis.
 
-- **Total Formal Files:** `298,206`
-- **Contributing Repositories:** `952`
+- **Total Formal Files:** `299,990`
+- **Contributing Repositories:** `979`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain analysis`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`humanfia/math`](../by-repo/humanfia__math.md) | 47,406 | 335,940 | `158f9f38` |
+| [`humanfia/math`](../by-repo/humanfia__math.md) | 47,406 | 336,141 | `ec2eac17` |
 | [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 33,300 | 348,276 | `a0acd89e` |
 | [`lean-dojo/BlowupZoo`](../by-repo/lean-dojo__BlowupZoo.md) | 22,607 | 25,011 | `4b2cf4d4` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 14,130 | 88,666 | `a95df791` |
 | [`scottnarmstrong/WaveTurbulence-dev`](../by-repo/scottnarmstrong__WaveTurbulence-dev.md) | 12,763 | 13,356 | `139ea3aa` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 10,762 | 119,919 | `690662e8` |
-| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 9,690 | 43,617 | `2d060a0a` |
+| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 9,690 | 43,617 | `f0a2bf37` |
 | [`MColbrook/lean-spectral-regularisation`](../by-repo/MColbrook__lean-spectral-regularisation.md) | 7,630 | 8,041 | `104ca447` |
 | [`lean-dojo/PDEAtlas`](../by-repo/lean-dojo__PDEAtlas.md) | 6,610 | 6,885 | `214af299` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 6,004 | 175,187 | `7cbf7a0c` |
@@ -35,7 +35,7 @@ Real, complex, functional, harmonic, and PDE analysis.
 |---|---:|
 | `Analysis` | 30,629 |
 | `lean-eval` | 25,992 |
-| `NavierStokes` | 18,618 |
+| `NavierStokes` | 19,120 |
 | `openai` | 13,282 |
 | `TauCeti` | 12,054 |
 | `WaveTurbulence` | 11,167 |

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `dfd99ebf0dd46cd001c20d7a79033d0934b56c69`
 - **Formal Proof Files:** `18,501` (out of `82,483` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lukasliehr__Thomson-15-Points.jsonl.gz` (117.6 KB)
-- **Upstream Git Size:** `16.69 GB` | **Stars:** `0` | **License:** `Unknown`
+- **Upstream Git Size:** `16.69 GB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-15T11:03:55Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 

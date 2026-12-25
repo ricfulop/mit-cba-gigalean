@@ -2,8 +2,8 @@
 
 Categories, functors, monads, topoi, infinity-categories, and noncommutative geometry.
 
-- **Total Formal Files:** `81,789`
-- **Contributing Repositories:** `302`
+- **Total Formal Files:** `81,815`
+- **Contributing Repositories:** `306`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain category-theory`
 
 ## Contributing Repositories
@@ -51,7 +51,7 @@ Categories, functors, monads, topoi, infinity-categories, and noncommutative geo
 | `research` | 878 |
 | `vendor` | 824 |
 | `geb-lean` | 802 |
-| `proofs` | 677 |
+| `proofs` | 679 |
 | `formal-papers` | 407 |
 
 ## Sample Indexed Modules

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a49718c69179f53737fe1b44097839fa2f4c26f2`
 - **Formal Proof Files:** `40` (out of `63` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ad-he-nx__nonperiodic-octal-game-lean.jsonl.gz` (608 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `408.0 KB` | **Stars:** `1` | **License:** `CC-BY-4.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T02:28:57Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Not every finite octal game is ultimately periodic.
 
 ## Agent Commands

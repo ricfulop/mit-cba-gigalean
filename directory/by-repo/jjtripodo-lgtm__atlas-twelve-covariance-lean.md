@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/jjtripodo-lgtm/atlas-twelve-covariance-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4024952f594a1ee0e08d199920198c0bfee60107`
-- **Formal Proof Files:** `159` (out of `168` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `9801eb3b09795cb96835d660966efc3ead21e9f8`
+- **Formal Proof Files:** `159` (out of `169` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jjtripodo-lgtm__atlas-twelve-covariance-lean.jsonl.gz` (2.2 KB)
 - **Upstream Git Size:** `943.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T07:42:13Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T17:59:36Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — One covariance matrix, twelve six-factor explanations: exact nonidentifiability at the Ledermann bound.
 
 ## Agent Commands
@@ -44,21 +44,21 @@ python3 scripts/gigalean.py fetch jjtripodo-lgtm/atlas-twelve-covariance-lean --
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`AtlasComplexPolynomialDensity.lean`](https://github.com/jjtripodo-lgtm/atlas-twelve-covariance-lean/blob/4024952f594a1ee0e08d199920198c0bfee60107/AtlasComplexPolynomialDensity.lean)
-- `algebra`: [`AtlasCriticalRegularityPolynomial.lean`](https://github.com/jjtripodo-lgtm/atlas-twelve-covariance-lean/blob/4024952f594a1ee0e08d199920198c0bfee60107/AtlasCriticalRegularityPolynomial.lean)
-- `algebra`: [`AtlasK4PolynomialCharacters.lean`](https://github.com/jjtripodo-lgtm/atlas-twelve-covariance-lean/blob/4024952f594a1ee0e08d199920198c0bfee60107/AtlasK4PolynomialCharacters.lean)
-- `analysis`: [`AtlasK4FourierUnion.lean`](https://github.com/jjtripodo-lgtm/atlas-twelve-covariance-lean/blob/4024952f594a1ee0e08d199920198c0bfee60107/AtlasK4FourierUnion.lean)
-- `combinatorics`: [`AtlasGraphChart.lean`](https://github.com/jjtripodo-lgtm/atlas-twelve-covariance-lean/blob/4024952f594a1ee0e08d199920198c0bfee60107/AtlasGraphChart.lean)
-- `combinatorics`: [`AtlasGraphFiniteSpecialization.lean`](https://github.com/jjtripodo-lgtm/atlas-twelve-covariance-lean/blob/4024952f594a1ee0e08d199920198c0bfee60107/AtlasGraphFiniteSpecialization.lean)
-- `combinatorics`: [`AtlasGraphIncidenceDimension.lean`](https://github.com/jjtripodo-lgtm/atlas-twelve-covariance-lean/blob/4024952f594a1ee0e08d199920198c0bfee60107/AtlasGraphIncidenceDimension.lean)
-- `geometry-topology`: [`AtlasDiagonalProjectiveBoundary.lean`](https://github.com/jjtripodo-lgtm/atlas-twelve-covariance-lean/blob/4024952f594a1ee0e08d199920198c0bfee60107/AtlasDiagonalProjectiveBoundary.lean)
-- `geometry-topology`: [`AtlasK4ProjectiveEvaluation.lean`](https://github.com/jjtripodo-lgtm/atlas-twelve-covariance-lean/blob/4024952f594a1ee0e08d199920198c0bfee60107/AtlasK4ProjectiveEvaluation.lean)
-- `geometry-topology`: [`AtlasProjectiveFiberCompact.lean`](https://github.com/jjtripodo-lgtm/atlas-twelve-covariance-lean/blob/4024952f594a1ee0e08d199920198c0bfee60107/AtlasProjectiveFiberCompact.lean)
-- `linear-representation`: [`AtlasK4PhaseCharacterWeighted.lean`](https://github.com/jjtripodo-lgtm/atlas-twelve-covariance-lean/blob/4024952f594a1ee0e08d199920198c0bfee60107/AtlasK4PhaseCharacterWeighted.lean)
-- `linear-representation`: [`AtlasK4PhaseMatrix.lean`](https://github.com/jjtripodo-lgtm/atlas-twelve-covariance-lean/blob/4024952f594a1ee0e08d199920198c0bfee60107/AtlasK4PhaseMatrix.lean)
-- `linear-representation`: [`DataMatrix.lean`](https://github.com/jjtripodo-lgtm/atlas-twelve-covariance-lean/blob/4024952f594a1ee0e08d199920198c0bfee60107/DataMatrix.lean)
-- `number-theory`: [`AtlasOrderFiveCyclotomicTransfer.lean`](https://github.com/jjtripodo-lgtm/atlas-twelve-covariance-lean/blob/4024952f594a1ee0e08d199920198c0bfee60107/AtlasOrderFiveCyclotomicTransfer.lean)
-- `probability-statistics`: [`Atlas.lean`](https://github.com/jjtripodo-lgtm/atlas-twelve-covariance-lean/blob/4024952f594a1ee0e08d199920198c0bfee60107/Atlas.lean)
-- `probability-statistics`: [`AtlasAnchoredCovarianceFull.lean`](https://github.com/jjtripodo-lgtm/atlas-twelve-covariance-lean/blob/4024952f594a1ee0e08d199920198c0bfee60107/AtlasAnchoredCovarianceFull.lean)
-- `probability-statistics`: [`AtlasBorderedRank.lean`](https://github.com/jjtripodo-lgtm/atlas-twelve-covariance-lean/blob/4024952f594a1ee0e08d199920198c0bfee60107/AtlasBorderedRank.lean)
-- `tensors-ml-gpu`: [`AtlasDataKernelExact.lean`](https://github.com/jjtripodo-lgtm/atlas-twelve-covariance-lean/blob/4024952f594a1ee0e08d199920198c0bfee60107/AtlasDataKernelExact.lean)
+- `algebra`: [`AtlasComplexPolynomialDensity.lean`](https://github.com/jjtripodo-lgtm/atlas-twelve-covariance-lean/blob/9801eb3b09795cb96835d660966efc3ead21e9f8/AtlasComplexPolynomialDensity.lean)
+- `algebra`: [`AtlasCriticalRegularityPolynomial.lean`](https://github.com/jjtripodo-lgtm/atlas-twelve-covariance-lean/blob/9801eb3b09795cb96835d660966efc3ead21e9f8/AtlasCriticalRegularityPolynomial.lean)
+- `algebra`: [`AtlasK4PolynomialCharacters.lean`](https://github.com/jjtripodo-lgtm/atlas-twelve-covariance-lean/blob/9801eb3b09795cb96835d660966efc3ead21e9f8/AtlasK4PolynomialCharacters.lean)
+- `analysis`: [`AtlasK4FourierUnion.lean`](https://github.com/jjtripodo-lgtm/atlas-twelve-covariance-lean/blob/9801eb3b09795cb96835d660966efc3ead21e9f8/AtlasK4FourierUnion.lean)
+- `combinatorics`: [`AtlasGraphChart.lean`](https://github.com/jjtripodo-lgtm/atlas-twelve-covariance-lean/blob/9801eb3b09795cb96835d660966efc3ead21e9f8/AtlasGraphChart.lean)
+- `combinatorics`: [`AtlasGraphFiniteSpecialization.lean`](https://github.com/jjtripodo-lgtm/atlas-twelve-covariance-lean/blob/9801eb3b09795cb96835d660966efc3ead21e9f8/AtlasGraphFiniteSpecialization.lean)
+- `combinatorics`: [`AtlasGraphIncidenceDimension.lean`](https://github.com/jjtripodo-lgtm/atlas-twelve-covariance-lean/blob/9801eb3b09795cb96835d660966efc3ead21e9f8/AtlasGraphIncidenceDimension.lean)
+- `geometry-topology`: [`AtlasDiagonalProjectiveBoundary.lean`](https://github.com/jjtripodo-lgtm/atlas-twelve-covariance-lean/blob/9801eb3b09795cb96835d660966efc3ead21e9f8/AtlasDiagonalProjectiveBoundary.lean)
+- `geometry-topology`: [`AtlasK4ProjectiveEvaluation.lean`](https://github.com/jjtripodo-lgtm/atlas-twelve-covariance-lean/blob/9801eb3b09795cb96835d660966efc3ead21e9f8/AtlasK4ProjectiveEvaluation.lean)
+- `geometry-topology`: [`AtlasProjectiveFiberCompact.lean`](https://github.com/jjtripodo-lgtm/atlas-twelve-covariance-lean/blob/9801eb3b09795cb96835d660966efc3ead21e9f8/AtlasProjectiveFiberCompact.lean)
+- `linear-representation`: [`AtlasK4PhaseCharacterWeighted.lean`](https://github.com/jjtripodo-lgtm/atlas-twelve-covariance-lean/blob/9801eb3b09795cb96835d660966efc3ead21e9f8/AtlasK4PhaseCharacterWeighted.lean)
+- `linear-representation`: [`AtlasK4PhaseMatrix.lean`](https://github.com/jjtripodo-lgtm/atlas-twelve-covariance-lean/blob/9801eb3b09795cb96835d660966efc3ead21e9f8/AtlasK4PhaseMatrix.lean)
+- `linear-representation`: [`DataMatrix.lean`](https://github.com/jjtripodo-lgtm/atlas-twelve-covariance-lean/blob/9801eb3b09795cb96835d660966efc3ead21e9f8/DataMatrix.lean)
+- `number-theory`: [`AtlasOrderFiveCyclotomicTransfer.lean`](https://github.com/jjtripodo-lgtm/atlas-twelve-covariance-lean/blob/9801eb3b09795cb96835d660966efc3ead21e9f8/AtlasOrderFiveCyclotomicTransfer.lean)
+- `probability-statistics`: [`Atlas.lean`](https://github.com/jjtripodo-lgtm/atlas-twelve-covariance-lean/blob/9801eb3b09795cb96835d660966efc3ead21e9f8/Atlas.lean)
+- `probability-statistics`: [`AtlasAnchoredCovarianceFull.lean`](https://github.com/jjtripodo-lgtm/atlas-twelve-covariance-lean/blob/9801eb3b09795cb96835d660966efc3ead21e9f8/AtlasAnchoredCovarianceFull.lean)
+- `probability-statistics`: [`AtlasBorderedRank.lean`](https://github.com/jjtripodo-lgtm/atlas-twelve-covariance-lean/blob/9801eb3b09795cb96835d660966efc3ead21e9f8/AtlasBorderedRank.lean)
+- `tensors-ml-gpu`: [`AtlasDataKernelExact.lean`](https://github.com/jjtripodo-lgtm/atlas-twelve-covariance-lean/blob/9801eb3b09795cb96835d660966efc3ead21e9f8/AtlasDataKernelExact.lean)

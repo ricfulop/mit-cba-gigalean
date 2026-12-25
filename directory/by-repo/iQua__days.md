@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `1,937` (out of `4,337` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/iQua__days.jsonl.gz` (18.2 KB)
 - **Upstream Git Size:** `46.70 MB` | **Stars:** `18` | **License:** `AGPL-3.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T11:20:32Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T17:19:20Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -2,8 +2,8 @@
 
 Analytic and algebraic number theory, primes, zeta functions, and Diophantine geometry.
 
-- **Total Formal Files:** `789,188`
-- **Contributing Repositories:** `1279`
+- **Total Formal Files:** `789,969`
+- **Contributing Repositories:** `1315`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain number-theory`
 
 ## Contributing Repositories
@@ -14,7 +14,7 @@ Analytic and algebraic number theory, primes, zeta functions, and Diophantine ge
 | [`michael-haufschild-gib/hgt`](../by-repo/michael-haufschild-gib__hgt.md) | 62,897 | 74,398 | `1bfed6b6` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 51,738 | 175,187 | `7cbf7a0c` |
 | [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 48,166 | 348,276 | `a0acd89e` |
-| [`humanfia/math`](../by-repo/humanfia__math.md) | 41,707 | 335,940 | `158f9f38` |
+| [`humanfia/math`](../by-repo/humanfia__math.md) | 41,707 | 336,141 | `ec2eac17` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 39,061 | 60,478 | `6e837e75` |
 | [`AndrewVSutherland/alpoge-anon-claude`](../by-repo/AndrewVSutherland__alpoge-anon-claude.md) | 27,016 | 100,752 | `d4095ece` |
 | [`grwtsk/math`](../by-repo/grwtsk__math.md) | 17,578 | 78,648 | `6c564e59` |
@@ -50,7 +50,7 @@ Analytic and algebraic number theory, primes, zeta functions, and Diophantine ge
 | `openai-math` | 12,000 |
 | `CollatzBig` | 11,583 |
 | `NumberTheory` | 10,369 |
-| `vendor` | 10,254 |
+| `vendor` | 10,258 |
 | `external` | 8,573 |
 | `Formalism` | 6,752 |
 

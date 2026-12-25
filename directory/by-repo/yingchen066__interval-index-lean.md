@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `24d21f052e441fb232435ddcfa1756cd070796d0`
 - **Formal Proof Files:** `14` (out of `39` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yingchen066__interval-index-lean.jsonl.gz` (352 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.02 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-07T07:51:47Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Unconditional Resolution of the Maximum Interval Index Conjectures for Graphs Without Pendant Vertices.
 
 ## Agent Commands

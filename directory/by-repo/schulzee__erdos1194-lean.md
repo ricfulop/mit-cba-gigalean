@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `49d84f2f09313a32b9ef977eae1bbfb6aa04a5ba`
 - **Formal Proof Files:** `64` (out of `80` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/schulzee__erdos1194-lean.jsonl.gz` (894 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `312.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-29T09:28:16Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A perfect difference set with a_n <= C n^3 / log n (upper side of Erdős Problem 1194).
 
 ## Agent Commands

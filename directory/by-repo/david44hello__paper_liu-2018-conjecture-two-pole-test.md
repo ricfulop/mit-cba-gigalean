@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `06ef7136e9f0dbcf160d2ab5fc1b3269683d4d07`
 - **Formal Proof Files:** `430` (out of `664` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_liu-2018-conjecture-two-pole-test.jsonl.gz` (4.9 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `4.22 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T16:55:42Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A two-pole test of the Liu (2018) conjecture on the norm of the Bergman projection.
 
 ## Agent Commands

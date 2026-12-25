@@ -2,8 +2,8 @@
 
 Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build tooling.
 
-- **Total Formal Files:** `2,745,063`
-- **Contributing Repositories:** `1075`
+- **Total Formal Files:** `2,748,231`
+- **Contributing Repositories:** `1097`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain tactics-meta-infrastructure`
 
 ## Contributing Repositories
@@ -15,25 +15,25 @@ Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build to
 | [`open-goat/pequalnp-proofs`](../by-repo/open-goat__pequalnp-proofs.md) | 148,626 | 148,626 | `4db4bf95` |
 | [`anthropics/crypto-notes`](../by-repo/anthropics__crypto-notes.md) | 125,959 | 139,383 | `a9d52cd5` |
 | [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 78,793 | 348,276 | `a0acd89e` |
-| [`lluiseriksson/frontier-knowledge-hub`](../by-repo/lluiseriksson__frontier-knowledge-hub.md) | 54,744 | 56,378 | `d0752037` |
+| [`lluiseriksson/frontier-knowledge-hub`](../by-repo/lluiseriksson__frontier-knowledge-hub.md) | 54,744 | 56,378 | `edd17c57` |
 | [`study8677/obscure-conjectures`](../by-repo/study8677__obscure-conjectures.md) | 52,875 | 53,521 | `dac95b32` |
 | [`zariuq/MeTTapedia`](../by-repo/zariuq__MeTTapedia.md) | 41,574 | 41,960 | `cf820c64` |
 | [`alizeisnotalice/four-corner-favard-lean`](../by-repo/alizeisnotalice__four-corner-favard-lean.md) | 31,491 | 31,493 | `56874254` |
 | [`nickgou-nuke/info-geometry-lean`](../by-repo/nickgou-nuke__info-geometry-lean.md) | 29,662 | 58,522 | `73513a3e` |
 | [`kmrasmussen/kv-prove`](../by-repo/kmrasmussen__kv-prove.md) | 29,564 | 29,628 | `4fde18b4` |
-| [`VladimirReshetnikov/RH`](../by-repo/VladimirReshetnikov__RH.md) | 28,694 | 32,652 | `07af3af6` |
+| [`VladimirReshetnikov/RH`](../by-repo/VladimirReshetnikov__RH.md) | 28,716 | 32,674 | `e3de02a3` |
 | [`Fernadoo/econcs-lab`](../by-repo/Fernadoo__econcs-lab.md) | 28,218 | 28,218 | `3e51a171` |
 | [`Edward388/totality-chain`](../by-repo/Edward388__totality-chain.md) | 28,175 | 29,205 | `34113823` |
 | [`rainwangphy/aftd-platform`](../by-repo/rainwangphy__aftd-platform.md) | 27,332 | 27,332 | `a4d69ec7` |
 | [`derekblair/math-proofs`](../by-repo/derekblair__math-proofs.md) | 26,918 | 30,424 | `eafcfaba` |
-| [`litlfred/qou`](../by-repo/litlfred__qou.md) | 24,949 | 26,199 | `8821597a` |
+| [`litlfred/qou`](../by-repo/litlfred__qou.md) | 25,058 | 26,308 | `370ddeff` |
 | [`takkyu2/honeycomb-neel-lean`](../by-repo/takkyu2__honeycomb-neel-lean.md) | 23,775 | 26,754 | `d649059d` |
 | [`grwtsk/math`](../by-repo/grwtsk__math.md) | 22,943 | 78,648 | `6c564e59` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `lean` | 748,859 |
+| `lean` | 750,465 |
 | `k2minus7-cells` | 283,807 |
 | `k2minus7-cells-317-477` | 260,557 |
 | `k2minus6-k9` | 231,887 |
@@ -42,9 +42,9 @@ Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build to
 | `notes` | 125,953 |
 | `s190` | 71,814 |
 | `contributions` | 54,744 |
-| `pra` | 27,299 |
+| `pra` | 27,321 |
 | `efx_4agents_11goods` | 25,539 |
-| `folio` | 24,943 |
+| `folio` | 25,052 |
 | `HoneycombLean` | 23,775 |
 | `GRWTSK` | 22,943 |
 | `KAM` | 21,200 |

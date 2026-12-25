@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7ea00eaad1972ec9d55b43a0e2d4ddc4c625e514`
 - **Formal Proof Files:** `358` (out of `464` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_turan-1967-hermite-strip.jsonl.gz` (3.6 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `5.44 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T16:55:45Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Sharp horizontal strips for Hermite quadrinomials.
 
 ## Agent Commands

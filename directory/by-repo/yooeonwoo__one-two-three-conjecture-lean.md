@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ce9d868ab06da017742a70b94dfe036adc1e279f`
 - **Formal Proof Files:** `30` (out of `42` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yooeonwoo__one-two-three-conjecture-lean.jsonl.gz` (568 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `70.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-29T15:56:03Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Keusch's 1-2-3 conjecture.
 
 ## Agent Commands

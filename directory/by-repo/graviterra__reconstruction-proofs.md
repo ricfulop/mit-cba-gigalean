@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/graviterra/reconstruction-proofs
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `0a31b897e42214b401f16b8c2016bc6dfe491e4f`
-- **Formal Proof Files:** `2,023` (out of `4,156` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `620a7b1897cf7f159fa45c89a885fb7781241024`
+- **Formal Proof Files:** `2,025` (out of `4,158` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/graviterra__reconstruction-proofs.jsonl.gz` (19.3 KB)
 - **Upstream Git Size:** `368.34 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T16:49:44Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T17:47:54Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Scalar exchange on the seven-reading Gaussian quotient.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch graviterra/reconstruction-proofs --dest .cache
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`probability-statistics`](../by-domain/probability-statistics.md) | 1,944 |
+| [`probability-statistics`](../by-domain/probability-statistics.md) | 1,946 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 21 |
 | [`number-theory`](../by-domain/number-theory.md) | 20 |
 | [`information-game-theory`](../by-domain/information-game-theory.md) | 12 |
@@ -54,21 +54,21 @@ python3 scripts/gigalean.py fetch graviterra/reconstruction-proofs --dest .cache
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`04-planar/Challenge.lean`](https://github.com/graviterra/reconstruction-proofs/blob/0a31b897e42214b401f16b8c2016bc6dfe491e4f/04-planar/Challenge.lean)
-- `combinatorics`: [`04-planar/Solution.lean`](https://github.com/graviterra/reconstruction-proofs/blob/0a31b897e42214b401f16b8c2016bc6dfe491e4f/04-planar/Solution.lean)
-- `combinatorics`: [`04-planar/TetraStereo/Capacity.lean`](https://github.com/graviterra/reconstruction-proofs/blob/0a31b897e42214b401f16b8c2016bc6dfe491e4f/04-planar/TetraStereo/Capacity.lean)
-- `geometry-topology`: [`04-early/TetraStereo/Affine.lean`](https://github.com/graviterra/reconstruction-proofs/blob/0a31b897e42214b401f16b8c2016bc6dfe491e4f/04-early/TetraStereo/Affine.lean)
-- `geometry-topology`: [`04-rankprice/TetraStereo/Affine.lean`](https://github.com/graviterra/reconstruction-proofs/blob/0a31b897e42214b401f16b8c2016bc6dfe491e4f/04-rankprice/TetraStereo/Affine.lean)
-- `hardware-circuits-zk`: [`04-three/TetraStereo/Circuit.lean`](https://github.com/graviterra/reconstruction-proofs/blob/0a31b897e42214b401f16b8c2016bc6dfe491e4f/04-three/TetraStereo/Circuit.lean)
-- `information-game-theory`: [`04-bounds/TetraStereo/Capacity.lean`](https://github.com/graviterra/reconstruction-proofs/blob/0a31b897e42214b401f16b8c2016bc6dfe491e4f/04-bounds/TetraStereo/Capacity.lean)
-- `information-game-theory`: [`04-budgets/TetraStereo/Capacity.lean`](https://github.com/graviterra/reconstruction-proofs/blob/0a31b897e42214b401f16b8c2016bc6dfe491e4f/04-budgets/TetraStereo/Capacity.lean)
-- `information-game-theory`: [`04-composition/TetraStereo/Capacity.lean`](https://github.com/graviterra/reconstruction-proofs/blob/0a31b897e42214b401f16b8c2016bc6dfe491e4f/04-composition/TetraStereo/Capacity.lean)
-- `linear-representation`: [`06-tensors/Challenge.lean`](https://github.com/graviterra/reconstruction-proofs/blob/0a31b897e42214b401f16b8c2016bc6dfe491e4f/06-tensors/Challenge.lean)
-- `linear-representation`: [`06-tensors/Solution.lean`](https://github.com/graviterra/reconstruction-proofs/blob/0a31b897e42214b401f16b8c2016bc6dfe491e4f/06-tensors/Solution.lean)
-- `linear-representation`: [`06-tensors/TetraStereo/Binary.lean`](https://github.com/graviterra/reconstruction-proofs/blob/0a31b897e42214b401f16b8c2016bc6dfe491e4f/06-tensors/TetraStereo/Binary.lean)
-- `measure-dynamics`: [`04-adapter/TetraStereo/Measure.lean`](https://github.com/graviterra/reconstruction-proofs/blob/0a31b897e42214b401f16b8c2016bc6dfe491e4f/04-adapter/TetraStereo/Measure.lean)
-- `measure-dynamics`: [`04-conclusion/TetraStereo/Measure.lean`](https://github.com/graviterra/reconstruction-proofs/blob/0a31b897e42214b401f16b8c2016bc6dfe491e4f/04-conclusion/TetraStereo/Measure.lean)
-- `measure-dynamics`: [`04-geometric/TetraStereo/Measure.lean`](https://github.com/graviterra/reconstruction-proofs/blob/0a31b897e42214b401f16b8c2016bc6dfe491e4f/04-geometric/TetraStereo/Measure.lean)
-- `number-theory`: [`04-bounds/TetraStereo/Partition.lean`](https://github.com/graviterra/reconstruction-proofs/blob/0a31b897e42214b401f16b8c2016bc6dfe491e4f/04-bounds/TetraStereo/Partition.lean)
-- `number-theory`: [`04-cell/TetraStereo/Sieve.lean`](https://github.com/graviterra/reconstruction-proofs/blob/0a31b897e42214b401f16b8c2016bc6dfe491e4f/04-cell/TetraStereo/Sieve.lean)
-- `number-theory`: [`04-conclusion/TetraStereo/Sieve.lean`](https://github.com/graviterra/reconstruction-proofs/blob/0a31b897e42214b401f16b8c2016bc6dfe491e4f/04-conclusion/TetraStereo/Sieve.lean)
+- `combinatorics`: [`04-planar/Challenge.lean`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-planar/Challenge.lean)
+- `combinatorics`: [`04-planar/Solution.lean`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-planar/Solution.lean)
+- `combinatorics`: [`04-planar/TetraStereo/Capacity.lean`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-planar/TetraStereo/Capacity.lean)
+- `geometry-topology`: [`04-early/TetraStereo/Affine.lean`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-early/TetraStereo/Affine.lean)
+- `geometry-topology`: [`04-rankprice/TetraStereo/Affine.lean`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-rankprice/TetraStereo/Affine.lean)
+- `hardware-circuits-zk`: [`04-three/TetraStereo/Circuit.lean`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-three/TetraStereo/Circuit.lean)
+- `information-game-theory`: [`04-bounds/TetraStereo/Capacity.lean`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-bounds/TetraStereo/Capacity.lean)
+- `information-game-theory`: [`04-budgets/TetraStereo/Capacity.lean`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-budgets/TetraStereo/Capacity.lean)
+- `information-game-theory`: [`04-composition/TetraStereo/Capacity.lean`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-composition/TetraStereo/Capacity.lean)
+- `linear-representation`: [`06-tensors/Challenge.lean`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/06-tensors/Challenge.lean)
+- `linear-representation`: [`06-tensors/Solution.lean`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/06-tensors/Solution.lean)
+- `linear-representation`: [`06-tensors/TetraStereo/Binary.lean`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/06-tensors/TetraStereo/Binary.lean)
+- `measure-dynamics`: [`04-adapter/TetraStereo/Measure.lean`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-adapter/TetraStereo/Measure.lean)
+- `measure-dynamics`: [`04-conclusion/TetraStereo/Measure.lean`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-conclusion/TetraStereo/Measure.lean)
+- `measure-dynamics`: [`04-geometric/TetraStereo/Measure.lean`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-geometric/TetraStereo/Measure.lean)
+- `number-theory`: [`04-bounds/TetraStereo/Partition.lean`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-bounds/TetraStereo/Partition.lean)
+- `number-theory`: [`04-cell/TetraStereo/Sieve.lean`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-cell/TetraStereo/Sieve.lean)
+- `number-theory`: [`04-conclusion/TetraStereo/Sieve.lean`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-conclusion/TetraStereo/Sieve.lean)

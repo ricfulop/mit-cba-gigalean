@@ -2,8 +2,8 @@
 
 Matrices, spectral theory, Lie/group representations, and quantum groups.
 
-- **Total Formal Files:** `193,425`
-- **Contributing Repositories:** `838`
+- **Total Formal Files:** `193,805`
+- **Contributing Repositories:** `858`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain linear-representation`
 
 ## Contributing Repositories
@@ -15,7 +15,7 @@ Matrices, spectral theory, Lie/group representations, and quantum groups.
 | [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | 12,746 | 93,940 | `0c663552` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 10,460 | 228,491 | `a41915e0` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 9,240 | 88,666 | `a95df791` |
-| [`humanfia/math`](../by-repo/humanfia__math.md) | 6,792 | 335,940 | `158f9f38` |
+| [`humanfia/math`](../by-repo/humanfia__math.md) | 6,792 | 336,141 | `ec2eac17` |
 | [`AndrewVSutherland/alpoge-anon-claude`](../by-repo/AndrewVSutherland__alpoge-anon-claude.md) | 5,632 | 100,752 | `d4095ece` |
 | [`AxiomMath/LeanEval-solutions`](../by-repo/AxiomMath__LeanEval-solutions.md) | 4,992 | 89,563 | `88fe48fb` |
 | [`shencebebetterme/CatLib`](../by-repo/shencebebetterme__CatLib.md) | 4,687 | 15,788 | `1bd619b6` |

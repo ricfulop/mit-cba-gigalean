@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2818aa3c49d1de6c4bac5e7ddb1ce85f857e6141`
 - **Formal Proof Files:** `57` (out of `66` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alialiev78__Isaev_Pyatov_Rittenberg_Twarock_Diffusion_Algebras_Lean4.jsonl.gz` (947 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `153.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-29T08:54:57Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Diffusion algebras and their construction.
 
 ## Agent Commands

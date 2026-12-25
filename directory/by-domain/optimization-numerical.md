@@ -2,20 +2,20 @@
 
 Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scientific computing.
 
-- **Total Formal Files:** `77,942`
-- **Contributing Repositories:** `740`
+- **Total Formal Files:** `78,093`
+- **Contributing Repositories:** `756`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain optimization-numerical`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 7,766 | 348,276 | `a0acd89e` |
-| [`humanfia/math`](../by-repo/humanfia__math.md) | 5,972 | 335,940 | `158f9f38` |
+| [`humanfia/math`](../by-repo/humanfia__math.md) | 5,972 | 336,141 | `ec2eac17` |
 | [`RBarish-UTokyo/Convex-Polyhedron-Edge-Unfolding-Complexity`](../by-repo/RBarish-UTokyo__Convex-Polyhedron-Edge-Unfolding-Complexity.md) | 3,920 | 4,113 | `24dfca43` |
 | [`k3nfalt/longtails`](../by-repo/k3nfalt__longtails.md) | 3,866 | 5,540 | `6dca8930` |
 | [`eunomia-bpf/bpf-benchmark`](../by-repo/eunomia-bpf__bpf-benchmark.md) | 3,695 | 4,160 | `ac59fa9a` |
 | [`crowdsharp/slices`](../by-repo/crowdsharp__slices.md) | 3,356 | 95,637 | `9a9dc14e` |
-| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 3,175 | 43,617 | `2d060a0a` |
+| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 3,175 | 43,617 | `f0a2bf37` |
 | [`MColbrook/forsythe-restarted-cg`](../by-repo/MColbrook__forsythe-restarted-cg.md) | 2,359 | 3,008 | `ad74ad80` |
 | [`formal-math-library/quantum-topology`](../by-repo/formal-math-library__quantum-topology.md) | 2,334 | 356,344 | `4934c65b` |
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 2,127 | 38,418 | `35194a3e` |

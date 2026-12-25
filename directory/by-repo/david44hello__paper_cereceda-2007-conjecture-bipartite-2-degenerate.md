@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3d9804cd7666de4a360d2ef685575386bcaf377d`
 - **Formal Proof Files:** `75` (out of `138` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_cereceda-2007-conjecture-bipartite-2-degenerate.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.76 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T16:55:39Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Quadratic four-colour recolouring bounds for bipartite 2-degenerate graphs.
 
 ## Agent Commands

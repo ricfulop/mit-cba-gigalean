@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `804ddc22f74622fb3696e268a33aa0461c79a541`
 - **Formal Proof Files:** `327` (out of `365` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_papadimitriou-yannakakis-1982-exact-matching.jsonl.gz` (3.4 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.58 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T04:38:55Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Exact Matching in Subexponential Time.
 
 ## Agent Commands

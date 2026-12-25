@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `01df6e2b38b1bd8653e41a14b9a1a8635571c148`
 - **Formal Proof Files:** `25` (out of `37` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yooeonwoo__claudes-cycles-even-lean.jsonl.gz` (479 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `45.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-29T18:31:47Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Hamiltonian arc decompositions of the directed three-dimensional torus.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `841afab9ddf40f22cf4d86aa8cabe259af78bd23`
 - **Formal Proof Files:** `40` (out of `129` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_erdos-1974-distance-product.jsonl.gz` (751 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `5.67 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T21:18:22Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Sharp volume and inradius bounds for distance-product solids.
 
 ## Agent Commands

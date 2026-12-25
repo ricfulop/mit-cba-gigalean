@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/jjtripodo-lgtm/heterogeneous-platypus-capacity
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `5043147beea571e7839947584fd59ca8641de175`
-- **Formal Proof Files:** `168` (out of `186` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `b3addbcd524110bc444db55996b36768d56d7fc4`
+- **Formal Proof Files:** `168` (out of `187` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jjtripodo-lgtm__heterogeneous-platypus-capacity.jsonl.gz` (2.3 KB)
 - **Upstream Git Size:** `909.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-19T01:56:19Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T18:05:24Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Additivity of coherent information for heterogeneous platypus channels.
 
 ## Agent Commands
@@ -45,21 +45,21 @@ python3 scripts/gigalean.py fetch jjtripodo-lgtm/heterogeneous-platypus-capacity
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`PlatypusSpectralComposition.lean`](https://github.com/jjtripodo-lgtm/heterogeneous-platypus-capacity/blob/5043147beea571e7839947584fd59ca8641de175/PlatypusSpectralComposition.lean)
-- `analysis`: [`PlatypusSpectralEffects.lean`](https://github.com/jjtripodo-lgtm/heterogeneous-platypus-capacity/blob/5043147beea571e7839947584fd59ca8641de175/PlatypusSpectralEffects.lean)
-- `analysis`: [`PlatypusSpectralMeasure.lean`](https://github.com/jjtripodo-lgtm/heterogeneous-platypus-capacity/blob/5043147beea571e7839947584fd59ca8641de175/PlatypusSpectralMeasure.lean)
-- `computer-science-verification`: [`PhysicalGibbsCompression.lean`](https://github.com/jjtripodo-lgtm/heterogeneous-platypus-capacity/blob/5043147beea571e7839947584fd59ca8641de175/PhysicalGibbsCompression.lean)
-- `geometry-topology`: [`PlatypusLogEuclideanBound.lean`](https://github.com/jjtripodo-lgtm/heterogeneous-platypus-capacity/blob/5043147beea571e7839947584fd59ca8641de175/PlatypusLogEuclideanBound.lean)
-- `information-game-theory`: [`Audit.lean`](https://github.com/jjtripodo-lgtm/heterogeneous-platypus-capacity/blob/5043147beea571e7839947584fd59ca8641de175/Audit.lean)
-- `information-game-theory`: [`BiasedErasureEnsembleConverse.lean`](https://github.com/jjtripodo-lgtm/heterogeneous-platypus-capacity/blob/5043147beea571e7839947584fd59ca8641de175/BiasedErasureEnsembleConverse.lean)
-- `information-game-theory`: [`BiasedPhysicalGibbs.lean`](https://github.com/jjtripodo-lgtm/heterogeneous-platypus-capacity/blob/5043147beea571e7839947584fd59ca8641de175/BiasedPhysicalGibbs.lean)
-- `linear-representation`: [`PhysicalHeterogeneousTensorFlow.lean`](https://github.com/jjtripodo-lgtm/heterogeneous-platypus-capacity/blob/5043147beea571e7839947584fd59ca8641de175/PhysicalHeterogeneousTensorFlow.lean)
-- `linear-representation`: [`PlatypusMatrixDeficiency.lean`](https://github.com/jjtripodo-lgtm/heterogeneous-platypus-capacity/blob/5043147beea571e7839947584fd59ca8641de175/PlatypusMatrixDeficiency.lean)
-- `linear-representation`: [`PlatypusMatrixLogIntegral.lean`](https://github.com/jjtripodo-lgtm/heterogeneous-platypus-capacity/blob/5043147beea571e7839947584fd59ca8641de175/PlatypusMatrixLogIntegral.lean)
-- `measure-dynamics`: [`PlatBiasedFlow.lean`](https://github.com/jjtripodo-lgtm/heterogeneous-platypus-capacity/blob/5043147beea571e7839947584fd59ca8641de175/PlatBiasedFlow.lean)
-- `measure-dynamics`: [`PlatypusFrenkelMeasurable.lean`](https://github.com/jjtripodo-lgtm/heterogeneous-platypus-capacity/blob/5043147beea571e7839947584fd59ca8641de175/PlatypusFrenkelMeasurable.lean)
-- `number-theory`: [`PlatypusPartitionDifferential.lean`](https://github.com/jjtripodo-lgtm/heterogeneous-platypus-capacity/blob/5043147beea571e7839947584fd59ca8641de175/PlatypusPartitionDifferential.lean)
-- `number-theory`: [`PlatypusPartitionMonotone.lean`](https://github.com/jjtripodo-lgtm/heterogeneous-platypus-capacity/blob/5043147beea571e7839947584fd59ca8641de175/PlatypusPartitionMonotone.lean)
-- `optimization-numerical`: [`PlatypusSectorInterpolation.lean`](https://github.com/jjtripodo-lgtm/heterogeneous-platypus-capacity/blob/5043147beea571e7839947584fd59ca8641de175/PlatypusSectorInterpolation.lean)
-- `probability-statistics`: [`PlatypusFiniteHashVariance.lean`](https://github.com/jjtripodo-lgtm/heterogeneous-platypus-capacity/blob/5043147beea571e7839947584fd59ca8641de175/PlatypusFiniteHashVariance.lean)
-- `quantum-computation-info`: [`PlatypusBalancedQubit.lean`](https://github.com/jjtripodo-lgtm/heterogeneous-platypus-capacity/blob/5043147beea571e7839947584fd59ca8641de175/PlatypusBalancedQubit.lean)
+- `analysis`: [`PlatypusSpectralComposition.lean`](https://github.com/jjtripodo-lgtm/heterogeneous-platypus-capacity/blob/b3addbcd524110bc444db55996b36768d56d7fc4/PlatypusSpectralComposition.lean)
+- `analysis`: [`PlatypusSpectralEffects.lean`](https://github.com/jjtripodo-lgtm/heterogeneous-platypus-capacity/blob/b3addbcd524110bc444db55996b36768d56d7fc4/PlatypusSpectralEffects.lean)
+- `analysis`: [`PlatypusSpectralMeasure.lean`](https://github.com/jjtripodo-lgtm/heterogeneous-platypus-capacity/blob/b3addbcd524110bc444db55996b36768d56d7fc4/PlatypusSpectralMeasure.lean)
+- `computer-science-verification`: [`PhysicalGibbsCompression.lean`](https://github.com/jjtripodo-lgtm/heterogeneous-platypus-capacity/blob/b3addbcd524110bc444db55996b36768d56d7fc4/PhysicalGibbsCompression.lean)
+- `geometry-topology`: [`PlatypusLogEuclideanBound.lean`](https://github.com/jjtripodo-lgtm/heterogeneous-platypus-capacity/blob/b3addbcd524110bc444db55996b36768d56d7fc4/PlatypusLogEuclideanBound.lean)
+- `information-game-theory`: [`Audit.lean`](https://github.com/jjtripodo-lgtm/heterogeneous-platypus-capacity/blob/b3addbcd524110bc444db55996b36768d56d7fc4/Audit.lean)
+- `information-game-theory`: [`BiasedErasureEnsembleConverse.lean`](https://github.com/jjtripodo-lgtm/heterogeneous-platypus-capacity/blob/b3addbcd524110bc444db55996b36768d56d7fc4/BiasedErasureEnsembleConverse.lean)
+- `information-game-theory`: [`BiasedPhysicalGibbs.lean`](https://github.com/jjtripodo-lgtm/heterogeneous-platypus-capacity/blob/b3addbcd524110bc444db55996b36768d56d7fc4/BiasedPhysicalGibbs.lean)
+- `linear-representation`: [`PhysicalHeterogeneousTensorFlow.lean`](https://github.com/jjtripodo-lgtm/heterogeneous-platypus-capacity/blob/b3addbcd524110bc444db55996b36768d56d7fc4/PhysicalHeterogeneousTensorFlow.lean)
+- `linear-representation`: [`PlatypusMatrixDeficiency.lean`](https://github.com/jjtripodo-lgtm/heterogeneous-platypus-capacity/blob/b3addbcd524110bc444db55996b36768d56d7fc4/PlatypusMatrixDeficiency.lean)
+- `linear-representation`: [`PlatypusMatrixLogIntegral.lean`](https://github.com/jjtripodo-lgtm/heterogeneous-platypus-capacity/blob/b3addbcd524110bc444db55996b36768d56d7fc4/PlatypusMatrixLogIntegral.lean)
+- `measure-dynamics`: [`PlatBiasedFlow.lean`](https://github.com/jjtripodo-lgtm/heterogeneous-platypus-capacity/blob/b3addbcd524110bc444db55996b36768d56d7fc4/PlatBiasedFlow.lean)
+- `measure-dynamics`: [`PlatypusFrenkelMeasurable.lean`](https://github.com/jjtripodo-lgtm/heterogeneous-platypus-capacity/blob/b3addbcd524110bc444db55996b36768d56d7fc4/PlatypusFrenkelMeasurable.lean)
+- `number-theory`: [`PlatypusPartitionDifferential.lean`](https://github.com/jjtripodo-lgtm/heterogeneous-platypus-capacity/blob/b3addbcd524110bc444db55996b36768d56d7fc4/PlatypusPartitionDifferential.lean)
+- `number-theory`: [`PlatypusPartitionMonotone.lean`](https://github.com/jjtripodo-lgtm/heterogeneous-platypus-capacity/blob/b3addbcd524110bc444db55996b36768d56d7fc4/PlatypusPartitionMonotone.lean)
+- `optimization-numerical`: [`PlatypusSectorInterpolation.lean`](https://github.com/jjtripodo-lgtm/heterogeneous-platypus-capacity/blob/b3addbcd524110bc444db55996b36768d56d7fc4/PlatypusSectorInterpolation.lean)
+- `probability-statistics`: [`PlatypusFiniteHashVariance.lean`](https://github.com/jjtripodo-lgtm/heterogeneous-platypus-capacity/blob/b3addbcd524110bc444db55996b36768d56d7fc4/PlatypusFiniteHashVariance.lean)
+- `quantum-computation-info`: [`PlatypusBalancedQubit.lean`](https://github.com/jjtripodo-lgtm/heterogeneous-platypus-capacity/blob/b3addbcd524110bc444db55996b36768d56d7fc4/PlatypusBalancedQubit.lean)

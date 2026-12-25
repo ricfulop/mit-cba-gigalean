@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9e3dd31fc4538797e2205c4a601d3452383a35e0`
 - **Formal Proof Files:** `130` (out of `142` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jjtripodo-lgtm__erdos-708-h6.jsonl.gz` (1.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `337.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-01T05:05:58Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A coefficient-six bound for the Erdős–Surányi interval product problem.
 
 ## Agent Commands

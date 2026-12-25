@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `bda84e9c1b695b1e03b16d3eaa57f013c093b9f5`
 - **Formal Proof Files:** `38` (out of `89` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/innov8ion__mols-lower-bounds.jsonl.gz` (498 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `53.40 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-11-29T16:37:21Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Rosin's new lower bounds for mutually orthogonal Latin squares at 33 orders.
 
 ## Agent Commands

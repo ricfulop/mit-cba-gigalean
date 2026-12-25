@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `764008d1e96aa684d42809b80c985ebd785377b4`
 - **Formal Proof Files:** `47` (out of `66` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bibek-nagpal__nanofluid-formalization-lean.jsonl.gz` (866 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `660.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-14T06:22:57Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Selection, resonance and start-up in nanofluid boundary-layer energy equations.
 
 ## Agent Commands

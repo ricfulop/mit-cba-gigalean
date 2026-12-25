@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `131` (out of `156` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/RoaminS__oqp15-suite-v3-lean4.jsonl.gz` (1.6 KB)
 - **Upstream Git Size:** `675.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-24T09:37:39Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T18:14:25Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Open Quantum Problem 15 (Suite v3): Universal 1,600x Purity Collar, Single-Negative-Eigenvalue Witness Exclusion, Condit.
 
 ## Agent Commands

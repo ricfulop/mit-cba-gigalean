@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `19debbc841dcc1a1c5712fbe77421d04ede73cd1`
 - **Formal Proof Files:** `406` (out of `1,876` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/HuggingMath__TheoremOS.jsonl.gz` (6.1 KB)
-- **Upstream Git Size:** `48.09 MB` | **Stars:** `53` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T16:48:31Z`
+- **Upstream Git Size:** `45.68 MB` | **Stars:** `53` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T17:18:36Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

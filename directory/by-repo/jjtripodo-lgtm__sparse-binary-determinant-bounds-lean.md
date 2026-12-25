@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `08a617e59bf0759ac97d20a3e35b14be9715e522`
-- **Formal Proof Files:** `101` (out of `113` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `a78f0750a256fac62b9195c580e8d7c0916fa473`
+- **Formal Proof Files:** `101` (out of `114` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jjtripodo-lgtm__sparse-binary-determinant-bounds-lean.jsonl.gz` (1.3 KB)
 - **Upstream Git Size:** `162.0 KB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-03T14:24:00Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-25T18:05:23Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Projective-plane determinant bounds for sparse zero-one matrices.
 
 ## Agent Commands
@@ -36,13 +36,13 @@ python3 scripts/gigalean.py fetch jjtripodo-lgtm/sparse-binary-determinant-bound
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`SparseComponent/TotalFamily/PolynomialEnvelope.lean`](https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean/blob/08a617e59bf0759ac97d20a3e35b14be9715e522/SparseComponent/TotalFamily/PolynomialEnvelope.lean)
-- `algebra`: [`SparseComponent/TotalFamily/PolynomialTools.lean`](https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean/blob/08a617e59bf0759ac97d20a3e35b14be9715e522/SparseComponent/TotalFamily/PolynomialTools.lean)
-- `analysis`: [`SparseComponent/SpectralMoments.lean`](https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean/blob/08a617e59bf0759ac97d20a3e35b14be9715e522/SparseComponent/SpectralMoments.lean)
-- `analysis`: [`SparseComponent/TotalFamily/Spectral.lean`](https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean/blob/08a617e59bf0759ac97d20a3e35b14be9715e522/SparseComponent/TotalFamily/Spectral.lean)
-- `analysis`: [`SparseComponent/TotalOnes/LaplacePeeling.lean`](https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean/blob/08a617e59bf0759ac97d20a3e35b14be9715e522/SparseComponent/TotalOnes/LaplacePeeling.lean)
-- `combinatorics`: [`SparseComponent/MatchingBlocks.lean`](https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean/blob/08a617e59bf0759ac97d20a3e35b14be9715e522/SparseComponent/MatchingBlocks.lean)
-- `linear-representation`: [`Challenge.lean`](https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean/blob/08a617e59bf0759ac97d20a3e35b14be9715e522/Challenge.lean)
-- `linear-representation`: [`Solution.lean`](https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean/blob/08a617e59bf0759ac97d20a3e35b14be9715e522/Solution.lean)
-- `linear-representation`: [`SparseComponent/Charging.lean`](https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean/blob/08a617e59bf0759ac97d20a3e35b14be9715e522/SparseComponent/Charging.lean)
-- `number-theory`: [`SparseComponent/Partition.lean`](https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean/blob/08a617e59bf0759ac97d20a3e35b14be9715e522/SparseComponent/Partition.lean)
+- `algebra`: [`SparseComponent/TotalFamily/PolynomialEnvelope.lean`](https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean/blob/a78f0750a256fac62b9195c580e8d7c0916fa473/SparseComponent/TotalFamily/PolynomialEnvelope.lean)
+- `algebra`: [`SparseComponent/TotalFamily/PolynomialTools.lean`](https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean/blob/a78f0750a256fac62b9195c580e8d7c0916fa473/SparseComponent/TotalFamily/PolynomialTools.lean)
+- `analysis`: [`SparseComponent/SpectralMoments.lean`](https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean/blob/a78f0750a256fac62b9195c580e8d7c0916fa473/SparseComponent/SpectralMoments.lean)
+- `analysis`: [`SparseComponent/TotalFamily/Spectral.lean`](https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean/blob/a78f0750a256fac62b9195c580e8d7c0916fa473/SparseComponent/TotalFamily/Spectral.lean)
+- `analysis`: [`SparseComponent/TotalOnes/LaplacePeeling.lean`](https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean/blob/a78f0750a256fac62b9195c580e8d7c0916fa473/SparseComponent/TotalOnes/LaplacePeeling.lean)
+- `combinatorics`: [`SparseComponent/MatchingBlocks.lean`](https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean/blob/a78f0750a256fac62b9195c580e8d7c0916fa473/SparseComponent/MatchingBlocks.lean)
+- `linear-representation`: [`Challenge.lean`](https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean/blob/a78f0750a256fac62b9195c580e8d7c0916fa473/Challenge.lean)
+- `linear-representation`: [`Solution.lean`](https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean/blob/a78f0750a256fac62b9195c580e8d7c0916fa473/Solution.lean)
+- `linear-representation`: [`SparseComponent/Charging.lean`](https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean/blob/a78f0750a256fac62b9195c580e8d7c0916fa473/SparseComponent/Charging.lean)
+- `number-theory`: [`SparseComponent/Partition.lean`](https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean/blob/a78f0750a256fac62b9195c580e8d7c0916fa473/SparseComponent/Partition.lean)

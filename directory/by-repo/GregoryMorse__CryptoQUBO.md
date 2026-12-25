@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8f28ee69e07744324bff196fd17709a1bf5bea42`
 - **Formal Proof Files:** `1,468` (out of `6,198` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/GregoryMorse__CryptoQUBO.jsonl.gz` (16.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `64.63 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-11-29T08:59:46Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Lean-Verified QUBO Encodings for Boolean Logic and Cryptography.
 
 ## Agent Commands

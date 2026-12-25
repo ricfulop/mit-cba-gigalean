@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `eab4d984d32794b0fca9b102288d102523741b71`
 - **Formal Proof Files:** `130` (out of `184` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_holland-1977-1984-bloch-zygmund.jsonl.gz` (1.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `3.16 MB` | **Stars:** `2` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T16:55:51Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Resolution of Holland's problems on Bloch functions and singular Zygmund measures.
 
 ## Agent Commands

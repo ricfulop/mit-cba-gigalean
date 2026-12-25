@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `88dfec2e66d4941b821b479c33ecbec921f23c15`
 - **Formal Proof Files:** `14` (out of `36` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__unimodular-traffic-budgets-for-exact-repair.jsonl.gz` (380 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `117.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T08:21:34Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Total unimodularity characterizes exactness of the linear relaxation for group repair traffic.
 
 ## Agent Commands

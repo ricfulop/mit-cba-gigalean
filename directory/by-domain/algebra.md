@@ -2,8 +2,8 @@
 
 Abstract algebra, groups, rings, fields, order theory, and equational theories.
 
-- **Total Formal Files:** `603,524`
-- **Contributing Repositories:** `1179`
+- **Total Formal Files:** `604,012`
+- **Contributing Repositories:** `1199`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain algebra`
 
 ## Contributing Repositories
@@ -15,8 +15,8 @@ Abstract algebra, groups, rings, fields, order theory, and equational theories.
 | [`AndrewVSutherland/alpoge-anon-claude`](../by-repo/AndrewVSutherland__alpoge-anon-claude.md) | 18,919 | 100,752 | `d4095ece` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 18,867 | 88,666 | `a95df791` |
 | [`formal-math-library/quantum-topology`](../by-repo/formal-math-library__quantum-topology.md) | 17,738 | 356,344 | `4934c65b` |
-| [`bramcohen/shrincsplus-ring-golf`](../by-repo/bramcohen__shrincsplus-ring-golf.md) | 16,207 | 16,872 | `7550f51f` |
-| [`humanfia/math`](../by-repo/humanfia__math.md) | 15,469 | 335,940 | `158f9f38` |
+| [`bramcohen/shrincsplus-ring-golf`](../by-repo/bramcohen__shrincsplus-ring-golf.md) | 16,233 | 16,898 | `791fca0e` |
+| [`humanfia/math`](../by-repo/humanfia__math.md) | 15,469 | 336,141 | `ec2eac17` |
 | [`SauersML/group-approximation`](../by-repo/SauersML__group-approximation.md) | 13,254 | 16,596 | `8e2f9299` |
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 10,371 | 38,418 | `35194a3e` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 9,625 | 60,478 | `6e837e75` |
@@ -41,7 +41,7 @@ Abstract algebra, groups, rings, fields, order theory, and equational theories.
 | `TauCeti` | 15,929 |
 | `GroupApproximation` | 10,625 |
 | `resolutionOfSingularities` | 10,354 |
-| `formal` | 9,660 |
+| `formal` | 9,661 |
 | `fermats-last-theorem` | 9,625 |
 | `Desingularization` | 9,552 |
 | `StacksFrontier` | 9,514 |
@@ -52,7 +52,7 @@ Abstract algebra, groups, rings, fields, order theory, and equational theories.
 | `DartLean` | 6,457 |
 | `openai-math` | 5,941 |
 | `openai` | 5,523 |
-| `vendor` | 5,337 |
+| `vendor` | 5,339 |
 
 ## Sample Indexed Modules
 

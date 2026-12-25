@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `087183b2a269d556f23b054170ec758f30dd6b37`
 - **Formal Proof Files:** `23` (out of `48` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/innov8ion__hypergraph-ramsey-bounds.jsonl.gz` (416 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `271.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-11-29T22:39:46Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Six lower bounds on hypergraph Ramsey numbers.
 
 ## Agent Commands

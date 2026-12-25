@@ -2,8 +2,8 @@
 
 Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebraic topology.
 
-- **Total Formal Files:** `258,038`
-- **Contributing Repositories:** `731`
+- **Total Formal Files:** `258,240`
+- **Contributing Repositories:** `747`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain geometry-topology`
 
 ## Contributing Repositories
@@ -12,21 +12,21 @@ Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebr
 | [`formal-math-library/quantum-topology`](../by-repo/formal-math-library__quantum-topology.md) | 51,964 | 356,344 | `4934c65b` |
 | [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 28,084 | 348,276 | `a0acd89e` |
 | [`qinz1yang/differential-geometry`](../by-repo/qinz1yang__differential-geometry.md) | 21,854 | 27,130 | `260d78bd` |
-| [`humanfia/math`](../by-repo/humanfia__math.md) | 19,757 | 335,940 | `158f9f38` |
+| [`humanfia/math`](../by-repo/humanfia__math.md) | 19,757 | 336,141 | `ec2eac17` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 17,682 | 88,666 | `a95df791` |
 | [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 9,269 | 122,560 | `cec4e095` |
 | [`manolesc/ExoticFourSphere`](../by-repo/manolesc__ExoticFourSphere.md) | 4,985 | 6,421 | `5845c7a2` |
 | [`shuxuezhuyi/lean-low-dimensional-topology`](../by-repo/shuxuezhuyi__lean-low-dimensional-topology.md) | 4,951 | 5,846 | `32410dd4` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 4,539 | 119,919 | `690662e8` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 4,512 | 175,187 | `7cbf7a0c` |
-| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 3,986 | 43,617 | `2d060a0a` |
+| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 3,986 | 43,617 | `f0a2bf37` |
 | [`rdlnmrn/purelib`](../by-repo/rdlnmrn__purelib.md) | 3,825 | 15,640 | `086d057b` |
 | [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | 3,495 | 93,940 | `0c663552` |
 | [`lankp/Formalization-Project`](../by-repo/lankp__Formalization-Project.md) | 3,230 | 65,271 | `40fb8ebc` |
 | [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | 3,216 | 64,216 | `d759079e` |
 | [`kim-em/exotic-s4`](../by-repo/kim-em__exotic-s4.md) | 3,111 | 3,713 | `857f96a4` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 2,933 | 74,857 | `59c15124` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 2,580 | 40,284 | `54d77f61` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 2,581 | 40,291 | `72767bd9` |
 | [`kanicoro0/triangle-square-dissection`](../by-repo/kanicoro0__triangle-square-dissection.md) | 2,420 | 2,553 | `561802fb` |
 | [`competemath/tengoku`](../by-repo/competemath__tengoku.md) | 2,166 | 48,770 | `0f45cd93` |
 

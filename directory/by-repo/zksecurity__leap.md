@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3d7e3ab28d3bb4ea0e11ae09c75801c17693cb3c`
 - **Formal Proof Files:** `2,782` (out of `3,976` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/zksecurity__leap.jsonl.gz` (31.8 KB)
-- **Upstream Git Size:** `206.55 MB` | **Stars:** `34` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T16:53:41Z`
+- **Upstream Git Size:** `200.29 MB` | **Stars:** `34` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T18:12:58Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

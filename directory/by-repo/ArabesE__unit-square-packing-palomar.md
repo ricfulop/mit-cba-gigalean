@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `67a53665dd04ffe0e9756e151dd235ce71fefb92`
 - **Formal Proof Files:** `71` (out of `101` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ArabesE__unit-square-packing-palomar.jsonl.gz` (950 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `197.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-29T21:07:34Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A five-ninths lower bound for waste in packing a square with unit squares.
 
 ## Agent Commands

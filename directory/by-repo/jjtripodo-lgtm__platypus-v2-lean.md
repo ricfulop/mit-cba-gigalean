@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/jjtripodo-lgtm/platypus-v2-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1d2f1981c2c08e043387622824f384065a5c944f`
-- **Formal Proof Files:** `331` (out of `340` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `5ec8e492cc68a29ba09f9a264ae03551ec1d6b77`
+- **Formal Proof Files:** `331` (out of `341` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jjtripodo-lgtm__platypus-v2-lean.jsonl.gz` (4.2 KB)
 - **Upstream Git Size:** `598.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-20T05:43:26Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T18:05:31Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Coherent information of platypus channels: exact additivity and the one-qutrit-environment bound.
 
 ## Agent Commands
@@ -53,21 +53,21 @@ python3 scripts/gigalean.py fetch jjtripodo-lgtm/platypus-v2-lean --dest .cache/
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`PlatypusSpectralComposition.lean`](https://github.com/jjtripodo-lgtm/platypus-v2-lean/blob/1d2f1981c2c08e043387622824f384065a5c944f/PlatypusSpectralComposition.lean)
-- `analysis`: [`PlatypusSpectralEffects.lean`](https://github.com/jjtripodo-lgtm/platypus-v2-lean/blob/1d2f1981c2c08e043387622824f384065a5c944f/PlatypusSpectralEffects.lean)
-- `analysis`: [`PlatypusSpectralMeasure.lean`](https://github.com/jjtripodo-lgtm/platypus-v2-lean/blob/1d2f1981c2c08e043387622824f384065a5c944f/PlatypusSpectralMeasure.lean)
-- `computer-science-verification`: [`PhysicalGibbsCompression.lean`](https://github.com/jjtripodo-lgtm/platypus-v2-lean/blob/1d2f1981c2c08e043387622824f384065a5c944f/PhysicalGibbsCompression.lean)
-- `computer-science-verification`: [`PhysicalGibbsCompressionDPI.lean`](https://github.com/jjtripodo-lgtm/platypus-v2-lean/blob/1d2f1981c2c08e043387622824f384065a5c944f/PhysicalGibbsCompressionDPI.lean)
-- `computer-science-verification`: [`PhysicalGibbsCompressionDiagonal.lean`](https://github.com/jjtripodo-lgtm/platypus-v2-lean/blob/1d2f1981c2c08e043387622824f384065a5c944f/PhysicalGibbsCompressionDiagonal.lean)
-- `geometry-topology`: [`PlatypusLogEuclideanBound.lean`](https://github.com/jjtripodo-lgtm/platypus-v2-lean/blob/1d2f1981c2c08e043387622824f384065a5c944f/PlatypusLogEuclideanBound.lean)
-- `information-game-theory`: [`PhysicalBiasedChannel.lean`](https://github.com/jjtripodo-lgtm/platypus-v2-lean/blob/1d2f1981c2c08e043387622824f384065a5c944f/PhysicalBiasedChannel.lean)
-- `information-game-theory`: [`PhysicalHeterogeneousTensorEntropy.lean`](https://github.com/jjtripodo-lgtm/platypus-v2-lean/blob/1d2f1981c2c08e043387622824f384065a5c944f/PhysicalHeterogeneousTensorEntropy.lean)
-- `information-game-theory`: [`PhysicalMarginalEntropy.lean`](https://github.com/jjtripodo-lgtm/platypus-v2-lean/blob/1d2f1981c2c08e043387622824f384065a5c944f/PhysicalMarginalEntropy.lean)
-- `linear-representation`: [`PhysicalHeterogeneousTensorFlow.lean`](https://github.com/jjtripodo-lgtm/platypus-v2-lean/blob/1d2f1981c2c08e043387622824f384065a5c944f/PhysicalHeterogeneousTensorFlow.lean)
-- `linear-representation`: [`PlatypusMatrixDeficiency.lean`](https://github.com/jjtripodo-lgtm/platypus-v2-lean/blob/1d2f1981c2c08e043387622824f384065a5c944f/PlatypusMatrixDeficiency.lean)
-- `linear-representation`: [`PlatypusMatrixLogIntegral.lean`](https://github.com/jjtripodo-lgtm/platypus-v2-lean/blob/1d2f1981c2c08e043387622824f384065a5c944f/PlatypusMatrixLogIntegral.lean)
-- `measure-dynamics`: [`PlatBiasedFlow.lean`](https://github.com/jjtripodo-lgtm/platypus-v2-lean/blob/1d2f1981c2c08e043387622824f384065a5c944f/PlatBiasedFlow.lean)
-- `measure-dynamics`: [`PlatypusFrenkelMeasurable.lean`](https://github.com/jjtripodo-lgtm/platypus-v2-lean/blob/1d2f1981c2c08e043387622824f384065a5c944f/PlatypusFrenkelMeasurable.lean)
-- `measure-dynamics`: [`PlatypusV2/M4LiteralScheduleMeasure.lean`](https://github.com/jjtripodo-lgtm/platypus-v2-lean/blob/1d2f1981c2c08e043387622824f384065a5c944f/PlatypusV2/M4LiteralScheduleMeasure.lean)
-- `number-theory`: [`PlatypusPartitionDifferential.lean`](https://github.com/jjtripodo-lgtm/platypus-v2-lean/blob/1d2f1981c2c08e043387622824f384065a5c944f/PlatypusPartitionDifferential.lean)
-- `number-theory`: [`PlatypusPartitionMonotone.lean`](https://github.com/jjtripodo-lgtm/platypus-v2-lean/blob/1d2f1981c2c08e043387622824f384065a5c944f/PlatypusPartitionMonotone.lean)
+- `analysis`: [`PlatypusSpectralComposition.lean`](https://github.com/jjtripodo-lgtm/platypus-v2-lean/blob/5ec8e492cc68a29ba09f9a264ae03551ec1d6b77/PlatypusSpectralComposition.lean)
+- `analysis`: [`PlatypusSpectralEffects.lean`](https://github.com/jjtripodo-lgtm/platypus-v2-lean/blob/5ec8e492cc68a29ba09f9a264ae03551ec1d6b77/PlatypusSpectralEffects.lean)
+- `analysis`: [`PlatypusSpectralMeasure.lean`](https://github.com/jjtripodo-lgtm/platypus-v2-lean/blob/5ec8e492cc68a29ba09f9a264ae03551ec1d6b77/PlatypusSpectralMeasure.lean)
+- `computer-science-verification`: [`PhysicalGibbsCompression.lean`](https://github.com/jjtripodo-lgtm/platypus-v2-lean/blob/5ec8e492cc68a29ba09f9a264ae03551ec1d6b77/PhysicalGibbsCompression.lean)
+- `computer-science-verification`: [`PhysicalGibbsCompressionDPI.lean`](https://github.com/jjtripodo-lgtm/platypus-v2-lean/blob/5ec8e492cc68a29ba09f9a264ae03551ec1d6b77/PhysicalGibbsCompressionDPI.lean)
+- `computer-science-verification`: [`PhysicalGibbsCompressionDiagonal.lean`](https://github.com/jjtripodo-lgtm/platypus-v2-lean/blob/5ec8e492cc68a29ba09f9a264ae03551ec1d6b77/PhysicalGibbsCompressionDiagonal.lean)
+- `geometry-topology`: [`PlatypusLogEuclideanBound.lean`](https://github.com/jjtripodo-lgtm/platypus-v2-lean/blob/5ec8e492cc68a29ba09f9a264ae03551ec1d6b77/PlatypusLogEuclideanBound.lean)
+- `information-game-theory`: [`PhysicalBiasedChannel.lean`](https://github.com/jjtripodo-lgtm/platypus-v2-lean/blob/5ec8e492cc68a29ba09f9a264ae03551ec1d6b77/PhysicalBiasedChannel.lean)
+- `information-game-theory`: [`PhysicalHeterogeneousTensorEntropy.lean`](https://github.com/jjtripodo-lgtm/platypus-v2-lean/blob/5ec8e492cc68a29ba09f9a264ae03551ec1d6b77/PhysicalHeterogeneousTensorEntropy.lean)
+- `information-game-theory`: [`PhysicalMarginalEntropy.lean`](https://github.com/jjtripodo-lgtm/platypus-v2-lean/blob/5ec8e492cc68a29ba09f9a264ae03551ec1d6b77/PhysicalMarginalEntropy.lean)
+- `linear-representation`: [`PhysicalHeterogeneousTensorFlow.lean`](https://github.com/jjtripodo-lgtm/platypus-v2-lean/blob/5ec8e492cc68a29ba09f9a264ae03551ec1d6b77/PhysicalHeterogeneousTensorFlow.lean)
+- `linear-representation`: [`PlatypusMatrixDeficiency.lean`](https://github.com/jjtripodo-lgtm/platypus-v2-lean/blob/5ec8e492cc68a29ba09f9a264ae03551ec1d6b77/PlatypusMatrixDeficiency.lean)
+- `linear-representation`: [`PlatypusMatrixLogIntegral.lean`](https://github.com/jjtripodo-lgtm/platypus-v2-lean/blob/5ec8e492cc68a29ba09f9a264ae03551ec1d6b77/PlatypusMatrixLogIntegral.lean)
+- `measure-dynamics`: [`PlatBiasedFlow.lean`](https://github.com/jjtripodo-lgtm/platypus-v2-lean/blob/5ec8e492cc68a29ba09f9a264ae03551ec1d6b77/PlatBiasedFlow.lean)
+- `measure-dynamics`: [`PlatypusFrenkelMeasurable.lean`](https://github.com/jjtripodo-lgtm/platypus-v2-lean/blob/5ec8e492cc68a29ba09f9a264ae03551ec1d6b77/PlatypusFrenkelMeasurable.lean)
+- `measure-dynamics`: [`PlatypusV2/M4LiteralScheduleMeasure.lean`](https://github.com/jjtripodo-lgtm/platypus-v2-lean/blob/5ec8e492cc68a29ba09f9a264ae03551ec1d6b77/PlatypusV2/M4LiteralScheduleMeasure.lean)
+- `number-theory`: [`PlatypusPartitionDifferential.lean`](https://github.com/jjtripodo-lgtm/platypus-v2-lean/blob/5ec8e492cc68a29ba09f9a264ae03551ec1d6b77/PlatypusPartitionDifferential.lean)
+- `number-theory`: [`PlatypusPartitionMonotone.lean`](https://github.com/jjtripodo-lgtm/platypus-v2-lean/blob/5ec8e492cc68a29ba09f9a264ae03551ec1d6b77/PlatypusPartitionMonotone.lean)

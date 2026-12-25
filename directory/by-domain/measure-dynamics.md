@@ -2,8 +2,8 @@
 
 Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integration.
 
-- **Total Formal Files:** `70,632`
-- **Contributing Repositories:** `605`
+- **Total Formal Files:** `70,976`
+- **Contributing Repositories:** `617`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain measure-dynamics`
 
 ## Contributing Repositories
@@ -12,12 +12,12 @@ Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integrati
 | [`gexahedron/unit-vector-flows-lean`](../by-repo/gexahedron__unit-vector-flows-lean.md) | 10,166 | 13,359 | `8d6ad53c` |
 | [`scottnarmstrong/KAM-dev`](../by-repo/scottnarmstrong__KAM-dev.md) | 7,434 | 29,910 | `346788fd` |
 | [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 7,266 | 348,276 | `a0acd89e` |
-| [`humanfia/math`](../by-repo/humanfia__math.md) | 6,164 | 335,940 | `158f9f38` |
+| [`humanfia/math`](../by-repo/humanfia__math.md) | 6,164 | 336,141 | `ec2eac17` |
 | [`mahdi-jfri/MinCostFlowAlmostLinear`](../by-repo/mahdi-jfri__MinCostFlowAlmostLinear.md) | 4,645 | 4,794 | `f9954ce0` |
 | [`grwtsk/math`](../by-repo/grwtsk__math.md) | 4,622 | 78,648 | `6c564e59` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 2,974 | 88,666 | `a95df791` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 2,388 | 119,919 | `690662e8` |
-| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 1,995 | 43,617 | `2d060a0a` |
+| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 1,995 | 43,617 | `f0a2bf37` |
 | [`formal-math-library/quantum-topology`](../by-repo/formal-math-library__quantum-topology.md) | 1,408 | 356,344 | `4934c65b` |
 | [`mlc-ai/tx-verify`](../by-repo/mlc-ai__tx-verify.md) | 995 | 8,118 | `399dad55` |
 | [`competemath/tengoku`](../by-repo/competemath__tengoku.md) | 960 | 48,770 | `0f45cd93` |
@@ -27,7 +27,7 @@ Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integrati
 | [`MColbrook/harmonic-measure-gap-lean`](../by-repo/MColbrook__harmonic-measure-gap-lean.md) | 530 | 1,564 | `a574e997` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 524 | 60,478 | `6e837e75` |
 | [`AndrewVSutherland/alpoge-anon-claude`](../by-repo/AndrewVSutherland__alpoge-anon-claude.md) | 514 | 100,752 | `d4095ece` |
-| [`tomato414941/truth-mines`](../by-repo/tomato414941__truth-mines.md) | 507 | 18,475 | `82b79592` |
+| [`tomato414941/truth-mines`](../by-repo/tomato414941__truth-mines.md) | 508 | 18,500 | `e1f71c8e` |
 | [`frenzymath/FormalPantheon`](../by-repo/frenzymath__FormalPantheon.md) | 497 | 12,734 | `5b7e1288` |
 
 ## Top Auto-Classified Subareas
@@ -47,7 +47,7 @@ Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integrati
 | `formal-papers` | 1,995 |
 | `openai-math` | 1,943 |
 | `Tengoku` | 960 |
-| `Root` | 900 |
+| `Root` | 909 |
 | `CFSG` | 801 |
 | `applications` | 704 |
 | `_ports` | 537 |

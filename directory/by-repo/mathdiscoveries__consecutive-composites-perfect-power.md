@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `b30e75630e3019aaf476e53f1ed8e306c06e30bc`
 - **Formal Proof Files:** `35` (out of `83` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__consecutive-composites-perfect-power.jsonl.gz` (696 B)
-- **Upstream Git Size:** `926.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `929.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T16:05:03Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Products of Consecutive Composite Integers as Perfect l-th Powers (l >= 3): Zero-Compute-Certificate Pure-Kernel Formali.
 

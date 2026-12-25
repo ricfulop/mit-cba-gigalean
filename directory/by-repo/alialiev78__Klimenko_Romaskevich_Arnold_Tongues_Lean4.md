@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d22eeb19edcce01495feb38b7e8a049b3ca9e332`
 - **Formal Proof Files:** `133` (out of `144` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alialiev78__Klimenko_Romaskevich_Arnold_Tongues_Lean4.jsonl.gz` (1.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `346.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-28T23:50:40Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Asymptotic Properties of Arnold Tongues and Josephson Effect — Lean 4 Formalization.
 
 ## Agent Commands

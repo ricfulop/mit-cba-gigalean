@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `be0d1cf19944400a5a65f2b4c35a42710aba029c`
 - **Formal Proof Files:** `899` (out of `948` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/aeyakovenko__percolator-lean.jsonl.gz` (8.7 KB)
-- **Upstream Git Size:** `52.34 MB` | **Stars:** `28` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T16:26:28Z`
+- **Upstream Git Size:** `52.47 MB` | **Stars:** `28` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T17:44:57Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

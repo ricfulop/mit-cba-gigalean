@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/shaikidris/paper-b-palomar
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `47fe53110250a0beec2798f68ebee5b15d5bc746`
-- **Formal Proof Files:** `436` (out of `448` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/shaikidris__paper-b-palomar.jsonl.gz` (4.9 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `n/a`
+- **Pinned Commit (`v1.4-release1`):** `5712854c5c02f0b754587841d3674fbd1e545d53`
+- **Formal Proof Files:** `728` (out of `737` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/shaikidris__paper-b-palomar.jsonl.gz` (7.7 KB)
+- **Upstream Git Size:** `4.34 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-11-29T07:51:01Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Near-Linear Preprocessing for Reachability After Two Vertex Failures in DAGs and Reducible Flowgraphs.
 
 ## Agent Commands
@@ -18,37 +18,36 @@ python3 scripts/gigalean.py fetch shaikidris/paper-b-palomar --dest .cache/check
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 422 |
-| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 8 |
-| [`combinatorics`](../by-domain/combinatorics.md) | 2 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 704 |
+| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 16 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 4 |
+| [`information-game-theory`](../by-domain/information-game-theory.md) | 2 |
 | [`algebra`](../by-domain/algebra.md) | 1 |
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 1 |
-| [`information-game-theory`](../by-domain/information-game-theory.md) | 1 |
 | [`number-theory`](../by-domain/number-theory.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `PaperB` | 418 |
-| `hardware-circuits-zk` | `PaperB` | 8 |
-| `formalized-papers-general` | `Root` | 4 |
-| `combinatorics` | `PaperB` | 2 |
-| `computer-science-verification` | `PaperB` | 1 |
-| `information-game-theory` | `PaperB` | 1 |
+| `formalized-papers-general` | `PaperB` | 664 |
+| `formalized-papers-general` | `Root` | 40 |
+| `hardware-circuits-zk` | `PaperB` | 16 |
+| `combinatorics` | `PaperB` | 4 |
+| `information-game-theory` | `PaperB` | 2 |
 | `algebra` | `PaperB` | 1 |
 | `number-theory` | `PaperB` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`PaperB/ForestRetainedFieldBounds.lean`](https://github.com/shaikidris/paper-b-palomar/blob/47fe53110250a0beec2798f68ebee5b15d5bc746/PaperB/ForestRetainedFieldBounds.lean)
-- `combinatorics`: [`PaperB/DenseRuntimeGraph.lean`](https://github.com/shaikidris/paper-b-palomar/blob/47fe53110250a0beec2798f68ebee5b15d5bc746/PaperB/DenseRuntimeGraph.lean)
-- `combinatorics`: [`PaperB/Graph.lean`](https://github.com/shaikidris/paper-b-palomar/blob/47fe53110250a0beec2798f68ebee5b15d5bc746/PaperB/Graph.lean)
-- `computer-science-verification`: [`PaperB/BytecodeContract.lean`](https://github.com/shaikidris/paper-b-palomar/blob/47fe53110250a0beec2798f68ebee5b15d5bc746/PaperB/BytecodeContract.lean)
-- `formalized-papers-general`: [`Audit.lean`](https://github.com/shaikidris/paper-b-palomar/blob/47fe53110250a0beec2798f68ebee5b15d5bc746/Audit.lean)
-- `formalized-papers-general`: [`Challenge.lean`](https://github.com/shaikidris/paper-b-palomar/blob/47fe53110250a0beec2798f68ebee5b15d5bc746/Challenge.lean)
-- `formalized-papers-general`: [`OracleChallenge.lean`](https://github.com/shaikidris/paper-b-palomar/blob/47fe53110250a0beec2798f68ebee5b15d5bc746/OracleChallenge.lean)
-- `hardware-circuits-zk`: [`PaperB/ExitDenseLookupTransport.lean`](https://github.com/shaikidris/paper-b-palomar/blob/47fe53110250a0beec2798f68ebee5b15d5bc746/PaperB/ExitDenseLookupTransport.lean)
-- `hardware-circuits-zk`: [`PaperB/ExitOrientedLookup.lean`](https://github.com/shaikidris/paper-b-palomar/blob/47fe53110250a0beec2798f68ebee5b15d5bc746/PaperB/ExitOrientedLookup.lean)
-- `hardware-circuits-zk`: [`PaperB/ForestLookupTolls.lean`](https://github.com/shaikidris/paper-b-palomar/blob/47fe53110250a0beec2798f68ebee5b15d5bc746/PaperB/ForestLookupTolls.lean)
-- `information-game-theory`: [`PaperB/ForestInstallCapacity.lean`](https://github.com/shaikidris/paper-b-palomar/blob/47fe53110250a0beec2798f68ebee5b15d5bc746/PaperB/ForestInstallCapacity.lean)
-- `number-theory`: [`PaperB/SiblingPartition.lean`](https://github.com/shaikidris/paper-b-palomar/blob/47fe53110250a0beec2798f68ebee5b15d5bc746/PaperB/SiblingPartition.lean)
+- `algebra`: [`PaperB/ForestRetainedFieldBounds.lean`](https://github.com/shaikidris/paper-b-palomar/blob/5712854c5c02f0b754587841d3674fbd1e545d53/PaperB/ForestRetainedFieldBounds.lean)
+- `combinatorics`: [`PaperB/DenseRuntimeGraph.lean`](https://github.com/shaikidris/paper-b-palomar/blob/5712854c5c02f0b754587841d3674fbd1e545d53/PaperB/DenseRuntimeGraph.lean)
+- `combinatorics`: [`PaperB/Graph.lean`](https://github.com/shaikidris/paper-b-palomar/blob/5712854c5c02f0b754587841d3674fbd1e545d53/PaperB/Graph.lean)
+- `combinatorics`: [`PaperB/RamOwnerExitGraphEntry.lean`](https://github.com/shaikidris/paper-b-palomar/blob/5712854c5c02f0b754587841d3674fbd1e545d53/PaperB/RamOwnerExitGraphEntry.lean)
+- `formalized-papers-general`: [`Audit.lean`](https://github.com/shaikidris/paper-b-palomar/blob/5712854c5c02f0b754587841d3674fbd1e545d53/Audit.lean)
+- `formalized-papers-general`: [`Challenge.lean`](https://github.com/shaikidris/paper-b-palomar/blob/5712854c5c02f0b754587841d3674fbd1e545d53/Challenge.lean)
+- `formalized-papers-general`: [`PalomarChallengeV14.lean`](https://github.com/shaikidris/paper-b-palomar/blob/5712854c5c02f0b754587841d3674fbd1e545d53/PalomarChallengeV14.lean)
+- `hardware-circuits-zk`: [`PaperB/ExitDenseLookupTransport.lean`](https://github.com/shaikidris/paper-b-palomar/blob/5712854c5c02f0b754587841d3674fbd1e545d53/PaperB/ExitDenseLookupTransport.lean)
+- `hardware-circuits-zk`: [`PaperB/ExitOrientedLookup.lean`](https://github.com/shaikidris/paper-b-palomar/blob/5712854c5c02f0b754587841d3674fbd1e545d53/PaperB/ExitOrientedLookup.lean)
+- `hardware-circuits-zk`: [`PaperB/ForestLookupTolls.lean`](https://github.com/shaikidris/paper-b-palomar/blob/5712854c5c02f0b754587841d3674fbd1e545d53/PaperB/ForestLookupTolls.lean)
+- `information-game-theory`: [`PaperB/ForestInstallCapacity.lean`](https://github.com/shaikidris/paper-b-palomar/blob/5712854c5c02f0b754587841d3674fbd1e545d53/PaperB/ForestInstallCapacity.lean)
+- `information-game-theory`: [`PaperB/RamTreeBuildCapacity.lean`](https://github.com/shaikidris/paper-b-palomar/blob/5712854c5c02f0b754587841d3674fbd1e545d53/PaperB/RamTreeBuildCapacity.lean)
+- `number-theory`: [`PaperB/SiblingPartition.lean`](https://github.com/shaikidris/paper-b-palomar/blob/5712854c5c02f0b754587841d3674fbd1e545d53/PaperB/SiblingPartition.lean)
