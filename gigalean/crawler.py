@@ -19,7 +19,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
-from .classifier import REVIEWED_DOMAINS, infer_repo_default_domain
+from .classifier import REVIEWED_DOMAINS, extract_repo_paper_ids, infer_repo_default_domain
 from .common import raw_github_url, read_json, utcnow_iso, write_json
 from .decl_identity import is_commit, valid_location
 from .discovery_global import (
@@ -1140,18 +1140,36 @@ def discover_repos(
 
                 elif rtype == "arxiv_lean":
                     excl_l = {x.lower() for x in (*global_excl, *(rule.get("exclude") or []))}
-                    ex_l = {k.lower() for k in targets}
+                    targets_by_lower = {k.lower(): k for k in targets}
+                    ex_l = set(targets_by_lower.keys())
+                    arxiv_links: dict[str, list[str]] = {}
                     for cfg in discover_arxiv_lean(
                         max_results=int(rule.get("max_results", 80)),
                         max_repos=int(rule.get("max_repos", 50)),
                         existing_lower=ex_l,
                         exclude_lower=excl_l,
                         tier=str(rule.get("tier", "formalized-papers")),
+                        paper_links_out=arxiv_links,
                     ):
                         fn = cfg["full_name"]
                         if fn.lower() not in ex_l:
                             targets[fn] = cfg
+                            targets_by_lower[fn.lower()] = fn
                             ex_l.add(fn.lower())
+                    # Attach discovered arXiv paper_ids onto existing repos too so standalone repos get linked
+                    for repo_l, pids in arxiv_links.items():
+                        existing_fn = targets_by_lower.get(repo_l)
+                        if not existing_fn:
+                            continue
+                        tcfg = targets[existing_fn]
+                        merged = list(tcfg.get("paper_ids") or [])
+                        if tcfg.get("paper_id") and tcfg["paper_id"] not in merged:
+                            merged.insert(0, str(tcfg["paper_id"]))
+                        for p in pids:
+                            if p not in merged:
+                                merged.append(p)
+                        if merged:
+                            targets[existing_fn] = {**tcfg, "paper_ids": merged}
 
                 elif rtype == "discovery_queue" and repo_root is not None:
                     # Ingest bounded batches from api/discovery_queue.json (populated by scripts/backfill_discovery.py)
@@ -1418,6 +1436,27 @@ def _scan_and_shard_one(
             )
         )
 
+        merged_paper_ids: list[str] = []
+        for src_p in (
+            *([repo_cfg.get("paper_id")] if repo_cfg.get("paper_id") else []),
+            *(repo_cfg.get("paper_ids") or []),
+            *((prev_repo or {}).get("paper_ids") or []),
+        ):
+            sp = str(src_p or "").strip()
+            if sp and sp not in merged_paper_ids:
+                merged_paper_ids.append(sp)
+        for extracted_p in extract_repo_paper_ids(
+            {
+                **repo_cfg,
+                "description": description,
+                "homepage": homepage,
+                "notes": repo_cfg.get("notes") or (prev_repo or {}).get("notes", ""),
+                "paper_ids": merged_paper_ids,
+            }
+        ):
+            if extracted_p not in merged_paper_ids:
+                merged_paper_ids.append(extracted_p)
+
         # Case 1: Clean SHA cache hit when metadata and classification inputs are unchanged.
         if (
             prev_repo
@@ -1438,6 +1477,8 @@ def _scan_and_shard_one(
                     "upstream_size_kb": upstream_size_kb,
                     "license": license_id,
                     "description": description or rec.get("description", ""),
+                    **({"homepage": homepage} if homepage else {}),
+                    **({"paper_ids": merged_paper_ids} if merged_paper_ids else {}),
                     "trust_level": trust_level,
                     "discovery_source": discovery_source,
                     "has_lean_toolchain": bool(rec.get("has_lean_toolchain", bool(rec.get("lean_toolchain")))),
@@ -1548,6 +1589,8 @@ def _scan_and_shard_one(
             "open_issues": open_issues,
             "license": license_id,
             "description": description,
+            **({"homepage": homepage} if homepage else {}),
+            **({"paper_ids": merged_paper_ids} if merged_paper_ids else {}),
             "lean_toolchain": lean_toolchain,
             "has_lean_toolchain": has_lean_toolchain,
             "has_lakefile": has_lakefile,

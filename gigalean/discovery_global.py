@@ -676,8 +676,14 @@ def discover_arxiv_lean(
     existing_lower: set[str] | None = None,
     exclude_lower: set[str] | None = None,
     tier: str = "formalized-papers",
+    paper_links_out: dict[str, list[str]] | None = None,
 ) -> list[dict[str, Any]]:
-    """Phase 3: Extract Lean 4 formalization repositories linked directly in arXiv papers."""
+    """Phase 3: Extract Lean 4 formalization repositories linked directly in arXiv papers.
+
+    When `paper_links_out` is provided, populates `{full_name_lower: [paper_id, ...]}` for
+    ALL matched repositories (including already-indexed repos) so `sync.py` can attach newly
+    discovered arXiv links to existing catalog entries as well.
+    """
     search_query = '(all:"Lean 4" OR all:"Mathlib4" OR all:"mathlib") AND (all:"github.com" OR all:"gitlab.com" OR all:"codeberg.org")'
     qs = urllib.parse.urlencode(
         {
@@ -693,12 +699,22 @@ def discover_arxiv_lean(
         return []
     entries = parse_arxiv_atom_entries(xml_text)
     seen = set(existing_lower or set()) | set(exclude_lower or set())
+    excluded = set(exclude_lower or set())
     cfgs: list[dict[str, Any]] = []
     for entry in entries:
+        pid = str(entry.get("paper_id") or "").strip()
         for repo_obj in entry["repos"]:
             fn = repo_obj["full_name"]
             key = fn.lower()
+            if key in excluded:
+                continue
+            if paper_links_out is not None and pid:
+                lst = paper_links_out.setdefault(key, [])
+                if pid not in lst:
+                    lst.append(pid)
             if key in seen:
+                continue
+            if max_repos > 0 and len(cfgs) >= max_repos:
                 continue
             seen.add(key)
             cfg: dict[str, Any] = {
@@ -706,16 +722,17 @@ def discover_arxiv_lean(
                 "tier": tier,
                 "proof_assistant": "lean4",
                 "default_domain": infer_repo_default_domain(fn, f"{entry['title']} {entry['summary']}"),
-                "notes": f"Auto-discovered from {entry['paper_id']} — {entry['title'][:120]}",
+                "notes": f"Auto-discovered from {pid} — {entry['title'][:120]}",
                 "auto_discovered": True,
                 "discovery_source": "arxiv_paper",
             }
+            if pid:
+                cfg["paper_id"] = pid
+                cfg["paper_ids"] = [pid]
             if repo_obj["host"] != "github.com":
                 cfg["git_url"] = repo_obj["git_url"]
                 cfg["html_url"] = repo_obj["html_url"]
             cfgs.append(cfg)
-            if max_repos > 0 and len(cfgs) >= max_repos:
-                return cfgs
     return cfgs
 
 

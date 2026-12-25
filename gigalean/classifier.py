@@ -572,7 +572,7 @@ _PATH_ARXIV_RE = re.compile(
 )
 _IIS_JOURNAL_RE = re.compile(r"^papers/(iis-\d{4}-\d{5})(?:v\d+)?[-/]", re.IGNORECASE)
 _DESC_ARXIV_RE = re.compile(
-    r"(?:arxiv\.org/(?:abs|pdf)/|arxiv[:\s]+)([0-9]{4}\.[0-9]{4,5}|[a-z-]+/[0-9]{7})",
+    r"(?:(?:arxiv|alphaxiv)\.org/(?:abs|pdf|html)/|arxiv[:\s#]+)([0-9]{4}\.[0-9]{4,5}|[a-z-]+(?:\.[a-z-]+)?/[0-9]{7})(?:v\d+)?",
     re.IGNORECASE,
 )
 _STANDALONE_PAPER_DESC_RE = re.compile(
@@ -603,11 +603,26 @@ _MULTI_TOPIC_AGGREGATOR_REPOS = frozenset(
 )
 
 
-def _extract_repo_level_paper_id(repo_cfg: dict[str, Any]) -> str | None:
-    """Detect a repo-level paper_id from explicit config, arXiv citation, or single-paper description."""
+def extract_repo_paper_ids(repo_cfg: dict[str, Any]) -> list[str]:
+    """Extract all distinct repo-level paper IDs from explicit config, arXiv links, or single-paper metadata.
+
+    Scans `paper_id`, `paper_ids`, `description`, `homepage`, and `notes` (including Track B arXiv
+    discovery annotations), deduplicating while preserving order.
+    """
+    out: list[str] = []
+    seen: set[str] = set()
+
+    def _add(pid: str) -> None:
+        cleaned = str(pid or "").strip()
+        if cleaned and cleaned not in seen:
+            seen.add(cleaned)
+            out.append(cleaned)
+
     explicit = str(repo_cfg.get("paper_id") or "").strip()
     if explicit:
-        return explicit
+        _add(explicit)
+    for raw in repo_cfg.get("paper_ids") or []:
+        _add(str(raw))
 
     full_name = str(repo_cfg.get("full_name") or "")
     if (
@@ -616,18 +631,25 @@ def _extract_repo_level_paper_id(repo_cfg: dict[str, Any]) -> str | None:
         or full_name.startswith("google-deepmind/formal-papers")
         or full_name.startswith("TauCetiProject/TauCeti")
     ):
-        return None
+        return out
 
     desc = str(repo_cfg.get("description") or "")
     homepage = str(repo_cfg.get("homepage") or "")
-    m = _DESC_ARXIV_RE.search(f"{desc} {homepage}")
-    if m:
-        return f"arXiv:{m.group(1)}"
+    notes = str(repo_cfg.get("notes") or "")
+    for m in _DESC_ARXIV_RE.finditer(f"{desc} {homepage} {notes}"):
+        raw_id = m.group(1)
+        _add(f"arXiv:{raw_id.lower() if '/' in raw_id else raw_id}")
 
-    if _STANDALONE_PAPER_DESC_RE.search(desc):
-        return f"paper:{full_name}"
+    if not out and _STANDALONE_PAPER_DESC_RE.search(desc):
+        _add(f"paper:{full_name}")
 
-    return None
+    return out
+
+
+def _extract_repo_level_paper_id(repo_cfg: dict[str, Any]) -> str | None:
+    """Detect primary repo-level paper_id from explicit config, arXiv citation, or single-paper description."""
+    pids = extract_repo_paper_ids(repo_cfg)
+    return pids[0] if pids else None
 
 
 def _extract_paper_id_and_raw_subarea(repo_cfg: dict[str, Any], rel_path: str) -> tuple[str | None, str]:

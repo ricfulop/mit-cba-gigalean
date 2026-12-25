@@ -672,3 +672,62 @@ def test_loogle_engine_ensure_db_survives_blue_green_snapshot_prune(tmp_path: Pa
     # ensure_db() and index_stats() must follow snapshots/current cleanly without RuntimeError
     assert engine.ensure_db() == (snap2 / "decls.db").resolve()
     assert engine.index_stats()["decl_count"] == 3
+
+
+def test_repo_level_arxiv_and_track_b_paper_linking(tmp_path: Path):
+    from gigalean.classifier import extract_repo_paper_ids
+    from gigalean.indexer import _reconcile_all_shards
+
+    # Multi-arXiv description + homepage + notes from Track B discovery
+    pids = extract_repo_paper_ids(
+        {
+            "full_name": "org/quantum-frontier",
+            "description": "Formalizes arXiv:2607.19969v2 and https://alphaxiv.org/abs/2609.24653",
+            "homepage": "https://arxiv.org/html/2609.29070v1",
+            "notes": "Auto-discovered from arXiv:2607.19969",
+        }
+    )
+    assert pids == ["arXiv:2607.19969", "arXiv:2609.24653", "arXiv:2609.29070"]
+
+    # Aggregator repos ignore description arXiv mentions unless explicit paper_ids are provided
+    assert extract_repo_paper_ids({"full_name": "openai/math", "description": "arXiv:2501.00001"}) == []
+
+    # Verify _reconcile_all_shards links repo-level paper_ids into index/papers.jsonl.gz even on cached shards
+    (tmp_path / "index" / "repos").mkdir(parents=True)
+    shard = tmp_path / "index" / "repos" / "org__standalone.jsonl.gz"
+    with gzip.open(shard, "wt", encoding="utf-8") as fh:
+        fh.write(
+            json.dumps(
+                {
+                    "r": "org/standalone",
+                    "p": "Standalone/Main.lean",
+                    "m": "Standalone.Main",
+                    "e": ".lean",
+                    "d": "number-theory",
+                    "s": "Main",
+                    "t": "formalized-papers",
+                    "a": "lean4",
+                    "cm": "repo_prior",
+                }
+            )
+            + "\n"
+        )
+    repo_records = [
+        {
+            "full_name": "org/standalone",
+            "tier": "formalized-papers",
+            "proof_assistant": "lean4",
+            "head_sha": "abc123",
+            "formal_files": 1,
+            "primary_domain": "number-theory",
+            "description": "Formalization of https://arxiv.org/abs/2601.12345v2",
+            "paper_ids": ["arXiv:2601.99999"],
+            "shard_files": ["index/repos/org__standalone.jsonl.gz"],
+            "sample_paths_by_domain": {"number-theory": ["Standalone/Main.lean"]},
+            "paper_count": 0,
+        }
+    ]
+    _tax, papers_list, _doms, _meths = _reconcile_all_shards(tmp_path, repo_records)
+    linked_ids = [p["paper_id"] for p in papers_list if p["repo"] == "org/standalone"]
+    assert linked_ids == ["arXiv:2601.12345", "arXiv:2601.99999"]
+    assert repo_records[0]["paper_count"] == 2

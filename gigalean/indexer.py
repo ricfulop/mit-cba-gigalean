@@ -12,7 +12,14 @@ from collections import Counter, defaultdict
 from pathlib import Path
 from typing import Any
 
-from .classifier import CANONICAL_DOMAINS, DOMAIN_BY_SLUG, REVIEWED_DOMAINS, classify_file, module_name_from_path
+from .classifier import (
+    CANONICAL_DOMAINS,
+    DOMAIN_BY_SLUG,
+    REVIEWED_DOMAINS,
+    classify_file,
+    extract_repo_paper_ids,
+    module_name_from_path,
+)
 from .common import github_blob_url, github_tree_url, read_json, repo_slug, sha256_file, write_json
 
 SHARD_MAX_ROWS = 25_000
@@ -260,6 +267,39 @@ def _reconcile_all_shards(
                         paper_acc[key] = entry
                     entry["domain_counts"][dom] += 1
                     entry["file_count"] += 1
+
+        # Merge repo-level paper IDs (from description, homepage, notes, and Track B arXiv discovery)
+        # so standalone single-paper repos & multi-arXiv repos appear in index/papers.jsonl.gz even on cached syncs.
+        formal_files = int(repo.get("formal_files") or 0)
+        if formal_files > 0:
+            repo_pids = extract_repo_paper_ids(repo)
+            if repo_pids:
+                prim_dom = str(repo.get("primary_domain") or repo.get("default_domain") or "formalized-papers-general")
+                sample_paths = repo.get("sample_paths_by_domain") or {}
+                first_sample = ""
+                if isinstance(sample_paths, dict):
+                    for plist in sample_paths.values():
+                        if isinstance(plist, list) and plist:
+                            first_sample = str(plist[0])
+                            break
+                repo_url = str(repo.get("html_url") or github_tree_url(fn, head_sha, ""))
+                for rpid in repo_pids:
+                    key = (fn, rpid)
+                    if key not in paper_acc:
+                        paper_acc[key] = {
+                            "paper_id": rpid,
+                            "repo": fn,
+                            "tier": str(repo.get("tier") or "community-discovered"),
+                            "assistant": str(repo.get("proof_assistant") or "lean4"),
+                            "subarea": rpid,
+                            "domain_counts": Counter({prim_dom: formal_files}),
+                            "file_count": formal_files,
+                            "sample_path": first_sample,
+                            "url": repo_url,
+                        }
+            repo_distinct_papers = sum(1 for (rfn, _) in paper_acc if rfn == fn)
+            if repo_distinct_papers > int(repo.get("paper_count") or 0):
+                repo["paper_count"] = repo_distinct_papers
 
     papers_list: list[dict[str, Any]] = []
     for (_, _), info in sorted(paper_acc.items(), key=lambda kv: (kv[0][1], kv[0][0])):
