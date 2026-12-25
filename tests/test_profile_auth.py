@@ -215,6 +215,47 @@ def test_backup_email_limit_across_concurrent_requests(api):
     assert len(call(app, EMAILS, method="GET", token=token)["emails"]) == limit
 
 
+def test_backup_email_auto_send_resend_cooldown_and_verify(api, monkeypatch):
+    app, store = api
+    sent: list[dict[str, str]] = []
+
+    def fake_send(to_email: str, *, handle: str, code: str, email_id: str):
+        sent.append({"to": to_email, "handle": handle, "code": code, "id": email_id})
+        return {"id": "re_test_123"}
+
+    monkeypatch.setenv("RESEND_API_KEY", "re_test_dummy_key")
+    monkeypatch.setattr("gigalean.profiles.send_backup_verification_email", fake_send)
+
+    owner = claim(app, "ada")
+    added = call(app, EMAILS, {"email": "ada@mit.edu"}, token=owner)
+    assert added["email_delivery_enabled"] is True
+    assert added["code_sent"] is True
+    assert added["sent_to"] == "ada@mit.edu"
+    assert len(sent) == 1
+    first_code = sent[0]["code"]
+    email_id = added["emails"][0]["id"]
+    assert first_code not in json.dumps(added)
+
+    # Immediate resend hits 60s cooldown (429)
+    call(app, EMAILS + "/send-code", {"id": email_id}, token=owner, status=429)
+
+    # After cooldown expires, send-code issues a new code and invalidates the first
+    with sqlite3.connect(store.db_path) as db:
+        db.execute("UPDATE backup_emails SET last_sent_at = '2001-01-01T00:00:00Z' WHERE id = ?", (email_id,))
+    resent = call(app, EMAILS + "/send-code", {"id": email_id}, token=owner, status=200)
+    assert resent["code_sent"] is True and len(sent) == 2
+    second_code = sent[1]["code"]
+    assert second_code != first_code
+
+    # Old code rejected, latest emailed code succeeds
+    call(app, EMAILS + "/verify", {"id": email_id, "code": first_code}, token=owner, status=400)
+    verified = call(app, EMAILS + "/verify", {"id": email_id, "code": second_code}, token=owner, status=200)
+    assert verified["emails"][0]["verified"] is True
+    assert store.verified_backup_emails("ada") == ["ada@mit.edu"]
+    # Already-verified email cannot resend
+    call(app, EMAILS + "/send-code", {"id": email_id}, token=owner, status=409)
+
+
 def test_legacy_session_requires_offline_recovery(api):
     app, store = api
     store.import_snapshot([{"handle": "older", "claimed": True}])

@@ -1444,6 +1444,11 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 await _send_bytes(send, 200, runtime._encode_json({"ok": True, **result}))
                 return
 
+            if norm_path == "/api/v1/auth/backup-emails/send-code":
+                result = await asyncio.to_thread(runtime.core.profiles.send_backup_email_code, bearer_token(), payload.get("id"))
+                await _send_bytes(send, 200, runtime._encode_json({"ok": True, **result}))
+                return
+
             if norm_path == "/api/v1/auth/backup-emails/verify":
                 result = await asyncio.to_thread(
                     runtime.core.profiles.verify_backup_email, bearer_token(), payload.get("id"), payload.get("code")

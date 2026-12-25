@@ -46,6 +46,8 @@ services:
       GIGALEAN_SQLITE_QUERY_TIMEOUT_SEC: "3.0"
       GIGALEAN_SCHOLAR_CACHE_HOURS: "72"
       GIGALEAN_SCHOLAR_DAILY_CAP: "100"
+      RESEND_API_KEY: "${RESEND_API_KEY:-}"
+      GIGALEAN_EMAIL_FROM: "${GIGALEAN_EMAIL_FROM:-GigaLean <noreply@gigalean.org>}"
     healthcheck:
       test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8420/api/v1/health', timeout=3)"]
       interval: 10s

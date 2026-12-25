@@ -4254,9 +4254,10 @@
     updateBackupEmails();
   }
 
-  function renderBackupEmails({ emails, limit }, added) {
+  function renderBackupEmails({ emails, limit, email_delivery_enabled: autoEmail }, added) {
     const list = byId("backup-list");
     const previous = new Set(Array.from(list.children, row => row.dataset.emailId));
+    const openIds = new Set(Array.from(list.querySelectorAll("li details[open]"), d => d.closest("li")?.dataset.emailId));
     byId("backup-add").hidden = emails.length >= limit;
     list.replaceChildren();
     for (const { id, email, verified } of emails) {
@@ -4264,15 +4265,22 @@
       item.dataset.emailId = id;
       const message = `Please send a backup email verification code for @${state.myHandle}. Reference ${id}.`;
       const contact = byId("no-key-hint").querySelector("a").href.split("?")[0];
+      const keepOpen = (added && !previous.has(id)) || openIds.has(id);
+      const instructions = autoEmail
+        ? `<div class="backup-row" style="margin:6px 0 8px;">
+            <span class="modal-sub" style="margin:0;">We send a 24-hour verification code to this inbox.</span>
+            <button class="btn sm" type="button" data-send-code>Send code</button>
+          </div>`
+        : `<p class="modal-sub"><a href="${esc(contact)}?subject=GigaLean%20backup%20email&amp;body=${encodeURIComponent(message)}">Request a code from support</a> using this address. Support will send the code to the saved inbox. It expires after 24 hours.</p>`;
       item.innerHTML = `
         <div class="backup-row">
           <strong>${esc(email)}</strong>
           <span class="tag ${verified ? "good" : "warn"}">${verified ? "Verified" : "Pending"}</span>
           <button class="btn sm" type="button" data-remove-email aria-label="Remove ${esc(email)}">Remove</button>
         </div>
-        ${verified ? "" : `<details ${added && !previous.has(id) ? "open" : ""}>
+        ${verified ? "" : `<details ${keepOpen ? "open" : ""}>
           <summary>Verify this email</summary>
-          <p class="modal-sub"><a href="${esc(contact)}?subject=GigaLean%20backup%20email&amp;body=${encodeURIComponent(message)}">Request a code from support</a> using this address. Support will send the code to the saved inbox. It expires after 24 hours.</p>
+          ${instructions}
           <p class="modal-sub">Reference <code>${esc(id)}</code></p>
           <form method="post" autocomplete="off">
             <label for="code-${esc(id)}">Verification code</label>
@@ -4296,25 +4304,31 @@
     const current = () => request === backupRequest && session === state.session && dialog.open;
     controls.disabled = true;
     byId("backup-retry").hidden = true;
-    status.textContent = action === "list" ? "Loading emails…" : "Saving…";
+    status.textContent = action === "list" ? "Loading emails…" : action === "send-code" ? "Sending verification code…" : "Saving…";
     try {
-      const suffix = action === "verify" || action === "remove" ? `/${action}` : "";
+      const suffix = action === "verify" || action === "remove" || action === "send-code" ? `/${action}` : "";
       const { resp, data } = await profileRequest("auth/backup-emails" + suffix, body, session.token);
       if (!current()) return;
       if (resp.status === 401 || resp.status === 403) return restoreSession();
       if (!resp.ok || !data.ok || !Array.isArray(data.emails)) {
         status.textContent = data.error || "Couldn’t update backup emails. Please reload.";
-        byId("backup-retry").hidden = action !== "list" && resp.status !== 404 && resp.status !== 409;
+        byId("backup-retry").hidden = action !== "list" && resp.status !== 404 && resp.status !== 409 && resp.status !== 429;
         controls.disabled = action === "list";
         return;
       }
       renderBackupEmails(data, action === "add");
-      byId("backup-add").reset();
+      if (action === "add") byId("backup-add").reset();
       controls.disabled = false;
       const verified = data.emails.find(entry => entry.id === body?.id && entry.verified);
+      const addMsg = data.code_sent
+        ? `Verification code sent to ${data.sent_to || body?.email || "your inbox"}. Check your inbox (and spam) and paste it below.`
+        : data.delivery_error
+          ? `Email saved, but sending the code failed (${data.delivery_error}). Click "Send code" to retry.`
+          : "Email saved. Verify it before using it for recovery.";
       status.textContent = {
         list: data.emails.length ? "" : "No backup emails yet.",
-        add: "Email saved. Verify it before using it for recovery.",
+        add: addMsg,
+        "send-code": `Verification code sent to ${data.sent_to || "your inbox"}. Check your inbox (and spam); it expires in 24 hours.`,
         verify: verified ? `Verified ${verified.email}.` : "Check the verification status above.",
         remove: "Backup email removed.",
       }[action];
@@ -4347,6 +4361,12 @@
       updateBackupEmails("verify", { id: e.target.closest("li").dataset.emailId, code });
     });
     byId("backup-list").addEventListener("click", (e) => {
+      const sendBtn = e.target.closest("[data-send-code]");
+      if (sendBtn) {
+        const item = sendBtn.closest("li");
+        if (item) updateBackupEmails("send-code", { id: item.dataset.emailId });
+        return;
+      }
       const button = e.target.closest("[data-remove-email]");
       if (!button) return;
       const item = button.closest("li");

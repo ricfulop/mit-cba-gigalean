@@ -37,6 +37,7 @@ except ImportError:  # pragma: no cover - Windows fallback
     fcntl = None  # type: ignore[assignment]
 
 from .common import read_json, utcnow_iso
+from .email_sender import EmailDeliveryError, is_email_delivery_configured, send_backup_verification_email
 
 _HANDLE_CLEAN_RE = re.compile(r"[^a-z0-9._-]+")
 _HANDLE_VALID_RE = re.compile(r"^[a-z0-9][a-z0-9._-]{1,48}$")
@@ -865,6 +866,7 @@ class GigaLeanProfileStore:
                     code_hash TEXT,
                     expires_at TEXT,
                     verified_at TEXT,
+                    last_sent_at TEXT,
                     UNIQUE(profile_handle, email)
                 );
                 CREATE TABLE IF NOT EXISTS oauth_states (
@@ -891,6 +893,9 @@ class GigaLeanProfileStore:
                 );
                 """
             )
+            backup_cols = {row[1] for row in conn.execute("PRAGMA table_info(backup_emails)").fetchall()}
+            if "last_sent_at" not in backup_cols:
+                conn.execute("ALTER TABLE backup_emails ADD COLUMN last_sent_at TEXT")
 
     def _fetch_scholar_with_guard(
         self,
@@ -2571,6 +2576,7 @@ class GigaLeanProfileStore:
         return {
             "emails": [{"id": r["id"], "email": r["email"], "verified": bool(r["verified_at"])} for r in rows],
             "limit": _BACKUP_EMAIL_LIMIT,
+            "email_delivery_enabled": is_email_delivery_configured(),
         }
 
     def list_backup_emails(self, token: str) -> dict[str, Any]:
@@ -2578,7 +2584,20 @@ class GigaLeanProfileStore:
             conn.execute("BEGIN")
             return self._backup_email_list(conn, self._require_owner(conn, token))
 
+    def _deliver_backup_code(self, email_id: str, handle: str, to_email: str, code: str) -> tuple[bool, str | None]:
+        """Deliver a freshly issued verification code; clears cooldown if delivery fails."""
+        try:
+            send_backup_verification_email(to_email, handle=handle, code=code, email_id=email_id)
+            return True, None
+        except EmailDeliveryError as exc:
+            with self._connect() as conn:
+                conn.execute("BEGIN IMMEDIATE")
+                conn.execute("UPDATE backup_emails SET last_sent_at = NULL WHERE id = ?", (email_id,))
+            return False, str(exc)
+
     def add_backup_email(self, token: str, address: str) -> dict[str, Any]:
+        email_id = secrets.token_hex(12)
+        send_payload: tuple[str, str, str, str] | None = None
         with self._connect() as conn:
             conn.execute("BEGIN IMMEDIATE")
             handle = self._require_owner(conn, token)
@@ -2586,14 +2605,72 @@ class GigaLeanProfileStore:
             count, = conn.execute("SELECT count(*) FROM backup_emails WHERE profile_handle = ?", (handle,)).fetchone()
             if count >= _BACKUP_EMAIL_LIMIT:
                 raise ProfileAuthError("Remove a backup email before adding another.", 409)
+            code_hash: str | None = None
+            expires_iso: str | None = None
+            last_sent_iso: str | None = None
+            if is_email_delivery_configured():
+                code = secrets.token_urlsafe(18)
+                now_dt = datetime.now(timezone.utc)
+                code_hash = _hash_token(code)
+                expires_iso = (now_dt + timedelta(hours=24)).strftime("%Y-%m-%dT%H:%M:%SZ")
+                last_sent_iso = now_dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+                send_payload = (email_id, handle, email, code)
             added = conn.execute(
-                "INSERT INTO backup_emails(id, profile_handle, email) VALUES (?, ?, ?) "
+                "INSERT INTO backup_emails(id, profile_handle, email, code_hash, expires_at, last_sent_at) "
+                "VALUES (?, ?, ?, ?, ?, ?) "
                 "ON CONFLICT(profile_handle, email) DO NOTHING",
-                (secrets.token_hex(12), handle, email),
+                (email_id, handle, email, code_hash, expires_iso, last_sent_iso),
             )
             if not added.rowcount:
                 raise ProfileAuthError("This email is already on your profile.", 409)
-            return self._backup_email_list(conn, handle)
+            result = self._backup_email_list(conn, handle)
+        if send_payload is not None:
+            sent, err = self._deliver_backup_code(*send_payload)
+            result["code_sent"] = sent
+            if sent:
+                result["sent_to"] = send_payload[2]
+            elif err:
+                result["delivery_error"] = err
+        return result
+
+    def send_backup_email_code(self, token: str, email_id: str, *, cooldown_sec: int = 60) -> dict[str, Any]:
+        """Issue and email a fresh 24-hour verification code for a pending backup email."""
+        if not is_email_delivery_configured():
+            raise ProfileAuthError("Automated email delivery is not configured on this server.", 503)
+        with self._connect() as conn:
+            conn.execute("BEGIN IMMEDIATE")
+            handle = self._require_owner(conn, token)
+            row = self._backup_email(conn, handle, email_id)
+            if row["verified_at"]:
+                raise ProfileAuthError("This backup email is already verified.", 409)
+            now_dt = datetime.now(timezone.utc)
+            last_sent_raw = row["last_sent_at"] if "last_sent_at" in row.keys() else None
+            if last_sent_raw and cooldown_sec > 0:
+                try:
+                    prev_dt = datetime.strptime(str(last_sent_raw), "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+                    wait_left = int(cooldown_sec - (now_dt - prev_dt).total_seconds())
+                    if wait_left > 0:
+                        raise ProfileAuthError(
+                            f"A verification code was just sent. Please wait {wait_left}s before requesting another.",
+                            429,
+                        )
+                except ValueError:
+                    pass
+            code = secrets.token_urlsafe(18)
+            expires_iso = (now_dt + timedelta(hours=24)).strftime("%Y-%m-%dT%H:%M:%SZ")
+            now_iso = now_dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+            conn.execute(
+                "UPDATE backup_emails SET code_hash = ?, expires_at = ?, last_sent_at = ? WHERE id = ?",
+                (_hash_token(code), expires_iso, now_iso, email_id),
+            )
+            to_email = str(row["email"])
+            result = self._backup_email_list(conn, handle)
+        sent, err = self._deliver_backup_code(email_id, handle, to_email, code)
+        if not sent:
+            raise ProfileAuthError(err or "Could not deliver verification email. Please try again.", 502)
+        result["code_sent"] = True
+        result["sent_to"] = to_email
+        return result
 
     @staticmethod
     def _backup_email(conn: sqlite3.Connection, handle: str, email_id: str) -> sqlite3.Row:
