@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `10519ecd142fba056c6e414672b583f1904097c8`
 - **Formal Proof Files:** `1,866` (out of `1,936` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TaifengYi__Finite-Simple-Automorphic-Loops.jsonl.gz` (30.1 KB)
-- **Upstream Git Size:** `13.06 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-25T12:10:18Z`
+- **Upstream Git Size:** `15.85 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-25T12:18:04Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Every finite simple automorphic loop is a group.
 
 ## Agent Commands

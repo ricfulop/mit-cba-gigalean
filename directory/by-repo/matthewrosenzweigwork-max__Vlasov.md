@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7d282e94a3e264c97d28530794416c5dd53e1373`
 - **Formal Proof Files:** `4,153` (out of `4,188` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/matthewrosenzweigwork-max__Vlasov.jsonl.gz` (42.8 KB)
-- **Upstream Git Size:** `19.55 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T04:33:07Z`
+- **Upstream Git Size:** `19.63 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T13:56:17Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — On the propagation of chaos for kinetic Riesz systems — Theorem 1.2.
 
 ## Agent Commands
