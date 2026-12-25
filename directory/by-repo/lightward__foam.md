@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5beb5744f6a8611460f2c3a481ed9438097b03f9`
 - **Formal Proof Files:** `51` (out of `148` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lightward__foam.jsonl.gz` (745 B)
-- **Upstream Git Size:** `27.46 MB` | **Stars:** `5` | **License:** `Unlicense`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-12-25T06:14:21Z`
+- **Upstream Git Size:** `27.47 MB` | **Stars:** `5` | **License:** `Unlicense`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-12-25T06:21:54Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
