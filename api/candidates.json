@@ -1,8 +1,19 @@
 {
-  "checked_at_utc": "2026-12-24T19:31:02Z",
+  "checked_at_utc": "2026-12-25T04:11:05Z",
   "lookback_days": 14,
-  "candidate_count": 61,
+  "candidate_count": 64,
   "candidates": [
+    {
+      "full_name": "formal-applied-math/mathfinlib",
+      "html_url": "https://github.com/formal-applied-math/mathfinlib",
+      "stars": 69,
+      "default_branch": "main",
+      "pushed_at": "2026-12-24T20:45:21Z",
+      "description": "The Lean Financial Mathematics Library",
+      "suggested_domain": "probability-statistics",
+      "discovery_source": "reservoir_index",
+      "head_sha": "814df699192d33600c36060cf9c9e28049ab1acb"
+    },
     {
       "full_name": "agenticsnz/unsorry",
       "html_url": "https://github.com/agenticsnz/unsorry",
@@ -12,21 +23,7 @@
       "description": "Autonomous agents proving theorems in Lean 4 - SETI@Home but for maths proofs using LLMs. Git is the queue, the kernel is the gate, no sorry survives.",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "reservoir_index",
-      "content_screen": {
-        "full_name": "agenticsnz/unsorry",
-        "head_sha": "2d9dcaa09749713c31f044b62152b2d524dda7c2",
-        "status": "review_overlap",
-        "default_branch": "main",
-        "stars": 52,
-        "pushed_at": "2026-12-23T10:19:55Z",
-        "formal_files": 11330,
-        "distinct_files": 10549,
-        "source_files": 10549,
-        "overlaps": "eureka-aii/eureka",
-        "reference_sha": "dd28768083f264b0ff5114ecdf420323be1bc14d",
-        "estimated_jaccard": 0.96875
-      },
-      "head_sha": "2d9dcaa09749713c31f044b62152b2d524dda7c2"
+      "head_sha": "4d0959cf73100c5275c187cd3b7315b1fb02da13"
     },
     {
       "full_name": "AxiomMath/PrimeGapsLib",
@@ -130,11 +127,11 @@
       "html_url": "https://github.com/Layr-Labs/shrincs.golf",
       "stars": 7,
       "default_branch": "master",
-      "pushed_at": "2026-12-24T18:32:29Z",
+      "pushed_at": "2026-12-25T00:52:03Z",
       "description": "Minimize signature bytes, breaking ties by total program bytes for a Lean-certified stateless post-quantum signature scheme designed for Bitcoin, subject to keygen/signing compression tail bounds and universal verification cycle and compression ceilings.",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "5f1f93d7246d9c80c3e6409bf9c2cbb837759240"
+      "head_sha": "a9b401d65bfb2db4977cc2f5337cfef18258d516"
     },
     {
       "full_name": "emberian/qsag",
@@ -146,6 +143,17 @@
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
       "head_sha": "98878d53cfdddbbe171fc13a63c0d8e0059ce82b"
+    },
+    {
+      "full_name": "qwopqwop200/AIRLean",
+      "html_url": "https://github.com/qwopqwop200/AIRLean",
+      "stars": 6,
+      "default_branch": "main",
+      "pushed_at": "2026-12-25T02:47:08Z",
+      "description": "Bug finder for Apple Metal GPU compute kernels (MLX, PyTorch MPS, llama.cpp/ggml) using GPU replay and Lean 4 verdict deciders",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "github_search",
+      "head_sha": "94db152027fe3dc4817aaeaf14a45b95420b6905"
     },
     {
       "full_name": "kencyke/quantum-system",
@@ -163,11 +171,11 @@
       "html_url": "https://github.com/emberian/dregg-winter-workshop",
       "stars": 5,
       "default_branch": "main",
-      "pushed_at": "2026-12-24T19:13:24Z",
+      "pushed_at": "2026-12-25T03:11:35Z",
       "description": "Unified R&D workshop for post-quantum custody, zero-knowledge spines, and confidential inference",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "edbbb4dd8b898fe27b1a222abb98e872820f663a"
+      "head_sha": "2fde352b942423490fa7c28c7d458cd311554d0c"
     },
     {
       "full_name": "LionSR/LDT-comparator",
@@ -185,22 +193,11 @@
       "html_url": "https://github.com/lfglabs-dev/lean-native",
       "stars": 4,
       "default_branch": "main",
-      "pushed_at": "2026-12-24T19:13:22Z",
+      "pushed_at": "2026-12-25T03:53:08Z",
       "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "dba20249d57f86dd68e036a6f34d26daee61105a"
-    },
-    {
-      "full_name": "zksecurity/CompStark",
-      "html_url": "https://github.com/zksecurity/CompStark",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-10T11:46:29Z",
-      "description": "Fast, formally verified STARKs in Lean 4",
-      "suggested_domain": "hardware-circuits-zk",
-      "discovery_source": "github_search",
-      "head_sha": "ac82a70bc0df5d2fcebc24425586b32a580397c0"
+      "head_sha": "24aa77bb2624fde351fc3e63ffd01b5d018c4e9a"
     },
     {
       "full_name": "troyjlee/quantum-query-complexity",
@@ -273,55 +270,55 @@
       "html_url": "https://github.com/MGYamada/Qleisli",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-24T12:29:06Z",
+      "pushed_at": "2026-12-24T23:44:41Z",
       "description": "Qleisli — A Language for Quantum Systems Programming",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
       "head_sha": "3f3fd7d2587a059e468aec95e59ca5bb59b457a2"
     },
     {
-      "full_name": "brandonrdug/holonics",
-      "html_url": "https://github.com/brandonrdug/holonics",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-24T12:52:51Z",
-      "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "a48217a578390f6fa516389d2ec1a06c7d4d62ae"
-    },
-    {
       "full_name": "eunomia-bpf/rupti",
       "html_url": "https://github.com/eunomia-bpf/rupti",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-24T19:24:45Z",
+      "pushed_at": "2026-12-25T03:30:25Z",
       "description": "Drop in CUPTI replacement in rust, Formally verified, and much faster",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "a235c28d671c7670116a2ce3b2ca8c3d1bd01c8e"
+      "head_sha": "5981739ca62fb9c1df67ad89debbd3b1db278b85"
+    },
+    {
+      "full_name": "brandonrdug/holonics",
+      "html_url": "https://github.com/brandonrdug/holonics",
+      "stars": 3,
+      "default_branch": "main",
+      "pushed_at": "2026-12-25T04:00:26Z",
+      "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "github_search",
+      "head_sha": "1a69c5e582d9950eb846ff5f3dfaf0a22fe45a17"
     },
     {
       "full_name": "LionSR/FTQCLean",
       "html_url": "https://github.com/LionSR/FTQCLean",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-24T19:27:23Z",
+      "pushed_at": "2026-12-25T04:04:25Z",
       "description": "Quantum error correction and fault-tolerant quantum computation, formalized in Lean 4 on top of QICLean and TNLean.",
       "suggested_domain": "quantum-computation-info",
       "discovery_source": "github_search",
-      "head_sha": "7b992d775c2b232703699d5e7bb96e8d0a7a7d09"
+      "head_sha": "4e4d5db63c2458202b78b54bce4977f00b6463bd"
     },
     {
       "full_name": "SimonVitzethum/Gabbro",
       "html_url": "https://github.com/SimonVitzethum/Gabbro",
       "stars": 3,
       "default_branch": "master",
-      "pushed_at": "2026-12-24T19:28:15Z",
+      "pushed_at": "2026-12-25T04:06:46Z",
       "description": "Gabbro is a systems programming language designed so that the user proves only their own logic and named hardware assumptions. Memory safety, race freedom, contracts and time are meant to be carried by the language.",
       "suggested_domain": "hardware-circuits-zk",
       "discovery_source": "github_search",
-      "head_sha": "fec3b34bb351ae47a7c72de36e9a40b22e01ad77"
+      "head_sha": "1b6fcf44fd110054ecfb5f6ebd382950fb8ce73b"
     },
     {
       "full_name": "anotb/collatz-density-87",
@@ -440,48 +437,48 @@
       "head_sha": "cbabae09c2312882bb87922d8059a2418b058e23"
     },
     {
-      "full_name": "lfglabs-dev/lean-infer",
-      "html_url": "https://github.com/lfglabs-dev/lean-infer",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-24T00:01:04Z",
-      "description": "Formally verified bare-metal LLM inference compiler and runtime in Lean 4 (Hexagon CDSP HMX/HVX, ARM64, Metal, CUDA)",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "b4ba65244fa98e3931dc902b50f5ea6b9e8ebc9d"
-    },
-    {
       "full_name": "mischa-thisness/physproof-system",
       "html_url": "https://github.com/mischa-thisness/physproof-system",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-24T05:24:46Z",
-      "description": "M-Gemini · Zero-Mathlib Lean 4.37 diamond + 12 bare-metal Rust crates (metal/): RV64IMW+Sv39 ISA/OS, pure-CIC0 Cmos0 + SKY130A SoC (17/17 HW mutants, 6 PR-0b VCG checks).",
+      "pushed_at": "2026-12-24T21:08:22Z",
+      "description": "M-Gemini · Zero-Mathlib Lean 4 proofs about models of a RISC-V instruction set, a small operating system and a chip, plus bare-metal Rust and a SKY130 demo layout. The proofs cover models and exact machine code, not physical hardware.",
       "suggested_domain": "hardware-circuits-zk",
       "discovery_source": "github_search",
-      "head_sha": "2e89751484c789e692e6e8985fd1bdde1d1f8bfc"
+      "head_sha": "1440442f2ca2aa5f0cb72fc95b3920eb56e2027d"
     },
     {
-      "full_name": "asterinas/vostd-machcsl",
-      "html_url": "https://github.com/asterinas/vostd-machcsl",
+      "full_name": "lfglabs-dev/lean-infer",
+      "html_url": "https://github.com/lfglabs-dev/lean-infer",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-24T16:32:16Z",
-      "description": "Hardware-level verification for Asterinas OSTD with concurrent separation logic",
-      "suggested_domain": "hardware-circuits-zk",
+      "pushed_at": "2026-12-24T21:12:45Z",
+      "description": "Formally verified bare-metal LLM inference compiler and runtime in Lean 4 (Hexagon CDSP HMX/HVX, ARM64, Metal, CUDA)",
+      "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "65abf942a09bfe44136f6986a880da72c85a5a07"
+      "head_sha": "7a7929b22f8a71bf7ff452444f09066cb577f0ac"
     },
     {
       "full_name": "LionSR/LGTLean",
       "html_url": "https://github.com/LionSR/LGTLean",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-24T18:15:02Z",
+      "pushed_at": "2026-12-25T01:50:01Z",
       "description": "Hamiltonian lattice gauge theory and gauge-invariant tensor-network states, formalized in Lean 4 on top of TNLean and QICLean.",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
       "head_sha": "a2210bf660ae12d111ce5e699b236bf871e76f65"
+    },
+    {
+      "full_name": "asterinas/vostd-machcsl",
+      "html_url": "https://github.com/asterinas/vostd-machcsl",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-25T02:56:25Z",
+      "description": "Hardware-level verification for Asterinas OSTD with concurrent separation logic",
+      "suggested_domain": "hardware-circuits-zk",
+      "discovery_source": "github_search",
+      "head_sha": "65abf942a09bfe44136f6986a880da72c85a5a07"
     },
     {
       "full_name": "maxencefaldor/formal-conjectures",
@@ -1042,7 +1039,7 @@
       "description": "",
       "suggested_domain": "number-theory",
       "discovery_source": "active_lean",
-      "head_sha": "4fc6a9ac1884145f6acdb73c53f94eccb5e1efde"
+      "head_sha": "957528e4510887ebb1606639025d43b7e58f8be4"
     },
     {
       "full_name": "johnrudge/mass_moments",
@@ -1093,6 +1090,34 @@
         "estimated_jaccard": 0.859375
       },
       "head_sha": "2012fe1d75b4e17524b119ebb0bbc58f7b889a06"
+    },
+    {
+      "full_name": "schlafly1/mathsearch",
+      "html_url": "https://github.com/schlafly1/mathsearch",
+      "stars": 0,
+      "default_branch": "master",
+      "pushed_at": "2026-12-12T07:23:39Z",
+      "description": "verdict: is this theorem proved in Lean? Searches PaperLib, Mathlib and formal-papers; reports PROVED / CONDITIONAL / FALSE / UNKNOWN with axiom checks",
+      "suggested_domain": "tactics-meta-infrastructure",
+      "discovery_source": "lean_zulip",
+      "zulip_channel": "Machine Learning for Theorem Proving",
+      "zulip_topic": "tool for searching lean theorems",
+      "zulip_mentions": 1,
+      "head_sha": "436279cad03bbe999408beae88e777c136195779"
+    },
+    {
+      "full_name": "physlib-community/physlib-website",
+      "html_url": "https://github.com/physlib-community/physlib-website",
+      "stars": 0,
+      "default_branch": "main",
+      "pushed_at": "2026-12-24T11:20:49Z",
+      "description": "A prototype of a new website for Physlib, the library of formalized physics in Lean 4",
+      "suggested_domain": "theoretical-physics-quantum-gravity",
+      "discovery_source": "lean_zulip",
+      "zulip_channel": "Physlib",
+      "zulip_topic": "Trying to get money for Physlib",
+      "zulip_mentions": 1,
+      "head_sha": "f201c0605af80a114f48c608749aa443f228338f"
     }
   ]
 }
