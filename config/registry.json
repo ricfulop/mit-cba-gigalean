@@ -2604,6 +2604,55 @@
       "proof_assistant": "lean4",
       "default_domain": "formalized-papers-general",
       "notes": "Lean 4 formalization of Willson & Warnow (2026), CAMUS: scalable phylogenetic network estimation."
+    },
+    {
+      "full_name": "lfglabs-dev/lean-native",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR -> LLVM IR, parallel loop splitting, and opt-in GPU/MCU targets)."
+    },
+    {
+      "full_name": "lfglabs-dev/turbo-lean",
+      "tier": "ai-provers",
+      "proof_assistant": "lean4",
+      "default_domain": "tactics-meta-infrastructure",
+      "notes": "Content-addressed incremental verifier, parallel Lake build orchestrator, sandboxed PR gate, and Zygote MCP daemon for Lean 4."
+    },
+    {
+      "full_name": "lfglabs-dev/lean-sys",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Standalone verified systems and wire runtime for Lean 4 (POSIX, WAL/CAS/LSM storage, ShmRing IPC, HTTP/1.1, Landlock)."
+    },
+    {
+      "full_name": "lfglabs-dev/lean-silicon",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "hardware-circuits-zk",
+      "notes": "Traceable Lean 4-to-RTL hardware assurance chain for a physical scalar coprocessor (LSC-1 & Tiny Tapeout SKY130 LSC-1µ)."
+    },
+    {
+      "full_name": "lfglabs-dev/lean-infer",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "tensors-ml-gpu",
+      "notes": "Formally verified bare-metal LLM inference compiler and runtime in Lean 4 (Hexagon CDSP HMX/HVX, ARM64, Metal, CUDA)."
+    },
+    {
+      "full_name": "lfglabs-dev/rust-formal-verification-benchmark",
+      "tier": "ai-provers",
+      "proof_assistant": "lean4",
+      "default_domain": "ai-provers-benchmarks",
+      "notes": "RFVB v1.0: 100 Lean 4 proof tasks over mechanically extracted Rust code specified by property-based tests."
+    },
+    {
+      "full_name": "lfglabs-dev/ethereum-verification-benchmark",
+      "tier": "ai-provers",
+      "proof_assistant": "lean4",
+      "default_domain": "ai-provers-benchmarks",
+      "notes": "Benchmark suite for Verity-based Lean 4 smart contract verification research."
     }
   ],
   "auto_discover": [
