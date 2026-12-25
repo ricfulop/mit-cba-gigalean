@@ -637,3 +637,38 @@ def test_build_lookup_sidecar_incremental_falls_back_on_legacy_schema(tmp_path: 
         ]
     finally:
         chk.close()
+
+
+def test_loogle_engine_ensure_db_survives_blue_green_snapshot_prune(tmp_path: Path):
+    import os
+    import shutil
+
+    root = _build_fixture_repo(tmp_path)
+    snaps = root / "data" / "snapshots"
+    snap1 = snaps / "snap-old"
+    snap2 = snaps / "snap-new"
+    snap1.mkdir(parents=True)
+    snap2.mkdir(parents=True)
+
+    shutil.copy2(root / ".cache" / "gigalean_decls.db", snap1 / "decls.db")
+    shutil.copy2(root / ".cache" / "lookup.db", snap1 / "lookup.db")
+    shutil.copy2(root / ".cache" / "gigalean_decls.db", snap2 / "decls.db")
+    shutil.copy2(root / ".cache" / "lookup.db", snap2 / "lookup.db")
+
+    cur_link = snaps / "current"
+    os.symlink("snap-old", cur_link)
+    top_link = root / "data" / "gigalean_decls.db"
+    os.symlink("snapshots/current/decls.db", top_link)
+
+    engine = GigaLeanLoogleEngine(root, db_path=top_link)
+    assert engine.index_stats()["decl_count"] == 3
+
+    # Blue/green swap to snap-new and prune snap-old (just like Wave 3 pruning Wave 1)
+    tmp_link = snaps / ".current.next"
+    os.symlink("snap-new", tmp_link)
+    os.replace(tmp_link, cur_link)
+    shutil.rmtree(snap1)
+
+    # ensure_db() and index_stats() must follow snapshots/current cleanly without RuntimeError
+    assert engine.ensure_db() == (snap2 / "decls.db").resolve()
+    assert engine.index_stats()["decl_count"] == 3

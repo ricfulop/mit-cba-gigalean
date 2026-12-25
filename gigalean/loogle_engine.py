@@ -1982,6 +1982,21 @@ class GigaLeanLoogleEngine:
             cur_sig = self._configured_sig()
             if not force and self._db_ensured_sig is not None and cur_sig == self._db_ensured_sig and self.db_path.is_file():
                 return self.db_path
+            if not force:
+                # Blue/green snapshot swaps prune older snapshots/<old>/decls.db paths while
+                # snapshots/current points cleanly to the newly activated read-only snapshot.
+                active_decls, _, _, _ = self.snapshots._resolve_paths()
+                if (
+                    active_decls is not None
+                    and active_decls.is_file()
+                    and active_decls != self._configured_db_path
+                    and (cur_sig is None or active_decls.parent.parent.name == "snapshots")
+                ):
+                    self._configured_db_path = active_decls
+                    self.db_path = active_decls
+                    self._db_ensured_sig = self._configured_sig()
+                    self.snapshots._explicit_decls_db = active_decls
+                    return active_decls
             resolved = build_decls_sqlite_fts(self.repo_root, self._configured_db_path, force=force)
             self.db_path = resolved
             self._db_ensured_sig = self._configured_sig()
