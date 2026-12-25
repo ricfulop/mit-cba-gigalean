@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `3` (out of `8` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/andrejbauer__lean2sexp.jsonl.gz` (175 B)
 - **Upstream Git Size:** `48.0 KB` | **Stars:** `8` | **License:** `BSD-2-Clause`
-- **Lean Toolchain:** `leanprover/lean4:nightly` | **Last Pushed:** `2023-06-13T19:24:54Z`
+- **Lean Toolchain:** `leanprover/lean4:nightly` | **Last Pushed:** `2026-11-27T23:36:00Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

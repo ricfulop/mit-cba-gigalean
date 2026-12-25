@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `2` (out of `21` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/compiler64__category-theory-notes.jsonl.gz` (161 B)
 - **Upstream Git Size:** `2.84 MB` | **Stars:** `3` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc1` | **Last Pushed:** `2026-06-15T02:06:28Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc1` | **Last Pushed:** `2026-06-15T02:06:32Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

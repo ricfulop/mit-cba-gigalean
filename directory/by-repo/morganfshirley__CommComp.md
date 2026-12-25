@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `2` (out of `41` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/morganfshirley__CommComp.jsonl.gz` (166 B)
 - **Upstream Git Size:** `25.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.12.0-rc1` | **Last Pushed:** `2024-09-13T14:00:52Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.12.0-rc1` | **Last Pushed:** `2025-01-07T20:17:16Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

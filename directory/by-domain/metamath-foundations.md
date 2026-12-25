@@ -9,7 +9,7 @@ Metamath formal axiom and theorem databases.
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`metamath/set.mm`](../by-repo/metamath__set.mm.md) | 8 | 9 | `c3da3018` |
+| [`metamath/set.mm`](../by-repo/metamath__set.mm.md) | 8 | 9 | `7a195b1b` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -18,11 +18,11 @@ Metamath formal axiom and theorem databases.
 
 ## Sample Indexed Modules
 
-- [`metamath/set.mm` `big-unifier.mm`](https://github.com/metamath/set.mm/blob/c3da3018f875793c0d788e1f23af5db87cd8474d/big-unifier.mm)
-- [`metamath/set.mm` `demo0.mm`](https://github.com/metamath/set.mm/blob/c3da3018f875793c0d788e1f23af5db87cd8474d/demo0.mm)
-- [`metamath/set.mm` `hol.mm`](https://github.com/metamath/set.mm/blob/c3da3018f875793c0d788e1f23af5db87cd8474d/hol.mm)
-- [`metamath/set.mm` `iset.mm`](https://github.com/metamath/set.mm/blob/c3da3018f875793c0d788e1f23af5db87cd8474d/iset.mm)
-- [`metamath/set.mm` `miu.mm`](https://github.com/metamath/set.mm/blob/c3da3018f875793c0d788e1f23af5db87cd8474d/miu.mm)
-- [`metamath/set.mm` `nf.mm`](https://github.com/metamath/set.mm/blob/c3da3018f875793c0d788e1f23af5db87cd8474d/nf.mm)
-- [`metamath/set.mm` `ql.mm`](https://github.com/metamath/set.mm/blob/c3da3018f875793c0d788e1f23af5db87cd8474d/ql.mm)
-- [`metamath/set.mm` `set.mm`](https://github.com/metamath/set.mm/blob/c3da3018f875793c0d788e1f23af5db87cd8474d/set.mm)
+- [`metamath/set.mm` `big-unifier.mm`](https://github.com/metamath/set.mm/blob/7a195b1b3183a77926b55740ffce64ece2b15498/big-unifier.mm)
+- [`metamath/set.mm` `demo0.mm`](https://github.com/metamath/set.mm/blob/7a195b1b3183a77926b55740ffce64ece2b15498/demo0.mm)
+- [`metamath/set.mm` `hol.mm`](https://github.com/metamath/set.mm/blob/7a195b1b3183a77926b55740ffce64ece2b15498/hol.mm)
+- [`metamath/set.mm` `iset.mm`](https://github.com/metamath/set.mm/blob/7a195b1b3183a77926b55740ffce64ece2b15498/iset.mm)
+- [`metamath/set.mm` `miu.mm`](https://github.com/metamath/set.mm/blob/7a195b1b3183a77926b55740ffce64ece2b15498/miu.mm)
+- [`metamath/set.mm` `nf.mm`](https://github.com/metamath/set.mm/blob/7a195b1b3183a77926b55740ffce64ece2b15498/nf.mm)
+- [`metamath/set.mm` `ql.mm`](https://github.com/metamath/set.mm/blob/7a195b1b3183a77926b55740ffce64ece2b15498/ql.mm)
+- [`metamath/set.mm` `set.mm`](https://github.com/metamath/set.mm/blob/7a195b1b3183a77926b55740ffce64ece2b15498/set.mm)
