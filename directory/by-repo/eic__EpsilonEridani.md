@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/eic/EpsilonEridani
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `fca5c77e7173c49358d7db8255d7fea6c5fccd22`
-- **Formal Proof Files:** `894` (out of `1,135` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/eic__EpsilonEridani.jsonl.gz` (13.5 KB)
-- **Upstream Git Size:** `67.42 MB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-25T06:15:55Z`
+- **Pinned Commit (`main`):** `114f368e3066733a053a0d84cf3e6e19d6583214`
+- **Formal Proof Files:** `923` (out of `1,164` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/eic__EpsilonEridani.jsonl.gz` (14.0 KB)
+- **Upstream Git Size:** `67.56 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-25T11:41:07Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -18,10 +18,10 @@ python3 scripts/gigalean.py fetch eic/EpsilonEridani --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 464 |
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 410 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 475 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 427 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 6 |
-| [`analysis`](../by-domain/analysis.md) | 3 |
+| [`analysis`](../by-domain/analysis.md) | 4 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 2 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 2 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 2 |
@@ -34,12 +34,12 @@ python3 scripts/gigalean.py fetch eic/EpsilonEridani --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `EpsilonEridani` | 452 |
-| `theoretical-physics-quantum-gravity` | `EpsilonEridani` | 410 |
+| `tactics-meta-infrastructure` | `EpsilonEridani` | 463 |
+| `theoretical-physics-quantum-gravity` | `EpsilonEridani` | 427 |
 | `tactics-meta-infrastructure` | `web` | 7 |
 | `linear-representation` | `EpsilonEridani` | 6 |
+| `analysis` | `EpsilonEridani` | 4 |
 | `tactics-meta-infrastructure` | `scripts` | 4 |
-| `analysis` | `EpsilonEridani` | 3 |
 | `optimization-numerical` | `EpsilonEridani` | 2 |
 | `probability-statistics` | `EpsilonEridani` | 2 |
 | `formalized-papers-general` | `web` | 2 |
@@ -52,21 +52,21 @@ python3 scripts/gigalean.py fetch eic/EpsilonEridani --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`scripts/ModuleSystem.lean`](https://github.com/eic/EpsilonEridani/blob/fca5c77e7173c49358d7db8255d7fea6c5fccd22/scripts/ModuleSystem.lean)
-- `analysis`: [`EpsilonEridani/Particles/Nuclei/Light/Deuteron/Wave.lean`](https://github.com/eic/EpsilonEridani/blob/fca5c77e7173c49358d7db8255d7fea6c5fccd22/EpsilonEridani/Particles/Nuclei/Light/Deuteron/Wave.lean)
-- `analysis`: [`EpsilonEridani/Particles/Parton/HigherTwist/OperatorContent.lean`](https://github.com/eic/EpsilonEridani/blob/fca5c77e7173c49358d7db8255d7fea6c5fccd22/EpsilonEridani/Particles/Parton/HigherTwist/OperatorContent.lean)
-- `analysis`: [`EpsilonEridani/SpaceAndTime/WaveVectorSpace/Fourier/BasicExtensions.lean`](https://github.com/eic/EpsilonEridani/blob/fca5c77e7173c49358d7db8255d7fea6c5fccd22/EpsilonEridani/SpaceAndTime/WaveVectorSpace/Fourier/BasicExtensions.lean)
-- `combinatorics`: [`EpsilonEridani/HepMC3/Graph.lean`](https://github.com/eic/EpsilonEridani/blob/fca5c77e7173c49358d7db8255d7fea6c5fccd22/EpsilonEridani/HepMC3/Graph.lean)
-- `formalized-papers-general`: [`web/examples/Examples.lean`](https://github.com/eic/EpsilonEridani/blob/fca5c77e7173c49358d7db8255d7fea6c5fccd22/web/examples/Examples.lean)
-- `formalized-papers-general`: [`web/examples/lakefile.lean`](https://github.com/eic/EpsilonEridani/blob/fca5c77e7173c49358d7db8255d7fea6c5fccd22/web/examples/lakefile.lean)
-- `geometry-topology`: [`EpsilonEridani/Nuclear/Medium/Transport/Curvature.lean`](https://github.com/eic/EpsilonEridani/blob/fca5c77e7173c49358d7db8255d7fea6c5fccd22/EpsilonEridani/Nuclear/Medium/Transport/Curvature.lean)
-- `information-game-theory`: [`EpsilonEridani/Particles/Nuclei/Light/Channel.lean`](https://github.com/eic/EpsilonEridani/blob/fca5c77e7173c49358d7db8255d7fea6c5fccd22/EpsilonEridani/Particles/Nuclei/Light/Channel.lean)
-- `linear-representation`: [`EpsilonEridani/Particles/Hadron/ElectromagneticFormFactor/SpinZero.lean`](https://github.com/eic/EpsilonEridani/blob/fca5c77e7173c49358d7db8255d7fea6c5fccd22/EpsilonEridani/Particles/Hadron/ElectromagneticFormFactor/SpinZero.lean)
-- `linear-representation`: [`EpsilonEridani/Particles/Hadron/GravitationalFormFactors/SpinZero.lean`](https://github.com/eic/EpsilonEridani/blob/fca5c77e7173c49358d7db8255d7fea6c5fccd22/EpsilonEridani/Particles/Hadron/GravitationalFormFactors/SpinZero.lean)
-- `linear-representation`: [`EpsilonEridani/Particles/Nuclei/Light/SpinDensityMatrix.lean`](https://github.com/eic/EpsilonEridani/blob/fca5c77e7173c49358d7db8255d7fea6c5fccd22/EpsilonEridani/Particles/Nuclei/Light/SpinDensityMatrix.lean)
-- `number-theory`: [`EpsilonEridani/Particles/Catalogue/Measured/Arithmetic.lean`](https://github.com/eic/EpsilonEridani/blob/fca5c77e7173c49358d7db8255d7fea6c5fccd22/EpsilonEridani/Particles/Catalogue/Measured/Arithmetic.lean)
-- `optimization-numerical`: [`EpsilonEridani/Numerics/FourMom.lean`](https://github.com/eic/EpsilonEridani/blob/fca5c77e7173c49358d7db8255d7fea6c5fccd22/EpsilonEridani/Numerics/FourMom.lean)
-- `optimization-numerical`: [`EpsilonEridani/Numerics/Random.lean`](https://github.com/eic/EpsilonEridani/blob/fca5c77e7173c49358d7db8255d7fea6c5fccd22/EpsilonEridani/Numerics/Random.lean)
-- `probability-statistics`: [`EpsilonEridani/Particles/Parton/GTMD/Correlator/Covariance.lean`](https://github.com/eic/EpsilonEridani/blob/fca5c77e7173c49358d7db8255d7fea6c5fccd22/EpsilonEridani/Particles/Parton/GTMD/Correlator/Covariance.lean)
-- `probability-statistics`: [`EpsilonEridani/Particles/Parton/GTMD/Correlator/Gluon/Covariance.lean`](https://github.com/eic/EpsilonEridani/blob/fca5c77e7173c49358d7db8255d7fea6c5fccd22/EpsilonEridani/Particles/Parton/GTMD/Correlator/Gluon/Covariance.lean)
-- `tactics-meta-infrastructure`: [`EpsilonEridani.lean`](https://github.com/eic/EpsilonEridani/blob/fca5c77e7173c49358d7db8255d7fea6c5fccd22/EpsilonEridani.lean)
+- `algebra`: [`scripts/ModuleSystem.lean`](https://github.com/eic/EpsilonEridani/blob/114f368e3066733a053a0d84cf3e6e19d6583214/scripts/ModuleSystem.lean)
+- `analysis`: [`EpsilonEridani/Particles/Nuclei/Light/Deuteron/Wave.lean`](https://github.com/eic/EpsilonEridani/blob/114f368e3066733a053a0d84cf3e6e19d6583214/EpsilonEridani/Particles/Nuclei/Light/Deuteron/Wave.lean)
+- `analysis`: [`EpsilonEridani/Particles/Parton/GPD/LocalOperator.lean`](https://github.com/eic/EpsilonEridani/blob/114f368e3066733a053a0d84cf3e6e19d6583214/EpsilonEridani/Particles/Parton/GPD/LocalOperator.lean)
+- `analysis`: [`EpsilonEridani/Particles/Parton/HigherTwist/OperatorContent.lean`](https://github.com/eic/EpsilonEridani/blob/114f368e3066733a053a0d84cf3e6e19d6583214/EpsilonEridani/Particles/Parton/HigherTwist/OperatorContent.lean)
+- `combinatorics`: [`EpsilonEridani/HepMC3/Graph.lean`](https://github.com/eic/EpsilonEridani/blob/114f368e3066733a053a0d84cf3e6e19d6583214/EpsilonEridani/HepMC3/Graph.lean)
+- `formalized-papers-general`: [`web/examples/Examples.lean`](https://github.com/eic/EpsilonEridani/blob/114f368e3066733a053a0d84cf3e6e19d6583214/web/examples/Examples.lean)
+- `formalized-papers-general`: [`web/examples/lakefile.lean`](https://github.com/eic/EpsilonEridani/blob/114f368e3066733a053a0d84cf3e6e19d6583214/web/examples/lakefile.lean)
+- `geometry-topology`: [`EpsilonEridani/Nuclear/Medium/Transport/Curvature.lean`](https://github.com/eic/EpsilonEridani/blob/114f368e3066733a053a0d84cf3e6e19d6583214/EpsilonEridani/Nuclear/Medium/Transport/Curvature.lean)
+- `information-game-theory`: [`EpsilonEridani/Particles/Nuclei/Light/Channel.lean`](https://github.com/eic/EpsilonEridani/blob/114f368e3066733a053a0d84cf3e6e19d6583214/EpsilonEridani/Particles/Nuclei/Light/Channel.lean)
+- `linear-representation`: [`EpsilonEridani/Particles/Hadron/ElectromagneticFormFactor/SpinZero.lean`](https://github.com/eic/EpsilonEridani/blob/114f368e3066733a053a0d84cf3e6e19d6583214/EpsilonEridani/Particles/Hadron/ElectromagneticFormFactor/SpinZero.lean)
+- `linear-representation`: [`EpsilonEridani/Particles/Hadron/GravitationalFormFactors/SpinZero.lean`](https://github.com/eic/EpsilonEridani/blob/114f368e3066733a053a0d84cf3e6e19d6583214/EpsilonEridani/Particles/Hadron/GravitationalFormFactors/SpinZero.lean)
+- `linear-representation`: [`EpsilonEridani/Particles/Nuclei/Light/SpinDensityMatrix.lean`](https://github.com/eic/EpsilonEridani/blob/114f368e3066733a053a0d84cf3e6e19d6583214/EpsilonEridani/Particles/Nuclei/Light/SpinDensityMatrix.lean)
+- `number-theory`: [`EpsilonEridani/Particles/Catalogue/Measured/Arithmetic.lean`](https://github.com/eic/EpsilonEridani/blob/114f368e3066733a053a0d84cf3e6e19d6583214/EpsilonEridani/Particles/Catalogue/Measured/Arithmetic.lean)
+- `optimization-numerical`: [`EpsilonEridani/Numerics/FourMom.lean`](https://github.com/eic/EpsilonEridani/blob/114f368e3066733a053a0d84cf3e6e19d6583214/EpsilonEridani/Numerics/FourMom.lean)
+- `optimization-numerical`: [`EpsilonEridani/Numerics/Random.lean`](https://github.com/eic/EpsilonEridani/blob/114f368e3066733a053a0d84cf3e6e19d6583214/EpsilonEridani/Numerics/Random.lean)
+- `probability-statistics`: [`EpsilonEridani/Particles/Parton/GTMD/Correlator/Covariance.lean`](https://github.com/eic/EpsilonEridani/blob/114f368e3066733a053a0d84cf3e6e19d6583214/EpsilonEridani/Particles/Parton/GTMD/Correlator/Covariance.lean)
+- `probability-statistics`: [`EpsilonEridani/Particles/Parton/GTMD/Correlator/Gluon/Covariance.lean`](https://github.com/eic/EpsilonEridani/blob/114f368e3066733a053a0d84cf3e6e19d6583214/EpsilonEridani/Particles/Parton/GTMD/Correlator/Gluon/Covariance.lean)
+- `tactics-meta-infrastructure`: [`EpsilonEridani.lean`](https://github.com/eic/EpsilonEridani/blob/114f368e3066733a053a0d84cf3e6e19d6583214/EpsilonEridani.lean)

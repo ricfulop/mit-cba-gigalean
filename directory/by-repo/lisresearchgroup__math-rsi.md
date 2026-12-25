@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lisresearchgroup/math-rsi
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c49408bb791aa7efde21f605459c0f41ddcfef61`
-- **Formal Proof Files:** `6,869` (out of `54,819` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `02310dc04de9cb29741528efa56d5f3d0d3a8d73`
+- **Formal Proof Files:** `6,869` (out of `54,822` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lisresearchgroup__math-rsi.jsonl.gz` (53.5 KB)
-- **Upstream Git Size:** `322.43 MB` | **Stars:** `83` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T09:13:51Z`
+- **Upstream Git Size:** `324.28 MB` | **Stars:** `84` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T10:33:05Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -52,21 +52,21 @@ python3 scripts/gigalean.py fetch lisresearchgroup/math-rsi --dest .cache/checko
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`case-studies/ajt/formal/Task/PolynomialCertificate.lean`](https://github.com/lisresearchgroup/math-rsi/blob/c49408bb791aa7efde21f605459c0f41ddcfef61/case-studies/ajt/formal/Task/PolynomialCertificate.lean)
-- `algebra`: [`case-studies/ajt/formal/Task/PolynomialCertificateEleven.lean`](https://github.com/lisresearchgroup/math-rsi/blob/c49408bb791aa7efde21f605459c0f41ddcfef61/case-studies/ajt/formal/Task/PolynomialCertificateEleven.lean)
-- `algebra`: [`case-studies/ajt/formal/Task/PolynomialCertificateValues.lean`](https://github.com/lisresearchgroup/math-rsi/blob/c49408bb791aa7efde21f605459c0f41ddcfef61/case-studies/ajt/formal/Task/PolynomialCertificateValues.lean)
-- `analysis`: [`case-studies/ajt/formal/Task/MarkedFourier.lean`](https://github.com/lisresearchgroup/math-rsi/blob/c49408bb791aa7efde21f605459c0f41ddcfef61/case-studies/ajt/formal/Task/MarkedFourier.lean)
-- `analysis`: [`case-studies/ajt/formal/Task/MarkedSemanticFourier.lean`](https://github.com/lisresearchgroup/math-rsi/blob/c49408bb791aa7efde21f605459c0f41ddcfef61/case-studies/ajt/formal/Task/MarkedSemanticFourier.lean)
-- `analysis`: [`case-studies/ajt/formal/Task/WeightFourier.lean`](https://github.com/lisresearchgroup/math-rsi/blob/c49408bb791aa7efde21f605459c0f41ddcfef61/case-studies/ajt/formal/Task/WeightFourier.lean)
-- `combinatorics`: [`case-studies/ajt/formal/Audit.lean`](https://github.com/lisresearchgroup/math-rsi/blob/c49408bb791aa7efde21f605459c0f41ddcfef61/case-studies/ajt/formal/Audit.lean)
-- `combinatorics`: [`case-studies/ajt/formal/Audit12.lean`](https://github.com/lisresearchgroup/math-rsi/blob/c49408bb791aa7efde21f605459c0f41ddcfef61/case-studies/ajt/formal/Audit12.lean)
-- `combinatorics`: [`case-studies/ajt/formal/Audit12Consequences.lean`](https://github.com/lisresearchgroup/math-rsi/blob/c49408bb791aa7efde21f605459c0f41ddcfef61/case-studies/ajt/formal/Audit12Consequences.lean)
-- `computer-science-verification`: [`case-studies/happy-ending/n7-20261103/proofs/sat-756/evidence/E32/ES7CapacityStage.lean`](https://github.com/lisresearchgroup/math-rsi/blob/c49408bb791aa7efde21f605459c0f41ddcfef61/case-studies/happy-ending/n7-20261103/proofs/sat-756/evidence/E32/ES7CapacityStage.lean)
-- `computer-science-verification`: [`case-studies/happy-ending/n7-20261103/proofs/sat-756/evidence/E32/ES7PrimitiveAssignment.lean`](https://github.com/lisresearchgroup/math-rsi/blob/c49408bb791aa7efde21f605459c0f41ddcfef61/case-studies/happy-ending/n7-20261103/proofs/sat-756/evidence/E32/ES7PrimitiveAssignment.lean)
-- `computer-science-verification`: [`plugins/degree-diameter/archive/source/context/dd82/archive/N8_AI_FOR_MATH_LLM_SAT_REVIEW_20260929/theory/n59/formal_drafts/ParentColumnBridge.lean`](https://github.com/lisresearchgroup/math-rsi/blob/c49408bb791aa7efde21f605459c0f41ddcfef61/plugins/degree-diameter/archive/source/context/dd82/archive/N8_AI_FOR_MATH_LLM_SAT_REVIEW_20260929/theory/n59/formal_drafts/ParentColumnBridge.lean)
-- `geometry-topology`: [`case-studies/ajt/formal/AuditAffine.lean`](https://github.com/lisresearchgroup/math-rsi/blob/c49408bb791aa7efde21f605459c0f41ddcfef61/case-studies/ajt/formal/AuditAffine.lean)
-- `geometry-topology`: [`case-studies/ajt/formal/Task/AffineBasisTools.lean`](https://github.com/lisresearchgroup/math-rsi/blob/c49408bb791aa7efde21f605459c0f41ddcfef61/case-studies/ajt/formal/Task/AffineBasisTools.lean)
-- `geometry-topology`: [`case-studies/ajt/formal/Task/AffineIrredundance.lean`](https://github.com/lisresearchgroup/math-rsi/blob/c49408bb791aa7efde21f605459c0f41ddcfef61/case-studies/ajt/formal/Task/AffineIrredundance.lean)
-- `information-game-theory`: [`plugins/degree-diameter/archive/source/formal/DegreeDiameter/N59Capacity.lean`](https://github.com/lisresearchgroup/math-rsi/blob/c49408bb791aa7efde21f605459c0f41ddcfef61/plugins/degree-diameter/archive/source/formal/DegreeDiameter/N59Capacity.lean)
-- `information-game-theory`: [`plugins/degree-diameter/archive/source/formal/DegreeDiameter/Portfolio/F4PlaneBlockClonesCapacity.lean`](https://github.com/lisresearchgroup/math-rsi/blob/c49408bb791aa7efde21f605459c0f41ddcfef61/plugins/degree-diameter/archive/source/formal/DegreeDiameter/Portfolio/F4PlaneBlockClonesCapacity.lean)
-- `information-game-theory`: [`plugins/degree-diameter/archive/source/formal/DegreeDiameter/Portfolio/OvoidSpreadCloneCapacity.lean`](https://github.com/lisresearchgroup/math-rsi/blob/c49408bb791aa7efde21f605459c0f41ddcfef61/plugins/degree-diameter/archive/source/formal/DegreeDiameter/Portfolio/OvoidSpreadCloneCapacity.lean)
+- `algebra`: [`case-studies/ajt/formal/Task/PolynomialCertificate.lean`](https://github.com/lisresearchgroup/math-rsi/blob/02310dc04de9cb29741528efa56d5f3d0d3a8d73/case-studies/ajt/formal/Task/PolynomialCertificate.lean)
+- `algebra`: [`case-studies/ajt/formal/Task/PolynomialCertificateEleven.lean`](https://github.com/lisresearchgroup/math-rsi/blob/02310dc04de9cb29741528efa56d5f3d0d3a8d73/case-studies/ajt/formal/Task/PolynomialCertificateEleven.lean)
+- `algebra`: [`case-studies/ajt/formal/Task/PolynomialCertificateValues.lean`](https://github.com/lisresearchgroup/math-rsi/blob/02310dc04de9cb29741528efa56d5f3d0d3a8d73/case-studies/ajt/formal/Task/PolynomialCertificateValues.lean)
+- `analysis`: [`case-studies/ajt/formal/Task/MarkedFourier.lean`](https://github.com/lisresearchgroup/math-rsi/blob/02310dc04de9cb29741528efa56d5f3d0d3a8d73/case-studies/ajt/formal/Task/MarkedFourier.lean)
+- `analysis`: [`case-studies/ajt/formal/Task/MarkedSemanticFourier.lean`](https://github.com/lisresearchgroup/math-rsi/blob/02310dc04de9cb29741528efa56d5f3d0d3a8d73/case-studies/ajt/formal/Task/MarkedSemanticFourier.lean)
+- `analysis`: [`case-studies/ajt/formal/Task/WeightFourier.lean`](https://github.com/lisresearchgroup/math-rsi/blob/02310dc04de9cb29741528efa56d5f3d0d3a8d73/case-studies/ajt/formal/Task/WeightFourier.lean)
+- `combinatorics`: [`case-studies/ajt/formal/Audit.lean`](https://github.com/lisresearchgroup/math-rsi/blob/02310dc04de9cb29741528efa56d5f3d0d3a8d73/case-studies/ajt/formal/Audit.lean)
+- `combinatorics`: [`case-studies/ajt/formal/Audit12.lean`](https://github.com/lisresearchgroup/math-rsi/blob/02310dc04de9cb29741528efa56d5f3d0d3a8d73/case-studies/ajt/formal/Audit12.lean)
+- `combinatorics`: [`case-studies/ajt/formal/Audit12Consequences.lean`](https://github.com/lisresearchgroup/math-rsi/blob/02310dc04de9cb29741528efa56d5f3d0d3a8d73/case-studies/ajt/formal/Audit12Consequences.lean)
+- `computer-science-verification`: [`case-studies/happy-ending/n7-20261103/proofs/sat-756/evidence/E32/ES7CapacityStage.lean`](https://github.com/lisresearchgroup/math-rsi/blob/02310dc04de9cb29741528efa56d5f3d0d3a8d73/case-studies/happy-ending/n7-20261103/proofs/sat-756/evidence/E32/ES7CapacityStage.lean)
+- `computer-science-verification`: [`case-studies/happy-ending/n7-20261103/proofs/sat-756/evidence/E32/ES7PrimitiveAssignment.lean`](https://github.com/lisresearchgroup/math-rsi/blob/02310dc04de9cb29741528efa56d5f3d0d3a8d73/case-studies/happy-ending/n7-20261103/proofs/sat-756/evidence/E32/ES7PrimitiveAssignment.lean)
+- `computer-science-verification`: [`plugins/degree-diameter/archive/source/context/dd82/archive/N8_AI_FOR_MATH_LLM_SAT_REVIEW_20260929/theory/n59/formal_drafts/ParentColumnBridge.lean`](https://github.com/lisresearchgroup/math-rsi/blob/02310dc04de9cb29741528efa56d5f3d0d3a8d73/plugins/degree-diameter/archive/source/context/dd82/archive/N8_AI_FOR_MATH_LLM_SAT_REVIEW_20260929/theory/n59/formal_drafts/ParentColumnBridge.lean)
+- `geometry-topology`: [`case-studies/ajt/formal/AuditAffine.lean`](https://github.com/lisresearchgroup/math-rsi/blob/02310dc04de9cb29741528efa56d5f3d0d3a8d73/case-studies/ajt/formal/AuditAffine.lean)
+- `geometry-topology`: [`case-studies/ajt/formal/Task/AffineBasisTools.lean`](https://github.com/lisresearchgroup/math-rsi/blob/02310dc04de9cb29741528efa56d5f3d0d3a8d73/case-studies/ajt/formal/Task/AffineBasisTools.lean)
+- `geometry-topology`: [`case-studies/ajt/formal/Task/AffineIrredundance.lean`](https://github.com/lisresearchgroup/math-rsi/blob/02310dc04de9cb29741528efa56d5f3d0d3a8d73/case-studies/ajt/formal/Task/AffineIrredundance.lean)
+- `information-game-theory`: [`plugins/degree-diameter/archive/source/formal/DegreeDiameter/N59Capacity.lean`](https://github.com/lisresearchgroup/math-rsi/blob/02310dc04de9cb29741528efa56d5f3d0d3a8d73/plugins/degree-diameter/archive/source/formal/DegreeDiameter/N59Capacity.lean)
+- `information-game-theory`: [`plugins/degree-diameter/archive/source/formal/DegreeDiameter/Portfolio/F4PlaneBlockClonesCapacity.lean`](https://github.com/lisresearchgroup/math-rsi/blob/02310dc04de9cb29741528efa56d5f3d0d3a8d73/plugins/degree-diameter/archive/source/formal/DegreeDiameter/Portfolio/F4PlaneBlockClonesCapacity.lean)
+- `information-game-theory`: [`plugins/degree-diameter/archive/source/formal/DegreeDiameter/Portfolio/OvoidSpreadCloneCapacity.lean`](https://github.com/lisresearchgroup/math-rsi/blob/02310dc04de9cb29741528efa56d5f3d0d3a8d73/plugins/degree-diameter/archive/source/formal/DegreeDiameter/Portfolio/OvoidSpreadCloneCapacity.lean)

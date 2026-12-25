@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `1,236` (out of `1,266` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/macgregor-sudo__albert-sequential-measurements.jsonl.gz` (19.7 KB)
 - **Upstream Git Size:** `3.81 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T05:11:36Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T10:03:32Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — On sequential ideal measurements in the exceptional Jordan algebra.
 
 ## Agent Commands

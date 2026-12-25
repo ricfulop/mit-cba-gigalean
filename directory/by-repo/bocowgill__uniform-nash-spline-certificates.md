@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `cd8937928432b38ed77a3a58256db0c1c8c229d1`
 - **Formal Proof Files:** `190` (out of `204` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bocowgill__uniform-nash-spline-certificates.jsonl.gz` (2.7 KB)
-- **Upstream Git Size:** `503.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `509.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T05:39:58Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Rational spline certificates for uniform Nash equilibrium payoffs in finite stochastic games.
 

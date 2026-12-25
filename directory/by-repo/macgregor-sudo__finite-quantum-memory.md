@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `507` (out of `520` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/macgregor-sudo__finite-quantum-memory.jsonl.gz` (6.8 KB)
 - **Upstream Git Size:** `1.29 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T05:10:47Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T07:24:01Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — On Albert's theorem and the cone without amplitudes.
 
 ## Agent Commands

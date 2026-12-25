@@ -2,19 +2,19 @@
 
 Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebraic topology.
 
-- **Total Formal Files:** `255,345`
-- **Contributing Repositories:** `703`
+- **Total Formal Files:** `256,762`
+- **Contributing Repositories:** `718`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain geometry-topology`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`formal-math-library/quantum-topology`](../by-repo/formal-math-library__quantum-topology.md) | 51,964 | 356,344 | `4934c65b` |
-| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 28,084 | 348,276 | `c3e7d87b` |
+| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 28,084 | 348,276 | `7075c4ab` |
 | [`qinz1yang/differential-geometry`](../by-repo/qinz1yang__differential-geometry.md) | 21,854 | 27,130 | `260d78bd` |
-| [`humanfia/math`](../by-repo/humanfia__math.md) | 19,741 | 317,295 | `62642e2d` |
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 17,391 | 87,041 | `5d07c806` |
-| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 9,269 | 122,062 | `2fa2da46` |
+| [`humanfia/math`](../by-repo/humanfia__math.md) | 19,741 | 317,392 | `2f35fd11` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 17,579 | 87,944 | `faa3720d` |
+| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 9,269 | 122,457 | `9cbfed30` |
 | [`manolesc/ExoticFourSphere`](../by-repo/manolesc__ExoticFourSphere.md) | 4,985 | 6,421 | `5845c7a2` |
 | [`shuxuezhuyi/lean-low-dimensional-topology`](../by-repo/shuxuezhuyi__lean-low-dimensional-topology.md) | 4,951 | 5,846 | `32410dd4` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 4,539 | 119,919 | `690662e8` |
@@ -26,9 +26,9 @@ Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebr
 | [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | 3,216 | 64,216 | `d759079e` |
 | [`kim-em/exotic-s4`](../by-repo/kim-em__exotic-s4.md) | 3,111 | 3,713 | `857f96a4` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 2,933 | 74,857 | `59c15124` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 2,571 | 40,184 | `e83d5e3c` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 2,577 | 40,228 | `f9fdd567` |
 | [`kanicoro0/triangle-square-dissection`](../by-repo/kanicoro0__triangle-square-dissection.md) | 2,420 | 2,553 | `561802fb` |
-| [`competemath/tengoku`](../by-repo/competemath__tengoku.md) | 2,166 | 48,770 | `f36978f2` |
+| [`competemath/tengoku`](../by-repo/competemath__tengoku.md) | 2,166 | 48,770 | `d5ecf4fe` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -36,9 +36,9 @@ Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebr
 | `library` | 54,905 |
 | `DifferentialGeometry` | 21,854 |
 | `TauCeti` | 15,248 |
-| `Geometry` | 12,640 |
+| `Geometry` | 12,776 |
 | `lean-eval` | 8,358 |
-| `Topology` | 5,676 |
+| `Topology` | 5,732 |
 | `Langlands` | 5,621 |
 | `LowDimensionalTopology` | 4,951 |
 | `geometrization` | 4,723 |
@@ -56,15 +56,15 @@ Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebr
 
 ## Sample Indexed Modules
 
-- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicTopology/AlexanderSpanier/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/5d07c806703200990c3b7c9d464524d2cb4528f6/TauCeti/AlgebraicTopology/AlexanderSpanier/Basic.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicTopology/AlexanderSpanier/Cech.lean`](https://github.com/TauCetiProject/TauCeti/blob/5d07c806703200990c3b7c9d464524d2cb4528f6/TauCeti/AlgebraicTopology/AlexanderSpanier/Cech.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicTopology/AlexanderSpanier/Circle.lean`](https://github.com/TauCetiProject/TauCeti/blob/5d07c806703200990c3b7c9d464524d2cb4528f6/TauCeti/AlgebraicTopology/AlexanderSpanier/Circle.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicTopology/AlexanderSpanier/Continuity.lean`](https://github.com/TauCetiProject/TauCeti/blob/5d07c806703200990c3b7c9d464524d2cb4528f6/TauCeti/AlgebraicTopology/AlexanderSpanier/Continuity.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicTopology/AlexanderSpanier/Cube.lean`](https://github.com/TauCetiProject/TauCeti/blob/5d07c806703200990c3b7c9d464524d2cb4528f6/TauCeti/AlgebraicTopology/AlexanderSpanier/Cube.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicTopology/AlexanderSpanier/Cup/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/5d07c806703200990c3b7c9d464524d2cb4528f6/TauCeti/AlgebraicTopology/AlexanderSpanier/Cup/Basic.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicTopology/AlexanderSpanier/Cup/Commutativity.lean`](https://github.com/TauCetiProject/TauCeti/blob/5d07c806703200990c3b7c9d464524d2cb4528f6/TauCeti/AlgebraicTopology/AlexanderSpanier/Cup/Commutativity.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicTopology/AlexanderSpanier/Cup/Length.lean`](https://github.com/TauCetiProject/TauCeti/blob/5d07c806703200990c3b7c9d464524d2cb4528f6/TauCeti/AlgebraicTopology/AlexanderSpanier/Cup/Length.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicTopology/AlexanderSpanier/Cup/Relative.lean`](https://github.com/TauCetiProject/TauCeti/blob/5d07c806703200990c3b7c9d464524d2cb4528f6/TauCeti/AlgebraicTopology/AlexanderSpanier/Cup/Relative.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicTopology/AlexanderSpanier/Excision.lean`](https://github.com/TauCetiProject/TauCeti/blob/5d07c806703200990c3b7c9d464524d2cb4528f6/TauCeti/AlgebraicTopology/AlexanderSpanier/Excision.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicTopology/AlexanderSpanier/Flow.lean`](https://github.com/TauCetiProject/TauCeti/blob/5d07c806703200990c3b7c9d464524d2cb4528f6/TauCeti/AlgebraicTopology/AlexanderSpanier/Flow.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicTopology/AlexanderSpanier/Homotopy.lean`](https://github.com/TauCetiProject/TauCeti/blob/5d07c806703200990c3b7c9d464524d2cb4528f6/TauCeti/AlgebraicTopology/AlexanderSpanier/Homotopy.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicTopology/AlexanderSpanier/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/faa3720d842aacee29abc9b1d9d9d9ac8f365267/TauCeti/AlgebraicTopology/AlexanderSpanier/Basic.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicTopology/AlexanderSpanier/Cech.lean`](https://github.com/TauCetiProject/TauCeti/blob/faa3720d842aacee29abc9b1d9d9d9ac8f365267/TauCeti/AlgebraicTopology/AlexanderSpanier/Cech.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicTopology/AlexanderSpanier/Circle.lean`](https://github.com/TauCetiProject/TauCeti/blob/faa3720d842aacee29abc9b1d9d9d9ac8f365267/TauCeti/AlgebraicTopology/AlexanderSpanier/Circle.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicTopology/AlexanderSpanier/Continuity.lean`](https://github.com/TauCetiProject/TauCeti/blob/faa3720d842aacee29abc9b1d9d9d9ac8f365267/TauCeti/AlgebraicTopology/AlexanderSpanier/Continuity.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicTopology/AlexanderSpanier/Cube.lean`](https://github.com/TauCetiProject/TauCeti/blob/faa3720d842aacee29abc9b1d9d9d9ac8f365267/TauCeti/AlgebraicTopology/AlexanderSpanier/Cube.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicTopology/AlexanderSpanier/Cup/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/faa3720d842aacee29abc9b1d9d9d9ac8f365267/TauCeti/AlgebraicTopology/AlexanderSpanier/Cup/Basic.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicTopology/AlexanderSpanier/Cup/Commutativity.lean`](https://github.com/TauCetiProject/TauCeti/blob/faa3720d842aacee29abc9b1d9d9d9ac8f365267/TauCeti/AlgebraicTopology/AlexanderSpanier/Cup/Commutativity.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicTopology/AlexanderSpanier/Cup/Length.lean`](https://github.com/TauCetiProject/TauCeti/blob/faa3720d842aacee29abc9b1d9d9d9ac8f365267/TauCeti/AlgebraicTopology/AlexanderSpanier/Cup/Length.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicTopology/AlexanderSpanier/Cup/Relative.lean`](https://github.com/TauCetiProject/TauCeti/blob/faa3720d842aacee29abc9b1d9d9d9ac8f365267/TauCeti/AlgebraicTopology/AlexanderSpanier/Cup/Relative.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicTopology/AlexanderSpanier/Excision.lean`](https://github.com/TauCetiProject/TauCeti/blob/faa3720d842aacee29abc9b1d9d9d9ac8f365267/TauCeti/AlgebraicTopology/AlexanderSpanier/Excision.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicTopology/AlexanderSpanier/Flow.lean`](https://github.com/TauCetiProject/TauCeti/blob/faa3720d842aacee29abc9b1d9d9d9ac8f365267/TauCeti/AlgebraicTopology/AlexanderSpanier/Flow.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicTopology/AlexanderSpanier/Homotopy.lean`](https://github.com/TauCetiProject/TauCeti/blob/faa3720d842aacee29abc9b1d9d9d9ac8f365267/TauCeti/AlgebraicTopology/AlexanderSpanier/Homotopy.lean)

@@ -2,15 +2,15 @@
 
 Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scientific computing.
 
-- **Total Formal Files:** `76,475`
-- **Contributing Repositories:** `707`
+- **Total Formal Files:** `77,017`
+- **Contributing Repositories:** `726`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain optimization-numerical`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 7,766 | 348,276 | `c3e7d87b` |
-| [`humanfia/math`](../by-repo/humanfia__math.md) | 5,363 | 317,295 | `62642e2d` |
+| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 7,766 | 348,276 | `7075c4ab` |
+| [`humanfia/math`](../by-repo/humanfia__math.md) | 5,363 | 317,392 | `2f35fd11` |
 | [`RBarish-UTokyo/Convex-Polyhedron-Edge-Unfolding-Complexity`](../by-repo/RBarish-UTokyo__Convex-Polyhedron-Edge-Unfolding-Complexity.md) | 3,920 | 4,113 | `24dfca43` |
 | [`k3nfalt/longtails`](../by-repo/k3nfalt__longtails.md) | 3,809 | 5,478 | `362fad7f` |
 | [`eunomia-bpf/bpf-benchmark`](../by-repo/eunomia-bpf__bpf-benchmark.md) | 3,695 | 4,160 | `ac59fa9a` |
@@ -23,7 +23,7 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,732 | 119,919 | `690662e8` |
 | [`lean-dojo/FloatLib`](../by-repo/lean-dojo__FloatLib.md) | 1,732 | 2,380 | `fdbbf094` |
 | [`exaspec/leanexe`](../by-repo/exaspec__leanexe.md) | 1,668 | 6,456 | `390be4f5` |
-| [`competemath/tengoku`](../by-repo/competemath__tengoku.md) | 1,033 | 48,770 | `f36978f2` |
+| [`competemath/tengoku`](../by-repo/competemath__tengoku.md) | 1,033 | 48,770 | `d5ecf4fe` |
 | [`artnoage/lean_for_optimal_transport`](../by-repo/artnoage__lean_for_optimal_transport.md) | 847 | 1,278 | `cb0ff45b` |
 | [`FractalDevTeam/Principia-Fractalis`](../by-repo/FractalDevTeam__Principia-Fractalis.md) | 781 | 11,206 | `e1486fa9` |
 | [`iroha1203/AlgebraicArchitectureTheoryV2`](../by-repo/iroha1203__AlgebraicArchitectureTheoryV2.md) | 741 | 13,927 | `009a53a5` |
@@ -48,7 +48,7 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | `Library` | 1,620 |
 | `Development` | 1,536 |
 | `FloatLib` | 1,535 |
-| `NumericalAnalysis` | 1,486 |
+| `NumericalAnalysis` | 1,489 |
 | `ProofProject` | 1,161 |
 | `Tengoku` | 1,033 |
 | `lean-eval` | 1,013 |

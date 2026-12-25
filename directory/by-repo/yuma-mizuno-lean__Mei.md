@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `1,291` (out of `1,341` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yuma-mizuno-lean__Mei.jsonl.gz` (15.5 KB)
 - **Upstream Git Size:** `11.34 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-24T12:14:40Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-25T12:03:28Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/manthedan/lonely-runner-formal
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `873f853b558978527c716b8f0c8f9c8f1955fe0e`
+- **Pinned Commit (`main`):** `cfd06788cbc618aaee3c2bbc6b157d5565bbf74e`
 - **Formal Proof Files:** `1,079` (out of `1,191` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/manthedan__lonely-runner-formal.jsonl.gz` (11.9 KB)
 - **Upstream Git Size:** `2.89 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T00:38:06Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T10:22:55Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A uniform large-cofactor theorem for the rank-three Davenport problem.
 
 ## Agent Commands
@@ -58,21 +58,21 @@ python3 scripts/gigalean.py fetch manthedan/lonely-runner-formal --dest .cache/c
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`coprime-thirds/CoprimeThirds/BlockGroup.lean`](https://github.com/manthedan/lonely-runner-formal/blob/873f853b558978527c716b8f0c8f9c8f1955fe0e/coprime-thirds/CoprimeThirds/BlockGroup.lean)
-- `algebra`: [`even-cubes/EvenCubes/GroupReduction.lean`](https://github.com/manthedan/lonely-runner-formal/blob/873f853b558978527c716b8f0c8f9c8f1955fe0e/even-cubes/EvenCubes/GroupReduction.lean)
-- `algebra`: [`even-cubes/EvenCubes/SymmetricGroup.lean`](https://github.com/manthedan/lonely-runner-formal/blob/873f853b558978527c716b8f0c8f9c8f1955fe0e/even-cubes/EvenCubes/SymmetricGroup.lean)
-- `algebraic-geometry`: [`coprime-thirds/CoprimeThirds/AltDivisor.lean`](https://github.com/manthedan/lonely-runner-formal/blob/873f853b558978527c716b8f0c8f9c8f1955fe0e/coprime-thirds/CoprimeThirds/AltDivisor.lean)
-- `algebraic-geometry`: [`even-cubes/EvenCubes/CommonDivisor.lean`](https://github.com/manthedan/lonely-runner-formal/blob/873f853b558978527c716b8f0c8f9c8f1955fe0e/even-cubes/EvenCubes/CommonDivisor.lean)
-- `algebraic-geometry`: [`gain55/Gain55/DivisorComparison.lean`](https://github.com/manthedan/lonely-runner-formal/blob/873f853b558978527c716b8f0c8f9c8f1955fe0e/gain55/Gain55/DivisorComparison.lean)
-- `analysis`: [`coprime-thirds/CoprimeThirds/WaveThirdsPeriod.lean`](https://github.com/manthedan/lonely-runner-formal/blob/873f853b558978527c716b8f0c8f9c8f1955fe0e/coprime-thirds/CoprimeThirds/WaveThirdsPeriod.lean)
-- `analysis`: [`fourier-degree-threshold/Challenge.lean`](https://github.com/manthedan/lonely-runner-formal/blob/873f853b558978527c716b8f0c8f9c8f1955fe0e/fourier-degree-threshold/Challenge.lean)
-- `analysis`: [`fourier-degree-threshold/CheckAxioms.lean`](https://github.com/manthedan/lonely-runner-formal/blob/873f853b558978527c716b8f0c8f9c8f1955fe0e/fourier-degree-threshold/CheckAxioms.lean)
-- `combinatorics`: [`coprime-thirds/CoprimeThirds/LocalRemovalGraph.lean`](https://github.com/manthedan/lonely-runner-formal/blob/873f853b558978527c716b8f0c8f9c8f1955fe0e/coprime-thirds/CoprimeThirds/LocalRemovalGraph.lean)
-- `combinatorics`: [`coprime-thirds/CoprimeThirds/LocalRemovalMatching.lean`](https://github.com/manthedan/lonely-runner-formal/blob/873f853b558978527c716b8f0c8f9c8f1955fe0e/coprime-thirds/CoprimeThirds/LocalRemovalMatching.lean)
-- `combinatorics`: [`coprime-thirds/CoprimeThirds/RankPermutation.lean`](https://github.com/manthedan/lonely-runner-formal/blob/873f853b558978527c716b8f0c8f9c8f1955fe0e/coprime-thirds/CoprimeThirds/RankPermutation.lean)
-- `computer-science-verification`: [`uniform-count/UniformCount/FaceCompression.lean`](https://github.com/manthedan/lonely-runner-formal/blob/873f853b558978527c716b8f0c8f9c8f1955fe0e/uniform-count/UniformCount/FaceCompression.lean)
-- `computer-science-verification`: [`uniform-count/UniformCount/ParityCompression.lean`](https://github.com/manthedan/lonely-runner-formal/blob/873f853b558978527c716b8f0c8f9c8f1955fe0e/uniform-count/UniformCount/ParityCompression.lean)
-- `linear-representation`: [`uniform-count/UniformCount/CharacterHeight.lean`](https://github.com/manthedan/lonely-runner-formal/blob/873f853b558978527c716b8f0c8f9c8f1955fe0e/uniform-count/UniformCount/CharacterHeight.lean)
-- `measure-dynamics`: [`defect-shifts/DefectShifts/Measure.lean`](https://github.com/manthedan/lonely-runner-formal/blob/873f853b558978527c716b8f0c8f9c8f1955fe0e/defect-shifts/DefectShifts/Measure.lean)
-- `measure-dynamics`: [`gain55/DoubleGap/ShiftMeasure.lean`](https://github.com/manthedan/lonely-runner-formal/blob/873f853b558978527c716b8f0c8f9c8f1955fe0e/gain55/DoubleGap/ShiftMeasure.lean)
-- `number-theory`: [`coprime-thirds/Challenge.lean`](https://github.com/manthedan/lonely-runner-formal/blob/873f853b558978527c716b8f0c8f9c8f1955fe0e/coprime-thirds/Challenge.lean)
+- `algebra`: [`coprime-thirds/CoprimeThirds/BlockGroup.lean`](https://github.com/manthedan/lonely-runner-formal/blob/cfd06788cbc618aaee3c2bbc6b157d5565bbf74e/coprime-thirds/CoprimeThirds/BlockGroup.lean)
+- `algebra`: [`even-cubes/EvenCubes/GroupReduction.lean`](https://github.com/manthedan/lonely-runner-formal/blob/cfd06788cbc618aaee3c2bbc6b157d5565bbf74e/even-cubes/EvenCubes/GroupReduction.lean)
+- `algebra`: [`even-cubes/EvenCubes/SymmetricGroup.lean`](https://github.com/manthedan/lonely-runner-formal/blob/cfd06788cbc618aaee3c2bbc6b157d5565bbf74e/even-cubes/EvenCubes/SymmetricGroup.lean)
+- `algebraic-geometry`: [`coprime-thirds/CoprimeThirds/AltDivisor.lean`](https://github.com/manthedan/lonely-runner-formal/blob/cfd06788cbc618aaee3c2bbc6b157d5565bbf74e/coprime-thirds/CoprimeThirds/AltDivisor.lean)
+- `algebraic-geometry`: [`even-cubes/EvenCubes/CommonDivisor.lean`](https://github.com/manthedan/lonely-runner-formal/blob/cfd06788cbc618aaee3c2bbc6b157d5565bbf74e/even-cubes/EvenCubes/CommonDivisor.lean)
+- `algebraic-geometry`: [`gain55/Gain55/DivisorComparison.lean`](https://github.com/manthedan/lonely-runner-formal/blob/cfd06788cbc618aaee3c2bbc6b157d5565bbf74e/gain55/Gain55/DivisorComparison.lean)
+- `analysis`: [`coprime-thirds/CoprimeThirds/WaveThirdsPeriod.lean`](https://github.com/manthedan/lonely-runner-formal/blob/cfd06788cbc618aaee3c2bbc6b157d5565bbf74e/coprime-thirds/CoprimeThirds/WaveThirdsPeriod.lean)
+- `analysis`: [`fourier-degree-threshold/Challenge.lean`](https://github.com/manthedan/lonely-runner-formal/blob/cfd06788cbc618aaee3c2bbc6b157d5565bbf74e/fourier-degree-threshold/Challenge.lean)
+- `analysis`: [`fourier-degree-threshold/CheckAxioms.lean`](https://github.com/manthedan/lonely-runner-formal/blob/cfd06788cbc618aaee3c2bbc6b157d5565bbf74e/fourier-degree-threshold/CheckAxioms.lean)
+- `combinatorics`: [`coprime-thirds/CoprimeThirds/LocalRemovalGraph.lean`](https://github.com/manthedan/lonely-runner-formal/blob/cfd06788cbc618aaee3c2bbc6b157d5565bbf74e/coprime-thirds/CoprimeThirds/LocalRemovalGraph.lean)
+- `combinatorics`: [`coprime-thirds/CoprimeThirds/LocalRemovalMatching.lean`](https://github.com/manthedan/lonely-runner-formal/blob/cfd06788cbc618aaee3c2bbc6b157d5565bbf74e/coprime-thirds/CoprimeThirds/LocalRemovalMatching.lean)
+- `combinatorics`: [`coprime-thirds/CoprimeThirds/RankPermutation.lean`](https://github.com/manthedan/lonely-runner-formal/blob/cfd06788cbc618aaee3c2bbc6b157d5565bbf74e/coprime-thirds/CoprimeThirds/RankPermutation.lean)
+- `computer-science-verification`: [`uniform-count/UniformCount/FaceCompression.lean`](https://github.com/manthedan/lonely-runner-formal/blob/cfd06788cbc618aaee3c2bbc6b157d5565bbf74e/uniform-count/UniformCount/FaceCompression.lean)
+- `computer-science-verification`: [`uniform-count/UniformCount/ParityCompression.lean`](https://github.com/manthedan/lonely-runner-formal/blob/cfd06788cbc618aaee3c2bbc6b157d5565bbf74e/uniform-count/UniformCount/ParityCompression.lean)
+- `linear-representation`: [`uniform-count/UniformCount/CharacterHeight.lean`](https://github.com/manthedan/lonely-runner-formal/blob/cfd06788cbc618aaee3c2bbc6b157d5565bbf74e/uniform-count/UniformCount/CharacterHeight.lean)
+- `measure-dynamics`: [`defect-shifts/DefectShifts/Measure.lean`](https://github.com/manthedan/lonely-runner-formal/blob/cfd06788cbc618aaee3c2bbc6b157d5565bbf74e/defect-shifts/DefectShifts/Measure.lean)
+- `measure-dynamics`: [`gain55/DoubleGap/ShiftMeasure.lean`](https://github.com/manthedan/lonely-runner-formal/blob/cfd06788cbc618aaee3c2bbc6b157d5565bbf74e/gain55/DoubleGap/ShiftMeasure.lean)
+- `number-theory`: [`coprime-thirds/Challenge.lean`](https://github.com/manthedan/lonely-runner-formal/blob/cfd06788cbc618aaee3c2bbc6b157d5565bbf74e/coprime-thirds/Challenge.lean)

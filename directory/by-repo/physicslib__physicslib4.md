@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/hilbert6/hilbert6
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `34b3a830d12b5d2501cbacce77bc084c590f1b9e`
+- **Pinned Commit (`main`):** `dc32e3b835590a6f7ec9f0bea70a61b0b1ab0e7c`
 - **Formal Proof Files:** `191` (out of `512` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/physicslib__physicslib4.jsonl.gz` (2.8 KB)
-- **Upstream Git Size:** `15.92 MB` | **Stars:** `5` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T09:10:31Z`
+- **Upstream Git Size:** `16.07 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-25T10:26:03Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -44,21 +44,21 @@ python3 scripts/gigalean.py fetch physicslib/physicslib4 --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Hilbert6/AQFT/HaagKastler/QuasilocalAlgebra.lean`](https://github.com/physicslib/physicslib4/blob/34b3a830d12b5d2501cbacce77bc084c590f1b9e/Hilbert6/AQFT/HaagKastler/QuasilocalAlgebra.lean)
-- `algebra`: [`Hilbert6/AQFT/HaagKastler/RegionAlgebra.lean`](https://github.com/physicslib/physicslib4/blob/34b3a830d12b5d2501cbacce77bc084c590f1b9e/Hilbert6/AQFT/HaagKastler/RegionAlgebra.lean)
-- `algebra`: [`Hilbert6/AQFT/HaagKastlerCurved/LocalAlgebra.lean`](https://github.com/physicslib/physicslib4/blob/34b3a830d12b5d2501cbacce77bc084c590f1b9e/Hilbert6/AQFT/HaagKastlerCurved/LocalAlgebra.lean)
-- `analysis`: [`Hilbert6.lean`](https://github.com/physicslib/physicslib4/blob/34b3a830d12b5d2501cbacce77bc084c590f1b9e/Hilbert6.lean)
-- `analysis`: [`Hilbert6/AQFT/Borchers.lean`](https://github.com/physicslib/physicslib4/blob/34b3a830d12b5d2501cbacce77bc084c590f1b9e/Hilbert6/AQFT/Borchers.lean)
-- `analysis`: [`Hilbert6/AQFT/HaagKastler/BisognanoWichmann.lean`](https://github.com/physicslib/physicslib4/blob/34b3a830d12b5d2501cbacce77bc084c590f1b9e/Hilbert6/AQFT/HaagKastler/BisognanoWichmann.lean)
-- `geometry-topology`: [`Hilbert6/Geometry/PseudoRiemannian/Basic.lean`](https://github.com/physicslib/physicslib4/blob/34b3a830d12b5d2501cbacce77bc084c590f1b9e/Hilbert6/Geometry/PseudoRiemannian/Basic.lean)
-- `geometry-topology`: [`Hilbert6/Geometry/PseudoRiemannian/Flat.lean`](https://github.com/physicslib/physicslib4/blob/34b3a830d12b5d2501cbacce77bc084c590f1b9e/Hilbert6/Geometry/PseudoRiemannian/Flat.lean)
-- `geometry-topology`: [`Hilbert6/Geometry/PseudoRiemannian/LeviCivita.lean`](https://github.com/physicslib/physicslib4/blob/34b3a830d12b5d2501cbacce77bc084c590f1b9e/Hilbert6/Geometry/PseudoRiemannian/LeviCivita.lean)
-- `linear-representation`: [`Hilbert6/GNS/UnitaryRepresentation.lean`](https://github.com/physicslib/physicslib4/blob/34b3a830d12b5d2501cbacce77bc084c590f1b9e/Hilbert6/GNS/UnitaryRepresentation.lean)
-- `linear-representation`: [`Hilbert6/QM/Hall/DensityMatrix/Axioms.lean`](https://github.com/physicslib/physicslib4/blob/34b3a830d12b5d2501cbacce77bc084c590f1b9e/Hilbert6/QM/Hall/DensityMatrix/Axioms.lean)
-- `linear-representation`: [`Hilbert6/QM/Hall/DensityMatrix/Composite.lean`](https://github.com/physicslib/physicslib4/blob/34b3a830d12b5d2501cbacce77bc084c590f1b9e/Hilbert6/QM/Hall/DensityMatrix/Composite.lean)
-- `number-theory`: [`Hilbert6/Operators/Modular/Antiunitary.lean`](https://github.com/physicslib/physicslib4/blob/34b3a830d12b5d2501cbacce77bc084c590f1b9e/Hilbert6/Operators/Modular/Antiunitary.lean)
-- `number-theory`: [`Hilbert6/Operators/Modular/Intertwining.lean`](https://github.com/physicslib/physicslib4/blob/34b3a830d12b5d2501cbacce77bc084c590f1b9e/Hilbert6/Operators/Modular/Intertwining.lean)
-- `number-theory`: [`Hilbert6/Operators/Modular/Modular.lean`](https://github.com/physicslib/physicslib4/blob/34b3a830d12b5d2501cbacce77bc084c590f1b9e/Hilbert6/Operators/Modular/Modular.lean)
-- `probability-statistics`: [`Hilbert6/AQFT/HaagKastler/GeometricCovariance.lean`](https://github.com/physicslib/physicslib4/blob/34b3a830d12b5d2501cbacce77bc084c590f1b9e/Hilbert6/AQFT/HaagKastler/GeometricCovariance.lean)
-- `probability-statistics`: [`Hilbert6/AQFT/HaagKastlerCurved/GeneralCovariance.lean`](https://github.com/physicslib/physicslib4/blob/34b3a830d12b5d2501cbacce77bc084c590f1b9e/Hilbert6/AQFT/HaagKastlerCurved/GeneralCovariance.lean)
-- `probability-statistics`: [`Hilbert6/AQFT/HaagKastlerCurved/GeometricCovariance.lean`](https://github.com/physicslib/physicslib4/blob/34b3a830d12b5d2501cbacce77bc084c590f1b9e/Hilbert6/AQFT/HaagKastlerCurved/GeometricCovariance.lean)
+- `algebra`: [`Hilbert6/AQFT/HaagKastler/QuasilocalAlgebra.lean`](https://github.com/physicslib/physicslib4/blob/dc32e3b835590a6f7ec9f0bea70a61b0b1ab0e7c/Hilbert6/AQFT/HaagKastler/QuasilocalAlgebra.lean)
+- `algebra`: [`Hilbert6/AQFT/HaagKastler/RegionAlgebra.lean`](https://github.com/physicslib/physicslib4/blob/dc32e3b835590a6f7ec9f0bea70a61b0b1ab0e7c/Hilbert6/AQFT/HaagKastler/RegionAlgebra.lean)
+- `algebra`: [`Hilbert6/AQFT/HaagKastlerCurved/LocalAlgebra.lean`](https://github.com/physicslib/physicslib4/blob/dc32e3b835590a6f7ec9f0bea70a61b0b1ab0e7c/Hilbert6/AQFT/HaagKastlerCurved/LocalAlgebra.lean)
+- `analysis`: [`Hilbert6.lean`](https://github.com/physicslib/physicslib4/blob/dc32e3b835590a6f7ec9f0bea70a61b0b1ab0e7c/Hilbert6.lean)
+- `analysis`: [`Hilbert6/AQFT/Borchers.lean`](https://github.com/physicslib/physicslib4/blob/dc32e3b835590a6f7ec9f0bea70a61b0b1ab0e7c/Hilbert6/AQFT/Borchers.lean)
+- `analysis`: [`Hilbert6/AQFT/HaagKastler/BisognanoWichmann.lean`](https://github.com/physicslib/physicslib4/blob/dc32e3b835590a6f7ec9f0bea70a61b0b1ab0e7c/Hilbert6/AQFT/HaagKastler/BisognanoWichmann.lean)
+- `geometry-topology`: [`Hilbert6/Geometry/PseudoRiemannian/Basic.lean`](https://github.com/physicslib/physicslib4/blob/dc32e3b835590a6f7ec9f0bea70a61b0b1ab0e7c/Hilbert6/Geometry/PseudoRiemannian/Basic.lean)
+- `geometry-topology`: [`Hilbert6/Geometry/PseudoRiemannian/Flat.lean`](https://github.com/physicslib/physicslib4/blob/dc32e3b835590a6f7ec9f0bea70a61b0b1ab0e7c/Hilbert6/Geometry/PseudoRiemannian/Flat.lean)
+- `geometry-topology`: [`Hilbert6/Geometry/PseudoRiemannian/LeviCivita.lean`](https://github.com/physicslib/physicslib4/blob/dc32e3b835590a6f7ec9f0bea70a61b0b1ab0e7c/Hilbert6/Geometry/PseudoRiemannian/LeviCivita.lean)
+- `linear-representation`: [`Hilbert6/GNS/UnitaryRepresentation.lean`](https://github.com/physicslib/physicslib4/blob/dc32e3b835590a6f7ec9f0bea70a61b0b1ab0e7c/Hilbert6/GNS/UnitaryRepresentation.lean)
+- `linear-representation`: [`Hilbert6/QM/Hall/DensityMatrix/Axioms.lean`](https://github.com/physicslib/physicslib4/blob/dc32e3b835590a6f7ec9f0bea70a61b0b1ab0e7c/Hilbert6/QM/Hall/DensityMatrix/Axioms.lean)
+- `linear-representation`: [`Hilbert6/QM/Hall/DensityMatrix/Composite.lean`](https://github.com/physicslib/physicslib4/blob/dc32e3b835590a6f7ec9f0bea70a61b0b1ab0e7c/Hilbert6/QM/Hall/DensityMatrix/Composite.lean)
+- `number-theory`: [`Hilbert6/Operators/Modular/Antiunitary.lean`](https://github.com/physicslib/physicslib4/blob/dc32e3b835590a6f7ec9f0bea70a61b0b1ab0e7c/Hilbert6/Operators/Modular/Antiunitary.lean)
+- `number-theory`: [`Hilbert6/Operators/Modular/Intertwining.lean`](https://github.com/physicslib/physicslib4/blob/dc32e3b835590a6f7ec9f0bea70a61b0b1ab0e7c/Hilbert6/Operators/Modular/Intertwining.lean)
+- `number-theory`: [`Hilbert6/Operators/Modular/Modular.lean`](https://github.com/physicslib/physicslib4/blob/dc32e3b835590a6f7ec9f0bea70a61b0b1ab0e7c/Hilbert6/Operators/Modular/Modular.lean)
+- `probability-statistics`: [`Hilbert6/AQFT/HaagKastler/GeometricCovariance.lean`](https://github.com/physicslib/physicslib4/blob/dc32e3b835590a6f7ec9f0bea70a61b0b1ab0e7c/Hilbert6/AQFT/HaagKastler/GeometricCovariance.lean)
+- `probability-statistics`: [`Hilbert6/AQFT/HaagKastlerCurved/GeneralCovariance.lean`](https://github.com/physicslib/physicslib4/blob/dc32e3b835590a6f7ec9f0bea70a61b0b1ab0e7c/Hilbert6/AQFT/HaagKastlerCurved/GeneralCovariance.lean)
+- `probability-statistics`: [`Hilbert6/AQFT/HaagKastlerCurved/GeometricCovariance.lean`](https://github.com/physicslib/physicslib4/blob/dc32e3b835590a6f7ec9f0bea70a61b0b1ab0e7c/Hilbert6/AQFT/HaagKastlerCurved/GeometricCovariance.lean)
