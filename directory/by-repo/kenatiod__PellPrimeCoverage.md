@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `4a09b8200493867180cf5e667df89292764d918a`
 - **Formal Proof Files:** `18` (out of `37` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kenatiod__PellPrimeCoverage.jsonl.gz` (445 B)
-- **Upstream Git Size:** `213.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `220.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-24T18:31:16Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Pell indices, smooth neighbors and prime coverage.
 

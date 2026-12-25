@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/savarin/NLA-RA-01-rpcholesky-pivot-count
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `bbcb6dd285b184358f3ed2ffef8d2f8d75821934`
+- **Pinned Commit (`main`):** `c35e64f3d43b9a192a0778be37231ef4776f2a70`
 - **Formal Proof Files:** `31` (out of `82` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/savarin__NLA-RA-01-rpcholesky-pivot-count.jsonl.gz` (513 B)
 - **Upstream Git Size:** `1.58 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-21T08:22:24Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-25T06:04:51Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A universal pivot count for RPCholesky trace approximation.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch savarin/NLA-RA-01-rpcholesky-pivot-count --des
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/Challenge.lean`](https://github.com/savarin/NLA-RA-01-rpcholesky-pivot-count/blob/bbcb6dd285b184358f3ed2ffef8d2f8d75821934/lean/Challenge.lean)
-- `tactics-meta-infrastructure`: [`lean/Proof.lean`](https://github.com/savarin/NLA-RA-01-rpcholesky-pivot-count/blob/bbcb6dd285b184358f3ed2ffef8d2f8d75821934/lean/Proof.lean)
-- `tactics-meta-infrastructure`: [`lean/Proof/ConditionalMean.lean`](https://github.com/savarin/NLA-RA-01-rpcholesky-pivot-count/blob/bbcb6dd285b184358f3ed2ffef8d2f8d75821934/lean/Proof/ConditionalMean.lean)
+- `tactics-meta-infrastructure`: [`lean/Challenge.lean`](https://github.com/savarin/NLA-RA-01-rpcholesky-pivot-count/blob/c35e64f3d43b9a192a0778be37231ef4776f2a70/lean/Challenge.lean)
+- `tactics-meta-infrastructure`: [`lean/Proof.lean`](https://github.com/savarin/NLA-RA-01-rpcholesky-pivot-count/blob/c35e64f3d43b9a192a0778be37231ef4776f2a70/lean/Proof.lean)
+- `tactics-meta-infrastructure`: [`lean/Proof/ConditionalMean.lean`](https://github.com/savarin/NLA-RA-01-rpcholesky-pivot-count/blob/c35e64f3d43b9a192a0778be37231ef4776f2a70/lean/Proof/ConditionalMean.lean)

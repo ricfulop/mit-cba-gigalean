@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `1d708db9fb2372e52436bf16bbd85232a52cfe2f`
 - **Formal Proof Files:** `3` (out of `12` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sohan-bhat__merca-divisor-conjectures-lean.jsonl.gz` (183 B)
-- **Upstream Git Size:** `22.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `23.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-24T19:12:56Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Four conjectures of Merca on the number of divisors modulo 4.
 

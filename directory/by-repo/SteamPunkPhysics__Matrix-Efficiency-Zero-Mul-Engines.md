@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `37d46abc17cd4510c234d2b305bb609df26b227a`
 - **Formal Proof Files:** `7` (out of `158` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SteamPunkPhysics__Matrix-Efficiency-Zero-Mul-Engines.jsonl.gz` (300 B)
-- **Upstream Git Size:** `5.20 MB` | **Stars:** `2` | **License:** `MIT`
+- **Upstream Git Size:** `5.93 MB` | **Stars:** `2` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-24T18:48:29Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Counted Sub-N^(9/4) Hyperplane-Incidence Circuits, Blind F_5^d Operator Identification, and Zero-Multiplier Shared-T5 Ho.
 

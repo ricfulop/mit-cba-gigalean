@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3595f1e0f993c52f0741b04d9e4038d293d556b9`
 - **Formal Proof Files:** `88` (out of `159` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_hollenbeck-verbitsky-2010-conjecture.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `1.77 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `1.78 MB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T18:23:02Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Disproof, Equivalence, Explicit Counterexample, and Best-Constant Formula for the Hollenbeck-Verbitsky (2010) Conjecture.
 

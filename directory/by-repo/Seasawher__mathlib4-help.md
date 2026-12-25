@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Seasawher/mathlib4-help
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `41a13c8934c3c9476ef05e427200a93f86cec13b`
+- **Pinned Commit (`main`):** `7b39de9966a4328dc40e2293be726b0e1bff7d0a`
 - **Formal Proof Files:** `5` (out of `23` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Seasawher__mathlib4-help.jsonl.gz` (222 B)
-- **Upstream Git Size:** `6.46 MB` | **Stars:** `26` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-24T15:15:20Z`
+- **Upstream Git Size:** `6.47 MB` | **Stars:** `26` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-25T00:29:55Z`
 - **Notes:** List of the output of #help command of mathlib4, including list of all tactics, commands...etc
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch Seasawher/mathlib4-help --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`Lean/Attribute.lean`](https://github.com/Seasawher/mathlib4-help/blob/41a13c8934c3c9476ef05e427200a93f86cec13b/Lean/Attribute.lean)
-- `tactics-meta-infrastructure`: [`Lean/Command.lean`](https://github.com/Seasawher/mathlib4-help/blob/41a13c8934c3c9476ef05e427200a93f86cec13b/Lean/Command.lean)
-- `tactics-meta-infrastructure`: [`Lean/Option.lean`](https://github.com/Seasawher/mathlib4-help/blob/41a13c8934c3c9476ef05e427200a93f86cec13b/Lean/Option.lean)
+- `tactics-meta-infrastructure`: [`Lean/Attribute.lean`](https://github.com/Seasawher/mathlib4-help/blob/7b39de9966a4328dc40e2293be726b0e1bff7d0a/Lean/Attribute.lean)
+- `tactics-meta-infrastructure`: [`Lean/Command.lean`](https://github.com/Seasawher/mathlib4-help/blob/7b39de9966a4328dc40e2293be726b0e1bff7d0a/Lean/Command.lean)
+- `tactics-meta-infrastructure`: [`Lean/Option.lean`](https://github.com/Seasawher/mathlib4-help/blob/7b39de9966a4328dc40e2293be726b0e1bff7d0a/Lean/Option.lean)

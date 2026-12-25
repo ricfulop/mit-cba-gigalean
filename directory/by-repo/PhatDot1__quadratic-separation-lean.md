@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/PhatDot1/quadratic-separation-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f030249f6a49c45a99d25b075d1801d95b7cde86`
+- **Pinned Commit (`main`):** `3e007c0f2601df0a8a1eba645ef51dbc43f3cba3`
 - **Formal Proof Files:** `2` (out of `14` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/PhatDot1__quadratic-separation-lean.jsonl.gz` (168 B)
 - **Upstream Git Size:** `22.0 KB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-23T10:15:01Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T06:21:24Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Continuous quadratic separation and equal partition.
 
 ## Agent Commands
@@ -27,5 +27,5 @@ python3 scripts/gigalean.py fetch PhatDot1/quadratic-separation-lean --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `number-theory`: [`Challenge.lean`](https://github.com/PhatDot1/quadratic-separation-lean/blob/f030249f6a49c45a99d25b075d1801d95b7cde86/Challenge.lean)
-- `number-theory`: [`Solution.lean`](https://github.com/PhatDot1/quadratic-separation-lean/blob/f030249f6a49c45a99d25b075d1801d95b7cde86/Solution.lean)
+- `number-theory`: [`Challenge.lean`](https://github.com/PhatDot1/quadratic-separation-lean/blob/3e007c0f2601df0a8a1eba645ef51dbc43f3cba3/Challenge.lean)
+- `number-theory`: [`Solution.lean`](https://github.com/PhatDot1/quadratic-separation-lean/blob/3e007c0f2601df0a8a1eba645ef51dbc43f3cba3/Solution.lean)

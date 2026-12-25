@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3fb9281ea4d5d8faeb23e71f5cffc355ad270027`
 - **Formal Proof Files:** `4` (out of `12` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/QuantQJ__palomar-buckley-a354672.jsonl.gz` (204 B)
-- **Upstream Git Size:** `13.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `13.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-08T19:36:41Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Buckley's conjecture for OEIS A354672 (non-minimal Pell solutions are Chebyshev values).
 

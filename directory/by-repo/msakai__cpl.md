@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `b6c13295cdd07eb9d396e84586c6ffdc52627ddc`
 - **Formal Proof Files:** `92` (out of `187` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/msakai__cpl.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `2.00 MB` | **Stars:** `184` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T12:03:27Z`
+- **Upstream Git Size:** `2.03 MB` | **Stars:** `184` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T00:20:10Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

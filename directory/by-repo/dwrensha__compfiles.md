@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `640d5c67cb71b9c64acb16e0802ad5dbbafe295e`
 - **Formal Proof Files:** `683` (out of `702` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dwrensha__compfiles.jsonl.gz` (4.8 KB)
-- **Upstream Git Size:** `9.14 MB` | **Stars:** `261` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `9.14 MB` | **Stars:** `262` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-24T16:40:01Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

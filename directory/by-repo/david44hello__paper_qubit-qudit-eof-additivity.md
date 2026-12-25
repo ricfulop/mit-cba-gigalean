@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/david44hello/paper_qubit-qudit-eof-additivity
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ddccc49dbae672bc81d80675b25ae3aa3c767347`
+- **Pinned Commit (`main`):** `3e75dfe97d621190e090e96a47f38baa83592763`
 - **Formal Proof Files:** `79` (out of `136` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_qubit-qudit-eof-additivity.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `4.58 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T18:35:29Z`
+- **Upstream Git Size:** `5.35 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T22:04:53Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — One Local Qubit Forces Universal Additivity and Single-Letter Classical Capacities.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch david44hello/paper_qubit-qudit-eof-additivity 
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/PrintAxioms.lean`](https://github.com/david44hello/paper_qubit-qudit-eof-additivity/blob/ddccc49dbae672bc81d80675b25ae3aa3c767347/lean/PrintAxioms.lean)
-- `tactics-meta-infrastructure`: [`lean/QubitAdditivity.lean`](https://github.com/david44hello/paper_qubit-qudit-eof-additivity/blob/ddccc49dbae672bc81d80675b25ae3aa3c767347/lean/QubitAdditivity.lean)
-- `tactics-meta-infrastructure`: [`lean/QubitAdditivity/Auxiliary.lean`](https://github.com/david44hello/paper_qubit-qudit-eof-additivity/blob/ddccc49dbae672bc81d80675b25ae3aa3c767347/lean/QubitAdditivity/Auxiliary.lean)
+- `tactics-meta-infrastructure`: [`lean/PrintAxioms.lean`](https://github.com/david44hello/paper_qubit-qudit-eof-additivity/blob/3e75dfe97d621190e090e96a47f38baa83592763/lean/PrintAxioms.lean)
+- `tactics-meta-infrastructure`: [`lean/QubitAdditivity.lean`](https://github.com/david44hello/paper_qubit-qudit-eof-additivity/blob/3e75dfe97d621190e090e96a47f38baa83592763/lean/QubitAdditivity.lean)
+- `tactics-meta-infrastructure`: [`lean/QubitAdditivity/Auxiliary.lean`](https://github.com/david44hello/paper_qubit-qudit-eof-additivity/blob/3e75dfe97d621190e090e96a47f38baa83592763/lean/QubitAdditivity/Auxiliary.lean)

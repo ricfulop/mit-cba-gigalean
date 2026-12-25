@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/catid/wirehair
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `7ab139673286f90a646cd171a4025dcf769aa59d`
-- **Formal Proof Files:** `10` (out of `177` total files; `truncated: false`)
+- **Pinned Commit (`master`):** `09b7e53215cfdc6adf60b36cd0684091332efddf`
+- **Formal Proof Files:** `10` (out of `182` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/catid__wirehair.jsonl.gz` (331 B)
-- **Upstream Git Size:** `124.76 MB` | **Stars:** `399` | **License:** `BSD-3-Clause`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T06:13:58Z`
+- **Upstream Git Size:** `126.07 MB` | **Stars:** `399` | **License:** `BSD-3-Clause`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T03:20:52Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — WirehairV3Bounds.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch catid/wirehair --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`proofs/wirehair_v3_bounds/WirehairV3Bounds/UnpaddedTailFields.lean`](https://github.com/catid/wirehair/blob/7ab139673286f90a646cd171a4025dcf769aa59d/proofs/wirehair_v3_bounds/WirehairV3Bounds/UnpaddedTailFields.lean)
-- `optimization-numerical`: [`proofs/wirehair_v3_bounds/AxiomAudit.lean`](https://github.com/catid/wirehair/blob/7ab139673286f90a646cd171a4025dcf769aa59d/proofs/wirehair_v3_bounds/AxiomAudit.lean)
-- `optimization-numerical`: [`proofs/wirehair_v3_bounds/Challenge.lean`](https://github.com/catid/wirehair/blob/7ab139673286f90a646cd171a4025dcf769aa59d/proofs/wirehair_v3_bounds/Challenge.lean)
-- `optimization-numerical`: [`proofs/wirehair_v3_bounds/Solution.lean`](https://github.com/catid/wirehair/blob/7ab139673286f90a646cd171a4025dcf769aa59d/proofs/wirehair_v3_bounds/Solution.lean)
+- `algebra`: [`proofs/wirehair_v3_bounds/WirehairV3Bounds/UnpaddedTailFields.lean`](https://github.com/catid/wirehair/blob/09b7e53215cfdc6adf60b36cd0684091332efddf/proofs/wirehair_v3_bounds/WirehairV3Bounds/UnpaddedTailFields.lean)
+- `optimization-numerical`: [`proofs/wirehair_v3_bounds/AxiomAudit.lean`](https://github.com/catid/wirehair/blob/09b7e53215cfdc6adf60b36cd0684091332efddf/proofs/wirehair_v3_bounds/AxiomAudit.lean)
+- `optimization-numerical`: [`proofs/wirehair_v3_bounds/Challenge.lean`](https://github.com/catid/wirehair/blob/09b7e53215cfdc6adf60b36cd0684091332efddf/proofs/wirehair_v3_bounds/Challenge.lean)
+- `optimization-numerical`: [`proofs/wirehair_v3_bounds/Solution.lean`](https://github.com/catid/wirehair/blob/09b7e53215cfdc6adf60b36cd0684091332efddf/proofs/wirehair_v3_bounds/Solution.lean)

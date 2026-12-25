@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Theodore-Liu/erdos-603-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `5c1d77275762d567ca558a096746e263df3616cf`
+- **Pinned Commit (`main`):** `1c593a33ca3720f276f7a1d4592411a2d7254581`
 - **Formal Proof Files:** `4` (out of `23` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Theodore-Liu__erdos-603-lean.jsonl.gz` (198 B)
-- **Upstream Git Size:** `41.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-24T17:15:44Z`
+- **Upstream Git Size:** `42.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T01:53:50Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem 603: no cardinal bound for colouring families with no 2-element intersections.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch Theodore-Liu/erdos-603-lean --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`Challenge.lean`](https://github.com/Theodore-Liu/erdos-603-lean/blob/5c1d77275762d567ca558a096746e263df3616cf/Challenge.lean)
-- `combinatorics`: [`Erdos603Lean.lean`](https://github.com/Theodore-Liu/erdos-603-lean/blob/5c1d77275762d567ca558a096746e263df3616cf/Erdos603Lean.lean)
-- `combinatorics`: [`Erdos603Lean/Basic.lean`](https://github.com/Theodore-Liu/erdos-603-lean/blob/5c1d77275762d567ca558a096746e263df3616cf/Erdos603Lean/Basic.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/Theodore-Liu/erdos-603-lean/blob/1c593a33ca3720f276f7a1d4592411a2d7254581/Challenge.lean)
+- `combinatorics`: [`Erdos603Lean.lean`](https://github.com/Theodore-Liu/erdos-603-lean/blob/1c593a33ca3720f276f7a1d4592411a2d7254581/Erdos603Lean.lean)
+- `combinatorics`: [`Erdos603Lean/Basic.lean`](https://github.com/Theodore-Liu/erdos-603-lean/blob/1c593a33ca3720f276f7a1d4592411a2d7254581/Erdos603Lean/Basic.lean)
