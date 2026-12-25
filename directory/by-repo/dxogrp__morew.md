@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/dxogrp/morew
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `854e2ea4cede3b59714038da0bf9cb4ac66aa390`
+- **Pinned Commit (`main`):** `8ab1bfe5f6ee92bf54d6493018814a69fdd869ae`
 - **Formal Proof Files:** `642` (out of `663` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dxogrp__morew.jsonl.gz` (7.1 KB)
 - **Upstream Git Size:** `3.75 MB` | **Stars:** `7` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-24T07:24:03Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-25T06:07:39Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -50,21 +50,21 @@ python3 scripts/gigalean.py fetch dxogrp/morew --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`MorewTest/ModuleSystem/Commands.lean`](https://github.com/dxogrp/morew/blob/854e2ea4cede3b59714038da0bf9cb4ac66aa390/MorewTest/ModuleSystem/Commands.lean)
-- `algebra`: [`MorewTest/ModuleSystem/Defined.lean`](https://github.com/dxogrp/morew/blob/854e2ea4cede3b59714038da0bf9cb4ac66aa390/MorewTest/ModuleSystem/Defined.lean)
-- `algebra`: [`MorewTest/ModuleSystem/Registry.lean`](https://github.com/dxogrp/morew/blob/854e2ea4cede3b59714038da0bf9cb4ac66aa390/MorewTest/ModuleSystem/Registry.lean)
-- `analysis`: [`Morew/Conic/PSD/SpectralNorm.lean`](https://github.com/dxogrp/morew/blob/854e2ea4cede3b59714038da0bf9cb4ac66aa390/Morew/Conic/PSD/SpectralNorm.lean)
-- `analysis`: [`Morew/DCP/Atoms/Spectral.lean`](https://github.com/dxogrp/morew/blob/854e2ea4cede3b59714038da0bf9cb4ac66aa390/Morew/DCP/Atoms/Spectral.lean)
-- `analysis`: [`MorewTest/Conic/PSD/SpectralNorm.lean`](https://github.com/dxogrp/morew/blob/854e2ea4cede3b59714038da0bf9cb4ac66aa390/MorewTest/Conic/PSD/SpectralNorm.lean)
-- `computer-science-verification`: [`Morew/Conic/PSD/LambdaMax.lean`](https://github.com/dxogrp/morew/blob/854e2ea4cede3b59714038da0bf9cb4ac66aa390/Morew/Conic/PSD/LambdaMax.lean)
-- `computer-science-verification`: [`MorewTest/Conic/PSD/LambdaMax.lean`](https://github.com/dxogrp/morew/blob/854e2ea4cede3b59714038da0bf9cb4ac66aa390/MorewTest/Conic/PSD/LambdaMax.lean)
-- `formalized-papers-general`: [`Examples/Advanced/Certificates.lean`](https://github.com/dxogrp/morew/blob/854e2ea4cede3b59714038da0bf9cb4ac66aa390/Examples/Advanced/Certificates.lean)
-- `formalized-papers-general`: [`Examples/Advanced/CustomRules.lean`](https://github.com/dxogrp/morew/blob/854e2ea4cede3b59714038da0bf9cb4ac66aa390/Examples/Advanced/CustomRules.lean)
-- `formalized-papers-general`: [`Examples/Advanced/CustomSubstitution.lean`](https://github.com/dxogrp/morew/blob/854e2ea4cede3b59714038da0bf9cb4ac66aa390/Examples/Advanced/CustomSubstitution.lean)
-- `geometry-topology`: [`Morew/Affine.lean`](https://github.com/dxogrp/morew/blob/854e2ea4cede3b59714038da0bf9cb4ac66aa390/Morew/Affine.lean)
-- `geometry-topology`: [`Morew/Affine/Matrix.lean`](https://github.com/dxogrp/morew/blob/854e2ea4cede3b59714038da0bf9cb4ac66aa390/Morew/Affine/Matrix.lean)
-- `geometry-topology`: [`Morew/Affine/SymmMatrix.lean`](https://github.com/dxogrp/morew/blob/854e2ea4cede3b59714038da0bf9cb4ac66aa390/Morew/Affine/SymmMatrix.lean)
-- `linear-representation`: [`Morew/Conic/PSD/MatrixFraction.lean`](https://github.com/dxogrp/morew/blob/854e2ea4cede3b59714038da0bf9cb4ac66aa390/Morew/Conic/PSD/MatrixFraction.lean)
-- `linear-representation`: [`Morew/DCP/Atoms/MatrixFraction.lean`](https://github.com/dxogrp/morew/blob/854e2ea4cede3b59714038da0bf9cb4ac66aa390/Morew/DCP/Atoms/MatrixFraction.lean)
-- `linear-representation`: [`Morew/DCP/Matrix.lean`](https://github.com/dxogrp/morew/blob/854e2ea4cede3b59714038da0bf9cb4ac66aa390/Morew/DCP/Matrix.lean)
-- `number-theory`: [`Morew/DCP/Atoms/Quadratic.lean`](https://github.com/dxogrp/morew/blob/854e2ea4cede3b59714038da0bf9cb4ac66aa390/Morew/DCP/Atoms/Quadratic.lean)
+- `algebra`: [`MorewTest/ModuleSystem/Commands.lean`](https://github.com/dxogrp/morew/blob/8ab1bfe5f6ee92bf54d6493018814a69fdd869ae/MorewTest/ModuleSystem/Commands.lean)
+- `algebra`: [`MorewTest/ModuleSystem/Defined.lean`](https://github.com/dxogrp/morew/blob/8ab1bfe5f6ee92bf54d6493018814a69fdd869ae/MorewTest/ModuleSystem/Defined.lean)
+- `algebra`: [`MorewTest/ModuleSystem/Registry.lean`](https://github.com/dxogrp/morew/blob/8ab1bfe5f6ee92bf54d6493018814a69fdd869ae/MorewTest/ModuleSystem/Registry.lean)
+- `analysis`: [`Morew/Conic/PSD/SpectralNorm.lean`](https://github.com/dxogrp/morew/blob/8ab1bfe5f6ee92bf54d6493018814a69fdd869ae/Morew/Conic/PSD/SpectralNorm.lean)
+- `analysis`: [`Morew/DCP/Atoms/Spectral.lean`](https://github.com/dxogrp/morew/blob/8ab1bfe5f6ee92bf54d6493018814a69fdd869ae/Morew/DCP/Atoms/Spectral.lean)
+- `analysis`: [`MorewTest/Conic/PSD/SpectralNorm.lean`](https://github.com/dxogrp/morew/blob/8ab1bfe5f6ee92bf54d6493018814a69fdd869ae/MorewTest/Conic/PSD/SpectralNorm.lean)
+- `computer-science-verification`: [`Morew/Conic/PSD/LambdaMax.lean`](https://github.com/dxogrp/morew/blob/8ab1bfe5f6ee92bf54d6493018814a69fdd869ae/Morew/Conic/PSD/LambdaMax.lean)
+- `computer-science-verification`: [`MorewTest/Conic/PSD/LambdaMax.lean`](https://github.com/dxogrp/morew/blob/8ab1bfe5f6ee92bf54d6493018814a69fdd869ae/MorewTest/Conic/PSD/LambdaMax.lean)
+- `formalized-papers-general`: [`Examples/Advanced/Certificates.lean`](https://github.com/dxogrp/morew/blob/8ab1bfe5f6ee92bf54d6493018814a69fdd869ae/Examples/Advanced/Certificates.lean)
+- `formalized-papers-general`: [`Examples/Advanced/CustomRules.lean`](https://github.com/dxogrp/morew/blob/8ab1bfe5f6ee92bf54d6493018814a69fdd869ae/Examples/Advanced/CustomRules.lean)
+- `formalized-papers-general`: [`Examples/Advanced/CustomSubstitution.lean`](https://github.com/dxogrp/morew/blob/8ab1bfe5f6ee92bf54d6493018814a69fdd869ae/Examples/Advanced/CustomSubstitution.lean)
+- `geometry-topology`: [`Morew/Affine.lean`](https://github.com/dxogrp/morew/blob/8ab1bfe5f6ee92bf54d6493018814a69fdd869ae/Morew/Affine.lean)
+- `geometry-topology`: [`Morew/Affine/Matrix.lean`](https://github.com/dxogrp/morew/blob/8ab1bfe5f6ee92bf54d6493018814a69fdd869ae/Morew/Affine/Matrix.lean)
+- `geometry-topology`: [`Morew/Affine/SymmMatrix.lean`](https://github.com/dxogrp/morew/blob/8ab1bfe5f6ee92bf54d6493018814a69fdd869ae/Morew/Affine/SymmMatrix.lean)
+- `linear-representation`: [`Morew/Conic/PSD/MatrixFraction.lean`](https://github.com/dxogrp/morew/blob/8ab1bfe5f6ee92bf54d6493018814a69fdd869ae/Morew/Conic/PSD/MatrixFraction.lean)
+- `linear-representation`: [`Morew/DCP/Atoms/MatrixFraction.lean`](https://github.com/dxogrp/morew/blob/8ab1bfe5f6ee92bf54d6493018814a69fdd869ae/Morew/DCP/Atoms/MatrixFraction.lean)
+- `linear-representation`: [`Morew/DCP/Matrix.lean`](https://github.com/dxogrp/morew/blob/8ab1bfe5f6ee92bf54d6493018814a69fdd869ae/Morew/DCP/Matrix.lean)
+- `number-theory`: [`Morew/DCP/Atoms/Quadratic.lean`](https://github.com/dxogrp/morew/blob/8ab1bfe5f6ee92bf54d6493018814a69fdd869ae/Morew/DCP/Atoms/Quadratic.lean)

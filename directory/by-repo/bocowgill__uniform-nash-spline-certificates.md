@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/bocowgill/uniform-nash-spline-certificates
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `421f1479304b5a63509301e69644f2c89c941820`
+- **Pinned Commit (`main`):** `cd8937928432b38ed77a3a58256db0c1c8c229d1`
 - **Formal Proof Files:** `190` (out of `204` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bocowgill__uniform-nash-spline-certificates.jsonl.gz` (2.7 KB)
 - **Upstream Git Size:** `503.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-21T03:16:32Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T05:39:58Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Rational spline certificates for uniform Nash equilibrium payoffs in finite stochastic games.
 
 ## Agent Commands
@@ -42,19 +42,19 @@ python3 scripts/gigalean.py fetch bocowgill/uniform-nash-spline-certificates --d
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`SturmTarskiBackport/Mathlib/Algebra/Polynomial/Sturm/Sequence.lean`](https://github.com/bocowgill/uniform-nash-spline-certificates/blob/421f1479304b5a63509301e69644f2c89c941820/SturmTarskiBackport/Mathlib/Algebra/Polynomial/Sturm/Sequence.lean)
-- `algebra`: [`SturmTarskiBackport/TauCeti/Algebra/BigOperators/Finset/Filter.lean`](https://github.com/bocowgill/uniform-nash-spline-certificates/blob/421f1479304b5a63509301e69644f2c89c941820/SturmTarskiBackport/TauCeti/Algebra/BigOperators/Finset/Filter.lean)
-- `algebra`: [`SturmTarskiBackport/TauCeti/Algebra/Polynomial/Eval/Infinity.lean`](https://github.com/bocowgill/uniform-nash-spline-certificates/blob/421f1479304b5a63509301e69644f2c89c941820/SturmTarskiBackport/TauCeti/Algebra/Polynomial/Eval/Infinity.lean)
-- `information-game-theory`: [`DeterministicGame/ActualDiscountSchedule.lean`](https://github.com/bocowgill/uniform-nash-spline-certificates/blob/421f1479304b5a63509301e69644f2c89c941820/DeterministicGame/ActualDiscountSchedule.lean)
-- `information-game-theory`: [`DeterministicGame/AdaptiveAccounts.lean`](https://github.com/bocowgill/uniform-nash-spline-certificates/blob/421f1479304b5a63509301e69644f2c89c941820/DeterministicGame/AdaptiveAccounts.lean)
-- `information-game-theory`: [`DeterministicGame/AdaptiveActionLaw.lean`](https://github.com/bocowgill/uniform-nash-spline-certificates/blob/421f1479304b5a63509301e69644f2c89c941820/DeterministicGame/AdaptiveActionLaw.lean)
-- `number-theory`: [`CertificatePayoffs/QuadraticJet.lean`](https://github.com/bocowgill/uniform-nash-spline-certificates/blob/421f1479304b5a63509301e69644f2c89c941820/CertificatePayoffs/QuadraticJet.lean)
-- `number-theory`: [`DeterministicGame/SquaredPatchPartition.lean`](https://github.com/bocowgill/uniform-nash-spline-certificates/blob/421f1479304b5a63509301e69644f2c89c941820/DeterministicGame/SquaredPatchPartition.lean)
-- `optimization-numerical`: [`CertificatePayoffs/AllInitialStates.lean`](https://github.com/bocowgill/uniform-nash-spline-certificates/blob/421f1479304b5a63509301e69644f2c89c941820/CertificatePayoffs/AllInitialStates.lean)
-- `optimization-numerical`: [`CertificatePayoffs/CardinalSpline.lean`](https://github.com/bocowgill/uniform-nash-spline-certificates/blob/421f1479304b5a63509301e69644f2c89c941820/CertificatePayoffs/CardinalSpline.lean)
-- `optimization-numerical`: [`CertificatePayoffs/FinalEquivalence.lean`](https://github.com/bocowgill/uniform-nash-spline-certificates/blob/421f1479304b5a63509301e69644f2c89c941820/CertificatePayoffs/FinalEquivalence.lean)
-- `probability-statistics`: [`DeterministicGame/FiniteMarkovPotential.lean`](https://github.com/bocowgill/uniform-nash-spline-certificates/blob/421f1479304b5a63509301e69644f2c89c941820/DeterministicGame/FiniteMarkovPotential.lean)
-- `probability-statistics`: [`FormalConjecturesForMathlib/Probability/BoundedPayoffs.lean`](https://github.com/bocowgill/uniform-nash-spline-certificates/blob/421f1479304b5a63509301e69644f2c89c941820/FormalConjecturesForMathlib/Probability/BoundedPayoffs.lean)
-- `tactics-meta-infrastructure`: [`SturmTarskiBackport/Mathlib/Data/List/SignVariations.lean`](https://github.com/bocowgill/uniform-nash-spline-certificates/blob/421f1479304b5a63509301e69644f2c89c941820/SturmTarskiBackport/Mathlib/Data/List/SignVariations.lean)
-- `tactics-meta-infrastructure`: [`SturmTarskiBackport/TauCeti/Data/Finset/Jumps.lean`](https://github.com/bocowgill/uniform-nash-spline-certificates/blob/421f1479304b5a63509301e69644f2c89c941820/SturmTarskiBackport/TauCeti/Data/Finset/Jumps.lean)
-- `tactics-meta-infrastructure`: [`SturmTarskiBackport/TauCeti/Data/List/SignVariations.lean`](https://github.com/bocowgill/uniform-nash-spline-certificates/blob/421f1479304b5a63509301e69644f2c89c941820/SturmTarskiBackport/TauCeti/Data/List/SignVariations.lean)
+- `algebra`: [`SturmTarskiBackport/Mathlib/Algebra/Polynomial/Sturm/Sequence.lean`](https://github.com/bocowgill/uniform-nash-spline-certificates/blob/cd8937928432b38ed77a3a58256db0c1c8c229d1/SturmTarskiBackport/Mathlib/Algebra/Polynomial/Sturm/Sequence.lean)
+- `algebra`: [`SturmTarskiBackport/TauCeti/Algebra/BigOperators/Finset/Filter.lean`](https://github.com/bocowgill/uniform-nash-spline-certificates/blob/cd8937928432b38ed77a3a58256db0c1c8c229d1/SturmTarskiBackport/TauCeti/Algebra/BigOperators/Finset/Filter.lean)
+- `algebra`: [`SturmTarskiBackport/TauCeti/Algebra/Polynomial/Eval/Infinity.lean`](https://github.com/bocowgill/uniform-nash-spline-certificates/blob/cd8937928432b38ed77a3a58256db0c1c8c229d1/SturmTarskiBackport/TauCeti/Algebra/Polynomial/Eval/Infinity.lean)
+- `information-game-theory`: [`DeterministicGame/ActualDiscountSchedule.lean`](https://github.com/bocowgill/uniform-nash-spline-certificates/blob/cd8937928432b38ed77a3a58256db0c1c8c229d1/DeterministicGame/ActualDiscountSchedule.lean)
+- `information-game-theory`: [`DeterministicGame/AdaptiveAccounts.lean`](https://github.com/bocowgill/uniform-nash-spline-certificates/blob/cd8937928432b38ed77a3a58256db0c1c8c229d1/DeterministicGame/AdaptiveAccounts.lean)
+- `information-game-theory`: [`DeterministicGame/AdaptiveActionLaw.lean`](https://github.com/bocowgill/uniform-nash-spline-certificates/blob/cd8937928432b38ed77a3a58256db0c1c8c229d1/DeterministicGame/AdaptiveActionLaw.lean)
+- `number-theory`: [`CertificatePayoffs/QuadraticJet.lean`](https://github.com/bocowgill/uniform-nash-spline-certificates/blob/cd8937928432b38ed77a3a58256db0c1c8c229d1/CertificatePayoffs/QuadraticJet.lean)
+- `number-theory`: [`DeterministicGame/SquaredPatchPartition.lean`](https://github.com/bocowgill/uniform-nash-spline-certificates/blob/cd8937928432b38ed77a3a58256db0c1c8c229d1/DeterministicGame/SquaredPatchPartition.lean)
+- `optimization-numerical`: [`CertificatePayoffs/AllInitialStates.lean`](https://github.com/bocowgill/uniform-nash-spline-certificates/blob/cd8937928432b38ed77a3a58256db0c1c8c229d1/CertificatePayoffs/AllInitialStates.lean)
+- `optimization-numerical`: [`CertificatePayoffs/CardinalSpline.lean`](https://github.com/bocowgill/uniform-nash-spline-certificates/blob/cd8937928432b38ed77a3a58256db0c1c8c229d1/CertificatePayoffs/CardinalSpline.lean)
+- `optimization-numerical`: [`CertificatePayoffs/FinalEquivalence.lean`](https://github.com/bocowgill/uniform-nash-spline-certificates/blob/cd8937928432b38ed77a3a58256db0c1c8c229d1/CertificatePayoffs/FinalEquivalence.lean)
+- `probability-statistics`: [`DeterministicGame/FiniteMarkovPotential.lean`](https://github.com/bocowgill/uniform-nash-spline-certificates/blob/cd8937928432b38ed77a3a58256db0c1c8c229d1/DeterministicGame/FiniteMarkovPotential.lean)
+- `probability-statistics`: [`FormalConjecturesForMathlib/Probability/BoundedPayoffs.lean`](https://github.com/bocowgill/uniform-nash-spline-certificates/blob/cd8937928432b38ed77a3a58256db0c1c8c229d1/FormalConjecturesForMathlib/Probability/BoundedPayoffs.lean)
+- `tactics-meta-infrastructure`: [`SturmTarskiBackport/Mathlib/Data/List/SignVariations.lean`](https://github.com/bocowgill/uniform-nash-spline-certificates/blob/cd8937928432b38ed77a3a58256db0c1c8c229d1/SturmTarskiBackport/Mathlib/Data/List/SignVariations.lean)
+- `tactics-meta-infrastructure`: [`SturmTarskiBackport/TauCeti/Data/Finset/Jumps.lean`](https://github.com/bocowgill/uniform-nash-spline-certificates/blob/cd8937928432b38ed77a3a58256db0c1c8c229d1/SturmTarskiBackport/TauCeti/Data/Finset/Jumps.lean)
+- `tactics-meta-infrastructure`: [`SturmTarskiBackport/TauCeti/Data/List/SignVariations.lean`](https://github.com/bocowgill/uniform-nash-spline-certificates/blob/cd8937928432b38ed77a3a58256db0c1c8c229d1/SturmTarskiBackport/TauCeti/Data/List/SignVariations.lean)

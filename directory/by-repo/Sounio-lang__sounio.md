@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Sounio-lang/sounio
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d1dfa11a9bc3d4189dd03fc78baa45625626835d`
-- **Formal Proof Files:** `533` (out of `25,738` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `5cb37ed547cb6cfb1b318afded1c3c93fc811bc7`
+- **Formal Proof Files:** `533` (out of `25,770` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Sounio-lang__sounio.jsonl.gz` (6.7 KB)
-- **Upstream Git Size:** `1.90 GB` | **Stars:** `13` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T17:55:19Z`
+- **Upstream Git Size:** `1.91 GB` | **Stars:** `13` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T05:54:24Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -62,21 +62,21 @@ python3 scripts/gigalean.py fetch Sounio-lang/sounio --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`formal/N26GroupModel.lean`](https://github.com/Sounio-lang/sounio/blob/d1dfa11a9bc3d4189dd03fc78baa45625626835d/formal/N26GroupModel.lean)
-- `algebra`: [`formal/OctonionAlgebra.lean`](https://github.com/Sounio-lang/sounio/blob/d1dfa11a9bc3d4189dd03fc78baa45625626835d/formal/OctonionAlgebra.lean)
-- `algebra`: [`formal/lean4/SounioCompositionAlgebra.lean`](https://github.com/Sounio-lang/sounio/blob/d1dfa11a9bc3d4189dd03fc78baa45625626835d/formal/lean4/SounioCompositionAlgebra.lean)
-- `algebraic-geometry`: [`formal/lean4/SounioZeroDivisorBridge.lean`](https://github.com/Sounio-lang/sounio/blob/d1dfa11a9bc3d4189dd03fc78baa45625626835d/formal/lean4/SounioZeroDivisorBridge.lean)
-- `analysis`: [`formal/lean4/SounioPireusAnalyticActionClosure.lean`](https://github.com/Sounio-lang/sounio/blob/d1dfa11a9bc3d4189dd03fc78baa45625626835d/formal/lean4/SounioPireusAnalyticActionClosure.lean)
-- `analysis`: [`formal/lean4/SounioPireusAnalyticActionClosureAxiomAudit.lean`](https://github.com/Sounio-lang/sounio/blob/d1dfa11a9bc3d4189dd03fc78baa45625626835d/formal/lean4/SounioPireusAnalyticActionClosureAxiomAudit.lean)
-- `analysis`: [`formal/lean4/SounioPireusGL4AnalyticActionCensus.lean`](https://github.com/Sounio-lang/sounio/blob/d1dfa11a9bc3d4189dd03fc78baa45625626835d/formal/lean4/SounioPireusGL4AnalyticActionCensus.lean)
-- `category-theory`: [`formal/lean4/SounioSkewCategory.lean`](https://github.com/Sounio-lang/sounio/blob/d1dfa11a9bc3d4189dd03fc78baa45625626835d/formal/lean4/SounioSkewCategory.lean)
-- `combinatorics`: [`formal/OctonionGraph.lean`](https://github.com/Sounio-lang/sounio/blob/d1dfa11a9bc3d4189dd03fc78baa45625626835d/formal/OctonionGraph.lean)
-- `combinatorics`: [`formal/Scheduler/PortMatchingSound.lean`](https://github.com/Sounio-lang/sounio/blob/d1dfa11a9bc3d4189dd03fc78baa45625626835d/formal/Scheduler/PortMatchingSound.lean)
-- `combinatorics`: [`formal/lean4/SounioErdos90PlanarLowerBound.lean`](https://github.com/Sounio-lang/sounio/blob/d1dfa11a9bc3d4189dd03fc78baa45625626835d/formal/lean4/SounioErdos90PlanarLowerBound.lean)
-- `computer-science-verification`: [`formal/Bootstrap/SporosX1FinalParser.lean`](https://github.com/Sounio-lang/sounio/blob/d1dfa11a9bc3d4189dd03fc78baa45625626835d/formal/Bootstrap/SporosX1FinalParser.lean)
-- `computer-science-verification`: [`formal/Sporos/Bytecode.lean`](https://github.com/Sounio-lang/sounio/blob/d1dfa11a9bc3d4189dd03fc78baa45625626835d/formal/Sporos/Bytecode.lean)
-- `computer-science-verification`: [`formal/Sporos/DagHash.lean`](https://github.com/Sounio-lang/sounio/blob/d1dfa11a9bc3d4189dd03fc78baa45625626835d/formal/Sporos/DagHash.lean)
-- `geometry-topology`: [`formal/SCInformationAffine.lean`](https://github.com/Sounio-lang/sounio/blob/d1dfa11a9bc3d4189dd03fc78baa45625626835d/formal/SCInformationAffine.lean)
-- `geometry-topology`: [`formal/SCReversibleAffineDoob.lean`](https://github.com/Sounio-lang/sounio/blob/d1dfa11a9bc3d4189dd03fc78baa45625626835d/formal/SCReversibleAffineDoob.lean)
-- `hardware-circuits-zk`: [`formal/SCInformationPipeline.lean`](https://github.com/Sounio-lang/sounio/blob/d1dfa11a9bc3d4189dd03fc78baa45625626835d/formal/SCInformationPipeline.lean)
-- `hardware-circuits-zk`: [`formal/SCSpatialReproducibleFpga.lean`](https://github.com/Sounio-lang/sounio/blob/d1dfa11a9bc3d4189dd03fc78baa45625626835d/formal/SCSpatialReproducibleFpga.lean)
+- `algebra`: [`formal/N26GroupModel.lean`](https://github.com/Sounio-lang/sounio/blob/5cb37ed547cb6cfb1b318afded1c3c93fc811bc7/formal/N26GroupModel.lean)
+- `algebra`: [`formal/OctonionAlgebra.lean`](https://github.com/Sounio-lang/sounio/blob/5cb37ed547cb6cfb1b318afded1c3c93fc811bc7/formal/OctonionAlgebra.lean)
+- `algebra`: [`formal/lean4/SounioCompositionAlgebra.lean`](https://github.com/Sounio-lang/sounio/blob/5cb37ed547cb6cfb1b318afded1c3c93fc811bc7/formal/lean4/SounioCompositionAlgebra.lean)
+- `algebraic-geometry`: [`formal/lean4/SounioZeroDivisorBridge.lean`](https://github.com/Sounio-lang/sounio/blob/5cb37ed547cb6cfb1b318afded1c3c93fc811bc7/formal/lean4/SounioZeroDivisorBridge.lean)
+- `analysis`: [`formal/lean4/SounioPireusAnalyticActionClosure.lean`](https://github.com/Sounio-lang/sounio/blob/5cb37ed547cb6cfb1b318afded1c3c93fc811bc7/formal/lean4/SounioPireusAnalyticActionClosure.lean)
+- `analysis`: [`formal/lean4/SounioPireusAnalyticActionClosureAxiomAudit.lean`](https://github.com/Sounio-lang/sounio/blob/5cb37ed547cb6cfb1b318afded1c3c93fc811bc7/formal/lean4/SounioPireusAnalyticActionClosureAxiomAudit.lean)
+- `analysis`: [`formal/lean4/SounioPireusGL4AnalyticActionCensus.lean`](https://github.com/Sounio-lang/sounio/blob/5cb37ed547cb6cfb1b318afded1c3c93fc811bc7/formal/lean4/SounioPireusGL4AnalyticActionCensus.lean)
+- `category-theory`: [`formal/lean4/SounioSkewCategory.lean`](https://github.com/Sounio-lang/sounio/blob/5cb37ed547cb6cfb1b318afded1c3c93fc811bc7/formal/lean4/SounioSkewCategory.lean)
+- `combinatorics`: [`formal/OctonionGraph.lean`](https://github.com/Sounio-lang/sounio/blob/5cb37ed547cb6cfb1b318afded1c3c93fc811bc7/formal/OctonionGraph.lean)
+- `combinatorics`: [`formal/Scheduler/PortMatchingSound.lean`](https://github.com/Sounio-lang/sounio/blob/5cb37ed547cb6cfb1b318afded1c3c93fc811bc7/formal/Scheduler/PortMatchingSound.lean)
+- `combinatorics`: [`formal/lean4/SounioErdos90PlanarLowerBound.lean`](https://github.com/Sounio-lang/sounio/blob/5cb37ed547cb6cfb1b318afded1c3c93fc811bc7/formal/lean4/SounioErdos90PlanarLowerBound.lean)
+- `computer-science-verification`: [`formal/Bootstrap/SporosX1FinalParser.lean`](https://github.com/Sounio-lang/sounio/blob/5cb37ed547cb6cfb1b318afded1c3c93fc811bc7/formal/Bootstrap/SporosX1FinalParser.lean)
+- `computer-science-verification`: [`formal/Sporos/Bytecode.lean`](https://github.com/Sounio-lang/sounio/blob/5cb37ed547cb6cfb1b318afded1c3c93fc811bc7/formal/Sporos/Bytecode.lean)
+- `computer-science-verification`: [`formal/Sporos/DagHash.lean`](https://github.com/Sounio-lang/sounio/blob/5cb37ed547cb6cfb1b318afded1c3c93fc811bc7/formal/Sporos/DagHash.lean)
+- `geometry-topology`: [`formal/SCInformationAffine.lean`](https://github.com/Sounio-lang/sounio/blob/5cb37ed547cb6cfb1b318afded1c3c93fc811bc7/formal/SCInformationAffine.lean)
+- `geometry-topology`: [`formal/SCReversibleAffineDoob.lean`](https://github.com/Sounio-lang/sounio/blob/5cb37ed547cb6cfb1b318afded1c3c93fc811bc7/formal/SCReversibleAffineDoob.lean)
+- `hardware-circuits-zk`: [`formal/SCInformationPipeline.lean`](https://github.com/Sounio-lang/sounio/blob/5cb37ed547cb6cfb1b318afded1c3c93fc811bc7/formal/SCInformationPipeline.lean)
+- `hardware-circuits-zk`: [`formal/SCSpatialReproducibleFpga.lean`](https://github.com/Sounio-lang/sounio/blob/5cb37ed547cb6cfb1b318afded1c3c93fc811bc7/formal/SCSpatialReproducibleFpga.lean)

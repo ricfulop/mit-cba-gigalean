@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover-community/mathlib4
 - **Tier:** [`core-foundation`](../by-tier/core-foundation.md) | **Trust:** `verified_core` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `7fc2a8477b1fbe046ef0c3cdcaba64181e414af1`
-- **Formal Proof Files:** `9,416` (out of `9,587` total files; `truncated: false`)
+- **Pinned Commit (`master`):** `14f472b8ca354627facb3b17829f7e8cc223205c`
+- **Formal Proof Files:** `9,417` (out of `9,588` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__mathlib4.jsonl.gz` (111.0 KB)
-- **Upstream Git Size:** `528.09 MB` | **Stars:** `4,910` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-24T19:16:31Z`
+- **Upstream Git Size:** `528.37 MB` | **Stars:** `4,913` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-25T04:54:22Z`
 - **Notes:** Canonical community mathematical library for Lean 4 (Layer 1 foundation).
 
 ## Agent Commands
@@ -22,7 +22,7 @@ python3 scripts/gigalean.py fetch leanprover-community/mathlib4 --dest .cache/ch
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 1,733 |
 | [`category-theory`](../by-domain/category-theory.md) | 1,184 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 1,057 |
-| [`analysis`](../by-domain/analysis.md) | 841 |
+| [`analysis`](../by-domain/analysis.md) | 842 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 450 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 382 |
 | [`number-theory`](../by-domain/number-theory.md) | 266 |
@@ -39,7 +39,7 @@ python3 scripts/gigalean.py fetch leanprover-community/mathlib4 --dest .cache/ch
 |---|---|---:|
 | `algebra` | `Algebra` | 1,416 |
 | `category-theory` | `CategoryTheory` | 1,141 |
-| `analysis` | `Analysis` | 838 |
+| `analysis` | `Analysis` | 839 |
 | `algebra` | `RingTheory` | 737 |
 | `geometry-topology` | `Topology` | 712 |
 | `tactics-meta-infrastructure` | `Data` | 647 |
@@ -60,21 +60,21 @@ python3 scripts/gigalean.py fetch leanprover-community/mathlib4 --dest .cache/ch
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Counterexamples/DimensionPolynomial.lean`](https://github.com/leanprover-community/mathlib4/blob/7fc2a8477b1fbe046ef0c3cdcaba64181e414af1/Counterexamples/DimensionPolynomial.lean)
-- `algebra`: [`Counterexamples/InvertibleModuleNotIdeal.lean`](https://github.com/leanprover-community/mathlib4/blob/7fc2a8477b1fbe046ef0c3cdcaba64181e414af1/Counterexamples/InvertibleModuleNotIdeal.lean)
-- `algebra`: [`Counterexamples/OrderedCancelAddCommMonoidWithBounds.lean`](https://github.com/leanprover-community/mathlib4/blob/7fc2a8477b1fbe046ef0c3cdcaba64181e414af1/Counterexamples/OrderedCancelAddCommMonoidWithBounds.lean)
-- `algebraic-geometry`: [`Counterexamples/GrothendieckPower.lean`](https://github.com/leanprover-community/mathlib4/blob/7fc2a8477b1fbe046ef0c3cdcaba64181e414af1/Counterexamples/GrothendieckPower.lean)
-- `algebraic-geometry`: [`Mathlib/AlgebraicGeometry/AffineScheme.lean`](https://github.com/leanprover-community/mathlib4/blob/7fc2a8477b1fbe046ef0c3cdcaba64181e414af1/Mathlib/AlgebraicGeometry/AffineScheme.lean)
-- `algebraic-geometry`: [`Mathlib/AlgebraicGeometry/AffineSpace.lean`](https://github.com/leanprover-community/mathlib4/blob/7fc2a8477b1fbe046ef0c3cdcaba64181e414af1/Mathlib/AlgebraicGeometry/AffineSpace.lean)
-- `analysis`: [`Mathlib/Analysis/AbsoluteValue/Equivalence.lean`](https://github.com/leanprover-community/mathlib4/blob/7fc2a8477b1fbe046ef0c3cdcaba64181e414af1/Mathlib/Analysis/AbsoluteValue/Equivalence.lean)
-- `analysis`: [`Mathlib/Analysis/Analytic/Basic.lean`](https://github.com/leanprover-community/mathlib4/blob/7fc2a8477b1fbe046ef0c3cdcaba64181e414af1/Mathlib/Analysis/Analytic/Basic.lean)
-- `analysis`: [`Mathlib/Analysis/Analytic/Binomial.lean`](https://github.com/leanprover-community/mathlib4/blob/7fc2a8477b1fbe046ef0c3cdcaba64181e414af1/Mathlib/Analysis/Analytic/Binomial.lean)
-- `category-theory`: [`Mathlib/CategoryTheory/Abelian/Basic.lean`](https://github.com/leanprover-community/mathlib4/blob/7fc2a8477b1fbe046ef0c3cdcaba64181e414af1/Mathlib/CategoryTheory/Abelian/Basic.lean)
-- `category-theory`: [`Mathlib/CategoryTheory/Abelian/CommSq.lean`](https://github.com/leanprover-community/mathlib4/blob/7fc2a8477b1fbe046ef0c3cdcaba64181e414af1/Mathlib/CategoryTheory/Abelian/CommSq.lean)
-- `category-theory`: [`Mathlib/CategoryTheory/Abelian/DiagramLemmas/Four.lean`](https://github.com/leanprover-community/mathlib4/blob/7fc2a8477b1fbe046ef0c3cdcaba64181e414af1/Mathlib/CategoryTheory/Abelian/DiagramLemmas/Four.lean)
-- `combinatorics`: [`Archive/Wiedijk100Theorems/FriendshipGraphs.lean`](https://github.com/leanprover-community/mathlib4/blob/7fc2a8477b1fbe046ef0c3cdcaba64181e414af1/Archive/Wiedijk100Theorems/FriendshipGraphs.lean)
-- `combinatorics`: [`Counterexamples/SeminormLatticeNotDistrib.lean`](https://github.com/leanprover-community/mathlib4/blob/7fc2a8477b1fbe046ef0c3cdcaba64181e414af1/Counterexamples/SeminormLatticeNotDistrib.lean)
-- `combinatorics`: [`Mathlib/Combinatorics/Additive/AP/Three/Behrend.lean`](https://github.com/leanprover-community/mathlib4/blob/7fc2a8477b1fbe046ef0c3cdcaba64181e414af1/Mathlib/Combinatorics/Additive/AP/Three/Behrend.lean)
-- `computer-science-verification`: [`Mathlib/Computability/Ackermann.lean`](https://github.com/leanprover-community/mathlib4/blob/7fc2a8477b1fbe046ef0c3cdcaba64181e414af1/Mathlib/Computability/Ackermann.lean)
-- `computer-science-verification`: [`Mathlib/Computability/AkraBazzi/AkraBazzi.lean`](https://github.com/leanprover-community/mathlib4/blob/7fc2a8477b1fbe046ef0c3cdcaba64181e414af1/Mathlib/Computability/AkraBazzi/AkraBazzi.lean)
-- `computer-science-verification`: [`Mathlib/Computability/AkraBazzi/GrowsPolynomially.lean`](https://github.com/leanprover-community/mathlib4/blob/7fc2a8477b1fbe046ef0c3cdcaba64181e414af1/Mathlib/Computability/AkraBazzi/GrowsPolynomially.lean)
+- `algebra`: [`Counterexamples/DimensionPolynomial.lean`](https://github.com/leanprover-community/mathlib4/blob/14f472b8ca354627facb3b17829f7e8cc223205c/Counterexamples/DimensionPolynomial.lean)
+- `algebra`: [`Counterexamples/InvertibleModuleNotIdeal.lean`](https://github.com/leanprover-community/mathlib4/blob/14f472b8ca354627facb3b17829f7e8cc223205c/Counterexamples/InvertibleModuleNotIdeal.lean)
+- `algebra`: [`Counterexamples/OrderedCancelAddCommMonoidWithBounds.lean`](https://github.com/leanprover-community/mathlib4/blob/14f472b8ca354627facb3b17829f7e8cc223205c/Counterexamples/OrderedCancelAddCommMonoidWithBounds.lean)
+- `algebraic-geometry`: [`Counterexamples/GrothendieckPower.lean`](https://github.com/leanprover-community/mathlib4/blob/14f472b8ca354627facb3b17829f7e8cc223205c/Counterexamples/GrothendieckPower.lean)
+- `algebraic-geometry`: [`Mathlib/AlgebraicGeometry/AffineScheme.lean`](https://github.com/leanprover-community/mathlib4/blob/14f472b8ca354627facb3b17829f7e8cc223205c/Mathlib/AlgebraicGeometry/AffineScheme.lean)
+- `algebraic-geometry`: [`Mathlib/AlgebraicGeometry/AffineSpace.lean`](https://github.com/leanprover-community/mathlib4/blob/14f472b8ca354627facb3b17829f7e8cc223205c/Mathlib/AlgebraicGeometry/AffineSpace.lean)
+- `analysis`: [`Mathlib/Analysis/AbsoluteValue/Equivalence.lean`](https://github.com/leanprover-community/mathlib4/blob/14f472b8ca354627facb3b17829f7e8cc223205c/Mathlib/Analysis/AbsoluteValue/Equivalence.lean)
+- `analysis`: [`Mathlib/Analysis/Analytic/Basic.lean`](https://github.com/leanprover-community/mathlib4/blob/14f472b8ca354627facb3b17829f7e8cc223205c/Mathlib/Analysis/Analytic/Basic.lean)
+- `analysis`: [`Mathlib/Analysis/Analytic/Binomial.lean`](https://github.com/leanprover-community/mathlib4/blob/14f472b8ca354627facb3b17829f7e8cc223205c/Mathlib/Analysis/Analytic/Binomial.lean)
+- `category-theory`: [`Mathlib/CategoryTheory/Abelian/Basic.lean`](https://github.com/leanprover-community/mathlib4/blob/14f472b8ca354627facb3b17829f7e8cc223205c/Mathlib/CategoryTheory/Abelian/Basic.lean)
+- `category-theory`: [`Mathlib/CategoryTheory/Abelian/CommSq.lean`](https://github.com/leanprover-community/mathlib4/blob/14f472b8ca354627facb3b17829f7e8cc223205c/Mathlib/CategoryTheory/Abelian/CommSq.lean)
+- `category-theory`: [`Mathlib/CategoryTheory/Abelian/DiagramLemmas/Four.lean`](https://github.com/leanprover-community/mathlib4/blob/14f472b8ca354627facb3b17829f7e8cc223205c/Mathlib/CategoryTheory/Abelian/DiagramLemmas/Four.lean)
+- `combinatorics`: [`Archive/Wiedijk100Theorems/FriendshipGraphs.lean`](https://github.com/leanprover-community/mathlib4/blob/14f472b8ca354627facb3b17829f7e8cc223205c/Archive/Wiedijk100Theorems/FriendshipGraphs.lean)
+- `combinatorics`: [`Counterexamples/SeminormLatticeNotDistrib.lean`](https://github.com/leanprover-community/mathlib4/blob/14f472b8ca354627facb3b17829f7e8cc223205c/Counterexamples/SeminormLatticeNotDistrib.lean)
+- `combinatorics`: [`Mathlib/Combinatorics/Additive/AP/Three/Behrend.lean`](https://github.com/leanprover-community/mathlib4/blob/14f472b8ca354627facb3b17829f7e8cc223205c/Mathlib/Combinatorics/Additive/AP/Three/Behrend.lean)
+- `computer-science-verification`: [`Mathlib/Computability/Ackermann.lean`](https://github.com/leanprover-community/mathlib4/blob/14f472b8ca354627facb3b17829f7e8cc223205c/Mathlib/Computability/Ackermann.lean)
+- `computer-science-verification`: [`Mathlib/Computability/AkraBazzi/AkraBazzi.lean`](https://github.com/leanprover-community/mathlib4/blob/14f472b8ca354627facb3b17829f7e8cc223205c/Mathlib/Computability/AkraBazzi/AkraBazzi.lean)
+- `computer-science-verification`: [`Mathlib/Computability/AkraBazzi/GrowsPolynomially.lean`](https://github.com/leanprover-community/mathlib4/blob/14f472b8ca354627facb3b17829f7e8cc223205c/Mathlib/Computability/AkraBazzi/GrowsPolynomially.lean)

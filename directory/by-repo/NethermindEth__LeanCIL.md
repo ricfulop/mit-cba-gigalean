@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c0e6d185186cccf398ba25e630d18fcc25e82624`
 - **Formal Proof Files:** `840` (out of `1,482` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/NethermindEth__LeanCIL.jsonl.gz` (9.3 KB)
-- **Upstream Git Size:** `21.66 MB` | **Stars:** `146` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `21.66 MB` | **Stars:** `147` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-19T15:43:28Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

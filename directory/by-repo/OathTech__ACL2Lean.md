@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `238` (out of `594` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/OathTech__ACL2Lean.jsonl.gz` (3.0 KB)
 - **Upstream Git Size:** `12.50 MB` | **Stars:** `13` | **License:** `BSD-3-Clause`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-24T18:04:36Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T04:25:45Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

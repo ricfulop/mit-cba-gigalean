@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ejgallego/lean-fir
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1171675da4622e19fbbc900406456539c9c9c88b`
-- **Formal Proof Files:** `622` (out of `1,480` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/ejgallego__lean-fir.jsonl.gz` (7.5 KB)
-- **Upstream Git Size:** `27.59 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-24T18:46:16Z`
+- **Pinned Commit (`main`):** `31715269bec16db2b8788b0427a5be0270ad794e`
+- **Formal Proof Files:** `712` (out of `1,577` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/ejgallego__lean-fir.jsonl.gz` (8.4 KB)
+- **Upstream Git Size:** `19.60 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-25T03:06:23Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -18,10 +18,10 @@ python3 scripts/gigalean.py fetch ejgallego/lean-fir --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 376 |
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 228 |
-| [`algebra`](../by-domain/algebra.md) | 8 |
-| [`information-game-theory`](../by-domain/information-game-theory.md) | 5 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 461 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 231 |
+| [`algebra`](../by-domain/algebra.md) | 9 |
+| [`information-game-theory`](../by-domain/information-game-theory.md) | 6 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 3 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 1 |
 | [`number-theory`](../by-domain/number-theory.md) | 1 |
@@ -29,14 +29,14 @@ python3 scripts/gigalean.py fetch ejgallego/lean-fir --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `integration` | 265 |
-| `computer-science-verification` | `Fir` | 198 |
+| `formalized-papers-general` | `integration` | 348 |
+| `computer-science-verification` | `Fir` | 201 |
 | `formalized-papers-general` | `Fir` | 77 |
 | `computer-science-verification` | `integration` | 27 |
 | `formalized-papers-general` | `blueprint` | 19 |
-| `algebra` | `integration` | 7 |
+| `algebra` | `integration` | 8 |
+| `formalized-papers-general` | `bugs` | 7 |
 | `formalized-papers-general` | `Root` | 6 |
-| `formalized-papers-general` | `bugs` | 5 |
 | `information-game-theory` | `integration` | 5 |
 | `formalized-papers-general` | `tooling` | 3 |
 | `computer-science-verification` | `Root` | 2 |
@@ -46,24 +46,25 @@ python3 scripts/gigalean.py fetch ejgallego/lean-fir --dest .cache/checkouts
 | `measure-dynamics` | `Fir` | 1 |
 | `number-theory` | `Fir` | 1 |
 | `computer-science-verification` | `blueprint` | 1 |
+| `information-game-theory` | `bugs` | 1 |
 | `formalized-papers-general` | `scripts` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Fir/LeanIR/Spec/OwnershipFields.lean`](https://github.com/ejgallego/lean-fir/blob/1171675da4622e19fbbc900406456539c9c9c88b/Fir/LeanIR/Spec/OwnershipFields.lean)
-- `algebra`: [`integration/talos/FirTalos/HostedReadModule.lean`](https://github.com/ejgallego/lean-fir/blob/1171675da4622e19fbbc900406456539c9c9c88b/integration/talos/FirTalos/HostedReadModule.lean)
-- `algebra`: [`integration/talos/FirTalos/HostedScalarModule.lean`](https://github.com/ejgallego/lean-fir/blob/1171675da4622e19fbbc900406456539c9c9c88b/integration/talos/FirTalos/HostedScalarModule.lean)
-- `computer-science-verification`: [`Fir/Compiler/ArrayDefaultLoan.lean`](https://github.com/ejgallego/lean-fir/blob/1171675da4622e19fbbc900406456539c9c9c88b/Fir/Compiler/ArrayDefaultLoan.lean)
-- `computer-science-verification`: [`Fir/Compiler/ArrayHost.lean`](https://github.com/ejgallego/lean-fir/blob/1171675da4622e19fbbc900406456539c9c9c88b/Fir/Compiler/ArrayHost.lean)
-- `computer-science-verification`: [`Fir/Compiler/ArrayHostProbes.lean`](https://github.com/ejgallego/lean-fir/blob/1171675da4622e19fbbc900406456539c9c9c88b/Fir/Compiler/ArrayHostProbes.lean)
-- `formalized-papers-general`: [`Fir.lean`](https://github.com/ejgallego/lean-fir/blob/1171675da4622e19fbbc900406456539c9c9c88b/Fir.lean)
-- `formalized-papers-general`: [`Fir/LeanIR.lean`](https://github.com/ejgallego/lean-fir/blob/1171675da4622e19fbbc900406456539c9c9c88b/Fir/LeanIR.lean)
-- `formalized-papers-general`: [`Fir/LeanIR/Arch.lean`](https://github.com/ejgallego/lean-fir/blob/1171675da4622e19fbbc900406456539c9c9c88b/Fir/LeanIR/Arch.lean)
-- `hardware-circuits-zk`: [`Fir/LeanIR/Pipeline.lean`](https://github.com/ejgallego/lean-fir/blob/1171675da4622e19fbbc900406456539c9c9c88b/Fir/LeanIR/Pipeline.lean)
-- `hardware-circuits-zk`: [`integration/talos/FirTalos/ConcreteReturnOnlyPipeline.lean`](https://github.com/ejgallego/lean-fir/blob/1171675da4622e19fbbc900406456539c9c9c88b/integration/talos/FirTalos/ConcreteReturnOnlyPipeline.lean)
-- `hardware-circuits-zk`: [`integration/talos/FirTalos/ConcreteSupportedPipeline.lean`](https://github.com/ejgallego/lean-fir/blob/1171675da4622e19fbbc900406456539c9c9c88b/integration/talos/FirTalos/ConcreteSupportedPipeline.lean)
-- `information-game-theory`: [`integration/talos/FirTalos/ConcreteReuseCapacityCacheCorrectness.lean`](https://github.com/ejgallego/lean-fir/blob/1171675da4622e19fbbc900406456539c9c9c88b/integration/talos/FirTalos/ConcreteReuseCapacityCacheCorrectness.lean)
-- `information-game-theory`: [`integration/talos/FirTalos/ConcreteReuseCapacityCallCorrectness.lean`](https://github.com/ejgallego/lean-fir/blob/1171675da4622e19fbbc900406456539c9c9c88b/integration/talos/FirTalos/ConcreteReuseCapacityCallCorrectness.lean)
-- `information-game-theory`: [`integration/talos/FirTalos/ConcreteReuseCapacityCorrectness.lean`](https://github.com/ejgallego/lean-fir/blob/1171675da4622e19fbbc900406456539c9c9c88b/integration/talos/FirTalos/ConcreteReuseCapacityCorrectness.lean)
-- `measure-dynamics`: [`Fir/LeanIR/Spec/OwnershipFlow.lean`](https://github.com/ejgallego/lean-fir/blob/1171675da4622e19fbbc900406456539c9c9c88b/Fir/LeanIR/Spec/OwnershipFlow.lean)
-- `number-theory`: [`Fir/Wasm/Emit/ResidentNatArithmetic.lean`](https://github.com/ejgallego/lean-fir/blob/1171675da4622e19fbbc900406456539c9c9c88b/Fir/Wasm/Emit/ResidentNatArithmetic.lean)
+- `algebra`: [`Fir/LeanIR/Spec/OwnershipFields.lean`](https://github.com/ejgallego/lean-fir/blob/31715269bec16db2b8788b0427a5be0270ad794e/Fir/LeanIR/Spec/OwnershipFields.lean)
+- `algebra`: [`integration/talos/FirTalos/HostedClosureFields.lean`](https://github.com/ejgallego/lean-fir/blob/31715269bec16db2b8788b0427a5be0270ad794e/integration/talos/FirTalos/HostedClosureFields.lean)
+- `algebra`: [`integration/talos/FirTalos/HostedReadModule.lean`](https://github.com/ejgallego/lean-fir/blob/31715269bec16db2b8788b0427a5be0270ad794e/integration/talos/FirTalos/HostedReadModule.lean)
+- `computer-science-verification`: [`Fir/Compiler/ArrayDefaultLoan.lean`](https://github.com/ejgallego/lean-fir/blob/31715269bec16db2b8788b0427a5be0270ad794e/Fir/Compiler/ArrayDefaultLoan.lean)
+- `computer-science-verification`: [`Fir/Compiler/ArrayHost.lean`](https://github.com/ejgallego/lean-fir/blob/31715269bec16db2b8788b0427a5be0270ad794e/Fir/Compiler/ArrayHost.lean)
+- `computer-science-verification`: [`Fir/Compiler/ArrayHostProbes.lean`](https://github.com/ejgallego/lean-fir/blob/31715269bec16db2b8788b0427a5be0270ad794e/Fir/Compiler/ArrayHostProbes.lean)
+- `formalized-papers-general`: [`Fir.lean`](https://github.com/ejgallego/lean-fir/blob/31715269bec16db2b8788b0427a5be0270ad794e/Fir.lean)
+- `formalized-papers-general`: [`Fir/LeanIR.lean`](https://github.com/ejgallego/lean-fir/blob/31715269bec16db2b8788b0427a5be0270ad794e/Fir/LeanIR.lean)
+- `formalized-papers-general`: [`Fir/LeanIR/Arch.lean`](https://github.com/ejgallego/lean-fir/blob/31715269bec16db2b8788b0427a5be0270ad794e/Fir/LeanIR/Arch.lean)
+- `hardware-circuits-zk`: [`Fir/LeanIR/Pipeline.lean`](https://github.com/ejgallego/lean-fir/blob/31715269bec16db2b8788b0427a5be0270ad794e/Fir/LeanIR/Pipeline.lean)
+- `hardware-circuits-zk`: [`integration/talos/FirTalos/ConcreteReturnOnlyPipeline.lean`](https://github.com/ejgallego/lean-fir/blob/31715269bec16db2b8788b0427a5be0270ad794e/integration/talos/FirTalos/ConcreteReturnOnlyPipeline.lean)
+- `hardware-circuits-zk`: [`integration/talos/FirTalos/ConcreteSupportedPipeline.lean`](https://github.com/ejgallego/lean-fir/blob/31715269bec16db2b8788b0427a5be0270ad794e/integration/talos/FirTalos/ConcreteSupportedPipeline.lean)
+- `information-game-theory`: [`bugs/repro/ArrayCapacityCharge.lean`](https://github.com/ejgallego/lean-fir/blob/31715269bec16db2b8788b0427a5be0270ad794e/bugs/repro/ArrayCapacityCharge.lean)
+- `information-game-theory`: [`integration/talos/FirTalos/ConcreteReuseCapacityCacheCorrectness.lean`](https://github.com/ejgallego/lean-fir/blob/31715269bec16db2b8788b0427a5be0270ad794e/integration/talos/FirTalos/ConcreteReuseCapacityCacheCorrectness.lean)
+- `information-game-theory`: [`integration/talos/FirTalos/ConcreteReuseCapacityCallCorrectness.lean`](https://github.com/ejgallego/lean-fir/blob/31715269bec16db2b8788b0427a5be0270ad794e/integration/talos/FirTalos/ConcreteReuseCapacityCallCorrectness.lean)
+- `measure-dynamics`: [`Fir/LeanIR/Spec/OwnershipFlow.lean`](https://github.com/ejgallego/lean-fir/blob/31715269bec16db2b8788b0427a5be0270ad794e/Fir/LeanIR/Spec/OwnershipFlow.lean)
+- `number-theory`: [`Fir/Wasm/Emit/ResidentNatArithmetic.lean`](https://github.com/ejgallego/lean-fir/blob/31715269bec16db2b8788b0427a5be0270ad794e/Fir/Wasm/Emit/ResidentNatArithmetic.lean)

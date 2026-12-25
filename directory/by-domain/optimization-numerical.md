@@ -2,15 +2,15 @@
 
 Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scientific computing.
 
-- **Total Formal Files:** `75,411`
-- **Contributing Repositories:** `687`
+- **Total Formal Files:** `76,475`
+- **Contributing Repositories:** `707`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain optimization-numerical`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 7,755 | 348,186 | `024f2b20` |
-| [`humanfia/math`](../by-repo/humanfia__math.md) | 4,807 | 306,489 | `eb1e634a` |
+| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 7,766 | 348,276 | `c3e7d87b` |
+| [`humanfia/math`](../by-repo/humanfia__math.md) | 5,363 | 317,295 | `62642e2d` |
 | [`RBarish-UTokyo/Convex-Polyhedron-Edge-Unfolding-Complexity`](../by-repo/RBarish-UTokyo__Convex-Polyhedron-Edge-Unfolding-Complexity.md) | 3,920 | 4,113 | `24dfca43` |
 | [`k3nfalt/longtails`](../by-repo/k3nfalt__longtails.md) | 3,809 | 5,478 | `362fad7f` |
 | [`eunomia-bpf/bpf-benchmark`](../by-repo/eunomia-bpf__bpf-benchmark.md) | 3,695 | 4,160 | `ac59fa9a` |
@@ -20,13 +20,13 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | [`formal-math-library/quantum-topology`](../by-repo/formal-math-library__quantum-topology.md) | 2,334 | 356,344 | `4934c65b` |
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 2,127 | 38,418 | `35194a3e` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,792 | 175,187 | `7cbf7a0c` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,732 | 119,904 | `56396d99` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,732 | 119,919 | `690662e8` |
 | [`lean-dojo/FloatLib`](../by-repo/lean-dojo__FloatLib.md) | 1,732 | 2,380 | `fdbbf094` |
 | [`exaspec/leanexe`](../by-repo/exaspec__leanexe.md) | 1,668 | 6,456 | `390be4f5` |
 | [`competemath/tengoku`](../by-repo/competemath__tengoku.md) | 1,033 | 48,770 | `f36978f2` |
 | [`artnoage/lean_for_optimal_transport`](../by-repo/artnoage__lean_for_optimal_transport.md) | 847 | 1,278 | `cb0ff45b` |
-| [`FractalDevTeam/Principia-Fractalis`](../by-repo/FractalDevTeam__Principia-Fractalis.md) | 781 | 11,206 | `d7e06e6f` |
-| [`iroha1203/AlgebraicArchitectureTheoryV2`](../by-repo/iroha1203__AlgebraicArchitectureTheoryV2.md) | 741 | 13,927 | `b138617c` |
+| [`FractalDevTeam/Principia-Fractalis`](../by-repo/FractalDevTeam__Principia-Fractalis.md) | 781 | 11,206 | `e1486fa9` |
+| [`iroha1203/AlgebraicArchitectureTheoryV2`](../by-repo/iroha1203__AlgebraicArchitectureTheoryV2.md) | 741 | 13,927 | `009a53a5` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 720 | 43,827 | `f9d1bd91` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 713 | 74,857 | `59c15124` |
 
@@ -36,19 +36,19 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | `ConvexUnfolding` | 3,918 |
 | `LongTails` | 3,800 |
 | `kprog` | 3,695 |
-| `formal-papers` | 3,164 |
+| `formal-papers` | 3,175 |
 | `library` | 3,054 |
 | `resolutionOfSingularities` | 2,128 |
+| `openai` | 2,109 |
 | `Desingularization` | 1,859 |
 | `Optimization` | 1,858 |
 | `openai-math` | 1,812 |
-| `_ports` | 1,808 |
+| `_ports` | 1,809 |
 | `LeanPool` | 1,732 |
 | `Library` | 1,620 |
-| `openai` | 1,554 |
 | `Development` | 1,536 |
 | `FloatLib` | 1,535 |
-| `NumericalAnalysis` | 1,480 |
+| `NumericalAnalysis` | 1,486 |
 | `ProofProject` | 1,161 |
 | `Tengoku` | 1,033 |
 | `lean-eval` | 1,013 |

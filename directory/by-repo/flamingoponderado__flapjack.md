@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f06abeccd80cfd5079533d567dd1901d263e27eb`
 - **Formal Proof Files:** `7,572` (out of `13,847` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/flamingoponderado__flapjack.jsonl.gz` (83.2 KB)
-- **Upstream Git Size:** `209.21 MB` | **Stars:** `7` | **License:** `BSD-3-Clause`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-24T19:15:09Z`
+- **Upstream Git Size:** `215.77 MB` | **Stars:** `7` | **License:** `BSD-3-Clause`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-25T06:18:20Z`
 - **Notes:** Flapjack: porting CakeML's Pancake verified low-level systems language to Lean 4.
 
 ## Agent Commands

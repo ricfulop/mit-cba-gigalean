@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `73f2c169626066ce4370fe55fcc3bac5e0573ace`
 - **Formal Proof Files:** `1,000` (out of `1,040` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/flamingoponderado__con-panqueque.jsonl.gz` (9.4 KB)
-- **Upstream Git Size:** `13.02 MB` | **Stars:** `0` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-24T19:15:16Z`
+- **Upstream Git Size:** `13.93 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-25T00:27:35Z`
 - **Notes:** Pancake / CakeML port of con-leche (verified external Lean 4 kernel checker).
 
 ## Agent Commands

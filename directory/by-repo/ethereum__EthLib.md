@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ethereum/EthLib
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `d41e1cdf07b16b9ef7889b4d62e9b09bf921491a`
-- **Formal Proof Files:** `2,707` (out of `40,268` total files; `truncated: false`)
+- **Pinned Commit (`master`):** `86c78413571fde15b944535e6d0a4dbc3fb7ecb7`
+- **Formal Proof Files:** `2,712` (out of `40,273` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ethereum__EthLib.jsonl.gz` (29.3 KB)
-- **Upstream Git Size:** `231.65 MB` | **Stars:** `150` | **License:** `CC0-1.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-24T19:15:23Z`
+- **Upstream Git Size:** `232.14 MB` | **Stars:** `150` | **License:** `CC0-1.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T06:05:57Z`
 - **Notes:** Formally verified Ethereum protocol primitives written in Lean 4.
 
 ## Agent Commands
@@ -18,8 +18,8 @@ python3 scripts/gigalean.py fetch ethereum/EthLib --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 1,431 |
-| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 1,174 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 1,433 |
+| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 1,177 |
 | [`logic-foundations`](../by-domain/logic-foundations.md) | 60 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 23 |
 | [`algebra`](../by-domain/algebra.md) | 10 |
@@ -32,8 +32,8 @@ python3 scripts/gigalean.py fetch ethereum/EthLib --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `computer-science-verification` | `EthLib` | 1,431 |
-| `hardware-circuits-zk` | `EthLib` | 1,129 |
+| `computer-science-verification` | `EthLib` | 1,433 |
+| `hardware-circuits-zk` | `EthLib` | 1,132 |
 | `logic-foundations` | `EthLib` | 60 |
 | `hardware-circuits-zk` | `scripts` | 41 |
 | `probability-statistics` | `EthLib` | 23 |
@@ -50,21 +50,21 @@ python3 scripts/gigalean.py fetch ethereum/EthLib --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`EthLib/Execution/Proofs/Blocks/SystemCall/BeaconRootsRing.lean`](https://github.com/ethereum/EthLib/blob/d41e1cdf07b16b9ef7889b4d62e9b09bf921491a/EthLib/Execution/Proofs/Blocks/SystemCall/BeaconRootsRing.lean)
-- `algebra`: [`EthLib/Execution/Proofs/Blocks/SystemCall/HistoryRing.lean`](https://github.com/ethereum/EthLib/blob/d41e1cdf07b16b9ef7889b4d62e9b09bf921491a/EthLib/Execution/Proofs/Blocks/SystemCall/HistoryRing.lean)
-- `algebra`: [`EthLib/Execution/Proofs/Evm/Precompiles/AltBn128/Group.lean`](https://github.com/ethereum/EthLib/blob/d41e1cdf07b16b9ef7889b4d62e9b09bf921491a/EthLib/Execution/Proofs/Evm/Precompiles/AltBn128/Group.lean)
-- `combinatorics`: [`EthLib/Consensus/Proofs/ShufflePermutation.lean`](https://github.com/ethereum/EthLib/blob/d41e1cdf07b16b9ef7889b4d62e9b09bf921491a/EthLib/Consensus/Proofs/ShufflePermutation.lean)
-- `computer-science-verification`: [`EthLib/Base/ByHash.lean`](https://github.com/ethereum/EthLib/blob/d41e1cdf07b16b9ef7889b4d62e9b09bf921491a/EthLib/Base/ByHash.lean)
-- `computer-science-verification`: [`EthLib/Base/Proofs/ByHash.lean`](https://github.com/ethereum/EthLib/blob/d41e1cdf07b16b9ef7889b4d62e9b09bf921491a/EthLib/Base/Proofs/ByHash.lean)
-- `computer-science-verification`: [`EthLib/Consensus.lean`](https://github.com/ethereum/EthLib/blob/d41e1cdf07b16b9ef7889b4d62e9b09bf921491a/EthLib/Consensus.lean)
-- `hardware-circuits-zk`: [`EthLib.lean`](https://github.com/ethereum/EthLib/blob/d41e1cdf07b16b9ef7889b4d62e9b09bf921491a/EthLib.lean)
-- `hardware-circuits-zk`: [`EthLib/Base.lean`](https://github.com/ethereum/EthLib/blob/d41e1cdf07b16b9ef7889b4d62e9b09bf921491a/EthLib/Base.lean)
-- `hardware-circuits-zk`: [`EthLib/Base/Address.lean`](https://github.com/ethereum/EthLib/blob/d41e1cdf07b16b9ef7889b4d62e9b09bf921491a/EthLib/Base/Address.lean)
-- `logic-foundations`: [`EthLib/Execution/Proofs/Evm/Logic.lean`](https://github.com/ethereum/EthLib/blob/d41e1cdf07b16b9ef7889b4d62e9b09bf921491a/EthLib/Execution/Proofs/Evm/Logic.lean)
-- `logic-foundations`: [`EthLib/Execution/Proofs/Evm/Logic/Accounts.lean`](https://github.com/ethereum/EthLib/blob/d41e1cdf07b16b9ef7889b4d62e9b09bf921491a/EthLib/Execution/Proofs/Evm/Logic/Accounts.lean)
-- `logic-foundations`: [`EthLib/Execution/Proofs/Evm/Logic/Branch.lean`](https://github.com/ethereum/EthLib/blob/d41e1cdf07b16b9ef7889b4d62e9b09bf921491a/EthLib/Execution/Proofs/Evm/Logic/Branch.lean)
-- `measure-dynamics`: [`EthLib/Execution/Evm/Instructions/ControlFlow.lean`](https://github.com/ethereum/EthLib/blob/d41e1cdf07b16b9ef7889b4d62e9b09bf921491a/EthLib/Execution/Evm/Instructions/ControlFlow.lean)
-- `measure-dynamics`: [`EthLib/Execution/Evm/Measure.lean`](https://github.com/ethereum/EthLib/blob/d41e1cdf07b16b9ef7889b4d62e9b09bf921491a/EthLib/Execution/Evm/Measure.lean)
-- `measure-dynamics`: [`EthLib/Execution/Proofs/Evm/Instructions/ControlFlow.lean`](https://github.com/ethereum/EthLib/blob/d41e1cdf07b16b9ef7889b4d62e9b09bf921491a/EthLib/Execution/Proofs/Evm/Instructions/ControlFlow.lean)
-- `number-theory`: [`EthLib/Execution/Evm/Instructions/Arithmetic.lean`](https://github.com/ethereum/EthLib/blob/d41e1cdf07b16b9ef7889b4d62e9b09bf921491a/EthLib/Execution/Evm/Instructions/Arithmetic.lean)
-- `number-theory`: [`EthLib/Execution/Proofs/Evm/Instructions/Arithmetic.lean`](https://github.com/ethereum/EthLib/blob/d41e1cdf07b16b9ef7889b4d62e9b09bf921491a/EthLib/Execution/Proofs/Evm/Instructions/Arithmetic.lean)
+- `algebra`: [`EthLib/Execution/Proofs/Blocks/SystemCall/BeaconRootsRing.lean`](https://github.com/ethereum/EthLib/blob/86c78413571fde15b944535e6d0a4dbc3fb7ecb7/EthLib/Execution/Proofs/Blocks/SystemCall/BeaconRootsRing.lean)
+- `algebra`: [`EthLib/Execution/Proofs/Blocks/SystemCall/HistoryRing.lean`](https://github.com/ethereum/EthLib/blob/86c78413571fde15b944535e6d0a4dbc3fb7ecb7/EthLib/Execution/Proofs/Blocks/SystemCall/HistoryRing.lean)
+- `algebra`: [`EthLib/Execution/Proofs/Evm/Precompiles/AltBn128/Group.lean`](https://github.com/ethereum/EthLib/blob/86c78413571fde15b944535e6d0a4dbc3fb7ecb7/EthLib/Execution/Proofs/Evm/Precompiles/AltBn128/Group.lean)
+- `combinatorics`: [`EthLib/Consensus/Proofs/ShufflePermutation.lean`](https://github.com/ethereum/EthLib/blob/86c78413571fde15b944535e6d0a4dbc3fb7ecb7/EthLib/Consensus/Proofs/ShufflePermutation.lean)
+- `computer-science-verification`: [`EthLib/Base/ByHash.lean`](https://github.com/ethereum/EthLib/blob/86c78413571fde15b944535e6d0a4dbc3fb7ecb7/EthLib/Base/ByHash.lean)
+- `computer-science-verification`: [`EthLib/Base/Proofs/ByHash.lean`](https://github.com/ethereum/EthLib/blob/86c78413571fde15b944535e6d0a4dbc3fb7ecb7/EthLib/Base/Proofs/ByHash.lean)
+- `computer-science-verification`: [`EthLib/Consensus.lean`](https://github.com/ethereum/EthLib/blob/86c78413571fde15b944535e6d0a4dbc3fb7ecb7/EthLib/Consensus.lean)
+- `hardware-circuits-zk`: [`EthLib.lean`](https://github.com/ethereum/EthLib/blob/86c78413571fde15b944535e6d0a4dbc3fb7ecb7/EthLib.lean)
+- `hardware-circuits-zk`: [`EthLib/Base.lean`](https://github.com/ethereum/EthLib/blob/86c78413571fde15b944535e6d0a4dbc3fb7ecb7/EthLib/Base.lean)
+- `hardware-circuits-zk`: [`EthLib/Base/Address.lean`](https://github.com/ethereum/EthLib/blob/86c78413571fde15b944535e6d0a4dbc3fb7ecb7/EthLib/Base/Address.lean)
+- `logic-foundations`: [`EthLib/Execution/Proofs/Evm/Logic.lean`](https://github.com/ethereum/EthLib/blob/86c78413571fde15b944535e6d0a4dbc3fb7ecb7/EthLib/Execution/Proofs/Evm/Logic.lean)
+- `logic-foundations`: [`EthLib/Execution/Proofs/Evm/Logic/Accounts.lean`](https://github.com/ethereum/EthLib/blob/86c78413571fde15b944535e6d0a4dbc3fb7ecb7/EthLib/Execution/Proofs/Evm/Logic/Accounts.lean)
+- `logic-foundations`: [`EthLib/Execution/Proofs/Evm/Logic/Branch.lean`](https://github.com/ethereum/EthLib/blob/86c78413571fde15b944535e6d0a4dbc3fb7ecb7/EthLib/Execution/Proofs/Evm/Logic/Branch.lean)
+- `measure-dynamics`: [`EthLib/Execution/Evm/Instructions/ControlFlow.lean`](https://github.com/ethereum/EthLib/blob/86c78413571fde15b944535e6d0a4dbc3fb7ecb7/EthLib/Execution/Evm/Instructions/ControlFlow.lean)
+- `measure-dynamics`: [`EthLib/Execution/Evm/Measure.lean`](https://github.com/ethereum/EthLib/blob/86c78413571fde15b944535e6d0a4dbc3fb7ecb7/EthLib/Execution/Evm/Measure.lean)
+- `measure-dynamics`: [`EthLib/Execution/Proofs/Evm/Instructions/ControlFlow.lean`](https://github.com/ethereum/EthLib/blob/86c78413571fde15b944535e6d0a4dbc3fb7ecb7/EthLib/Execution/Proofs/Evm/Instructions/ControlFlow.lean)
+- `number-theory`: [`EthLib/Execution/Evm/Instructions/Arithmetic.lean`](https://github.com/ethereum/EthLib/blob/86c78413571fde15b944535e6d0a4dbc3fb7ecb7/EthLib/Execution/Evm/Instructions/Arithmetic.lean)
+- `number-theory`: [`EthLib/Execution/Proofs/Evm/Instructions/Arithmetic.lean`](https://github.com/ethereum/EthLib/blob/86c78413571fde15b944535e6d0a4dbc3fb7ecb7/EthLib/Execution/Proofs/Evm/Instructions/Arithmetic.lean)
