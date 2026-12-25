@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ec5935f22e0edd5a43e3bfed0c5cf13241addb41`
 - **Formal Proof Files:** `21` (out of `38` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/linh-math-proofs__silverman-1986-elliptic-curves-zero-percent-integral-points.jsonl.gz` (480 B)
-- **Upstream Git Size:** `1.40 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.70 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-24T18:30:48Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Elliptic curves of bounded height with an integral point: a three-term asymptotic with period constants.
 

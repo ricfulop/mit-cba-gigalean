@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/luong-anh/linial-counterexamples
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `0e843fa6c501c04c29bef802fd647496a832e4e4`
+- **Pinned Commit (`main`):** `8ddef0a5a71bda1ef25861e4536563acad22af55`
 - **Formal Proof Files:** `16` (out of `34` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/luong-anh__linial-counterexamples.jsonl.gz` (463 B)
-- **Upstream Git Size:** `673.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-23T05:00:02Z`
+- **Upstream Git Size:** `679.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-25T00:44:02Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Explicit Counterexamples to Linial's Conjecture for All δ ≥ 9.
 
 ## Agent Commands
@@ -31,8 +31,8 @@ python3 scripts/gigalean.py fetch luong-anh/linial-counterexamples --dest .cache
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`LinialCounterexamples/CliqueFamily.lean`](https://github.com/luong-anh/linial-counterexamples/blob/0e843fa6c501c04c29bef802fd647496a832e4e4/LinialCounterexamples/CliqueFamily.lean)
-- `combinatorics`: [`LinialCounterexamples/CoveringFamily.lean`](https://github.com/luong-anh/linial-counterexamples/blob/0e843fa6c501c04c29bef802fd647496a832e4e4/LinialCounterexamples/CoveringFamily.lean)
-- `combinatorics`: [`LinialCounterexamples/Defs.lean`](https://github.com/luong-anh/linial-counterexamples/blob/0e843fa6c501c04c29bef802fd647496a832e4e4/LinialCounterexamples/Defs.lean)
-- `tactics-meta-infrastructure`: [`LinialCounterexamples/Basic/Combinatorics/SimpleGraph/AlmostRegular.lean`](https://github.com/luong-anh/linial-counterexamples/blob/0e843fa6c501c04c29bef802fd647496a832e4e4/LinialCounterexamples/Basic/Combinatorics/SimpleGraph/AlmostRegular.lean)
-- `tactics-meta-infrastructure`: [`LinialCounterexamples/Basic/Combinatorics/SimpleGraph/Multigraph.lean`](https://github.com/luong-anh/linial-counterexamples/blob/0e843fa6c501c04c29bef802fd647496a832e4e4/LinialCounterexamples/Basic/Combinatorics/SimpleGraph/Multigraph.lean)
+- `combinatorics`: [`LinialCounterexamples/CliqueFamily.lean`](https://github.com/luong-anh/linial-counterexamples/blob/8ddef0a5a71bda1ef25861e4536563acad22af55/LinialCounterexamples/CliqueFamily.lean)
+- `combinatorics`: [`LinialCounterexamples/CoveringFamily.lean`](https://github.com/luong-anh/linial-counterexamples/blob/8ddef0a5a71bda1ef25861e4536563acad22af55/LinialCounterexamples/CoveringFamily.lean)
+- `combinatorics`: [`LinialCounterexamples/Defs.lean`](https://github.com/luong-anh/linial-counterexamples/blob/8ddef0a5a71bda1ef25861e4536563acad22af55/LinialCounterexamples/Defs.lean)
+- `tactics-meta-infrastructure`: [`LinialCounterexamples/Basic/Combinatorics/SimpleGraph/AlmostRegular.lean`](https://github.com/luong-anh/linial-counterexamples/blob/8ddef0a5a71bda1ef25861e4536563acad22af55/LinialCounterexamples/Basic/Combinatorics/SimpleGraph/AlmostRegular.lean)
+- `tactics-meta-infrastructure`: [`LinialCounterexamples/Basic/Combinatorics/SimpleGraph/Multigraph.lean`](https://github.com/luong-anh/linial-counterexamples/blob/8ddef0a5a71bda1ef25861e4536563acad22af55/LinialCounterexamples/Basic/Combinatorics/SimpleGraph/Multigraph.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `8a6b73c7c6ce5a59873329bc050990b631cdd744`
 - **Formal Proof Files:** `8` (out of `28` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/QuantQJ__palomar-oeis-a400252.jsonl.gz` (290 B)
-- **Upstream Git Size:** `28.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `28.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-08T19:36:37Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Positions of the records of OEIS A400252 (2-adic valuation of A380459): 1, 2^j (j >= 1), 3^r (r >= 3).
 

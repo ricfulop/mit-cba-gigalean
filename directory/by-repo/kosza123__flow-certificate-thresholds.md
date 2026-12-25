@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `62e3bf8e1d246ce3df570215317808881a2dc3ca`
 - **Formal Proof Files:** `80` (out of `201` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kosza123__flow-certificate-thresholds.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `4.22 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-14T12:23:54Z`
+- **Upstream Git Size:** `4.70 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-24T22:05:04Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Perfect quinary sequences of length 5m with 5 not dividing m.
 
 ## Agent Commands

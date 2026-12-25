@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `6c98166b781a6b4c663f5b76b756908dc0f74a9d`
 - **Formal Proof Files:** `101` (out of `123` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/QuantQJ__palomar-phi7-prime-squares.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `201.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `201.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-08T19:36:28Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Large prime-square divisors of the seventh cyclotomic polynomial: a power-saving bound.
 

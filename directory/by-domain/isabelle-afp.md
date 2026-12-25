@@ -2,14 +2,14 @@
 
 Isabelle/HOL AFP entries not matched into a narrower subject token domain.
 
-- **Total Formal Files:** `7,101`
+- **Total Formal Files:** `7,103`
 - **Contributing Repositories:** `1`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain isabelle-afp`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 7,101 | 10,986 | `0e7ecfb4` |
+| [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 7,103 | 10,989 | `1ee6551a` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -37,15 +37,15 @@ Isabelle/HOL AFP entries not matched into a narrower subject token domain.
 
 ## Sample Indexed Modules
 
-- [`isabelle-prover/mirror-afp-devel` `thys/ABY3_Protocols/Additive_Sharing.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/0e7ecfb4006aeae4b694816c1d291a710c4367ab/thys/ABY3_Protocols/Additive_Sharing.thy)
-- [`isabelle-prover/mirror-afp-devel` `thys/ABY3_Protocols/Finite_Number_Type.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/0e7ecfb4006aeae4b694816c1d291a710c4367ab/thys/ABY3_Protocols/Finite_Number_Type.thy)
-- [`isabelle-prover/mirror-afp-devel` `thys/ABY3_Protocols/Multiplication.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/0e7ecfb4006aeae4b694816c1d291a710c4367ab/thys/ABY3_Protocols/Multiplication.thy)
-- [`isabelle-prover/mirror-afp-devel` `thys/ABY3_Protocols/Multiplication_Synthesization.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/0e7ecfb4006aeae4b694816c1d291a710c4367ab/thys/ABY3_Protocols/Multiplication_Synthesization.thy)
-- [`isabelle-prover/mirror-afp-devel` `thys/ABY3_Protocols/Sharing_Lemmas.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/0e7ecfb4006aeae4b694816c1d291a710c4367ab/thys/ABY3_Protocols/Sharing_Lemmas.thy)
-- [`isabelle-prover/mirror-afp-devel` `thys/ABY3_Protocols/Shuffle.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/0e7ecfb4006aeae4b694816c1d291a710c4367ab/thys/ABY3_Protocols/Shuffle.thy)
-- [`isabelle-prover/mirror-afp-devel` `thys/ABY3_Protocols/Spmf_Common.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/0e7ecfb4006aeae4b694816c1d291a710c4367ab/thys/ABY3_Protocols/Spmf_Common.thy)
-- [`isabelle-prover/mirror-afp-devel` `thys/AI_Planning_Languages_Semantics/Lifschitz_Consistency.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/0e7ecfb4006aeae4b694816c1d291a710c4367ab/thys/AI_Planning_Languages_Semantics/Lifschitz_Consistency.thy)
-- [`isabelle-prover/mirror-afp-devel` `thys/AI_Planning_Languages_Semantics/PDDL_STRIPS_Checker.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/0e7ecfb4006aeae4b694816c1d291a710c4367ab/thys/AI_Planning_Languages_Semantics/PDDL_STRIPS_Checker.thy)
-- [`isabelle-prover/mirror-afp-devel` `thys/AI_Planning_Languages_Semantics/PDDL_STRIPS_Semantics.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/0e7ecfb4006aeae4b694816c1d291a710c4367ab/thys/AI_Planning_Languages_Semantics/PDDL_STRIPS_Semantics.thy)
-- [`isabelle-prover/mirror-afp-devel` `thys/AI_Planning_Languages_Semantics/SASP_Checker.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/0e7ecfb4006aeae4b694816c1d291a710c4367ab/thys/AI_Planning_Languages_Semantics/SASP_Checker.thy)
-- [`isabelle-prover/mirror-afp-devel` `thys/AI_Planning_Languages_Semantics/SASP_Semantics.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/0e7ecfb4006aeae4b694816c1d291a710c4367ab/thys/AI_Planning_Languages_Semantics/SASP_Semantics.thy)
+- [`isabelle-prover/mirror-afp-devel` `thys/ABY3_Protocols/Additive_Sharing.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/1ee6551ab74c361620f6d33a66031b88ad4a6fbc/thys/ABY3_Protocols/Additive_Sharing.thy)
+- [`isabelle-prover/mirror-afp-devel` `thys/ABY3_Protocols/Finite_Number_Type.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/1ee6551ab74c361620f6d33a66031b88ad4a6fbc/thys/ABY3_Protocols/Finite_Number_Type.thy)
+- [`isabelle-prover/mirror-afp-devel` `thys/ABY3_Protocols/Multiplication.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/1ee6551ab74c361620f6d33a66031b88ad4a6fbc/thys/ABY3_Protocols/Multiplication.thy)
+- [`isabelle-prover/mirror-afp-devel` `thys/ABY3_Protocols/Multiplication_Synthesization.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/1ee6551ab74c361620f6d33a66031b88ad4a6fbc/thys/ABY3_Protocols/Multiplication_Synthesization.thy)
+- [`isabelle-prover/mirror-afp-devel` `thys/ABY3_Protocols/Sharing_Lemmas.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/1ee6551ab74c361620f6d33a66031b88ad4a6fbc/thys/ABY3_Protocols/Sharing_Lemmas.thy)
+- [`isabelle-prover/mirror-afp-devel` `thys/ABY3_Protocols/Shuffle.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/1ee6551ab74c361620f6d33a66031b88ad4a6fbc/thys/ABY3_Protocols/Shuffle.thy)
+- [`isabelle-prover/mirror-afp-devel` `thys/ABY3_Protocols/Spmf_Common.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/1ee6551ab74c361620f6d33a66031b88ad4a6fbc/thys/ABY3_Protocols/Spmf_Common.thy)
+- [`isabelle-prover/mirror-afp-devel` `thys/AI_Planning_Languages_Semantics/Lifschitz_Consistency.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/1ee6551ab74c361620f6d33a66031b88ad4a6fbc/thys/AI_Planning_Languages_Semantics/Lifschitz_Consistency.thy)
+- [`isabelle-prover/mirror-afp-devel` `thys/AI_Planning_Languages_Semantics/PDDL_STRIPS_Checker.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/1ee6551ab74c361620f6d33a66031b88ad4a6fbc/thys/AI_Planning_Languages_Semantics/PDDL_STRIPS_Checker.thy)
+- [`isabelle-prover/mirror-afp-devel` `thys/AI_Planning_Languages_Semantics/PDDL_STRIPS_Semantics.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/1ee6551ab74c361620f6d33a66031b88ad4a6fbc/thys/AI_Planning_Languages_Semantics/PDDL_STRIPS_Semantics.thy)
+- [`isabelle-prover/mirror-afp-devel` `thys/AI_Planning_Languages_Semantics/SASP_Checker.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/1ee6551ab74c361620f6d33a66031b88ad4a6fbc/thys/AI_Planning_Languages_Semantics/SASP_Checker.thy)
+- [`isabelle-prover/mirror-afp-devel` `thys/AI_Planning_Languages_Semantics/SASP_Semantics.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/1ee6551ab74c361620f6d33a66031b88ad4a6fbc/thys/AI_Planning_Languages_Semantics/SASP_Semantics.thy)

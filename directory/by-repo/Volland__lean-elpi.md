@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `05c3eb133c9b56f132ea281dee8b7de529027c34`
 - **Formal Proof Files:** `138` (out of `844` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Volland__lean-elpi.jsonl.gz` (1.8 KB)
-- **Upstream Git Size:** `1.13 MB` | **Stars:** `18` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.13 MB` | **Stars:** `19` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-16T20:10:34Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `564` (out of `3,177` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/schlafly1__sphere-packing.jsonl.gz` (5.4 KB)
 - **Upstream Git Size:** `192.13 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T18:17:56Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T01:20:19Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Packing congruent equilateral spherical triangles, regular spherical squares, and regular spherical polygons.
 
 ## Agent Commands

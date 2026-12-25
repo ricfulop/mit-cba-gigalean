@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9e69b2ec0b62531eb1a11d789c0e5222228cec59`
 - **Formal Proof Files:** `86` (out of `186` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mtoohey31__tabular-types.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `1.51 MB` | **Stars:** `9` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.51 MB` | **Stars:** `10` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.17.0` | **Last Pushed:** `2025-11-21T19:47:23Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

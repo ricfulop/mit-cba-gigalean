@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/math-optimization-problems/c4a-cap-set-constant
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `2f35c3dbe1d26ad3ecc188142f065962f335c8d6`
+- **Pinned Commit (`main`):** `05888f3ec1da966aa256371bf3ef15a0a4622ee5`
 - **Formal Proof Files:** `24` (out of `37` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/math-optimization-problems__c4a-cap-set-constant.jsonl.gz` (670 B)
-- **Upstream Git Size:** `189.0 KB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T00:38:23Z`
+- **Upstream Git Size:** `215.0 KB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T00:33:03Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A Lower Bound for the Cap Set Constant.
 
 ## Agent Commands
@@ -35,10 +35,10 @@ python3 scripts/gigalean.py fetch math-optimization-problems/c4a-cap-set-constan
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`lower-bound-lean/CapSetLowerBound/SpectralTwoColor.lean`](https://github.com/math-optimization-problems/c4a-cap-set-constant/blob/2f35c3dbe1d26ad3ecc188142f065962f335c8d6/lower-bound-lean/CapSetLowerBound/SpectralTwoColor.lean)
-- `combinatorics`: [`lower-bound-lean/CapSetLowerBound/WindowDPAndMatching.lean`](https://github.com/math-optimization-problems/c4a-cap-set-constant/blob/2f35c3dbe1d26ad3ecc188142f065962f335c8d6/lower-bound-lean/CapSetLowerBound/WindowDPAndMatching.lean)
-- `linear-representation`: [`lower-bound-lean/CapSetLowerBound/WeightsAndStepMatrix.lean`](https://github.com/math-optimization-problems/c4a-cap-set-constant/blob/2f35c3dbe1d26ad3ecc188142f065962f335c8d6/lower-bound-lean/CapSetLowerBound/WeightsAndStepMatrix.lean)
-- `optimization-numerical`: [`lower-bound-lean/CapSetLowerBound/AlphabetCoreAndMasks.lean`](https://github.com/math-optimization-problems/c4a-cap-set-constant/blob/2f35c3dbe1d26ad3ecc188142f065962f335c8d6/lower-bound-lean/CapSetLowerBound/AlphabetCoreAndMasks.lean)
-- `optimization-numerical`: [`lower-bound-lean/CapSetLowerBound/AlphabetSpecs.lean`](https://github.com/math-optimization-problems/c4a-cap-set-constant/blob/2f35c3dbe1d26ad3ecc188142f065962f335c8d6/lower-bound-lean/CapSetLowerBound/AlphabetSpecs.lean)
-- `optimization-numerical`: [`lower-bound-lean/CapSetLowerBound/BaseNodeAndRays.lean`](https://github.com/math-optimization-problems/c4a-cap-set-constant/blob/2f35c3dbe1d26ad3ecc188142f065962f335c8d6/lower-bound-lean/CapSetLowerBound/BaseNodeAndRays.lean)
-- `probability-statistics`: [`lower-bound-lean/CapSetLowerBound/WindowPreAcceptAndMartingale.lean`](https://github.com/math-optimization-problems/c4a-cap-set-constant/blob/2f35c3dbe1d26ad3ecc188142f065962f335c8d6/lower-bound-lean/CapSetLowerBound/WindowPreAcceptAndMartingale.lean)
+- `analysis`: [`lower-bound-lean/CapSetLowerBound/SpectralTwoColor.lean`](https://github.com/math-optimization-problems/c4a-cap-set-constant/blob/05888f3ec1da966aa256371bf3ef15a0a4622ee5/lower-bound-lean/CapSetLowerBound/SpectralTwoColor.lean)
+- `combinatorics`: [`lower-bound-lean/CapSetLowerBound/WindowDPAndMatching.lean`](https://github.com/math-optimization-problems/c4a-cap-set-constant/blob/05888f3ec1da966aa256371bf3ef15a0a4622ee5/lower-bound-lean/CapSetLowerBound/WindowDPAndMatching.lean)
+- `linear-representation`: [`lower-bound-lean/CapSetLowerBound/WeightsAndStepMatrix.lean`](https://github.com/math-optimization-problems/c4a-cap-set-constant/blob/05888f3ec1da966aa256371bf3ef15a0a4622ee5/lower-bound-lean/CapSetLowerBound/WeightsAndStepMatrix.lean)
+- `optimization-numerical`: [`lower-bound-lean/CapSetLowerBound/AlphabetCoreAndMasks.lean`](https://github.com/math-optimization-problems/c4a-cap-set-constant/blob/05888f3ec1da966aa256371bf3ef15a0a4622ee5/lower-bound-lean/CapSetLowerBound/AlphabetCoreAndMasks.lean)
+- `optimization-numerical`: [`lower-bound-lean/CapSetLowerBound/AlphabetSpecs.lean`](https://github.com/math-optimization-problems/c4a-cap-set-constant/blob/05888f3ec1da966aa256371bf3ef15a0a4622ee5/lower-bound-lean/CapSetLowerBound/AlphabetSpecs.lean)
+- `optimization-numerical`: [`lower-bound-lean/CapSetLowerBound/BaseNodeAndRays.lean`](https://github.com/math-optimization-problems/c4a-cap-set-constant/blob/05888f3ec1da966aa256371bf3ef15a0a4622ee5/lower-bound-lean/CapSetLowerBound/BaseNodeAndRays.lean)
+- `probability-statistics`: [`lower-bound-lean/CapSetLowerBound/WindowPreAcceptAndMartingale.lean`](https://github.com/math-optimization-problems/c4a-cap-set-constant/blob/05888f3ec1da966aa256371bf3ef15a0a4622ee5/lower-bound-lean/CapSetLowerBound/WindowPreAcceptAndMartingale.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c910b26433505145f9fd93cf2fc2fd40a5d3aa49`
 - **Formal Proof Files:** `471` (out of `602` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kim-em__lean-hardware-float.jsonl.gz` (4.6 KB)
-- **Upstream Git Size:** `7.65 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `7.65 MB` | **Stars:** `6` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-22T22:16:04Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Project announcements).
 

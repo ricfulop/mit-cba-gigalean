@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `1c9ff2d2b3bcb92d3faad1e36e33460b19a24930`
 - **Formal Proof Files:** `73` (out of `93` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/QuantQJ__palomar-weil-criterion.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `294.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `294.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-08T19:36:31Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Weil's positivity criterion for the Riemann hypothesis.
 

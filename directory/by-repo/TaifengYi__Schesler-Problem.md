@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/TaifengYi/Schesler-Problem
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4510904693aff558ef43289c25d1aa081829bc12`
-- **Formal Proof Files:** `118` (out of `149` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `06dec613a226495713c232dd4c31d692bf0d03f5`
+- **Formal Proof Files:** `118` (out of `150` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TaifengYi__Schesler-Problem.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `5.06 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-23T07:56:52Z`
+- **Upstream Git Size:** `5.08 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-24T19:57:46Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Strict descent of the BNSR invariants in every degree.
 
 ## Agent Commands
@@ -38,15 +38,15 @@ python3 scripts/gigalean.py fetch TaifengYi/Schesler-Problem --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`ActionAssemble.lean`](https://github.com/TaifengYi/Schesler-Problem/blob/4510904693aff558ef43289c25d1aa081829bc12/ActionAssemble.lean)
-- `algebra`: [`ActionCollar.lean`](https://github.com/TaifengYi/Schesler-Problem/blob/4510904693aff558ef43289c25d1aa081829bc12/ActionCollar.lean)
-- `algebra`: [`ActionCriterion.lean`](https://github.com/TaifengYi/Schesler-Problem/blob/4510904693aff558ef43289c25d1aa081829bc12/ActionCriterion.lean)
-- `combinatorics`: [`BrownMatching.lean`](https://github.com/TaifengYi/Schesler-Problem/blob/4510904693aff558ef43289c25d1aa081829bc12/BrownMatching.lean)
-- `combinatorics`: [`BrownMatchingBase.lean`](https://github.com/TaifengYi/Schesler-Problem/blob/4510904693aff558ef43289c25d1aa081829bc12/BrownMatchingBase.lean)
-- `combinatorics`: [`GraphNecessary.lean`](https://github.com/TaifengYi/Schesler-Problem/blob/4510904693aff558ef43289c25d1aa081829bc12/GraphNecessary.lean)
-- `computer-science-verification`: [`Compression.lean`](https://github.com/TaifengYi/Schesler-Problem/blob/4510904693aff558ef43289c25d1aa081829bc12/Compression.lean)
-- `geometry-topology`: [`BrownCW.lean`](https://github.com/TaifengYi/Schesler-Problem/blob/4510904693aff558ef43289c25d1aa081829bc12/BrownCW.lean)
-- `geometry-topology`: [`ControlledHomotopy.lean`](https://github.com/TaifengYi/Schesler-Problem/blob/4510904693aff558ef43289c25d1aa081829bc12/ControlledHomotopy.lean)
-- `geometry-topology`: [`CoverCW.lean`](https://github.com/TaifengYi/Schesler-Problem/blob/4510904693aff558ef43289c25d1aa081829bc12/CoverCW.lean)
-- `linear-representation`: [`CharacterShort.lean`](https://github.com/TaifengYi/Schesler-Problem/blob/4510904693aff558ef43289c25d1aa081829bc12/CharacterShort.lean)
-- `optimization-numerical`: [`SimplexSkeleton.lean`](https://github.com/TaifengYi/Schesler-Problem/blob/4510904693aff558ef43289c25d1aa081829bc12/SimplexSkeleton.lean)
+- `algebra`: [`ActionAssemble.lean`](https://github.com/TaifengYi/Schesler-Problem/blob/06dec613a226495713c232dd4c31d692bf0d03f5/ActionAssemble.lean)
+- `algebra`: [`ActionCollar.lean`](https://github.com/TaifengYi/Schesler-Problem/blob/06dec613a226495713c232dd4c31d692bf0d03f5/ActionCollar.lean)
+- `algebra`: [`ActionCriterion.lean`](https://github.com/TaifengYi/Schesler-Problem/blob/06dec613a226495713c232dd4c31d692bf0d03f5/ActionCriterion.lean)
+- `combinatorics`: [`BrownMatching.lean`](https://github.com/TaifengYi/Schesler-Problem/blob/06dec613a226495713c232dd4c31d692bf0d03f5/BrownMatching.lean)
+- `combinatorics`: [`BrownMatchingBase.lean`](https://github.com/TaifengYi/Schesler-Problem/blob/06dec613a226495713c232dd4c31d692bf0d03f5/BrownMatchingBase.lean)
+- `combinatorics`: [`GraphNecessary.lean`](https://github.com/TaifengYi/Schesler-Problem/blob/06dec613a226495713c232dd4c31d692bf0d03f5/GraphNecessary.lean)
+- `computer-science-verification`: [`Compression.lean`](https://github.com/TaifengYi/Schesler-Problem/blob/06dec613a226495713c232dd4c31d692bf0d03f5/Compression.lean)
+- `geometry-topology`: [`BrownCW.lean`](https://github.com/TaifengYi/Schesler-Problem/blob/06dec613a226495713c232dd4c31d692bf0d03f5/BrownCW.lean)
+- `geometry-topology`: [`ControlledHomotopy.lean`](https://github.com/TaifengYi/Schesler-Problem/blob/06dec613a226495713c232dd4c31d692bf0d03f5/ControlledHomotopy.lean)
+- `geometry-topology`: [`CoverCW.lean`](https://github.com/TaifengYi/Schesler-Problem/blob/06dec613a226495713c232dd4c31d692bf0d03f5/CoverCW.lean)
+- `linear-representation`: [`CharacterShort.lean`](https://github.com/TaifengYi/Schesler-Problem/blob/06dec613a226495713c232dd4c31d692bf0d03f5/CharacterShort.lean)
+- `optimization-numerical`: [`SimplexSkeleton.lean`](https://github.com/TaifengYi/Schesler-Problem/blob/06dec613a226495713c232dd4c31d692bf0d03f5/SimplexSkeleton.lean)

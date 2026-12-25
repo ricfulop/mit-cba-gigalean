@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `cdbf3e1562a98d194a2e182e5809795a7e82fffd`
 - **Formal Proof Files:** `127` (out of `151` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/QuantQJ__palomar-lfunction-gaussian.jsonl.gz` (1.8 KB)
-- **Upstream Git Size:** `648.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `648.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-08T19:36:26Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A Gaussian explicit formula and Gaussian criteria for the Riemann hypothesis of a Dirichlet L-function.
 

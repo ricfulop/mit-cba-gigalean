@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/tonerio/bmo5_infinite_accumulation
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8ef665902aa8758c37a5c9b83141a20d03521c8a`
+- **Pinned Commit (`main`):** `7f4b82facb47291d4fa81649688e4366628a658d`
 - **Formal Proof Files:** `34` (out of `45` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tonerio__bmo5_infinite_accumulation.jsonl.gz` (547 B)
 - **Upstream Git Size:** `82.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-21T08:20:00Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-24T20:46:21Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Infinite accumulation and non-coalescence for the BMO5 return map.
 
 ## Agent Commands
@@ -33,8 +33,8 @@ python3 scripts/gigalean.py fetch tonerio/bmo5_infinite_accumulation --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`BMO5.lean`](https://github.com/tonerio/bmo5_infinite_accumulation/blob/8ef665902aa8758c37a5c9b83141a20d03521c8a/BMO5.lean)
-- `formalized-papers-general`: [`BMO5/Aperiodic.lean`](https://github.com/tonerio/bmo5_infinite_accumulation/blob/8ef665902aa8758c37a5c9b83141a20d03521c8a/BMO5/Aperiodic.lean)
-- `formalized-papers-general`: [`BMO5/Arith.lean`](https://github.com/tonerio/bmo5_infinite_accumulation/blob/8ef665902aa8758c37a5c9b83141a20d03521c8a/BMO5/Arith.lean)
-- `information-game-theory`: [`BMO5/Capacity.lean`](https://github.com/tonerio/bmo5_infinite_accumulation/blob/8ef665902aa8758c37a5c9b83141a20d03521c8a/BMO5/Capacity.lean)
-- `number-theory`: [`BMO5/Modular.lean`](https://github.com/tonerio/bmo5_infinite_accumulation/blob/8ef665902aa8758c37a5c9b83141a20d03521c8a/BMO5/Modular.lean)
+- `formalized-papers-general`: [`BMO5.lean`](https://github.com/tonerio/bmo5_infinite_accumulation/blob/7f4b82facb47291d4fa81649688e4366628a658d/BMO5.lean)
+- `formalized-papers-general`: [`BMO5/Aperiodic.lean`](https://github.com/tonerio/bmo5_infinite_accumulation/blob/7f4b82facb47291d4fa81649688e4366628a658d/BMO5/Aperiodic.lean)
+- `formalized-papers-general`: [`BMO5/Arith.lean`](https://github.com/tonerio/bmo5_infinite_accumulation/blob/7f4b82facb47291d4fa81649688e4366628a658d/BMO5/Arith.lean)
+- `information-game-theory`: [`BMO5/Capacity.lean`](https://github.com/tonerio/bmo5_infinite_accumulation/blob/7f4b82facb47291d4fa81649688e4366628a658d/BMO5/Capacity.lean)
+- `number-theory`: [`BMO5/Modular.lean`](https://github.com/tonerio/bmo5_infinite_accumulation/blob/7f4b82facb47291d4fa81649688e4366628a658d/BMO5/Modular.lean)

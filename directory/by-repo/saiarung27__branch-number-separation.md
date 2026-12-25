@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/saiarung27/branch-number-separation
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `576be77794dd962686451ba3889e797622eebc35`
+- **Pinned Commit (`main`):** `b83cd1e83cd3ae56a4925d22b9f49f1cf856d6bf`
 - **Formal Proof Files:** `18` (out of `40` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/saiarung27__branch-number-separation.jsonl.gz` (393 B)
 - **Upstream Git Size:** `122.0 KB` | **Stars:** `2` | **License:** `CC-BY-4.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-23T21:43:48Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-24T20:00:13Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A separation of linear and differential branch numbers.
 
 ## Agent Commands
@@ -31,7 +31,7 @@ python3 scripts/gigalean.py fetch saiarung27/branch-number-separation --dest .ca
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`BranchSeparation.lean`](https://github.com/saiarung27/branch-number-separation/blob/576be77794dd962686451ba3889e797622eebc35/BranchSeparation.lean)
-- `formalized-papers-general`: [`BranchSeparation/Arrays.lean`](https://github.com/saiarung27/branch-number-separation/blob/576be77794dd962686451ba3889e797622eebc35/BranchSeparation/Arrays.lean)
-- `formalized-papers-general`: [`BranchSeparation/Branch.lean`](https://github.com/saiarung27/branch-number-separation/blob/576be77794dd962686451ba3889e797622eebc35/BranchSeparation/Branch.lean)
-- `probability-statistics`: [`BranchSeparation/Variance.lean`](https://github.com/saiarung27/branch-number-separation/blob/576be77794dd962686451ba3889e797622eebc35/BranchSeparation/Variance.lean)
+- `formalized-papers-general`: [`BranchSeparation.lean`](https://github.com/saiarung27/branch-number-separation/blob/b83cd1e83cd3ae56a4925d22b9f49f1cf856d6bf/BranchSeparation.lean)
+- `formalized-papers-general`: [`BranchSeparation/Arrays.lean`](https://github.com/saiarung27/branch-number-separation/blob/b83cd1e83cd3ae56a4925d22b9f49f1cf856d6bf/BranchSeparation/Arrays.lean)
+- `formalized-papers-general`: [`BranchSeparation/Branch.lean`](https://github.com/saiarung27/branch-number-separation/blob/b83cd1e83cd3ae56a4925d22b9f49f1cf856d6bf/BranchSeparation/Branch.lean)
+- `probability-statistics`: [`BranchSeparation/Variance.lean`](https://github.com/saiarung27/branch-number-separation/blob/b83cd1e83cd3ae56a4925d22b9f49f1cf856d6bf/BranchSeparation/Variance.lean)
