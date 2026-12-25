@@ -13,8 +13,8 @@ Fracture, elasticity, atomistic and molecular mechanics, crystallography, phase 
 | [`lamm-mit/FormalGen`](../by-repo/lamm-mit__FormalGen.md) | 66 | 66 | `270a0992` |
 | [`openai/math`](../by-repo/openai__math.md) | 42 | 235,903 | `25d68c07` |
 | [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 16 | 1,965 | `d577e939` |
-| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 14 | 43,617 | `f0a2bf37` |
-| [`ricfulop/mit-cba-vbm`](../by-repo/ricfulop__mit-cba-vbm.md) | 12 | 96 | `2c8c8bd6` |
+| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 14 | 43,617 | `a83cc06f` |
+| [`ricfulop/mit-cba-vbm`](../by-repo/ricfulop__mit-cba-vbm.md) | 12 | 96 | `8d7a159d` |
 | [`lamm-mit/Principia`](../by-repo/lamm-mit__Principia.md) | 4 | 4 | `ab1cecc1` |
 
 ## Top Auto-Classified Subareas
@@ -35,15 +35,15 @@ Fracture, elasticity, atomistic and molecular mechanics, crystallography, phase 
 
 ## Sample Indexed Modules
 
-- [`ricfulop/mit-cba-vbm` `lean_demos/aerospace/AeroAtcSeparation.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/2c8c8bd6d9b4a0365aa289f64859aa68b50a33c0/lean_demos/aerospace/AeroAtcSeparation.lean)
-- [`ricfulop/mit-cba-vbm` `lean_demos/aerospace/AeroCobotIso.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/2c8c8bd6d9b4a0365aa289f64859aa68b50a33c0/lean_demos/aerospace/AeroCobotIso.lean)
-- [`ricfulop/mit-cba-vbm` `lean_demos/aerospace/AeroDroneHeadwind.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/2c8c8bd6d9b4a0365aa289f64859aa68b50a33c0/lean_demos/aerospace/AeroDroneHeadwind.lean)
-- [`ricfulop/mit-cba-vbm` `lean_demos/aerospace/AeroLandingRunway.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/2c8c8bd6d9b4a0365aa289f64859aa68b50a33c0/lean_demos/aerospace/AeroLandingRunway.lean)
-- [`ricfulop/mit-cba-vbm` `lean_demos/aerospace/AeroRocketDv.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/2c8c8bd6d9b4a0365aa289f64859aa68b50a33c0/lean_demos/aerospace/AeroRocketDv.lean)
-- [`ricfulop/mit-cba-vbm` `lean_demos/aerospace/AeroWingLoad.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/2c8c8bd6d9b4a0365aa289f64859aa68b50a33c0/lean_demos/aerospace/AeroWingLoad.lean)
-- [`ricfulop/mit-cba-vbm` `lean_demos/energy/EngBmsThermal.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/2c8c8bd6d9b4a0365aa289f64859aa68b50a33c0/lean_demos/energy/EngBmsThermal.lean)
-- [`ricfulop/mit-cba-vbm` `lean_demos/energy/EngEvPackBalance.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/2c8c8bd6d9b4a0365aa289f64859aa68b50a33c0/lean_demos/energy/EngEvPackBalance.lean)
-- [`ricfulop/mit-cba-vbm` `lean_demos/energy/EngGridN1.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/2c8c8bd6d9b4a0365aa289f64859aa68b50a33c0/lean_demos/energy/EngGridN1.lean)
-- [`ricfulop/mit-cba-vbm` `lean_demos/energy/EngMicrogridIsland.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/2c8c8bd6d9b4a0365aa289f64859aa68b50a33c0/lean_demos/energy/EngMicrogridIsland.lean)
-- [`ricfulop/mit-cba-vbm` `lean_demos/energy/EngSolarInverter.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/2c8c8bd6d9b4a0365aa289f64859aa68b50a33c0/lean_demos/energy/EngSolarInverter.lean)
-- [`ricfulop/mit-cba-vbm` `lean_demos/energy/EngTielineThermal.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/2c8c8bd6d9b4a0365aa289f64859aa68b50a33c0/lean_demos/energy/EngTielineThermal.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/aerospace/AeroAtcSeparation.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/aerospace/AeroAtcSeparation.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/aerospace/AeroCobotIso.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/aerospace/AeroCobotIso.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/aerospace/AeroDroneHeadwind.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/aerospace/AeroDroneHeadwind.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/aerospace/AeroLandingRunway.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/aerospace/AeroLandingRunway.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/aerospace/AeroRocketDv.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/aerospace/AeroRocketDv.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/aerospace/AeroWingLoad.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/aerospace/AeroWingLoad.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/energy/EngBmsThermal.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/energy/EngBmsThermal.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/energy/EngEvPackBalance.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/energy/EngEvPackBalance.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/energy/EngGridN1.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/energy/EngGridN1.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/energy/EngMicrogridIsland.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/energy/EngMicrogridIsland.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/energy/EngSolarInverter.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/energy/EngSolarInverter.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/energy/EngTielineThermal.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/energy/EngTielineThermal.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `4ca423884ebef1cc1ff28d9f63171c5707aded10`
 - **Formal Proof Files:** `25` (out of `34` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jquesnelle__post-seth-attention-spread-barrier-lean.jsonl.gz` (510 B)
-- **Upstream Git Size:** `31.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `31.0 KB` | **Stars:** `2` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-09T15:58:04Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — An Unconditional Spread-Bounded Gap-Embedding Barrier for Disjointness.
 

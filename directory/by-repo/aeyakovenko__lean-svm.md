@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/aeyakovenko/lean-svm
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f047c161334af741aa8dfb2774ae2573debe4f36`
+- **Pinned Commit (`main`):** `fc9c88dc9821d3a48daa230bbaf2e5855be058c5`
 - **Formal Proof Files:** `856` (out of `919` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/aeyakovenko__lean-svm.jsonl.gz` (8.5 KB)
-- **Upstream Git Size:** `14.52 MB` | **Stars:** `91` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T17:58:27Z`
+- **Upstream Git Size:** `15.52 MB` | **Stars:** `91` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T20:23:11Z`
 - **Notes:** Native Lean 4 to Solana sBPF optimizing compiler toolchain.
 
 ## Agent Commands
@@ -42,17 +42,17 @@ python3 scripts/gigalean.py fetch aeyakovenko/lean-svm --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `category-theory`: [`LeanSVM/Verify/MonadPres.lean`](https://github.com/aeyakovenko/lean-svm/blob/f047c161334af741aa8dfb2774ae2573debe4f36/LeanSVM/Verify/MonadPres.lean)
-- `computer-science-verification`: [`LeanSVM/Compiler/CertChunk.lean`](https://github.com/aeyakovenko/lean-svm/blob/f047c161334af741aa8dfb2774ae2573debe4f36/LeanSVM/Compiler/CertChunk.lean)
-- `computer-science-verification`: [`LeanSVM/Compiler/CertDump.lean`](https://github.com/aeyakovenko/lean-svm/blob/f047c161334af741aa8dfb2774ae2573debe4f36/LeanSVM/Compiler/CertDump.lean)
-- `computer-science-verification`: [`LeanSVM/Compiler/CertDumpCursor.lean`](https://github.com/aeyakovenko/lean-svm/blob/f047c161334af741aa8dfb2774ae2573debe4f36/LeanSVM/Compiler/CertDumpCursor.lean)
-- `formalized-papers-general`: [`Examples/Amm.lean`](https://github.com/aeyakovenko/lean-svm/blob/f047c161334af741aa8dfb2774ae2573debe4f36/Examples/Amm.lean)
-- `formalized-papers-general`: [`Examples/Blake3Secp256k1.lean`](https://github.com/aeyakovenko/lean-svm/blob/f047c161334af741aa8dfb2774ae2573debe4f36/Examples/Blake3Secp256k1.lean)
-- `formalized-papers-general`: [`Examples/BondingCurve.lean`](https://github.com/aeyakovenko/lean-svm/blob/f047c161334af741aa8dfb2774ae2573debe4f36/Examples/BondingCurve.lean)
-- `hardware-circuits-zk`: [`Examples.lean`](https://github.com/aeyakovenko/lean-svm/blob/f047c161334af741aa8dfb2774ae2573debe4f36/Examples.lean)
-- `hardware-circuits-zk`: [`LeanSVM.lean`](https://github.com/aeyakovenko/lean-svm/blob/f047c161334af741aa8dfb2774ae2573debe4f36/LeanSVM.lean)
-- `hardware-circuits-zk`: [`LeanSVM/Blake3.lean`](https://github.com/aeyakovenko/lean-svm/blob/f047c161334af741aa8dfb2774ae2573debe4f36/LeanSVM/Blake3.lean)
-- `measure-dynamics`: [`scripts/cert-scale/measure.lean`](https://github.com/aeyakovenko/lean-svm/blob/f047c161334af741aa8dfb2774ae2573debe4f36/scripts/cert-scale/measure.lean)
-- `number-theory`: [`LeanSVM/Compiler/LowerArithmetic.lean`](https://github.com/aeyakovenko/lean-svm/blob/f047c161334af741aa8dfb2774ae2573debe4f36/LeanSVM/Compiler/LowerArithmetic.lean)
-- `tensors-ml-gpu`: [`LeanSVM/Compiler/CertKernel.lean`](https://github.com/aeyakovenko/lean-svm/blob/f047c161334af741aa8dfb2774ae2573debe4f36/LeanSVM/Compiler/CertKernel.lean)
-- `tensors-ml-gpu`: [`scripts/check-certify-kernel/Refusal.lean`](https://github.com/aeyakovenko/lean-svm/blob/f047c161334af741aa8dfb2774ae2573debe4f36/scripts/check-certify-kernel/Refusal.lean)
+- `category-theory`: [`LeanSVM/Verify/MonadPres.lean`](https://github.com/aeyakovenko/lean-svm/blob/fc9c88dc9821d3a48daa230bbaf2e5855be058c5/LeanSVM/Verify/MonadPres.lean)
+- `computer-science-verification`: [`LeanSVM/Compiler/CertChunk.lean`](https://github.com/aeyakovenko/lean-svm/blob/fc9c88dc9821d3a48daa230bbaf2e5855be058c5/LeanSVM/Compiler/CertChunk.lean)
+- `computer-science-verification`: [`LeanSVM/Compiler/CertDump.lean`](https://github.com/aeyakovenko/lean-svm/blob/fc9c88dc9821d3a48daa230bbaf2e5855be058c5/LeanSVM/Compiler/CertDump.lean)
+- `computer-science-verification`: [`LeanSVM/Compiler/CertDumpCursor.lean`](https://github.com/aeyakovenko/lean-svm/blob/fc9c88dc9821d3a48daa230bbaf2e5855be058c5/LeanSVM/Compiler/CertDumpCursor.lean)
+- `formalized-papers-general`: [`Examples/Amm.lean`](https://github.com/aeyakovenko/lean-svm/blob/fc9c88dc9821d3a48daa230bbaf2e5855be058c5/Examples/Amm.lean)
+- `formalized-papers-general`: [`Examples/Blake3Secp256k1.lean`](https://github.com/aeyakovenko/lean-svm/blob/fc9c88dc9821d3a48daa230bbaf2e5855be058c5/Examples/Blake3Secp256k1.lean)
+- `formalized-papers-general`: [`Examples/BondingCurve.lean`](https://github.com/aeyakovenko/lean-svm/blob/fc9c88dc9821d3a48daa230bbaf2e5855be058c5/Examples/BondingCurve.lean)
+- `hardware-circuits-zk`: [`Examples.lean`](https://github.com/aeyakovenko/lean-svm/blob/fc9c88dc9821d3a48daa230bbaf2e5855be058c5/Examples.lean)
+- `hardware-circuits-zk`: [`LeanSVM.lean`](https://github.com/aeyakovenko/lean-svm/blob/fc9c88dc9821d3a48daa230bbaf2e5855be058c5/LeanSVM.lean)
+- `hardware-circuits-zk`: [`LeanSVM/Blake3.lean`](https://github.com/aeyakovenko/lean-svm/blob/fc9c88dc9821d3a48daa230bbaf2e5855be058c5/LeanSVM/Blake3.lean)
+- `measure-dynamics`: [`scripts/cert-scale/measure.lean`](https://github.com/aeyakovenko/lean-svm/blob/fc9c88dc9821d3a48daa230bbaf2e5855be058c5/scripts/cert-scale/measure.lean)
+- `number-theory`: [`LeanSVM/Compiler/LowerArithmetic.lean`](https://github.com/aeyakovenko/lean-svm/blob/fc9c88dc9821d3a48daa230bbaf2e5855be058c5/LeanSVM/Compiler/LowerArithmetic.lean)
+- `tensors-ml-gpu`: [`LeanSVM/Compiler/CertKernel.lean`](https://github.com/aeyakovenko/lean-svm/blob/fc9c88dc9821d3a48daa230bbaf2e5855be058c5/LeanSVM/Compiler/CertKernel.lean)
+- `tensors-ml-gpu`: [`scripts/check-certify-kernel/Refusal.lean`](https://github.com/aeyakovenko/lean-svm/blob/fc9c88dc9821d3a48daa230bbaf2e5855be058c5/scripts/check-certify-kernel/Refusal.lean)

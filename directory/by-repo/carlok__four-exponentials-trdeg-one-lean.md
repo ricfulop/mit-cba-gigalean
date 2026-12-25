@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `58` (out of `73` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/carlok__four-exponentials-trdeg-one-lean.jsonl.gz` (1.0 KB)
 - **Upstream Git Size:** `199.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-12T11:19:05Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T20:22:28Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The four exponentials theorem in transcendence degree one.
 
 ## Agent Commands

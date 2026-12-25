@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `66035050483149aee33a8861a88eebf85a60e28e`
 - **Formal Proof Files:** `29` (out of `45` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jjtripodo-lgtm__qubit-spectral-sharing.jsonl.gz` (444 B)
-- **Upstream Git Size:** `424.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `425.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T18:05:35Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A sharp spectral sharing law for a qubit reference.
 

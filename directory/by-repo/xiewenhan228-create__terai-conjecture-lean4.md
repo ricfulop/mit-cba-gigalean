@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `778ed0ac6eee49b8754a7c2e6c33ff30717b506d`
 - **Formal Proof Files:** `10` (out of `24` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/xiewenhan228-create__terai-conjecture-lean4.jsonl.gz` (313 B)
-- **Upstream Git Size:** `699.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `957.0 KB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-25T17:57:06Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Terai's Conjecture for Primitive Pythagorean Triples with c ≡ 5 (mod 8).
 

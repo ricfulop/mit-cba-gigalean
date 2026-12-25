@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `18` (out of `31` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Kuprel__oqm-c24.jsonl.gz` (325 B)
 - **Upstream Git Size:** `94.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T14:59:37Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T18:37:21Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The pointwise decoding conjecture for quantum random access codes is false (Rødgaard's five-bit code).
 
 ## Agent Commands

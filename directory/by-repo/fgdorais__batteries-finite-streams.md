@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `014436a9ebe2ded9c5466e4998c4f4d15c0d571c`
 - **Formal Proof Files:** `10` (out of `22` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fgdorais__batteries-finite-streams.jsonl.gz` (299 B)
-- **Upstream Git Size:** `138.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `139.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-25T17:56:28Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

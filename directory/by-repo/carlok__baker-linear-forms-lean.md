@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `38` (out of `53` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/carlok__baker-linear-forms-lean.jsonl.gz` (757 B)
 - **Upstream Git Size:** `170.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-12T13:17:35Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T20:22:24Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Baker's theorem on linear forms in logarithms.
 
 ## Agent Commands

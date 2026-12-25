@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c9e934930324fb6aef51a26ee000a525ff7340c1`
 - **Formal Proof Files:** `69` (out of `207` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/timbrigham__lean-mind-map.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `505.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T03:20:31Z`
+- **Upstream Git Size:** `547.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T19:21:05Z`
 - **Notes:** Auto-discovered via Lean Zulip (#AI authored projects).
 
 ## Agent Commands

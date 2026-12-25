@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/OurGoldbachProofs/Our-Proof-Nero
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `70687271dd3288f1823f5a8e551020cc81f5e915`
-- **Formal Proof Files:** `18,818` (out of `20,999` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `7e916e04cbf9599c79d53aba85a8688a9dc21d65`
+- **Formal Proof Files:** `18,818` (out of `21,000` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/OurGoldbachProofs__Our-Proof-Nero.jsonl.gz` (220.1 KB)
 - **Upstream Git Size:** `49.80 MB` | **Stars:** `18` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T13:09:46Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T20:02:39Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -46,6 +46,6 @@ python3 scripts/gigalean.py fetch OurGoldbachProofs/Our-Proof-Nero --dest .cache
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`A counterexample to Czipszer's translation conjecture/Lean/Base.lean`](https://github.com/OurGoldbachProofs/Our-Proof-Nero/blob/70687271dd3288f1823f5a8e551020cc81f5e915/A counterexample to Czipszer's translation conjecture/Lean/Base.lean)
-- `tactics-meta-infrastructure`: [`A counterexample to Czipszer's translation conjecture/Lean/Blow.lean`](https://github.com/OurGoldbachProofs/Our-Proof-Nero/blob/70687271dd3288f1823f5a8e551020cc81f5e915/A counterexample to Czipszer's translation conjecture/Lean/Blow.lean)
-- `tactics-meta-infrastructure`: [`A counterexample to Czipszer's translation conjecture/Lean/Cert.lean`](https://github.com/OurGoldbachProofs/Our-Proof-Nero/blob/70687271dd3288f1823f5a8e551020cc81f5e915/A counterexample to Czipszer's translation conjecture/Lean/Cert.lean)
+- `tactics-meta-infrastructure`: [`A counterexample to Czipszer's translation conjecture/Lean/Base.lean`](https://github.com/OurGoldbachProofs/Our-Proof-Nero/blob/7e916e04cbf9599c79d53aba85a8688a9dc21d65/A counterexample to Czipszer's translation conjecture/Lean/Base.lean)
+- `tactics-meta-infrastructure`: [`A counterexample to Czipszer's translation conjecture/Lean/Blow.lean`](https://github.com/OurGoldbachProofs/Our-Proof-Nero/blob/7e916e04cbf9599c79d53aba85a8688a9dc21d65/A counterexample to Czipszer's translation conjecture/Lean/Blow.lean)
+- `tactics-meta-infrastructure`: [`A counterexample to Czipszer's translation conjecture/Lean/Cert.lean`](https://github.com/OurGoldbachProofs/Our-Proof-Nero/blob/7e916e04cbf9599c79d53aba85a8688a9dc21d65/A counterexample to Czipszer's translation conjecture/Lean/Cert.lean)

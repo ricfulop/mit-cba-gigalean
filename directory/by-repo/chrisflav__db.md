@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/chrisflav/db
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `a5b5f5487f63e73b5607b500bc1d46875616e2d5`
+- **Pinned Commit (`master`):** `f37cacf9fa57a17aaf7250b80bc5b3f42d693090`
 - **Formal Proof Files:** `50` (out of `57` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/chrisflav__db.jsonl.gz` (732 B)
-- **Upstream Git Size:** `404.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-10-09T19:32:59Z`
+- **Upstream Git Size:** `407.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-25T18:59:07Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -30,9 +30,9 @@ python3 scripts/gigalean.py fetch chrisflav/db --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`Db.lean`](https://github.com/chrisflav/db/blob/a5b5f5487f63e73b5607b500bc1d46875616e2d5/Db.lean)
-- `formalized-papers-general`: [`Db/Backends/Dialect.lean`](https://github.com/chrisflav/db/blob/a5b5f5487f63e73b5607b500bc1d46875616e2d5/Db/Backends/Dialect.lean)
-- `formalized-papers-general`: [`Db/Backends/PostgreSQL/Basic.lean`](https://github.com/chrisflav/db/blob/a5b5f5487f63e73b5607b500bc1d46875616e2d5/Db/Backends/PostgreSQL/Basic.lean)
-- `tactics-meta-infrastructure`: [`Db/Model/Meta/Attribute.lean`](https://github.com/chrisflav/db/blob/a5b5f5487f63e73b5607b500bc1d46875616e2d5/Db/Model/Meta/Attribute.lean)
-- `tactics-meta-infrastructure`: [`Db/Model/Meta/Database.lean`](https://github.com/chrisflav/db/blob/a5b5f5487f63e73b5607b500bc1d46875616e2d5/Db/Model/Meta/Database.lean)
-- `tactics-meta-infrastructure`: [`Db/Model/Meta/DatabaseTag.lean`](https://github.com/chrisflav/db/blob/a5b5f5487f63e73b5607b500bc1d46875616e2d5/Db/Model/Meta/DatabaseTag.lean)
+- `formalized-papers-general`: [`Db.lean`](https://github.com/chrisflav/db/blob/f37cacf9fa57a17aaf7250b80bc5b3f42d693090/Db.lean)
+- `formalized-papers-general`: [`Db/Backends/Dialect.lean`](https://github.com/chrisflav/db/blob/f37cacf9fa57a17aaf7250b80bc5b3f42d693090/Db/Backends/Dialect.lean)
+- `formalized-papers-general`: [`Db/Backends/PostgreSQL/Basic.lean`](https://github.com/chrisflav/db/blob/f37cacf9fa57a17aaf7250b80bc5b3f42d693090/Db/Backends/PostgreSQL/Basic.lean)
+- `tactics-meta-infrastructure`: [`Db/Model/Meta/Attribute.lean`](https://github.com/chrisflav/db/blob/f37cacf9fa57a17aaf7250b80bc5b3f42d693090/Db/Model/Meta/Attribute.lean)
+- `tactics-meta-infrastructure`: [`Db/Model/Meta/Database.lean`](https://github.com/chrisflav/db/blob/f37cacf9fa57a17aaf7250b80bc5b3f42d693090/Db/Model/Meta/Database.lean)
+- `tactics-meta-infrastructure`: [`Db/Model/Meta/DatabaseTag.lean`](https://github.com/chrisflav/db/blob/f37cacf9fa57a17aaf7250b80bc5b3f42d693090/Db/Model/Meta/DatabaseTag.lean)

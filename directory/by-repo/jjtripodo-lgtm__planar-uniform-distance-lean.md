@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ab0f358301da9f2f507c111fabdd48c44c1502e7`
 - **Formal Proof Files:** `2` (out of `12` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jjtripodo-lgtm__planar-uniform-distance-lean.jsonl.gz` (188 B)
-- **Upstream Git Size:** `43.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `45.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T17:59:35Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Exactly uniform distances between independent random points: the plane is the minimum dimension.
 

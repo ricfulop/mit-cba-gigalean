@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `b83826b77c5fbcdfde59f7906406ecfd7d1fe9df`
 - **Formal Proof Files:** `168` (out of `210` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fgdorais__lean4-mpn.jsonl.gz` (1.9 KB)
-- **Upstream Git Size:** `26.35 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `26.36 MB` | **Stars:** `3` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-25T17:55:22Z`
 - **Notes:** Auto-discovered via Lean Zulip (#AI authored projects).
 

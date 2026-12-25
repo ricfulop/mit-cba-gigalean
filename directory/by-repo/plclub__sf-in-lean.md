@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/plclub/sf-in-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d13511a47ca03cb0dfd246817aee82dbff5cd273`
+- **Pinned Commit (`main`):** `534ea04ed1c45c9b6fbbcc3831a1d21b98b45447`
 - **Formal Proof Files:** `89` (out of `350` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/plclub__sf-in-lean.jsonl.gz` (1.2 KB)
 - **Upstream Git Size:** `34.14 MB` | **Stars:** `254` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-25T12:35:24Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-25T19:35:16Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -36,7 +36,7 @@ python3 scripts/gigalean.py fetch plclub/sf-in-lean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`Bib.lean`](https://github.com/plclub/sf-in-lean/blob/d13511a47ca03cb0dfd246817aee82dbff5cd273/Bib.lean)
-- `formalized-papers-general`: [`Credits.lean`](https://github.com/plclub/sf-in-lean/blob/d13511a47ca03cb0dfd246817aee82dbff5cd273/Credits.lean)
-- `formalized-papers-general`: [`HL.lean`](https://github.com/plclub/sf-in-lean/blob/d13511a47ca03cb0dfd246817aee82dbff5cd273/HL.lean)
-- `logic-foundations`: [`LF/Logic.lean`](https://github.com/plclub/sf-in-lean/blob/d13511a47ca03cb0dfd246817aee82dbff5cd273/LF/Logic.lean)
+- `formalized-papers-general`: [`Bib.lean`](https://github.com/plclub/sf-in-lean/blob/534ea04ed1c45c9b6fbbcc3831a1d21b98b45447/Bib.lean)
+- `formalized-papers-general`: [`Credits.lean`](https://github.com/plclub/sf-in-lean/blob/534ea04ed1c45c9b6fbbcc3831a1d21b98b45447/Credits.lean)
+- `formalized-papers-general`: [`HL.lean`](https://github.com/plclub/sf-in-lean/blob/534ea04ed1c45c9b6fbbcc3831a1d21b98b45447/HL.lean)
+- `logic-foundations`: [`LF/Logic.lean`](https://github.com/plclub/sf-in-lean/blob/534ea04ed1c45c9b6fbbcc3831a1d21b98b45447/LF/Logic.lean)

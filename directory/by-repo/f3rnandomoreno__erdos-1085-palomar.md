@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `f5327cf671058c652b8b5b547bb0d5b084ebe316`
 - **Formal Proof Files:** `9` (out of `20` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/f3rnandomoreno__erdos-1085-palomar.jsonl.gz` (260 B)
-- **Upstream Git Size:** `33.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `34.0 KB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T18:06:01Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Exact unit-distance counts near the cross-polytope.
 

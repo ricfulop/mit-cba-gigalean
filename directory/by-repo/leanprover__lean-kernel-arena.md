@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `8436e83de1c832dfc94094f89052cace8ca47250`
 - **Formal Proof Files:** `137` (out of `539` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__lean-kernel-arena.jsonl.gz` (2.2 KB)
-- **Upstream Git Size:** `4.33 MB` | **Stars:** `76` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T16:35:14Z`
+- **Upstream Git Size:** `4.32 MB` | **Stars:** `76` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T19:03:04Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
 ## Agent Commands

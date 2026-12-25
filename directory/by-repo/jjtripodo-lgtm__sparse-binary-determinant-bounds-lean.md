@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a78f0750a256fac62b9195c580e8d7c0916fa473`
 - **Formal Proof Files:** `101` (out of `114` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jjtripodo-lgtm__sparse-binary-determinant-bounds-lean.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `162.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `164.0 KB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-25T18:05:23Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Projective-plane determinant bounds for sparse zero-one matrices.
 

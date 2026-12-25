@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `b717b2abb571114dfdef0ec36de52a7b75b274d3`
 - **Formal Proof Files:** `31` (out of `41` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jjtripodo-lgtm__oracle-ordered-counts-lean.jsonl.gz` (626 B)
-- **Upstream Git Size:** `171.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `174.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T17:59:37Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Two count windows determine a hidden Markov generator.
 

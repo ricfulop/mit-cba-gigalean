@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `1de39c74e4c3414259856fa9d071a081087dca3e`
 - **Formal Proof Files:** `61` (out of `75` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jjtripodo-lgtm__clockwork-qubit-memory-lean.jsonl.gz` (851 B)
-- **Upstream Git Size:** `165.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `172.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T17:59:33Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Every cut has rank three, but memory grows.
 

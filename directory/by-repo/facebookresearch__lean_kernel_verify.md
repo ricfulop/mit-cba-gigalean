@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/facebookresearch/lean_kernel_verify
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`org_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9bc7c2b229936300afb86b9d403594a5e8e768ce`
+- **Pinned Commit (`main`):** `310de414793b86475c0d8dddbf24f5daef1a8601`
 - **Formal Proof Files:** `39` (out of `382` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/facebookresearch__lean_kernel_verify.jsonl.gz` (597 B)
 - **Upstream Git Size:** `9.26 MB` | **Stars:** `30` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T18:44:23Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T19:45:40Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch facebookresearch/lean_kernel_verify --dest .ca
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/KV.lean`](https://github.com/facebookresearch/lean_kernel_verify/blob/9bc7c2b229936300afb86b9d403594a5e8e768ce/lean/KV.lean)
-- `tactics-meta-infrastructure`: [`lean/KV/BV.lean`](https://github.com/facebookresearch/lean_kernel_verify/blob/9bc7c2b229936300afb86b9d403594a5e8e768ce/lean/KV/BV.lean)
-- `tactics-meta-infrastructure`: [`lean/KV/Check.lean`](https://github.com/facebookresearch/lean_kernel_verify/blob/9bc7c2b229936300afb86b9d403594a5e8e768ce/lean/KV/Check.lean)
+- `tactics-meta-infrastructure`: [`lean/KV.lean`](https://github.com/facebookresearch/lean_kernel_verify/blob/310de414793b86475c0d8dddbf24f5daef1a8601/lean/KV.lean)
+- `tactics-meta-infrastructure`: [`lean/KV/BV.lean`](https://github.com/facebookresearch/lean_kernel_verify/blob/310de414793b86475c0d8dddbf24f5daef1a8601/lean/KV/BV.lean)
+- `tactics-meta-infrastructure`: [`lean/KV/Check.lean`](https://github.com/facebookresearch/lean_kernel_verify/blob/310de414793b86475c0d8dddbf24f5daef1a8601/lean/KV/Check.lean)

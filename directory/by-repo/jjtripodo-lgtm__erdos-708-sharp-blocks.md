@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ab6c68c8c0b55fc2f2ce238fc562b3d83d8691f3`
 - **Formal Proof Files:** `39` (out of `47` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jjtripodo-lgtm__erdos-708-sharp-blocks.jsonl.gz` (736 B)
-- **Upstream Git Size:** `112.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `115.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-25T18:05:33Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The sharp block envelope for the Erdős–Surányi interval product problem.
 
