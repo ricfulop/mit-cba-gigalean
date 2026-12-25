@@ -5,8 +5,8 @@
 - **Pinned Commit (`lean`):** `1d76c19bb901c43e10c6866cbcf778b74e181ca4`
 - **Formal Proof Files:** `40,317` (out of `48,060` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mit-pdos__etcd-grove__part01.jsonl.gz`, `index/repos/mit-pdos__etcd-grove__part02.jsonl.gz` (436.3 KB)
-- **Upstream Git Size:** `623.43 MB` | **Stars:** `8` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-25T16:58:25Z`
+- **Upstream Git Size:** `623.50 MB` | **Stars:** `8` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-25T20:07:43Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands

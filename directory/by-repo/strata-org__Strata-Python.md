@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/strata-org/Strata-Python
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3bf5e4f4ab04d7ecc5b43502b198c1280e2d9fe9`
+- **Pinned Commit (`main`):** `01a9e7c74f125aba9cec5e912974d5671e421ae9`
 - **Formal Proof Files:** `3,740` (out of `24,023` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/strata-org__Strata-Python.jsonl.gz` (62.3 KB)
-- **Upstream Git Size:** `33.75 MB` | **Stars:** `7` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-24T21:21:17Z`
+- **Upstream Git Size:** `33.76 MB` | **Stars:** `7` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T19:09:15Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -62,21 +62,21 @@ python3 scripts/gigalean.py fetch strata-org/Strata-Python --dest .cache/checkou
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`StrataPython/Dyn/PySpec/Module.lean`](https://github.com/strata-org/Strata-Python/blob/3bf5e4f4ab04d7ecc5b43502b198c1280e2d9fe9/StrataPython/Dyn/PySpec/Module.lean)
-- `algebra`: [`StrataPythonTestExtra/AnalyzeGolden/Gen/test_admitted_exception_groups_case_21_except_star_merge.lean`](https://github.com/strata-org/Strata-Python/blob/3bf5e4f4ab04d7ecc5b43502b198c1280e2d9fe9/StrataPythonTestExtra/AnalyzeGolden/Gen/test_admitted_exception_groups_case_21_except_star_merge.lean)
-- `algebra`: [`StrataPythonTestExtra/AnalyzeGolden/Gen/test_admitted_scope_case_04_module_target_cleanup.lean`](https://github.com/strata-org/Strata-Python/blob/3bf5e4f4ab04d7ecc5b43502b198c1280e2d9fe9/StrataPythonTestExtra/AnalyzeGolden/Gen/test_admitted_scope_case_04_module_target_cleanup.lean)
-- `algebraic-geometry`: [`StrataPythonTestExtra/AnalyzeGolden/Gen/test_floordiv_neg_divisor.lean`](https://github.com/strata-org/Strata-Python/blob/3bf5e4f4ab04d7ecc5b43502b198c1280e2d9fe9/StrataPythonTestExtra/AnalyzeGolden/Gen/test_floordiv_neg_divisor.lean)
-- `algebraic-geometry`: [`StrataPythonTestExtra/AnalyzeGolden/Gen/test_mod_neg_divisor.lean`](https://github.com/strata-org/Strata-Python/blob/3bf5e4f4ab04d7ecc5b43502b198c1280e2d9fe9/StrataPythonTestExtra/AnalyzeGolden/Gen/test_mod_neg_divisor.lean)
-- `algebraic-geometry`: [`StrataPythonTestExtra/AnalyzeGolden/Gen/test_model_soundness_205_floor_div_mod_must_check_zero_divisor_program.lean`](https://github.com/strata-org/Strata-Python/blob/3bf5e4f4ab04d7ecc5b43502b198c1280e2d9fe9/StrataPythonTestExtra/AnalyzeGolden/Gen/test_model_soundness_205_floor_div_mod_must_check_zero_divisor_program.lean)
-- `analysis`: [`StrataPythonTestExtra/AnalyzeGolden/Gen/test_model_soundness_046_string_in_operator_substring_not_element_program.lean`](https://github.com/strata-org/Strata-Python/blob/3bf5e4f4ab04d7ecc5b43502b198c1280e2d9fe9/StrataPythonTestExtra/AnalyzeGolden/Gen/test_model_soundness_046_string_in_operator_substring_not_element_program.lean)
-- `analysis`: [`StrataPythonTestExtra/AnalyzeGolden/Gen/test_model_soundness_057_not_operator_non_bool_operand_program.lean`](https://github.com/strata-org/Strata-Python/blob/3bf5e4f4ab04d7ecc5b43502b198c1280e2d9fe9/StrataPythonTestExtra/AnalyzeGolden/Gen/test_model_soundness_057_not_operator_non_bool_operand_program.lean)
-- `analysis`: [`StrataPythonTestExtra/AnalyzeGolden/Gen/test_model_soundness_085_not_in_operator_no_negation_program.lean`](https://github.com/strata-org/Strata-Python/blob/3bf5e4f4ab04d7ecc5b43502b198c1280e2d9fe9/StrataPythonTestExtra/AnalyzeGolden/Gen/test_model_soundness_085_not_in_operator_no_negation_program.lean)
-- `category-theory`: [`StrataPython/Dyn/Sem/Monad.lean`](https://github.com/strata-org/Strata-Python/blob/3bf5e4f4ab04d7ecc5b43502b198c1280e2d9fe9/StrataPython/Dyn/Sem/Monad.lean)
-- `category-theory`: [`StrataPython/Dyn/Sem/MonadProps.lean`](https://github.com/strata-org/Strata-Python/blob/3bf5e4f4ab04d7ecc5b43502b198c1280e2d9fe9/StrataPython/Dyn/Sem/MonadProps.lean)
-- `combinatorics`: [`StrataPythonTest/AnalyzeGolden/Matching.lean`](https://github.com/strata-org/Strata-Python/blob/3bf5e4f4ab04d7ecc5b43502b198c1280e2d9fe9/StrataPythonTest/AnalyzeGolden/Matching.lean)
-- `combinatorics`: [`StrataPythonTest/InterpretGolden/Matching.lean`](https://github.com/strata-org/Strata-Python/blob/3bf5e4f4ab04d7ecc5b43502b198c1280e2d9fe9/StrataPythonTest/InterpretGolden/Matching.lean)
-- `combinatorics`: [`StrataPythonTestExtra/AnalyzeGolden/Gen/test_admitted_handlers_case_11_matching_and_boundaries.lean`](https://github.com/strata-org/Strata-Python/blob/3bf5e4f4ab04d7ecc5b43502b198c1280e2d9fe9/StrataPythonTestExtra/AnalyzeGolden/Gen/test_admitted_handlers_case_11_matching_and_boundaries.lean)
-- `computer-science-verification`: [`StrataPython/Dyn/Sem/Hash.lean`](https://github.com/strata-org/Strata-Python/blob/3bf5e4f4ab04d7ecc5b43502b198c1280e2d9fe9/StrataPython/Dyn/Sem/Hash.lean)
-- `computer-science-verification`: [`StrataPython/Dyn/Sem/HashProps.lean`](https://github.com/strata-org/Strata-Python/blob/3bf5e4f4ab04d7ecc5b43502b198c1280e2d9fe9/StrataPython/Dyn/Sem/HashProps.lean)
-- `computer-science-verification`: [`StrataPython/Dyn/Verify/BuildHash.lean`](https://github.com/strata-org/Strata-Python/blob/3bf5e4f4ab04d7ecc5b43502b198c1280e2d9fe9/StrataPython/Dyn/Verify/BuildHash.lean)
-- `formalized-papers-general`: [`Pylate.lean`](https://github.com/strata-org/Strata-Python/blob/3bf5e4f4ab04d7ecc5b43502b198c1280e2d9fe9/Pylate.lean)
+- `algebra`: [`StrataPython/Dyn/PySpec/Module.lean`](https://github.com/strata-org/Strata-Python/blob/01a9e7c74f125aba9cec5e912974d5671e421ae9/StrataPython/Dyn/PySpec/Module.lean)
+- `algebra`: [`StrataPythonTestExtra/AnalyzeGolden/Gen/test_admitted_exception_groups_case_21_except_star_merge.lean`](https://github.com/strata-org/Strata-Python/blob/01a9e7c74f125aba9cec5e912974d5671e421ae9/StrataPythonTestExtra/AnalyzeGolden/Gen/test_admitted_exception_groups_case_21_except_star_merge.lean)
+- `algebra`: [`StrataPythonTestExtra/AnalyzeGolden/Gen/test_admitted_scope_case_04_module_target_cleanup.lean`](https://github.com/strata-org/Strata-Python/blob/01a9e7c74f125aba9cec5e912974d5671e421ae9/StrataPythonTestExtra/AnalyzeGolden/Gen/test_admitted_scope_case_04_module_target_cleanup.lean)
+- `algebraic-geometry`: [`StrataPythonTestExtra/AnalyzeGolden/Gen/test_floordiv_neg_divisor.lean`](https://github.com/strata-org/Strata-Python/blob/01a9e7c74f125aba9cec5e912974d5671e421ae9/StrataPythonTestExtra/AnalyzeGolden/Gen/test_floordiv_neg_divisor.lean)
+- `algebraic-geometry`: [`StrataPythonTestExtra/AnalyzeGolden/Gen/test_mod_neg_divisor.lean`](https://github.com/strata-org/Strata-Python/blob/01a9e7c74f125aba9cec5e912974d5671e421ae9/StrataPythonTestExtra/AnalyzeGolden/Gen/test_mod_neg_divisor.lean)
+- `algebraic-geometry`: [`StrataPythonTestExtra/AnalyzeGolden/Gen/test_model_soundness_205_floor_div_mod_must_check_zero_divisor_program.lean`](https://github.com/strata-org/Strata-Python/blob/01a9e7c74f125aba9cec5e912974d5671e421ae9/StrataPythonTestExtra/AnalyzeGolden/Gen/test_model_soundness_205_floor_div_mod_must_check_zero_divisor_program.lean)
+- `analysis`: [`StrataPythonTestExtra/AnalyzeGolden/Gen/test_model_soundness_046_string_in_operator_substring_not_element_program.lean`](https://github.com/strata-org/Strata-Python/blob/01a9e7c74f125aba9cec5e912974d5671e421ae9/StrataPythonTestExtra/AnalyzeGolden/Gen/test_model_soundness_046_string_in_operator_substring_not_element_program.lean)
+- `analysis`: [`StrataPythonTestExtra/AnalyzeGolden/Gen/test_model_soundness_057_not_operator_non_bool_operand_program.lean`](https://github.com/strata-org/Strata-Python/blob/01a9e7c74f125aba9cec5e912974d5671e421ae9/StrataPythonTestExtra/AnalyzeGolden/Gen/test_model_soundness_057_not_operator_non_bool_operand_program.lean)
+- `analysis`: [`StrataPythonTestExtra/AnalyzeGolden/Gen/test_model_soundness_085_not_in_operator_no_negation_program.lean`](https://github.com/strata-org/Strata-Python/blob/01a9e7c74f125aba9cec5e912974d5671e421ae9/StrataPythonTestExtra/AnalyzeGolden/Gen/test_model_soundness_085_not_in_operator_no_negation_program.lean)
+- `category-theory`: [`StrataPython/Dyn/Sem/Monad.lean`](https://github.com/strata-org/Strata-Python/blob/01a9e7c74f125aba9cec5e912974d5671e421ae9/StrataPython/Dyn/Sem/Monad.lean)
+- `category-theory`: [`StrataPython/Dyn/Sem/MonadProps.lean`](https://github.com/strata-org/Strata-Python/blob/01a9e7c74f125aba9cec5e912974d5671e421ae9/StrataPython/Dyn/Sem/MonadProps.lean)
+- `combinatorics`: [`StrataPythonTest/AnalyzeGolden/Matching.lean`](https://github.com/strata-org/Strata-Python/blob/01a9e7c74f125aba9cec5e912974d5671e421ae9/StrataPythonTest/AnalyzeGolden/Matching.lean)
+- `combinatorics`: [`StrataPythonTest/InterpretGolden/Matching.lean`](https://github.com/strata-org/Strata-Python/blob/01a9e7c74f125aba9cec5e912974d5671e421ae9/StrataPythonTest/InterpretGolden/Matching.lean)
+- `combinatorics`: [`StrataPythonTestExtra/AnalyzeGolden/Gen/test_admitted_handlers_case_11_matching_and_boundaries.lean`](https://github.com/strata-org/Strata-Python/blob/01a9e7c74f125aba9cec5e912974d5671e421ae9/StrataPythonTestExtra/AnalyzeGolden/Gen/test_admitted_handlers_case_11_matching_and_boundaries.lean)
+- `computer-science-verification`: [`StrataPython/Dyn/Sem/Hash.lean`](https://github.com/strata-org/Strata-Python/blob/01a9e7c74f125aba9cec5e912974d5671e421ae9/StrataPython/Dyn/Sem/Hash.lean)
+- `computer-science-verification`: [`StrataPython/Dyn/Sem/HashProps.lean`](https://github.com/strata-org/Strata-Python/blob/01a9e7c74f125aba9cec5e912974d5671e421ae9/StrataPython/Dyn/Sem/HashProps.lean)
+- `computer-science-verification`: [`StrataPython/Dyn/Verify/BuildHash.lean`](https://github.com/strata-org/Strata-Python/blob/01a9e7c74f125aba9cec5e912974d5671e421ae9/StrataPython/Dyn/Verify/BuildHash.lean)
+- `formalized-papers-general`: [`Pylate.lean`](https://github.com/strata-org/Strata-Python/blob/01a9e7c74f125aba9cec5e912974d5671e421ae9/Pylate.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/the-omega-institute/trureturing
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`dev`):** `72767bd9b24eb793fc1d8f8ddbbc5d2cb80f11c4`
-- **Formal Proof Files:** `40,291` (out of `122,145` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/the-omega-institute__trureturing__part01.jsonl.gz`, `index/repos/the-omega-institute__trureturing__part02.jsonl.gz` (620.3 KB)
+- **Pinned Commit (`dev`):** `864374d44d6179c502952217643cf84d1a16848a`
+- **Formal Proof Files:** `40,301` (out of `122,177` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/the-omega-institute__trureturing__part01.jsonl.gz`, `index/repos/the-omega-institute__trureturing__part02.jsonl.gz` (620.5 KB)
 - **Upstream Git Size:** `2.78 GB` | **Stars:** `28` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T18:10:39Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T20:23:22Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,12 +18,12 @@ python3 scripts/gigalean.py fetch the-omega-institute/trureturing --dest .cache/
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`combinatorics`](../by-domain/combinatorics.md) | 11,325 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 11,329 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 8,085 |
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 7,516 |
-| [`number-theory`](../by-domain/number-theory.md) | 2,703 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 7,520 |
+| [`number-theory`](../by-domain/number-theory.md) | 2,704 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 2,581 |
-| [`algebra`](../by-domain/algebra.md) | 2,182 |
+| [`algebra`](../by-domain/algebra.md) | 2,183 |
 | [`analysis`](../by-domain/analysis.md) | 1,942 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 1,711 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 442 |
@@ -41,15 +41,15 @@ python3 scripts/gigalean.py fetch the-omega-institute/trureturing --dest .cache/
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `combinatorics` | `D5` | 9,674 |
-| `theoretical-physics-quantum-gravity` | `D5` | 5,650 |
+| `combinatorics` | `D5` | 9,676 |
+| `theoretical-physics-quantum-gravity` | `D5` | 5,653 |
 | `tactics-meta-infrastructure` | `D5` | 5,606 |
 | `geometry-topology` | `D5` | 2,500 |
 | `tactics-meta-infrastructure` | `Reg` | 2,477 |
-| `number-theory` | `D5` | 2,130 |
-| `theoretical-physics-quantum-gravity` | `Reg` | 1,866 |
-| `algebra` | `D5` | 1,712 |
-| `combinatorics` | `Reg` | 1,651 |
+| `number-theory` | `D5` | 2,131 |
+| `theoretical-physics-quantum-gravity` | `Reg` | 1,867 |
+| `algebra` | `D5` | 1,713 |
+| `combinatorics` | `Reg` | 1,653 |
 | `analysis` | `D5` | 1,386 |
 | `probability-statistics` | `D5` | 1,073 |
 | `probability-statistics` | `Reg` | 638 |
@@ -64,21 +64,21 @@ python3 scripts/gigalean.py fetch the-omega-institute/trureturing --dest .cache/
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`D5/S0/Carrier/PrincipalIdeal.lean`](https://github.com/the-omega-institute/trureturing/blob/72767bd9b24eb793fc1d8f8ddbbc5d2cb80f11c4/D5/S0/Carrier/PrincipalIdeal.lean)
-- `algebra`: [`D5/S0/Carrier/Ring.lean`](https://github.com/the-omega-institute/trureturing/blob/72767bd9b24eb793fc1d8f8ddbbc5d2cb80f11c4/D5/S0/Carrier/Ring.lean)
-- `algebra`: [`D5/S0/Certificates/Algebra/BergmanContractedAlgebra.lean`](https://github.com/the-omega-institute/trureturing/blob/72767bd9b24eb793fc1d8f8ddbbc5d2cb80f11c4/D5/S0/Certificates/Algebra/BergmanContractedAlgebra.lean)
-- `algebraic-geometry`: [`D5/S1/Recurrence/Periodic/BalaDivisorFactorialTotientPeriod.lean`](https://github.com/the-omega-institute/trureturing/blob/72767bd9b24eb793fc1d8f8ddbbc5d2cb80f11c4/D5/S1/Recurrence/Periodic/BalaDivisorFactorialTotientPeriod.lean)
-- `algebraic-geometry`: [`D5/S1/Recurrence/Periodic/EulerDivisorPropagation.lean`](https://github.com/the-omega-institute/trureturing/blob/72767bd9b24eb793fc1d8f8ddbbc5d2cb80f11c4/D5/S1/Recurrence/Periodic/EulerDivisorPropagation.lean)
-- `algebraic-geometry`: [`D5/S1/Words/Compositions/ConstantEqualSumDivisorIdentity.lean`](https://github.com/the-omega-institute/trureturing/blob/72767bd9b24eb793fc1d8f8ddbbc5d2cb80f11c4/D5/S1/Words/Compositions/ConstantEqualSumDivisorIdentity.lean)
-- `analysis`: [`D5/S0/Asymptotics/NamingRate/TransparencyAsymptotic.lean`](https://github.com/the-omega-institute/trureturing/blob/72767bd9b24eb793fc1d8f8ddbbc5d2cb80f11c4/D5/S0/Asymptotics/NamingRate/TransparencyAsymptotic.lean)
-- `analysis`: [`D5/S0/Tower/Champions/GoldenAsymptotic.lean`](https://github.com/the-omega-institute/trureturing/blob/72767bd9b24eb793fc1d8f8ddbbc5d2cb80f11c4/D5/S0/Tower/Champions/GoldenAsymptotic.lean)
-- `analysis`: [`D5/S0/Tower/DBonacci/PerronDeficitAsymptotic.lean`](https://github.com/the-omega-institute/trureturing/blob/72767bd9b24eb793fc1d8f8ddbbc5d2cb80f11c4/D5/S0/Tower/DBonacci/PerronDeficitAsymptotic.lean)
-- `category-theory`: [`D5/S1/Words/AbelianBorders/AbelianBorderQuestion.lean`](https://github.com/the-omega-institute/trureturing/blob/72767bd9b24eb793fc1d8f8ddbbc5d2cb80f11c4/D5/S1/Words/AbelianBorders/AbelianBorderQuestion.lean)
-- `category-theory`: [`D5/S1/Words/AbelianBorders/AbelianBorderQuestionDefs.lean`](https://github.com/the-omega-institute/trureturing/blob/72767bd9b24eb793fc1d8f8ddbbc5d2cb80f11c4/D5/S1/Words/AbelianBorders/AbelianBorderQuestionDefs.lean)
-- `category-theory`: [`D5/S1/Words/AbelianBorders/AbelianBorderQuestionFactors.lean`](https://github.com/the-omega-institute/trureturing/blob/72767bd9b24eb793fc1d8f8ddbbc5d2cb80f11c4/D5/S1/Words/AbelianBorders/AbelianBorderQuestionFactors.lean)
-- `combinatorics`: [`D5/S0/Certificates/CatalanConjectureSevenRefutation.lean`](https://github.com/the-omega-institute/trureturing/blob/72767bd9b24eb793fc1d8f8ddbbc5d2cb80f11c4/D5/S0/Certificates/CatalanConjectureSevenRefutation.lean)
-- `combinatorics`: [`D5/S0/Certificates/Combinatorics/AllaganSharpAdjunctionRefutation.lean`](https://github.com/the-omega-institute/trureturing/blob/72767bd9b24eb793fc1d8f8ddbbc5d2cb80f11c4/D5/S0/Certificates/Combinatorics/AllaganSharpAdjunctionRefutation.lean)
-- `combinatorics`: [`D5/S0/Certificates/Combinatorics/DeformedJucysMurphyNoncommutation.lean`](https://github.com/the-omega-institute/trureturing/blob/72767bd9b24eb793fc1d8f8ddbbc5d2cb80f11c4/D5/S0/Certificates/Combinatorics/DeformedJucysMurphyNoncommutation.lean)
-- `computer-science-verification`: [`D5/S0/Automata/BinaryReset.lean`](https://github.com/the-omega-institute/trureturing/blob/72767bd9b24eb793fc1d8f8ddbbc5d2cb80f11c4/D5/S0/Automata/BinaryReset.lean)
-- `computer-science-verification`: [`D5/S0/Automata/BinaryZeckendorfBlockSkeleton.lean`](https://github.com/the-omega-institute/trureturing/blob/72767bd9b24eb793fc1d8f8ddbbc5d2cb80f11c4/D5/S0/Automata/BinaryZeckendorfBlockSkeleton.lean)
-- `computer-science-verification`: [`D5/S0/Automata/BinaryZeckendorfBlockSkeletonCore.lean`](https://github.com/the-omega-institute/trureturing/blob/72767bd9b24eb793fc1d8f8ddbbc5d2cb80f11c4/D5/S0/Automata/BinaryZeckendorfBlockSkeletonCore.lean)
+- `algebra`: [`D5/S0/Carrier/PrincipalIdeal.lean`](https://github.com/the-omega-institute/trureturing/blob/864374d44d6179c502952217643cf84d1a16848a/D5/S0/Carrier/PrincipalIdeal.lean)
+- `algebra`: [`D5/S0/Carrier/Ring.lean`](https://github.com/the-omega-institute/trureturing/blob/864374d44d6179c502952217643cf84d1a16848a/D5/S0/Carrier/Ring.lean)
+- `algebra`: [`D5/S0/Certificates/Algebra/BergmanContractedAlgebra.lean`](https://github.com/the-omega-institute/trureturing/blob/864374d44d6179c502952217643cf84d1a16848a/D5/S0/Certificates/Algebra/BergmanContractedAlgebra.lean)
+- `algebraic-geometry`: [`D5/S1/Recurrence/Periodic/BalaDivisorFactorialTotientPeriod.lean`](https://github.com/the-omega-institute/trureturing/blob/864374d44d6179c502952217643cf84d1a16848a/D5/S1/Recurrence/Periodic/BalaDivisorFactorialTotientPeriod.lean)
+- `algebraic-geometry`: [`D5/S1/Recurrence/Periodic/EulerDivisorPropagation.lean`](https://github.com/the-omega-institute/trureturing/blob/864374d44d6179c502952217643cf84d1a16848a/D5/S1/Recurrence/Periodic/EulerDivisorPropagation.lean)
+- `algebraic-geometry`: [`D5/S1/Words/Compositions/ConstantEqualSumDivisorIdentity.lean`](https://github.com/the-omega-institute/trureturing/blob/864374d44d6179c502952217643cf84d1a16848a/D5/S1/Words/Compositions/ConstantEqualSumDivisorIdentity.lean)
+- `analysis`: [`D5/S0/Asymptotics/NamingRate/TransparencyAsymptotic.lean`](https://github.com/the-omega-institute/trureturing/blob/864374d44d6179c502952217643cf84d1a16848a/D5/S0/Asymptotics/NamingRate/TransparencyAsymptotic.lean)
+- `analysis`: [`D5/S0/Tower/Champions/GoldenAsymptotic.lean`](https://github.com/the-omega-institute/trureturing/blob/864374d44d6179c502952217643cf84d1a16848a/D5/S0/Tower/Champions/GoldenAsymptotic.lean)
+- `analysis`: [`D5/S0/Tower/DBonacci/PerronDeficitAsymptotic.lean`](https://github.com/the-omega-institute/trureturing/blob/864374d44d6179c502952217643cf84d1a16848a/D5/S0/Tower/DBonacci/PerronDeficitAsymptotic.lean)
+- `category-theory`: [`D5/S1/Words/AbelianBorders/AbelianBorderQuestion.lean`](https://github.com/the-omega-institute/trureturing/blob/864374d44d6179c502952217643cf84d1a16848a/D5/S1/Words/AbelianBorders/AbelianBorderQuestion.lean)
+- `category-theory`: [`D5/S1/Words/AbelianBorders/AbelianBorderQuestionDefs.lean`](https://github.com/the-omega-institute/trureturing/blob/864374d44d6179c502952217643cf84d1a16848a/D5/S1/Words/AbelianBorders/AbelianBorderQuestionDefs.lean)
+- `category-theory`: [`D5/S1/Words/AbelianBorders/AbelianBorderQuestionFactors.lean`](https://github.com/the-omega-institute/trureturing/blob/864374d44d6179c502952217643cf84d1a16848a/D5/S1/Words/AbelianBorders/AbelianBorderQuestionFactors.lean)
+- `combinatorics`: [`D5/S0/Certificates/CatalanConjectureSevenRefutation.lean`](https://github.com/the-omega-institute/trureturing/blob/864374d44d6179c502952217643cf84d1a16848a/D5/S0/Certificates/CatalanConjectureSevenRefutation.lean)
+- `combinatorics`: [`D5/S0/Certificates/Combinatorics/AllaganSharpAdjunctionRefutation.lean`](https://github.com/the-omega-institute/trureturing/blob/864374d44d6179c502952217643cf84d1a16848a/D5/S0/Certificates/Combinatorics/AllaganSharpAdjunctionRefutation.lean)
+- `combinatorics`: [`D5/S0/Certificates/Combinatorics/DeformedJucysMurphyNoncommutation.lean`](https://github.com/the-omega-institute/trureturing/blob/864374d44d6179c502952217643cf84d1a16848a/D5/S0/Certificates/Combinatorics/DeformedJucysMurphyNoncommutation.lean)
+- `computer-science-verification`: [`D5/S0/Automata/BinaryReset.lean`](https://github.com/the-omega-institute/trureturing/blob/864374d44d6179c502952217643cf84d1a16848a/D5/S0/Automata/BinaryReset.lean)
+- `computer-science-verification`: [`D5/S0/Automata/BinaryZeckendorfBlockSkeleton.lean`](https://github.com/the-omega-institute/trureturing/blob/864374d44d6179c502952217643cf84d1a16848a/D5/S0/Automata/BinaryZeckendorfBlockSkeleton.lean)
+- `computer-science-verification`: [`D5/S0/Automata/BinaryZeckendorfBlockSkeletonCore.lean`](https://github.com/the-omega-institute/trureturing/blob/864374d44d6179c502952217643cf84d1a16848a/D5/S0/Automata/BinaryZeckendorfBlockSkeletonCore.lean)

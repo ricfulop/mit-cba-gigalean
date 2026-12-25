@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mbrcic/ai-safety-formalization-atlas
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `6fad4ac7dbe8a875c11d819658030e44e322e23a`
-- **Formal Proof Files:** `898` (out of `1,362` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `827054618f3fdc6c716f72fd02dc2f09402796f4`
+- **Formal Proof Files:** `898` (out of `1,363` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mbrcic__ai-safety-formalization-atlas.jsonl.gz` (13.5 KB)
 - **Upstream Git Size:** `10.10 MB` | **Stars:** `16` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-25T16:57:22Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-25T20:17:56Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -62,21 +62,21 @@ python3 scripts/gigalean.py fetch mbrcic/ai-safety-formalization-atlas --dest .c
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`AISafetyAtlas/Order/FinsetRefinement.lean`](https://github.com/mbrcic/ai-safety-formalization-atlas/blob/6fad4ac7dbe8a875c11d819658030e44e322e23a/AISafetyAtlas/Order/FinsetRefinement.lean)
-- `algebra`: [`vendor/TauCeti/TauCeti/Algebra/BigOperators/Finset/OffDiagonal.lean`](https://github.com/mbrcic/ai-safety-formalization-atlas/blob/6fad4ac7dbe8a875c11d819658030e44e322e23a/vendor/TauCeti/TauCeti/Algebra/BigOperators/Finset/OffDiagonal.lean)
-- `algebra`: [`vendor/TauCeti/TauCeti/Algebra/BigOperators/Ring/Finset.lean`](https://github.com/mbrcic/ai-safety-formalization-atlas/blob/6fad4ac7dbe8a875c11d819658030e44e322e23a/vendor/TauCeti/TauCeti/Algebra/BigOperators/Ring/Finset.lean)
-- `algebraic-geometry`: [`AISafetyAtlas/Oversight/VarietyBound.lean`](https://github.com/mbrcic/ai-safety-formalization-atlas/blob/6fad4ac7dbe8a875c11d819658030e44e322e23a/AISafetyAtlas/Oversight/VarietyBound.lean)
-- `algebraic-geometry`: [`AISafetyAtlas/Oversight/VarietyCheck.lean`](https://github.com/mbrcic/ai-safety-formalization-atlas/blob/6fad4ac7dbe8a875c11d819658030e44e322e23a/AISafetyAtlas/Oversight/VarietyCheck.lean)
-- `algebraic-geometry`: [`docs/provenance/transfers/086-selected-outcome-variety.lean`](https://github.com/mbrcic/ai-safety-formalization-atlas/blob/6fad4ac7dbe8a875c11d819658030e44e322e23a/docs/provenance/transfers/086-selected-outcome-variety.lean)
-- `analysis`: [`AISafetyAtlas/Analysis/Blackwell.lean`](https://github.com/mbrcic/ai-safety-formalization-atlas/blob/6fad4ac7dbe8a875c11d819658030e44e322e23a/AISafetyAtlas/Analysis/Blackwell.lean)
-- `analysis`: [`AISafetyAtlas/Analysis/MaximalMinor.lean`](https://github.com/mbrcic/ai-safety-formalization-atlas/blob/6fad4ac7dbe8a875c11d819658030e44e322e23a/AISafetyAtlas/Analysis/MaximalMinor.lean)
-- `analysis`: [`AISafetyAtlas/Analysis/NullImage.lean`](https://github.com/mbrcic/ai-safety-formalization-atlas/blob/6fad4ac7dbe8a875c11d819658030e44e322e23a/AISafetyAtlas/Analysis/NullImage.lean)
-- `combinatorics`: [`AISafetyAtlas/Combinatorics/Cascade.lean`](https://github.com/mbrcic/ai-safety-formalization-atlas/blob/6fad4ac7dbe8a875c11d819658030e44e322e23a/AISafetyAtlas/Combinatorics/Cascade.lean)
-- `combinatorics`: [`AISafetyAtlas/Combinatorics/CascadeFamily.lean`](https://github.com/mbrcic/ai-safety-formalization-atlas/blob/6fad4ac7dbe8a875c11d819658030e44e322e23a/AISafetyAtlas/Combinatorics/CascadeFamily.lean)
-- `combinatorics`: [`AISafetyAtlas/Combinatorics/KruskalKatona.lean`](https://github.com/mbrcic/ai-safety-formalization-atlas/blob/6fad4ac7dbe8a875c11d819658030e44e322e23a/AISafetyAtlas/Combinatorics/KruskalKatona.lean)
-- `computer-science-verification`: [`AISafetyAtlas/Inference/Complexity/EntropyBound.lean`](https://github.com/mbrcic/ai-safety-formalization-atlas/blob/6fad4ac7dbe8a875c11d819658030e44e322e23a/AISafetyAtlas/Inference/Complexity/EntropyBound.lean)
-- `computer-science-verification`: [`AISafetyAtlas/Inference/Complexity/Halting.lean`](https://github.com/mbrcic/ai-safety-formalization-atlas/blob/6fad4ac7dbe8a875c11d819658030e44e322e23a/AISafetyAtlas/Inference/Complexity/Halting.lean)
-- `computer-science-verification`: [`AISafetyAtlas/Inference/Complexity/Inversion.lean`](https://github.com/mbrcic/ai-safety-formalization-atlas/blob/6fad4ac7dbe8a875c11d819658030e44e322e23a/AISafetyAtlas/Inference/Complexity/Inversion.lean)
-- `formalized-papers-general`: [`AISafetyAtlas.lean`](https://github.com/mbrcic/ai-safety-formalization-atlas/blob/6fad4ac7dbe8a875c11d819658030e44e322e23a/AISafetyAtlas.lean)
-- `formalized-papers-general`: [`AISafetyAtlas/Composition.lean`](https://github.com/mbrcic/ai-safety-formalization-atlas/blob/6fad4ac7dbe8a875c11d819658030e44e322e23a/AISafetyAtlas/Composition.lean)
-- `formalized-papers-general`: [`AISafetyAtlas/Composition/Observability.lean`](https://github.com/mbrcic/ai-safety-formalization-atlas/blob/6fad4ac7dbe8a875c11d819658030e44e322e23a/AISafetyAtlas/Composition/Observability.lean)
+- `algebra`: [`AISafetyAtlas/Order/FinsetRefinement.lean`](https://github.com/mbrcic/ai-safety-formalization-atlas/blob/827054618f3fdc6c716f72fd02dc2f09402796f4/AISafetyAtlas/Order/FinsetRefinement.lean)
+- `algebra`: [`vendor/TauCeti/TauCeti/Algebra/BigOperators/Finset/OffDiagonal.lean`](https://github.com/mbrcic/ai-safety-formalization-atlas/blob/827054618f3fdc6c716f72fd02dc2f09402796f4/vendor/TauCeti/TauCeti/Algebra/BigOperators/Finset/OffDiagonal.lean)
+- `algebra`: [`vendor/TauCeti/TauCeti/Algebra/BigOperators/Ring/Finset.lean`](https://github.com/mbrcic/ai-safety-formalization-atlas/blob/827054618f3fdc6c716f72fd02dc2f09402796f4/vendor/TauCeti/TauCeti/Algebra/BigOperators/Ring/Finset.lean)
+- `algebraic-geometry`: [`AISafetyAtlas/Oversight/VarietyBound.lean`](https://github.com/mbrcic/ai-safety-formalization-atlas/blob/827054618f3fdc6c716f72fd02dc2f09402796f4/AISafetyAtlas/Oversight/VarietyBound.lean)
+- `algebraic-geometry`: [`AISafetyAtlas/Oversight/VarietyCheck.lean`](https://github.com/mbrcic/ai-safety-formalization-atlas/blob/827054618f3fdc6c716f72fd02dc2f09402796f4/AISafetyAtlas/Oversight/VarietyCheck.lean)
+- `algebraic-geometry`: [`docs/provenance/transfers/086-selected-outcome-variety.lean`](https://github.com/mbrcic/ai-safety-formalization-atlas/blob/827054618f3fdc6c716f72fd02dc2f09402796f4/docs/provenance/transfers/086-selected-outcome-variety.lean)
+- `analysis`: [`AISafetyAtlas/Analysis/Blackwell.lean`](https://github.com/mbrcic/ai-safety-formalization-atlas/blob/827054618f3fdc6c716f72fd02dc2f09402796f4/AISafetyAtlas/Analysis/Blackwell.lean)
+- `analysis`: [`AISafetyAtlas/Analysis/MaximalMinor.lean`](https://github.com/mbrcic/ai-safety-formalization-atlas/blob/827054618f3fdc6c716f72fd02dc2f09402796f4/AISafetyAtlas/Analysis/MaximalMinor.lean)
+- `analysis`: [`AISafetyAtlas/Analysis/NullImage.lean`](https://github.com/mbrcic/ai-safety-formalization-atlas/blob/827054618f3fdc6c716f72fd02dc2f09402796f4/AISafetyAtlas/Analysis/NullImage.lean)
+- `combinatorics`: [`AISafetyAtlas/Combinatorics/Cascade.lean`](https://github.com/mbrcic/ai-safety-formalization-atlas/blob/827054618f3fdc6c716f72fd02dc2f09402796f4/AISafetyAtlas/Combinatorics/Cascade.lean)
+- `combinatorics`: [`AISafetyAtlas/Combinatorics/CascadeFamily.lean`](https://github.com/mbrcic/ai-safety-formalization-atlas/blob/827054618f3fdc6c716f72fd02dc2f09402796f4/AISafetyAtlas/Combinatorics/CascadeFamily.lean)
+- `combinatorics`: [`AISafetyAtlas/Combinatorics/KruskalKatona.lean`](https://github.com/mbrcic/ai-safety-formalization-atlas/blob/827054618f3fdc6c716f72fd02dc2f09402796f4/AISafetyAtlas/Combinatorics/KruskalKatona.lean)
+- `computer-science-verification`: [`AISafetyAtlas/Inference/Complexity/EntropyBound.lean`](https://github.com/mbrcic/ai-safety-formalization-atlas/blob/827054618f3fdc6c716f72fd02dc2f09402796f4/AISafetyAtlas/Inference/Complexity/EntropyBound.lean)
+- `computer-science-verification`: [`AISafetyAtlas/Inference/Complexity/Halting.lean`](https://github.com/mbrcic/ai-safety-formalization-atlas/blob/827054618f3fdc6c716f72fd02dc2f09402796f4/AISafetyAtlas/Inference/Complexity/Halting.lean)
+- `computer-science-verification`: [`AISafetyAtlas/Inference/Complexity/Inversion.lean`](https://github.com/mbrcic/ai-safety-formalization-atlas/blob/827054618f3fdc6c716f72fd02dc2f09402796f4/AISafetyAtlas/Inference/Complexity/Inversion.lean)
+- `formalized-papers-general`: [`AISafetyAtlas.lean`](https://github.com/mbrcic/ai-safety-formalization-atlas/blob/827054618f3fdc6c716f72fd02dc2f09402796f4/AISafetyAtlas.lean)
+- `formalized-papers-general`: [`AISafetyAtlas/Composition.lean`](https://github.com/mbrcic/ai-safety-formalization-atlas/blob/827054618f3fdc6c716f72fd02dc2f09402796f4/AISafetyAtlas/Composition.lean)
+- `formalized-papers-general`: [`AISafetyAtlas/Composition/Observability.lean`](https://github.com/mbrcic/ai-safety-formalization-atlas/blob/827054618f3fdc6c716f72fd02dc2f09402796f4/AISafetyAtlas/Composition/Observability.lean)

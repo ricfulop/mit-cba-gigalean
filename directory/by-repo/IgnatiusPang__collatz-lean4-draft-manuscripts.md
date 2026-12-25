@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `5af18440eb48e5fc7a72f8b1c31d24c51e1d5e60`
 - **Formal Proof Files:** `984` (out of `1,565` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/IgnatiusPang__collatz-lean4-draft-manuscripts.jsonl.gz` (21.0 KB)
-- **Upstream Git Size:** `34.83 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `34.85 MB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T18:09:48Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Machine Learning for Theorem Proving).
 

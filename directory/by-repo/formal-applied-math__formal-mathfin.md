@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a71065ff853d9ed38cefbf7311fb8855eb4cb6aa`
 - **Formal Proof Files:** `2,081` (out of `2,376` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/formal-applied-math__formal-mathfin.jsonl.gz` (28.1 KB)
-- **Upstream Git Size:** `71.97 MB` | **Stars:** `70` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T18:08:47Z`
+- **Upstream Git Size:** `72.73 MB` | **Stars:** `70` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T20:08:09Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
