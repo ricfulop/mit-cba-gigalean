@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/MichaelStollBayreuth/RatpointsLean
 - **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a5a14d1b0694fb928a5683f54605a19363d71cc9`
-- **Formal Proof Files:** `139` (out of `192` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `cbd09b307d9d49a0dd0b0c653441cc7d7304bd12`
+- **Formal Proof Files:** `138` (out of `191` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/MichaelStollBayreuth__RatpointsLean.jsonl.gz` (1.9 KB)
-- **Upstream Git Size:** `10.20 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-23T21:20:59Z`
+- **Upstream Git Size:** `10.39 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-24T20:52:22Z`
 - **Notes:** Verified Lean 4 model of ratpoints for finding rational points on hyperelliptic curves.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch MichaelStollBayreuth/RatpointsLean --dest .cac
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`number-theory`](../by-domain/number-theory.md) | 106 |
+| [`number-theory`](../by-domain/number-theory.md) | 105 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 15 |
 | [`algebra`](../by-domain/algebra.md) | 13 |
 | [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 2 |
@@ -28,7 +28,7 @@ python3 scripts/gigalean.py fetch MichaelStollBayreuth/RatpointsLean --dest .cac
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `number-theory` | `Ratpoints` | 98 |
+| `number-theory` | `Ratpoints` | 97 |
 | `tactics-meta-infrastructure` | `Ratpoints` | 15 |
 | `algebra` | `Ratpoints` | 13 |
 | `number-theory` | `Root` | 4 |
@@ -41,17 +41,17 @@ python3 scripts/gigalean.py fetch MichaelStollBayreuth/RatpointsLean --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Ratpoints/Mathlib/Algebra/BigOperators/Group/List/Basic.lean`](https://github.com/MichaelStollBayreuth/RatpointsLean/blob/a5a14d1b0694fb928a5683f54605a19363d71cc9/Ratpoints/Mathlib/Algebra/BigOperators/Group/List/Basic.lean)
-- `algebra`: [`Ratpoints/Mathlib/Algebra/Group/Even.lean`](https://github.com/MichaelStollBayreuth/RatpointsLean/blob/a5a14d1b0694fb928a5683f54605a19363d71cc9/Ratpoints/Mathlib/Algebra/Group/Even.lean)
-- `algebra`: [`Ratpoints/Mathlib/Algebra/Order/Field/Basic.lean`](https://github.com/MichaelStollBayreuth/RatpointsLean/blob/a5a14d1b0694fb928a5683f54605a19363d71cc9/Ratpoints/Mathlib/Algebra/Order/Field/Basic.lean)
-- `algebraic-geometry`: [`Ratpoints/Proof/ChoiceModuli.lean`](https://github.com/MichaelStollBayreuth/RatpointsLean/blob/a5a14d1b0694fb928a5683f54605a19363d71cc9/Ratpoints/Proof/ChoiceModuli.lean)
-- `algebraic-geometry`: [`Ratpoints/Proof/Moduli.lean`](https://github.com/MichaelStollBayreuth/RatpointsLean/blob/a5a14d1b0694fb928a5683f54605a19363d71cc9/Ratpoints/Proof/Moduli.lean)
-- `analysis`: [`Ratpoints/Mathlib/Analysis/Polynomial/Order.lean`](https://github.com/MichaelStollBayreuth/RatpointsLean/blob/a5a14d1b0694fb928a5683f54605a19363d71cc9/Ratpoints/Mathlib/Analysis/Polynomial/Order.lean)
-- `analysis`: [`Ratpoints/Mathlib/Analysis/Polynomial/Sturm.lean`](https://github.com/MichaelStollBayreuth/RatpointsLean/blob/a5a14d1b0694fb928a5683f54605a19363d71cc9/Ratpoints/Mathlib/Analysis/Polynomial/Sturm.lean)
-- `geometry-topology`: [`Ratpoints/Mathlib/Topology/Algebra/Order/Polynomial.lean`](https://github.com/MichaelStollBayreuth/RatpointsLean/blob/a5a14d1b0694fb928a5683f54605a19363d71cc9/Ratpoints/Mathlib/Topology/Algebra/Order/Polynomial.lean)
-- `number-theory`: [`Main.lean`](https://github.com/MichaelStollBayreuth/RatpointsLean/blob/a5a14d1b0694fb928a5683f54605a19363d71cc9/Main.lean)
-- `number-theory`: [`MaskTest.lean`](https://github.com/MichaelStollBayreuth/RatpointsLean/blob/a5a14d1b0694fb928a5683f54605a19363d71cc9/MaskTest.lean)
-- `number-theory`: [`ModelMain.lean`](https://github.com/MichaelStollBayreuth/RatpointsLean/blob/a5a14d1b0694fb928a5683f54605a19363d71cc9/ModelMain.lean)
-- `tactics-meta-infrastructure`: [`Ratpoints/Mathlib/Basic/Sign/Defs.lean`](https://github.com/MichaelStollBayreuth/RatpointsLean/blob/a5a14d1b0694fb928a5683f54605a19363d71cc9/Ratpoints/Mathlib/Basic/Sign/Defs.lean)
-- `tactics-meta-infrastructure`: [`Ratpoints/Mathlib/Data/Int/GCD.lean`](https://github.com/MichaelStollBayreuth/RatpointsLean/blob/a5a14d1b0694fb928a5683f54605a19363d71cc9/Ratpoints/Mathlib/Data/Int/GCD.lean)
-- `tactics-meta-infrastructure`: [`Ratpoints/Mathlib/Data/Int/Sqrt.lean`](https://github.com/MichaelStollBayreuth/RatpointsLean/blob/a5a14d1b0694fb928a5683f54605a19363d71cc9/Ratpoints/Mathlib/Data/Int/Sqrt.lean)
+- `algebra`: [`Ratpoints/Mathlib/Algebra/BigOperators/Group/List/Basic.lean`](https://github.com/MichaelStollBayreuth/RatpointsLean/blob/cbd09b307d9d49a0dd0b0c653441cc7d7304bd12/Ratpoints/Mathlib/Algebra/BigOperators/Group/List/Basic.lean)
+- `algebra`: [`Ratpoints/Mathlib/Algebra/Group/Even.lean`](https://github.com/MichaelStollBayreuth/RatpointsLean/blob/cbd09b307d9d49a0dd0b0c653441cc7d7304bd12/Ratpoints/Mathlib/Algebra/Group/Even.lean)
+- `algebra`: [`Ratpoints/Mathlib/Algebra/Order/Field/Basic.lean`](https://github.com/MichaelStollBayreuth/RatpointsLean/blob/cbd09b307d9d49a0dd0b0c653441cc7d7304bd12/Ratpoints/Mathlib/Algebra/Order/Field/Basic.lean)
+- `algebraic-geometry`: [`Ratpoints/Proof/ChoiceModuli.lean`](https://github.com/MichaelStollBayreuth/RatpointsLean/blob/cbd09b307d9d49a0dd0b0c653441cc7d7304bd12/Ratpoints/Proof/ChoiceModuli.lean)
+- `algebraic-geometry`: [`Ratpoints/Proof/Moduli.lean`](https://github.com/MichaelStollBayreuth/RatpointsLean/blob/cbd09b307d9d49a0dd0b0c653441cc7d7304bd12/Ratpoints/Proof/Moduli.lean)
+- `analysis`: [`Ratpoints/Mathlib/Analysis/Polynomial/Order.lean`](https://github.com/MichaelStollBayreuth/RatpointsLean/blob/cbd09b307d9d49a0dd0b0c653441cc7d7304bd12/Ratpoints/Mathlib/Analysis/Polynomial/Order.lean)
+- `analysis`: [`Ratpoints/Mathlib/Analysis/Polynomial/Sturm.lean`](https://github.com/MichaelStollBayreuth/RatpointsLean/blob/cbd09b307d9d49a0dd0b0c653441cc7d7304bd12/Ratpoints/Mathlib/Analysis/Polynomial/Sturm.lean)
+- `geometry-topology`: [`Ratpoints/Mathlib/Topology/Algebra/Order/Polynomial.lean`](https://github.com/MichaelStollBayreuth/RatpointsLean/blob/cbd09b307d9d49a0dd0b0c653441cc7d7304bd12/Ratpoints/Mathlib/Topology/Algebra/Order/Polynomial.lean)
+- `number-theory`: [`Main.lean`](https://github.com/MichaelStollBayreuth/RatpointsLean/blob/cbd09b307d9d49a0dd0b0c653441cc7d7304bd12/Main.lean)
+- `number-theory`: [`MaskTest.lean`](https://github.com/MichaelStollBayreuth/RatpointsLean/blob/cbd09b307d9d49a0dd0b0c653441cc7d7304bd12/MaskTest.lean)
+- `number-theory`: [`ModelMain.lean`](https://github.com/MichaelStollBayreuth/RatpointsLean/blob/cbd09b307d9d49a0dd0b0c653441cc7d7304bd12/ModelMain.lean)
+- `tactics-meta-infrastructure`: [`Ratpoints/Mathlib/Basic/Sign/Defs.lean`](https://github.com/MichaelStollBayreuth/RatpointsLean/blob/cbd09b307d9d49a0dd0b0c653441cc7d7304bd12/Ratpoints/Mathlib/Basic/Sign/Defs.lean)
+- `tactics-meta-infrastructure`: [`Ratpoints/Mathlib/Data/Int/GCD.lean`](https://github.com/MichaelStollBayreuth/RatpointsLean/blob/cbd09b307d9d49a0dd0b0c653441cc7d7304bd12/Ratpoints/Mathlib/Data/Int/GCD.lean)
+- `tactics-meta-infrastructure`: [`Ratpoints/Mathlib/Data/Int/Sqrt.lean`](https://github.com/MichaelStollBayreuth/RatpointsLean/blob/cbd09b307d9d49a0dd0b0c653441cc7d7304bd12/Ratpoints/Mathlib/Data/Int/Sqrt.lean)
