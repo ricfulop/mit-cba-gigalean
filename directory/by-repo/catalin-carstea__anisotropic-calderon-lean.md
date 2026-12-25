@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `07911e39645defb3fb296d823ead5b7623127f3f`
 - **Formal Proof Files:** `1,251` (out of `1,269` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/catalin-carstea__anisotropic-calderon-lean.jsonl.gz` (16.5 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `16.66 MB` | **Stars:** `2` | **License:** `BSD-3-Clause`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-11-29T03:32:43Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Anisotropic Calderón uniqueness in Lean.
 
 ## Agent Commands

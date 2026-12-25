@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a0acd89e4be2120cf705a286233206c83b78aac3`
 - **Formal Proof Files:** `348,276` (out of `406,345` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part01.jsonl.gz`, `index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part02.jsonl.gz`, `index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part03.jsonl.gz`, `index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part04.jsonl.gz`, `index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part05.jsonl.gz`, `index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part06.jsonl.gz`, `index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part07.jsonl.gz`, `index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part08.jsonl.gz`, `index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part09.jsonl.gz`, `index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part10.jsonl.gz`, `index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part11.jsonl.gz`, `index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part12.jsonl.gz`, `index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part13.jsonl.gz`, `index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part14.jsonl.gz` (5.16 MB)
-- **Upstream Git Size:** `1.79 GB` | **Stars:** `0` | **License:** `Unknown`
+- **Upstream Git Size:** `1.79 GB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T12:25:58Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
