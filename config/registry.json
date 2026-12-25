@@ -85,7 +85,7 @@
       "proof_assistant": "lean4",
       "default_domain": "formalized-papers-general",
       "paper_style": "mit-cba-vbm",
-      "notes": "Verified Block Models (VBM): canonical v10 Lean 4.36.0 inference daemons (inference/v10/lean_v8/) and all 89 interactive VBM & MIT CBA Innovation demos (543 kernel-verified Lean 4.36.0 theorems in lean_demos/, live at https://vbm.gigalean.org)."
+      "notes": "Verified Block Models (VBM): canonical v10 Lean 4.37.1 inference daemons (inference/v10/lean_v8/) and all 89 interactive VBM & MIT CBA Innovation demos (543 kernel-verified Lean 4.37.1 theorems in lean_demos/, live at https://vbm.gigalean.org)."
     },
     {
       "full_name": "leanprover-community/mathlib4",

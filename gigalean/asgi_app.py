@@ -42,7 +42,15 @@ from .mcp_server import (
 )
 from .profiles import ProfileAuthError
 from .snapshot import lean_version_matches
-from .submissions import audit_lean_code, list_submissions, render_formalization_yaml, save_submission
+from .submissions import (
+    audit_lean_code,
+    get_submission,
+    get_submission_receipt,
+    list_submissions,
+    render_formalization_yaml,
+    save_submission,
+)
+from .t0_verifier import read_verifier_status, resolve_t0_state_dir
 
 REPO_ROOT = Path(os.environ.get("GIGALEAN_ROOT", Path(__file__).resolve().parent.parent)).resolve()
 MIRROR_ROOT = os.environ.get("GIGALEAN_MIRROR_ROOT") or None
@@ -1571,10 +1579,33 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
 
         # GET / HEAD routes
         if path in {"/api/v1/health", "/health"}:
+            t0_stat = await asyncio.to_thread(read_verifier_status, resolve_t0_state_dir(runtime.repo_root))
             body = runtime._encode_json(
-                {"status": "ok", "server": SERVER_INFO, "engine": "asgi-uvicorn", "mcp_endpoint": "/mcp/v1"}
+                {
+                    "status": "ok",
+                    "server": SERVER_INFO,
+                    "engine": "asgi-uvicorn",
+                    "mcp_endpoint": "/mcp/v1",
+                    "t0_verifier": {
+                        "online": bool(t0_stat.get("online")),
+                        "lean_toolchain": t0_stat.get("lean_toolchain"),
+                        "bwrap_sandbox": bool(t0_stat.get("bwrap_sandbox")),
+                        "turbo_lean_version": t0_stat.get("turbo_lean_version", ""),
+                    },
+                }
             )
             await _send_bytes(send, 200, body, cache_control=b"no-store", head_only=head_only)
+            return
+
+        if path == "/api/v1/verifier/status":
+            t0_stat = await asyncio.to_thread(read_verifier_status, resolve_t0_state_dir(runtime.repo_root))
+            await _send_bytes(
+                send,
+                200,
+                runtime._encode_json(t0_stat),
+                cache_control=b"no-store",
+                head_only=head_only,
+            )
             return
 
         if path == "/api/v1/stats":
@@ -1944,6 +1975,50 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
         if path == "/api/v1/submissions":
             subs = await asyncio.to_thread(list_submissions, runtime.repo_root)
             await _send_bytes(send, 200, runtime._encode_json({"submissions": subs}), cache_control=b"no-store", head_only=head_only)
+            return
+
+        m_sub_receipt = re.fullmatch(r"/api/v1/submissions/(sub-[0-9a-f]{8,24})/receipt", path.rstrip("/"))
+        if m_sub_receipt:
+            sub_id = m_sub_receipt.group(1)
+            receipt = await asyncio.to_thread(get_submission_receipt, runtime.repo_root, sub_id)
+            if not receipt:
+                await _send_bytes(
+                    send,
+                    404,
+                    runtime._encode_json({"error": f"No T0 verification receipt found for {sub_id}"}),
+                    cache_control=b"no-store",
+                    head_only=head_only,
+                )
+                return
+            await _send_bytes(
+                send,
+                200,
+                runtime._encode_json({"submission_id": sub_id, "receipt": receipt}),
+                cache_control=b"no-store",
+                head_only=head_only,
+            )
+            return
+
+        m_sub_item = re.fullmatch(r"/api/v1/submissions/(sub-[0-9a-f]{8,24})", path.rstrip("/"))
+        if m_sub_item:
+            sub_id = m_sub_item.group(1)
+            rec = await asyncio.to_thread(get_submission, runtime.repo_root, sub_id)
+            if not rec:
+                await _send_bytes(
+                    send,
+                    404,
+                    runtime._encode_json({"error": f"Submission {sub_id} not found"}),
+                    cache_control=b"no-store",
+                    head_only=head_only,
+                )
+                return
+            await _send_bytes(
+                send,
+                200,
+                runtime._encode_json({"submission": rec}),
+                cache_control=b"no-store",
+                head_only=head_only,
+            )
             return
 
         # Researcher profiles, proof attribution, follow graph, and OAuth routes

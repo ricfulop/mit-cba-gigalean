@@ -308,7 +308,7 @@ def main() -> None:
     p_ts.add_argument("--no-prefer-mathlib", action="store_true", help="Disable Mathlib/Lean core prioritization.")
     p_ts.add_argument("--sorry-free", action="store_true", help="Exclude declarations containing sorry/admit/sorryAx (default ON).")
     p_ts.add_argument("--include-sorry", action="store_true", help="Include declarations containing sorry/admit/sorryAx.")
-    p_ts.add_argument("--lean-version", default=None, help="Filter to repos matching Lean version (e.g. 4.36.0; use 'auto' to read lean-toolchain).")
+    p_ts.add_argument("--lean-version", default=None, help="Filter to repos matching Lean version (e.g. 4.37.1; use 'auto' to read lean-toolchain).")
     p_ts.add_argument("--limit", type=int, default=20)
     add_json(p_ts)
 

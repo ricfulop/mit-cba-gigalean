@@ -21,6 +21,7 @@ services:
       GIGALEAN_VBM_DB: "/data/vbm_store.db"
       GIGALEAN_PROFILES_DB: "/data/gigalean_profiles.db"
       GIGALEAN_SUBMISSIONS_DIR: "/data/submissions/pending"
+      GIGALEAN_T0_STATE_DIR: "/data/t0-verifier"
       GIGALEAN_SHARDS_DIR: "/data/shards"
       GIGALEAN_SNAPSHOT_RELOAD_SEC: "1.0"
       # 64+ GB RAM host: 16 GB SQLite mmap + OS page cache holds the entire ~42 GB lookup.db in RAM (<5ms p99)

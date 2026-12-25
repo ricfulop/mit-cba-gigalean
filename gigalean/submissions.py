@@ -11,6 +11,7 @@ from pathlib import Path
 from typing import Any
 
 from .lean_source import import_statements, uncomment
+from .t0_verifier import DEFAULT_LEAN_TOOLCHAIN, enqueue_t0_verification, resolve_t0_state_dir
 
 _REPO_URL_RE = re.compile(
     r"^https?://(?P<host>[A-Za-z0-9.-]+)/(?P<owner>[A-Za-z0-9_.-]+)/(?P<repo>[A-Za-z0-9_.-]+?)(?:\.git)?/?$"
@@ -81,7 +82,7 @@ def validate_submission(payload: dict[str, Any]) -> tuple[bool, list[str], dict[
     affiliation = str(payload.get("affiliation") or "").strip()
     domain = str(payload.get("domain") or "formalized-papers-general").strip()
     assistant = str(payload.get("proof_assistant") or "lean4").strip().lower()
-    lean_toolchain = str(payload.get("lean_toolchain") or "leanprover/lean4:v4.16.0").strip()
+    lean_toolchain = str(payload.get("lean_toolchain") or DEFAULT_LEAN_TOOLCHAIN).strip()
     paper_id = str(payload.get("paper_id") or "").strip()
     notes = str(payload.get("notes") or "").strip()
     license_name = str(payload.get("license") or "MIT").strip()
@@ -142,6 +143,13 @@ def validate_submission(payload: dict[str, Any]) -> tuple[bool, list[str], dict[
     sub_id = "sub-" + hashlib.sha256(fingerprint_src.encode("utf-8")).hexdigest()[:12]
     normalized["submission_id"] = sub_id
     normalized["status"] = "pending_review"
+    normalized["verification_tier"] = "static_checked"
+    if kind == "proof_snippet" and assistant == "lean4":
+        normalized["t0_verification"] = {
+            "status": "queued",
+            "verified": False,
+            "toolchain": DEFAULT_LEAN_TOOLCHAIN,
+        }
     return (len(errors) == 0, errors, normalized)
 
 
@@ -220,7 +228,57 @@ def save_submission(
 
     record["saved_meta_file"] = _display_saved_path(meta_path, repo_root)
     record["saved_yaml_file"] = _display_saved_path(yaml_path, repo_root)
+
+    if record["kind"] == "proof_snippet" and record.get("proof_assistant") == "lean4":
+        try:
+            enqueue_t0_verification(sub_id, resolve_t0_state_dir(repo_root))
+        except OSError:
+            pass
+
     return True, [], record
+
+
+def _find_submission_file(repo_root: Path, submission_id: str, suffix: str) -> Path | None:
+    if not re.fullmatch(r"sub-[0-9a-f]{8,24}", submission_id):
+        return None
+    env_dir = os.environ.get("GIGALEAN_SUBMISSIONS_DIR", "").strip()
+    roots: list[Path] = []
+    if env_dir:
+        roots.append(Path(env_dir).resolve())
+    repo_subs = Path(repo_root).resolve() / "submissions"
+    if repo_subs not in roots:
+        roots.append(repo_subs)
+    for base in roots:
+        direct = base / f"{submission_id}{suffix}"
+        if direct.is_file():
+            return direct
+        if base.exists():
+            for p in base.rglob(f"{submission_id}{suffix}"):
+                if p.is_file():
+                    return p
+    return None
+
+
+def get_submission(repo_root: Path, submission_id: str) -> dict[str, Any] | None:
+    """Fetch a single submission JSON record by submission_id."""
+    p = _find_submission_file(repo_root, submission_id, ".json")
+    if p is None:
+        return None
+    try:
+        return json.loads(p.read_text(encoding="utf-8"))
+    except Exception:
+        return None
+
+
+def get_submission_receipt(repo_root: Path, submission_id: str) -> dict[str, Any] | None:
+    """Fetch the signed turbo-lean VerificationReceipt JSON for a verified submission."""
+    p = _find_submission_file(repo_root, submission_id, ".receipt.json")
+    if p is None:
+        return None
+    try:
+        return json.loads(p.read_text(encoding="utf-8"))
+    except Exception:
+        return None
 
 
 def list_submissions(repo_root: Path, limit: int = 50) -> list[dict[str, Any]]:

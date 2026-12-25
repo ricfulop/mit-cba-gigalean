@@ -1113,7 +1113,7 @@ require('telescope').load_extension('gigalean')</pre>
             <details class="platform">
               <summary><strong>Lean 4</strong><span class="platform-kind">Lake library</span><span class="tag good">Built and tested</span></summary>
               <div class="platform-body">
-                <p>For Lean 4.36, add this dependency to <code>lakefile.toml</code>. Run <code>lake update GigaLean</code> and <code>lake build GigaLean</code> in your trusted project.</p>
+                <p>For Lean 4.37.1, add this dependency to <code>lakefile.toml</code>. Run <code>lake update GigaLean</code> and <code>lake build GigaLean</code> in your trusted project.</p>
                 <div class="code-block-wrap">
                   <button class="copy-btn" type="button" data-copy-target="code-lake" aria-label="Copy Lake dependency">Copy</button>
                   <pre class="code-block" id="code-lake">[[require]]
@@ -1340,7 +1340,9 @@ python3 scripts/gigalean_mcp.py --transport http --host 127.0.0.1 --port 8420</p
                   <tr><td><code>gigalean_megatheorems</code></td><td><code>GET /api/v1/megatheorems</code></td><td>Audit <code>@[megatheorem]</code> declarations and unproved axioms in a module</td></tr>
                   <tr><td><code>gigalean_stats</code> / <code>domains</code> / <code>repos</code></td><td><code>GET /api/v1/stats</code> · <code>domains</code> · <code>repos</code></td><td>Live totals, searchable domains, and SHA-pinned repository catalog</td></tr>
                   <tr><td><code>gigalean_vbm_register</code> / <code>audit</code></td><td><code>GET /api/v1/vbm/audit</code></td><td>Layer 3 Verified Block Model (VBM) SHA-pinned persistence &amp; retraction cascade audit</td></tr>
-                  <tr><td><code>gigalean_submit_proof</code></td><td><code>POST /api/v1/submissions</code></td><td>Submit a Lean 4 proof snippet or repo with static sorry/axiom audit &amp; <code>formalization.yaml</code></td></tr>
+                  <tr><td><code>gigalean_submit_proof</code></td><td><code>POST /api/v1/submissions</code></td><td>Submit a Lean 4 proof snippet or repo with static audit, async T0 <code>turbo-lean</code> + <code>bwrap</code> kernel verification, &amp; signed Ed25519 <code>VerificationReceipt</code></td></tr>
+                  <tr><td><code>—</code></td><td><code>GET /api/v1/submissions/{id}/receipt</code></td><td>Download the signed Ed25519/BLAKE3 T0 <code>VerificationReceipt</code> JSON for a kernel-verified submission</td></tr>
+                  <tr><td><code>—</code></td><td><code>GET /api/v1/verifier/status</code></td><td>Live T0 Lean 4.37.1 <code>turbo-lean</code> + <code>bwrap</code> sandbox verifier status &amp; Ed25519 public key</td></tr>
                 </tbody>
               </table>
             </div>
@@ -1531,7 +1533,7 @@ vbm.register_block("Bridge lemma", "theorem ...", "algebraic-geometry", [
           </div>
           <div class="form-field">
             <label for="sub-toolchain">Lean Toolchain</label>
-            <input class="field-input" id="sub-toolchain" value="leanprover/lean4:v4.16.0" />
+            <input class="field-input" id="sub-toolchain" value="leanprover/lean4:v4.37.1" />
           </div>
         </div>
 
@@ -1540,7 +1542,7 @@ vbm.register_block("Bridge lemma", "theorem ...", "algebraic-geometry", [
           <div class="form-field">
             <label for="sub-code">Lean 4 Source Code *</label>
             <textarea class="field-textarea" id="sub-code" rows="7" placeholder="import Mathlib&#10;&#10;theorem sq_nonneg_example (x : Real) : 0 ≤ x ^ 2 := by&#10;  exact sq_nonneg x"></textarea>
-            <span class="form-hint">Live static audit checks declarations, <code>sorry</code> placeholders, custom <code>axiom</code>s, and <code>@[megatheorem]</code> tags.</span>
+            <span class="form-hint">Live static audit checks declarations, <code>sorry</code> placeholders, custom <code>axiom</code>s, and <code>@[megatheorem]</code> tags; API submissions trigger live sandboxed T0 Lean 4.37.1 kernel verification with signed Ed25519 receipts.</span>
           </div>
           <div class="audit-box" id="live-lean-audit">
             <span class="tag">Paste Lean 4 code above for instant static audit</span>
@@ -1585,7 +1587,7 @@ vbm.register_block("Bridge lemma", "theorem ...", "algebraic-geometry", [
 
         <div class="form-field">
           <label for="sub-notes">Notes / Verification Context</label>
-          <input class="field-input" id="sub-notes" placeholder="e.g. Zero sorry, builds cleanly with lake build on Lean 4.16" />
+          <input class="field-input" id="sub-notes" placeholder="e.g. Zero sorry, builds cleanly with lake build on Lean 4.37.1" />
         </div>
 
         <div style="display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px;margin-top:14px;">

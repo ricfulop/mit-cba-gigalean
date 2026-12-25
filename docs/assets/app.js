@@ -3338,22 +3338,36 @@
 
     if (state.apiOnline) {
       try {
-        const resp = await fetch(`${getApiBase()}/api/v1/submissions`, {
+        const apiBase = getApiBase();
+        const headers = { "Content-Type": "application/json" };
+        const sessionTok = localStorage.getItem("gigalean_session_token") || "";
+        if (sessionTok && apiBase === defaultApiBase()) {
+          headers.Authorization = `Bearer ${sessionTok}`;
+        }
+        const resp = await fetch(`${apiBase}/api/v1/submissions`, {
           method: "POST",
-          headers: { "Content-Type": "application/json" },
+          headers,
           body: JSON.stringify(payload),
         });
         const data = await resp.json();
         resEl.className = "submit-result visible";
         if (resp.ok && data.ok) {
+          const sub = data.submission || {};
+          const sid = sub.submission_id || "";
+          const isSnippet = sub.kind === "proof_snippet" && sub.proof_assistant === "lean4";
           resEl.innerHTML = `
-            <div style="color:var(--taste-good);font-weight:600;margin-bottom:6px;">✓ Proof submitted to GigaLean intake queue (${esc(data.submission.submission_id)})</div>
-            <div>Saved to <code>${esc(data.submission.saved_meta_file)}</code>. Ready for Lean kernel verification &amp; 6-hourly sync.</div>
+            <div style="color:var(--taste-good);font-weight:600;margin-bottom:6px;">✓ Proof submitted to GigaLean intake queue (${esc(sid)})</div>
+            <div>Saved to <code>${esc(sub.saved_meta_file || "")}</code>.</div>
+            ${isSnippet ? `<div id="t0-verify-status" style="margin-top:8px;"><span class="tag">⏳ Queued for live T0 Lean 4.37.1 kernel verification (turbo-lean + bwrap)...</span></div>` : ""}
           `;
           showToast("Proof submitted to GigaLean API!");
+          if (isSnippet && sid) {
+            pollSubmissionT0Status(apiBase, sid);
+          }
           return;
         }
-        resEl.innerHTML = `<strong style="color:var(--taste-accent);">Validation failed:</strong> ${esc((data.errors || ["Unknown error"]).join(" "))}`;
+        const errText = data.error || (data.errors || ["Unknown error"]).join(" ");
+        resEl.innerHTML = `<strong style="color:var(--taste-accent);">Submission failed:</strong> ${esc(errText)}`;
         return;
       } catch (err) {
         // fall through to static guidance
@@ -3377,6 +3391,40 @@
     document.getElementById("res-gh-btn")?.addEventListener("click", () => openTrackerSubmission(GITHUB_REPO));
     document.getElementById("res-fj-btn")?.addEventListener("click", () => openTrackerSubmission(FORGEJO_REPO));
     document.getElementById("res-copy-json")?.addEventListener("click", () => copyText(JSON.stringify(payload, null, 2), "Submission JSON copied"));
+  }
+
+  async function pollSubmissionT0Status(apiBase, subId) {
+    const statusEl = document.getElementById("t0-verify-status");
+    if (!statusEl) return;
+    for (let attempt = 0; attempt < 15; attempt++) {
+      await new Promise((r) => setTimeout(r, 1500));
+      try {
+        const resp = await fetch(`${apiBase}/api/v1/submissions/${encodeURIComponent(subId)}`, { cache: "no-store" });
+        if (!resp.ok) continue;
+        const data = await resp.json();
+        const t0 = (data.submission || {}).t0_verification || {};
+        if (t0.status === "t0_kernel_verified" && t0.verified) {
+          const receiptUrl = `${apiBase}/api/v1/submissions/${encodeURIComponent(subId)}/receipt`;
+          const blake = (t0.receipt_blake3 || "").slice(0, 16);
+          const sandbox = t0.sandbox_backend || "bwrap";
+          statusEl.innerHTML = `
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:6px;">
+              <span class="tag good" style="font-weight:600;">✓ T0 Kernel Verified (${esc(t0.toolchain || "Lean 4.37.1")} · ${esc(sandbox)} · Ed25519)</span>
+              <a class="btn sm" href="${esc(receiptUrl)}" target="_blank" rel="noopener">View VerificationReceipt JSON ↗</a>
+            </div>
+            ${blake ? `<div style="font-size:12px;color:var(--taste-ink-soft);margin-top:4px;">BLAKE3: <code>${esc(blake)}…</code> · ${esc(Math.round(t0.elapsed_ms || 0))} ms</div>` : ""}
+          `;
+          return;
+        }
+        if (t0.status === "t0_rejected") {
+          const reasons = (t0.reasons || ["Kernel verification failed"]).join("; ");
+          statusEl.innerHTML = `<span class="tag warn">✗ T0 Kernel Rejected: ${esc(reasons)}</span>`;
+          return;
+        }
+      } catch (_err) {
+        // retry
+      }
+    }
   }
 
   /* Event Wiring */
