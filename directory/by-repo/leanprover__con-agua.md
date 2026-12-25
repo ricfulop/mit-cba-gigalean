@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover/con-agua
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `d86aeec2ac66082d421e67d366fb8db9cf4e9c5c`
-- **Formal Proof Files:** `1,682` (out of `1,951` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/leanprover__con-agua.jsonl.gz` (15.3 KB)
-- **Upstream Git Size:** `73.75 MB` | **Stars:** `15` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-18T16:33:56Z`
+- **Pinned Commit (`master`):** `2aa0cf7e554d937d8b411c579c712442f2a76b1f`
+- **Formal Proof Files:** `1,685` (out of `1,956` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/leanprover__con-agua.jsonl.gz` (15.4 KB)
+- **Upstream Git Size:** `76.37 MB` | **Stars:** `15` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-25T19:03:02Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch leanprover/con-agua --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 1,594 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 1,597 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 38 |
 | [`algebra`](../by-domain/algebra.md) | 25 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 15 |
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch leanprover/con-agua --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `ConAgua` | 1,575 |
+| `formalized-papers-general` | `ConAgua` | 1,578 |
 | `computer-science-verification` | `ConAgua` | 37 |
 | `algebra` | `ConAgua` | 24 |
 | `geometry-topology` | `ConAgua` | 15 |
@@ -47,21 +47,21 @@ python3 scripts/gigalean.py fetch leanprover/con-agua --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`ConAgua/Arena/IndPosSpec/CtxFields.lean`](https://github.com/leanprover/con-agua/blob/d86aeec2ac66082d421e67d366fb8db9cf4e9c5c/ConAgua/Arena/IndPosSpec/CtxFields.lean)
-- `algebra`: [`ConAgua/Arena/IndPosSpec/NestAcceptGroup.lean`](https://github.com/leanprover/con-agua/blob/d86aeec2ac66082d421e67d366fb8db9cf4e9c5c/ConAgua/Arena/IndPosSpec/NestAcceptGroup.lean)
-- `algebra`: [`ConAgua/Arena/IndPosSpec/NestGroupCtors.lean`](https://github.com/leanprover/con-agua/blob/d86aeec2ac66082d421e67d366fb8db9cf4e9c5c/ConAgua/Arena/IndPosSpec/NestGroupCtors.lean)
-- `analysis`: [`ConAgua/Arena/IndDeclConstsLp.lean`](https://github.com/leanprover/con-agua/blob/d86aeec2ac66082d421e67d366fb8db9cf4e9c5c/ConAgua/Arena/IndDeclConstsLp.lean)
-- `analysis`: [`ConAgua/Arena/InstLP.lean`](https://github.com/leanprover/con-agua/blob/d86aeec2ac66082d421e67d366fb8db9cf4e9c5c/ConAgua/Arena/InstLP.lean)
-- `analysis`: [`ConAgua/Arena/LevelSubstLP.lean`](https://github.com/leanprover/con-agua/blob/d86aeec2ac66082d421e67d366fb8db9cf4e9c5c/ConAgua/Arena/LevelSubstLP.lean)
-- `computer-science-verification`: [`ConAgua/AsmEsc/LitHashAsm.lean`](https://github.com/leanprover/con-agua/blob/d86aeec2ac66082d421e67d366fb8db9cf4e9c5c/ConAgua/AsmEsc/LitHashAsm.lean)
-- `computer-science-verification`: [`ConAgua/AsmEsc/LitHashL.lean`](https://github.com/leanprover/con-agua/blob/d86aeec2ac66082d421e67d366fb8db9cf4e9c5c/ConAgua/AsmEsc/LitHashL.lean)
-- `computer-science-verification`: [`ConAgua/Compiler/Abi.lean`](https://github.com/leanprover/con-agua/blob/d86aeec2ac66082d421e67d366fb8db9cf4e9c5c/ConAgua/Compiler/Abi.lean)
-- `formalized-papers-general`: [`ConAgua.lean`](https://github.com/leanprover/con-agua/blob/d86aeec2ac66082d421e67d366fb8db9cf4e9c5c/ConAgua.lean)
-- `formalized-papers-general`: [`ConAgua/Arena/Abs1.lean`](https://github.com/leanprover/con-agua/blob/d86aeec2ac66082d421e67d366fb8db9cf4e9c5c/ConAgua/Arena/Abs1.lean)
-- `formalized-papers-general`: [`ConAgua/Arena/Abs1Refine.lean`](https://github.com/leanprover/con-agua/blob/d86aeec2ac66082d421e67d366fb8db9cf4e9c5c/ConAgua/Arena/Abs1Refine.lean)
-- `geometry-topology`: [`ConAgua/Arena/DefEqKnot.lean`](https://github.com/leanprover/con-agua/blob/d86aeec2ac66082d421e67d366fb8db9cf4e9c5c/ConAgua/Arena/DefEqKnot.lean)
-- `geometry-topology`: [`ConAgua/Arena/Knot.lean`](https://github.com/leanprover/con-agua/blob/d86aeec2ac66082d421e67d366fb8db9cf4e9c5c/ConAgua/Arena/Knot.lean)
-- `geometry-topology`: [`ConAgua/Arena/KnotE.lean`](https://github.com/leanprover/con-agua/blob/d86aeec2ac66082d421e67d366fb8db9cf4e9c5c/ConAgua/Arena/KnotE.lean)
-- `hardware-circuits-zk`: [`ConAgua/Checker/Pipeline.lean`](https://github.com/leanprover/con-agua/blob/d86aeec2ac66082d421e67d366fb8db9cf4e9c5c/ConAgua/Checker/Pipeline.lean)
-- `logic-foundations`: [`ConAgua/L/Logic.lean`](https://github.com/leanprover/con-agua/blob/d86aeec2ac66082d421e67d366fb8db9cf4e9c5c/ConAgua/L/Logic.lean)
-- `tensors-ml-gpu`: [`docs/gaps/kernel-deep-recursion-simp-add-zero.lean`](https://github.com/leanprover/con-agua/blob/d86aeec2ac66082d421e67d366fb8db9cf4e9c5c/docs/gaps/kernel-deep-recursion-simp-add-zero.lean)
+- `algebra`: [`ConAgua/Arena/IndPosSpec/CtxFields.lean`](https://github.com/leanprover/con-agua/blob/2aa0cf7e554d937d8b411c579c712442f2a76b1f/ConAgua/Arena/IndPosSpec/CtxFields.lean)
+- `algebra`: [`ConAgua/Arena/IndPosSpec/NestAcceptGroup.lean`](https://github.com/leanprover/con-agua/blob/2aa0cf7e554d937d8b411c579c712442f2a76b1f/ConAgua/Arena/IndPosSpec/NestAcceptGroup.lean)
+- `algebra`: [`ConAgua/Arena/IndPosSpec/NestGroupCtors.lean`](https://github.com/leanprover/con-agua/blob/2aa0cf7e554d937d8b411c579c712442f2a76b1f/ConAgua/Arena/IndPosSpec/NestGroupCtors.lean)
+- `analysis`: [`ConAgua/Arena/IndDeclConstsLp.lean`](https://github.com/leanprover/con-agua/blob/2aa0cf7e554d937d8b411c579c712442f2a76b1f/ConAgua/Arena/IndDeclConstsLp.lean)
+- `analysis`: [`ConAgua/Arena/InstLP.lean`](https://github.com/leanprover/con-agua/blob/2aa0cf7e554d937d8b411c579c712442f2a76b1f/ConAgua/Arena/InstLP.lean)
+- `analysis`: [`ConAgua/Arena/LevelSubstLP.lean`](https://github.com/leanprover/con-agua/blob/2aa0cf7e554d937d8b411c579c712442f2a76b1f/ConAgua/Arena/LevelSubstLP.lean)
+- `computer-science-verification`: [`ConAgua/AsmEsc/LitHashAsm.lean`](https://github.com/leanprover/con-agua/blob/2aa0cf7e554d937d8b411c579c712442f2a76b1f/ConAgua/AsmEsc/LitHashAsm.lean)
+- `computer-science-verification`: [`ConAgua/AsmEsc/LitHashL.lean`](https://github.com/leanprover/con-agua/blob/2aa0cf7e554d937d8b411c579c712442f2a76b1f/ConAgua/AsmEsc/LitHashL.lean)
+- `computer-science-verification`: [`ConAgua/Compiler/Abi.lean`](https://github.com/leanprover/con-agua/blob/2aa0cf7e554d937d8b411c579c712442f2a76b1f/ConAgua/Compiler/Abi.lean)
+- `formalized-papers-general`: [`ConAgua.lean`](https://github.com/leanprover/con-agua/blob/2aa0cf7e554d937d8b411c579c712442f2a76b1f/ConAgua.lean)
+- `formalized-papers-general`: [`ConAgua/Arena/Abs1.lean`](https://github.com/leanprover/con-agua/blob/2aa0cf7e554d937d8b411c579c712442f2a76b1f/ConAgua/Arena/Abs1.lean)
+- `formalized-papers-general`: [`ConAgua/Arena/Abs1Refine.lean`](https://github.com/leanprover/con-agua/blob/2aa0cf7e554d937d8b411c579c712442f2a76b1f/ConAgua/Arena/Abs1Refine.lean)
+- `geometry-topology`: [`ConAgua/Arena/DefEqKnot.lean`](https://github.com/leanprover/con-agua/blob/2aa0cf7e554d937d8b411c579c712442f2a76b1f/ConAgua/Arena/DefEqKnot.lean)
+- `geometry-topology`: [`ConAgua/Arena/Knot.lean`](https://github.com/leanprover/con-agua/blob/2aa0cf7e554d937d8b411c579c712442f2a76b1f/ConAgua/Arena/Knot.lean)
+- `geometry-topology`: [`ConAgua/Arena/KnotE.lean`](https://github.com/leanprover/con-agua/blob/2aa0cf7e554d937d8b411c579c712442f2a76b1f/ConAgua/Arena/KnotE.lean)
+- `hardware-circuits-zk`: [`ConAgua/Checker/Pipeline.lean`](https://github.com/leanprover/con-agua/blob/2aa0cf7e554d937d8b411c579c712442f2a76b1f/ConAgua/Checker/Pipeline.lean)
+- `logic-foundations`: [`ConAgua/L/Logic.lean`](https://github.com/leanprover/con-agua/blob/2aa0cf7e554d937d8b411c579c712442f2a76b1f/ConAgua/L/Logic.lean)
+- `tensors-ml-gpu`: [`docs/gaps/kernel-deep-recursion-simp-add-zero.lean`](https://github.com/leanprover/con-agua/blob/2aa0cf7e554d937d8b411c579c712442f2a76b1f/docs/gaps/kernel-deep-recursion-simp-add-zero.lean)

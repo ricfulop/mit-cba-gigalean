@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9801eb3b09795cb96835d660966efc3ead21e9f8`
 - **Formal Proof Files:** `159` (out of `169` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jjtripodo-lgtm__atlas-twelve-covariance-lean.jsonl.gz` (2.2 KB)
-- **Upstream Git Size:** `943.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `956.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T17:59:36Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — One covariance matrix, twelve six-factor explanations: exact nonidentifiability at the Ledermann bound.
 

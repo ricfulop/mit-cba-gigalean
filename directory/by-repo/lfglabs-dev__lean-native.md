@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lfglabs-dev/lean-native
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d123405212b8afde96980dd10e7a5f62164868bc`
-- **Formal Proof Files:** `828` (out of `1,130` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/lfglabs-dev__lean-native.jsonl.gz` (9.9 KB)
-- **Upstream Git Size:** `15.39 MB` | **Stars:** `23` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-25T18:05:02Z`
+- **Pinned Commit (`main`):** `4c617c3e194a3135b3d39d780701e1bf2488f0dd`
+- **Formal Proof Files:** `858` (out of `1,180` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/lfglabs-dev__lean-native.jsonl.gz` (10.2 KB)
+- **Upstream Git Size:** `15.45 MB` | **Stars:** `27` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-25T20:23:58Z`
 - **Notes:** Formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR -> LLVM IR, parallel loop splitting, and opt-in GPU/MCU targets).
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch lfglabs-dev/lean-native --dest .cache/checkout
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 742 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 772 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 49 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 20 |
 | [`analysis`](../by-domain/analysis.md) | 10 |
@@ -32,7 +32,7 @@ python3 scripts/gigalean.py fetch lfglabs-dev/lean-native --dest .cache/checkout
 | Domain | Subarea | Files |
 |---|---|---:|
 | `computer-science-verification` | `LeanNative` | 624 |
-| `computer-science-verification` | `verification` | 90 |
+| `computer-science-verification` | `verification` | 120 |
 | `hardware-circuits-zk` | `LeanNative` | 49 |
 | `tensors-ml-gpu` | `LeanNative` | 18 |
 | `computer-science-verification` | `benchmarks` | 18 |
@@ -48,21 +48,21 @@ python3 scripts/gigalean.py fetch lfglabs-dev/lean-native --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`LeanNative/Proofs/LLVMAst/ModuleRoundtripProofs.lean`](https://github.com/lfglabs-dev/lean-native/blob/d123405212b8afde96980dd10e7a5f62164868bc/LeanNative/Proofs/LLVMAst/ModuleRoundtripProofs.lean)
-- `analysis`: [`LeanNative/Analysis/AiPcc.lean`](https://github.com/lfglabs-dev/lean-native/blob/d123405212b8afde96980dd10e7a5f62164868bc/LeanNative/Analysis/AiPcc.lean)
-- `analysis`: [`LeanNative/Analysis/AiPccJoin.lean`](https://github.com/lfglabs-dev/lean-native/blob/d123405212b8afde96980dd10e7a5f62164868bc/LeanNative/Analysis/AiPccJoin.lean)
-- `analysis`: [`LeanNative/Tests/WaveNext1LachesisSpecLock.lean`](https://github.com/lfglabs-dev/lean-native/blob/d123405212b8afde96980dd10e7a5f62164868bc/LeanNative/Tests/WaveNext1LachesisSpecLock.lean)
-- `computer-science-verification`: [`LeanNative.lean`](https://github.com/lfglabs-dev/lean-native/blob/d123405212b8afde96980dd10e7a5f62164868bc/LeanNative.lean)
-- `computer-science-verification`: [`LeanNative/AMDGPU/AMDGCNMachine.lean`](https://github.com/lfglabs-dev/lean-native/blob/d123405212b8afde96980dd10e7a5f62164868bc/LeanNative/AMDGPU/AMDGCNMachine.lean)
-- `computer-science-verification`: [`LeanNative/AMDGPU/HsacoElf.lean`](https://github.com/lfglabs-dev/lean-native/blob/d123405212b8afde96980dd10e7a5f62164868bc/LeanNative/AMDGPU/HsacoElf.lean)
-- `geometry-topology`: [`LeanNative/Proofs/Par/Fold/Affine.lean`](https://github.com/lfglabs-dev/lean-native/blob/d123405212b8afde96980dd10e7a5f62164868bc/LeanNative/Proofs/Par/Fold/Affine.lean)
-- `geometry-topology`: [`LeanNative/Proofs/RV32AffineMatch.lean`](https://github.com/lfglabs-dev/lean-native/blob/d123405212b8afde96980dd10e7a5f62164868bc/LeanNative/Proofs/RV32AffineMatch.lean)
-- `hardware-circuits-zk`: [`LeanNative/Dataflow/Algebra.lean`](https://github.com/lfglabs-dev/lean-native/blob/d123405212b8afde96980dd10e7a5f62164868bc/LeanNative/Dataflow/Algebra.lean)
-- `hardware-circuits-zk`: [`LeanNative/Dataflow/Extract.lean`](https://github.com/lfglabs-dev/lean-native/blob/d123405212b8afde96980dd10e7a5f62164868bc/LeanNative/Dataflow/Extract.lean)
-- `hardware-circuits-zk`: [`LeanNative/Dataflow/GPUBridge.lean`](https://github.com/lfglabs-dev/lean-native/blob/d123405212b8afde96980dd10e7a5f62164868bc/LeanNative/Dataflow/GPUBridge.lean)
-- `measure-dynamics`: [`LeanNative/Roadmap/Loop/Flow.lean`](https://github.com/lfglabs-dev/lean-native/blob/d123405212b8afde96980dd10e7a5f62164868bc/LeanNative/Roadmap/Loop/Flow.lean)
-- `number-theory`: [`LeanNative/Proofs/Passes/CongruenceDagProofs.lean`](https://github.com/lfglabs-dev/lean-native/blob/d123405212b8afde96980dd10e7a5f62164868bc/LeanNative/Proofs/Passes/CongruenceDagProofs.lean)
-- `number-theory`: [`LeanNative/Transform/CongruenceDag.lean`](https://github.com/lfglabs-dev/lean-native/blob/d123405212b8afde96980dd10e7a5f62164868bc/LeanNative/Transform/CongruenceDag.lean)
-- `optimization-numerical`: [`LeanNative/Driver/Optimize.lean`](https://github.com/lfglabs-dev/lean-native/blob/d123405212b8afde96980dd10e7a5f62164868bc/LeanNative/Driver/Optimize.lean)
-- `tensors-ml-gpu`: [`LeanNative/CUDA/Eval.lean`](https://github.com/lfglabs-dev/lean-native/blob/d123405212b8afde96980dd10e7a5f62164868bc/LeanNative/CUDA/Eval.lean)
-- `tensors-ml-gpu`: [`LeanNative/CUDA/LachesisBridge.lean`](https://github.com/lfglabs-dev/lean-native/blob/d123405212b8afde96980dd10e7a5f62164868bc/LeanNative/CUDA/LachesisBridge.lean)
+- `algebra`: [`LeanNative/Proofs/LLVMAst/ModuleRoundtripProofs.lean`](https://github.com/lfglabs-dev/lean-native/blob/4c617c3e194a3135b3d39d780701e1bf2488f0dd/LeanNative/Proofs/LLVMAst/ModuleRoundtripProofs.lean)
+- `analysis`: [`LeanNative/Analysis/AiPcc.lean`](https://github.com/lfglabs-dev/lean-native/blob/4c617c3e194a3135b3d39d780701e1bf2488f0dd/LeanNative/Analysis/AiPcc.lean)
+- `analysis`: [`LeanNative/Analysis/AiPccJoin.lean`](https://github.com/lfglabs-dev/lean-native/blob/4c617c3e194a3135b3d39d780701e1bf2488f0dd/LeanNative/Analysis/AiPccJoin.lean)
+- `analysis`: [`LeanNative/Tests/WaveNext1LachesisSpecLock.lean`](https://github.com/lfglabs-dev/lean-native/blob/4c617c3e194a3135b3d39d780701e1bf2488f0dd/LeanNative/Tests/WaveNext1LachesisSpecLock.lean)
+- `computer-science-verification`: [`LeanNative.lean`](https://github.com/lfglabs-dev/lean-native/blob/4c617c3e194a3135b3d39d780701e1bf2488f0dd/LeanNative.lean)
+- `computer-science-verification`: [`LeanNative/AMDGPU/AMDGCNMachine.lean`](https://github.com/lfglabs-dev/lean-native/blob/4c617c3e194a3135b3d39d780701e1bf2488f0dd/LeanNative/AMDGPU/AMDGCNMachine.lean)
+- `computer-science-verification`: [`LeanNative/AMDGPU/HsacoElf.lean`](https://github.com/lfglabs-dev/lean-native/blob/4c617c3e194a3135b3d39d780701e1bf2488f0dd/LeanNative/AMDGPU/HsacoElf.lean)
+- `geometry-topology`: [`LeanNative/Proofs/Par/Fold/Affine.lean`](https://github.com/lfglabs-dev/lean-native/blob/4c617c3e194a3135b3d39d780701e1bf2488f0dd/LeanNative/Proofs/Par/Fold/Affine.lean)
+- `geometry-topology`: [`LeanNative/Proofs/RV32AffineMatch.lean`](https://github.com/lfglabs-dev/lean-native/blob/4c617c3e194a3135b3d39d780701e1bf2488f0dd/LeanNative/Proofs/RV32AffineMatch.lean)
+- `hardware-circuits-zk`: [`LeanNative/Dataflow/Algebra.lean`](https://github.com/lfglabs-dev/lean-native/blob/4c617c3e194a3135b3d39d780701e1bf2488f0dd/LeanNative/Dataflow/Algebra.lean)
+- `hardware-circuits-zk`: [`LeanNative/Dataflow/Extract.lean`](https://github.com/lfglabs-dev/lean-native/blob/4c617c3e194a3135b3d39d780701e1bf2488f0dd/LeanNative/Dataflow/Extract.lean)
+- `hardware-circuits-zk`: [`LeanNative/Dataflow/GPUBridge.lean`](https://github.com/lfglabs-dev/lean-native/blob/4c617c3e194a3135b3d39d780701e1bf2488f0dd/LeanNative/Dataflow/GPUBridge.lean)
+- `measure-dynamics`: [`LeanNative/Roadmap/Loop/Flow.lean`](https://github.com/lfglabs-dev/lean-native/blob/4c617c3e194a3135b3d39d780701e1bf2488f0dd/LeanNative/Roadmap/Loop/Flow.lean)
+- `number-theory`: [`LeanNative/Proofs/Passes/CongruenceDagProofs.lean`](https://github.com/lfglabs-dev/lean-native/blob/4c617c3e194a3135b3d39d780701e1bf2488f0dd/LeanNative/Proofs/Passes/CongruenceDagProofs.lean)
+- `number-theory`: [`LeanNative/Transform/CongruenceDag.lean`](https://github.com/lfglabs-dev/lean-native/blob/4c617c3e194a3135b3d39d780701e1bf2488f0dd/LeanNative/Transform/CongruenceDag.lean)
+- `optimization-numerical`: [`LeanNative/Driver/Optimize.lean`](https://github.com/lfglabs-dev/lean-native/blob/4c617c3e194a3135b3d39d780701e1bf2488f0dd/LeanNative/Driver/Optimize.lean)
+- `tensors-ml-gpu`: [`LeanNative/CUDA/Eval.lean`](https://github.com/lfglabs-dev/lean-native/blob/4c617c3e194a3135b3d39d780701e1bf2488f0dd/LeanNative/CUDA/Eval.lean)
+- `tensors-ml-gpu`: [`LeanNative/CUDA/LachesisBridge.lean`](https://github.com/lfglabs-dev/lean-native/blob/4c617c3e194a3135b3d39d780701e1bf2488f0dd/LeanNative/CUDA/LachesisBridge.lean)

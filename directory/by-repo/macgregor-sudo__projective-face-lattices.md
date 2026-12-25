@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/macgregor-sudo/projective-face-lattices
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e42500d9c1f969e8d0b2b45da30dc99b06188826`
+- **Pinned Commit (`main`):** `f1840d81872f8f2265936174e303edc58c5a2b1c`
 - **Formal Proof Files:** `505` (out of `521` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/macgregor-sudo__projective-face-lattices.jsonl.gz` (5.5 KB)
 - **Upstream Git Size:** `1.41 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T08:20:04Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T19:02:37Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — On Hurwitz's theorem and the faces of a convex body.
 
 ## Agent Commands
@@ -45,21 +45,21 @@ python3 scripts/gigalean.py fetch macgregor-sudo/projective-face-lattices --dest
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`src/ProjectiveFaces/Albert/Spectral.lean`](https://github.com/macgregor-sudo/projective-face-lattices/blob/e42500d9c1f969e8d0b2b45da30dc99b06188826/src/ProjectiveFaces/Albert/Spectral.lean)
-- `analysis`: [`src/ProjectiveFaces/AnalyticContinuation.lean`](https://github.com/macgregor-sudo/projective-face-lattices/blob/e42500d9c1f969e8d0b2b45da30dc99b06188826/src/ProjectiveFaces/AnalyticContinuation.lean)
-- `analysis`: [`src/ProjectiveFaces/AnalyticContinuation/Continue.lean`](https://github.com/macgregor-sudo/projective-face-lattices/blob/e42500d9c1f969e8d0b2b45da30dc99b06188826/src/ProjectiveFaces/AnalyticContinuation/Continue.lean)
-- `combinatorics`: [`src/ProjectiveFaces/Atlas/GraphParam.lean`](https://github.com/macgregor-sudo/projective-face-lattices/blob/e42500d9c1f969e8d0b2b45da30dc99b06188826/src/ProjectiveFaces/Atlas/GraphParam.lean)
-- `combinatorics`: [`src/ProjectiveFaces/Canonical/Incidence.lean`](https://github.com/macgregor-sudo/projective-face-lattices/blob/e42500d9c1f969e8d0b2b45da30dc99b06188826/src/ProjectiveFaces/Canonical/Incidence.lean)
-- `combinatorics`: [`src/ProjectiveFaces/ExposedFacesExample/Lattice.lean`](https://github.com/macgregor-sudo/projective-face-lattices/blob/e42500d9c1f969e8d0b2b45da30dc99b06188826/src/ProjectiveFaces/ExposedFacesExample/Lattice.lean)
-- `computer-science-verification`: [`src/ProjectiveFaces/Compression.lean`](https://github.com/macgregor-sudo/projective-face-lattices/blob/e42500d9c1f969e8d0b2b45da30dc99b06188826/src/ProjectiveFaces/Compression.lean)
-- `computer-science-verification`: [`src/ProjectiveFaces/Compression/Checks.lean`](https://github.com/macgregor-sudo/projective-face-lattices/blob/e42500d9c1f969e8d0b2b45da30dc99b06188826/src/ProjectiveFaces/Compression/Checks.lean)
-- `computer-science-verification`: [`src/ProjectiveFaces/Compression/Main.lean`](https://github.com/macgregor-sudo/projective-face-lattices/blob/e42500d9c1f969e8d0b2b45da30dc99b06188826/src/ProjectiveFaces/Compression/Main.lean)
-- `geometry-topology`: [`src/ProjectiveFaces.lean`](https://github.com/macgregor-sudo/projective-face-lattices/blob/e42500d9c1f969e8d0b2b45da30dc99b06188826/src/ProjectiveFaces.lean)
-- `geometry-topology`: [`src/ProjectiveFaces/Albert.lean`](https://github.com/macgregor-sudo/projective-face-lattices/blob/e42500d9c1f969e8d0b2b45da30dc99b06188826/src/ProjectiveFaces/Albert.lean)
-- `geometry-topology`: [`src/ProjectiveFaces/Albert/Checks.lean`](https://github.com/macgregor-sudo/projective-face-lattices/blob/e42500d9c1f969e8d0b2b45da30dc99b06188826/src/ProjectiveFaces/Albert/Checks.lean)
-- `linear-representation`: [`src/ProjectiveFaces/Clifford/Matrix.lean`](https://github.com/macgregor-sudo/projective-face-lattices/blob/e42500d9c1f969e8d0b2b45da30dc99b06188826/src/ProjectiveFaces/Clifford/Matrix.lean)
-- `number-theory`: [`src/ProjectiveFaces/Modular.lean`](https://github.com/macgregor-sudo/projective-face-lattices/blob/e42500d9c1f969e8d0b2b45da30dc99b06188826/src/ProjectiveFaces/Modular.lean)
-- `number-theory`: [`src/ProjectiveFaces/Modular/Checks.lean`](https://github.com/macgregor-sudo/projective-face-lattices/blob/e42500d9c1f969e8d0b2b45da30dc99b06188826/src/ProjectiveFaces/Modular/Checks.lean)
-- `number-theory`: [`src/ProjectiveFaces/Modular/Factors.lean`](https://github.com/macgregor-sudo/projective-face-lattices/blob/e42500d9c1f969e8d0b2b45da30dc99b06188826/src/ProjectiveFaces/Modular/Factors.lean)
-- `optimization-numerical`: [`src/ProjectiveFaces/Interpolation.lean`](https://github.com/macgregor-sudo/projective-face-lattices/blob/e42500d9c1f969e8d0b2b45da30dc99b06188826/src/ProjectiveFaces/Interpolation.lean)
-- `optimization-numerical`: [`src/ProjectiveFaces/Interpolation/Pointwise.lean`](https://github.com/macgregor-sudo/projective-face-lattices/blob/e42500d9c1f969e8d0b2b45da30dc99b06188826/src/ProjectiveFaces/Interpolation/Pointwise.lean)
+- `analysis`: [`src/ProjectiveFaces/Albert/Spectral.lean`](https://github.com/macgregor-sudo/projective-face-lattices/blob/f1840d81872f8f2265936174e303edc58c5a2b1c/src/ProjectiveFaces/Albert/Spectral.lean)
+- `analysis`: [`src/ProjectiveFaces/AnalyticContinuation.lean`](https://github.com/macgregor-sudo/projective-face-lattices/blob/f1840d81872f8f2265936174e303edc58c5a2b1c/src/ProjectiveFaces/AnalyticContinuation.lean)
+- `analysis`: [`src/ProjectiveFaces/AnalyticContinuation/Continue.lean`](https://github.com/macgregor-sudo/projective-face-lattices/blob/f1840d81872f8f2265936174e303edc58c5a2b1c/src/ProjectiveFaces/AnalyticContinuation/Continue.lean)
+- `combinatorics`: [`src/ProjectiveFaces/Atlas/GraphParam.lean`](https://github.com/macgregor-sudo/projective-face-lattices/blob/f1840d81872f8f2265936174e303edc58c5a2b1c/src/ProjectiveFaces/Atlas/GraphParam.lean)
+- `combinatorics`: [`src/ProjectiveFaces/Canonical/Incidence.lean`](https://github.com/macgregor-sudo/projective-face-lattices/blob/f1840d81872f8f2265936174e303edc58c5a2b1c/src/ProjectiveFaces/Canonical/Incidence.lean)
+- `combinatorics`: [`src/ProjectiveFaces/ExposedFacesExample/Lattice.lean`](https://github.com/macgregor-sudo/projective-face-lattices/blob/f1840d81872f8f2265936174e303edc58c5a2b1c/src/ProjectiveFaces/ExposedFacesExample/Lattice.lean)
+- `computer-science-verification`: [`src/ProjectiveFaces/Compression.lean`](https://github.com/macgregor-sudo/projective-face-lattices/blob/f1840d81872f8f2265936174e303edc58c5a2b1c/src/ProjectiveFaces/Compression.lean)
+- `computer-science-verification`: [`src/ProjectiveFaces/Compression/Checks.lean`](https://github.com/macgregor-sudo/projective-face-lattices/blob/f1840d81872f8f2265936174e303edc58c5a2b1c/src/ProjectiveFaces/Compression/Checks.lean)
+- `computer-science-verification`: [`src/ProjectiveFaces/Compression/Main.lean`](https://github.com/macgregor-sudo/projective-face-lattices/blob/f1840d81872f8f2265936174e303edc58c5a2b1c/src/ProjectiveFaces/Compression/Main.lean)
+- `geometry-topology`: [`src/ProjectiveFaces.lean`](https://github.com/macgregor-sudo/projective-face-lattices/blob/f1840d81872f8f2265936174e303edc58c5a2b1c/src/ProjectiveFaces.lean)
+- `geometry-topology`: [`src/ProjectiveFaces/Albert.lean`](https://github.com/macgregor-sudo/projective-face-lattices/blob/f1840d81872f8f2265936174e303edc58c5a2b1c/src/ProjectiveFaces/Albert.lean)
+- `geometry-topology`: [`src/ProjectiveFaces/Albert/Checks.lean`](https://github.com/macgregor-sudo/projective-face-lattices/blob/f1840d81872f8f2265936174e303edc58c5a2b1c/src/ProjectiveFaces/Albert/Checks.lean)
+- `linear-representation`: [`src/ProjectiveFaces/Clifford/Matrix.lean`](https://github.com/macgregor-sudo/projective-face-lattices/blob/f1840d81872f8f2265936174e303edc58c5a2b1c/src/ProjectiveFaces/Clifford/Matrix.lean)
+- `number-theory`: [`src/ProjectiveFaces/Modular.lean`](https://github.com/macgregor-sudo/projective-face-lattices/blob/f1840d81872f8f2265936174e303edc58c5a2b1c/src/ProjectiveFaces/Modular.lean)
+- `number-theory`: [`src/ProjectiveFaces/Modular/Checks.lean`](https://github.com/macgregor-sudo/projective-face-lattices/blob/f1840d81872f8f2265936174e303edc58c5a2b1c/src/ProjectiveFaces/Modular/Checks.lean)
+- `number-theory`: [`src/ProjectiveFaces/Modular/Factors.lean`](https://github.com/macgregor-sudo/projective-face-lattices/blob/f1840d81872f8f2265936174e303edc58c5a2b1c/src/ProjectiveFaces/Modular/Factors.lean)
+- `optimization-numerical`: [`src/ProjectiveFaces/Interpolation.lean`](https://github.com/macgregor-sudo/projective-face-lattices/blob/f1840d81872f8f2265936174e303edc58c5a2b1c/src/ProjectiveFaces/Interpolation.lean)
+- `optimization-numerical`: [`src/ProjectiveFaces/Interpolation/Pointwise.lean`](https://github.com/macgregor-sudo/projective-face-lattices/blob/f1840d81872f8f2265936174e303edc58c5a2b1c/src/ProjectiveFaces/Interpolation/Pointwise.lean)

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `782` (out of `2,877` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/carlok__diaz-modulus-lean.jsonl.gz` (12.2 KB)
 - **Upstream Git Size:** `22.86 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-22T09:08:34Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-25T20:22:25Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Machine Learning for Theorem Proving).
 
 ## Agent Commands

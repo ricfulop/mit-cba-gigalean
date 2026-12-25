@@ -2,8 +2,8 @@
 
 Stochastic processes, martingales, Markov diffusions, concentration, and statistical theory.
 
-- **Total Formal Files:** `157,946`
-- **Contributing Repositories:** `832`
+- **Total Formal Files:** `161,993`
+- **Contributing Repositories:** `875`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain probability-statistics`
 
 ## Contributing Repositories
@@ -15,18 +15,18 @@ Stochastic processes, martingales, Markov diffusions, concentration, and statist
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 6,668 | 119,919 | `690662e8` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 5,697 | 74,857 | `59c15124` |
 | [`leochlon/tiny-bayes`](../by-repo/leochlon__tiny-bayes.md) | 4,513 | 4,514 | `c7f2ae61` |
-| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 4,464 | 43,617 | `f0a2bf37` |
+| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 4,464 | 43,617 | `a83cc06f` |
 | [`cenozoic-works/rhone-theory`](../by-repo/cenozoic-works__rhone-theory.md) | 3,720 | 4,675 | `d99f66a7` |
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 3,637 | 88,666 | `a95df791` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 3,692 | 89,641 | `f4d86a5a` |
 | [`int-y1/proofs`](../by-repo/int-y1__proofs.md) | 2,913 | 2,915 | `a730c63b` |
-| [`humanfia/math`](../by-repo/humanfia__math.md) | 2,648 | 336,141 | `ec2eac17` |
+| [`humanfia/math`](../by-repo/humanfia__math.md) | 2,648 | 336,571 | `c4085e59` |
 | [`crowdsharp/slices`](../by-repo/crowdsharp__slices.md) | 2,232 | 95,637 | `9a9dc14e` |
 | [`jacopoborga/DLQG1-bipolar-triangulations-Lean`](../by-repo/jacopoborga__DLQG1-bipolar-triangulations-Lean.md) | 2,127 | 2,786 | `93882847` |
 | [`nitromannitol/FPP-Geodesics`](../by-repo/nitromannitol__FPP-Geodesics.md) | 2,044 | 2,353 | `9e730be7` |
-| [`graviterra/reconstruction-proofs`](../by-repo/graviterra__reconstruction-proofs.md) | 1,946 | 2,025 | `620a7b18` |
+| [`graviterra/reconstruction-proofs`](../by-repo/graviterra__reconstruction-proofs.md) | 1,976 | 2,057 | `cab64d1f` |
 | [`competemath/tengoku`](../by-repo/competemath__tengoku.md) | 1,908 | 48,770 | `0f45cd93` |
 | [`sarveshkapre/discoveries`](../by-repo/sarveshkapre__discoveries.md) | 1,846 | 2,416 | `35df62fe` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 1,711 | 40,291 | `72767bd9` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 1,711 | 40,301 | `864374d4` |
 | [`math-proof/lemma`](../by-repo/math-proof__lemma.md) | 1,610 | 72,286 | `675edb03` |
 | [`klezh1/sfm-palomar`](../by-repo/klezh1__sfm-palomar.md) | 1,598 | 1,790 | `05b99ad6` |
 
@@ -34,8 +34,8 @@ Stochastic processes, martingales, Markov diffusions, concentration, and statist
 | Subarea / Package | Files |
 |---|---:|
 | `openai-math` | 12,874 |
-| `Probability` | 8,150 |
-| `projects` | 8,071 |
+| `Probability` | 8,203 |
+| `projects` | 8,125 |
 | `InteractingSLE` | 8,014 |
 | `LeanPool` | 6,678 |
 | `library` | 6,675 |
@@ -56,15 +56,15 @@ Stochastic processes, martingales, Markov diffusions, concentration, and statist
 
 ## Sample Indexed Modules
 
-- [`TauCetiProject/TauCeti` `TauCeti/MarkovDiffusionOperators/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/a95df791fb4503b05fe4d06415952ec2dc2634cf/TauCeti/MarkovDiffusionOperators/Basic.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Probability/Approximation/Poisson/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/a95df791fb4503b05fe4d06415952ec2dc2634cf/TauCeti/Probability/Approximation/Poisson/Basic.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Probability/Approximation/Poisson/ChenStein.lean`](https://github.com/TauCetiProject/TauCeti/blob/a95df791fb4503b05fe4d06415952ec2dc2634cf/TauCeti/Probability/Approximation/Poisson/ChenStein.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Probability/Approximation/Poisson/FixedPoints.lean`](https://github.com/TauCetiProject/TauCeti/blob/a95df791fb4503b05fe4d06415952ec2dc2634cf/TauCeti/Probability/Approximation/Poisson/FixedPoints.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Probability/Approximation/Poisson/LeCam.lean`](https://github.com/TauCetiProject/TauCeti/blob/a95df791fb4503b05fe4d06415952ec2dc2634cf/TauCeti/Probability/Approximation/Poisson/LeCam.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Probability/Approximation/Poisson/LocalDependence.lean`](https://github.com/TauCetiProject/TauCeti/blob/a95df791fb4503b05fe4d06415952ec2dc2634cf/TauCeti/Probability/Approximation/Poisson/LocalDependence.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Probability/Approximation/Poisson/MonotoneCoupling.lean`](https://github.com/TauCetiProject/TauCeti/blob/a95df791fb4503b05fe4d06415952ec2dc2634cf/TauCeti/Probability/Approximation/Poisson/MonotoneCoupling.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Probability/BallsIntoBins/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/a95df791fb4503b05fe4d06415952ec2dc2634cf/TauCeti/Probability/BallsIntoBins/Basic.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Probability/BallsIntoBins/Concentration.lean`](https://github.com/TauCetiProject/TauCeti/blob/a95df791fb4503b05fe4d06415952ec2dc2634cf/TauCeti/Probability/BallsIntoBins/Concentration.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Probability/BallsIntoBins/Covering.lean`](https://github.com/TauCetiProject/TauCeti/blob/a95df791fb4503b05fe4d06415952ec2dc2634cf/TauCeti/Probability/BallsIntoBins/Covering.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Probability/BallsIntoBins/Greedy.lean`](https://github.com/TauCetiProject/TauCeti/blob/a95df791fb4503b05fe4d06415952ec2dc2634cf/TauCeti/Probability/BallsIntoBins/Greedy.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Probability/BallsIntoBins/Poissonization.lean`](https://github.com/TauCetiProject/TauCeti/blob/a95df791fb4503b05fe4d06415952ec2dc2634cf/TauCeti/Probability/BallsIntoBins/Poissonization.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/MarkovDiffusionOperators/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/f4d86a5ada6bf2f8ccef9ea25041e6aafa12a58b/TauCeti/MarkovDiffusionOperators/Basic.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Probability/Approximation/Poisson/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/f4d86a5ada6bf2f8ccef9ea25041e6aafa12a58b/TauCeti/Probability/Approximation/Poisson/Basic.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Probability/Approximation/Poisson/ChenStein.lean`](https://github.com/TauCetiProject/TauCeti/blob/f4d86a5ada6bf2f8ccef9ea25041e6aafa12a58b/TauCeti/Probability/Approximation/Poisson/ChenStein.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Probability/Approximation/Poisson/FixedPoints.lean`](https://github.com/TauCetiProject/TauCeti/blob/f4d86a5ada6bf2f8ccef9ea25041e6aafa12a58b/TauCeti/Probability/Approximation/Poisson/FixedPoints.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Probability/Approximation/Poisson/LeCam.lean`](https://github.com/TauCetiProject/TauCeti/blob/f4d86a5ada6bf2f8ccef9ea25041e6aafa12a58b/TauCeti/Probability/Approximation/Poisson/LeCam.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Probability/Approximation/Poisson/LocalDependence.lean`](https://github.com/TauCetiProject/TauCeti/blob/f4d86a5ada6bf2f8ccef9ea25041e6aafa12a58b/TauCeti/Probability/Approximation/Poisson/LocalDependence.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Probability/Approximation/Poisson/MonotoneCoupling.lean`](https://github.com/TauCetiProject/TauCeti/blob/f4d86a5ada6bf2f8ccef9ea25041e6aafa12a58b/TauCeti/Probability/Approximation/Poisson/MonotoneCoupling.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Probability/BallsIntoBins/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/f4d86a5ada6bf2f8ccef9ea25041e6aafa12a58b/TauCeti/Probability/BallsIntoBins/Basic.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Probability/BallsIntoBins/Concentration.lean`](https://github.com/TauCetiProject/TauCeti/blob/f4d86a5ada6bf2f8ccef9ea25041e6aafa12a58b/TauCeti/Probability/BallsIntoBins/Concentration.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Probability/BallsIntoBins/Covering.lean`](https://github.com/TauCetiProject/TauCeti/blob/f4d86a5ada6bf2f8ccef9ea25041e6aafa12a58b/TauCeti/Probability/BallsIntoBins/Covering.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Probability/BallsIntoBins/Greedy.lean`](https://github.com/TauCetiProject/TauCeti/blob/f4d86a5ada6bf2f8ccef9ea25041e6aafa12a58b/TauCeti/Probability/BallsIntoBins/Greedy.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Probability/BallsIntoBins/Poissonization.lean`](https://github.com/TauCetiProject/TauCeti/blob/f4d86a5ada6bf2f8ccef9ea25041e6aafa12a58b/TauCeti/Probability/BallsIntoBins/Poissonization.lean)

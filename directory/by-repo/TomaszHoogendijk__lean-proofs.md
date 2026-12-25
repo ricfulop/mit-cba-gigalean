@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `05ac636011a59e75fdf4ffab8bad7e5014272fb1`
 - **Formal Proof Files:** `236` (out of `383` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TomaszHoogendijk__lean-proofs.jsonl.gz` (2.8 KB)
-- **Upstream Git Size:** `716.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.05 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T18:11:28Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The proper hat guessing number of the complete graph minus an edge is 2n - 2.
 

@@ -17,7 +17,7 @@ Automated theorem provers, Lean REPL harnesses, evaluation suites, and cross-pro
 | [`google-deepmind/superhuman`](../by-repo/google-deepmind__superhuman.md) | 82 | 82 | `40c1a885` |
 | [`jsm28/IMOLean`](../by-repo/jsm28__IMOLean.md) | 39 | 39 | `b15bcf31` |
 | [`leanprover/Pantograph`](../by-repo/leanprover__Pantograph.md) | 35 | 41 | `6479c9bb` |
-| [`ricfulop/mit-cba-vbm`](../by-repo/ricfulop__mit-cba-vbm.md) | 35 | 96 | `2c8c8bd6` |
+| [`ricfulop/mit-cba-vbm`](../by-repo/ricfulop__mit-cba-vbm.md) | 35 | 96 | `8d7a159d` |
 | [`LLM4Rocq/babel-formal`](../by-repo/LLM4Rocq__babel-formal.md) | 19 | 37 | `71c2aa9b` |
 | [`harmonic-ai/IMO2025`](../by-repo/harmonic-ai__IMO2025.md) | 13 | 13 | `72b62405` |
 | [`rahul3613/ProofNet-lean4`](../by-repo/rahul3613__ProofNet-lean4.md) | 13 | 13 | `6deae98b` |
@@ -53,15 +53,15 @@ Automated theorem provers, Lean REPL harnesses, evaluation suites, and cross-pro
 
 ## Sample Indexed Modules
 
-- [`ricfulop/mit-cba-vbm` `inference/v10/lean_v8/VbmV8.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/2c8c8bd6d9b4a0365aa289f64859aa68b50a33c0/inference/v10/lean_v8/VbmV8.lean)
-- [`ricfulop/mit-cba-vbm` `inference/v10/lean_v8/VbmV8/AuditCore.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/2c8c8bd6d9b4a0365aa289f64859aa68b50a33c0/inference/v10/lean_v8/VbmV8/AuditCore.lean)
-- [`ricfulop/mit-cba-vbm` `inference/v10/lean_v8/VbmV8/AuditDaemon.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/2c8c8bd6d9b4a0365aa289f64859aa68b50a33c0/inference/v10/lean_v8/VbmV8/AuditDaemon.lean)
-- [`ricfulop/mit-cba-vbm` `inference/v10/lean_v8/VbmV8/Common.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/2c8c8bd6d9b4a0365aa289f64859aa68b50a33c0/inference/v10/lean_v8/VbmV8/Common.lean)
-- [`ricfulop/mit-cba-vbm` `inference/v10/lean_v8/VbmV8/ElabSupport.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/2c8c8bd6d9b4a0365aa289f64859aa68b50a33c0/inference/v10/lean_v8/VbmV8/ElabSupport.lean)
-- [`ricfulop/mit-cba-vbm` `inference/v10/lean_v8/VbmV8/ProbeDaemon.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/2c8c8bd6d9b4a0365aa289f64859aa68b50a33c0/inference/v10/lean_v8/VbmV8/ProbeDaemon.lean)
-- [`ricfulop/mit-cba-vbm` `inference/v10/lean_v8/VbmV8/Recheck.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/2c8c8bd6d9b4a0365aa289f64859aa68b50a33c0/inference/v10/lean_v8/VbmV8/Recheck.lean)
-- [`ricfulop/mit-cba-vbm` `lean_demos/ai_safety/AiContextWindow.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/2c8c8bd6d9b4a0365aa289f64859aa68b50a33c0/lean_demos/ai_safety/AiContextWindow.lean)
-- [`ricfulop/mit-cba-vbm` `lean_demos/ai_safety/AiPermLattice.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/2c8c8bd6d9b4a0365aa289f64859aa68b50a33c0/lean_demos/ai_safety/AiPermLattice.lean)
-- [`ricfulop/mit-cba-vbm` `lean_demos/ai_safety/AiQuorumApproval.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/2c8c8bd6d9b4a0365aa289f64859aa68b50a33c0/lean_demos/ai_safety/AiQuorumApproval.lean)
-- [`ricfulop/mit-cba-vbm` `lean_demos/ai_safety/AiRateBurst.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/2c8c8bd6d9b4a0365aa289f64859aa68b50a33c0/lean_demos/ai_safety/AiRateBurst.lean)
-- [`ricfulop/mit-cba-vbm` `lean_demos/ai_safety/AiSpendTree.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/2c8c8bd6d9b4a0365aa289f64859aa68b50a33c0/lean_demos/ai_safety/AiSpendTree.lean)
+- [`ricfulop/mit-cba-vbm` `inference/v10/lean_v8/VbmV8.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/inference/v10/lean_v8/VbmV8.lean)
+- [`ricfulop/mit-cba-vbm` `inference/v10/lean_v8/VbmV8/AuditCore.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/inference/v10/lean_v8/VbmV8/AuditCore.lean)
+- [`ricfulop/mit-cba-vbm` `inference/v10/lean_v8/VbmV8/AuditDaemon.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/inference/v10/lean_v8/VbmV8/AuditDaemon.lean)
+- [`ricfulop/mit-cba-vbm` `inference/v10/lean_v8/VbmV8/Common.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/inference/v10/lean_v8/VbmV8/Common.lean)
+- [`ricfulop/mit-cba-vbm` `inference/v10/lean_v8/VbmV8/ElabSupport.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/inference/v10/lean_v8/VbmV8/ElabSupport.lean)
+- [`ricfulop/mit-cba-vbm` `inference/v10/lean_v8/VbmV8/ProbeDaemon.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/inference/v10/lean_v8/VbmV8/ProbeDaemon.lean)
+- [`ricfulop/mit-cba-vbm` `inference/v10/lean_v8/VbmV8/Recheck.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/inference/v10/lean_v8/VbmV8/Recheck.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/ai_safety/AiContextWindow.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/ai_safety/AiContextWindow.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/ai_safety/AiPermLattice.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/ai_safety/AiPermLattice.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/ai_safety/AiQuorumApproval.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/ai_safety/AiQuorumApproval.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/ai_safety/AiRateBurst.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/ai_safety/AiRateBurst.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/ai_safety/AiSpendTree.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/ai_safety/AiSpendTree.lean)

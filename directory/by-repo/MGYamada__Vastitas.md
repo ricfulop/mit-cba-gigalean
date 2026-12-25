@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b3bfa1b606556222eec6e23b0149ef5db2526dad`
 - **Formal Proof Files:** `792` (out of `2,668` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/MGYamada__Vastitas.jsonl.gz` (9.1 KB)
-- **Upstream Git Size:** `487.19 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T17:22:55Z`
+- **Upstream Git Size:** `487.44 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T18:36:51Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

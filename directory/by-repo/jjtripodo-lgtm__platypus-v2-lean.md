@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `5ec8e492cc68a29ba09f9a264ae03551ec1d6b77`
 - **Formal Proof Files:** `331` (out of `341` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jjtripodo-lgtm__platypus-v2-lean.jsonl.gz` (4.2 KB)
-- **Upstream Git Size:** `598.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `604.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T18:05:31Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Coherent information of platypus channels: exact additivity and the one-qutrit-environment bound.
 

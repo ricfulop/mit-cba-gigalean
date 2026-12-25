@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a8c4bb6cd7c2f7006ed9762274c4828158d58fcc`
 - **Formal Proof Files:** `1,198` (out of `3,955` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nocompiler-dev__NoCompiler.jsonl.gz` (14.1 KB)
-- **Upstream Git Size:** `280.50 MB` | **Stars:** `245` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `280.50 MB` | **Stars:** `246` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T06:06:23Z`
 - **Notes:** AI-agent machine-code optimization with Lean 4 formal functional-equivalence proofs (transferred from h5i-dev/NoCompiler).
 

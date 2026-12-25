@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `b3addbcd524110bc444db55996b36768d56d7fc4`
 - **Formal Proof Files:** `168` (out of `187` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jjtripodo-lgtm__heterogeneous-platypus-capacity.jsonl.gz` (2.3 KB)
-- **Upstream Git Size:** `909.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `925.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T18:05:24Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Additivity of coherent information for heterogeneous platypus channels.
 
