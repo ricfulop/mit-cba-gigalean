@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/thomasnormal/proglib
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `3092009aa235c76a6479a8739d5a39d3e3d69cea`
-- **Formal Proof Files:** `2,217` (out of `11,979` total files; `truncated: false`)
+- **Pinned Commit (`master`):** `d48b222799b25d15f46e4d6aa4ef79a286222413`
+- **Formal Proof Files:** `2,217` (out of `11,981` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/thomasnormal__proglib.jsonl.gz` (25.5 KB)
-- **Upstream Git Size:** `43.01 MB` | **Stars:** `20` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T09:31:22Z`
+- **Upstream Git Size:** `43.35 MB` | **Stars:** `20` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T15:09:58Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -45,21 +45,21 @@ python3 scripts/gigalean.py fetch thomasnormal/proglib --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`LeanModels/Python/ModuleInit.lean`](https://github.com/thomasnormal/proglib/blob/3092009aa235c76a6479a8739d5a39d3e3d69cea/LeanModels/Python/ModuleInit.lean)
-- `algebra`: [`LeanModels/SoftFloat/Binary/Fields.lean`](https://github.com/thomasnormal/proglib/blob/3092009aa235c76a6479a8739d5a39d3e3d69cea/LeanModels/SoftFloat/Binary/Fields.lean)
-- `algebra`: [`LeanModels/Sv/CombEqGroup.lean`](https://github.com/thomasnormal/proglib/blob/3092009aa235c76a6479a8739d5a39d3e3d69cea/LeanModels/Sv/CombEqGroup.lean)
-- `computer-science-verification`: [`docs/wasm-port/SubtypingPort.lean`](https://github.com/thomasnormal/proglib/blob/3092009aa235c76a6479a8739d5a39d3e3d69cea/docs/wasm-port/SubtypingPort.lean)
-- `computer-science-verification`: [`harness/spice/lambda_boundary_test.lean`](https://github.com/thomasnormal/proglib/blob/3092009aa235c76a6479a8739d5a39d3e3d69cea/harness/spice/lambda_boundary_test.lean)
-- `formalized-papers-general`: [`Examples/ada/report/guards.lean`](https://github.com/thomasnormal/proglib/blob/3092009aa235c76a6479a8739d5a39d3e3d69cea/Examples/ada/report/guards.lean)
-- `formalized-papers-general`: [`Examples/cpp/tinyxml2/AttributeGetLineNum.lean`](https://github.com/thomasnormal/proglib/blob/3092009aa235c76a6479a8739d5a39d3e3d69cea/Examples/cpp/tinyxml2/AttributeGetLineNum.lean)
-- `formalized-papers-general`: [`Examples/cpp/tinyxml2/BaseGetLineNum.lean`](https://github.com/thomasnormal/proglib/blob/3092009aa235c76a6479a8739d5a39d3e3d69cea/Examples/cpp/tinyxml2/BaseGetLineNum.lean)
-- `hardware-circuits-zk`: [`LeanModels.lean`](https://github.com/thomasnormal/proglib/blob/3092009aa235c76a6479a8739d5a39d3e3d69cea/LeanModels.lean)
-- `hardware-circuits-zk`: [`LeanModels/Ada.lean`](https://github.com/thomasnormal/proglib/blob/3092009aa235c76a6479a8739d5a39d3e3d69cea/LeanModels/Ada.lean)
-- `hardware-circuits-zk`: [`LeanModels/Ada/Ada2012/Stmt.lean`](https://github.com/thomasnormal/proglib/blob/3092009aa235c76a6479a8739d5a39d3e3d69cea/LeanModels/Ada/Ada2012/Stmt.lean)
-- `logic-foundations`: [`LeanModels/Python/Logic.lean`](https://github.com/thomasnormal/proglib/blob/3092009aa235c76a6479a8739d5a39d3e3d69cea/LeanModels/Python/Logic.lean)
-- `logic-foundations`: [`LeanModels/Spice/Logic.lean`](https://github.com/thomasnormal/proglib/blob/3092009aa235c76a6479a8739d5a39d3e3d69cea/LeanModels/Spice/Logic.lean)
-- `logic-foundations`: [`LeanModels/Spice/Mos1Logic.lean`](https://github.com/thomasnormal/proglib/blob/3092009aa235c76a6479a8739d5a39d3e3d69cea/LeanModels/Spice/Mos1Logic.lean)
-- `number-theory`: [`LeanModels/Cpp/ScalarArithmetic.lean`](https://github.com/thomasnormal/proglib/blob/3092009aa235c76a6479a8739d5a39d3e3d69cea/LeanModels/Cpp/ScalarArithmetic.lean)
-- `tensors-ml-gpu`: [`LeanModels/Sv/Kernel.lean`](https://github.com/thomasnormal/proglib/blob/3092009aa235c76a6479a8739d5a39d3e3d69cea/LeanModels/Sv/Kernel.lean)
-- `tensors-ml-gpu`: [`LeanModels/Sv/Kernel/Aggregate.lean`](https://github.com/thomasnormal/proglib/blob/3092009aa235c76a6479a8739d5a39d3e3d69cea/LeanModels/Sv/Kernel/Aggregate.lean)
-- `tensors-ml-gpu`: [`LeanModels/Sv/Kernel/AggregateBridge.lean`](https://github.com/thomasnormal/proglib/blob/3092009aa235c76a6479a8739d5a39d3e3d69cea/LeanModels/Sv/Kernel/AggregateBridge.lean)
+- `algebra`: [`LeanModels/Python/ModuleInit.lean`](https://github.com/thomasnormal/proglib/blob/d48b222799b25d15f46e4d6aa4ef79a286222413/LeanModels/Python/ModuleInit.lean)
+- `algebra`: [`LeanModels/SoftFloat/Binary/Fields.lean`](https://github.com/thomasnormal/proglib/blob/d48b222799b25d15f46e4d6aa4ef79a286222413/LeanModels/SoftFloat/Binary/Fields.lean)
+- `algebra`: [`LeanModels/Sv/CombEqGroup.lean`](https://github.com/thomasnormal/proglib/blob/d48b222799b25d15f46e4d6aa4ef79a286222413/LeanModels/Sv/CombEqGroup.lean)
+- `computer-science-verification`: [`docs/wasm-port/SubtypingPort.lean`](https://github.com/thomasnormal/proglib/blob/d48b222799b25d15f46e4d6aa4ef79a286222413/docs/wasm-port/SubtypingPort.lean)
+- `computer-science-verification`: [`harness/spice/lambda_boundary_test.lean`](https://github.com/thomasnormal/proglib/blob/d48b222799b25d15f46e4d6aa4ef79a286222413/harness/spice/lambda_boundary_test.lean)
+- `formalized-papers-general`: [`Examples/ada/report/guards.lean`](https://github.com/thomasnormal/proglib/blob/d48b222799b25d15f46e4d6aa4ef79a286222413/Examples/ada/report/guards.lean)
+- `formalized-papers-general`: [`Examples/cpp/tinyxml2/AttributeGetLineNum.lean`](https://github.com/thomasnormal/proglib/blob/d48b222799b25d15f46e4d6aa4ef79a286222413/Examples/cpp/tinyxml2/AttributeGetLineNum.lean)
+- `formalized-papers-general`: [`Examples/cpp/tinyxml2/BaseGetLineNum.lean`](https://github.com/thomasnormal/proglib/blob/d48b222799b25d15f46e4d6aa4ef79a286222413/Examples/cpp/tinyxml2/BaseGetLineNum.lean)
+- `hardware-circuits-zk`: [`LeanModels.lean`](https://github.com/thomasnormal/proglib/blob/d48b222799b25d15f46e4d6aa4ef79a286222413/LeanModels.lean)
+- `hardware-circuits-zk`: [`LeanModels/Ada.lean`](https://github.com/thomasnormal/proglib/blob/d48b222799b25d15f46e4d6aa4ef79a286222413/LeanModels/Ada.lean)
+- `hardware-circuits-zk`: [`LeanModels/Ada/Ada2012/Stmt.lean`](https://github.com/thomasnormal/proglib/blob/d48b222799b25d15f46e4d6aa4ef79a286222413/LeanModels/Ada/Ada2012/Stmt.lean)
+- `logic-foundations`: [`LeanModels/Python/Logic.lean`](https://github.com/thomasnormal/proglib/blob/d48b222799b25d15f46e4d6aa4ef79a286222413/LeanModels/Python/Logic.lean)
+- `logic-foundations`: [`LeanModels/Spice/Logic.lean`](https://github.com/thomasnormal/proglib/blob/d48b222799b25d15f46e4d6aa4ef79a286222413/LeanModels/Spice/Logic.lean)
+- `logic-foundations`: [`LeanModels/Spice/Mos1Logic.lean`](https://github.com/thomasnormal/proglib/blob/d48b222799b25d15f46e4d6aa4ef79a286222413/LeanModels/Spice/Mos1Logic.lean)
+- `number-theory`: [`LeanModels/Cpp/ScalarArithmetic.lean`](https://github.com/thomasnormal/proglib/blob/d48b222799b25d15f46e4d6aa4ef79a286222413/LeanModels/Cpp/ScalarArithmetic.lean)
+- `tensors-ml-gpu`: [`LeanModels/Sv/Kernel.lean`](https://github.com/thomasnormal/proglib/blob/d48b222799b25d15f46e4d6aa4ef79a286222413/LeanModels/Sv/Kernel.lean)
+- `tensors-ml-gpu`: [`LeanModels/Sv/Kernel/Aggregate.lean`](https://github.com/thomasnormal/proglib/blob/d48b222799b25d15f46e4d6aa4ef79a286222413/LeanModels/Sv/Kernel/Aggregate.lean)
+- `tensors-ml-gpu`: [`LeanModels/Sv/Kernel/AggregateBridge.lean`](https://github.com/thomasnormal/proglib/blob/d48b222799b25d15f46e4d6aa4ef79a286222413/LeanModels/Sv/Kernel/AggregateBridge.lean)

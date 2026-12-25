@@ -2,13 +2,15 @@
 
 Automated theorem provers, Lean REPL harnesses, evaluation suites, and cross-prover translation.
 
-- **Total Formal Files:** `1,090`
-- **Contributing Repositories:** `15`
+- **Total Formal Files:** `2,357`
+- **Contributing Repositories:** `17`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain ai-provers-benchmarks`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
+| [`lfglabs-dev/ethereum-verification-benchmark`](../by-repo/lfglabs-dev__ethereum-verification-benchmark.md) | 807 | 837 | `0acdcb32` |
+| [`lfglabs-dev/rust-formal-verification-benchmark`](../by-repo/lfglabs-dev__rust-formal-verification-benchmark.md) | 460 | 460 | `97add298` |
 | [`ByteDance-Seed/Seed-Prover`](../by-repo/ByteDance-Seed__Seed-Prover.md) | 421 | 553 | `38c59ceb` |
 | [`mortarsanjaya/IMOSLLean4`](../by-repo/mortarsanjaya__IMOSLLean4.md) | 230 | 230 | `883b0326` |
 | [`sunblaze-ucb/verina`](../by-repo/sunblaze-ucb__verina.md) | 192 | 192 | `66b3ce50` |
@@ -28,15 +30,18 @@ Automated theorem provers, Lean REPL harnesses, evaluation suites, and cross-pro
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
+| `Benchmark` | 884 |
 | `SeedProver` | 420 |
 | `IMOSLLean4` | 228 |
+| `extracted` | 220 |
 | `datasets` | 190 |
+| `cases` | 159 |
 | `leap` | 58 |
 | `IMO` | 38 |
 | `FutureMath` | 24 |
 | `VBM Paper & Core Kernel Demos` | 22 |
+| `Root` | 19 |
 | `dataset` | 17 |
-| `Root` | 15 |
 | `Pantograph` | 15 |
 | `PantographTest` | 15 |
 | `HarmonicLean` | 12 |
@@ -45,9 +50,6 @@ Automated theorem provers, Lean REPL harnesses, evaluation suites, and cross-pro
 | `VBM AI Safety & Alignment Demos` | 6 |
 | `judge` | 4 |
 | `extract_term` | 2 |
-| `proofs` | 2 |
-| `lean_dojo` | 2 |
-| `SeedProver-1.5` | 1 |
 
 ## Sample Indexed Modules
 

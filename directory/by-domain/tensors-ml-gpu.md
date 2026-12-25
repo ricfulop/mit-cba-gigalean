@@ -2,8 +2,8 @@
 
 GPU/PTX kernel verification, verified neural networks, autograd, tensor compilers, and tensor networks.
 
-- **Total Formal Files:** `206,418`
-- **Contributing Repositories:** `794`
+- **Total Formal Files:** `206,755`
+- **Contributing Repositories:** `807`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain tensors-ml-gpu`
 
 ## Contributing Repositories
@@ -18,10 +18,10 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | [`TensorLean/TensorLean.proof`](../by-repo/TensorLean__TensorLean.proof.md) | 6,347 | 6,349 | `948dc9e9` |
 | [`kaminskypavel/lean-israeli-law`](../by-repo/kaminskypavel__lean-israeli-law.md) | 6,248 | 6,248 | `f2595bb0` |
 | [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | 3,745 | 93,940 | `0c663552` |
-| [`LionSR/TNLean`](../by-repo/LionSR__TNLean.md) | 3,331 | 3,356 | `8a36ed4e` |
+| [`LionSR/TNLean`](../by-repo/LionSR__TNLean.md) | 3,423 | 3,465 | `f716b2c8` |
 | [`wcook04/plectis-erdos-lean`](../by-repo/wcook04__plectis-erdos-lean.md) | 2,476 | 4,610 | `5411c403` |
-| [`humanfia/math`](../by-repo/humanfia__math.md) | 2,265 | 317,392 | `2f35fd11` |
-| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 1,793 | 348,276 | `7075c4ab` |
+| [`humanfia/math`](../by-repo/humanfia__math.md) | 2,319 | 335,940 | `158f9f38` |
+| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 1,793 | 348,276 | `a0acd89e` |
 | [`builtin-pb/Lachesis`](../by-repo/builtin-pb__Lachesis.md) | 1,762 | 2,009 | `58e04fcb` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,581 | 175,187 | `7cbf7a0c` |
 | [`formal-math-library/quantum-topology`](../by-repo/formal-math-library__quantum-topology.md) | 1,543 | 356,344 | `4934c65b` |
@@ -44,9 +44,9 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | `Book` | 6,245 |
 | `Theorems` | 4,536 |
 | `Solutions` | 4,189 |
-| `TNLean` | 3,330 |
+| `TNLean` | 3,422 |
 | `Vendor` | 2,785 |
-| `vendor` | 2,392 |
+| `vendor` | 2,393 |
 | `proofs` | 2,389 |
 | `Theory` | 2,116 |
 | `DeepGEMM` | 2,086 |

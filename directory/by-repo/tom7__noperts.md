@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/tom7/noperts
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `183dbe267e88e542e8723a4c0ec6bfb4247c6c82`
-- **Formal Proof Files:** `2,027` (out of `2,362` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/tom7__noperts.jsonl.gz` (19.2 KB)
-- **Upstream Git Size:** `74.63 MB` | **Stars:** `22` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T04:13:41Z`
+- **Pinned Commit (`main`):** `104fb5032a82ab9a3e95ed206dfc0a83330ab87c`
+- **Formal Proof Files:** `2,069` (out of `2,409` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/tom7__noperts.jsonl.gz` (19.7 KB)
+- **Upstream Git Size:** `75.06 MB` | **Stars:** `22` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T16:34:53Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,53 +18,53 @@ python3 scripts/gigalean.py fetch tom7/noperts --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 1,682 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 1,715 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 174 |
-| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 112 |
+| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 113 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 24 |
 | [`algebra`](../by-domain/algebra.md) | 10 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 10 |
+| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 9 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 7 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 4 |
 | [`number-theory`](../by-domain/number-theory.md) | 1 |
-| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 1 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 1 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `proof` | 1,671 |
+| `formalized-papers-general` | `proof` | 1,704 |
 | `computer-science-verification` | `proof` | 174 |
-| `hardware-circuits-zk` | `proof` | 112 |
+| `hardware-circuits-zk` | `proof` | 113 |
 | `geometry-topology` | `proof` | 24 |
 | `formalized-papers-general` | `search` | 11 |
 | `algebra` | `proof` | 10 |
 | `tensors-ml-gpu` | `proof` | 10 |
+| `optimization-numerical` | `proof` | 9 |
 | `linear-representation` | `proof` | 7 |
 | `combinatorics` | `proof` | 4 |
 | `number-theory` | `proof` | 1 |
 | `probability-statistics` | `proof` | 1 |
 | `theoretical-physics-quantum-gravity` | `proof` | 1 |
-| `optimization-numerical` | `proof` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`proof/Checker/RatPolynomial.lean`](https://github.com/tom7/noperts/blob/183dbe267e88e542e8723a4c0ec6bfb4247c6c82/proof/Checker/RatPolynomial.lean)
-- `algebra`: [`proof/ChippedM18/Group.lean`](https://github.com/tom7/noperts/blob/183dbe267e88e542e8723a4c0ec6bfb4247c6c82/proof/ChippedM18/Group.lean)
-- `algebra`: [`proof/DeltoidalHexecontahedron/IcoGroupRounded.lean`](https://github.com/tom7/noperts/blob/183dbe267e88e542e8723a4c0ec6bfb4247c6c82/proof/DeltoidalHexecontahedron/IcoGroupRounded.lean)
-- `combinatorics`: [`proof/Minimality/Planar.lean`](https://github.com/tom7/noperts/blob/183dbe267e88e542e8723a4c0ec6bfb4247c6c82/proof/Minimality/Planar.lean)
-- `combinatorics`: [`proof/Minimality/Type29/PlanarRegion.lean`](https://github.com/tom7/noperts/blob/183dbe267e88e542e8723a4c0ec6bfb4247c6c82/proof/Minimality/Type29/PlanarRegion.lean)
-- `combinatorics`: [`proof/Minimality/Type29/PlanarS.lean`](https://github.com/tom7/noperts/blob/183dbe267e88e542e8723a4c0ec6bfb4247c6c82/proof/Minimality/Type29/PlanarS.lean)
-- `computer-science-verification`: [`proof/Duopyramid/DuopyramidSorting.lean`](https://github.com/tom7/noperts/blob/183dbe267e88e542e8723a4c0ec6bfb4247c6c82/proof/Duopyramid/DuopyramidSorting.lean)
-- `computer-science-verification`: [`proof/Minimality/SAT/Checker.lean`](https://github.com/tom7/noperts/blob/183dbe267e88e542e8723a4c0ec6bfb4247c6c82/proof/Minimality/SAT/Checker.lean)
-- `computer-science-verification`: [`proof/Minimality/SAT/Data.lean`](https://github.com/tom7/noperts/blob/183dbe267e88e542e8723a4c0ec6bfb4247c6c82/proof/Minimality/SAT/Data.lean)
-- `formalized-papers-general`: [`proof/Atlas/BernsteinCertificate.lean`](https://github.com/tom7/noperts/blob/183dbe267e88e542e8723a4c0ec6bfb4247c6c82/proof/Atlas/BernsteinCertificate.lean)
-- `formalized-papers-general`: [`proof/Atlas/CayleyEdgeCertificate.lean`](https://github.com/tom7/noperts/blob/183dbe267e88e542e8723a4c0ec6bfb4247c6c82/proof/Atlas/CayleyEdgeCertificate.lean)
-- `formalized-papers-general`: [`proof/Atlas/CayleyPose.lean`](https://github.com/tom7/noperts/blob/183dbe267e88e542e8723a4c0ec6bfb4247c6c82/proof/Atlas/CayleyPose.lean)
-- `geometry-topology`: [`proof/Atlas/FundamentalDomain.lean`](https://github.com/tom7/noperts/blob/183dbe267e88e542e8723a4c0ec6bfb4247c6c82/proof/Atlas/FundamentalDomain.lean)
-- `geometry-topology`: [`proof/Atlas/ProjectiveEdgeCertificate.lean`](https://github.com/tom7/noperts/blob/183dbe267e88e542e8723a4c0ec6bfb4247c6c82/proof/Atlas/ProjectiveEdgeCertificate.lean)
-- `geometry-topology`: [`proof/Atlas/ProjectiveLocalCertificate.lean`](https://github.com/tom7/noperts/blob/183dbe267e88e542e8723a4c0ec6bfb4247c6c82/proof/Atlas/ProjectiveLocalCertificate.lean)
-- `hardware-circuits-zk`: [`proof/Pipeline/ATree.lean`](https://github.com/tom7/noperts/blob/183dbe267e88e542e8723a4c0ec6bfb4247c6c82/proof/Pipeline/ATree.lean)
-- `hardware-circuits-zk`: [`proof/Pipeline/Approximation.lean`](https://github.com/tom7/noperts/blob/183dbe267e88e542e8723a4c0ec6bfb4247c6c82/proof/Pipeline/Approximation.lean)
-- `hardware-circuits-zk`: [`proof/Pipeline/ArcCap.lean`](https://github.com/tom7/noperts/blob/183dbe267e88e542e8723a4c0ec6bfb4247c6c82/proof/Pipeline/ArcCap.lean)
+- `algebra`: [`proof/Checker/RatPolynomial.lean`](https://github.com/tom7/noperts/blob/104fb5032a82ab9a3e95ed206dfc0a83330ab87c/proof/Checker/RatPolynomial.lean)
+- `algebra`: [`proof/ChippedM18/Group.lean`](https://github.com/tom7/noperts/blob/104fb5032a82ab9a3e95ed206dfc0a83330ab87c/proof/ChippedM18/Group.lean)
+- `algebra`: [`proof/DeltoidalHexecontahedron/IcoGroupRounded.lean`](https://github.com/tom7/noperts/blob/104fb5032a82ab9a3e95ed206dfc0a83330ab87c/proof/DeltoidalHexecontahedron/IcoGroupRounded.lean)
+- `combinatorics`: [`proof/Minimality/Planar.lean`](https://github.com/tom7/noperts/blob/104fb5032a82ab9a3e95ed206dfc0a83330ab87c/proof/Minimality/Planar.lean)
+- `combinatorics`: [`proof/Minimality/Type29/PlanarRegion.lean`](https://github.com/tom7/noperts/blob/104fb5032a82ab9a3e95ed206dfc0a83330ab87c/proof/Minimality/Type29/PlanarRegion.lean)
+- `combinatorics`: [`proof/Minimality/Type29/PlanarS.lean`](https://github.com/tom7/noperts/blob/104fb5032a82ab9a3e95ed206dfc0a83330ab87c/proof/Minimality/Type29/PlanarS.lean)
+- `computer-science-verification`: [`proof/Duopyramid/DuopyramidSorting.lean`](https://github.com/tom7/noperts/blob/104fb5032a82ab9a3e95ed206dfc0a83330ab87c/proof/Duopyramid/DuopyramidSorting.lean)
+- `computer-science-verification`: [`proof/Minimality/SAT/Checker.lean`](https://github.com/tom7/noperts/blob/104fb5032a82ab9a3e95ed206dfc0a83330ab87c/proof/Minimality/SAT/Checker.lean)
+- `computer-science-verification`: [`proof/Minimality/SAT/Data.lean`](https://github.com/tom7/noperts/blob/104fb5032a82ab9a3e95ed206dfc0a83330ab87c/proof/Minimality/SAT/Data.lean)
+- `formalized-papers-general`: [`proof/Atlas/BernsteinCertificate.lean`](https://github.com/tom7/noperts/blob/104fb5032a82ab9a3e95ed206dfc0a83330ab87c/proof/Atlas/BernsteinCertificate.lean)
+- `formalized-papers-general`: [`proof/Atlas/CayleyEdgeCertificate.lean`](https://github.com/tom7/noperts/blob/104fb5032a82ab9a3e95ed206dfc0a83330ab87c/proof/Atlas/CayleyEdgeCertificate.lean)
+- `formalized-papers-general`: [`proof/Atlas/CayleyPose.lean`](https://github.com/tom7/noperts/blob/104fb5032a82ab9a3e95ed206dfc0a83330ab87c/proof/Atlas/CayleyPose.lean)
+- `geometry-topology`: [`proof/Atlas/FundamentalDomain.lean`](https://github.com/tom7/noperts/blob/104fb5032a82ab9a3e95ed206dfc0a83330ab87c/proof/Atlas/FundamentalDomain.lean)
+- `geometry-topology`: [`proof/Atlas/ProjectiveEdgeCertificate.lean`](https://github.com/tom7/noperts/blob/104fb5032a82ab9a3e95ed206dfc0a83330ab87c/proof/Atlas/ProjectiveEdgeCertificate.lean)
+- `geometry-topology`: [`proof/Atlas/ProjectiveLocalCertificate.lean`](https://github.com/tom7/noperts/blob/104fb5032a82ab9a3e95ed206dfc0a83330ab87c/proof/Atlas/ProjectiveLocalCertificate.lean)
+- `hardware-circuits-zk`: [`proof/Pipeline/ATree.lean`](https://github.com/tom7/noperts/blob/104fb5032a82ab9a3e95ed206dfc0a83330ab87c/proof/Pipeline/ATree.lean)
+- `hardware-circuits-zk`: [`proof/Pipeline/Approximation.lean`](https://github.com/tom7/noperts/blob/104fb5032a82ab9a3e95ed206dfc0a83330ab87c/proof/Pipeline/Approximation.lean)
+- `hardware-circuits-zk`: [`proof/Pipeline/ArcCap.lean`](https://github.com/tom7/noperts/blob/104fb5032a82ab9a3e95ed206dfc0a83330ab87c/proof/Pipeline/ArcCap.lean)

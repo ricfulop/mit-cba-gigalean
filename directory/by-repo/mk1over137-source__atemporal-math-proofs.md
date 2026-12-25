@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mk1over137-source/atemporal-math-proofs
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `042ee6fa328f2626f7bd77d4a61ac848b8c7857f`
+- **Pinned Commit (`main`):** `29c4cc45adea439527268969e12da5e3c6aeea06`
 - **Formal Proof Files:** `769` (out of `806` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mk1over137-source__atemporal-math-proofs.jsonl.gz` (7.8 KB)
-- **Upstream Git Size:** `1.39 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T13:43:57Z`
+- **Upstream Git Size:** `1.41 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T15:05:13Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (3 entries) — A Lean proof of Yong Li’s Lieb–Oxford bound and a numerical refinement.
 
 ## Agent Commands
@@ -43,21 +43,21 @@ python3 scripts/gigalean.py fetch mk1over137-source/atemporal-math-proofs --dest
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`proofs/lieb-oxford-li/LO_C0_X_Field.lean`](https://github.com/mk1over137-source/atemporal-math-proofs/blob/042ee6fa328f2626f7bd77d4a61ac848b8c7857f/proofs/lieb-oxford-li/LO_C0_X_Field.lean)
-- `algebra`: [`proofs/lieb-oxford-li/LiTailField.lean`](https://github.com/mk1over137-source/atemporal-math-proofs/blob/042ee6fa328f2626f7bd77d4a61ac848b8c7857f/proofs/lieb-oxford-li/LiTailField.lean)
-- `algebra`: [`proofs/lieb-oxford-neumann/LO_C0_X_Field.lean`](https://github.com/mk1over137-source/atemporal-math-proofs/blob/042ee6fa328f2626f7bd77d4a61ac848b8c7857f/proofs/lieb-oxford-neumann/LO_C0_X_Field.lean)
-- `analysis`: [`proofs/lieb-oxford-li/Harmonic.lean`](https://github.com/mk1over137-source/atemporal-math-proofs/blob/042ee6fa328f2626f7bd77d4a61ac848b8c7857f/proofs/lieb-oxford-li/Harmonic.lean)
-- `analysis`: [`proofs/lieb-oxford-li/HarmonicDirection.lean`](https://github.com/mk1over137-source/atemporal-math-proofs/blob/042ee6fa328f2626f7bd77d4a61ac848b8c7857f/proofs/lieb-oxford-li/HarmonicDirection.lean)
-- `analysis`: [`proofs/lieb-oxford-li/HarmonicFormula.lean`](https://github.com/mk1over137-source/atemporal-math-proofs/blob/042ee6fa328f2626f7bd77d4a61ac848b8c7857f/proofs/lieb-oxford-li/HarmonicFormula.lean)
-- `information-game-theory`: [`proofs/two-plates/WeightedCapacity.lean`](https://github.com/mk1over137-source/atemporal-math-proofs/blob/042ee6fa328f2626f7bd77d4a61ac848b8c7857f/proofs/two-plates/WeightedCapacity.lean)
-- `information-game-theory`: [`proofs/two-plates/WeightedCapacityApprox.lean`](https://github.com/mk1over137-source/atemporal-math-proofs/blob/042ee6fa328f2626f7bd77d4a61ac848b8c7857f/proofs/two-plates/WeightedCapacityApprox.lean)
-- `information-game-theory`: [`proofs/two-plates/WeightedCapacityClosure.lean`](https://github.com/mk1over137-source/atemporal-math-proofs/blob/042ee6fa328f2626f7bd77d4a61ac848b8c7857f/proofs/two-plates/WeightedCapacityClosure.lean)
-- `linear-representation`: [`proofs/lieb-oxford-li/LiGram.lean`](https://github.com/mk1over137-source/atemporal-math-proofs/blob/042ee6fa328f2626f7bd77d4a61ac848b8c7857f/proofs/lieb-oxford-li/LiGram.lean)
-- `number-theory`: [`proofs/lieb-oxford-neumann/Quadratic.lean`](https://github.com/mk1over137-source/atemporal-math-proofs/blob/042ee6fa328f2626f7bd77d4a61ac848b8c7857f/proofs/lieb-oxford-neumann/Quadratic.lean)
-- `optimization-numerical`: [`proofs/lieb-oxford-li/ChargeGradient.lean`](https://github.com/mk1over137-source/atemporal-math-proofs/blob/042ee6fa328f2626f7bd77d4a61ac848b8c7857f/proofs/lieb-oxford-li/ChargeGradient.lean)
-- `optimization-numerical`: [`proofs/lieb-oxford-li/HarmonicGradient.lean`](https://github.com/mk1over137-source/atemporal-math-proofs/blob/042ee6fa328f2626f7bd77d4a61ac848b8c7857f/proofs/lieb-oxford-li/HarmonicGradient.lean)
-- `optimization-numerical`: [`proofs/lieb-oxford-li/LiSimplexBound.lean`](https://github.com/mk1over137-source/atemporal-math-proofs/blob/042ee6fa328f2626f7bd77d4a61ac848b8c7857f/proofs/lieb-oxford-li/LiSimplexBound.lean)
-- `probability-statistics`: [`proofs/lieb-oxford-li/LiCovariance.lean`](https://github.com/mk1over137-source/atemporal-math-proofs/blob/042ee6fa328f2626f7bd77d4a61ac848b8c7857f/proofs/lieb-oxford-li/LiCovariance.lean)
-- `probability-statistics`: [`proofs/lieb-oxford-li/LiVarianceBernstein.lean`](https://github.com/mk1over137-source/atemporal-math-proofs/blob/042ee6fa328f2626f7bd77d4a61ac848b8c7857f/proofs/lieb-oxford-li/LiVarianceBernstein.lean)
-- `probability-statistics`: [`proofs/lieb-oxford-li/LiVarianceDeficit.lean`](https://github.com/mk1over137-source/atemporal-math-proofs/blob/042ee6fa328f2626f7bd77d4a61ac848b8c7857f/proofs/lieb-oxford-li/LiVarianceDeficit.lean)
-- `tensors-ml-gpu`: [`proofs/lieb-oxford-li/LiCovKernel.lean`](https://github.com/mk1over137-source/atemporal-math-proofs/blob/042ee6fa328f2626f7bd77d4a61ac848b8c7857f/proofs/lieb-oxford-li/LiCovKernel.lean)
+- `algebra`: [`proofs/lieb-oxford-li/LO_C0_X_Field.lean`](https://github.com/mk1over137-source/atemporal-math-proofs/blob/29c4cc45adea439527268969e12da5e3c6aeea06/proofs/lieb-oxford-li/LO_C0_X_Field.lean)
+- `algebra`: [`proofs/lieb-oxford-li/LiTailField.lean`](https://github.com/mk1over137-source/atemporal-math-proofs/blob/29c4cc45adea439527268969e12da5e3c6aeea06/proofs/lieb-oxford-li/LiTailField.lean)
+- `algebra`: [`proofs/lieb-oxford-neumann/LO_C0_X_Field.lean`](https://github.com/mk1over137-source/atemporal-math-proofs/blob/29c4cc45adea439527268969e12da5e3c6aeea06/proofs/lieb-oxford-neumann/LO_C0_X_Field.lean)
+- `analysis`: [`proofs/lieb-oxford-li/Harmonic.lean`](https://github.com/mk1over137-source/atemporal-math-proofs/blob/29c4cc45adea439527268969e12da5e3c6aeea06/proofs/lieb-oxford-li/Harmonic.lean)
+- `analysis`: [`proofs/lieb-oxford-li/HarmonicDirection.lean`](https://github.com/mk1over137-source/atemporal-math-proofs/blob/29c4cc45adea439527268969e12da5e3c6aeea06/proofs/lieb-oxford-li/HarmonicDirection.lean)
+- `analysis`: [`proofs/lieb-oxford-li/HarmonicFormula.lean`](https://github.com/mk1over137-source/atemporal-math-proofs/blob/29c4cc45adea439527268969e12da5e3c6aeea06/proofs/lieb-oxford-li/HarmonicFormula.lean)
+- `information-game-theory`: [`proofs/two-plates/WeightedCapacity.lean`](https://github.com/mk1over137-source/atemporal-math-proofs/blob/29c4cc45adea439527268969e12da5e3c6aeea06/proofs/two-plates/WeightedCapacity.lean)
+- `information-game-theory`: [`proofs/two-plates/WeightedCapacityApprox.lean`](https://github.com/mk1over137-source/atemporal-math-proofs/blob/29c4cc45adea439527268969e12da5e3c6aeea06/proofs/two-plates/WeightedCapacityApprox.lean)
+- `information-game-theory`: [`proofs/two-plates/WeightedCapacityClosure.lean`](https://github.com/mk1over137-source/atemporal-math-proofs/blob/29c4cc45adea439527268969e12da5e3c6aeea06/proofs/two-plates/WeightedCapacityClosure.lean)
+- `linear-representation`: [`proofs/lieb-oxford-li/LiGram.lean`](https://github.com/mk1over137-source/atemporal-math-proofs/blob/29c4cc45adea439527268969e12da5e3c6aeea06/proofs/lieb-oxford-li/LiGram.lean)
+- `number-theory`: [`proofs/lieb-oxford-neumann/Quadratic.lean`](https://github.com/mk1over137-source/atemporal-math-proofs/blob/29c4cc45adea439527268969e12da5e3c6aeea06/proofs/lieb-oxford-neumann/Quadratic.lean)
+- `optimization-numerical`: [`proofs/lieb-oxford-li/ChargeGradient.lean`](https://github.com/mk1over137-source/atemporal-math-proofs/blob/29c4cc45adea439527268969e12da5e3c6aeea06/proofs/lieb-oxford-li/ChargeGradient.lean)
+- `optimization-numerical`: [`proofs/lieb-oxford-li/HarmonicGradient.lean`](https://github.com/mk1over137-source/atemporal-math-proofs/blob/29c4cc45adea439527268969e12da5e3c6aeea06/proofs/lieb-oxford-li/HarmonicGradient.lean)
+- `optimization-numerical`: [`proofs/lieb-oxford-li/LiSimplexBound.lean`](https://github.com/mk1over137-source/atemporal-math-proofs/blob/29c4cc45adea439527268969e12da5e3c6aeea06/proofs/lieb-oxford-li/LiSimplexBound.lean)
+- `probability-statistics`: [`proofs/lieb-oxford-li/LiCovariance.lean`](https://github.com/mk1over137-source/atemporal-math-proofs/blob/29c4cc45adea439527268969e12da5e3c6aeea06/proofs/lieb-oxford-li/LiCovariance.lean)
+- `probability-statistics`: [`proofs/lieb-oxford-li/LiVarianceBernstein.lean`](https://github.com/mk1over137-source/atemporal-math-proofs/blob/29c4cc45adea439527268969e12da5e3c6aeea06/proofs/lieb-oxford-li/LiVarianceBernstein.lean)
+- `probability-statistics`: [`proofs/lieb-oxford-li/LiVarianceDeficit.lean`](https://github.com/mk1over137-source/atemporal-math-proofs/blob/29c4cc45adea439527268969e12da5e3c6aeea06/proofs/lieb-oxford-li/LiVarianceDeficit.lean)
+- `tensors-ml-gpu`: [`proofs/lieb-oxford-li/LiCovKernel.lean`](https://github.com/mk1over137-source/atemporal-math-proofs/blob/29c4cc45adea439527268969e12da5e3c6aeea06/proofs/lieb-oxford-li/LiCovKernel.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a26427e3c2fcaf9f98694fbd0d4dd49e41dcf5e3`
 - **Formal Proof Files:** `905` (out of `943` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/project-numina__kakeya-3d.jsonl.gz` (11.9 KB)
-- **Upstream Git Size:** `5.93 MB` | **Stars:** `34` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `5.93 MB` | **Stars:** `35` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `2026-09-09T14:41:34Z`
 - **Notes:** Lean 4 formalization of the 3D Kakeya conjecture.
 

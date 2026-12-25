@@ -2,17 +2,17 @@
 
 Open conjecture statements across Erdos problems, OEIS, and benchmark challenge suites.
 
-- **Total Formal Files:** `173,570`
-- **Contributing Repositories:** `199`
+- **Total Formal Files:** `173,720`
+- **Contributing Repositories:** `221`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain open-conjectures`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 149,644 | 206,998 | `05c6e785` |
-| [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | 11,735 | 18,715 | `669086af` |
+| [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | 11,743 | 18,725 | `3c8611c6` |
 | [`Thormatt/generalized-fermat-twenty-one`](../by-repo/Thormatt__generalized-fermat-twenty-one.md) | 1,108 | 1,312 | `b3c495b8` |
-| [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | 1,043 | 2,756 | `b6fe7d85` |
+| [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | 1,064 | 2,781 | `a5a0ecbe` |
 | [`realyoumingliu/formal-conjectures`](../by-repo/realyoumingliu__formal-conjectures.md) | 803 | 2,371 | `fcc65ae9` |
 | [`1337isnot1337/solved-conjectures`](../by-repo/1337isnot1337__solved-conjectures.md) | 799 | 11,101 | `ead5386e` |
 | [`Svyable/formal-conjectures`](../by-repo/Svyable__formal-conjectures.md) | 757 | 2,230 | `2e7c6cc0` |
@@ -36,11 +36,11 @@ Open conjecture statements across Erdos problems, OEIS, and benchmark challenge 
 | `proofs` | 64,229 |
 | `statements` | 53,227 |
 | `reductions` | 23,102 |
-| `receipts` | 11,712 |
+| `receipts` | 11,720 |
 | `FormalConjectures` | 2,130 |
 | `Proofs` | 1,206 |
 | `integrations` | 798 |
-| `Root` | 728 |
+| `Root` | 794 |
 | `Zeta23` | 713 |
 | `Erdos1066` | 645 |
 | `OEIS` | 417 |
@@ -51,7 +51,7 @@ Open conjecture statements across Erdos problems, OEIS, and benchmark challenge 
 | `FormalConjecturesProofs` | 263 |
 | `arXiv:0805.3777` | 245 |
 | `research` | 243 |
-| `Wikipedia` | 194 |
+| `Wikipedia` | 196 |
 | `LatinAsymptotics` | 194 |
 
 ## Sample Indexed Modules

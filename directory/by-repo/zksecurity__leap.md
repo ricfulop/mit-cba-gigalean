@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/zksecurity/leap
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ef5fa67ca0c08f0d4fcddc3a731a5026a81f6729`
-- **Formal Proof Files:** `2,782` (out of `3,974` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `3d7e3ab28d3bb4ea0e11ae09c75801c17693cb3c`
+- **Formal Proof Files:** `2,782` (out of `3,976` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/zksecurity__leap.jsonl.gz` (31.8 KB)
-- **Upstream Git Size:** `204.22 MB` | **Stars:** `34` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T12:17:15Z`
+- **Upstream Git Size:** `206.55 MB` | **Stars:** `34` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T16:53:41Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -48,21 +48,21 @@ python3 scripts/gigalean.py fetch zksecurity/leap --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`bench/leap-build/regressions/ModuleAttrSimpEqns.lean`](https://github.com/zksecurity/leap/blob/ef5fa67ca0c08f0d4fcddc3a731a5026a81f6729/bench/leap-build/regressions/ModuleAttrSimpEqns.lean)
-- `algebra`: [`leap/struct-field-projections-regress/CompPoly.lean`](https://github.com/zksecurity/leap/blob/ef5fa67ca0c08f0d4fcddc3a731a5026a81f6729/leap/struct-field-projections-regress/CompPoly.lean)
-- `algebra`: [`leap/struct-field-projections-regress/Invalid.lean`](https://github.com/zksecurity/leap/blob/ef5fa67ca0c08f0d4fcddc3a731a5026a81f6729/leap/struct-field-projections-regress/Invalid.lean)
-- `analysis`: [`leap/tests/fixtures/exported_axioms_holder.lean`](https://github.com/zksecurity/leap/blob/ef5fa67ca0c08f0d4fcddc3a731a5026a81f6729/leap/tests/fixtures/exported_axioms_holder.lean)
-- `computer-science-verification`: [`kernel/verification/audit/fixtures/AuditFixture.lean`](https://github.com/zksecurity/leap/blob/ef5fa67ca0c08f0d4fcddc3a731a5026a81f6729/kernel/verification/audit/fixtures/AuditFixture.lean)
-- `computer-science-verification`: [`kernel/verification/audit/fixtures/Axioms.lean`](https://github.com/zksecurity/leap/blob/ef5fa67ca0c08f0d4fcddc3a731a5026a81f6729/kernel/verification/audit/fixtures/Axioms.lean)
-- `computer-science-verification`: [`kernel/verification/metalean/Main.lean`](https://github.com/zksecurity/leap/blob/ef5fa67ca0c08f0d4fcddc3a731a5026a81f6729/kernel/verification/metalean/Main.lean)
-- `formalized-papers-general`: [`bench/file-build/FormatCases.lean`](https://github.com/zksecurity/leap/blob/ef5fa67ca0c08f0d4fcddc3a731a5026a81f6729/bench/file-build/FormatCases.lean)
-- `formalized-papers-general`: [`bench/file-build/PPDump.lean`](https://github.com/zksecurity/leap/blob/ef5fa67ca0c08f0d4fcddc3a731a5026a81f6729/bench/file-build/PPDump.lean)
-- `formalized-papers-general`: [`bench/file-build/ParseDump.lean`](https://github.com/zksecurity/leap/blob/ef5fa67ca0c08f0d4fcddc3a731a5026a81f6729/bench/file-build/ParseDump.lean)
-- `information-game-theory`: [`leap/tests/fixtures/extra_mod_uses_mutual_wf.lean`](https://github.com/zksecurity/leap/blob/ef5fa67ca0c08f0d4fcddc3a731a5026a81f6729/leap/tests/fixtures/extra_mod_uses_mutual_wf.lean)
-- `information-game-theory`: [`leap/tests/fixtures/import_body_mutual.lean`](https://github.com/zksecurity/leap/blob/ef5fa67ca0c08f0d4fcddc3a731a5026a81f6729/leap/tests/fixtures/import_body_mutual.lean)
-- `information-game-theory`: [`leap/tests/fixtures/import_body_mutual_use.lean`](https://github.com/zksecurity/leap/blob/ef5fa67ca0c08f0d4fcddc3a731a5026a81f6729/leap/tests/fixtures/import_body_mutual_use.lean)
-- `number-theory`: [`leap/tests/fixtures/instance_candidates_zeta_delta.lean`](https://github.com/zksecurity/leap/blob/ef5fa67ca0c08f0d4fcddc3a731a5026a81f6729/leap/tests/fixtures/instance_candidates_zeta_delta.lean)
-- `number-theory`: [`leap/tests/fixtures/simp_callback_zeta_delta.lean`](https://github.com/zksecurity/leap/blob/ef5fa67ca0c08f0d4fcddc3a731a5026a81f6729/leap/tests/fixtures/simp_callback_zeta_delta.lean)
-- `number-theory`: [`leap/tests/fixtures/simp_congr_instance_caller_zeta.lean`](https://github.com/zksecurity/leap/blob/ef5fa67ca0c08f0d4fcddc3a731a5026a81f6729/leap/tests/fixtures/simp_congr_instance_caller_zeta.lean)
-- `tactics-meta-infrastructure`: [`leap/meta-extension-entries-regress/control/CompPoly.lean`](https://github.com/zksecurity/leap/blob/ef5fa67ca0c08f0d4fcddc3a731a5026a81f6729/leap/meta-extension-entries-regress/control/CompPoly.lean)
-- `tactics-meta-infrastructure`: [`leap/meta-extension-entries-regress/control/CompPoly/Bivariate/Bytes.lean`](https://github.com/zksecurity/leap/blob/ef5fa67ca0c08f0d4fcddc3a731a5026a81f6729/leap/meta-extension-entries-regress/control/CompPoly/Bivariate/Bytes.lean)
+- `algebra`: [`bench/leap-build/regressions/ModuleAttrSimpEqns.lean`](https://github.com/zksecurity/leap/blob/3d7e3ab28d3bb4ea0e11ae09c75801c17693cb3c/bench/leap-build/regressions/ModuleAttrSimpEqns.lean)
+- `algebra`: [`leap/struct-field-projections-regress/CompPoly.lean`](https://github.com/zksecurity/leap/blob/3d7e3ab28d3bb4ea0e11ae09c75801c17693cb3c/leap/struct-field-projections-regress/CompPoly.lean)
+- `algebra`: [`leap/struct-field-projections-regress/Invalid.lean`](https://github.com/zksecurity/leap/blob/3d7e3ab28d3bb4ea0e11ae09c75801c17693cb3c/leap/struct-field-projections-regress/Invalid.lean)
+- `analysis`: [`leap/tests/fixtures/exported_axioms_holder.lean`](https://github.com/zksecurity/leap/blob/3d7e3ab28d3bb4ea0e11ae09c75801c17693cb3c/leap/tests/fixtures/exported_axioms_holder.lean)
+- `computer-science-verification`: [`kernel/verification/audit/fixtures/AuditFixture.lean`](https://github.com/zksecurity/leap/blob/3d7e3ab28d3bb4ea0e11ae09c75801c17693cb3c/kernel/verification/audit/fixtures/AuditFixture.lean)
+- `computer-science-verification`: [`kernel/verification/audit/fixtures/Axioms.lean`](https://github.com/zksecurity/leap/blob/3d7e3ab28d3bb4ea0e11ae09c75801c17693cb3c/kernel/verification/audit/fixtures/Axioms.lean)
+- `computer-science-verification`: [`kernel/verification/metalean/Main.lean`](https://github.com/zksecurity/leap/blob/3d7e3ab28d3bb4ea0e11ae09c75801c17693cb3c/kernel/verification/metalean/Main.lean)
+- `formalized-papers-general`: [`bench/file-build/FormatCases.lean`](https://github.com/zksecurity/leap/blob/3d7e3ab28d3bb4ea0e11ae09c75801c17693cb3c/bench/file-build/FormatCases.lean)
+- `formalized-papers-general`: [`bench/file-build/PPDump.lean`](https://github.com/zksecurity/leap/blob/3d7e3ab28d3bb4ea0e11ae09c75801c17693cb3c/bench/file-build/PPDump.lean)
+- `formalized-papers-general`: [`bench/file-build/ParseDump.lean`](https://github.com/zksecurity/leap/blob/3d7e3ab28d3bb4ea0e11ae09c75801c17693cb3c/bench/file-build/ParseDump.lean)
+- `information-game-theory`: [`leap/tests/fixtures/extra_mod_uses_mutual_wf.lean`](https://github.com/zksecurity/leap/blob/3d7e3ab28d3bb4ea0e11ae09c75801c17693cb3c/leap/tests/fixtures/extra_mod_uses_mutual_wf.lean)
+- `information-game-theory`: [`leap/tests/fixtures/import_body_mutual.lean`](https://github.com/zksecurity/leap/blob/3d7e3ab28d3bb4ea0e11ae09c75801c17693cb3c/leap/tests/fixtures/import_body_mutual.lean)
+- `information-game-theory`: [`leap/tests/fixtures/import_body_mutual_use.lean`](https://github.com/zksecurity/leap/blob/3d7e3ab28d3bb4ea0e11ae09c75801c17693cb3c/leap/tests/fixtures/import_body_mutual_use.lean)
+- `number-theory`: [`leap/tests/fixtures/instance_candidates_zeta_delta.lean`](https://github.com/zksecurity/leap/blob/3d7e3ab28d3bb4ea0e11ae09c75801c17693cb3c/leap/tests/fixtures/instance_candidates_zeta_delta.lean)
+- `number-theory`: [`leap/tests/fixtures/simp_callback_zeta_delta.lean`](https://github.com/zksecurity/leap/blob/3d7e3ab28d3bb4ea0e11ae09c75801c17693cb3c/leap/tests/fixtures/simp_callback_zeta_delta.lean)
+- `number-theory`: [`leap/tests/fixtures/simp_congr_instance_caller_zeta.lean`](https://github.com/zksecurity/leap/blob/3d7e3ab28d3bb4ea0e11ae09c75801c17693cb3c/leap/tests/fixtures/simp_congr_instance_caller_zeta.lean)
+- `tactics-meta-infrastructure`: [`leap/meta-extension-entries-regress/control/CompPoly.lean`](https://github.com/zksecurity/leap/blob/3d7e3ab28d3bb4ea0e11ae09c75801c17693cb3c/leap/meta-extension-entries-regress/control/CompPoly.lean)
+- `tactics-meta-infrastructure`: [`leap/meta-extension-entries-regress/control/CompPoly/Bivariate/Bytes.lean`](https://github.com/zksecurity/leap/blob/3d7e3ab28d3bb4ea0e11ae09c75801c17693cb3c/leap/meta-extension-entries-regress/control/CompPoly/Bivariate/Bytes.lean)
