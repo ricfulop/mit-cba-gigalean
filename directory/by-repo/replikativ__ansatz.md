@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `1eea9f27c3eb8e0dcf98a0081b6bb0bdf01c6d12`
 - **Formal Proof Files:** `216` (out of `1,283` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/replikativ__ansatz.jsonl.gz` (3.6 KB)
-- **Upstream Git Size:** `46.53 MB` | **Stars:** `93` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `46.53 MB` | **Stars:** `94` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-13T22:52:51Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `5f9cf389faf18b67c328b6dc339207579ea33a0d`
 - **Formal Proof Files:** `631` (out of `780` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mccorvie__riemann-masullo.jsonl.gz` (9.4 KB)
-- **Upstream Git Size:** `44.47 MB` | **Stars:** `206` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `44.47 MB` | **Stars:** `207` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-14T19:31:36Z`
 - **Notes:** Lean 4 formalization of A. M. Masullo, The Music of the Primes.
 

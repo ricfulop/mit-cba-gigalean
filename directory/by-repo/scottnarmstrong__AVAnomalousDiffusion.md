@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/scottnarmstrong/AVAnomalousDiffusion
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d4dbc7b11fbf350667013d5ac98a3686f44093f5`
-- **Formal Proof Files:** `1,708` (out of `1,723` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `3c8e279e8aac793a1e22a3a9ab3eeeed2de79837`
+- **Formal Proof Files:** `1,708` (out of `1,753` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/scottnarmstrong__AVAnomalousDiffusion.jsonl.gz` (20.4 KB)
 - **Upstream Git Size:** `4.53 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-10-16T13:04:21Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-26T11:41:47Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Anomalous diffusion by fractal homogenization.
 
 ## Agent Commands
@@ -52,21 +52,21 @@ python3 scripts/gigalean.py fetch scottnarmstrong/AVAnomalousDiffusion --dest .c
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`AVenhance/Infra/Construction/AppB2FieldBounds.lean`](https://github.com/scottnarmstrong/AVAnomalousDiffusion/blob/d4dbc7b11fbf350667013d5ac98a3686f44093f5/AVenhance/Infra/Construction/AppB2FieldBounds.lean)
-- `algebra`: [`AVenhance/Infra/Construction/LimitFieldBounds.lean`](https://github.com/scottnarmstrong/AVAnomalousDiffusion/blob/d4dbc7b11fbf350667013d5ac98a3686f44093f5/AVenhance/Infra/Construction/LimitFieldBounds.lean)
-- `algebra`: [`AVenhance/Infra/Construction/LimitFieldConvergence.lean`](https://github.com/scottnarmstrong/AVAnomalousDiffusion/blob/d4dbc7b11fbf350667013d5ac98a3686f44093f5/AVenhance/Infra/Construction/LimitFieldConvergence.lean)
-- `analysis`: [`AVenhance/Infra/Classical/GalerkinCauchy.lean`](https://github.com/scottnarmstrong/AVAnomalousDiffusion/blob/d4dbc7b11fbf350667013d5ac98a3686f44093f5/AVenhance/Infra/Classical/GalerkinCauchy.lean)
-- `analysis`: [`AVenhance/Infra/Classical/GalerkinSmoothFourier.lean`](https://github.com/scottnarmstrong/AVAnomalousDiffusion/blob/d4dbc7b11fbf350667013d5ac98a3686f44093f5/AVenhance/Infra/Classical/GalerkinSmoothFourier.lean)
-- `analysis`: [`AVenhance/Infra/Classical/GalerkinSmoothTimeCauchy.lean`](https://github.com/scottnarmstrong/AVAnomalousDiffusion/blob/d4dbc7b11fbf350667013d5ac98a3686f44093f5/AVenhance/Infra/Classical/GalerkinSmoothTimeCauchy.lean)
-- `combinatorics`: [`AVenhance/Infra/Ergodic/LatticeDecay.lean`](https://github.com/scottnarmstrong/AVAnomalousDiffusion/blob/d4dbc7b11fbf350667013d5ac98a3686f44093f5/AVenhance/Infra/Ergodic/LatticeDecay.lean)
-- `combinatorics`: [`AVenhance/Statements/Roots/LatticeShift.lean`](https://github.com/scottnarmstrong/AVAnomalousDiffusion/blob/d4dbc7b11fbf350667013d5ac98a3686f44093f5/AVenhance/Statements/Roots/LatticeShift.lean)
-- `geometry-topology`: [`AVenhance/Infra/Section5/RelativeError/TraceEuclideanClassical.lean`](https://github.com/scottnarmstrong/AVAnomalousDiffusion/blob/d4dbc7b11fbf350667013d5ac98a3686f44093f5/AVenhance/Infra/Section5/RelativeError/TraceEuclideanClassical.lean)
-- `geometry-topology`: [`AVenhance/Infra/Section5/RelativeError/TraceEuclideanFlowBound.lean`](https://github.com/scottnarmstrong/AVAnomalousDiffusion/blob/d4dbc7b11fbf350667013d5ac98a3686f44093f5/AVenhance/Infra/Section5/RelativeError/TraceEuclideanFlowBound.lean)
-- `geometry-topology`: [`AVenhance/Infra/Section5/RelativeError/TraceEuclideanTransport.lean`](https://github.com/scottnarmstrong/AVAnomalousDiffusion/blob/d4dbc7b11fbf350667013d5ac98a3686f44093f5/AVenhance/Infra/Section5/RelativeError/TraceEuclideanTransport.lean)
-- `linear-representation`: [`AVenhance/Infra/Section3/ExplicitBounds/MatrixBounds.lean`](https://github.com/scottnarmstrong/AVAnomalousDiffusion/blob/d4dbc7b11fbf350667013d5ac98a3686f44093f5/AVenhance/Infra/Section3/ExplicitBounds/MatrixBounds.lean)
-- `linear-representation`: [`AVenhance/Infra/Section3/FluxMatrix.lean`](https://github.com/scottnarmstrong/AVAnomalousDiffusion/blob/d4dbc7b11fbf350667013d5ac98a3686f44093f5/AVenhance/Infra/Section3/FluxMatrix.lean)
-- `linear-representation`: [`AVenhance/Infra/Section4/Amnr/TensorNorm.lean`](https://github.com/scottnarmstrong/AVAnomalousDiffusion/blob/d4dbc7b11fbf350667013d5ac98a3686f44093f5/AVenhance/Infra/Section4/Amnr/TensorNorm.lean)
-- `logic-foundations`: [`AVenhance/Infra/Classical/GalerkinForcing.lean`](https://github.com/scottnarmstrong/AVAnomalousDiffusion/blob/d4dbc7b11fbf350667013d5ac98a3686f44093f5/AVenhance/Infra/Classical/GalerkinForcing.lean)
-- `logic-foundations`: [`AVenhance/Infra/Cutoff/CardinalIntegral.lean`](https://github.com/scottnarmstrong/AVAnomalousDiffusion/blob/d4dbc7b11fbf350667013d5ac98a3686f44093f5/AVenhance/Infra/Cutoff/CardinalIntegral.lean)
-- `logic-foundations`: [`AVenhance/Infra/Cutoff/CardinalMass.lean`](https://github.com/scottnarmstrong/AVAnomalousDiffusion/blob/d4dbc7b11fbf350667013d5ac98a3686f44093f5/AVenhance/Infra/Cutoff/CardinalMass.lean)
-- `measure-dynamics`: [`AVenhance/Infra/Construction/FlowTransport.lean`](https://github.com/scottnarmstrong/AVAnomalousDiffusion/blob/d4dbc7b11fbf350667013d5ac98a3686f44093f5/AVenhance/Infra/Construction/FlowTransport.lean)
+- `algebra`: [`AVenhance/Infra/Construction/AppB2FieldBounds.lean`](https://github.com/scottnarmstrong/AVAnomalousDiffusion/blob/3c8e279e8aac793a1e22a3a9ab3eeeed2de79837/AVenhance/Infra/Construction/AppB2FieldBounds.lean)
+- `algebra`: [`AVenhance/Infra/Construction/LimitFieldBounds.lean`](https://github.com/scottnarmstrong/AVAnomalousDiffusion/blob/3c8e279e8aac793a1e22a3a9ab3eeeed2de79837/AVenhance/Infra/Construction/LimitFieldBounds.lean)
+- `algebra`: [`AVenhance/Infra/Construction/LimitFieldConvergence.lean`](https://github.com/scottnarmstrong/AVAnomalousDiffusion/blob/3c8e279e8aac793a1e22a3a9ab3eeeed2de79837/AVenhance/Infra/Construction/LimitFieldConvergence.lean)
+- `analysis`: [`AVenhance/Infra/Classical/GalerkinCauchy.lean`](https://github.com/scottnarmstrong/AVAnomalousDiffusion/blob/3c8e279e8aac793a1e22a3a9ab3eeeed2de79837/AVenhance/Infra/Classical/GalerkinCauchy.lean)
+- `analysis`: [`AVenhance/Infra/Classical/GalerkinSmoothFourier.lean`](https://github.com/scottnarmstrong/AVAnomalousDiffusion/blob/3c8e279e8aac793a1e22a3a9ab3eeeed2de79837/AVenhance/Infra/Classical/GalerkinSmoothFourier.lean)
+- `analysis`: [`AVenhance/Infra/Classical/GalerkinSmoothTimeCauchy.lean`](https://github.com/scottnarmstrong/AVAnomalousDiffusion/blob/3c8e279e8aac793a1e22a3a9ab3eeeed2de79837/AVenhance/Infra/Classical/GalerkinSmoothTimeCauchy.lean)
+- `combinatorics`: [`AVenhance/Infra/Ergodic/LatticeDecay.lean`](https://github.com/scottnarmstrong/AVAnomalousDiffusion/blob/3c8e279e8aac793a1e22a3a9ab3eeeed2de79837/AVenhance/Infra/Ergodic/LatticeDecay.lean)
+- `combinatorics`: [`AVenhance/Statements/Roots/LatticeShift.lean`](https://github.com/scottnarmstrong/AVAnomalousDiffusion/blob/3c8e279e8aac793a1e22a3a9ab3eeeed2de79837/AVenhance/Statements/Roots/LatticeShift.lean)
+- `geometry-topology`: [`AVenhance/Infra/Section5/RelativeError/TraceEuclideanClassical.lean`](https://github.com/scottnarmstrong/AVAnomalousDiffusion/blob/3c8e279e8aac793a1e22a3a9ab3eeeed2de79837/AVenhance/Infra/Section5/RelativeError/TraceEuclideanClassical.lean)
+- `geometry-topology`: [`AVenhance/Infra/Section5/RelativeError/TraceEuclideanFlowBound.lean`](https://github.com/scottnarmstrong/AVAnomalousDiffusion/blob/3c8e279e8aac793a1e22a3a9ab3eeeed2de79837/AVenhance/Infra/Section5/RelativeError/TraceEuclideanFlowBound.lean)
+- `geometry-topology`: [`AVenhance/Infra/Section5/RelativeError/TraceEuclideanTransport.lean`](https://github.com/scottnarmstrong/AVAnomalousDiffusion/blob/3c8e279e8aac793a1e22a3a9ab3eeeed2de79837/AVenhance/Infra/Section5/RelativeError/TraceEuclideanTransport.lean)
+- `linear-representation`: [`AVenhance/Infra/Section3/ExplicitBounds/MatrixBounds.lean`](https://github.com/scottnarmstrong/AVAnomalousDiffusion/blob/3c8e279e8aac793a1e22a3a9ab3eeeed2de79837/AVenhance/Infra/Section3/ExplicitBounds/MatrixBounds.lean)
+- `linear-representation`: [`AVenhance/Infra/Section3/FluxMatrix.lean`](https://github.com/scottnarmstrong/AVAnomalousDiffusion/blob/3c8e279e8aac793a1e22a3a9ab3eeeed2de79837/AVenhance/Infra/Section3/FluxMatrix.lean)
+- `linear-representation`: [`AVenhance/Infra/Section4/Amnr/TensorNorm.lean`](https://github.com/scottnarmstrong/AVAnomalousDiffusion/blob/3c8e279e8aac793a1e22a3a9ab3eeeed2de79837/AVenhance/Infra/Section4/Amnr/TensorNorm.lean)
+- `logic-foundations`: [`AVenhance/Infra/Classical/GalerkinForcing.lean`](https://github.com/scottnarmstrong/AVAnomalousDiffusion/blob/3c8e279e8aac793a1e22a3a9ab3eeeed2de79837/AVenhance/Infra/Classical/GalerkinForcing.lean)
+- `logic-foundations`: [`AVenhance/Infra/Cutoff/CardinalIntegral.lean`](https://github.com/scottnarmstrong/AVAnomalousDiffusion/blob/3c8e279e8aac793a1e22a3a9ab3eeeed2de79837/AVenhance/Infra/Cutoff/CardinalIntegral.lean)
+- `logic-foundations`: [`AVenhance/Infra/Cutoff/CardinalMass.lean`](https://github.com/scottnarmstrong/AVAnomalousDiffusion/blob/3c8e279e8aac793a1e22a3a9ab3eeeed2de79837/AVenhance/Infra/Cutoff/CardinalMass.lean)
+- `measure-dynamics`: [`AVenhance/Infra/Construction/FlowTransport.lean`](https://github.com/scottnarmstrong/AVAnomalousDiffusion/blob/3c8e279e8aac793a1e22a3a9ab3eeeed2de79837/AVenhance/Infra/Construction/FlowTransport.lean)

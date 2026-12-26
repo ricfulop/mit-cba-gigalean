@@ -2,8 +2,8 @@
 
 GPU/PTX kernel verification, verified neural networks, autograd, tensor compilers, and tensor networks.
 
-- **Total Formal Files:** `215,661`
-- **Contributing Repositories:** `1008`
+- **Total Formal Files:** `217,555`
+- **Contributing Repositories:** `1093`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain tensors-ml-gpu`
 
 ## Contributing Repositories
@@ -27,7 +27,7 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | [`builtin-pb/Lachesis`](../by-repo/builtin-pb__Lachesis.md) | 1,762 | 2,009 | `58e04fcb` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,581 | 175,187 | `7cbf7a0c` |
 | [`formal-math-library/quantum-topology`](../by-repo/formal-math-library__quantum-topology.md) | 1,543 | 356,344 | `4934c65b` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,542 | 122,011 | `173003fc` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,542 | 122,140 | `089fac56` |
 | [`silverdavi/lonely-runner-ten-palomar`](../by-repo/silverdavi__lonely-runner-ten-palomar.md) | 1,524 | 1,525 | `13c84483` |
 
 ## Top Auto-Classified Subareas
@@ -46,8 +46,8 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | `Solutions` | 4,189 |
 | `TNLean` | 3,447 |
 | `Vendor` | 2,788 |
-| `vendor` | 2,656 |
-| `proofs` | 2,407 |
+| `vendor` | 2,657 |
+| `proofs` | 2,384 |
 | `Theory` | 2,116 |
 | `DeepGEMM` | 2,086 |
 | `FA2` | 1,908 |

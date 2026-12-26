@@ -2,8 +2,8 @@
 
 Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scientific computing.
 
-- **Total Formal Files:** `85,010`
-- **Contributing Repositories:** `941`
+- **Total Formal Files:** `88,539`
+- **Contributing Repositories:** `1011`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain optimization-numerical`
 
 ## Contributing Repositories
@@ -21,14 +21,14 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | [`formal-math-library/quantum-topology`](../by-repo/formal-math-library__quantum-topology.md) | 2,334 | 356,344 | `4934c65b` |
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 2,127 | 38,418 | `35194a3e` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,792 | 175,187 | `7cbf7a0c` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,732 | 122,011 | `173003fc` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,732 | 122,140 | `089fac56` |
 | [`lean-dojo/FloatLib`](../by-repo/lean-dojo__FloatLib.md) | 1,732 | 2,380 | `fdbbf094` |
 | [`exaspec/leanexe`](../by-repo/exaspec__leanexe.md) | 1,668 | 6,456 | `390be4f5` |
 | [`competemath/tengoku`](../by-repo/competemath__tengoku.md) | 1,033 | 48,770 | `0f45cd93` |
+| [`mccorvie/arithmetic-deformations-masullo`](../by-repo/mccorvie__arithmetic-deformations-masullo.md) | 1,008 | 5,964 | `a0852ff6` |
 | [`artnoage/lean_for_optimal_transport`](../by-repo/artnoage__lean_for_optimal_transport.md) | 847 | 1,278 | `cb0ff45b` |
 | [`FractalDevTeam/Principia-Fractalis`](../by-repo/FractalDevTeam__Principia-Fractalis.md) | 781 | 11,206 | `816beab6` |
-| [`iroha1203/AlgebraicArchitectureTheoryV2`](../by-repo/iroha1203__AlgebraicArchitectureTheoryV2.md) | 741 | 13,927 | `009a53a5` |
-| [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 720 | 43,827 | `f9d1bd91` |
+| [`iroha1203/AlgebraicArchitectureTheoryV2`](../by-repo/iroha1203__AlgebraicArchitectureTheoryV2.md) | 741 | 13,927 | `9c6b0ae0` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -49,7 +49,7 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | `Library` | 1,620 |
 | `Development` | 1,536 |
 | `FloatLib` | 1,535 |
-| `NumericalAnalysis` | 1,507 |
+| `NumericalAnalysis` | 1,516 |
 | `NLA` | 1,475 |
 | `ProofProject` | 1,161 |
 | `Tengoku` | 1,033 |

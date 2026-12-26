@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `357` (out of `3,994` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/F1Justin__MathLab.jsonl.gz` (4.4 KB)
 - **Upstream Git Size:** `148.60 MB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T13:08:20Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T12:00:18Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Prescribed logarithmic limits for additive representations in Erdős problem 66.
 
 ## Agent Commands

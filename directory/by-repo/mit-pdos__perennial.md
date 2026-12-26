@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mit-pdos/perennial
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`lean`):** `9d4e66fab07083923835df6a0dba86cd2148f975`
-- **Formal Proof Files:** `3,926` (out of `4,571` total files; `truncated: false`)
+- **Pinned Commit (`lean`):** `d185f43b99b622d68a7c2c40f8f2cd14111966e4`
+- **Formal Proof Files:** `3,927` (out of `4,572` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mit-pdos__perennial.jsonl.gz` (44.2 KB)
-- **Upstream Git Size:** `64.61 MB` | **Stars:** `289` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-25T15:03:45Z`
+- **Upstream Git Size:** `64.62 MB` | **Stars:** `289` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-26T08:14:58Z`
 - **Notes:** MIT PDOS verification framework for concurrent crash-safe storage and distributed systems.
 
 ## Agent Commands
@@ -23,7 +23,7 @@ python3 scripts/gigalean.py fetch mit-pdos/perennial --dest .cache/checkouts
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 46 |
 | [`algebra`](../by-domain/algebra.md) | 42 |
 | [`number-theory`](../by-domain/number-theory.md) | 32 |
-| [`logic-foundations`](../by-domain/logic-foundations.md) | 28 |
+| [`logic-foundations`](../by-domain/logic-foundations.md) | 29 |
 | [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 6 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 5 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 4 |
@@ -41,7 +41,7 @@ python3 scripts/gigalean.py fetch mit-pdos/perennial --dest .cache/checkouts
 | `formalized-papers-general` | `goose` | 46 |
 | `algebra` | `Perennial` | 42 |
 | `number-theory` | `Perennial` | 32 |
-| `logic-foundations` | `Perennial` | 28 |
+| `logic-foundations` | `Perennial` | 29 |
 | `algebraic-geometry` | `Perennial` | 6 |
 | `geometry-topology` | `Perennial` | 5 |
 | `probability-statistics` | `Perennial` | 4 |
@@ -58,21 +58,21 @@ python3 scripts/gigalean.py fetch mit-pdos/perennial --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Perennial/Algebra/AuthProp.lean`](https://github.com/mit-pdos/perennial/blob/9d4e66fab07083923835df6a0dba86cd2148f975/Perennial/Algebra/AuthProp.lean)
-- `algebra`: [`Perennial/Algebra/BigOp.lean`](https://github.com/mit-pdos/perennial/blob/9d4e66fab07083923835df6a0dba86cd2148f975/Perennial/Algebra/BigOp.lean)
-- `algebra`: [`Perennial/Algebra/BigOp/BigSepL.lean`](https://github.com/mit-pdos/perennial/blob/9d4e66fab07083923835df6a0dba86cd2148f975/Perennial/Algebra/BigOp/BigSepL.lean)
-- `algebraic-geometry`: [`Perennial/Proof/math/big/DivisionDivisor.lean`](https://github.com/mit-pdos/perennial/blob/9d4e66fab07083923835df6a0dba86cd2148f975/Perennial/Proof/math/big/DivisionDivisor.lean)
-- `algebraic-geometry`: [`Perennial/Proof/math/big/DivisorFacts.lean`](https://github.com/mit-pdos/perennial/blob/9d4e66fab07083923835df6a0dba86cd2148f975/Perennial/Proof/math/big/DivisorFacts.lean)
-- `algebraic-geometry`: [`Perennial/Proof/math/big/DivisorPower.lean`](https://github.com/mit-pdos/perennial/blob/9d4e66fab07083923835df6a0dba86cd2148f975/Perennial/Proof/math/big/DivisorPower.lean)
-- `combinatorics`: [`Perennial/Proof/github_com/goose_lang/std/std_core/Permutation.lean`](https://github.com/mit-pdos/perennial/blob/9d4e66fab07083923835df6a0dba86cd2148f975/Perennial/Proof/github_com/goose_lang/std/std_core/Permutation.lean)
-- `combinatorics`: [`Perennial/Spec/github_com/goose_lang/std/std_core/Permutation.lean`](https://github.com/mit-pdos/perennial/blob/9d4e66fab07083923835df6a0dba86cd2148f975/Perennial/Spec/github_com/goose_lang/std/std_core/Permutation.lean)
-- `computer-science-verification`: [`Perennial.lean`](https://github.com/mit-pdos/perennial/blob/9d4e66fab07083923835df6a0dba86cd2148f975/Perennial.lean)
-- `computer-science-verification`: [`Perennial/Code/bytes.lean`](https://github.com/mit-pdos/perennial/blob/9d4e66fab07083923835df6a0dba86cd2148f975/Perennial/Code/bytes.lean)
-- `computer-science-verification`: [`Perennial/Code/cmp.lean`](https://github.com/mit-pdos/perennial/blob/9d4e66fab07083923835df6a0dba86cd2148f975/Perennial/Code/cmp.lean)
-- `formalized-papers-general`: [`goose/testdata/examples/async/async.gold.lean`](https://github.com/mit-pdos/perennial/blob/9d4e66fab07083923835df6a0dba86cd2148f975/goose/testdata/examples/async/async.gold.lean)
-- `formalized-papers-general`: [`goose/testdata/examples/channel/channel.gold.lean`](https://github.com/mit-pdos/perennial/blob/9d4e66fab07083923835df6a0dba86cd2148f975/goose/testdata/examples/channel/channel.gold.lean)
-- `formalized-papers-general`: [`goose/testdata/examples/channel/elimination_stack/elimination_stack.gold.lean`](https://github.com/mit-pdos/perennial/blob/9d4e66fab07083923835df6a0dba86cd2148f975/goose/testdata/examples/channel/elimination_stack/elimination_stack.gold.lean)
-- `geometry-topology`: [`Perennial/Proof/math/big/Euclidean.lean`](https://github.com/mit-pdos/perennial/blob/9d4e66fab07083923835df6a0dba86cd2148f975/Perennial/Proof/math/big/Euclidean.lean)
-- `geometry-topology`: [`Perennial/Proof/math/big/EuclideanDivision.lean`](https://github.com/mit-pdos/perennial/blob/9d4e66fab07083923835df6a0dba86cd2148f975/Perennial/Proof/math/big/EuclideanDivision.lean)
-- `geometry-topology`: [`Perennial/Proof/math/big/EuclideanModulus.lean`](https://github.com/mit-pdos/perennial/blob/9d4e66fab07083923835df6a0dba86cd2148f975/Perennial/Proof/math/big/EuclideanModulus.lean)
-- `hardware-circuits-zk`: [`Perennial/Proof/sync/mapLookup.lean`](https://github.com/mit-pdos/perennial/blob/9d4e66fab07083923835df6a0dba86cd2148f975/Perennial/Proof/sync/mapLookup.lean)
+- `algebra`: [`Perennial/Algebra/AuthProp.lean`](https://github.com/mit-pdos/perennial/blob/d185f43b99b622d68a7c2c40f8f2cd14111966e4/Perennial/Algebra/AuthProp.lean)
+- `algebra`: [`Perennial/Algebra/BigOp.lean`](https://github.com/mit-pdos/perennial/blob/d185f43b99b622d68a7c2c40f8f2cd14111966e4/Perennial/Algebra/BigOp.lean)
+- `algebra`: [`Perennial/Algebra/BigOp/BigSepL.lean`](https://github.com/mit-pdos/perennial/blob/d185f43b99b622d68a7c2c40f8f2cd14111966e4/Perennial/Algebra/BigOp/BigSepL.lean)
+- `algebraic-geometry`: [`Perennial/Proof/math/big/DivisionDivisor.lean`](https://github.com/mit-pdos/perennial/blob/d185f43b99b622d68a7c2c40f8f2cd14111966e4/Perennial/Proof/math/big/DivisionDivisor.lean)
+- `algebraic-geometry`: [`Perennial/Proof/math/big/DivisorFacts.lean`](https://github.com/mit-pdos/perennial/blob/d185f43b99b622d68a7c2c40f8f2cd14111966e4/Perennial/Proof/math/big/DivisorFacts.lean)
+- `algebraic-geometry`: [`Perennial/Proof/math/big/DivisorPower.lean`](https://github.com/mit-pdos/perennial/blob/d185f43b99b622d68a7c2c40f8f2cd14111966e4/Perennial/Proof/math/big/DivisorPower.lean)
+- `combinatorics`: [`Perennial/Proof/github_com/goose_lang/std/std_core/Permutation.lean`](https://github.com/mit-pdos/perennial/blob/d185f43b99b622d68a7c2c40f8f2cd14111966e4/Perennial/Proof/github_com/goose_lang/std/std_core/Permutation.lean)
+- `combinatorics`: [`Perennial/Spec/github_com/goose_lang/std/std_core/Permutation.lean`](https://github.com/mit-pdos/perennial/blob/d185f43b99b622d68a7c2c40f8f2cd14111966e4/Perennial/Spec/github_com/goose_lang/std/std_core/Permutation.lean)
+- `computer-science-verification`: [`Perennial.lean`](https://github.com/mit-pdos/perennial/blob/d185f43b99b622d68a7c2c40f8f2cd14111966e4/Perennial.lean)
+- `computer-science-verification`: [`Perennial/Code/bytes.lean`](https://github.com/mit-pdos/perennial/blob/d185f43b99b622d68a7c2c40f8f2cd14111966e4/Perennial/Code/bytes.lean)
+- `computer-science-verification`: [`Perennial/Code/cmp.lean`](https://github.com/mit-pdos/perennial/blob/d185f43b99b622d68a7c2c40f8f2cd14111966e4/Perennial/Code/cmp.lean)
+- `formalized-papers-general`: [`goose/testdata/examples/async/async.gold.lean`](https://github.com/mit-pdos/perennial/blob/d185f43b99b622d68a7c2c40f8f2cd14111966e4/goose/testdata/examples/async/async.gold.lean)
+- `formalized-papers-general`: [`goose/testdata/examples/channel/channel.gold.lean`](https://github.com/mit-pdos/perennial/blob/d185f43b99b622d68a7c2c40f8f2cd14111966e4/goose/testdata/examples/channel/channel.gold.lean)
+- `formalized-papers-general`: [`goose/testdata/examples/channel/elimination_stack/elimination_stack.gold.lean`](https://github.com/mit-pdos/perennial/blob/d185f43b99b622d68a7c2c40f8f2cd14111966e4/goose/testdata/examples/channel/elimination_stack/elimination_stack.gold.lean)
+- `geometry-topology`: [`Perennial/Proof/math/big/Euclidean.lean`](https://github.com/mit-pdos/perennial/blob/d185f43b99b622d68a7c2c40f8f2cd14111966e4/Perennial/Proof/math/big/Euclidean.lean)
+- `geometry-topology`: [`Perennial/Proof/math/big/EuclideanDivision.lean`](https://github.com/mit-pdos/perennial/blob/d185f43b99b622d68a7c2c40f8f2cd14111966e4/Perennial/Proof/math/big/EuclideanDivision.lean)
+- `geometry-topology`: [`Perennial/Proof/math/big/EuclideanModulus.lean`](https://github.com/mit-pdos/perennial/blob/d185f43b99b622d68a7c2c40f8f2cd14111966e4/Perennial/Proof/math/big/EuclideanModulus.lean)
+- `hardware-circuits-zk`: [`Perennial/Proof/sync/mapLookup.lean`](https://github.com/mit-pdos/perennial/blob/d185f43b99b622d68a7c2c40f8f2cd14111966e4/Perennial/Proof/sync/mapLookup.lean)
