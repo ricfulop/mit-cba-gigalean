@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-26T06:36:14Z",
+  "checked_at_utc": "2026-12-26T07:42:59Z",
   "lookback_days": 14,
   "candidate_count": 63,
   "candidates": [
@@ -141,11 +141,11 @@
       "html_url": "https://github.com/Layr-Labs/shrincs.golf",
       "stars": 7,
       "default_branch": "master",
-      "pushed_at": "2026-12-26T05:33:27Z",
+      "pushed_at": "2026-12-26T07:31:24Z",
       "description": "Minimize signature bytes, breaking ties by total program bytes for a Lean-certified stateless post-quantum signature scheme designed for Bitcoin, subject to keygen/signing compression tail bounds and universal verification cycle and compression ceilings.",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "35d3765fcc1fe8ae69c05d79f5808b24cf34794b"
+      "head_sha": "23a85bd26d7dcafa2be1dc2492bf3ab50a194fc4"
     },
     {
       "full_name": "emberian/qsag",
@@ -185,11 +185,11 @@
       "html_url": "https://github.com/emberian/dregg-winter-workshop",
       "stars": 5,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T06:32:10Z",
+      "pushed_at": "2026-12-26T07:30:57Z",
       "description": "Unified R&D workshop for post-quantum custody, zero-knowledge spines, and confidential inference",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "27655b552170912e3e3f3ff805875483353a3276"
+      "head_sha": "a34365d84d62d01de3dbdbb0900f99d8317828fa"
     },
     {
       "full_name": "LionSR/LDT-comparator",
@@ -291,17 +291,6 @@
       "head_sha": "7459a5a5dab34a9a816c0862a0192138463dc7cf"
     },
     {
-      "full_name": "MGYamada/Qleisli",
-      "html_url": "https://github.com/MGYamada/Qleisli",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-26T04:55:07Z",
-      "description": "Qleisli — A Language for Quantum Systems Programming",
-      "suggested_domain": "theoretical-physics-quantum-gravity",
-      "discovery_source": "github_search",
-      "head_sha": "2a10e96eafbc319d0ba23ff8cf17874febcc2e6c"
-    },
-    {
       "full_name": "SimonVitzethum/Gabbro",
       "html_url": "https://github.com/SimonVitzethum/Gabbro",
       "stars": 3,
@@ -322,6 +311,17 @@
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
       "head_sha": "617e9bf5c566750b9ea9e5d10e584ad86c99b4d4"
+    },
+    {
+      "full_name": "MGYamada/Qleisli",
+      "html_url": "https://github.com/MGYamada/Qleisli",
+      "stars": 3,
+      "default_branch": "main",
+      "pushed_at": "2026-12-26T07:20:55Z",
+      "description": "Qleisli — A Language for Quantum Systems Programming",
+      "suggested_domain": "theoretical-physics-quantum-gravity",
+      "discovery_source": "github_search",
+      "head_sha": "4312c24f295ab824b2bade6ecd78b0407a4e13ac"
     },
     {
       "full_name": "anotb/collatz-density-87",
@@ -476,26 +476,26 @@
       "head_sha": "db2b9db410d2c8f744d25b7e15b0cf876841eac7"
     },
     {
-      "full_name": "LionSR/LGTLean",
-      "html_url": "https://github.com/LionSR/LGTLean",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-26T06:29:01Z",
-      "description": "Hamiltonian lattice gauge theory and gauge-invariant tensor-network states, formalized in Lean 4 on top of TNLean and QICLean.",
-      "suggested_domain": "theoretical-physics-quantum-gravity",
-      "discovery_source": "github_search",
-      "head_sha": "a2210bf660ae12d111ce5e699b236bf871e76f65"
-    },
-    {
       "full_name": "mischa-thisness/physproof-system",
       "html_url": "https://github.com/mischa-thisness/physproof-system",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T06:33:25Z",
+      "pushed_at": "2026-12-26T07:15:07Z",
       "description": "M-Gemini · Zero-Mathlib Lean 4 proofs about models of a RISC-V instruction set, a small operating system and a chip, plus bare-metal Rust and a SKY130 demo layout. The proofs cover models and exact machine code, not physical hardware.",
       "suggested_domain": "hardware-circuits-zk",
       "discovery_source": "github_search",
-      "head_sha": "5f14e06e61bc100c99ce7c2d9338a76bf1c27418"
+      "head_sha": "52f0995b66d2f490e79b65049e527c9dfddeb739"
+    },
+    {
+      "full_name": "LionSR/LGTLean",
+      "html_url": "https://github.com/LionSR/LGTLean",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-26T07:37:24Z",
+      "description": "Hamiltonian lattice gauge theory and gauge-invariant tensor-network states, formalized in Lean 4 on top of TNLean and QICLean.",
+      "suggested_domain": "theoretical-physics-quantum-gravity",
+      "discovery_source": "github_search",
+      "head_sha": "a2210bf660ae12d111ce5e699b236bf871e76f65"
     },
     {
       "full_name": "RBarish-UTokyo/PlanarMaxFlow-WordRAM-Lean4",
