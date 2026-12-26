@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-26T07:38:54Z",
-  "reference_count": 2227,
+  "checked_at_utc": "2026-12-26T12:26:52Z",
+  "reference_count": 2378,
   "repositories": [
     {
       "full_name": "0thernes/erdos-142-atlas",
@@ -465,7 +465,7 @@
       "status": "review_overlap",
       "default_branch": "main",
       "stars": 28,
-      "pushed_at": "2026-12-22T02:13:00Z",
+      "pushed_at": "2026-12-24T03:29:49Z",
       "formal_files": 801,
       "distinct_files": 801,
       "source_files": 774,
@@ -946,16 +946,16 @@
     },
     {
       "full_name": "ethereum/lean-xmss-specs",
-      "head_sha": "d3a6b590f9fa637ae454d21024d58ec3f8e1e2b7",
+      "head_sha": "1ae569807d1783f778be35db40db5a3456584216",
       "status": "duplicate",
       "default_branch": "main",
       "stars": 12,
-      "pushed_at": "2026-12-23T19:28:54Z",
+      "pushed_at": "2026-12-24T08:31:47Z",
       "formal_files": 270,
       "distinct_files": 270,
       "source_files": 270,
       "duplicate_of": "ethereum/lean-xmss",
-      "reference_sha": "d3a6b590f9fa637ae454d21024d58ec3f8e1e2b7"
+      "reference_sha": "1ae569807d1783f778be35db40db5a3456584216"
     },
     {
       "full_name": "evgwpw/qedra-bench",
@@ -1082,6 +1082,20 @@
       "source_files": 797
     },
     {
+      "full_name": "hairer/humanise-yang-mills",
+      "head_sha": "bd402a7abc4d2fe6d06bf379084ac6e603f073f5",
+      "status": "review_overlap",
+      "default_branch": "main",
+      "stars": 25,
+      "pushed_at": "2026-12-02T22:00:59Z",
+      "formal_files": 9580,
+      "distinct_files": 9580,
+      "source_files": 9569,
+      "overlaps": "yang-mills-group/OpenAI-YM-20261028",
+      "reference_sha": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "estimated_jaccard": 1.0
+    },
+    {
       "full_name": "hironaka-iori/Snake-in-the-box-in-9",
       "head_sha": "5aa16e2168daa0d6bfe9ae7fe003a5b17ff1708b",
       "status": "queued",
@@ -1091,7 +1105,7 @@
       "formal_files": 27952,
       "distinct_files": 27025,
       "source_files": 27025,
-      "failed_rechecks": 48
+      "failed_rechecks": 49
     },
     {
       "full_name": "hodge-computer/sextics",
@@ -1221,16 +1235,16 @@
     },
     {
       "full_name": "lfglabs-dev/lean-ui",
-      "head_sha": "470569a0ff13a01f0f66e9a515d9db01713f119f",
+      "head_sha": "8974ca94661fdea948f06a5c047e36eae214546a",
       "status": "duplicate",
       "default_branch": "main",
-      "stars": 15,
-      "pushed_at": "2026-12-22T19:12:43Z",
-      "formal_files": 92,
-      "distinct_files": 92,
-      "source_files": 92,
+      "stars": 17,
+      "pushed_at": "2026-12-25T18:12:03Z",
+      "formal_files": 96,
+      "distinct_files": 96,
+      "source_files": 96,
       "duplicate_of": "Th0rgal/lean-ui",
-      "reference_sha": "470569a0ff13a01f0f66e9a515d9db01713f119f"
+      "reference_sha": "8974ca94661fdea948f06a5c047e36eae214546a"
     },
     {
       "full_name": "lispc/kepler-conjecture-lean4",
@@ -1673,16 +1687,16 @@
     },
     {
       "full_name": "swva-technologies/seLe4n",
-      "head_sha": "b0d3c8fae3653204c37ea2d6f6d408b3cfefbae2",
+      "head_sha": "3103848718e1ed48c6a5ddfc10a16e94a351f201",
       "status": "duplicate",
       "default_branch": "main",
       "stars": 24,
-      "pushed_at": "2026-12-24T00:19:27Z",
-      "formal_files": 885,
-      "distinct_files": 885,
-      "source_files": 885,
+      "pushed_at": "2026-12-26T08:54:05Z",
+      "formal_files": 847,
+      "distinct_files": 847,
+      "source_files": 847,
       "duplicate_of": "hatter6822/seLe4n",
-      "reference_sha": "b0d3c8fae3653204c37ea2d6f6d408b3cfefbae2"
+      "reference_sha": "3103848718e1ed48c6a5ddfc10a16e94a351f201"
     },
     {
       "full_name": "tavisrudd/othello",
@@ -1719,16 +1733,16 @@
     },
     {
       "full_name": "userfypp/loose-ends",
-      "head_sha": "836e1a6d3256fe897f1f8148ec798fe1ab8e7959",
+      "head_sha": "fe60fc6a7b565488b662e4ff084632d71a43ce5a",
       "status": "duplicate",
       "default_branch": "main",
       "stars": 3,
-      "pushed_at": "2026-12-26T01:00:40Z",
+      "pushed_at": "2026-12-26T12:20:23Z",
       "formal_files": 1446,
       "distinct_files": 1446,
       "source_files": 1446,
       "duplicate_of": "73is37backwards/loose-ends",
-      "reference_sha": "836e1a6d3256fe897f1f8148ec798fe1ab8e7959"
+      "reference_sha": "fe60fc6a7b565488b662e4ff084632d71a43ce5a"
     },
     {
       "full_name": "vonoetall/hrsbf-bent-verification",
@@ -1756,17 +1770,31 @@
     },
     {
       "full_name": "xiaocf0610/hickerson-lean",
-      "head_sha": "2012fe1d75b4e17524b119ebb0bbc58f7b889a06",
+      "head_sha": "1706f9418a71f2ae0ec91c3a9c42cd7d6eb3d66f",
       "status": "review_overlap",
       "default_branch": "main",
       "stars": 1,
-      "pushed_at": "2026-12-24T13:17:19Z",
+      "pushed_at": "2026-12-26T10:06:41Z",
       "formal_files": 921,
       "distinct_files": 921,
       "source_files": 122,
       "overlaps": "alex-berish/maths",
       "reference_sha": "0e0f23c6a772f68363a1fffc1942779c53d31ef4",
       "estimated_jaccard": 0.859375
+    },
+    {
+      "full_name": "yang-mills-group/YM",
+      "head_sha": "319ecd5274241200b27bb5b143a59133fd670ea6",
+      "status": "review_overlap",
+      "default_branch": "main",
+      "stars": 95,
+      "pushed_at": "2026-11-25T14:44:12Z",
+      "formal_files": 9564,
+      "distinct_files": 9556,
+      "source_files": 9539,
+      "overlaps": "yang-mills-group/OpenAI-YM-20261028",
+      "reference_sha": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "estimated_jaccard": 0.984375
     },
     {
       "full_name": "yang-wc25/global-isometric-embedding-lean",
