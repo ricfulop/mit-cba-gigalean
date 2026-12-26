@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-25T20:33:25Z",
-  "reference_count": 1965,
+  "checked_at_utc": "2026-12-26T06:30:55Z",
+  "reference_count": 2032,
   "repositories": [
     {
       "full_name": "0thernes/erdos-142-atlas",
@@ -549,11 +549,11 @@
     },
     {
       "full_name": "agenticsnz/unsorry",
-      "head_sha": "292068116a662549c775498858cf85311ef12d07",
+      "head_sha": "738069823aad5192e4155c6c69c7ba3a7133266c",
       "status": "review_overlap",
       "default_branch": "main",
       "stars": 52,
-      "pushed_at": "2026-12-25T14:01:40Z",
+      "pushed_at": "2026-12-25T23:02:58Z",
       "formal_files": 11331,
       "distinct_files": 10550,
       "source_files": 10550,
@@ -1012,16 +1012,16 @@
     },
     {
       "full_name": "formal-applied-math/mathfinlib",
-      "head_sha": "a71065ff853d9ed38cefbf7311fb8855eb4cb6aa",
+      "head_sha": "e7e227c558e7872b67f41d176bc4a44e84270bb0",
       "status": "duplicate",
       "default_branch": "main",
-      "stars": 70,
-      "pushed_at": "2026-12-25T20:08:09Z",
-      "formal_files": 2081,
-      "distinct_files": 2081,
-      "source_files": 2081,
+      "stars": 71,
+      "pushed_at": "2026-12-26T05:30:50Z",
+      "formal_files": 2126,
+      "distinct_files": 2126,
+      "source_files": 2126,
       "duplicate_of": "formal-applied-math/formal-mathfin",
-      "reference_sha": "a71065ff853d9ed38cefbf7311fb8855eb4cb6aa"
+      "reference_sha": "e7e227c558e7872b67f41d176bc4a44e84270bb0"
     },
     {
       "full_name": "fxeqxmulfx/transformer",
@@ -1091,7 +1091,7 @@
       "formal_files": 27952,
       "distinct_files": 27025,
       "source_files": 27025,
-      "failed_rechecks": 46
+      "failed_rechecks": 47
     },
     {
       "full_name": "hodge-computer/sextics",
@@ -1719,16 +1719,16 @@
     },
     {
       "full_name": "userfypp/loose-ends",
-      "head_sha": "c21d57e975d1612d101fcc7c9a6280dc10e115fc",
+      "head_sha": "836e1a6d3256fe897f1f8148ec798fe1ab8e7959",
       "status": "duplicate",
       "default_branch": "main",
-      "stars": 2,
-      "pushed_at": "2026-12-25T12:58:19Z",
-      "formal_files": 1552,
-      "distinct_files": 1552,
-      "source_files": 1552,
+      "stars": 3,
+      "pushed_at": "2026-12-26T01:00:40Z",
+      "formal_files": 1446,
+      "distinct_files": 1446,
+      "source_files": 1446,
       "duplicate_of": "73is37backwards/loose-ends",
-      "reference_sha": "c21d57e975d1612d101fcc7c9a6280dc10e115fc"
+      "reference_sha": "836e1a6d3256fe897f1f8148ec798fe1ab8e7959"
     },
     {
       "full_name": "vonoetall/hrsbf-bent-verification",
