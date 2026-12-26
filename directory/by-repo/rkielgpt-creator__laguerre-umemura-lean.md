@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `523139aea2af9e45fbbe3186fb28e510ed538862`
 - **Formal Proof Files:** `163` (out of `190` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rkielgpt-creator__laguerre-umemura-lean.jsonl.gz` (2.0 KB)
-- **Upstream Git Size:** `397.0 KB` | **Stars:** `1` | **License:** `CC-BY-4.0`
+- **Upstream Git Size:** `491.0 KB` | **Stars:** `1` | **License:** `CC-BY-4.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `2026-12-26T06:39:05Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Rectangular Laguerre Wronskians and generalized Umemura polynomials.
 

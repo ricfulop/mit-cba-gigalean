@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `3,485` (out of `83,449` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/NON-OS__microkernel.jsonl.gz` (36.0 KB)
 - **Upstream Git Size:** `1.25 GB` | **Stars:** `220` | **License:** `AGPL-3.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T21:13:57Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T11:22:25Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

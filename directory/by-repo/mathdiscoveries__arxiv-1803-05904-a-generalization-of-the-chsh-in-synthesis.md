@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/arxiv-1803-05904-a-generalization-of-the-chsh-in-synthesis
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `0a9d50d5277fd11114cd62ffd55e33515b7f44fa`
-- **Formal Proof Files:** `26` (out of `50` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `af7a3460e658e95eb45fd6857f146a105855fbff`
+- **Formal Proof Files:** `26` (out of `49` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__arxiv-1803-05904-a-generalization-of-the-chsh-in-synthesis.jsonl.gz` (573 B)
-- **Upstream Git Size:** `431.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T20:26:01Z`
+- **Upstream Git Size:** `432.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-26T08:58:30Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Coladangelo’s CHSH Test Certifies Maximal Entanglement Without Cross Penalties.
 
 ## Agent Commands
@@ -32,10 +32,10 @@ python3 scripts/gigalean.py fetch mathdiscoveries/arxiv-1803-05904-a-generalizat
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`ColadangeloCHSHNoCross/HilbertTensor.lean`](https://github.com/mathdiscoveries/arxiv-1803-05904-a-generalization-of-the-chsh-in-synthesis/blob/0a9d50d5277fd11114cd62ffd55e33515b7f44fa/ColadangeloCHSHNoCross/HilbertTensor.lean)
-- `analysis`: [`ColadangeloCHSHNoCross/OperatorSqrt.lean`](https://github.com/mathdiscoveries/arxiv-1803-05904-a-generalization-of-the-chsh-in-synthesis/blob/0a9d50d5277fd11114cd62ffd55e33515b7f44fa/ColadangeloCHSHNoCross/OperatorSqrt.lean)
-- `analysis`: [`ColadangeloCHSHNoCross/Spectral.lean`](https://github.com/mathdiscoveries/arxiv-1803-05904-a-generalization-of-the-chsh-in-synthesis/blob/0a9d50d5277fd11114cd62ffd55e33515b7f44fa/ColadangeloCHSHNoCross/Spectral.lean)
-- `optimization-numerical`: [`ColadangeloCHSHNoCross/Part5Simplex.lean`](https://github.com/mathdiscoveries/arxiv-1803-05904-a-generalization-of-the-chsh-in-synthesis/blob/0a9d50d5277fd11114cd62ffd55e33515b7f44fa/ColadangeloCHSHNoCross/Part5Simplex.lean)
-- `theoretical-physics-quantum-gravity`: [`Challenge.lean`](https://github.com/mathdiscoveries/arxiv-1803-05904-a-generalization-of-the-chsh-in-synthesis/blob/0a9d50d5277fd11114cd62ffd55e33515b7f44fa/Challenge.lean)
-- `theoretical-physics-quantum-gravity`: [`ColadangeloCHSHNoCross.lean`](https://github.com/mathdiscoveries/arxiv-1803-05904-a-generalization-of-the-chsh-in-synthesis/blob/0a9d50d5277fd11114cd62ffd55e33515b7f44fa/ColadangeloCHSHNoCross.lean)
-- `theoretical-physics-quantum-gravity`: [`ColadangeloCHSHNoCross/Defs.lean`](https://github.com/mathdiscoveries/arxiv-1803-05904-a-generalization-of-the-chsh-in-synthesis/blob/0a9d50d5277fd11114cd62ffd55e33515b7f44fa/ColadangeloCHSHNoCross/Defs.lean)
+- `analysis`: [`ColadangeloCHSHNoCross/HilbertTensor.lean`](https://github.com/mathdiscoveries/arxiv-1803-05904-a-generalization-of-the-chsh-in-synthesis/blob/af7a3460e658e95eb45fd6857f146a105855fbff/ColadangeloCHSHNoCross/HilbertTensor.lean)
+- `analysis`: [`ColadangeloCHSHNoCross/OperatorSqrt.lean`](https://github.com/mathdiscoveries/arxiv-1803-05904-a-generalization-of-the-chsh-in-synthesis/blob/af7a3460e658e95eb45fd6857f146a105855fbff/ColadangeloCHSHNoCross/OperatorSqrt.lean)
+- `analysis`: [`ColadangeloCHSHNoCross/Spectral.lean`](https://github.com/mathdiscoveries/arxiv-1803-05904-a-generalization-of-the-chsh-in-synthesis/blob/af7a3460e658e95eb45fd6857f146a105855fbff/ColadangeloCHSHNoCross/Spectral.lean)
+- `optimization-numerical`: [`ColadangeloCHSHNoCross/Part5Simplex.lean`](https://github.com/mathdiscoveries/arxiv-1803-05904-a-generalization-of-the-chsh-in-synthesis/blob/af7a3460e658e95eb45fd6857f146a105855fbff/ColadangeloCHSHNoCross/Part5Simplex.lean)
+- `theoretical-physics-quantum-gravity`: [`Challenge.lean`](https://github.com/mathdiscoveries/arxiv-1803-05904-a-generalization-of-the-chsh-in-synthesis/blob/af7a3460e658e95eb45fd6857f146a105855fbff/Challenge.lean)
+- `theoretical-physics-quantum-gravity`: [`ColadangeloCHSHNoCross.lean`](https://github.com/mathdiscoveries/arxiv-1803-05904-a-generalization-of-the-chsh-in-synthesis/blob/af7a3460e658e95eb45fd6857f146a105855fbff/ColadangeloCHSHNoCross.lean)
+- `theoretical-physics-quantum-gravity`: [`ColadangeloCHSHNoCross/Defs.lean`](https://github.com/mathdiscoveries/arxiv-1803-05904-a-generalization-of-the-chsh-in-synthesis/blob/af7a3460e658e95eb45fd6857f146a105855fbff/ColadangeloCHSHNoCross/Defs.lean)

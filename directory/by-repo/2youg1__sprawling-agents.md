@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/2youg1/sprawling-agents
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d046a579eb41165bc210562a6b58ab4f33c756d3`
-- **Formal Proof Files:** `435` (out of `4,168` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `93d0f0cc4b57713b3f83f88ad102058adb667724`
+- **Formal Proof Files:** `435` (out of `4,191` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/2youg1__sprawling-agents.jsonl.gz` (5.3 KB)
-- **Upstream Git Size:** `64.40 MB` | **Stars:** `113` | **License:** `MPL-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-26T07:30:39Z`
+- **Upstream Git Size:** `63.25 MB` | **Stars:** `113` | **License:** `MPL-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-26T12:16:11Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -43,14 +43,14 @@ python3 scripts/gigalean.py fetch 2youg1/sprawling-agents --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Kasanagi/spec/Group.lean`](https://github.com/2youg1/sprawling-agents/blob/d046a579eb41165bc210562a6b58ab4f33c756d3/Kasanagi/spec/Group.lean)
-- `algebra`: [`Sprawling/app/spec/Serving/OutputRing.lean`](https://github.com/2youg1/sprawling-agents/blob/d046a579eb41165bc210562a6b58ab4f33c756d3/Sprawling/app/spec/Serving/OutputRing.lean)
-- `computer-science-verification`: [`Sprawling/storage/spec/Checkpoint/Concurrent.lean`](https://github.com/2youg1/sprawling-agents/blob/d046a579eb41165bc210562a6b58ab4f33c756d3/Sprawling/storage/spec/Checkpoint/Concurrent.lean)
-- `hardware-circuits-zk`: [`Sprawling/runtime/spec/Pipeline.lean`](https://github.com/2youg1/sprawling-agents/blob/d046a579eb41165bc210562a6b58ab4f33c756d3/Sprawling/runtime/spec/Pipeline.lean)
-- `number-theory`: [`Sprawling/runtime/spec/Sieve.lean`](https://github.com/2youg1/sprawling-agents/blob/d046a579eb41165bc210562a6b58ab4f33c756d3/Sprawling/runtime/spec/Sieve.lean)
-- `probability-statistics`: [`Calyx/Spec.lean`](https://github.com/2youg1/sprawling-agents/blob/d046a579eb41165bc210562a6b58ab4f33c756d3/Calyx/Spec.lean)
-- `probability-statistics`: [`Calyx/ffi/Spec.lean`](https://github.com/2youg1/sprawling-agents/blob/d046a579eb41165bc210562a6b58ab4f33c756d3/Calyx/ffi/Spec.lean)
-- `probability-statistics`: [`Kasanagi/Spec.lean`](https://github.com/2youg1/sprawling-agents/blob/d046a579eb41165bc210562a6b58ab4f33c756d3/Kasanagi/Spec.lean)
-- `tensors-ml-gpu`: [`Sprawling/kernel/Spec.lean`](https://github.com/2youg1/sprawling-agents/blob/d046a579eb41165bc210562a6b58ab4f33c756d3/Sprawling/kernel/Spec.lean)
-- `tensors-ml-gpu`: [`Sprawling/kernel/spec/AccountRecovery.lean`](https://github.com/2youg1/sprawling-agents/blob/d046a579eb41165bc210562a6b58ab4f33c756d3/Sprawling/kernel/spec/AccountRecovery.lean)
-- `tensors-ml-gpu`: [`Sprawling/kernel/spec/Address.lean`](https://github.com/2youg1/sprawling-agents/blob/d046a579eb41165bc210562a6b58ab4f33c756d3/Sprawling/kernel/spec/Address.lean)
+- `algebra`: [`Kasanagi/spec/Group.lean`](https://github.com/2youg1/sprawling-agents/blob/93d0f0cc4b57713b3f83f88ad102058adb667724/Kasanagi/spec/Group.lean)
+- `algebra`: [`Sprawling/app/spec/Serving/OutputRing.lean`](https://github.com/2youg1/sprawling-agents/blob/93d0f0cc4b57713b3f83f88ad102058adb667724/Sprawling/app/spec/Serving/OutputRing.lean)
+- `computer-science-verification`: [`Sprawling/storage/spec/Checkpoint/Concurrent.lean`](https://github.com/2youg1/sprawling-agents/blob/93d0f0cc4b57713b3f83f88ad102058adb667724/Sprawling/storage/spec/Checkpoint/Concurrent.lean)
+- `hardware-circuits-zk`: [`Sprawling/runtime/spec/Pipeline.lean`](https://github.com/2youg1/sprawling-agents/blob/93d0f0cc4b57713b3f83f88ad102058adb667724/Sprawling/runtime/spec/Pipeline.lean)
+- `number-theory`: [`Sprawling/runtime/spec/Sieve.lean`](https://github.com/2youg1/sprawling-agents/blob/93d0f0cc4b57713b3f83f88ad102058adb667724/Sprawling/runtime/spec/Sieve.lean)
+- `probability-statistics`: [`Calyx/Spec.lean`](https://github.com/2youg1/sprawling-agents/blob/93d0f0cc4b57713b3f83f88ad102058adb667724/Calyx/Spec.lean)
+- `probability-statistics`: [`Calyx/ffi/Spec.lean`](https://github.com/2youg1/sprawling-agents/blob/93d0f0cc4b57713b3f83f88ad102058adb667724/Calyx/ffi/Spec.lean)
+- `probability-statistics`: [`Kasanagi/Spec.lean`](https://github.com/2youg1/sprawling-agents/blob/93d0f0cc4b57713b3f83f88ad102058adb667724/Kasanagi/Spec.lean)
+- `tensors-ml-gpu`: [`Sprawling/kernel/Spec.lean`](https://github.com/2youg1/sprawling-agents/blob/93d0f0cc4b57713b3f83f88ad102058adb667724/Sprawling/kernel/Spec.lean)
+- `tensors-ml-gpu`: [`Sprawling/kernel/spec/AccountRecovery.lean`](https://github.com/2youg1/sprawling-agents/blob/93d0f0cc4b57713b3f83f88ad102058adb667724/Sprawling/kernel/spec/AccountRecovery.lean)
+- `tensors-ml-gpu`: [`Sprawling/kernel/spec/Address.lean`](https://github.com/2youg1/sprawling-agents/blob/93d0f0cc4b57713b3f83f88ad102058adb667724/Sprawling/kernel/spec/Address.lean)

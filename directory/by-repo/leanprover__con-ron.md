@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover/con-ron
 - **Tier:** [`core-foundation`](../by-tier/core-foundation.md) | **Trust:** `verified_core` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `3b74be9028e95f1f6b40d164a4cb2ce0f23b4709`
-- **Formal Proof Files:** `555` (out of `784` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/leanprover__con-ron.jsonl.gz` (6.1 KB)
-- **Upstream Git Size:** `63.87 MB` | **Stars:** `57` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T19:02:59Z`
+- **Pinned Commit (`master`):** `f8b538b95d748e44b6c0917a527f7088406ec417`
+- **Formal Proof Files:** `556` (out of `786` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/leanprover__con-ron.jsonl.gz` (6.2 KB)
+- **Upstream Git Size:** `67.65 MB` | **Stars:** `57` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T10:28:05Z`
 - **Notes:** Official Lean FRO Rust port of the con-leche verified external Lean 4 kernel checker.
 
 ## Agent Commands
@@ -19,7 +19,7 @@ python3 scripts/gigalean.py fetch leanprover/con-ron --dest .cache/checkouts
 | Domain | Files |
 |---|---:|
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 497 |
-| [`number-theory`](../by-domain/number-theory.md) | 40 |
+| [`number-theory`](../by-domain/number-theory.md) | 41 |
 | [`algebra`](../by-domain/algebra.md) | 7 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 4 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 4 |
@@ -35,27 +35,28 @@ python3 scripts/gigalean.py fetch leanprover/con-ron --dest .cache/checkouts
 | `algebra` | `proof` | 7 |
 | `geometry-topology` | `proof` | 4 |
 | `computer-science-verification` | `proof` | 4 |
+| `number-theory` | `crates` | 1 |
 | `category-theory` | `proof` | 1 |
 | `analysis` | `proof` | 1 |
 | `category-theory` | `scripts` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`proof/ConRon/Arena/Frontend/Olean/Group.lean`](https://github.com/leanprover/con-ron/blob/3b74be9028e95f1f6b40d164a4cb2ce0f23b4709/proof/ConRon/Arena/Frontend/Olean/Group.lean)
-- `algebra`: [`proof/ConRon/Arena/Frontend/Olean/Module.lean`](https://github.com/leanprover/con-ron/blob/3b74be9028e95f1f6b40d164a4cb2ce0f23b4709/proof/ConRon/Arena/Frontend/Olean/Module.lean)
-- `algebra`: [`proof/ConRon/Arena/Inductives/FieldTele.lean`](https://github.com/leanprover/con-ron/blob/3b74be9028e95f1f6b40d164a4cb2ce0f23b4709/proof/ConRon/Arena/Inductives/FieldTele.lean)
-- `analysis`: [`proof/ConRon/Bridge/ExprOps/InstLP.lean`](https://github.com/leanprover/con-ron/blob/3b74be9028e95f1f6b40d164a4cb2ce0f23b4709/proof/ConRon/Bridge/ExprOps/InstLP.lean)
-- `category-theory`: [`proof/ConRon/Arena/Monad.lean`](https://github.com/leanprover/con-ron/blob/3b74be9028e95f1f6b40d164a4cb2ce0f23b4709/proof/ConRon/Arena/Monad.lean)
-- `category-theory`: [`scripts/testdata/arena-census/proof/ConRon/Arena/Monad.lean`](https://github.com/leanprover/con-ron/blob/3b74be9028e95f1f6b40d164a4cb2ce0f23b4709/scripts/testdata/arena-census/proof/ConRon/Arena/Monad.lean)
-- `computer-science-verification`: [`proof/ConRon/Refine/HashMap.lean`](https://github.com/leanprover/con-ron/blob/3b74be9028e95f1f6b40d164a4cb2ce0f23b4709/proof/ConRon/Refine/HashMap.lean)
-- `computer-science-verification`: [`proof/ConRon/Refine/HashMap2.lean`](https://github.com/leanprover/con-ron/blob/3b74be9028e95f1f6b40d164a4cb2ce0f23b4709/proof/ConRon/Refine/HashMap2.lean)
-- `computer-science-verification`: [`proof/ConRon/Refine/HashMap2WF.lean`](https://github.com/leanprover/con-ron/blob/3b74be9028e95f1f6b40d164a4cb2ce0f23b4709/proof/ConRon/Refine/HashMap2WF.lean)
-- `geometry-topology`: [`proof/ConRon/Bridge/Core/Knot.lean`](https://github.com/leanprover/con-ron/blob/3b74be9028e95f1f6b40d164a4cb2ce0f23b4709/proof/ConRon/Bridge/Core/Knot.lean)
-- `geometry-topology`: [`proof/ConRon/Refine2/Checker/KnotHyp.lean`](https://github.com/leanprover/con-ron/blob/3b74be9028e95f1f6b40d164a4cb2ce0f23b4709/proof/ConRon/Refine2/Checker/KnotHyp.lean)
-- `geometry-topology`: [`proof/ConRon/Refine2/Core/KnotRel.lean`](https://github.com/leanprover/con-ron/blob/3b74be9028e95f1f6b40d164a4cb2ce0f23b4709/proof/ConRon/Refine2/Core/KnotRel.lean)
-- `number-theory`: [`proof/ConRon/Arena/Modular/CompareModule.lean`](https://github.com/leanprover/con-ron/blob/3b74be9028e95f1f6b40d164a4cb2ce0f23b4709/proof/ConRon/Arena/Modular/CompareModule.lean)
-- `number-theory`: [`proof/ConRon/Arena/Modular/Graph.lean`](https://github.com/leanprover/con-ron/blob/3b74be9028e95f1f6b40d164a4cb2ce0f23b4709/proof/ConRon/Arena/Modular/Graph.lean)
-- `number-theory`: [`proof/ConRon/Arena/Modular/Reach.lean`](https://github.com/leanprover/con-ron/blob/3b74be9028e95f1f6b40d164a4cb2ce0f23b4709/proof/ConRon/Arena/Modular/Reach.lean)
-- `tactics-meta-infrastructure`: [`proof/ConRon.lean`](https://github.com/leanprover/con-ron/blob/3b74be9028e95f1f6b40d164a4cb2ce0f23b4709/proof/ConRon.lean)
-- `tactics-meta-infrastructure`: [`proof/ConRon/Arena.lean`](https://github.com/leanprover/con-ron/blob/3b74be9028e95f1f6b40d164a4cb2ce0f23b4709/proof/ConRon/Arena.lean)
-- `tactics-meta-infrastructure`: [`proof/ConRon/Arena/AxiomRule.lean`](https://github.com/leanprover/con-ron/blob/3b74be9028e95f1f6b40d164a4cb2ce0f23b4709/proof/ConRon/Arena/AxiomRule.lean)
+- `algebra`: [`proof/ConRon/Arena/Frontend/Olean/Group.lean`](https://github.com/leanprover/con-ron/blob/f8b538b95d748e44b6c0917a527f7088406ec417/proof/ConRon/Arena/Frontend/Olean/Group.lean)
+- `algebra`: [`proof/ConRon/Arena/Frontend/Olean/Module.lean`](https://github.com/leanprover/con-ron/blob/f8b538b95d748e44b6c0917a527f7088406ec417/proof/ConRon/Arena/Frontend/Olean/Module.lean)
+- `algebra`: [`proof/ConRon/Arena/Inductives/FieldTele.lean`](https://github.com/leanprover/con-ron/blob/f8b538b95d748e44b6c0917a527f7088406ec417/proof/ConRon/Arena/Inductives/FieldTele.lean)
+- `analysis`: [`proof/ConRon/Bridge/ExprOps/InstLP.lean`](https://github.com/leanprover/con-ron/blob/f8b538b95d748e44b6c0917a527f7088406ec417/proof/ConRon/Bridge/ExprOps/InstLP.lean)
+- `category-theory`: [`proof/ConRon/Arena/Monad.lean`](https://github.com/leanprover/con-ron/blob/f8b538b95d748e44b6c0917a527f7088406ec417/proof/ConRon/Arena/Monad.lean)
+- `category-theory`: [`scripts/testdata/arena-census/proof/ConRon/Arena/Monad.lean`](https://github.com/leanprover/con-ron/blob/f8b538b95d748e44b6c0917a527f7088406ec417/scripts/testdata/arena-census/proof/ConRon/Arena/Monad.lean)
+- `computer-science-verification`: [`proof/ConRon/Refine/HashMap.lean`](https://github.com/leanprover/con-ron/blob/f8b538b95d748e44b6c0917a527f7088406ec417/proof/ConRon/Refine/HashMap.lean)
+- `computer-science-verification`: [`proof/ConRon/Refine/HashMap2.lean`](https://github.com/leanprover/con-ron/blob/f8b538b95d748e44b6c0917a527f7088406ec417/proof/ConRon/Refine/HashMap2.lean)
+- `computer-science-verification`: [`proof/ConRon/Refine/HashMap2WF.lean`](https://github.com/leanprover/con-ron/blob/f8b538b95d748e44b6c0917a527f7088406ec417/proof/ConRon/Refine/HashMap2WF.lean)
+- `geometry-topology`: [`proof/ConRon/Bridge/Core/Knot.lean`](https://github.com/leanprover/con-ron/blob/f8b538b95d748e44b6c0917a527f7088406ec417/proof/ConRon/Bridge/Core/Knot.lean)
+- `geometry-topology`: [`proof/ConRon/Refine2/Checker/KnotHyp.lean`](https://github.com/leanprover/con-ron/blob/f8b538b95d748e44b6c0917a527f7088406ec417/proof/ConRon/Refine2/Checker/KnotHyp.lean)
+- `geometry-topology`: [`proof/ConRon/Refine2/Core/KnotRel.lean`](https://github.com/leanprover/con-ron/blob/f8b538b95d748e44b6c0917a527f7088406ec417/proof/ConRon/Refine2/Core/KnotRel.lean)
+- `number-theory`: [`crates/con-ron/tests/fixtures/deep_congruence.lean`](https://github.com/leanprover/con-ron/blob/f8b538b95d748e44b6c0917a527f7088406ec417/crates/con-ron/tests/fixtures/deep_congruence.lean)
+- `number-theory`: [`proof/ConRon/Arena/Modular/CompareModule.lean`](https://github.com/leanprover/con-ron/blob/f8b538b95d748e44b6c0917a527f7088406ec417/proof/ConRon/Arena/Modular/CompareModule.lean)
+- `number-theory`: [`proof/ConRon/Arena/Modular/Graph.lean`](https://github.com/leanprover/con-ron/blob/f8b538b95d748e44b6c0917a527f7088406ec417/proof/ConRon/Arena/Modular/Graph.lean)
+- `tactics-meta-infrastructure`: [`proof/ConRon.lean`](https://github.com/leanprover/con-ron/blob/f8b538b95d748e44b6c0917a527f7088406ec417/proof/ConRon.lean)
+- `tactics-meta-infrastructure`: [`proof/ConRon/Arena.lean`](https://github.com/leanprover/con-ron/blob/f8b538b95d748e44b6c0917a527f7088406ec417/proof/ConRon/Arena.lean)
+- `tactics-meta-infrastructure`: [`proof/ConRon/Arena/AxiomRule.lean`](https://github.com/leanprover/con-ron/blob/f8b538b95d748e44b6c0917a527f7088406ec417/proof/ConRon/Arena/AxiomRule.lean)

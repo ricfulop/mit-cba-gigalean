@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/BobDyLean/dylean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b4dde8696cbb1f1bd56d2154628ff8780b06a5dd`
+- **Pinned Commit (`main`):** `14b8969c23a770b6b2f2c4a7f5313b21a7a3c111`
 - **Formal Proof Files:** `103` (out of `110` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BobDyLean__dylean.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `681.0 KB` | **Stars:** `46` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-21T17:45:52Z`
+- **Upstream Git Size:** `697.0 KB` | **Stars:** `46` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-26T11:10:26Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -40,13 +40,13 @@ python3 scripts/gigalean.py fetch BobDyLean/dylean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `category-theory`: [`DY/Trace/Monad.lean`](https://github.com/BobDyLean/dylean/blob/b4dde8696cbb1f1bd56d2154628ff8780b06a5dd/DY/Trace/Monad.lean)
-- `computer-science-verification`: [`DY/Actions/ProtocolEvent.lean`](https://github.com/BobDyLean/dylean/blob/b4dde8696cbb1f1bd56d2154628ff8780b06a5dd/DY/Actions/ProtocolEvent.lean)
-- `computer-science-verification`: [`DY/EquationalTheory/Hash.lean`](https://github.com/BobDyLean/dylean/blob/b4dde8696cbb1f1bd56d2154628ff8780b06a5dd/DY/EquationalTheory/Hash.lean)
-- `formalized-papers-general`: [`Comparse.lean`](https://github.com/BobDyLean/dylean/blob/b4dde8696cbb1f1bd56d2154628ff8780b06a5dd/Comparse.lean)
-- `formalized-papers-general`: [`Comparse/Basic.lean`](https://github.com/BobDyLean/dylean/blob/b4dde8696cbb1f1bd56d2154628ff8780b06a5dd/Comparse/Basic.lean)
-- `formalized-papers-general`: [`Comparse/Formats/Basic.lean`](https://github.com/BobDyLean/dylean/blob/b4dde8696cbb1f1bd56d2154628ff8780b06a5dd/Comparse/Formats/Basic.lean)
-- `probability-statistics`: [`DY/Actions/Random.lean`](https://github.com/BobDyLean/dylean/blob/b4dde8696cbb1f1bd56d2154628ff8780b06a5dd/DY/Actions/Random.lean)
-- `tactics-meta-infrastructure`: [`DY/Meta/Clarify.lean`](https://github.com/BobDyLean/dylean/blob/b4dde8696cbb1f1bd56d2154628ff8780b06a5dd/DY/Meta/Clarify.lean)
-- `tactics-meta-infrastructure`: [`DY/Meta/Cleanup.lean`](https://github.com/BobDyLean/dylean/blob/b4dde8696cbb1f1bd56d2154628ff8780b06a5dd/DY/Meta/Cleanup.lean)
-- `tactics-meta-infrastructure`: [`DY/Meta/CombineMacro.lean`](https://github.com/BobDyLean/dylean/blob/b4dde8696cbb1f1bd56d2154628ff8780b06a5dd/DY/Meta/CombineMacro.lean)
+- `category-theory`: [`DY/Trace/Monad.lean`](https://github.com/BobDyLean/dylean/blob/14b8969c23a770b6b2f2c4a7f5313b21a7a3c111/DY/Trace/Monad.lean)
+- `computer-science-verification`: [`DY/Actions/ProtocolEvent.lean`](https://github.com/BobDyLean/dylean/blob/14b8969c23a770b6b2f2c4a7f5313b21a7a3c111/DY/Actions/ProtocolEvent.lean)
+- `computer-science-verification`: [`DY/EquationalTheory/Hash.lean`](https://github.com/BobDyLean/dylean/blob/14b8969c23a770b6b2f2c4a7f5313b21a7a3c111/DY/EquationalTheory/Hash.lean)
+- `formalized-papers-general`: [`Comparse.lean`](https://github.com/BobDyLean/dylean/blob/14b8969c23a770b6b2f2c4a7f5313b21a7a3c111/Comparse.lean)
+- `formalized-papers-general`: [`Comparse/Basic.lean`](https://github.com/BobDyLean/dylean/blob/14b8969c23a770b6b2f2c4a7f5313b21a7a3c111/Comparse/Basic.lean)
+- `formalized-papers-general`: [`Comparse/Formats/Basic.lean`](https://github.com/BobDyLean/dylean/blob/14b8969c23a770b6b2f2c4a7f5313b21a7a3c111/Comparse/Formats/Basic.lean)
+- `probability-statistics`: [`DY/Actions/Random.lean`](https://github.com/BobDyLean/dylean/blob/14b8969c23a770b6b2f2c4a7f5313b21a7a3c111/DY/Actions/Random.lean)
+- `tactics-meta-infrastructure`: [`DY/Meta/Clarify.lean`](https://github.com/BobDyLean/dylean/blob/14b8969c23a770b6b2f2c4a7f5313b21a7a3c111/DY/Meta/Clarify.lean)
+- `tactics-meta-infrastructure`: [`DY/Meta/Cleanup.lean`](https://github.com/BobDyLean/dylean/blob/14b8969c23a770b6b2f2c4a7f5313b21a7a3c111/DY/Meta/Cleanup.lean)
+- `tactics-meta-infrastructure`: [`DY/Meta/CombineMacro.lean`](https://github.com/BobDyLean/dylean/blob/14b8969c23a770b6b2f2c4a7f5313b21a7a3c111/DY/Meta/CombineMacro.lean)

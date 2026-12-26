@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/relu-simplex-conjecture-with-signed-weights
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8832c2799f2f84feb3c793d9d8f39f512fb17154`
-- **Formal Proof Files:** `64` (out of `92` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `e514647648982be21402c032616f404f4cc6ae17`
+- **Formal Proof Files:** `64` (out of `91` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__relu-simplex-conjecture-with-signed-weights.jsonl.gz` (996 B)
-- **Upstream Git Size:** `279.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T10:35:40Z`
+- **Upstream Git Size:** `280.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-26T08:49:34Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A sharp simplex bound counting only positive weights in ReLU network compression.
 
 ## Agent Commands
@@ -34,13 +34,13 @@ python3 scripts/gigalean.py fetch mathdiscoveries/relu-simplex-conjecture-with-s
 
 ## Sample Module Links (Pinned SHA)
 
-- `geometry-topology`: [`Arxiv220508199SharpAsymptoticsCompre/Affine.lean`](https://github.com/mathdiscoveries/relu-simplex-conjecture-with-signed-weights/blob/8832c2799f2f84feb3c793d9d8f39f512fb17154/Arxiv220508199SharpAsymptoticsCompre/Affine.lean)
-- `geometry-topology`: [`Arxiv220508199SharpAsymptoticsCompre/Curvature.lean`](https://github.com/mathdiscoveries/relu-simplex-conjecture-with-signed-weights/blob/8832c2799f2f84feb3c793d9d8f39f512fb17154/Arxiv220508199SharpAsymptoticsCompre/Curvature.lean)
-- `optimization-numerical`: [`Arxiv220508199SharpAsymptoticsCompre.lean`](https://github.com/mathdiscoveries/relu-simplex-conjecture-with-signed-weights/blob/8832c2799f2f84feb3c793d9d8f39f512fb17154/Arxiv220508199SharpAsymptoticsCompre.lean)
-- `optimization-numerical`: [`Arxiv220508199SharpAsymptoticsCompre/Angular.lean`](https://github.com/mathdiscoveries/relu-simplex-conjecture-with-signed-weights/blob/8832c2799f2f84feb3c793d9d8f39f512fb17154/Arxiv220508199SharpAsymptoticsCompre/Angular.lean)
-- `optimization-numerical`: [`Arxiv220508199SharpAsymptoticsCompre/Approximation.lean`](https://github.com/mathdiscoveries/relu-simplex-conjecture-with-signed-weights/blob/8832c2799f2f84feb3c793d9d8f39f512fb17154/Arxiv220508199SharpAsymptoticsCompre/Approximation.lean)
-- `probability-statistics`: [`Arxiv220508199SharpAsymptoticsCompre/Concentration.lean`](https://github.com/mathdiscoveries/relu-simplex-conjecture-with-signed-weights/blob/8832c2799f2f84feb3c793d9d8f39f512fb17154/Arxiv220508199SharpAsymptoticsCompre/Concentration.lean)
-- `probability-statistics`: [`Arxiv220508199SharpAsymptoticsCompre/Gaussian.lean`](https://github.com/mathdiscoveries/relu-simplex-conjecture-with-signed-weights/blob/8832c2799f2f84feb3c793d9d8f39f512fb17154/Arxiv220508199SharpAsymptoticsCompre/Gaussian.lean)
-- `probability-statistics`: [`Arxiv220508199SharpAsymptoticsCompre/Regression.lean`](https://github.com/mathdiscoveries/relu-simplex-conjecture-with-signed-weights/blob/8832c2799f2f84feb3c793d9d8f39f512fb17154/Arxiv220508199SharpAsymptoticsCompre/Regression.lean)
-- `tensors-ml-gpu`: [`Arxiv220508199SharpAsymptoticsCompre/Kernel.lean`](https://github.com/mathdiscoveries/relu-simplex-conjecture-with-signed-weights/blob/8832c2799f2f84feb3c793d9d8f39f512fb17154/Arxiv220508199SharpAsymptoticsCompre/Kernel.lean)
-- `tensors-ml-gpu`: [`Arxiv220508199SharpAsymptoticsCompre/Tensor.lean`](https://github.com/mathdiscoveries/relu-simplex-conjecture-with-signed-weights/blob/8832c2799f2f84feb3c793d9d8f39f512fb17154/Arxiv220508199SharpAsymptoticsCompre/Tensor.lean)
+- `geometry-topology`: [`Arxiv220508199SharpAsymptoticsCompre/Affine.lean`](https://github.com/mathdiscoveries/relu-simplex-conjecture-with-signed-weights/blob/e514647648982be21402c032616f404f4cc6ae17/Arxiv220508199SharpAsymptoticsCompre/Affine.lean)
+- `geometry-topology`: [`Arxiv220508199SharpAsymptoticsCompre/Curvature.lean`](https://github.com/mathdiscoveries/relu-simplex-conjecture-with-signed-weights/blob/e514647648982be21402c032616f404f4cc6ae17/Arxiv220508199SharpAsymptoticsCompre/Curvature.lean)
+- `optimization-numerical`: [`Arxiv220508199SharpAsymptoticsCompre.lean`](https://github.com/mathdiscoveries/relu-simplex-conjecture-with-signed-weights/blob/e514647648982be21402c032616f404f4cc6ae17/Arxiv220508199SharpAsymptoticsCompre.lean)
+- `optimization-numerical`: [`Arxiv220508199SharpAsymptoticsCompre/Angular.lean`](https://github.com/mathdiscoveries/relu-simplex-conjecture-with-signed-weights/blob/e514647648982be21402c032616f404f4cc6ae17/Arxiv220508199SharpAsymptoticsCompre/Angular.lean)
+- `optimization-numerical`: [`Arxiv220508199SharpAsymptoticsCompre/Approximation.lean`](https://github.com/mathdiscoveries/relu-simplex-conjecture-with-signed-weights/blob/e514647648982be21402c032616f404f4cc6ae17/Arxiv220508199SharpAsymptoticsCompre/Approximation.lean)
+- `probability-statistics`: [`Arxiv220508199SharpAsymptoticsCompre/Concentration.lean`](https://github.com/mathdiscoveries/relu-simplex-conjecture-with-signed-weights/blob/e514647648982be21402c032616f404f4cc6ae17/Arxiv220508199SharpAsymptoticsCompre/Concentration.lean)
+- `probability-statistics`: [`Arxiv220508199SharpAsymptoticsCompre/Gaussian.lean`](https://github.com/mathdiscoveries/relu-simplex-conjecture-with-signed-weights/blob/e514647648982be21402c032616f404f4cc6ae17/Arxiv220508199SharpAsymptoticsCompre/Gaussian.lean)
+- `probability-statistics`: [`Arxiv220508199SharpAsymptoticsCompre/Regression.lean`](https://github.com/mathdiscoveries/relu-simplex-conjecture-with-signed-weights/blob/e514647648982be21402c032616f404f4cc6ae17/Arxiv220508199SharpAsymptoticsCompre/Regression.lean)
+- `tensors-ml-gpu`: [`Arxiv220508199SharpAsymptoticsCompre/Kernel.lean`](https://github.com/mathdiscoveries/relu-simplex-conjecture-with-signed-weights/blob/e514647648982be21402c032616f404f4cc6ae17/Arxiv220508199SharpAsymptoticsCompre/Kernel.lean)
+- `tensors-ml-gpu`: [`Arxiv220508199SharpAsymptoticsCompre/Tensor.lean`](https://github.com/mathdiscoveries/relu-simplex-conjecture-with-signed-weights/blob/e514647648982be21402c032616f404f4cc6ae17/Arxiv220508199SharpAsymptoticsCompre/Tensor.lean)

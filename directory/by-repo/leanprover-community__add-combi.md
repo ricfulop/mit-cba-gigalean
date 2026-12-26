@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `ffdde0b21e69775397d23916f1d95c8d7f83bc13`
 - **Formal Proof Files:** `25` (out of `50` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__add-combi.jsonl.gz` (684 B)
-- **Upstream Git Size:** `216.0 KB` | **Stars:** `19` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `237.0 KB` | **Stars:** `19` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-26T07:28:24Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
