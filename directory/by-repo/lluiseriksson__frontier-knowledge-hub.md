@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `dda5361decb15a7842ef4d81b889336c96bce2b7`
 - **Formal Proof Files:** `56,378` (out of `227,604` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lluiseriksson__frontier-knowledge-hub__part01.jsonl.gz`, `index/repos/lluiseriksson__frontier-knowledge-hub__part02.jsonl.gz`, `index/repos/lluiseriksson__frontier-knowledge-hub__part03.jsonl.gz`, `index/repos/lluiseriksson__frontier-knowledge-hub__part04.jsonl.gz`, `index/repos/lluiseriksson__frontier-knowledge-hub__part05.jsonl.gz` (1.92 MB)
-- **Upstream Git Size:** `939.60 MB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `941.96 MB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T06:10:13Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
