@@ -2,8 +2,8 @@
 
 Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebraic topology.
 
-- **Total Formal Files:** `260,194`
-- **Contributing Repositories:** `812`
+- **Total Formal Files:** `265,514`
+- **Contributing Repositories:** `918`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain geometry-topology`
 
 ## Contributing Repositories
@@ -14,7 +14,7 @@ Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebr
 | [`qinz1yang/differential-geometry`](../by-repo/qinz1yang__differential-geometry.md) | 21,854 | 27,130 | `260d78bd` |
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 19,757 | 337,216 | `b0edcd2b` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 18,035 | 91,527 | `a31b7cbf` |
-| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 9,276 | 123,635 | `cc243cb3` |
+| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 9,281 | 124,151 | `e6deda04` |
 | [`manolesc/ExoticFourSphere`](../by-repo/manolesc__ExoticFourSphere.md) | 4,985 | 6,421 | `5845c7a2` |
 | [`shuxuezhuyi/lean-low-dimensional-topology`](../by-repo/shuxuezhuyi__lean-low-dimensional-topology.md) | 4,951 | 5,846 | `32410dd4` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 4,541 | 122,011 | `173003fc` |
@@ -26,20 +26,20 @@ Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebr
 | [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | 3,216 | 64,216 | `d759079e` |
 | [`kim-em/exotic-s4`](../by-repo/kim-em__exotic-s4.md) | 3,111 | 3,713 | `857f96a4` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 2,933 | 74,857 | `59c15124` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 2,591 | 40,391 | `f44b2c24` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 2,592 | 40,394 | `6f20d0a4` |
 | [`kanicoro0/triangle-square-dissection`](../by-repo/kanicoro0__triangle-square-dissection.md) | 2,420 | 2,553 | `561802fb` |
 | [`competemath/tengoku`](../by-repo/competemath__tengoku.md) | 2,166 | 48,770 | `0f45cd93` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `library` | 54,905 |
+| `library` | 54,949 |
 | `DifferentialGeometry` | 21,854 |
 | `TauCeti` | 15,248 |
-| `Geometry` | 13,036 |
+| `Geometry` | 13,562 |
 | `lean-eval` | 8,358 |
 | `Topology` | 5,858 |
-| `Langlands` | 5,628 |
+| `Langlands` | 5,633 |
 | `LowDimensionalTopology` | 4,951 |
 | `geometrization` | 4,723 |
 | `_ports` | 4,624 |

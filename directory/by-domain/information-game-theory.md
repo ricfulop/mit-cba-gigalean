@@ -2,8 +2,8 @@
 
 Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer duality.
 
-- **Total Formal Files:** `42,028`
-- **Contributing Repositories:** `640`
+- **Total Formal Files:** `42,831`
+- **Contributing Repositories:** `703`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain information-game-theory`
 
 ## Contributing Repositories
@@ -23,10 +23,10 @@ Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer 
 | [`elazarg/GameTheory`](../by-repo/elazarg__GameTheory.md) | 807 | 1,247 | `a17db707` |
 | [`anadim/information-theory`](../by-repo/anadim__information-theory.md) | 791 | 847 | `afdd40a1` |
 | [`mathdiscoveries/run-game-on-the-integers`](../by-repo/mathdiscoveries__run-game-on-the-integers.md) | 730 | 735 | `6a5ced7e` |
-| [`tomato414941/truth-mines`](../by-repo/tomato414941__truth-mines.md) | 679 | 19,449 | `ccfced99` |
+| [`tomato414941/truth-mines`](../by-repo/tomato414941__truth-mines.md) | 679 | 19,503 | `899e95ef` |
 | [`tokengr1nder/LevineHatGame`](../by-repo/tokengr1nder__LevineHatGame.md) | 617 | 628 | `5e672526` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 607 | 122,011 | `173003fc` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 599 | 26,990 | `4a3cb094` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 599 | 27,023 | `6b60336e` |
 | [`formal-math-library/quantum-topology`](../by-repo/formal-math-library__quantum-topology.md) | 594 | 356,344 | `4934c65b` |
 | [`google-research/symmetric-q-stability-lean`](../by-repo/google-research__symmetric-q-stability-lean.md) | 507 | 546 | `d891d0d7` |
 
@@ -35,7 +35,7 @@ Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer 
 |---|---:|
 | `library` | 4,361 |
 | `CFSG` | 2,329 |
-| `formalization` | 1,849 |
+| `formalization` | 1,850 |
 | `Game` | 1,608 |
 | `GameTheory` | 1,483 |
 | `ha` | 1,418 |
@@ -44,9 +44,9 @@ Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer 
 | `tests` | 1,041 |
 | `Silmaril` | 993 |
 | `formal-papers` | 987 |
-| `Root` | 775 |
+| `Root` | 791 |
 | `RunGameZ` | 729 |
-| `LeanPool` | 702 |
+| `LeanPool` | 704 |
 | `TruthMines` | 679 |
 | `deletion-channel` | 626 |
 | `Hat720` | 589 |

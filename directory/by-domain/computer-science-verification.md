@@ -2,8 +2,8 @@
 
 Automata, algorithms, complexity, compilers, cryptography, concurrency, and formal verification.
 
-- **Total Formal Files:** `354,569`
-- **Contributing Repositories:** `924`
+- **Total Formal Files:** `356,433`
+- **Contributing Repositories:** `983`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain computer-science-verification`
 
 ## Contributing Repositories
@@ -11,7 +11,7 @@ Automata, algorithms, complexity, compilers, cryptography, concurrency, and form
 |---|---:|---:|---|
 | [`VladimirReshetnikov/ProveIt`](../by-repo/VladimirReshetnikov__ProveIt.md) | 93,226 | 108,508 | `94c980c0` |
 | [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 44,752 | 83,431 | `bde6f2f4` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 19,871 | 26,990 | `4a3cb094` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 19,900 | 27,023 | `6b60336e` |
 | [`anthropics/crypto-notes`](../by-repo/anthropics__crypto-notes.md) | 13,043 | 139,383 | `a9d52cd5` |
 | [`platypii/integer-mult-bounds-lean`](../by-repo/platypii__integer-mult-bounds-lean.md) | 12,957 | 13,585 | `47580a68` |
 | [`DJBarker87/aspisZK`](../by-repo/DJBarker87__aspisZK.md) | 12,654 | 13,302 | `62af32d6` |
@@ -33,26 +33,26 @@ Automata, algorithms, complexity, compilers, cryptography, concurrency, and form
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `Computability` | 103,917 |
+| `Computability` | 103,920 |
 | `Silmaril` | 43,190 |
-| `proofs` | 13,416 |
+| `proofs` | 13,423 |
 | `notes` | 13,046 |
 | `IntegerMultBounds` | 12,951 |
 | `library` | 9,803 |
 | `Flapjack` | 7,340 |
-| `verification` | 6,638 |
+| `verification` | 6,667 |
 | `model` | 5,712 |
 | `openai-math` | 5,246 |
 | `turing-machines` | 4,733 |
 | `formal` | 3,795 |
 | `Perennial` | 3,611 |
-| `Crypto` | 3,355 |
+| `Crypto` | 3,374 |
 | `research` | 3,322 |
 | `IxCC` | 2,918 |
 | `CslibFrontierTests` | 2,739 |
+| `ArtGallery` | 2,726 |
 | `tests` | 2,673 |
 | `Computational` | 2,582 |
-| `Vulnology` | 2,450 |
 
 ## Sample Indexed Modules
 

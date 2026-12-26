@@ -2,8 +2,8 @@
 
 Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build tooling.
 
-- **Total Formal Files:** `2,761,475`
-- **Contributing Repositories:** `1133`
+- **Total Formal Files:** `2,771,392`
+- **Contributing Repositories:** `1180`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain tactics-meta-infrastructure`
 
 ## Contributing Repositories
@@ -33,7 +33,7 @@ Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build to
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `lean` | 752,655 |
+| `lean` | 759,525 |
 | `k2minus7-cells` | 283,807 |
 | `k2minus7-cells-317-477` | 260,557 |
 | `k2minus6-k9` | 231,887 |

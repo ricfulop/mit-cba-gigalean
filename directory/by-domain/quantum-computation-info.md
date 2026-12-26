@@ -2,8 +2,8 @@
 
 Quantum circuits, quantum information theory, quantum error correction, and quantum algorithms.
 
-- **Total Formal Files:** `41,964`
-- **Contributing Repositories:** `223`
+- **Total Formal Files:** `42,375`
+- **Contributing Repositories:** `240`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain quantum-computation-info`
 
 ## Contributing Repositories
@@ -28,7 +28,7 @@ Quantum circuits, quantum information theory, quantum error correction, and quan
 | [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 378 | 348,276 | `a0acd89e` |
 | [`Imine20/critical-depth-for-the-infinite-logical-set`](../by-repo/Imine20__critical-depth-for-the-infinite-logical-set.md) | 321 | 402 | `2011fff1` |
 | [`xishan2024/lean-formalizations-7`](../by-repo/xishan2024__lean-formalizations-7.md) | 314 | 444 | `434b1889` |
-| [`jjtripodo-lgtm/platypus-v2-lean`](../by-repo/jjtripodo-lgtm__platypus-v2-lean.md) | 278 | 331 | `5ec8e492` |
+| [`Dengnifer/MIPStarRE-QPBT`](../by-repo/Dengnifer__MIPStarRE-QPBT.md) | 288 | 354 | `cd250994` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -41,18 +41,18 @@ Quantum circuits, quantum information theory, quantum error correction, and quan
 | `ForShor` | 1,444 |
 | `Formalism` | 893 |
 | `aristotle` | 813 |
-| `MIPRE` | 698 |
+| `MIPRE` | 757 |
 | `Vienna35` | 655 |
 | `QEC` | 632 |
 | `Development` | 595 |
 | `formal` | 569 |
+| `Root` | 475 |
 | `CFSG` | 462 |
-| `Root` | 460 |
 | `LeanPool` | 442 |
 | `QuantumLib` | 408 |
 | `Theory` | 355 |
-| `library` | 295 |
-| `mathlib-review` | 281 |
+| `library` | 297 |
+| `QPBT` | 285 |
 
 ## Sample Indexed Modules
 

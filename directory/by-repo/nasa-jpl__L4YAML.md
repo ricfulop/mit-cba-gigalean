@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `1,099` (out of `1,484` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nasa-jpl__L4YAML.jsonl.gz` (16.4 KB)
 - **Upstream Git Size:** `178.31 MB` | **Stars:** `14` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-26T06:06:46Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-26T07:31:08Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

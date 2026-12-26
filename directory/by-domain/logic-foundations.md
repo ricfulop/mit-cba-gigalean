@@ -2,8 +2,8 @@
 
 Mathematical logic, proof theory, computability theory, ZFC sets, and model theory.
 
-- **Total Formal Files:** `38,653`
-- **Contributing Repositories:** `388`
+- **Total Formal Files:** `39,161`
+- **Contributing Repositories:** `413`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain logic-foundations`
 
 ## Contributing Repositories
@@ -21,7 +21,7 @@ Mathematical logic, proof theory, computability theory, ZFC sets, and model theo
 | [`Mira-Cult/math`](../by-repo/Mira-Cult__math.md) | 731 | 15,491 | `85b63806` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 649 | 122,011 | `173003fc` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 626 | 74,857 | `59c15124` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 570 | 26,990 | `4a3cb094` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 570 | 27,023 | `6b60336e` |
 | [`tokengr1nder/Erdos1172`](../by-repo/tokengr1nder__Erdos1172.md) | 536 | 649 | `7f82f613` |
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 522 | 337,216 | `b0edcd2b` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 508 | 91,527 | `a31b7cbf` |
@@ -43,8 +43,9 @@ Mathematical logic, proof theory, computability theory, ZFC sets, and model theo
 | `notes` | 741 |
 | `VaughtConjecture` | 729 |
 | `library` | 689 |
+| `MeyerGeneralProblem` | 666 |
 | `FormalSystem` | 665 |
-| `LeanPool` | 649 |
+| `LeanPool` | 651 |
 | `ModelTheory` | 626 |
 | `Logics` | 539 |
 | `Erdos1172` | 525 |
@@ -52,7 +53,6 @@ Mathematical logic, proof theory, computability theory, ZFC sets, and model theo
 | `projects` | 463 |
 | `TauCeti` | 444 |
 | `Tengoku` | 434 |
-| `w1` | 400 |
 
 ## Sample Indexed Modules
 

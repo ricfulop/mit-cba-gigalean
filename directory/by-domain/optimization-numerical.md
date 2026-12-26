@@ -2,8 +2,8 @@
 
 Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scientific computing.
 
-- **Total Formal Files:** `82,236`
-- **Contributing Repositories:** `820`
+- **Total Formal Files:** `85,010`
+- **Contributing Repositories:** `941`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain optimization-numerical`
 
 ## Contributing Repositories
@@ -37,7 +37,7 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | `LongTails` | 3,857 |
 | `kprog` | 3,695 |
 | `formal-papers` | 3,175 |
-| `library` | 3,054 |
+| `library` | 3,068 |
 | `openai` | 2,656 |
 | `projects` | 2,246 |
 | `resolutionOfSingularities` | 2,128 |

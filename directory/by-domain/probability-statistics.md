@@ -2,8 +2,8 @@
 
 Stochastic processes, martingales, Markov diffusions, concentration, and statistical theory.
 
-- **Total Formal Files:** `169,227`
-- **Contributing Repositories:** `910`
+- **Total Formal Files:** `194,659`
+- **Contributing Repositories:** `1017`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain probability-statistics`
 
 ## Contributing Repositories
@@ -17,18 +17,18 @@ Stochastic processes, martingales, Markov diffusions, concentration, and statist
 | [`leochlon/tiny-bayes`](../by-repo/leochlon__tiny-bayes.md) | 4,513 | 4,514 | `c7f2ae61` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 4,464 | 43,617 | `a83cc06f` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 3,844 | 91,527 | `a31b7cbf` |
+| [`nitromannitol/subdiffusive-process`](../by-repo/nitromannitol__subdiffusive-process.md) | 3,747 | 5,930 | `d3d7268c` |
 | [`cenozoic-works/rhone-theory`](../by-repo/cenozoic-works__rhone-theory.md) | 3,720 | 4,675 | `d99f66a7` |
 | [`int-y1/proofs`](../by-repo/int-y1__proofs.md) | 2,913 | 2,915 | `a730c63b` |
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 2,648 | 337,216 | `b0edcd2b` |
+| [`zijie123123/PottsContinuity-lean`](../by-repo/zijie123123__PottsContinuity-lean.md) | 2,429 | 3,144 | `f458b198` |
 | [`graviterra/reconstruction-proofs`](../by-repo/graviterra__reconstruction-proofs.md) | 2,289 | 2,518 | `0eacf966` |
 | [`crowdsharp/slices`](../by-repo/crowdsharp__slices.md) | 2,232 | 95,637 | `9a9dc14e` |
 | [`jacopoborga/DLQG1-bipolar-triangulations-Lean`](../by-repo/jacopoborga__DLQG1-bipolar-triangulations-Lean.md) | 2,127 | 2,786 | `93882847` |
 | [`nitromannitol/FPP-Geodesics`](../by-repo/nitromannitol__FPP-Geodesics.md) | 2,044 | 2,353 | `9e730be7` |
 | [`competemath/tengoku`](../by-repo/competemath__tengoku.md) | 1,908 | 48,770 | `0f45cd93` |
-| [`sarveshkapre/discoveries`](../by-repo/sarveshkapre__discoveries.md) | 1,846 | 2,416 | `35df62fe` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 1,711 | 40,391 | `f44b2c24` |
-| [`math-proof/lemma`](../by-repo/math-proof__lemma.md) | 1,610 | 72,286 | `675edb03` |
-| [`klezh1/sfm-palomar`](../by-repo/klezh1__sfm-palomar.md) | 1,598 | 1,790 | `05b99ad6` |
+| [`pmaronow/fluctuations-palomar`](../by-repo/pmaronow__fluctuations-palomar.md) | 1,869 | 10,695 | `52e8a21a` |
+| [`sarveshkapre/discoveries`](../by-repo/sarveshkapre__discoveries.md) | 1,846 | 2,416 | `aee0c153` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -37,22 +37,22 @@ Stochastic processes, martingales, Markov diffusions, concentration, and statist
 | `Probability` | 8,355 |
 | `projects` | 8,125 |
 | `InteractingSLE` | 8,014 |
-| `LeanPool` | 6,697 |
+| `LeanPool` | 6,699 |
 | `library` | 6,675 |
 | `formal-papers` | 4,464 |
+| `SubdiffusiveProcess` | 3,738 |
 | `Rhone` | 3,617 |
+| `vendor` | 3,266 |
 | `TauCeti` | 2,970 |
 | `BBfLean` | 2,872 |
 | `pinn` | 2,670 |
+| `PottsContinuity` | 2,321 |
 | `SupercriticalLQGUniqueness` | 2,320 |
 | `DirectedDistances` | 2,117 |
 | `LQGMetric` | 2,111 |
 | `AhlbergHoffman` | 1,998 |
 | `PositiveQMetric` | 1,955 |
 | `Tengoku` | 1,908 |
-| `pythia` | 1,842 |
-| `preprints` | 1,732 |
-| `SFM` | 1,594 |
 
 ## Sample Indexed Modules
 

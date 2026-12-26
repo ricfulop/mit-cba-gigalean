@@ -2,8 +2,8 @@
 
 Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integration.
 
-- **Total Formal Files:** `71,861`
-- **Contributing Repositories:** `665`
+- **Total Formal Files:** `73,744`
+- **Contributing Repositories:** `748`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain measure-dynamics`
 
 ## Contributing Repositories
@@ -26,7 +26,7 @@ Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integrati
 | [`math-proof/lemma`](../by-repo/math-proof__lemma.md) | 707 | 72,286 | `675edb03` |
 | [`MColbrook/harmonic-measure-gap-lean`](../by-repo/MColbrook__harmonic-measure-gap-lean.md) | 530 | 1,564 | `a574e997` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 524 | 60,478 | `6e837e75` |
-| [`tomato414941/truth-mines`](../by-repo/tomato414941__truth-mines.md) | 519 | 19,449 | `ccfced99` |
+| [`tomato414941/truth-mines`](../by-repo/tomato414941__truth-mines.md) | 519 | 19,503 | `899e95ef` |
 | [`AndrewVSutherland/alpoge-anon-claude`](../by-repo/AndrewVSutherland__alpoge-anon-claude.md) | 514 | 100,752 | `d4095ece` |
 | [`frenzymath/FormalPantheon`](../by-repo/frenzymath__FormalPantheon.md) | 497 | 12,734 | `5b7e1288` |
 
@@ -39,7 +39,7 @@ Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integrati
 | `GRWTSK` | 4,622 |
 | `MeasureTheory` | 3,401 |
 | `geometrization` | 3,195 |
-| `LeanPool` | 2,399 |
+| `LeanPool` | 2,402 |
 | `TauCeti` | 2,397 |
 | `library` | 2,372 |
 | `Dynamics` | 2,098 |
@@ -47,7 +47,7 @@ Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integrati
 | `formal-papers` | 1,995 |
 | `openai-math` | 1,943 |
 | `Tengoku` | 960 |
-| `Root` | 923 |
+| `Root` | 950 |
 | `CFSG` | 801 |
 | `applications` | 704 |
 | `_ports` | 537 |

@@ -2,8 +2,8 @@
 
 Real, complex, functional, harmonic, and PDE analysis.
 
-- **Total Formal Files:** `314,329`
-- **Contributing Repositories:** `1069`
+- **Total Formal Files:** `333,404`
+- **Contributing Repositories:** `1216`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain analysis`
 
 ## Contributing Repositories
@@ -27,7 +27,7 @@ Real, complex, functional, harmonic, and PDE analysis.
 | [`competemath/tengoku`](../by-repo/competemath__tengoku.md) | 4,238 | 48,770 | `0f45cd93` |
 | [`obinnaokechukwu/math-results`](../by-repo/obinnaokechukwu__math-results.md) | 3,988 | 6,167 | `e802812f` |
 | [`grwtsk/math`](../by-repo/grwtsk__math.md) | 3,748 | 78,648 | `6c564e59` |
-| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 3,483 | 123,635 | `cc243cb3` |
+| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 3,484 | 124,151 | `e6deda04` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 3,477 | 74,857 | `59c15124` |
 
 ## Top Auto-Classified Subareas
@@ -39,7 +39,7 @@ Real, complex, functional, harmonic, and PDE analysis.
 | `openai` | 13,282 |
 | `TauCeti` | 12,054 |
 | `WaveTurbulence` | 11,167 |
-| `LeanPool` | 10,774 |
+| `LeanPool` | 10,824 |
 | `formal-papers` | 9,704 |
 | `library` | 8,201 |
 | `SpectralRegularisation` | 7,575 |
@@ -51,8 +51,8 @@ Real, complex, functional, harmonic, and PDE analysis.
 | `PF_Lean4_Code` | 4,437 |
 | `Tengoku` | 4,238 |
 | `results` | 3,991 |
+| `OAI` | 3,963 |
 | `GRWTSK` | 3,748 |
-| `OAI` | 3,678 |
 
 ## Sample Indexed Modules
 

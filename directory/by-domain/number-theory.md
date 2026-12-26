@@ -2,15 +2,15 @@
 
 Analytic and algebraic number theory, primes, zeta functions, and Diophantine geometry.
 
-- **Total Formal Files:** `810,273`
-- **Contributing Repositories:** `1434`
+- **Total Formal Files:** `837,055`
+- **Contributing Repositories:** `1590`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain number-theory`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`Deicyde/alpoge-dec14`](../by-repo/Deicyde__alpoge-dec14.md) | 100,477 | 100,481 | `0cb509cc` |
-| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 76,648 | 123,635 | `cc243cb3` |
+| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 77,131 | 124,151 | `e6deda04` |
 | [`michael-haufschild-gib/hgt`](../by-repo/michael-haufschild-gib__hgt.md) | 62,897 | 74,398 | `1bfed6b6` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 51,738 | 175,187 | `7cbf7a0c` |
 | [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 48,166 | 348,276 | `a0acd89e` |
@@ -34,19 +34,19 @@ Analytic and algebraic number theory, primes, zeta functions, and Diophantine ge
 | Subarea / Package | Files |
 |---|---:|
 | `Arithmetic` | 100,477 |
-| `Langlands` | 67,342 |
+| `Langlands` | 67,825 |
 | `formal` | 64,024 |
+| `OAI` | 35,782 |
 | `Development` | 35,757 |
-| `OAI` | 32,841 |
 | `_ports` | 32,147 |
 | `projects` | 30,123 |
 | `fermats-last-theorem` | 24,991 |
-| `library` | 24,011 |
-| `Theorems` | 19,606 |
+| `library` | 24,033 |
+| `Theorems` | 20,740 |
 | `P2M` | 19,007 |
+| `vendor` | 18,735 |
 | `GRWTSK` | 17,578 |
-| `LeanPool` | 15,567 |
-| `vendor` | 14,630 |
+| `LeanPool` | 15,570 |
 | `Edition` | 14,187 |
 | `openai-math` | 12,000 |
 | `CollatzBig` | 11,583 |

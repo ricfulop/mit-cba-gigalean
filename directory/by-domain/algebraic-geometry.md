@@ -2,8 +2,8 @@
 
 Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomology.
 
-- **Total Formal Files:** `384,625`
-- **Contributing Repositories:** `366`
+- **Total Formal Files:** `387,706`
+- **Contributing Repositories:** `395`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain algebraic-geometry`
 
 ## Contributing Repositories
@@ -15,7 +15,7 @@ Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomo
 | [`lankp/Formalization-Project`](../by-repo/lankp__Formalization-Project.md) | 45,124 | 65,863 | `2e5aecac` |
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 23,024 | 38,418 | `35194a3e` |
 | [`formal-arithmetic-geometry/weil-conjectures`](../by-repo/formal-arithmetic-geometry__weil-conjectures.md) | 16,516 | 28,110 | `bb2fb275` |
-| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 14,701 | 123,635 | `cc243cb3` |
+| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 14,701 | 124,151 | `e6deda04` |
 | [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 12,193 | 348,276 | `a0acd89e` |
 | [`formal-math-library/quantum-topology`](../by-repo/formal-math-library__quantum-topology.md) | 7,496 | 356,344 | `4934c65b` |
 | [`AndrewVSutherland/alpoge-anon-claude`](../by-repo/AndrewVSutherland__alpoge-anon-claude.md) | 7,397 | 100,752 | `d4095ece` |
@@ -24,11 +24,11 @@ Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomo
 | [`grwtsk/math`](../by-repo/grwtsk__math.md) | 3,197 | 78,648 | `6c564e59` |
 | [`frenzymath/FormalPantheon`](../by-repo/frenzymath__FormalPantheon.md) | 2,763 | 12,734 | `5b7e1288` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 2,614 | 74,857 | `59c15124` |
+| [`Vlado-V/natural-cohomology-steiner`](../by-repo/Vlado-V__natural-cohomology-steiner.md) | 2,060 | 2,495 | `d557f602` |
 | [`AxiomMath/MMP`](../by-repo/AxiomMath__MMP.md) | 1,932 | 2,269 | `53e5ba1a` |
 | [`QuanyuTang-alt/hilbert-irreducibility-grh-lean`](../by-repo/QuanyuTang-alt__hilbert-irreducibility-grh-lean.md) | 1,707 | 10,585 | `d177e217` |
 | [`frenzymath/MiyaokaMori-CharZero`](../by-repo/frenzymath__MiyaokaMori-CharZero.md) | 1,702 | 2,268 | `19bb1086` |
 | [`math-proof/lemma`](../by-repo/math-proof__lemma.md) | 1,500 | 72,286 | `675edb03` |
-| [`Fedor-Popov/Lean_VOA`](../by-repo/Fedor-Popov__Lean_VOA.md) | 1,363 | 12,590 | `a863cbc3` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -39,7 +39,7 @@ Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomo
 | `StacksProject` | 44,921 |
 | `Desingularization` | 19,910 |
 | `WeilConjectures` | 16,516 |
-| `library` | 10,110 |
+| `library` | 10,747 |
 | `projects` | 7,425 |
 | `AlgebraicGeometry` | 6,142 |
 | `external` | 5,753 |
@@ -49,10 +49,10 @@ Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomo
 | `GRWTSK` | 3,197 |
 | `MordellLang` | 2,759 |
 | `resolutionOfSingularities` | 2,686 |
+| `OAI` | 2,250 |
 | `Foliation` | 2,119 |
 | `Theorems` | 1,959 |
 | `P2M` | 1,946 |
-| `MMP` | 1,931 |
 
 ## Sample Indexed Modules
 
