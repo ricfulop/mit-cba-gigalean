@@ -1,8 +1,44 @@
 {
-  "checked_at_utc": "2026-12-26T07:42:59Z",
+  "checked_at_utc": "2026-12-26T12:31:55Z",
   "lookback_days": 14,
-  "candidate_count": 63,
+  "candidate_count": 61,
   "candidates": [
+    {
+      "full_name": "yang-mills-group/YM",
+      "html_url": "https://github.com/yang-mills-group/YM",
+      "default_branch": "main",
+      "stars": 95,
+      "pushed_at": "2026-11-25T14:44:12Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "yang-mills-group/YM",
+        "head_sha": "319ecd5274241200b27bb5b143a59133fd670ea6",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 95,
+        "pushed_at": "2026-11-25T14:44:12Z",
+        "formal_files": 9564,
+        "distinct_files": 9556,
+        "source_files": 9539,
+        "overlaps": "yang-mills-group/OpenAI-YM-20261028",
+        "reference_sha": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+        "estimated_jaccard": 0.984375
+      },
+      "head_sha": "319ecd5274241200b27bb5b143a59133fd670ea6"
+    },
+    {
+      "full_name": "formal-applied-math/mathfinlib",
+      "html_url": "https://github.com/formal-applied-math/mathfinlib",
+      "stars": 70,
+      "default_branch": "main",
+      "pushed_at": "2026-12-25T21:44:49Z",
+      "description": "The Lean Financial Mathematics Library",
+      "suggested_domain": "probability-statistics",
+      "discovery_source": "reservoir_index",
+      "head_sha": "8a94f8ee825707ed0baec7ff0e5c7bcd05103372"
+    },
     {
       "full_name": "agenticsnz/unsorry",
       "html_url": "https://github.com/agenticsnz/unsorry",
@@ -58,7 +94,7 @@
       "html_url": "https://github.com/UOR-Foundation/uor-framework",
       "default_branch": "main",
       "stars": 28,
-      "pushed_at": "2026-12-22T02:13:00Z",
+      "pushed_at": "2026-12-24T03:29:49Z",
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
@@ -68,7 +104,7 @@
         "status": "review_overlap",
         "default_branch": "main",
         "stars": 28,
-        "pushed_at": "2026-12-22T02:13:00Z",
+        "pushed_at": "2026-12-24T03:29:49Z",
         "formal_files": 801,
         "distinct_files": 801,
         "source_files": 774,
@@ -79,15 +115,29 @@
       "head_sha": "34b421dbfccad3717b14519400f984a44211aa09"
     },
     {
-      "full_name": "lfglabs-dev/lean-ui",
-      "html_url": "https://github.com/lfglabs-dev/lean-ui",
-      "stars": 17,
+      "full_name": "hairer/humanise-yang-mills",
+      "html_url": "https://github.com/hairer/humanise-yang-mills",
       "default_branch": "main",
-      "pushed_at": "2026-12-25T18:12:03Z",
-      "description": "100% Lean 4 GPU-accelerated native UI framework (Wayland, Vulkan 1.3 SDF, HarfBuzz/FreeType) with kernel-checked layout, damage & widget specs.",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "8974ca94661fdea948f06a5c047e36eae214546a"
+      "stars": 25,
+      "pushed_at": "2026-12-02T22:00:59Z",
+      "description": "",
+      "suggested_domain": "theoretical-physics-quantum-gravity",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "hairer/humanise-yang-mills",
+        "head_sha": "bd402a7abc4d2fe6d06bf379084ac6e603f073f5",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 25,
+        "pushed_at": "2026-12-02T22:00:59Z",
+        "formal_files": 9580,
+        "distinct_files": 9580,
+        "source_files": 9569,
+        "overlaps": "yang-mills-group/OpenAI-YM-20261028",
+        "reference_sha": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+        "estimated_jaccard": 1.0
+      },
+      "head_sha": "bd402a7abc4d2fe6d06bf379084ac6e603f073f5"
     },
     {
       "full_name": "ixaxaar/monoid.space",
@@ -126,17 +176,6 @@
       "head_sha": "77f33c76d9acd8169c3033f65edb323342866af5"
     },
     {
-      "full_name": "BlockstreamResearch/calla",
-      "html_url": "https://github.com/BlockstreamResearch/calla",
-      "stars": 11,
-      "default_branch": "main",
-      "pushed_at": "2026-12-16T11:34:12Z",
-      "description": "A line of research making confidential assets quantum-resistant",
-      "suggested_domain": "theoretical-physics-quantum-gravity",
-      "discovery_source": "github_search",
-      "head_sha": "b0a47bd82327ff69850a1be3604ef70163bf859c"
-    },
-    {
       "full_name": "Layr-Labs/shrincs.golf",
       "html_url": "https://github.com/Layr-Labs/shrincs.golf",
       "stars": 7,
@@ -159,17 +198,6 @@
       "head_sha": "98878d53cfdddbbe171fc13a63c0d8e0059ce82b"
     },
     {
-      "full_name": "qwopqwop200/AIRLean",
-      "html_url": "https://github.com/qwopqwop200/AIRLean",
-      "stars": 6,
-      "default_branch": "main",
-      "pushed_at": "2026-12-26T05:46:58Z",
-      "description": "Bug finder for Apple Metal GPU compute kernels (MLX, PyTorch MPS, llama.cpp/ggml) using GPU replay and Lean 4 verdict deciders",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "70c9e58223a9310ee1c0f3398ba89afce4a9c299"
-    },
-    {
       "full_name": "kencyke/quantum-system",
       "html_url": "https://github.com/kencyke/quantum-system",
       "stars": 5,
@@ -185,33 +213,11 @@
       "html_url": "https://github.com/emberian/dregg-winter-workshop",
       "stars": 5,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T07:30:57Z",
+      "pushed_at": "2026-12-26T11:14:39Z",
       "description": "Unified R&D workshop for post-quantum custody, zero-knowledge spines, and confidential inference",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "a34365d84d62d01de3dbdbb0900f99d8317828fa"
-    },
-    {
-      "full_name": "LionSR/LDT-comparator",
-      "html_url": "https://github.com/LionSR/LDT-comparator",
-      "stars": 4,
-      "default_branch": "main",
-      "pushed_at": "2026-12-20T20:35:19Z",
-      "description": "Comparator challenge: audit-ready statement of the quantum low individual degree test main theorem, verified against the MIPStarRE library",
-      "suggested_domain": "theoretical-physics-quantum-gravity",
-      "discovery_source": "github_search",
-      "head_sha": "2c339e7461f29ccecb96d0ecb1255d3bc1a7e50e"
-    },
-    {
-      "full_name": "troyjlee/quantum-query-complexity",
-      "html_url": "https://github.com/troyjlee/quantum-query-complexity",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-17T08:50:06Z",
-      "description": "A reusable Lean library for quantum query algorithms, adversary bounds, and the polynomial method",
-      "suggested_domain": "theoretical-physics-quantum-gravity",
-      "discovery_source": "github_search",
-      "head_sha": "e9c3152fbc396fb256c6aec92f3e7c43bb36797f"
+      "head_sha": "c0220268f9e851375cf28ebaaf4e8e1849528257"
     },
     {
       "full_name": "leaf-qlang/Alef",
@@ -280,39 +286,6 @@
       "head_sha": "6910048061b87a7e5b8bdfbd924239854425dc71"
     },
     {
-      "full_name": "LionSR/FTQCLean",
-      "html_url": "https://github.com/LionSR/FTQCLean",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-25T20:59:00Z",
-      "description": "Quantum error correction and fault-tolerant quantum computation, formalized in Lean 4 on top of QICLean and TNLean.",
-      "suggested_domain": "quantum-computation-info",
-      "discovery_source": "github_search",
-      "head_sha": "7459a5a5dab34a9a816c0862a0192138463dc7cf"
-    },
-    {
-      "full_name": "SimonVitzethum/Gabbro",
-      "html_url": "https://github.com/SimonVitzethum/Gabbro",
-      "stars": 3,
-      "default_branch": "master",
-      "pushed_at": "2026-12-26T05:24:23Z",
-      "description": "Gabbro is a systems programming language designed so that the user proves only their own logic and named hardware assumptions. Memory safety, race freedom, contracts and time are meant to be carried by the language.",
-      "suggested_domain": "hardware-circuits-zk",
-      "discovery_source": "github_search",
-      "head_sha": "e92abbd770bd508c29f084f7e952df958e892f62"
-    },
-    {
-      "full_name": "brandonrdug/holonics",
-      "html_url": "https://github.com/brandonrdug/holonics",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-26T06:26:45Z",
-      "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "617e9bf5c566750b9ea9e5d10e584ad86c99b4d4"
-    },
-    {
       "full_name": "MGYamada/Qleisli",
       "html_url": "https://github.com/MGYamada/Qleisli",
       "stars": 3,
@@ -322,6 +295,39 @@
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
       "head_sha": "4312c24f295ab824b2bade6ecd78b0407a4e13ac"
+    },
+    {
+      "full_name": "LionSR/FTQCLean",
+      "html_url": "https://github.com/LionSR/FTQCLean",
+      "stars": 3,
+      "default_branch": "main",
+      "pushed_at": "2026-12-26T09:28:52Z",
+      "description": "Quantum error correction and fault-tolerant quantum computation, formalized in Lean 4 on top of QICLean and TNLean.",
+      "suggested_domain": "quantum-computation-info",
+      "discovery_source": "github_search",
+      "head_sha": "7459a5a5dab34a9a816c0862a0192138463dc7cf"
+    },
+    {
+      "full_name": "brandonrdug/holonics",
+      "html_url": "https://github.com/brandonrdug/holonics",
+      "stars": 3,
+      "default_branch": "main",
+      "pushed_at": "2026-12-26T10:21:46Z",
+      "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "github_search",
+      "head_sha": "d18cbfd8fff38e458122c2310796494ed3b816b5"
+    },
+    {
+      "full_name": "SimonVitzethum/Gabbro",
+      "html_url": "https://github.com/SimonVitzethum/Gabbro",
+      "stars": 3,
+      "default_branch": "master",
+      "pushed_at": "2026-12-26T11:29:43Z",
+      "description": "Gabbro is a systems programming language designed so that the user proves only their own logic and named hardware assumptions. Memory safety, race freedom, contracts and time are meant to be carried by the language.",
+      "suggested_domain": "hardware-circuits-zk",
+      "discovery_source": "github_search",
+      "head_sha": "e92abbd770bd508c29f084f7e952df958e892f62"
     },
     {
       "full_name": "anotb/collatz-density-87",
@@ -454,17 +460,6 @@
       "head_sha": "e5fff71aeb082afe922ef20a7ce5e5d9b9f00bd7"
     },
     {
-      "full_name": "nazeeh111/QForge",
-      "html_url": "https://github.com/nazeeh111/QForge",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-25T21:38:51Z",
-      "description": "Compile fixed-point nonlinear functions to reversible quantum circuits with checkable error bounds and resource reports.",
-      "suggested_domain": "quantum-computation-info",
-      "discovery_source": "github_search",
-      "head_sha": "0286733b92e4e19b11b0411b4cee5f347f1d2265"
-    },
-    {
       "full_name": "inSeas0n/lattice-quantizer-records",
       "html_url": "https://github.com/inSeas0n/lattice-quantizer-records",
       "stars": 2,
@@ -476,22 +471,33 @@
       "head_sha": "db2b9db410d2c8f744d25b7e15b0cf876841eac7"
     },
     {
+      "full_name": "nazeeh111/QForge",
+      "html_url": "https://github.com/nazeeh111/QForge",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-26T08:27:07Z",
+      "description": "Compile fixed-point nonlinear functions to reversible quantum circuits with checkable error bounds and resource reports.",
+      "suggested_domain": "quantum-computation-info",
+      "discovery_source": "github_search",
+      "head_sha": "0286733b92e4e19b11b0411b4cee5f347f1d2265"
+    },
+    {
       "full_name": "mischa-thisness/physproof-system",
       "html_url": "https://github.com/mischa-thisness/physproof-system",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T07:15:07Z",
+      "pushed_at": "2026-12-26T12:21:21Z",
       "description": "M-Gemini · Zero-Mathlib Lean 4 proofs about models of a RISC-V instruction set, a small operating system and a chip, plus bare-metal Rust and a SKY130 demo layout. The proofs cover models and exact machine code, not physical hardware.",
       "suggested_domain": "hardware-circuits-zk",
       "discovery_source": "github_search",
-      "head_sha": "52f0995b66d2f490e79b65049e527c9dfddeb739"
+      "head_sha": "cc68fcc3abfa37cea8c2931c5b88b5e40c04d2b2"
     },
     {
       "full_name": "LionSR/LGTLean",
       "html_url": "https://github.com/LionSR/LGTLean",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T07:37:24Z",
+      "pushed_at": "2026-12-26T12:28:38Z",
       "description": "Hamiltonian lattice gauge theory and gauge-invariant tensor-network states, formalized in Lean 4 on top of TNLean and QICLean.",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
@@ -1109,31 +1115,6 @@
       "head_sha": "abbde1f334110a7f4294f6f1d3f8a78624c8e9f5"
     },
     {
-      "full_name": "xiaocf0610/hickerson-lean",
-      "html_url": "https://github.com/xiaocf0610/hickerson-lean",
-      "default_branch": "main",
-      "stars": 1,
-      "pushed_at": "2026-12-24T13:17:19Z",
-      "description": "",
-      "suggested_domain": "formalized-papers-general",
-      "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "xiaocf0610/hickerson-lean",
-        "head_sha": "2012fe1d75b4e17524b119ebb0bbc58f7b889a06",
-        "status": "review_overlap",
-        "default_branch": "main",
-        "stars": 1,
-        "pushed_at": "2026-12-24T13:17:19Z",
-        "formal_files": 921,
-        "distinct_files": 921,
-        "source_files": 122,
-        "overlaps": "alex-berish/maths",
-        "reference_sha": "0e0f23c6a772f68363a1fffc1942779c53d31ef4",
-        "estimated_jaccard": 0.859375
-      },
-      "head_sha": "2012fe1d75b4e17524b119ebb0bbc58f7b889a06"
-    },
-    {
       "full_name": "ad-he-nx/sharp-shifts-lean",
       "html_url": "https://github.com/ad-he-nx/sharp-shifts-lean",
       "default_branch": "main",
@@ -1157,6 +1138,31 @@
         "estimated_jaccard": 0.96875
       },
       "head_sha": "aaeb5249852f182a131920b19d3b046982870a63"
+    },
+    {
+      "full_name": "xiaocf0610/hickerson-lean",
+      "html_url": "https://github.com/xiaocf0610/hickerson-lean",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-26T10:06:41Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "xiaocf0610/hickerson-lean",
+        "head_sha": "1706f9418a71f2ae0ec91c3a9c42cd7d6eb3d66f",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 1,
+        "pushed_at": "2026-12-26T10:06:41Z",
+        "formal_files": 921,
+        "distinct_files": 921,
+        "source_files": 122,
+        "overlaps": "alex-berish/maths",
+        "reference_sha": "0e0f23c6a772f68363a1fffc1942779c53d31ef4",
+        "estimated_jaccard": 0.859375
+      },
+      "head_sha": "1706f9418a71f2ae0ec91c3a9c42cd7d6eb3d66f"
     }
   ]
 }
