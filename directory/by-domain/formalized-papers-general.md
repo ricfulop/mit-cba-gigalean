@@ -2,8 +2,8 @@
 
 Standalone paper modules classified by period/arXiv/journal identifier lacking narrower token cues.
 
-- **Total Formal Files:** `1,324,117`
-- **Contributing Repositories:** `1267`
+- **Total Formal Files:** `1,328,906`
+- **Contributing Repositories:** `1298`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain formalized-papers-general`
 
 ## Contributing Repositories
@@ -44,7 +44,7 @@ Standalone paper modules classified by period/arXiv/journal identifier lacking n
 | `_ports` | 25,861 |
 | `runs` | 25,332 |
 | `openai` | 18,972 |
-| `library` | 18,610 |
+| `library` | 18,837 |
 | `lean-eval` | 18,069 |
 | `Certificates` | 17,995 |
 | `Edition` | 17,101 |
@@ -52,7 +52,7 @@ Standalone paper modules classified by period/arXiv/journal identifier lacking n
 | `Tengoku` | 14,723 |
 | `Mlc` | 14,694 |
 | `Proof` | 12,810 |
-| `answers` | 12,086 |
+| `answers` | 12,190 |
 
 ## Sample Indexed Modules
 

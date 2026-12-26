@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `432edf448809929154732448c9b02797c0a64391`
 - **Formal Proof Files:** `2,393` (out of `4,042` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sulmone__ai-research.jsonl.gz` (29.0 KB)
-- **Upstream Git Size:** `47.21 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `53.63 MB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T05:36:59Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (3 entries) — Engine-free group theory of Section 7: Discrete logarithms on every elliptic curve over F_p (p > 3).
 
