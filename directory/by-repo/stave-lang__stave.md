@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `445` (out of `6,278` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/stave-lang__stave.jsonl.gz` (4.3 KB)
 - **Upstream Git Size:** `36.58 MB` | **Stars:** `7` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T22:44:46Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T07:24:24Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

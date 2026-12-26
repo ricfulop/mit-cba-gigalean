@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lfglabs-dev/turbo-lean
 - **Tier:** [`ai-provers`](../by-tier/ai-provers.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `efd6fe03522cd2f676fdb1356c85cb1290e4537c`
-- **Formal Proof Files:** `55` (out of `303` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `df63b2a864d6e1e2ec28e414251900a66218911b`
+- **Formal Proof Files:** `55` (out of `305` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lfglabs-dev__turbo-lean.jsonl.gz` (1.1 KB)
 - **Upstream Git Size:** `2.10 GB` | **Stars:** `82` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T01:21:38Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T07:16:50Z`
 - **Notes:** Content-addressed incremental verifier, parallel Lake build orchestrator, sandboxed PR gate, and Zygote MCP daemon for Lean 4.
 
 ## Agent Commands
@@ -30,9 +30,9 @@ python3 scripts/gigalean.py fetch lfglabs-dev/turbo-lean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`verification/con-leche-bridge/ConLecheBridge.lean`](https://github.com/lfglabs-dev/turbo-lean/blob/efd6fe03522cd2f676fdb1356c85cb1290e4537c/verification/con-leche-bridge/ConLecheBridge.lean)
-- `computer-science-verification`: [`verification/con-leche-bridge/ConLecheBridge/ClosureExtension.lean`](https://github.com/lfglabs-dev/turbo-lean/blob/efd6fe03522cd2f676fdb1356c85cb1290e4537c/verification/con-leche-bridge/ConLecheBridge/ClosureExtension.lean)
-- `computer-science-verification`: [`verification/con-leche-bridge/ConLecheBridge/Soundness.lean`](https://github.com/lfglabs-dev/turbo-lean/blob/efd6fe03522cd2f676fdb1356c85cb1290e4537c/verification/con-leche-bridge/ConLecheBridge/Soundness.lean)
-- `tactics-meta-infrastructure`: [`crates/turbo-lean/src/poison_gate_plugin.lean`](https://github.com/lfglabs-dev/turbo-lean/blob/efd6fe03522cd2f676fdb1356c85cb1290e4537c/crates/turbo-lean/src/poison_gate_plugin.lean)
-- `tactics-meta-infrastructure`: [`crates/turbo-lean/src/zygote_fork_posix.lean`](https://github.com/lfglabs-dev/turbo-lean/blob/efd6fe03522cd2f676fdb1356c85cb1290e4537c/crates/turbo-lean/src/zygote_fork_posix.lean)
-- `tactics-meta-infrastructure`: [`crates/turbo-lean/tests/fixtures/batteries-18769424-Linter-Frontend.lean`](https://github.com/lfglabs-dev/turbo-lean/blob/efd6fe03522cd2f676fdb1356c85cb1290e4537c/crates/turbo-lean/tests/fixtures/batteries-18769424-Linter-Frontend.lean)
+- `computer-science-verification`: [`verification/con-leche-bridge/ConLecheBridge.lean`](https://github.com/lfglabs-dev/turbo-lean/blob/df63b2a864d6e1e2ec28e414251900a66218911b/verification/con-leche-bridge/ConLecheBridge.lean)
+- `computer-science-verification`: [`verification/con-leche-bridge/ConLecheBridge/ClosureExtension.lean`](https://github.com/lfglabs-dev/turbo-lean/blob/df63b2a864d6e1e2ec28e414251900a66218911b/verification/con-leche-bridge/ConLecheBridge/ClosureExtension.lean)
+- `computer-science-verification`: [`verification/con-leche-bridge/ConLecheBridge/Soundness.lean`](https://github.com/lfglabs-dev/turbo-lean/blob/df63b2a864d6e1e2ec28e414251900a66218911b/verification/con-leche-bridge/ConLecheBridge/Soundness.lean)
+- `tactics-meta-infrastructure`: [`crates/turbo-lean/src/poison_gate_plugin.lean`](https://github.com/lfglabs-dev/turbo-lean/blob/df63b2a864d6e1e2ec28e414251900a66218911b/crates/turbo-lean/src/poison_gate_plugin.lean)
+- `tactics-meta-infrastructure`: [`crates/turbo-lean/src/zygote_fork_posix.lean`](https://github.com/lfglabs-dev/turbo-lean/blob/df63b2a864d6e1e2ec28e414251900a66218911b/crates/turbo-lean/src/zygote_fork_posix.lean)
+- `tactics-meta-infrastructure`: [`crates/turbo-lean/tests/fixtures/batteries-18769424-Linter-Frontend.lean`](https://github.com/lfglabs-dev/turbo-lean/blob/df63b2a864d6e1e2ec28e414251900a66218911b/crates/turbo-lean/tests/fixtures/batteries-18769424-Linter-Frontend.lean)

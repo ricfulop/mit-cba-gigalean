@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `2,219` (out of `3,820` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lukstafi__invargent.jsonl.gz` (21.2 KB)
 - **Upstream Git Size:** `57.19 MB` | **Stars:** `18` | **License:** `GPL-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T00:37:23Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T07:27:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

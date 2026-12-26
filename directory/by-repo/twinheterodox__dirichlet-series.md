@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `939` (out of `1,889` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/twinheterodox__dirichlet-series.jsonl.gz` (9.6 KB)
 - **Upstream Git Size:** `23.46 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T13:56:16Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T07:11:05Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Linear independence of even Dirichlet beta values.
 
 ## Agent Commands
