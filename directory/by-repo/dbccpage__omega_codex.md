@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `228,649` (out of `313,939` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dbccpage__omega_codex__part01.jsonl.gz`, `index/repos/dbccpage__omega_codex__part02.jsonl.gz`, `index/repos/dbccpage__omega_codex__part03.jsonl.gz`, `index/repos/dbccpage__omega_codex__part04.jsonl.gz`, `index/repos/dbccpage__omega_codex__part05.jsonl.gz`, `index/repos/dbccpage__omega_codex__part06.jsonl.gz`, `index/repos/dbccpage__omega_codex__part07.jsonl.gz`, `index/repos/dbccpage__omega_codex__part08.jsonl.gz`, `index/repos/dbccpage__omega_codex__part09.jsonl.gz`, `index/repos/dbccpage__omega_codex__part10.jsonl.gz` (2.57 MB)
 - **Upstream Git Size:** `2.32 GB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T13:41:13Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T20:29:25Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands

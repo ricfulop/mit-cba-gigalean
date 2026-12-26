@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/humanfia/math
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c4085e5904bf522e5492aa72af5f0ea2293551b8`
-- **Formal Proof Files:** `336,571` (out of `343,006` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `b0edcd2b68b7e352c066b46fa2afa52069f62f21`
+- **Formal Proof Files:** `337,216` (out of `343,678` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/humanfia__math__part01.jsonl.gz`, `index/repos/humanfia__math__part02.jsonl.gz`, `index/repos/humanfia__math__part03.jsonl.gz`, `index/repos/humanfia__math__part04.jsonl.gz`, `index/repos/humanfia__math__part05.jsonl.gz`, `index/repos/humanfia__math__part06.jsonl.gz`, `index/repos/humanfia__math__part07.jsonl.gz`, `index/repos/humanfia__math__part08.jsonl.gz`, `index/repos/humanfia__math__part09.jsonl.gz`, `index/repos/humanfia__math__part10.jsonl.gz`, `index/repos/humanfia__math__part11.jsonl.gz`, `index/repos/humanfia__math__part12.jsonl.gz`, `index/repos/humanfia__math__part13.jsonl.gz`, `index/repos/humanfia__math__part14.jsonl.gz` (4.74 MB)
-- **Upstream Git Size:** `621.81 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T20:20:27Z`
+- **Upstream Git Size:** `622.93 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T22:04:07Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -19,18 +19,18 @@ python3 scripts/gigalean.py fetch humanfia/math --dest .cache/checkouts
 | Domain | Files |
 |---|---:|
 | [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 83,635 |
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 71,289 |
-| [`analysis`](../by-domain/analysis.md) | 47,808 |
-| [`number-theory`](../by-domain/number-theory.md) | 41,709 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 71,298 |
+| [`analysis`](../by-domain/analysis.md) | 48,411 |
+| [`number-theory`](../by-domain/number-theory.md) | 41,712 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 19,757 |
-| [`combinatorics`](../by-domain/combinatorics.md) | 17,342 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 17,363 |
 | [`algebra`](../by-domain/algebra.md) | 15,469 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 11,254 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 6,792 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 6,164 |
-| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 5,976 |
+| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 5,982 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 2,648 |
-| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 2,321 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 2,324 |
 | [`quantum-computation-info`](../by-domain/quantum-computation-info.md) | 1,921 |
 | [`information-game-theory`](../by-domain/information-game-theory.md) | 819 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 549 |
@@ -64,21 +64,21 @@ python3 scripts/gigalean.py fetch humanfia/math --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`_ports/NousResearch/math-and-science/classical_instanton_symbols-lean4.36.0/src/Lemmas/QuaternionRowGeometry.lean`](https://github.com/humanfia/math/blob/c4085e5904bf522e5492aa72af5f0ea2293551b8/_ports/NousResearch/math-and-science/classical_instanton_symbols-lean4.36.0/src/Lemmas/QuaternionRowGeometry.lean)
-- `algebra`: [`_ports/NousResearch/math-and-science/classical_instanton_symbols-lean4.36.0/src/Lemmas/QuaternionRowNormalize.lean`](https://github.com/humanfia/math/blob/c4085e5904bf522e5492aa72af5f0ea2293551b8/_ports/NousResearch/math-and-science/classical_instanton_symbols-lean4.36.0/src/Lemmas/QuaternionRowNormalize.lean)
-- `algebra`: [`_ports/NousResearch/math-and-science/classical_instanton_symbols-lean4.36.0/src/Lemmas/QuaternionRowOrbit.lean`](https://github.com/humanfia/math/blob/c4085e5904bf522e5492aa72af5f0ea2293551b8/_ports/NousResearch/math-and-science/classical_instanton_symbols-lean4.36.0/src/Lemmas/QuaternionRowOrbit.lean)
-- `algebraic-geometry`: [`_ports/google-deepmind/miniF2F-lean4.36.0/_hmz_vendor/formal_conjectures/FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean`](https://github.com/humanfia/math/blob/c4085e5904bf522e5492aa72af5f0ea2293551b8/_ports/google-deepmind/miniF2F-lean4.36.0/_hmz_vendor/formal_conjectures/FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean)
-- `algebraic-geometry`: [`_ports/grh/alpoge-grh-lean4.36.0/src/CompanionTheory/AutomorphicTheory/ProductFormulaTheory/DualAbelianSchemes/AddAcyclic.lean`](https://github.com/humanfia/math/blob/c4085e5904bf522e5492aa72af5f0ea2293551b8/_ports/grh/alpoge-grh-lean4.36.0/src/CompanionTheory/AutomorphicTheory/ProductFormulaTheory/DualAbelianSchemes/AddAcyclic.lean)
-- `algebraic-geometry`: [`_ports/grh/alpoge-grh-lean4.36.0/src/CompanionTheory/AutomorphicTheory/ProductFormulaTheory/DualAbelianSchemes/FewEqBridge.lean`](https://github.com/humanfia/math/blob/c4085e5904bf522e5492aa72af5f0ea2293551b8/_ports/grh/alpoge-grh-lean4.36.0/src/CompanionTheory/AutomorphicTheory/ProductFormulaTheory/DualAbelianSchemes/FewEqBridge.lean)
-- `analysis`: [`_ports/NousResearch/math-and-science/spectral_wegner_3_over_sqrt2-lean4.36.0/Challenge.lean`](https://github.com/humanfia/math/blob/c4085e5904bf522e5492aa72af5f0ea2293551b8/_ports/NousResearch/math-and-science/spectral_wegner_3_over_sqrt2-lean4.36.0/Challenge.lean)
-- `analysis`: [`_ports/NousResearch/math-and-science/spectral_wegner_3_over_sqrt2-lean4.36.0/src/Lemmas/Init.lean`](https://github.com/humanfia/math/blob/c4085e5904bf522e5492aa72af5f0ea2293551b8/_ports/NousResearch/math-and-science/spectral_wegner_3_over_sqrt2-lean4.36.0/src/Lemmas/Init.lean)
-- `analysis`: [`_ports/NousResearch/math-and-science/spectral_wegner_3_over_sqrt2-lean4.36.0/src/Lemmas/SWBase.lean`](https://github.com/humanfia/math/blob/c4085e5904bf522e5492aa72af5f0ea2293551b8/_ports/NousResearch/math-and-science/spectral_wegner_3_over_sqrt2-lean4.36.0/src/Lemmas/SWBase.lean)
-- `category-theory`: [`_ports/emilyriehl/infinity-cosmos-lean4.36.0/InfinityCosmos/ForMathlib/CategoryTheory/Bicategory/Strict/Closed.lean`](https://github.com/humanfia/math/blob/c4085e5904bf522e5492aa72af5f0ea2293551b8/_ports/emilyriehl/infinity-cosmos-lean4.36.0/InfinityCosmos/ForMathlib/CategoryTheory/Bicategory/Strict/Closed.lean)
-- `category-theory`: [`_ports/emilyriehl/infinity-cosmos-lean4.36.0/InfinityCosmos/ForMathlib/CategoryTheory/Enriched/Basic.lean`](https://github.com/humanfia/math/blob/c4085e5904bf522e5492aa72af5f0ea2293551b8/_ports/emilyriehl/infinity-cosmos-lean4.36.0/InfinityCosmos/ForMathlib/CategoryTheory/Enriched/Basic.lean)
-- `category-theory`: [`_ports/emilyriehl/infinity-cosmos-lean4.36.0/InfinityCosmos/ForMathlib/CategoryTheory/Enriched/Cotensors.lean`](https://github.com/humanfia/math/blob/c4085e5904bf522e5492aa72af5f0ea2293551b8/_ports/emilyriehl/infinity-cosmos-lean4.36.0/InfinityCosmos/ForMathlib/CategoryTheory/Enriched/Cotensors.lean)
-- `combinatorics`: [`_ports/NousResearch/math-and-science/msrd_full_blocks_dim4_m2-lean4.36.0/src/Lemmas/FrobeniusGraphs.lean`](https://github.com/humanfia/math/blob/c4085e5904bf522e5492aa72af5f0ea2293551b8/_ports/NousResearch/math-and-science/msrd_full_blocks_dim4_m2-lean4.36.0/src/Lemmas/FrobeniusGraphs.lean)
-- `combinatorics`: [`_ports/NousResearch/math-and-science/msrd_full_blocks_dim4_m2-lean4.36.0/src/Lemmas/HoleArcIncidence.lean`](https://github.com/humanfia/math/blob/c4085e5904bf522e5492aa72af5f0ea2293551b8/_ports/NousResearch/math-and-science/msrd_full_blocks_dim4_m2-lean4.36.0/src/Lemmas/HoleArcIncidence.lean)
-- `combinatorics`: [`_ports/NousResearch/math-and-science/rendezvous_k_sets-lean4.36.0/src/Lemmas/TripleGraph.lean`](https://github.com/humanfia/math/blob/c4085e5904bf522e5492aa72af5f0ea2293551b8/_ports/NousResearch/math-and-science/rendezvous_k_sets-lean4.36.0/src/Lemmas/TripleGraph.lean)
-- `computer-science-verification`: [`_ports/NousResearch/math-and-science/rendezvous_k_sets-lean4.36.0/src/Lemmas/AutomataBasics.lean`](https://github.com/humanfia/math/blob/c4085e5904bf522e5492aa72af5f0ea2293551b8/_ports/NousResearch/math-and-science/rendezvous_k_sets-lean4.36.0/src/Lemmas/AutomataBasics.lean)
-- `computer-science-verification`: [`_ports/NousResearch/math-and-science/rendezvous_k_sets-lean4.36.0/src/Lemmas/AutomataCore.lean`](https://github.com/humanfia/math/blob/c4085e5904bf522e5492aa72af5f0ea2293551b8/_ports/NousResearch/math-and-science/rendezvous_k_sets-lean4.36.0/src/Lemmas/AutomataCore.lean)
-- `computer-science-verification`: [`_ports/anthropics/formal-math/3sum-apsp-lean4.36.0/ThreeSumApsp/Lang/Compiler/CallFrames.lean`](https://github.com/humanfia/math/blob/c4085e5904bf522e5492aa72af5f0ea2293551b8/_ports/anthropics/formal-math/3sum-apsp-lean4.36.0/ThreeSumApsp/Lang/Compiler/CallFrames.lean)
+- `algebra`: [`_ports/NousResearch/math-and-science/classical_instanton_symbols-lean4.36.0/src/Lemmas/QuaternionRowGeometry.lean`](https://github.com/humanfia/math/blob/b0edcd2b68b7e352c066b46fa2afa52069f62f21/_ports/NousResearch/math-and-science/classical_instanton_symbols-lean4.36.0/src/Lemmas/QuaternionRowGeometry.lean)
+- `algebra`: [`_ports/NousResearch/math-and-science/classical_instanton_symbols-lean4.36.0/src/Lemmas/QuaternionRowNormalize.lean`](https://github.com/humanfia/math/blob/b0edcd2b68b7e352c066b46fa2afa52069f62f21/_ports/NousResearch/math-and-science/classical_instanton_symbols-lean4.36.0/src/Lemmas/QuaternionRowNormalize.lean)
+- `algebra`: [`_ports/NousResearch/math-and-science/classical_instanton_symbols-lean4.36.0/src/Lemmas/QuaternionRowOrbit.lean`](https://github.com/humanfia/math/blob/b0edcd2b68b7e352c066b46fa2afa52069f62f21/_ports/NousResearch/math-and-science/classical_instanton_symbols-lean4.36.0/src/Lemmas/QuaternionRowOrbit.lean)
+- `algebraic-geometry`: [`_ports/google-deepmind/miniF2F-lean4.36.0/_hmz_vendor/formal_conjectures/FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean`](https://github.com/humanfia/math/blob/b0edcd2b68b7e352c066b46fa2afa52069f62f21/_ports/google-deepmind/miniF2F-lean4.36.0/_hmz_vendor/formal_conjectures/FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean)
+- `algebraic-geometry`: [`_ports/grh/alpoge-grh-lean4.36.0/src/CompanionTheory/AutomorphicTheory/ProductFormulaTheory/DualAbelianSchemes/AddAcyclic.lean`](https://github.com/humanfia/math/blob/b0edcd2b68b7e352c066b46fa2afa52069f62f21/_ports/grh/alpoge-grh-lean4.36.0/src/CompanionTheory/AutomorphicTheory/ProductFormulaTheory/DualAbelianSchemes/AddAcyclic.lean)
+- `algebraic-geometry`: [`_ports/grh/alpoge-grh-lean4.36.0/src/CompanionTheory/AutomorphicTheory/ProductFormulaTheory/DualAbelianSchemes/FewEqBridge.lean`](https://github.com/humanfia/math/blob/b0edcd2b68b7e352c066b46fa2afa52069f62f21/_ports/grh/alpoge-grh-lean4.36.0/src/CompanionTheory/AutomorphicTheory/ProductFormulaTheory/DualAbelianSchemes/FewEqBridge.lean)
+- `analysis`: [`_ports/NousResearch/math-and-science/spectral_wegner_3_over_sqrt2-lean4.36.0/Challenge.lean`](https://github.com/humanfia/math/blob/b0edcd2b68b7e352c066b46fa2afa52069f62f21/_ports/NousResearch/math-and-science/spectral_wegner_3_over_sqrt2-lean4.36.0/Challenge.lean)
+- `analysis`: [`_ports/NousResearch/math-and-science/spectral_wegner_3_over_sqrt2-lean4.36.0/src/Lemmas/Init.lean`](https://github.com/humanfia/math/blob/b0edcd2b68b7e352c066b46fa2afa52069f62f21/_ports/NousResearch/math-and-science/spectral_wegner_3_over_sqrt2-lean4.36.0/src/Lemmas/Init.lean)
+- `analysis`: [`_ports/NousResearch/math-and-science/spectral_wegner_3_over_sqrt2-lean4.36.0/src/Lemmas/SWBase.lean`](https://github.com/humanfia/math/blob/b0edcd2b68b7e352c066b46fa2afa52069f62f21/_ports/NousResearch/math-and-science/spectral_wegner_3_over_sqrt2-lean4.36.0/src/Lemmas/SWBase.lean)
+- `category-theory`: [`_ports/emilyriehl/infinity-cosmos-lean4.36.0/InfinityCosmos/ForMathlib/CategoryTheory/Bicategory/Strict/Closed.lean`](https://github.com/humanfia/math/blob/b0edcd2b68b7e352c066b46fa2afa52069f62f21/_ports/emilyriehl/infinity-cosmos-lean4.36.0/InfinityCosmos/ForMathlib/CategoryTheory/Bicategory/Strict/Closed.lean)
+- `category-theory`: [`_ports/emilyriehl/infinity-cosmos-lean4.36.0/InfinityCosmos/ForMathlib/CategoryTheory/Enriched/Basic.lean`](https://github.com/humanfia/math/blob/b0edcd2b68b7e352c066b46fa2afa52069f62f21/_ports/emilyriehl/infinity-cosmos-lean4.36.0/InfinityCosmos/ForMathlib/CategoryTheory/Enriched/Basic.lean)
+- `category-theory`: [`_ports/emilyriehl/infinity-cosmos-lean4.36.0/InfinityCosmos/ForMathlib/CategoryTheory/Enriched/Cotensors.lean`](https://github.com/humanfia/math/blob/b0edcd2b68b7e352c066b46fa2afa52069f62f21/_ports/emilyriehl/infinity-cosmos-lean4.36.0/InfinityCosmos/ForMathlib/CategoryTheory/Enriched/Cotensors.lean)
+- `combinatorics`: [`_ports/NousResearch/math-and-science/msrd_full_blocks_dim4_m2-lean4.36.0/src/Lemmas/FrobeniusGraphs.lean`](https://github.com/humanfia/math/blob/b0edcd2b68b7e352c066b46fa2afa52069f62f21/_ports/NousResearch/math-and-science/msrd_full_blocks_dim4_m2-lean4.36.0/src/Lemmas/FrobeniusGraphs.lean)
+- `combinatorics`: [`_ports/NousResearch/math-and-science/msrd_full_blocks_dim4_m2-lean4.36.0/src/Lemmas/HoleArcIncidence.lean`](https://github.com/humanfia/math/blob/b0edcd2b68b7e352c066b46fa2afa52069f62f21/_ports/NousResearch/math-and-science/msrd_full_blocks_dim4_m2-lean4.36.0/src/Lemmas/HoleArcIncidence.lean)
+- `combinatorics`: [`_ports/NousResearch/math-and-science/rendezvous_k_sets-lean4.36.0/src/Lemmas/TripleGraph.lean`](https://github.com/humanfia/math/blob/b0edcd2b68b7e352c066b46fa2afa52069f62f21/_ports/NousResearch/math-and-science/rendezvous_k_sets-lean4.36.0/src/Lemmas/TripleGraph.lean)
+- `computer-science-verification`: [`_ports/NousResearch/math-and-science/rendezvous_k_sets-lean4.36.0/src/Lemmas/AutomataBasics.lean`](https://github.com/humanfia/math/blob/b0edcd2b68b7e352c066b46fa2afa52069f62f21/_ports/NousResearch/math-and-science/rendezvous_k_sets-lean4.36.0/src/Lemmas/AutomataBasics.lean)
+- `computer-science-verification`: [`_ports/NousResearch/math-and-science/rendezvous_k_sets-lean4.36.0/src/Lemmas/AutomataCore.lean`](https://github.com/humanfia/math/blob/b0edcd2b68b7e352c066b46fa2afa52069f62f21/_ports/NousResearch/math-and-science/rendezvous_k_sets-lean4.36.0/src/Lemmas/AutomataCore.lean)
+- `computer-science-verification`: [`_ports/anthropics/formal-math/3sum-apsp-lean4.36.0/ThreeSumApsp/Lang/Compiler/CallFrames.lean`](https://github.com/humanfia/math/blob/b0edcd2b68b7e352c066b46fa2afa52069f62f21/_ports/anthropics/formal-math/3sum-apsp-lean4.36.0/ThreeSumApsp/Lang/Compiler/CallFrames.lean)
