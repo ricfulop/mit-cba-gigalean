@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8ec30758cead60a42d72e5df17a99152e5d128c9`
 - **Formal Proof Files:** `3` (out of `14` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/555tery__palomar-formalization.jsonl.gz` (189 B)
-- **Upstream Git Size:** `440.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-14T16:59:32Z`
+- **Upstream Git Size:** `3.16 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-26T11:55:05Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A historical improvement of the Behrend constant by a two-band construction.
 
 ## Agent Commands

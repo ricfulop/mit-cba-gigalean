@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/metamath/set.mm
 - **Tier:** [`cross-assistant`](../by-tier/cross-assistant.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`metamath`](../by-assistant/metamath.md)
-- **Pinned Commit (`develop`):** `49037d357a3b0865bdf63624b814d03715a21afc`
+- **Pinned Commit (`develop`):** `633dcff125972c61cb066e9ffc226895db38858c`
 - **Formal Proof Files:** `9` (out of `104` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/metamath__set.mm.jsonl.gz` (215 B)
 - **Upstream Git Size:** `12.16 GB` | **Stars:** `343` | **License:** `NOASSERTION`
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch metamath/set.mm --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `logic-foundations`: [`peano.mm`](https://github.com/metamath/set.mm/blob/49037d357a3b0865bdf63624b814d03715a21afc/peano.mm)
-- `metamath-foundations`: [`big-unifier.mm`](https://github.com/metamath/set.mm/blob/49037d357a3b0865bdf63624b814d03715a21afc/big-unifier.mm)
-- `metamath-foundations`: [`demo0.mm`](https://github.com/metamath/set.mm/blob/49037d357a3b0865bdf63624b814d03715a21afc/demo0.mm)
-- `metamath-foundations`: [`hol.mm`](https://github.com/metamath/set.mm/blob/49037d357a3b0865bdf63624b814d03715a21afc/hol.mm)
+- `logic-foundations`: [`peano.mm`](https://github.com/metamath/set.mm/blob/633dcff125972c61cb066e9ffc226895db38858c/peano.mm)
+- `metamath-foundations`: [`big-unifier.mm`](https://github.com/metamath/set.mm/blob/633dcff125972c61cb066e9ffc226895db38858c/big-unifier.mm)
+- `metamath-foundations`: [`demo0.mm`](https://github.com/metamath/set.mm/blob/633dcff125972c61cb066e9ffc226895db38858c/demo0.mm)
+- `metamath-foundations`: [`hol.mm`](https://github.com/metamath/set.mm/blob/633dcff125972c61cb066e9ffc226895db38858c/hol.mm)

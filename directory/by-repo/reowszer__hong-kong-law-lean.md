@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `2015b74b8bc48480a098caad1549f5e177404d62`
 - **Formal Proof Files:** `91` (out of `388` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/reowszer__hong-kong-law-lean.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `21.53 MB` | **Stars:** `23` | **License:** `Unknown`
+- **Upstream Git Size:** `21.54 MB` | **Stars:** `23` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-26T06:50:17Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

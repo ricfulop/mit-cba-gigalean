@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/moore-graph-57
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8ebb1540e4f0500508f577857ecd4eb91dc28d0f`
-- **Formal Proof Files:** `18` (out of `36` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `e76e52736f6667014c6059b42a3674417615c46f`
+- **Formal Proof Files:** `18` (out of `44` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__moore-graph-57.jsonl.gz` (390 B)
-- **Upstream Git Size:** `1.78 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-20T07:55:04Z`
+- **Upstream Git Size:** `1.80 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-26T09:38:49Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Structural, Spectral, Imprimitivity, and Automorphism Obstructions for a Moore Graph of Degree 57.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/moore-graph-57 --dest .cache/c
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/moore-graph-57/blob/8ebb1540e4f0500508f577857ecd4eb91dc28d0f/Challenge.lean)
-- `combinatorics`: [`MooreGraph57.lean`](https://github.com/mathdiscoveries/moore-graph-57/blob/8ebb1540e4f0500508f577857ecd4eb91dc28d0f/MooreGraph57.lean)
-- `combinatorics`: [`MooreGraph57/Basic.lean`](https://github.com/mathdiscoveries/moore-graph-57/blob/8ebb1540e4f0500508f577857ecd4eb91dc28d0f/MooreGraph57/Basic.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/moore-graph-57/blob/e76e52736f6667014c6059b42a3674417615c46f/Challenge.lean)
+- `combinatorics`: [`MooreGraph57.lean`](https://github.com/mathdiscoveries/moore-graph-57/blob/e76e52736f6667014c6059b42a3674417615c46f/MooreGraph57.lean)
+- `combinatorics`: [`MooreGraph57/Basic.lean`](https://github.com/mathdiscoveries/moore-graph-57/blob/e76e52736f6667014c6059b42a3674417615c46f/MooreGraph57/Basic.lean)

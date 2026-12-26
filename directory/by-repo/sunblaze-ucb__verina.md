@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `66b3ce5014edafb20cb26b87c681e7f31847249f`
 - **Formal Proof Files:** `192` (out of `1,358` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sunblaze-ucb__verina.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `4.15 MB` | **Stars:** `94` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `4.15 MB` | **Stars:** `95` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.18.0` | **Last Pushed:** `2026-08-17T05:56:11Z`
 - **Notes:** Verina (Verifiable Code Generation Arena) formal verification benchmark in Lean 4.
 

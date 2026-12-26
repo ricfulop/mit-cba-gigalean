@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a1f1266de5fe0e38bb1b80d2590e9a893e000ba5`
 - **Formal Proof Files:** `2` (out of `18` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/muhuuh__erdos-122-lean.jsonl.gz` (167 B)
-- **Upstream Git Size:** `804.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `817.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-26T06:57:14Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Clustering of n + τ(n) and n + ω(n) in wide intervals.
 

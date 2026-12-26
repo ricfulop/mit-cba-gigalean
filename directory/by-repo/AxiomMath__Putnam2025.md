@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `2653cded72f5112acdc935b4f674711a780af95d`
 - **Formal Proof Files:** `26` (out of `45` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AxiomMath__Putnam2025.jsonl.gz` (359 B)
-- **Upstream Git Size:** `555.0 KB` | **Stars:** `116` | **License:** `MIT`
+- **Upstream Git Size:** `555.0 KB` | **Stars:** `117` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.21.0` | **Last Pushed:** `2026-01-09T19:04:07Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

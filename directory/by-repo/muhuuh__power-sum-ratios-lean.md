@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `82cb9ba075a414f6c75ad7a73cc350aec7874770`
 - **Formal Proof Files:** `4` (out of `24` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/muhuuh__power-sum-ratios-lean.jsonl.gz` (189 B)
-- **Upstream Git Size:** `1.72 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.77 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-26T07:15:00Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Log-convexity of ratios of power sums: a proof and a disproof of two conjectures of van de Lune and te Riele.
 
