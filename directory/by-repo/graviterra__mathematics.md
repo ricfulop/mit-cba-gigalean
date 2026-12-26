@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `7a5d53abf8a7c3251100c77dd23a6deee3247b3d`
 - **Formal Proof Files:** `10,489` (out of `14,660` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/graviterra__mathematics.jsonl.gz` (108.8 KB)
-- **Upstream Git Size:** `310.49 MB` | **Stars:** `2` | **License:** `CC-BY-4.0`
+- **Upstream Git Size:** `310.65 MB` | **Stars:** `2` | **License:** `CC-BY-4.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T20:14:42Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Universal reconstruction of finite systems of reversible moves.
 

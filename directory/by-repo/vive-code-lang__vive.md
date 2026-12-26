@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/vive-code-lang/vive
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `299af0dc20d113d63b42d7a2b7dcf553fee2bab3`
+- **Pinned Commit (`main`):** `578b8cbd47a40c5ce46f0ed8293ec93e4bf4254b`
 - **Formal Proof Files:** `11,805` (out of `27,781` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/vive-code-lang__vive.jsonl.gz` (131.3 KB)
-- **Upstream Git Size:** `371.79 MB` | **Stars:** `4` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T01:48:35Z`
+- **Upstream Git Size:** `372.47 MB` | **Stars:** `4` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T03:33:58Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -61,21 +61,21 @@ python3 scripts/gigalean.py fetch vive-code-lang/vive --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`core/Vive/C/Callback/Workers/Algebra.lean`](https://github.com/vive-code-lang/vive/blob/299af0dc20d113d63b42d7a2b7dcf553fee2bab3/core/Vive/C/Callback/Workers/Algebra.lean)
-- `algebra`: [`core/Vive/C/Objects/Group/Bindings.lean`](https://github.com/vive-code-lang/vive/blob/299af0dc20d113d63b42d7a2b7dcf553fee2bab3/core/Vive/C/Objects/Group/Bindings.lean)
-- `algebra`: [`core/Vive/C/Objects/Group/Exits.lean`](https://github.com/vive-code-lang/vive/blob/299af0dc20d113d63b42d7a2b7dcf553fee2bab3/core/Vive/C/Objects/Group/Exits.lean)
-- `algebraic-geometry`: [`core/Vive/Core/Reference/Library/Bytes/Scan/Scheme.lean`](https://github.com/vive-code-lang/vive/blob/299af0dc20d113d63b42d7a2b7dcf553fee2bab3/core/Vive/Core/Reference/Library/Bytes/Scan/Scheme.lean)
-- `algebraic-geometry`: [`core/Vive/Core/Reference/Library/UTF8/Raw/Scheme.lean`](https://github.com/vive-code-lang/vive/blob/299af0dc20d113d63b42d7a2b7dcf553fee2bab3/core/Vive/Core/Reference/Library/UTF8/Raw/Scheme.lean)
-- `algebraic-geometry`: [`core/Vive/Core/Reference/Library/UTF8/Window/Scheme.lean`](https://github.com/vive-code-lang/vive/blob/299af0dc20d113d63b42d7a2b7dcf553fee2bab3/core/Vive/Core/Reference/Library/UTF8/Window/Scheme.lean)
-- `analysis`: [`core/Vive/Analysis/Associations.lean`](https://github.com/vive-code-lang/vive/blob/299af0dc20d113d63b42d7a2b7dcf553fee2bab3/core/Vive/Analysis/Associations.lean)
-- `analysis`: [`core/Vive/Analysis/Associations/Map.lean`](https://github.com/vive-code-lang/vive/blob/299af0dc20d113d63b42d7a2b7dcf553fee2bab3/core/Vive/Analysis/Associations/Map.lean)
-- `analysis`: [`core/Vive/Analysis/Backward.lean`](https://github.com/vive-code-lang/vive/blob/299af0dc20d113d63b42d7a2b7dcf553fee2bab3/core/Vive/Analysis/Backward.lean)
-- `combinatorics`: [`core/Vive/C/Sync/Native/Graph.lean`](https://github.com/vive-code-lang/vive/blob/299af0dc20d113d63b42d7a2b7dcf553fee2bab3/core/Vive/C/Sync/Native/Graph.lean)
-- `combinatorics`: [`core/Vive/C/Sync/Source/Graph.lean`](https://github.com/vive-code-lang/vive/blob/299af0dc20d113d63b42d7a2b7dcf553fee2bab3/core/Vive/C/Sync/Source/Graph.lean)
-- `combinatorics`: [`core/Vive/C/Sync/TaskPair/Graph.lean`](https://github.com/vive-code-lang/vive/blob/299af0dc20d113d63b42d7a2b7dcf553fee2bab3/core/Vive/C/Sync/TaskPair/Graph.lean)
-- `computer-science-verification`: [`benchmarks/studies/core/compiler_exports/closure_overlap.lean`](https://github.com/vive-code-lang/vive/blob/299af0dc20d113d63b42d7a2b7dcf553fee2bab3/benchmarks/studies/core/compiler_exports/closure_overlap.lean)
-- `computer-science-verification`: [`core/Vive/C/Callback/Workers/Parser.lean`](https://github.com/vive-code-lang/vive/blob/299af0dc20d113d63b42d7a2b7dcf553fee2bab3/core/Vive/C/Callback/Workers/Parser.lean)
-- `computer-science-verification`: [`core/Vive/C/Compaction/Parser.lean`](https://github.com/vive-code-lang/vive/blob/299af0dc20d113d63b42d7a2b7dcf553fee2bab3/core/Vive/C/Compaction/Parser.lean)
-- `formalized-papers-general`: [`benchmarks/results/2026-11-02-difference-solver/Shadow.lean`](https://github.com/vive-code-lang/vive/blob/299af0dc20d113d63b42d7a2b7dcf553fee2bab3/benchmarks/results/2026-11-02-difference-solver/Shadow.lean)
-- `formalized-papers-general`: [`benchmarks/results/2026-11-02-unification/probes/CompactionPlan.lean`](https://github.com/vive-code-lang/vive/blob/299af0dc20d113d63b42d7a2b7dcf553fee2bab3/benchmarks/results/2026-11-02-unification/probes/CompactionPlan.lean)
-- `formalized-papers-general`: [`benchmarks/results/2026-11-05-core-idioms/Bounds.lean`](https://github.com/vive-code-lang/vive/blob/299af0dc20d113d63b42d7a2b7dcf553fee2bab3/benchmarks/results/2026-11-05-core-idioms/Bounds.lean)
+- `algebra`: [`core/Vive/C/Callback/Workers/Algebra.lean`](https://github.com/vive-code-lang/vive/blob/578b8cbd47a40c5ce46f0ed8293ec93e4bf4254b/core/Vive/C/Callback/Workers/Algebra.lean)
+- `algebra`: [`core/Vive/C/Objects/Group/Bindings.lean`](https://github.com/vive-code-lang/vive/blob/578b8cbd47a40c5ce46f0ed8293ec93e4bf4254b/core/Vive/C/Objects/Group/Bindings.lean)
+- `algebra`: [`core/Vive/C/Objects/Group/Exits.lean`](https://github.com/vive-code-lang/vive/blob/578b8cbd47a40c5ce46f0ed8293ec93e4bf4254b/core/Vive/C/Objects/Group/Exits.lean)
+- `algebraic-geometry`: [`core/Vive/Core/Reference/Library/Bytes/Scan/Scheme.lean`](https://github.com/vive-code-lang/vive/blob/578b8cbd47a40c5ce46f0ed8293ec93e4bf4254b/core/Vive/Core/Reference/Library/Bytes/Scan/Scheme.lean)
+- `algebraic-geometry`: [`core/Vive/Core/Reference/Library/UTF8/Raw/Scheme.lean`](https://github.com/vive-code-lang/vive/blob/578b8cbd47a40c5ce46f0ed8293ec93e4bf4254b/core/Vive/Core/Reference/Library/UTF8/Raw/Scheme.lean)
+- `algebraic-geometry`: [`core/Vive/Core/Reference/Library/UTF8/Window/Scheme.lean`](https://github.com/vive-code-lang/vive/blob/578b8cbd47a40c5ce46f0ed8293ec93e4bf4254b/core/Vive/Core/Reference/Library/UTF8/Window/Scheme.lean)
+- `analysis`: [`core/Vive/Analysis/Associations.lean`](https://github.com/vive-code-lang/vive/blob/578b8cbd47a40c5ce46f0ed8293ec93e4bf4254b/core/Vive/Analysis/Associations.lean)
+- `analysis`: [`core/Vive/Analysis/Associations/Map.lean`](https://github.com/vive-code-lang/vive/blob/578b8cbd47a40c5ce46f0ed8293ec93e4bf4254b/core/Vive/Analysis/Associations/Map.lean)
+- `analysis`: [`core/Vive/Analysis/Backward.lean`](https://github.com/vive-code-lang/vive/blob/578b8cbd47a40c5ce46f0ed8293ec93e4bf4254b/core/Vive/Analysis/Backward.lean)
+- `combinatorics`: [`core/Vive/C/Sync/Native/Graph.lean`](https://github.com/vive-code-lang/vive/blob/578b8cbd47a40c5ce46f0ed8293ec93e4bf4254b/core/Vive/C/Sync/Native/Graph.lean)
+- `combinatorics`: [`core/Vive/C/Sync/Source/Graph.lean`](https://github.com/vive-code-lang/vive/blob/578b8cbd47a40c5ce46f0ed8293ec93e4bf4254b/core/Vive/C/Sync/Source/Graph.lean)
+- `combinatorics`: [`core/Vive/C/Sync/TaskPair/Graph.lean`](https://github.com/vive-code-lang/vive/blob/578b8cbd47a40c5ce46f0ed8293ec93e4bf4254b/core/Vive/C/Sync/TaskPair/Graph.lean)
+- `computer-science-verification`: [`benchmarks/studies/core/compiler_exports/closure_overlap.lean`](https://github.com/vive-code-lang/vive/blob/578b8cbd47a40c5ce46f0ed8293ec93e4bf4254b/benchmarks/studies/core/compiler_exports/closure_overlap.lean)
+- `computer-science-verification`: [`core/Vive/C/Callback/Workers/Parser.lean`](https://github.com/vive-code-lang/vive/blob/578b8cbd47a40c5ce46f0ed8293ec93e4bf4254b/core/Vive/C/Callback/Workers/Parser.lean)
+- `computer-science-verification`: [`core/Vive/C/Compaction/Parser.lean`](https://github.com/vive-code-lang/vive/blob/578b8cbd47a40c5ce46f0ed8293ec93e4bf4254b/core/Vive/C/Compaction/Parser.lean)
+- `formalized-papers-general`: [`benchmarks/results/2026-11-02-difference-solver/Shadow.lean`](https://github.com/vive-code-lang/vive/blob/578b8cbd47a40c5ce46f0ed8293ec93e4bf4254b/benchmarks/results/2026-11-02-difference-solver/Shadow.lean)
+- `formalized-papers-general`: [`benchmarks/results/2026-11-02-unification/probes/CompactionPlan.lean`](https://github.com/vive-code-lang/vive/blob/578b8cbd47a40c5ce46f0ed8293ec93e4bf4254b/benchmarks/results/2026-11-02-unification/probes/CompactionPlan.lean)
+- `formalized-papers-general`: [`benchmarks/results/2026-11-05-core-idioms/Bounds.lean`](https://github.com/vive-code-lang/vive/blob/578b8cbd47a40c5ce46f0ed8293ec93e4bf4254b/benchmarks/results/2026-11-05-core-idioms/Bounds.lean)

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2e7c6cc0918856d8a10e6961526a867cb53dbe47`
 - **Formal Proof Files:** `2,230` (out of `2,343` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Svyable__formal-conjectures.jsonl.gz` (23.3 KB)
-- **Upstream Git Size:** `18.58 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-24T13:53:47Z`
+- **Upstream Git Size:** `19.01 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-26T01:58:47Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős 514: paths of entire functions and universal growth comparisons.
 
 ## Agent Commands

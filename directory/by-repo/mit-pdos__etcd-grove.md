@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mit-pdos/etcd-grove
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`lean`):** `1d76c19bb901c43e10c6866cbcf778b74e181ca4`
-- **Formal Proof Files:** `40,317` (out of `48,060` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/mit-pdos__etcd-grove__part01.jsonl.gz`, `index/repos/mit-pdos__etcd-grove__part02.jsonl.gz` (436.3 KB)
-- **Upstream Git Size:** `623.50 MB` | **Stars:** `8` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-25T20:07:43Z`
+- **Pinned Commit (`lean`):** `cc25db03d87efa90a000d006b3df0b13e62f0b7a`
+- **Formal Proof Files:** `40,326` (out of `48,069` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/mit-pdos__etcd-grove__part01.jsonl.gz`, `index/repos/mit-pdos__etcd-grove__part02.jsonl.gz` (436.4 KB)
+- **Upstream Git Size:** `629.69 MB` | **Stars:** `8` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-26T05:21:31Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch mit-pdos/etcd-grove --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 28,761 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 28,770 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 10,766 |
 | [`algebra`](../by-domain/algebra.md) | 435 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 109 |
@@ -36,8 +36,8 @@ python3 scripts/gigalean.py fetch mit-pdos/etcd-grove --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `Proof` | 12,804 |
-| `formalized-papers-general` | `Spec` | 6,360 |
+| `formalized-papers-general` | `Proof` | 12,810 |
+| `formalized-papers-general` | `Spec` | 6,363 |
 | `formalized-papers-general` | `SpecPlan` | 2,937 |
 | `computer-science-verification` | `Proof` | 1,778 |
 | `computer-science-verification` | `Hraft` | 1,666 |
@@ -59,21 +59,21 @@ python3 scripts/gigalean.py fetch mit-pdos/etcd-grove --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Chord/Proof/github_com/armon/go_chord/RingInitDefs.lean`](https://github.com/mit-pdos/etcd-grove/blob/1d76c19bb901c43e10c6866cbcf778b74e181ca4/Chord/Proof/github_com/armon/go_chord/RingInitDefs.lean)
-- `algebra`: [`Chord/Proof/github_com/armon/go_chord/RingOrder.lean`](https://github.com/mit-pdos/etcd-grove/blob/1d76c19bb901c43e10c6866cbcf778b74e181ca4/Chord/Proof/github_com/armon/go_chord/RingOrder.lean)
-- `algebra`: [`Chord/Proof/github_com/armon/go_chord/RingOrderB.lean`](https://github.com/mit-pdos/etcd-grove/blob/1d76c19bb901c43e10c6866cbcf778b74e181ca4/Chord/Proof/github_com/armon/go_chord/RingOrderB.lean)
-- `algebraic-geometry`: [`Code/k8s_io/client_go/kubernetes/scheme.lean`](https://github.com/mit-pdos/etcd-grove/blob/1d76c19bb901c43e10c6866cbcf778b74e181ca4/Code/k8s_io/client_go/kubernetes/scheme.lean)
-- `algebraic-geometry`: [`GeneratedProof/k8s_io/client_go/kubernetes/scheme.lean`](https://github.com/mit-pdos/etcd-grove/blob/1d76c19bb901c43e10c6866cbcf778b74e181ca4/GeneratedProof/k8s_io/client_go/kubernetes/scheme.lean)
-- `algebraic-geometry`: [`Proof/go_etcd_io/etcd/client/v3/naming/resolver/builder__Scheme.lean`](https://github.com/mit-pdos/etcd-grove/blob/1d76c19bb901c43e10c6866cbcf778b74e181ca4/Proof/go_etcd_io/etcd/client/v3/naming/resolver/builder__Scheme.lean)
-- `analysis`: [`Proof/github_com/mit_pdos/etcd_grove/examples/etcd/dist/crash/m1/LpClaimHandoffTest.lean`](https://github.com/mit-pdos/etcd-grove/blob/1d76c19bb901c43e10c6866cbcf778b74e181ca4/Proof/github_com/mit_pdos/etcd_grove/examples/etcd/dist/crash/m1/LpClaimHandoffTest.lean)
-- `combinatorics`: [`Hraft/Proof/github_com/hashicorp/raft/examples/antithesis/check/Matching.lean`](https://github.com/mit-pdos/etcd-grove/blob/1d76c19bb901c43e10c6866cbcf778b74e181ca4/Hraft/Proof/github_com/hashicorp/raft/examples/antithesis/check/Matching.lean)
-- `combinatorics`: [`Hraft/Spec/github_com/hashicorp/raft/examples/antithesis/check/Matching.lean`](https://github.com/mit-pdos/etcd-grove/blob/1d76c19bb901c43e10c6866cbcf778b74e181ca4/Hraft/Spec/github_com/hashicorp/raft/examples/antithesis/check/Matching.lean)
-- `combinatorics`: [`Proof/github_com/mit_pdos/etcd_grove/examples/raft/antithesis/check/Matching.lean`](https://github.com/mit-pdos/etcd-grove/blob/1d76c19bb901c43e10c6866cbcf778b74e181ca4/Proof/github_com/mit_pdos/etcd_grove/examples/raft/antithesis/check/Matching.lean)
-- `computer-science-verification`: [`Chord/Proof/crypto/sha1/New.lean`](https://github.com/mit-pdos/etcd-grove/blob/1d76c19bb901c43e10c6866cbcf778b74e181ca4/Chord/Proof/crypto/sha1/New.lean)
-- `computer-science-verification`: [`Chord/Proof/crypto/sha1/digest__Size.lean`](https://github.com/mit-pdos/etcd-grove/blob/1d76c19bb901c43e10c6866cbcf778b74e181ca4/Chord/Proof/crypto/sha1/digest__Size.lean)
-- `computer-science-verification`: [`Chord/Proof/crypto/sha1/digest__Sum.lean`](https://github.com/mit-pdos/etcd-grove/blob/1d76c19bb901c43e10c6866cbcf778b74e181ca4/Chord/Proof/crypto/sha1/digest__Sum.lean)
-- `formalized-papers-general`: [`.claude/skills/proof-perf/fingerprint.lean`](https://github.com/mit-pdos/etcd-grove/blob/1d76c19bb901c43e10c6866cbcf778b74e181ca4/.claude/skills/proof-perf/fingerprint.lean)
-- `formalized-papers-general`: [`Bbolt/Code/github_com/mit_pdos/etcd_grove/examples/bbolt/bank.lean`](https://github.com/mit-pdos/etcd-grove/blob/1d76c19bb901c43e10c6866cbcf778b74e181ca4/Bbolt/Code/github_com/mit_pdos/etcd_grove/examples/bbolt/bank.lean)
-- `formalized-papers-general`: [`Bbolt/Code/go_etcd_io/bbolt.lean`](https://github.com/mit-pdos/etcd-grove/blob/1d76c19bb901c43e10c6866cbcf778b74e181ca4/Bbolt/Code/go_etcd_io/bbolt.lean)
-- `geometry-topology`: [`Code/go_opentelemetry_io/otel/metric.lean`](https://github.com/mit-pdos/etcd-grove/blob/1d76c19bb901c43e10c6866cbcf778b74e181ca4/Code/go_opentelemetry_io/otel/metric.lean)
-- `geometry-topology`: [`Code/go_opentelemetry_io/otel/metric/embedded.lean`](https://github.com/mit-pdos/etcd-grove/blob/1d76c19bb901c43e10c6866cbcf778b74e181ca4/Code/go_opentelemetry_io/otel/metric/embedded.lean)
+- `algebra`: [`Chord/Proof/github_com/armon/go_chord/RingInitDefs.lean`](https://github.com/mit-pdos/etcd-grove/blob/cc25db03d87efa90a000d006b3df0b13e62f0b7a/Chord/Proof/github_com/armon/go_chord/RingInitDefs.lean)
+- `algebra`: [`Chord/Proof/github_com/armon/go_chord/RingOrder.lean`](https://github.com/mit-pdos/etcd-grove/blob/cc25db03d87efa90a000d006b3df0b13e62f0b7a/Chord/Proof/github_com/armon/go_chord/RingOrder.lean)
+- `algebra`: [`Chord/Proof/github_com/armon/go_chord/RingOrderB.lean`](https://github.com/mit-pdos/etcd-grove/blob/cc25db03d87efa90a000d006b3df0b13e62f0b7a/Chord/Proof/github_com/armon/go_chord/RingOrderB.lean)
+- `algebraic-geometry`: [`Code/k8s_io/client_go/kubernetes/scheme.lean`](https://github.com/mit-pdos/etcd-grove/blob/cc25db03d87efa90a000d006b3df0b13e62f0b7a/Code/k8s_io/client_go/kubernetes/scheme.lean)
+- `algebraic-geometry`: [`GeneratedProof/k8s_io/client_go/kubernetes/scheme.lean`](https://github.com/mit-pdos/etcd-grove/blob/cc25db03d87efa90a000d006b3df0b13e62f0b7a/GeneratedProof/k8s_io/client_go/kubernetes/scheme.lean)
+- `algebraic-geometry`: [`Proof/go_etcd_io/etcd/client/v3/naming/resolver/builder__Scheme.lean`](https://github.com/mit-pdos/etcd-grove/blob/cc25db03d87efa90a000d006b3df0b13e62f0b7a/Proof/go_etcd_io/etcd/client/v3/naming/resolver/builder__Scheme.lean)
+- `analysis`: [`Proof/github_com/mit_pdos/etcd_grove/examples/etcd/dist/crash/m1/LpClaimHandoffTest.lean`](https://github.com/mit-pdos/etcd-grove/blob/cc25db03d87efa90a000d006b3df0b13e62f0b7a/Proof/github_com/mit_pdos/etcd_grove/examples/etcd/dist/crash/m1/LpClaimHandoffTest.lean)
+- `combinatorics`: [`Hraft/Proof/github_com/hashicorp/raft/examples/antithesis/check/Matching.lean`](https://github.com/mit-pdos/etcd-grove/blob/cc25db03d87efa90a000d006b3df0b13e62f0b7a/Hraft/Proof/github_com/hashicorp/raft/examples/antithesis/check/Matching.lean)
+- `combinatorics`: [`Hraft/Spec/github_com/hashicorp/raft/examples/antithesis/check/Matching.lean`](https://github.com/mit-pdos/etcd-grove/blob/cc25db03d87efa90a000d006b3df0b13e62f0b7a/Hraft/Spec/github_com/hashicorp/raft/examples/antithesis/check/Matching.lean)
+- `combinatorics`: [`Proof/github_com/mit_pdos/etcd_grove/examples/raft/antithesis/check/Matching.lean`](https://github.com/mit-pdos/etcd-grove/blob/cc25db03d87efa90a000d006b3df0b13e62f0b7a/Proof/github_com/mit_pdos/etcd_grove/examples/raft/antithesis/check/Matching.lean)
+- `computer-science-verification`: [`Chord/Proof/crypto/sha1/New.lean`](https://github.com/mit-pdos/etcd-grove/blob/cc25db03d87efa90a000d006b3df0b13e62f0b7a/Chord/Proof/crypto/sha1/New.lean)
+- `computer-science-verification`: [`Chord/Proof/crypto/sha1/digest__Size.lean`](https://github.com/mit-pdos/etcd-grove/blob/cc25db03d87efa90a000d006b3df0b13e62f0b7a/Chord/Proof/crypto/sha1/digest__Size.lean)
+- `computer-science-verification`: [`Chord/Proof/crypto/sha1/digest__Sum.lean`](https://github.com/mit-pdos/etcd-grove/blob/cc25db03d87efa90a000d006b3df0b13e62f0b7a/Chord/Proof/crypto/sha1/digest__Sum.lean)
+- `formalized-papers-general`: [`.claude/skills/proof-perf/fingerprint.lean`](https://github.com/mit-pdos/etcd-grove/blob/cc25db03d87efa90a000d006b3df0b13e62f0b7a/.claude/skills/proof-perf/fingerprint.lean)
+- `formalized-papers-general`: [`Bbolt/Code/github_com/mit_pdos/etcd_grove/examples/bbolt/bank.lean`](https://github.com/mit-pdos/etcd-grove/blob/cc25db03d87efa90a000d006b3df0b13e62f0b7a/Bbolt/Code/github_com/mit_pdos/etcd_grove/examples/bbolt/bank.lean)
+- `formalized-papers-general`: [`Bbolt/Code/go_etcd_io/bbolt.lean`](https://github.com/mit-pdos/etcd-grove/blob/cc25db03d87efa90a000d006b3df0b13e62f0b7a/Bbolt/Code/go_etcd_io/bbolt.lean)
+- `geometry-topology`: [`Code/go_opentelemetry_io/otel/metric.lean`](https://github.com/mit-pdos/etcd-grove/blob/cc25db03d87efa90a000d006b3df0b13e62f0b7a/Code/go_opentelemetry_io/otel/metric.lean)
+- `geometry-topology`: [`Code/go_opentelemetry_io/otel/metric/embedded.lean`](https://github.com/mit-pdos/etcd-grove/blob/cc25db03d87efa90a000d006b3df0b13e62f0b7a/Code/go_opentelemetry_io/otel/metric/embedded.lean)

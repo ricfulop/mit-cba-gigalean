@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `8a4b0973622df60a08bf1f41faedcab2a625b51b`
 - **Formal Proof Files:** `42,305` (out of `49,073` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/zariuq__MeTTapedia__part01.jsonl.gz`, `index/repos/zariuq__MeTTapedia__part02.jsonl.gz` (498.3 KB)
-- **Upstream Git Size:** `365.48 MB` | **Stars:** `6` | **License:** `MIT`
+- **Upstream Git Size:** `371.06 MB` | **Stars:** `6` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T20:18:27Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
