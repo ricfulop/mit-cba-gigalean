@@ -5,7 +5,7 @@
 - **Pinned Commit (`develop`):** `49037d357a3b0865bdf63624b814d03715a21afc`
 - **Formal Proof Files:** `9` (out of `104` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/metamath__set.mm.jsonl.gz` (215 B)
-- **Upstream Git Size:** `12.14 GB` | **Stars:** `343` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `12.16 GB` | **Stars:** `343` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T20:09:01Z`
 - **Notes:** Metamath ZFC formal mathematics database.
 

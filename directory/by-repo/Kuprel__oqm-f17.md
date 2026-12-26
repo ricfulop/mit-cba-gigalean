@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `36` (out of `48` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Kuprel__oqm-f17.jsonl.gz` (512 B)
 - **Upstream Git Size:** `164.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T18:11:21Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T21:22:52Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Beam-splitter states of Fock-bounded pure states need not be extreme Wigner-positive states (OQM F17).
 
 ## Agent Commands

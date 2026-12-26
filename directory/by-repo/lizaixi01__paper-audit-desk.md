@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lizaixi01/paper-audit-desk
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `7648be372dd989ca979b77edb8a43e8c8146a782`
-- **Formal Proof Files:** `8,987` (out of `9,498` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `11e54bc4b00864d9ab0ea638a1698cd6d734dd61`
+- **Formal Proof Files:** `8,988` (out of `9,499` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lizaixi01__paper-audit-desk.jsonl.gz` (54.5 KB)
-- **Upstream Git Size:** `2.39 GB` | **Stars:** `10` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T20:21:43Z`
+- **Upstream Git Size:** `2.40 GB` | **Stars:** `10` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T06:18:24Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,15 +18,15 @@ python3 scripts/gigalean.py fetch lizaixi01/paper-audit-desk --dest .cache/check
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 8,987 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 8,988 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `lean` | 8,987 |
+| `tactics-meta-infrastructure` | `lean` | 8,988 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/Audit/A1503.lean`](https://github.com/lizaixi01/paper-audit-desk/blob/7648be372dd989ca979b77edb8a43e8c8146a782/lean/Audit/A1503.lean)
-- `tactics-meta-infrastructure`: [`lean/Audit/A1504.lean`](https://github.com/lizaixi01/paper-audit-desk/blob/7648be372dd989ca979b77edb8a43e8c8146a782/lean/Audit/A1504.lean)
-- `tactics-meta-infrastructure`: [`lean/Audit/A1561.lean`](https://github.com/lizaixi01/paper-audit-desk/blob/7648be372dd989ca979b77edb8a43e8c8146a782/lean/Audit/A1561.lean)
+- `tactics-meta-infrastructure`: [`lean/Audit/A1503.lean`](https://github.com/lizaixi01/paper-audit-desk/blob/11e54bc4b00864d9ab0ea638a1698cd6d734dd61/lean/Audit/A1503.lean)
+- `tactics-meta-infrastructure`: [`lean/Audit/A1504.lean`](https://github.com/lizaixi01/paper-audit-desk/blob/11e54bc4b00864d9ab0ea638a1698cd6d734dd61/lean/Audit/A1504.lean)
+- `tactics-meta-infrastructure`: [`lean/Audit/A1561.lean`](https://github.com/lizaixi01/paper-audit-desk/blob/11e54bc4b00864d9ab0ea638a1698cd6d734dd61/lean/Audit/A1561.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `031ba9512ee863f709a3497b19133da7186c64ab`
 - **Formal Proof Files:** `408` (out of `902` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cedar-policy__cedar-spec.jsonl.gz` (4.3 KB)
-- **Upstream Git Size:** `11.65 MB` | **Stars:** `252` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `11.65 MB` | **Stars:** `253` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T01:25:33Z`
 - **Notes:** AWS Cedar authorization policy language definitional specification and Lean 4 proofs.
 

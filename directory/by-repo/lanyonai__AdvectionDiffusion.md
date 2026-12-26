@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `2937d566129f45999b9faeec6b37675be81cab19`
 - **Formal Proof Files:** `21` (out of `88` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lanyonai__AdvectionDiffusion.jsonl.gz` (327 B)
-- **Upstream Git Size:** `431.0 KB` | **Stars:** `83` | **License:** `Unknown`
+- **Upstream Git Size:** `431.0 KB` | **Stars:** `84` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T00:41:48Z`
 - **Notes:** Lanyon AI (lanyon.ai): end-to-end formally verified Lean 4 + C solvers for 1D/2D/3D linear and anisotropic advection-diffusion PDEs.
 

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `310de414793b86475c0d8dddbf24f5daef1a8601`
 - **Formal Proof Files:** `39` (out of `382` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/facebookresearch__lean_kernel_verify.jsonl.gz` (597 B)
-- **Upstream Git Size:** `9.26 MB` | **Stars:** `30` | **License:** `MIT`
+- **Upstream Git Size:** `9.28 MB` | **Stars:** `30` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T19:45:40Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 

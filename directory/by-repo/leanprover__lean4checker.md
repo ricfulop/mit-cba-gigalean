@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `91a7f0e8e9dffe927089f5a6edcfeeb8a0e07709`
 - **Formal Proof Files:** `16` (out of `28` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__lean4checker.jsonl.gz` (338 B)
-- **Upstream Git Size:** `160.0 KB` | **Stars:** `37` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `160.0 KB` | **Stars:** `38` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc8` | **Last Pushed:** `2026-03-25T00:16:56Z`
 - **Notes:** Official Lean FRO environment replay checker verifying compiled Lean 4 modules against the kernel.
 

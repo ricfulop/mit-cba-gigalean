@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `19` (out of `124` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/atuzlak__kicad-splitplane.jsonl.gz` (348 B)
 - **Upstream Git Size:** `2.21 MB` | **Stars:** `6` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T03:23:40Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T03:22:24Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

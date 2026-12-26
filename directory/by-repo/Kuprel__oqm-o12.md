@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `17` (out of `31` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Kuprel__oqm-o12.jsonl.gz` (323 B)
 - **Upstream Git Size:** `107.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T17:04:07Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T20:49:50Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A four-level counterexample to the triplet conjecture for the Markovian Mpemba effect.
 
 ## Agent Commands
