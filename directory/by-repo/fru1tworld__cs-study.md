@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/fru1tworld/cs-study
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ab8e90ad6a2bc34bd5c15de590239be2ac4eeba0`
-- **Formal Proof Files:** `139` (out of `1,062` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `c7936790eb0140cc7c2b458bc9fbd748ebf3271c`
+- **Formal Proof Files:** `139` (out of `1,063` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fru1tworld__cs-study.jsonl.gz` (1.9 KB)
-- **Upstream Git Size:** `7.75 MB` | **Stars:** `440` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T04:54:06Z`
+- **Upstream Git Size:** `7.77 MB` | **Stars:** `440` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T23:23:57Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -33,11 +33,11 @@ python3 scripts/gigalean.py fetch fru1tworld/cs-study --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`reference/software-foundation/SoftwareFoundation/01_LF/ch14_ImpParser.lean`](https://github.com/fru1tworld/cs-study/blob/ab8e90ad6a2bc34bd5c15de590239be2ac4eeba0/reference/software-foundation/SoftwareFoundation/01_LF/ch14_ImpParser.lean)
-- `computer-science-verification`: [`reference/software-foundation/SoftwareFoundation/05_VC/ch09_Verif_hash.lean`](https://github.com/fru1tworld/cs-study/blob/ab8e90ad6a2bc34bd5c15de590239be2ac4eeba0/reference/software-foundation/SoftwareFoundation/05_VC/ch09_Verif_hash.lean)
-- `formalized-papers-general`: [`reference/software-foundation/SoftwareFoundation.lean`](https://github.com/fru1tworld/cs-study/blob/ab8e90ad6a2bc34bd5c15de590239be2ac4eeba0/reference/software-foundation/SoftwareFoundation.lean)
-- `formalized-papers-general`: [`reference/software-foundation/SoftwareFoundation/01_LF.lean`](https://github.com/fru1tworld/cs-study/blob/ab8e90ad6a2bc34bd5c15de590239be2ac4eeba0/reference/software-foundation/SoftwareFoundation/01_LF.lean)
-- `formalized-papers-general`: [`reference/software-foundation/SoftwareFoundation/01_LF/ch00_Preface.lean`](https://github.com/fru1tworld/cs-study/blob/ab8e90ad6a2bc34bd5c15de590239be2ac4eeba0/reference/software-foundation/SoftwareFoundation/01_LF/ch00_Preface.lean)
-- `geometry-topology`: [`reference/software-foundation/SoftwareFoundation/06_SLF/ch11_Affine.lean`](https://github.com/fru1tworld/cs-study/blob/ab8e90ad6a2bc34bd5c15de590239be2ac4eeba0/reference/software-foundation/SoftwareFoundation/06_SLF/ch11_Affine.lean)
-- `logic-foundations`: [`reference/software-foundation/SoftwareFoundation/01_LF/ch06_Logic.lean`](https://github.com/fru1tworld/cs-study/blob/ab8e90ad6a2bc34bd5c15de590239be2ac4eeba0/reference/software-foundation/SoftwareFoundation/01_LF/ch06_Logic.lean)
-- `logic-foundations`: [`reference/software-foundation/SoftwareFoundation/02_PLF/ch04_HoareAsLogic.lean`](https://github.com/fru1tworld/cs-study/blob/ab8e90ad6a2bc34bd5c15de590239be2ac4eeba0/reference/software-foundation/SoftwareFoundation/02_PLF/ch04_HoareAsLogic.lean)
+- `computer-science-verification`: [`reference/software-foundation/SoftwareFoundation/01_LF/ch14_ImpParser.lean`](https://github.com/fru1tworld/cs-study/blob/c7936790eb0140cc7c2b458bc9fbd748ebf3271c/reference/software-foundation/SoftwareFoundation/01_LF/ch14_ImpParser.lean)
+- `computer-science-verification`: [`reference/software-foundation/SoftwareFoundation/05_VC/ch09_Verif_hash.lean`](https://github.com/fru1tworld/cs-study/blob/c7936790eb0140cc7c2b458bc9fbd748ebf3271c/reference/software-foundation/SoftwareFoundation/05_VC/ch09_Verif_hash.lean)
+- `formalized-papers-general`: [`reference/software-foundation/SoftwareFoundation.lean`](https://github.com/fru1tworld/cs-study/blob/c7936790eb0140cc7c2b458bc9fbd748ebf3271c/reference/software-foundation/SoftwareFoundation.lean)
+- `formalized-papers-general`: [`reference/software-foundation/SoftwareFoundation/01_LF.lean`](https://github.com/fru1tworld/cs-study/blob/c7936790eb0140cc7c2b458bc9fbd748ebf3271c/reference/software-foundation/SoftwareFoundation/01_LF.lean)
+- `formalized-papers-general`: [`reference/software-foundation/SoftwareFoundation/01_LF/ch00_Preface.lean`](https://github.com/fru1tworld/cs-study/blob/c7936790eb0140cc7c2b458bc9fbd748ebf3271c/reference/software-foundation/SoftwareFoundation/01_LF/ch00_Preface.lean)
+- `geometry-topology`: [`reference/software-foundation/SoftwareFoundation/06_SLF/ch11_Affine.lean`](https://github.com/fru1tworld/cs-study/blob/c7936790eb0140cc7c2b458bc9fbd748ebf3271c/reference/software-foundation/SoftwareFoundation/06_SLF/ch11_Affine.lean)
+- `logic-foundations`: [`reference/software-foundation/SoftwareFoundation/01_LF/ch06_Logic.lean`](https://github.com/fru1tworld/cs-study/blob/c7936790eb0140cc7c2b458bc9fbd748ebf3271c/reference/software-foundation/SoftwareFoundation/01_LF/ch06_Logic.lean)
+- `logic-foundations`: [`reference/software-foundation/SoftwareFoundation/02_PLF/ch04_HoareAsLogic.lean`](https://github.com/fru1tworld/cs-study/blob/c7936790eb0140cc7c2b458bc9fbd748ebf3271c/reference/software-foundation/SoftwareFoundation/02_PLF/ch04_HoareAsLogic.lean)

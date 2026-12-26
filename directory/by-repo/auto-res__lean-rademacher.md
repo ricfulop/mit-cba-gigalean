@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `db9f18714b0b9934553c37db1b41250462dc7faa`
 - **Formal Proof Files:** `71` (out of `81` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/auto-res__lean-rademacher.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `1.12 MB` | **Stars:** `25` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-11-20T03:59:53Z`
+- **Upstream Git Size:** `837.0 KB` | **Stars:** `25` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-26T02:26:18Z`
 - **Notes:** Lean Formalization of Generalization Error Bound by Rademacher Complexity
 
 ## Agent Commands

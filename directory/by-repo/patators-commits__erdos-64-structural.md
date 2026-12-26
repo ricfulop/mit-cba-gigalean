@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `5443455d87cd42661b4bdc5cafab33bfc4748441`
 - **Formal Proof Files:** `8` (out of `18` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/patators-commits__erdos-64-structural.jsonl.gz` (291 B)
-- **Upstream Git Size:** `53.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `55.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-25T20:21:57Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem #64 (Power-of-Two Cycles): Bipartite Minimal-Counterexample Connectivity, L_2 Matching Injection, and Two-.
 

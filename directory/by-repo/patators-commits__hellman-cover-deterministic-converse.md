@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a73911b0be14395fd75cfffeb8336a0870b6c8f9`
 - **Formal Proof Files:** `9` (out of `31` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/patators-commits__hellman-cover-deterministic-converse.jsonl.gz` (302 B)
-- **Upstream Git Size:** `95.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `96.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-25T20:21:37Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Unconditional Converse for Deterministic Finite-Memory Binary Hypothesis Testing.
 

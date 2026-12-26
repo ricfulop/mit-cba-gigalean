@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `7668df1add5113d6d20383663332307070919579`
 - **Formal Proof Files:** `24` (out of `38` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/vltanh__lean4-optimal-control.jsonl.gz` (598 B)
-- **Upstream Git Size:** `308.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `308.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `2026-11-20T16:01:20Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Pontryagin maximum principle, Filippov's theorem and Noether's theorem for optimal control.
 

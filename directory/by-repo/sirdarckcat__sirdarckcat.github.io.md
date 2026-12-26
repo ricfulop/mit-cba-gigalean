@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `2aed92d644d16077d11dafac73b695b226ba41eb`
 - **Formal Proof Files:** `217` (out of `4,390` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sirdarckcat__sirdarckcat.github.io.jsonl.gz` (2.2 KB)
-- **Upstream Git Size:** `69.16 MB` | **Stars:** `32` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T16:49:01Z`
+- **Upstream Git Size:** `71.06 MB` | **Stars:** `32` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T02:26:11Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

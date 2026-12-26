@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover-community/lean4-metaprogramming-book
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `00398dd3782fb7612ab91851476c2b981ed22830`
+- **Pinned Commit (`master`):** `18a66e4be88057e930dc7c0cc65da9d0a1d99fb2`
 - **Formal Proof Files:** `23` (out of `43` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__lean4-metaprogramming-book.jsonl.gz` (522 B)
-- **Upstream Git Size:** `644.0 KB` | **Stars:** `329` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-25T00:08:12Z`
+- **Upstream Git Size:** `645.0 KB` | **Stars:** `329` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-25T21:35:44Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -32,10 +32,10 @@ python3 scripts/gigalean.py fetch leanprover-community/lean4-metaprogramming-boo
 
 ## Sample Module Links (Pinned SHA)
 
-- `category-theory`: [`temp/monad-stacks.lean`](https://github.com/leanprover-community/lean4-metaprogramming-book/blob/00398dd3782fb7612ab91851476c2b981ed22830/temp/monad-stacks.lean)
-- `formalized-papers-general`: [`lakefile.lean`](https://github.com/leanprover-community/lean4-metaprogramming-book/blob/00398dd3782fb7612ab91851476c2b981ed22830/lakefile.lean)
-- `formalized-papers-general`: [`temp/errors.lean`](https://github.com/leanprover-community/lean4-metaprogramming-book/blob/00398dd3782fb7612ab91851476c2b981ed22830/temp/errors.lean)
-- `formalized-papers-general`: [`temp/expr_metam.lean`](https://github.com/leanprover-community/lean4-metaprogramming-book/blob/00398dd3782fb7612ab91851476c2b981ed22830/temp/expr_metam.lean)
-- `tactics-meta-infrastructure`: [`lean/cover.lean`](https://github.com/leanprover-community/lean4-metaprogramming-book/blob/00398dd3782fb7612ab91851476c2b981ed22830/lean/cover.lean)
-- `tactics-meta-infrastructure`: [`lean/extra/01_options.lean`](https://github.com/leanprover-community/lean4-metaprogramming-book/blob/00398dd3782fb7612ab91851476c2b981ed22830/lean/extra/01_options.lean)
-- `tactics-meta-infrastructure`: [`lean/extra/02_attributes.lean`](https://github.com/leanprover-community/lean4-metaprogramming-book/blob/00398dd3782fb7612ab91851476c2b981ed22830/lean/extra/02_attributes.lean)
+- `category-theory`: [`temp/monad-stacks.lean`](https://github.com/leanprover-community/lean4-metaprogramming-book/blob/18a66e4be88057e930dc7c0cc65da9d0a1d99fb2/temp/monad-stacks.lean)
+- `formalized-papers-general`: [`lakefile.lean`](https://github.com/leanprover-community/lean4-metaprogramming-book/blob/18a66e4be88057e930dc7c0cc65da9d0a1d99fb2/lakefile.lean)
+- `formalized-papers-general`: [`temp/errors.lean`](https://github.com/leanprover-community/lean4-metaprogramming-book/blob/18a66e4be88057e930dc7c0cc65da9d0a1d99fb2/temp/errors.lean)
+- `formalized-papers-general`: [`temp/expr_metam.lean`](https://github.com/leanprover-community/lean4-metaprogramming-book/blob/18a66e4be88057e930dc7c0cc65da9d0a1d99fb2/temp/expr_metam.lean)
+- `tactics-meta-infrastructure`: [`lean/cover.lean`](https://github.com/leanprover-community/lean4-metaprogramming-book/blob/18a66e4be88057e930dc7c0cc65da9d0a1d99fb2/lean/cover.lean)
+- `tactics-meta-infrastructure`: [`lean/extra/01_options.lean`](https://github.com/leanprover-community/lean4-metaprogramming-book/blob/18a66e4be88057e930dc7c0cc65da9d0a1d99fb2/lean/extra/01_options.lean)
+- `tactics-meta-infrastructure`: [`lean/extra/02_attributes.lean`](https://github.com/leanprover-community/lean4-metaprogramming-book/blob/18a66e4be88057e930dc7c0cc65da9d0a1d99fb2/lean/extra/02_attributes.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/carlok/moebius-symmetry-curves-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b33f4cbecffbc96981f18572852a5758a5064b23`
+- **Pinned Commit (`main`):** `c61906d7f2381c7ea604e1fcb0f8db8485297cf1`
 - **Formal Proof Files:** `19` (out of `60` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/carlok__moebius-symmetry-curves-lean.jsonl.gz` (369 B)
-- **Upstream Git Size:** `625.0 KB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T20:22:29Z`
+- **Upstream Git Size:** `628.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T21:09:26Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The sharp 4n bound for Möbius symmetries of real curves of bidegree (n,n).
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch carlok/moebius-symmetry-curves-lean --dest .ca
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/Challenge.lean`](https://github.com/carlok/moebius-symmetry-curves-lean/blob/b33f4cbecffbc96981f18572852a5758a5064b23/lean/Challenge.lean)
-- `tactics-meta-infrastructure`: [`lean/MoebiusSymmetry.lean`](https://github.com/carlok/moebius-symmetry-curves-lean/blob/b33f4cbecffbc96981f18572852a5758a5064b23/lean/MoebiusSymmetry.lean)
-- `tactics-meta-infrastructure`: [`lean/MoebiusSymmetry/AxialStatements.lean`](https://github.com/carlok/moebius-symmetry-curves-lean/blob/b33f4cbecffbc96981f18572852a5758a5064b23/lean/MoebiusSymmetry/AxialStatements.lean)
+- `tactics-meta-infrastructure`: [`lean/Challenge.lean`](https://github.com/carlok/moebius-symmetry-curves-lean/blob/c61906d7f2381c7ea604e1fcb0f8db8485297cf1/lean/Challenge.lean)
+- `tactics-meta-infrastructure`: [`lean/MoebiusSymmetry.lean`](https://github.com/carlok/moebius-symmetry-curves-lean/blob/c61906d7f2381c7ea604e1fcb0f8db8485297cf1/lean/MoebiusSymmetry.lean)
+- `tactics-meta-infrastructure`: [`lean/MoebiusSymmetry/AxialStatements.lean`](https://github.com/carlok/moebius-symmetry-curves-lean/blob/c61906d7f2381c7ea604e1fcb0f8db8485297cf1/lean/MoebiusSymmetry/AxialStatements.lean)

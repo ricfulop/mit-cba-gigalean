@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/additive-carry-kleitman-popcount-three
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d933ac648662e284159246ec0011349a2ba9a32e`
-- **Formal Proof Files:** `7` (out of `24` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `e966a2c0da2a898ae09ec2e25e4904ace1d9904b`
+- **Formal Proof Files:** `7` (out of `30` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__additive-carry-kleitman-popcount-three.jsonl.gz` (256 B)
-- **Upstream Git Size:** `52.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-19T09:19:44Z`
+- **Upstream Git Size:** `66.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T20:40:43Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Sharp 2k Bound for Binary Popcount-<= 3 Sum Cliques in [0, 2^k).
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/additive-carry-kleitman-popcou
 
 ## Sample Module Links (Pinned SHA)
 
-- `tensors-ml-gpu`: [`AdditivePopcountKleitman.lean`](https://github.com/mathdiscoveries/additive-carry-kleitman-popcount-three/blob/d933ac648662e284159246ec0011349a2ba9a32e/AdditivePopcountKleitman.lean)
-- `tensors-ml-gpu`: [`AdditivePopcountKleitman/Basic.lean`](https://github.com/mathdiscoveries/additive-carry-kleitman-popcount-three/blob/d933ac648662e284159246ec0011349a2ba9a32e/AdditivePopcountKleitman/Basic.lean)
-- `tensors-ml-gpu`: [`AdditivePopcountKleitman/Defs.lean`](https://github.com/mathdiscoveries/additive-carry-kleitman-popcount-three/blob/d933ac648662e284159246ec0011349a2ba9a32e/AdditivePopcountKleitman/Defs.lean)
+- `tensors-ml-gpu`: [`AdditivePopcountKleitman.lean`](https://github.com/mathdiscoveries/additive-carry-kleitman-popcount-three/blob/e966a2c0da2a898ae09ec2e25e4904ace1d9904b/AdditivePopcountKleitman.lean)
+- `tensors-ml-gpu`: [`AdditivePopcountKleitman/Basic.lean`](https://github.com/mathdiscoveries/additive-carry-kleitman-popcount-three/blob/e966a2c0da2a898ae09ec2e25e4904ace1d9904b/AdditivePopcountKleitman/Basic.lean)
+- `tensors-ml-gpu`: [`AdditivePopcountKleitman/Defs.lean`](https://github.com/mathdiscoveries/additive-carry-kleitman-popcount-three/blob/e966a2c0da2a898ae09ec2e25e4904ace1d9904b/AdditivePopcountKleitman/Defs.lean)

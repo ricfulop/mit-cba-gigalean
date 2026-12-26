@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/carlok/baker-linear-forms-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `5916ec924f9c53753718e0f38c3bd03994efd8c9`
+- **Pinned Commit (`main`):** `a562a25965b096d0f21b6ff3d6b1d51875927aef`
 - **Formal Proof Files:** `38` (out of `53` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/carlok__baker-linear-forms-lean.jsonl.gz` (757 B)
-- **Upstream Git Size:** `170.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T20:22:24Z`
+- **Upstream Git Size:** `172.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T21:09:26Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Baker's theorem on linear forms in logarithms.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch carlok/baker-linear-forms-lean --dest .cache/c
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`BakerLinearForms.lean`](https://github.com/carlok/baker-linear-forms-lean/blob/5916ec924f9c53753718e0f38c3bd03994efd8c9/BakerLinearForms.lean)
-- `tactics-meta-infrastructure`: [`BakerLinearForms/Basic/Axioms.lean`](https://github.com/carlok/baker-linear-forms-lean/blob/5916ec924f9c53753718e0f38c3bd03994efd8c9/BakerLinearForms/Basic/Axioms.lean)
-- `tactics-meta-infrastructure`: [`BakerLinearForms/Basic/Closure.lean`](https://github.com/carlok/baker-linear-forms-lean/blob/5916ec924f9c53753718e0f38c3bd03994efd8c9/BakerLinearForms/Basic/Closure.lean)
+- `tactics-meta-infrastructure`: [`BakerLinearForms.lean`](https://github.com/carlok/baker-linear-forms-lean/blob/a562a25965b096d0f21b6ff3d6b1d51875927aef/BakerLinearForms.lean)
+- `tactics-meta-infrastructure`: [`BakerLinearForms/Basic/Axioms.lean`](https://github.com/carlok/baker-linear-forms-lean/blob/a562a25965b096d0f21b6ff3d6b1d51875927aef/BakerLinearForms/Basic/Axioms.lean)
+- `tactics-meta-infrastructure`: [`BakerLinearForms/Basic/Closure.lean`](https://github.com/carlok/baker-linear-forms-lean/blob/a562a25965b096d0f21b6ff3d6b1d51875927aef/BakerLinearForms/Basic/Closure.lean)

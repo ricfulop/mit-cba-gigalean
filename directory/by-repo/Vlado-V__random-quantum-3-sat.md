@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `05e4fe6e8e591645059c1403d7a62b35f49bcc29`
 - **Formal Proof Files:** `399` (out of `409` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Vlado-V__random-quantum-3-sat.jsonl.gz` (3.6 KB)
-- **Upstream Git Size:** `860.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `860.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T09:49:36Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Exact Threshold and Gaussian Window for Random Quantum 3-SAT.
 

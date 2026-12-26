@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `0a9d50d5277fd11114cd62ffd55e33515b7f44fa`
 - **Formal Proof Files:** `26` (out of `50` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__arxiv-1803-05904-a-generalization-of-the-chsh-in-synthesis.jsonl.gz` (573 B)
-- **Upstream Git Size:** `423.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `431.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T20:26:01Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Coladangelo’s CHSH Test Certifies Maximal Entanglement Without Cross Penalties.
 

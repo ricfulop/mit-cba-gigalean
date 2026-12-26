@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `64de71c9f7027333ab7aa2d09add60f53f73a8de`
 - **Formal Proof Files:** `40` (out of `48` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/zkcrypto__cryptolib.jsonl.gz` (730 B)
-- **Upstream Git Size:** `208.0 KB` | **Stars:** `13` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `208.0 KB` | **Stars:** `14` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.19.0-rc2` | **Last Pushed:** `2025-04-30T12:35:46Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

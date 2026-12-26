@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `94d3fdd8458f2b63c6893d66b1dc62ee12263044`
 - **Formal Proof Files:** `410` (out of `439` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Timeroot__Lean-QuantumInfo.jsonl.gz` (5.3 KB)
-- **Upstream Git Size:** `10.79 MB` | **Stars:** `156` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `10.79 MB` | **Stars:** `157` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-10T20:55:40Z`
 - **Notes:** Quantum information theory, channels, and entanglement in Lean 4.
 

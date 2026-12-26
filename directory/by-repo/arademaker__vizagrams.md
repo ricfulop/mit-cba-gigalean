@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `40be865b6e8c4c2744a0cb77f8e22eab68dad118`
 - **Formal Proof Files:** `119` (out of `332` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/arademaker__vizagrams.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `1.83 MB` | **Stars:** `6` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-11T09:43:27Z`
+- **Upstream Git Size:** `2.37 MB` | **Stars:** `6` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-26T01:39:51Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

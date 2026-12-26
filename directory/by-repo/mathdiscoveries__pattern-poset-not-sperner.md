@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/pattern-poset-not-sperner
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `fe227498fd44f9074e7dacf62a1c8d06e1dc951f`
-- **Formal Proof Files:** `9` (out of `20` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `2e87d7fe83d73bb12f616706602a899ef1248283`
+- **Formal Proof Files:** `9` (out of `39` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__pattern-poset-not-sperner.jsonl.gz` (274 B)
-- **Upstream Git Size:** `122.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-21T17:42:01Z`
+- **Upstream Git Size:** `639.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T21:24:31Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Non-Sperner Intervals and Exact Deficiency Family in the Permutation Pattern Poset.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/pattern-poset-not-sperner --de
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/pattern-poset-not-sperner/blob/fe227498fd44f9074e7dacf62a1c8d06e1dc951f/Challenge.lean)
-- `combinatorics`: [`PatternPoset.lean`](https://github.com/mathdiscoveries/pattern-poset-not-sperner/blob/fe227498fd44f9074e7dacf62a1c8d06e1dc951f/PatternPoset.lean)
-- `combinatorics`: [`PatternPoset/BoxChains.lean`](https://github.com/mathdiscoveries/pattern-poset-not-sperner/blob/fe227498fd44f9074e7dacf62a1c8d06e1dc951f/PatternPoset/BoxChains.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/pattern-poset-not-sperner/blob/2e87d7fe83d73bb12f616706602a899ef1248283/Challenge.lean)
+- `combinatorics`: [`PatternPoset.lean`](https://github.com/mathdiscoveries/pattern-poset-not-sperner/blob/2e87d7fe83d73bb12f616706602a899ef1248283/PatternPoset.lean)
+- `combinatorics`: [`PatternPoset/BoxChains.lean`](https://github.com/mathdiscoveries/pattern-poset-not-sperner/blob/2e87d7fe83d73bb12f616706602a899ef1248283/PatternPoset/BoxChains.lean)

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2737751c838b7594ce4d7160be6bad6a8737c72c`
 - **Formal Proof Files:** `859` (out of `876` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jtraverso__poisson-reserves-stability.jsonl.gz` (8.3 KB)
-- **Upstream Git Size:** `37.02 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-12-25T11:56:40Z`
+- **Upstream Git Size:** `53.38 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-12-26T01:17:00Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The exact factorial reserve for two marked blocks and an eight-vertex bank.
 
 ## Agent Commands

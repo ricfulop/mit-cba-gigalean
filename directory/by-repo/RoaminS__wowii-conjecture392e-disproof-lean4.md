@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `7` (out of `26` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/RoaminS__wowii-conjecture392e-disproof-lean4.jsonl.gz` (267 B)
 - **Upstream Git Size:** `35.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T09:23:29Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T21:24:59Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Formal Disproof of Written on the Wall II Graph Conjecture 392e in Lean 4.
 
 ## Agent Commands

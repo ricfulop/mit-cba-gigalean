@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `9` (out of `29` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/RoaminS__perm-avoidance-game-lean4.jsonl.gz` (283 B)
 - **Upstream Git Size:** `40.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T09:23:27Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T21:24:58Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Reverse Strategy and Second-Player Win in the Permutation Avoidance Game (Ulfarsson Conjecture 2.9) in Lean 4.
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `1a66b6f6e0c617c89d548b64c8b04855d80f3dc5`
 - **Formal Proof Files:** `33` (out of `43` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/patators-commits__erdos-64-extremal-records.jsonl.gz` (453 B)
-- **Upstream Git Size:** `117.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `118.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-25T20:21:52Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem #64 (Power-of-Two Cycles): Explicit Cubic Extremal Bounds f(5) <= 378 and f(6) <= 8980.
 

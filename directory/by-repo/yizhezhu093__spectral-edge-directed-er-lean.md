@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/yizhezhu093/spectral-edge-directed-er-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `7a83b7ac6050b3cf2632d9db629c59f1fd6de9c9`
+- **Pinned Commit (`main`):** `cdc94813dbf65f82730ec89b96d30baf9a5d04cc`
 - **Formal Proof Files:** `253` (out of `283` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yizhezhu093__spectral-edge-directed-er-lean.jsonl.gz` (2.5 KB)
 - **Upstream Git Size:** `3.13 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T20:02:46Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T06:02:40Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The spectral edge of sparse directed Erdős–Rényi graphs.
 
 ## Agent Commands
@@ -29,8 +29,8 @@ python3 scripts/gigalean.py fetch yizhezhu093/spectral-edge-directed-er-lean --d
 
 ## Sample Module Links (Pinned SHA)
 
-- `probability-statistics`: [`checks/Dependencies.lean`](https://github.com/yizhezhu093/spectral-edge-directed-er-lean/blob/7a83b7ac6050b3cf2632d9db629c59f1fd6de9c9/checks/Dependencies.lean)
-- `probability-statistics`: [`checks/SectionFive.lean`](https://github.com/yizhezhu093/spectral-edge-directed-er-lean/blob/7a83b7ac6050b3cf2632d9db629c59f1fd6de9c9/checks/SectionFive.lean)
-- `tactics-meta-infrastructure`: [`lean/ActualUpper.lean`](https://github.com/yizhezhu093/spectral-edge-directed-er-lean/blob/7a83b7ac6050b3cf2632d9db629c59f1fd6de9c9/lean/ActualUpper.lean)
-- `tactics-meta-infrastructure`: [`lean/ApproxProb.lean`](https://github.com/yizhezhu093/spectral-edge-directed-er-lean/blob/7a83b7ac6050b3cf2632d9db629c59f1fd6de9c9/lean/ApproxProb.lean)
-- `tactics-meta-infrastructure`: [`lean/Article.lean`](https://github.com/yizhezhu093/spectral-edge-directed-er-lean/blob/7a83b7ac6050b3cf2632d9db629c59f1fd6de9c9/lean/Article.lean)
+- `probability-statistics`: [`checks/Dependencies.lean`](https://github.com/yizhezhu093/spectral-edge-directed-er-lean/blob/cdc94813dbf65f82730ec89b96d30baf9a5d04cc/checks/Dependencies.lean)
+- `probability-statistics`: [`checks/SectionFive.lean`](https://github.com/yizhezhu093/spectral-edge-directed-er-lean/blob/cdc94813dbf65f82730ec89b96d30baf9a5d04cc/checks/SectionFive.lean)
+- `tactics-meta-infrastructure`: [`lean/ActualUpper.lean`](https://github.com/yizhezhu093/spectral-edge-directed-er-lean/blob/cdc94813dbf65f82730ec89b96d30baf9a5d04cc/lean/ActualUpper.lean)
+- `tactics-meta-infrastructure`: [`lean/ApproxProb.lean`](https://github.com/yizhezhu093/spectral-edge-directed-er-lean/blob/cdc94813dbf65f82730ec89b96d30baf9a5d04cc/lean/ApproxProb.lean)
+- `tactics-meta-infrastructure`: [`lean/Article.lean`](https://github.com/yizhezhu093/spectral-edge-directed-er-lean/blob/cdc94813dbf65f82730ec89b96d30baf9a5d04cc/lean/Article.lean)

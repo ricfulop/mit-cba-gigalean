@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `4968c089e652b91fa5c1b335d55f49b07a23bff1`
 - **Formal Proof Files:** `26` (out of `60` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_free-fermion-entanglement-two-balls.jsonl.gz` (578 B)
-- **Upstream Git Size:** `1.04 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `1.05 MB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T20:20:55Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Universal Lower Bounds for Free-Fermion Entanglement and Fourier Concentration Operators on R^d and Z^d.
 

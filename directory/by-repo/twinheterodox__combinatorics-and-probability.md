@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `1,398` (out of `1,678` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/twinheterodox__combinatorics-and-probability.jsonl.gz` (11.8 KB)
 - **Upstream Git Size:** `68.91 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T16:12:28Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T05:49:26Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Boxes with cyclic tiling groups have one layer or size 2 × 2 × 4.
 
 ## Agent Commands
