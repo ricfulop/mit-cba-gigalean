@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `48,770` (out of `50,405` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/competemath__tengoku__part01.jsonl.gz`, `index/repos/competemath__tengoku__part02.jsonl.gz` (698.0 KB)
 - **Upstream Git Size:** `956.06 MB` | **Stars:** `7` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-12-25T16:41:57Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-12-26T12:13:25Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a83cc06f548cf3e81555fba2de928e8d66fbe8e5`
 - **Formal Proof Files:** `43,617` (out of `84,842` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/google-deepmind__formal-papers__part01.jsonl.gz`, `index/repos/google-deepmind__formal-papers__part02.jsonl.gz` (584.0 KB)
-- **Upstream Git Size:** `1.08 GB` | **Stars:** `1,708` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.08 GB` | **Stars:** `1,709` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-25T19:11:34Z`
 - **Notes:** Shared PaperLib across 31 mathematical/CS areas plus @[megatheorem] private-axiom tracking.
 

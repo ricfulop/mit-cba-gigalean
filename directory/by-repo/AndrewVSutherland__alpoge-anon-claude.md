@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `d4095ece07abc1a29b3b774a14932f72dc158b13`
 - **Formal Proof Files:** `100,752` (out of `157,912` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AndrewVSutherland__alpoge-anon-claude__part01.jsonl.gz`, `index/repos/AndrewVSutherland__alpoge-anon-claude__part02.jsonl.gz`, `index/repos/AndrewVSutherland__alpoge-anon-claude__part03.jsonl.gz`, `index/repos/AndrewVSutherland__alpoge-anon-claude__part04.jsonl.gz`, `index/repos/AndrewVSutherland__alpoge-anon-claude__part05.jsonl.gz` (1.41 MB)
-- **Upstream Git Size:** `833.31 MB` | **Stars:** `34` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `833.31 MB` | **Stars:** `35` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T04:39:03Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
