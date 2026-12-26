@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/diameter-of-the-two-color-necklace-swap-graph
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4404bdabfd928a9253501f2d3ee559609dffebcf`
-- **Formal Proof Files:** `21` (out of `36` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `6164d695e30836c0c5cacf83171ea8a74b942433`
+- **Formal Proof Files:** `21` (out of `44` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__diameter-of-the-two-color-necklace-swap-graph.jsonl.gz` (467 B)
-- **Upstream Git Size:** `81.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-21T07:42:36Z`
+- **Upstream Git Size:** `96.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-26T09:06:33Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Diameter of the two-color necklace swap graph.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/diameter-of-the-two-color-neck
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/diameter-of-the-two-color-necklace-swap-graph/blob/4404bdabfd928a9253501f2d3ee559609dffebcf/Challenge.lean)
-- `combinatorics`: [`DiameterOfTheTwoColorNecklaceSwapGraph.lean`](https://github.com/mathdiscoveries/diameter-of-the-two-color-necklace-swap-graph/blob/4404bdabfd928a9253501f2d3ee559609dffebcf/DiameterOfTheTwoColorNecklaceSwapGraph.lean)
-- `combinatorics`: [`DiameterOfTheTwoColorNecklaceSwapGraph/Average.lean`](https://github.com/mathdiscoveries/diameter-of-the-two-color-necklace-swap-graph/blob/4404bdabfd928a9253501f2d3ee559609dffebcf/DiameterOfTheTwoColorNecklaceSwapGraph/Average.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/diameter-of-the-two-color-necklace-swap-graph/blob/6164d695e30836c0c5cacf83171ea8a74b942433/Challenge.lean)
+- `combinatorics`: [`DiameterOfTheTwoColorNecklaceSwapGraph.lean`](https://github.com/mathdiscoveries/diameter-of-the-two-color-necklace-swap-graph/blob/6164d695e30836c0c5cacf83171ea8a74b942433/DiameterOfTheTwoColorNecklaceSwapGraph.lean)
+- `combinatorics`: [`DiameterOfTheTwoColorNecklaceSwapGraph/Average.lean`](https://github.com/mathdiscoveries/diameter-of-the-two-color-necklace-swap-graph/blob/6164d695e30836c0c5cacf83171ea8a74b942433/DiameterOfTheTwoColorNecklaceSwapGraph/Average.lean)

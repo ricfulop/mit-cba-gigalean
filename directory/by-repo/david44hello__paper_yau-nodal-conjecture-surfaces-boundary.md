@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3c68f41125764bac2a5208e3c73771fb3f07ce8a`
 - **Formal Proof Files:** `150` (out of `189` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_yau-nodal-conjecture-surfaces-boundary.jsonl.gz` (1.9 KB)
-- **Upstream Git Size:** `3.18 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `3.19 MB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T06:51:32Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Yau's upper bound for the length of nodal sets on smooth surfaces with C^{1,1} boundary.
 

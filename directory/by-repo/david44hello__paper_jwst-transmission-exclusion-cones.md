@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/david44hello/paper_jwst-transmission-exclusion-cones
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `02e37c5310cd54902ebb5d3fd16ffb426ff26f8c`
+- **Pinned Commit (`main`):** `afef0b977328010f1cde465499212daea09c09e5`
 - **Formal Proof Files:** `74` (out of `121` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_jwst-transmission-exclusion-cones.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `3.21 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T07:20:28Z`
+- **Upstream Git Size:** `3.25 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T08:09:15Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Certificates against all starspot mixtures, with a complete certificate for the JWST spectrum of WASP-39b, and sharp bou.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch david44hello/paper_jwst-transmission-exclusion
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/JwstCone.lean`](https://github.com/david44hello/paper_jwst-transmission-exclusion-cones/blob/02e37c5310cd54902ebb5d3fd16ffb426ff26f8c/lean/JwstCone.lean)
-- `tactics-meta-infrastructure`: [`lean/JwstCone/Defs/Basic.lean`](https://github.com/david44hello/paper_jwst-transmission-exclusion-cones/blob/02e37c5310cd54902ebb5d3fd16ffb426ff26f8c/lean/JwstCone/Defs/Basic.lean)
-- `tactics-meta-infrastructure`: [`lean/JwstCone/Defs/Wasp39b.lean`](https://github.com/david44hello/paper_jwst-transmission-exclusion-cones/blob/02e37c5310cd54902ebb5d3fd16ffb426ff26f8c/lean/JwstCone/Defs/Wasp39b.lean)
+- `tactics-meta-infrastructure`: [`lean/JwstCone.lean`](https://github.com/david44hello/paper_jwst-transmission-exclusion-cones/blob/afef0b977328010f1cde465499212daea09c09e5/lean/JwstCone.lean)
+- `tactics-meta-infrastructure`: [`lean/JwstCone/Defs/Basic.lean`](https://github.com/david44hello/paper_jwst-transmission-exclusion-cones/blob/afef0b977328010f1cde465499212daea09c09e5/lean/JwstCone/Defs/Basic.lean)
+- `tactics-meta-infrastructure`: [`lean/JwstCone/Defs/Wasp39b.lean`](https://github.com/david44hello/paper_jwst-transmission-exclusion-cones/blob/afef0b977328010f1cde465499212daea09c09e5/lean/JwstCone/Defs/Wasp39b.lean)

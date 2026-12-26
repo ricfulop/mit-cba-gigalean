@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6f2a41b7407639d1a90fe4a0f99fdf4785cf6f22`
 - **Formal Proof Files:** `50` (out of `72` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DICTOR-Master__goldberg-revisited-part2-lean.jsonl.gz` (666 B)
-- **Upstream Git Size:** `532.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-23T09:06:22Z`
+- **Upstream Git Size:** `659.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-26T08:24:33Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Goldberg's space-filling hexahedra: twenty-six entries, twenty-five from his 1977 table (one, 6-XX-0, reconstructed) and.
 
 ## Agent Commands

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/line-graph-perfect-matchings
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `998c2427bb9fedfbdb6d10d16b39287500106b88`
-- **Formal Proof Files:** `14` (out of `46` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `95c6702762894f740852b614d42c22d034359480`
+- **Formal Proof Files:** `14` (out of `37` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__line-graph-perfect-matchings.jsonl.gz` (345 B)
-- **Upstream Git Size:** `264.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T19:07:58Z`
+- **Upstream Git Size:** `265.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-26T09:11:32Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Regular Hamiltonian graphs whose line graphs have non-extendable perfect matchings.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/line-graph-perfect-matchings -
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/line-graph-perfect-matchings/blob/998c2427bb9fedfbdb6d10d16b39287500106b88/Challenge.lean)
-- `combinatorics`: [`LineGraphPerfectMatchings.lean`](https://github.com/mathdiscoveries/line-graph-perfect-matchings/blob/998c2427bb9fedfbdb6d10d16b39287500106b88/LineGraphPerfectMatchings.lean)
-- `combinatorics`: [`LineGraphPerfectMatchings/Basic.lean`](https://github.com/mathdiscoveries/line-graph-perfect-matchings/blob/998c2427bb9fedfbdb6d10d16b39287500106b88/LineGraphPerfectMatchings/Basic.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/line-graph-perfect-matchings/blob/95c6702762894f740852b614d42c22d034359480/Challenge.lean)
+- `combinatorics`: [`LineGraphPerfectMatchings.lean`](https://github.com/mathdiscoveries/line-graph-perfect-matchings/blob/95c6702762894f740852b614d42c22d034359480/LineGraphPerfectMatchings.lean)
+- `combinatorics`: [`LineGraphPerfectMatchings/Basic.lean`](https://github.com/mathdiscoveries/line-graph-perfect-matchings/blob/95c6702762894f740852b614d42c22d034359480/LineGraphPerfectMatchings/Basic.lean)

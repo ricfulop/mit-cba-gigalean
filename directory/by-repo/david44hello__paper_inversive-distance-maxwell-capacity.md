@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `5fedf087a1889dae869e8d1d89f10b587caa33da`
 - **Formal Proof Files:** `141` (out of `176` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_inversive-distance-maxwell-capacity.jsonl.gz` (2.0 KB)
-- **Upstream Git Size:** `5.44 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `5.45 MB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T06:51:37Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Inversive distance and the capacity of Maxwell channels, passive relays and gravity.
 

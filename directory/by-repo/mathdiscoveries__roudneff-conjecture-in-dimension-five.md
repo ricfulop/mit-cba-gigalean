@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/roudneff-conjecture-in-dimension-five
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `2636b72daa34167d0609b6219e4d8582b4f44b31`
-- **Formal Proof Files:** `68` (out of `91` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `7326ce386aea1169a4768cff37c9f38d92ae9c8f`
+- **Formal Proof Files:** `68` (out of `96` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__roudneff-conjecture-in-dimension-five.jsonl.gz` (820 B)
-- **Upstream Git Size:** `621.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-24T21:30:45Z`
+- **Upstream Git Size:** `628.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-26T09:55:25Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Roudneff's conjecture in dimension five, with uniqueness of the cyclic arrangement.
 
 ## Agent Commands
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch mathdiscoveries/roudneff-conjecture-in-dimensi
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/roudneff-conjecture-in-dimension-five/blob/2636b72daa34167d0609b6219e4d8582b4f44b31/Challenge.lean)
-- `combinatorics`: [`RoudneffConjectureDim.lean`](https://github.com/mathdiscoveries/roudneff-conjecture-in-dimension-five/blob/2636b72daa34167d0609b6219e4d8582b4f44b31/RoudneffConjectureDim.lean)
-- `combinatorics`: [`RoudneffConjectureDim/Binary.lean`](https://github.com/mathdiscoveries/roudneff-conjecture-in-dimension-five/blob/2636b72daa34167d0609b6219e4d8582b4f44b31/RoudneffConjectureDim/Binary.lean)
-- `hardware-circuits-zk`: [`RoudneffConjectureDim/Circuits.lean`](https://github.com/mathdiscoveries/roudneff-conjecture-in-dimension-five/blob/2636b72daa34167d0609b6219e4d8582b4f44b31/RoudneffConjectureDim/Circuits.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/roudneff-conjecture-in-dimension-five/blob/7326ce386aea1169a4768cff37c9f38d92ae9c8f/Challenge.lean)
+- `combinatorics`: [`RoudneffConjectureDim.lean`](https://github.com/mathdiscoveries/roudneff-conjecture-in-dimension-five/blob/7326ce386aea1169a4768cff37c9f38d92ae9c8f/RoudneffConjectureDim.lean)
+- `combinatorics`: [`RoudneffConjectureDim/Binary.lean`](https://github.com/mathdiscoveries/roudneff-conjecture-in-dimension-five/blob/7326ce386aea1169a4768cff37c9f38d92ae9c8f/RoudneffConjectureDim/Binary.lean)
+- `hardware-circuits-zk`: [`RoudneffConjectureDim/Circuits.lean`](https://github.com/mathdiscoveries/roudneff-conjecture-in-dimension-five/blob/7326ce386aea1169a4768cff37c9f38d92ae9c8f/RoudneffConjectureDim/Circuits.lean)

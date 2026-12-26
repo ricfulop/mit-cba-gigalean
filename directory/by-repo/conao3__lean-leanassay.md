@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `70` (out of `88` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/conao3__lean-leanassay.jsonl.gz` (998 B)
 - **Upstream Git Size:** `1.13 MB` | **Stars:** `6` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-26T05:53:02Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-26T12:06:32Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `5b750d370b1a70173c2ba13bc2abf772fbaee853`
 - **Formal Proof Files:** `49` (out of `82` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_rna-ensemble-shape-cone.jsonl.gz` (757 B)
-- **Upstream Git Size:** `2.63 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `2.64 MB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T06:51:40Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — How one RNA shape can fake several states: covariance cones, truncation bias and third-order invariants.
 

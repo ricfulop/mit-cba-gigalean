@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `fd4c766adda7aa8d08db5143db2f6d5793780081`
 - **Formal Proof Files:** `18` (out of `45` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__alon-korner-triangle-free-code-capacity.jsonl.gz` (449 B)
-- **Upstream Git Size:** `315.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `316.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-26T06:42:18Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Triangle Codes of Graphs: Exact Values on Seven and Eight Vertices, and the Dual Problem on n Vertices.
 

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/arxiv-1901-07502-palindromic-subseq-no-triple
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b2f9e6bc2868735a3ed3b826d949f896e2d6110c`
-- **Formal Proof Files:** `9` (out of `25` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `27f3173d0230ba5e9c7d22b0041c46b6e92bab9d`
+- **Formal Proof Files:** `9` (out of `30` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__arxiv-1901-07502-palindromic-subseq-no-triple.jsonl.gz` (294 B)
-- **Upstream Git Size:** `32.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-19T13:30:19Z`
+- **Upstream Git Size:** `44.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-26T07:40:22Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A 36-letter counterexample to a palindromic-subsequence conjecture of Müllner and Ryzhikov.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/arxiv-1901-07502-palindromic-s
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`Challenge.lean`](https://github.com/mathdiscoveries/arxiv-1901-07502-palindromic-subseq-no-triple/blob/b2f9e6bc2868735a3ed3b826d949f896e2d6110c/Challenge.lean)
-- `tactics-meta-infrastructure`: [`PalindromicSubseqNoTriple.lean`](https://github.com/mathdiscoveries/arxiv-1901-07502-palindromic-subseq-no-triple/blob/b2f9e6bc2868735a3ed3b826d949f896e2d6110c/PalindromicSubseqNoTriple.lean)
-- `tactics-meta-infrastructure`: [`PalindromicSubseqNoTriple/Bound.lean`](https://github.com/mathdiscoveries/arxiv-1901-07502-palindromic-subseq-no-triple/blob/b2f9e6bc2868735a3ed3b826d949f896e2d6110c/PalindromicSubseqNoTriple/Bound.lean)
+- `tactics-meta-infrastructure`: [`Challenge.lean`](https://github.com/mathdiscoveries/arxiv-1901-07502-palindromic-subseq-no-triple/blob/27f3173d0230ba5e9c7d22b0041c46b6e92bab9d/Challenge.lean)
+- `tactics-meta-infrastructure`: [`PalindromicSubseqNoTriple.lean`](https://github.com/mathdiscoveries/arxiv-1901-07502-palindromic-subseq-no-triple/blob/27f3173d0230ba5e9c7d22b0041c46b6e92bab9d/PalindromicSubseqNoTriple.lean)
+- `tactics-meta-infrastructure`: [`PalindromicSubseqNoTriple/Bound.lean`](https://github.com/mathdiscoveries/arxiv-1901-07502-palindromic-subseq-no-triple/blob/27f3173d0230ba5e9c7d22b0041c46b6e92bab9d/PalindromicSubseqNoTriple/Bound.lean)

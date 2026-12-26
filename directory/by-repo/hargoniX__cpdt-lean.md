@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `65896137166a8ef74e816efc187346bc8f8bbd22`
 - **Formal Proof Files:** `22` (out of `26` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hargoniX__cpdt-lean.jsonl.gz` (435 B)
-- **Upstream Git Size:** `23.0 KB` | **Stars:** `16` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `23.0 KB` | **Stars:** `17` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:nightly-2022-06-05` | **Last Pushed:** `2022-06-05T19:38:55Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

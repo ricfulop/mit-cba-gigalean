@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/libdither/disp
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `48afda8e716c93f0f6083c14a411d26166cd3647`
-- **Formal Proof Files:** `38` (out of `2,405` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `76879c32974bfd8bdaf7639e9e2662f6a6be38ff`
+- **Formal Proof Files:** `38` (out of `2,459` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/libdither__disp.jsonl.gz` (621 B)
-- **Upstream Git Size:** `251.60 MB` | **Stars:** `40` | **License:** `Unlicense`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T07:31:49Z`
+- **Upstream Git Size:** `256.48 MB` | **Stars:** `41` | **License:** `Unlicense`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T12:16:16Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -31,11 +31,11 @@ python3 scripts/gigalean.py fetch libdither/disp --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`archive/research/linear-ic-net/ideal/dump_old.lean`](https://github.com/libdither/disp/blob/48afda8e716c93f0f6083c14a411d26166cd3647/archive/research/linear-ic-net/ideal/dump_old.lean)
-- `algebra`: [`archive/research/linear-ic-net/lean/Ideal.lean`](https://github.com/libdither/disp/blob/48afda8e716c93f0f6083c14a411d26166cd3647/archive/research/linear-ic-net/lean/Ideal.lean)
-- `hardware-circuits-zk`: [`archive/research/linear-ic-net/lean/Basic.lean`](https://github.com/libdither/disp/blob/48afda8e716c93f0f6083c14a411d26166cd3647/archive/research/linear-ic-net/lean/Basic.lean)
-- `hardware-circuits-zk`: [`archive/research/linear-ic-net/lean/Check.lean`](https://github.com/libdither/disp/blob/48afda8e716c93f0f6083c14a411d26166cd3647/archive/research/linear-ic-net/lean/Check.lean)
-- `hardware-circuits-zk`: [`archive/research/linear-ic-net/lean/Checked.lean`](https://github.com/libdither/disp/blob/48afda8e716c93f0f6083c14a411d26166cd3647/archive/research/linear-ic-net/lean/Checked.lean)
-- `tactics-meta-infrastructure`: [`core/lean/Equivalence.lean`](https://github.com/libdither/disp/blob/48afda8e716c93f0f6083c14a411d26166cd3647/core/lean/Equivalence.lean)
-- `tactics-meta-infrastructure`: [`core/lean/ExtProofs.lean`](https://github.com/libdither/disp/blob/48afda8e716c93f0f6083c14a411d26166cd3647/core/lean/ExtProofs.lean)
-- `tactics-meta-infrastructure`: [`core/lean/ExtSpec.lean`](https://github.com/libdither/disp/blob/48afda8e716c93f0f6083c14a411d26166cd3647/core/lean/ExtSpec.lean)
+- `algebra`: [`archive/research/linear-ic-net/ideal/dump_old.lean`](https://github.com/libdither/disp/blob/76879c32974bfd8bdaf7639e9e2662f6a6be38ff/archive/research/linear-ic-net/ideal/dump_old.lean)
+- `algebra`: [`archive/research/linear-ic-net/lean/Ideal.lean`](https://github.com/libdither/disp/blob/76879c32974bfd8bdaf7639e9e2662f6a6be38ff/archive/research/linear-ic-net/lean/Ideal.lean)
+- `hardware-circuits-zk`: [`archive/research/linear-ic-net/lean/Basic.lean`](https://github.com/libdither/disp/blob/76879c32974bfd8bdaf7639e9e2662f6a6be38ff/archive/research/linear-ic-net/lean/Basic.lean)
+- `hardware-circuits-zk`: [`archive/research/linear-ic-net/lean/Check.lean`](https://github.com/libdither/disp/blob/76879c32974bfd8bdaf7639e9e2662f6a6be38ff/archive/research/linear-ic-net/lean/Check.lean)
+- `hardware-circuits-zk`: [`archive/research/linear-ic-net/lean/Checked.lean`](https://github.com/libdither/disp/blob/76879c32974bfd8bdaf7639e9e2662f6a6be38ff/archive/research/linear-ic-net/lean/Checked.lean)
+- `tactics-meta-infrastructure`: [`core/lean/Equivalence.lean`](https://github.com/libdither/disp/blob/76879c32974bfd8bdaf7639e9e2662f6a6be38ff/core/lean/Equivalence.lean)
+- `tactics-meta-infrastructure`: [`core/lean/ExtProofs.lean`](https://github.com/libdither/disp/blob/76879c32974bfd8bdaf7639e9e2662f6a6be38ff/core/lean/ExtProofs.lean)
+- `tactics-meta-infrastructure`: [`core/lean/ExtSpec.lean`](https://github.com/libdither/disp/blob/76879c32974bfd8bdaf7639e9e2662f6a6be38ff/core/lean/ExtSpec.lean)

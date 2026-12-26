@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `31bc2c52dd9f10a5dee7c7bec8622d527cdfc93a`
 - **Formal Proof Files:** `52` (out of `97` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_entanglement_doubles_qec_dissipation_floor.jsonl.gz` (827 B)
-- **Upstream Git Size:** `2.74 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `2.83 MB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T07:18:42Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Entropy production of noise and recovery in quantum error correction.
 

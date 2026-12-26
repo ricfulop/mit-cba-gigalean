@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/pietrobogani/solved-conjectures
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4e9e7a8f42ab11bfedba6028c21ada5ee9645557`
-- **Formal Proof Files:** `106` (out of `187` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `cb3576cfd5ae8331eacb0a5310c24f11f3674124`
+- **Formal Proof Files:** `106` (out of `189` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pietrobogani__solved-conjectures.jsonl.gz` (1.6 KB)
 - **Upstream Git Size:** `1.39 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T00:08:28Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T12:12:28Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Weak Tiling Problem 4.2: a counterexample with sixty unit intervals.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch pietrobogani/solved-conjectures --dest .cache/
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/circulant-cp-radius/QI1/Formula.lean`](https://github.com/pietrobogani/solved-conjectures/blob/4e9e7a8f42ab11bfedba6028c21ada5ee9645557/lean/circulant-cp-radius/QI1/Formula.lean)
-- `tactics-meta-infrastructure`: [`lean/circulant-cp-radius/QI1/Fourier.lean`](https://github.com/pietrobogani/solved-conjectures/blob/4e9e7a8f42ab11bfedba6028c21ada5ee9645557/lean/circulant-cp-radius/QI1/Fourier.lean)
-- `tactics-meta-infrastructure`: [`lean/circulant-cp-radius/QI1/Lower.lean`](https://github.com/pietrobogani/solved-conjectures/blob/4e9e7a8f42ab11bfedba6028c21ada5ee9645557/lean/circulant-cp-radius/QI1/Lower.lean)
+- `tactics-meta-infrastructure`: [`lean/circulant-cp-radius/QI1/Formula.lean`](https://github.com/pietrobogani/solved-conjectures/blob/cb3576cfd5ae8331eacb0a5310c24f11f3674124/lean/circulant-cp-radius/QI1/Formula.lean)
+- `tactics-meta-infrastructure`: [`lean/circulant-cp-radius/QI1/Fourier.lean`](https://github.com/pietrobogani/solved-conjectures/blob/cb3576cfd5ae8331eacb0a5310c24f11f3674124/lean/circulant-cp-radius/QI1/Fourier.lean)
+- `tactics-meta-infrastructure`: [`lean/circulant-cp-radius/QI1/Lower.lean`](https://github.com/pietrobogani/solved-conjectures/blob/cb3576cfd5ae8331eacb0a5310c24f11f3674124/lean/circulant-cp-radius/QI1/Lower.lean)

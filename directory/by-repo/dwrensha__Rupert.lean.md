@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/dwrensha/Rupert.lean
 - **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `54b19911500298a543f1b9dae5d3224b1f7da871`
+- **Pinned Commit (`main`):** `cbf35fb664f105b2923239024cdcaec98c0e13f6`
 - **Formal Proof Files:** `20` (out of `27` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dwrensha__Rupert.lean.jsonl.gz` (417 B)
-- **Upstream Git Size:** `286.0 KB` | **Stars:** `21` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-26T05:09:05Z`
+- **Upstream Git Size:** `297.0 KB` | **Stars:** `21` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-26T08:25:24Z`
 - **Notes:** Formalization of the Rupert Problem for convex polyhedra.
 
 ## Agent Commands
@@ -32,8 +32,8 @@ python3 scripts/gigalean.py fetch dwrensha/Rupert.lean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Rupert/Quaternion.lean`](https://github.com/dwrensha/Rupert.lean/blob/54b19911500298a543f1b9dae5d3224b1f7da871/Rupert/Quaternion.lean)
-- `geometry-topology`: [`Rupert.lean`](https://github.com/dwrensha/Rupert.lean/blob/54b19911500298a543f1b9dae5d3224b1f7da871/Rupert.lean)
-- `geometry-topology`: [`Rupert/Affine.lean`](https://github.com/dwrensha/Rupert.lean/blob/54b19911500298a543f1b9dae5d3224b1f7da871/Rupert/Affine.lean)
-- `geometry-topology`: [`Rupert/Basic.lean`](https://github.com/dwrensha/Rupert.lean/blob/54b19911500298a543f1b9dae5d3224b1f7da871/Rupert/Basic.lean)
-- `number-theory`: [`Rupert/Equivalences/RupertEquivRupertPrime.lean`](https://github.com/dwrensha/Rupert.lean/blob/54b19911500298a543f1b9dae5d3224b1f7da871/Rupert/Equivalences/RupertEquivRupertPrime.lean)
+- `algebra`: [`Rupert/Quaternion.lean`](https://github.com/dwrensha/Rupert.lean/blob/cbf35fb664f105b2923239024cdcaec98c0e13f6/Rupert/Quaternion.lean)
+- `geometry-topology`: [`Rupert.lean`](https://github.com/dwrensha/Rupert.lean/blob/cbf35fb664f105b2923239024cdcaec98c0e13f6/Rupert.lean)
+- `geometry-topology`: [`Rupert/Affine.lean`](https://github.com/dwrensha/Rupert.lean/blob/cbf35fb664f105b2923239024cdcaec98c0e13f6/Rupert/Affine.lean)
+- `geometry-topology`: [`Rupert/Basic.lean`](https://github.com/dwrensha/Rupert.lean/blob/cbf35fb664f105b2923239024cdcaec98c0e13f6/Rupert/Basic.lean)
+- `number-theory`: [`Rupert/Equivalences/RupertEquivRupertPrime.lean`](https://github.com/dwrensha/Rupert.lean/blob/cbf35fb664f105b2923239024cdcaec98c0e13f6/Rupert/Equivalences/RupertEquivRupertPrime.lean)

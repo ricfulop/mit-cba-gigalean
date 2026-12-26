@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/multi-species-lattice-gas-zero-free-polydisk
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1c52aebd5682472e868719b299449968848f1191`
-- **Formal Proof Files:** `11` (out of `29` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `4a81b845780ffd87dd71f3e592bc79554e2d451a`
+- **Formal Proof Files:** `11` (out of `36` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__multi-species-lattice-gas-zero-free-polydisk.jsonl.gz` (372 B)
-- **Upstream Git Size:** `182.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-19T08:32:46Z`
+- **Upstream Git Size:** `209.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-26T09:39:25Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Sharp Lee-Yang-Fisher Zero-Free Polydisks, Mayer-Sum Tree Universality, and Periodic Transfer-Matrix Pinching for Multi-.
 
 ## Agent Commands
@@ -30,8 +30,8 @@ python3 scripts/gigalean.py fetch mathdiscoveries/multi-species-lattice-gas-zero
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`MultiSpeciesLatticeGas.lean`](https://github.com/mathdiscoveries/multi-species-lattice-gas-zero-free-polydisk/blob/1c52aebd5682472e868719b299449968848f1191/MultiSpeciesLatticeGas.lean)
-- `combinatorics`: [`MultiSpeciesLatticeGas/Defs.lean`](https://github.com/mathdiscoveries/multi-species-lattice-gas-zero-free-polydisk/blob/1c52aebd5682472e868719b299449968848f1191/MultiSpeciesLatticeGas/Defs.lean)
-- `combinatorics`: [`MultiSpeciesLatticeGas/DeletionDamping.lean`](https://github.com/mathdiscoveries/multi-species-lattice-gas-zero-free-polydisk/blob/1c52aebd5682472e868719b299449968848f1191/MultiSpeciesLatticeGas/DeletionDamping.lean)
-- `theoretical-physics-quantum-gravity`: [`Challenge.lean`](https://github.com/mathdiscoveries/multi-species-lattice-gas-zero-free-polydisk/blob/1c52aebd5682472e868719b299449968848f1191/Challenge.lean)
-- `theoretical-physics-quantum-gravity`: [`Solution.lean`](https://github.com/mathdiscoveries/multi-species-lattice-gas-zero-free-polydisk/blob/1c52aebd5682472e868719b299449968848f1191/Solution.lean)
+- `combinatorics`: [`MultiSpeciesLatticeGas.lean`](https://github.com/mathdiscoveries/multi-species-lattice-gas-zero-free-polydisk/blob/4a81b845780ffd87dd71f3e592bc79554e2d451a/MultiSpeciesLatticeGas.lean)
+- `combinatorics`: [`MultiSpeciesLatticeGas/Defs.lean`](https://github.com/mathdiscoveries/multi-species-lattice-gas-zero-free-polydisk/blob/4a81b845780ffd87dd71f3e592bc79554e2d451a/MultiSpeciesLatticeGas/Defs.lean)
+- `combinatorics`: [`MultiSpeciesLatticeGas/DeletionDamping.lean`](https://github.com/mathdiscoveries/multi-species-lattice-gas-zero-free-polydisk/blob/4a81b845780ffd87dd71f3e592bc79554e2d451a/MultiSpeciesLatticeGas/DeletionDamping.lean)
+- `theoretical-physics-quantum-gravity`: [`Challenge.lean`](https://github.com/mathdiscoveries/multi-species-lattice-gas-zero-free-polydisk/blob/4a81b845780ffd87dd71f3e592bc79554e2d451a/Challenge.lean)
+- `theoretical-physics-quantum-gravity`: [`Solution.lean`](https://github.com/mathdiscoveries/multi-species-lattice-gas-zero-free-polydisk/blob/4a81b845780ffd87dd71f3e592bc79554e2d451a/Solution.lean)

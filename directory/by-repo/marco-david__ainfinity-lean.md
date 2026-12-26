@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `d8d5abb2b860038a708265a10a692af0fd73bf62`
 - **Formal Proof Files:** `28` (out of `70` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/marco-david__ainfinity-lean.jsonl.gz` (606 B)
-- **Upstream Git Size:** `260.76 MB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T18:01:47Z`
+- **Upstream Git Size:** `260.77 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-26T12:11:37Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

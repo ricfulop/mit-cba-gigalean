@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2898b35c1d7bb0511476083d51d0d79c3021caaf`
 - **Formal Proof Files:** `180` (out of `233` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_bermond-1978-conjecture-cartesian-products.jsonl.gz` (2.0 KB)
-- **Upstream Git Size:** `6.60 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T04:39:05Z`
+- **Upstream Git Size:** `6.61 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T11:12:35Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Bermond's (1978) Conjecture on Cartesian Products Holds at Large Rank.
 
 ## Agent Commands
