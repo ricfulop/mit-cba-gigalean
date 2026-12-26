@@ -1,0 +1,32 @@
+# lowrank/LorentzLean
+
+- **Upstream URL:** https://github.com/lowrank/LorentzLean
+- **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Pinned Commit (`main`):** `5a9b54a2c8daa1a0d653d43aea648196680f59d8`
+- **Formal Proof Files:** `82` (out of `156` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/lowrank__LorentzLean.jsonl.gz` (1018 B)
+- **Upstream Git Size:** `1.79 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-10-31T04:19:04Z`
+- **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Self-similar counterexamples to three conjectures of Lorentz.
+
+## Agent Commands
+```bash
+python3 scripts/gigalean.py search "<query>" --repo lowrank/LorentzLean
+python3 scripts/gigalean.py fetch lowrank/LorentzLean --dest .cache/checkouts
+```
+
+## Auto-Classified Domains
+| Domain | Files |
+|---|---:|
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 82 |
+
+## Top Subareas
+| Domain | Subarea | Files |
+|---|---|---:|
+| `tactics-meta-infrastructure` | `lean` | 82 |
+
+## Sample Module Links (Pinned SHA)
+
+- `tactics-meta-infrastructure`: [`lean/Audit.lean`](https://github.com/lowrank/LorentzLean/blob/5a9b54a2c8daa1a0d653d43aea648196680f59d8/lean/Audit.lean)
+- `tactics-meta-infrastructure`: [`lean/Challenge.lean`](https://github.com/lowrank/LorentzLean/blob/5a9b54a2c8daa1a0d653d43aea648196680f59d8/lean/Challenge.lean)
+- `tactics-meta-infrastructure`: [`lean/Lorentz.lean`](https://github.com/lowrank/LorentzLean/blob/5a9b54a2c8daa1a0d653d43aea648196680f59d8/lean/Lorentz.lean)

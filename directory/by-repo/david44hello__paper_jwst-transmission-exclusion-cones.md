@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `74` (out of `121` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_jwst-transmission-exclusion-cones.jsonl.gz` (1.4 KB)
 - **Upstream Git Size:** `3.21 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T18:00:20Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T07:20:28Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Certificates against all starspot mixtures, with a complete certificate for the JWST spectrum of WASP-39b, and sharp bou.
 
 ## Agent Commands

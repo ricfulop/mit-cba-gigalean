@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `07dd0332b66df597072f4507df96ba0546c4602c`
 - **Formal Proof Files:** `92` (out of `130` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_thermoelectric-materials-exact-efficiency-limit.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `1.91 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `1.92 MB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T05:43:28Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — An exact second law for thermoelectric devices made of given materials.
 

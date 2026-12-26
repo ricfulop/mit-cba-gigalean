@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `7f2fd7ef4c26c6d7833e18f942f0244d2fb313bd`
 - **Formal Proof Files:** `114` (out of `157` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_3d-ising-stable-particles-scattering.jsonl.gz` (1.8 KB)
-- **Upstream Git Size:** `4.23 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `4.26 MB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T05:43:19Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Stable particles and scattering states in the 3D Ising scaling limit, from cited results.
 

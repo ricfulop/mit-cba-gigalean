@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `91542ee4a86905874881dd80fdc47faf2cf7aed9`
 - **Formal Proof Files:** `105` (out of `163` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_unique_ground_state_1d_spectral_gap.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `4.59 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `4.61 MB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T05:43:22Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A unique ground state makes the 1D quantum spectral gap computable.
 

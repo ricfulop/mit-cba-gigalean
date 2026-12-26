@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a76ee1f5b0eeb8cb3b35381312384bcf418d7bd0`
 - **Formal Proof Files:** `25` (out of `61` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_mobius-lifts.jsonl.gz` (512 B)
-- **Upstream Git Size:** `1.78 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `1.79 MB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T05:40:26Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Finite Cyclic Covers of the Möbius Group Amalgamate Freely over Rotations.
 

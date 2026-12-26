@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `cdc94813dbf65f82730ec89b96d30baf9a5d04cc`
 - **Formal Proof Files:** `253` (out of `283` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yizhezhu093__spectral-edge-directed-er-lean.jsonl.gz` (2.5 KB)
-- **Upstream Git Size:** `3.13 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `3.45 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T06:02:40Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The spectral edge of sparse directed Erdős–Rényi graphs.
 

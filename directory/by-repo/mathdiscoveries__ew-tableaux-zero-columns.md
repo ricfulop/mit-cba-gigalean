@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `36fcb76c378d83e2f70d4382493a6867e1653c58`
 - **Formal Proof Files:** `10` (out of `34` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__ew-tableaux-zero-columns.jsonl.gz` (300 B)
-- **Upstream Git Size:** `333.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-19T08:40:05Z`
+- **Upstream Git Size:** `357.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-26T06:24:19Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Eulerian zero-columns and a set-valued law for EW-tableaux.
 
 ## Agent Commands

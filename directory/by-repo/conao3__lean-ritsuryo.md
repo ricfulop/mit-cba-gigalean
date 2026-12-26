@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `69` (out of `100` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/conao3__lean-ritsuryo.jsonl.gz` (1.0 KB)
 - **Upstream Git Size:** `2.73 MB` | **Stars:** `8` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-26T04:13:22Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-26T07:24:43Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

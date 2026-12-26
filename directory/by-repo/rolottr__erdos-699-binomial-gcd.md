@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `255cacfac9b689398ca11098fa3a5b2fd1861937`
 - **Formal Proof Files:** `13` (out of `31` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rolottr__erdos-699-binomial-gcd.jsonl.gz` (336 B)
-- **Upstream Git Size:** `165.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `206.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-26T06:06:47Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Uniform Prime-Divisor Families, Index-3 Covered Families and Exact Upstream Reductions for Erdős Problem #699.
 

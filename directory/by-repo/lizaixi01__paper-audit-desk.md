@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lizaixi01/paper-audit-desk
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `11e54bc4b00864d9ab0ea638a1698cd6d734dd61`
+- **Pinned Commit (`main`):** `fcab7226ba71f58a650382e0c49be9385b7ff062`
 - **Formal Proof Files:** `8,988` (out of `9,499` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lizaixi01__paper-audit-desk.jsonl.gz` (54.5 KB)
 - **Upstream Git Size:** `2.40 GB` | **Stars:** `10` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T06:18:24Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T07:29:37Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch lizaixi01/paper-audit-desk --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/Audit/A1503.lean`](https://github.com/lizaixi01/paper-audit-desk/blob/11e54bc4b00864d9ab0ea638a1698cd6d734dd61/lean/Audit/A1503.lean)
-- `tactics-meta-infrastructure`: [`lean/Audit/A1504.lean`](https://github.com/lizaixi01/paper-audit-desk/blob/11e54bc4b00864d9ab0ea638a1698cd6d734dd61/lean/Audit/A1504.lean)
-- `tactics-meta-infrastructure`: [`lean/Audit/A1561.lean`](https://github.com/lizaixi01/paper-audit-desk/blob/11e54bc4b00864d9ab0ea638a1698cd6d734dd61/lean/Audit/A1561.lean)
+- `tactics-meta-infrastructure`: [`lean/Audit/A1503.lean`](https://github.com/lizaixi01/paper-audit-desk/blob/fcab7226ba71f58a650382e0c49be9385b7ff062/lean/Audit/A1503.lean)
+- `tactics-meta-infrastructure`: [`lean/Audit/A1504.lean`](https://github.com/lizaixi01/paper-audit-desk/blob/fcab7226ba71f58a650382e0c49be9385b7ff062/lean/Audit/A1504.lean)
+- `tactics-meta-infrastructure`: [`lean/Audit/A1561.lean`](https://github.com/lizaixi01/paper-audit-desk/blob/fcab7226ba71f58a650382e0c49be9385b7ff062/lean/Audit/A1561.lean)

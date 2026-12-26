@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `33979bbf56ec5a920122b5560d97e7b8795e2afe`
 - **Formal Proof Files:** `12` (out of `28` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rolottr__erdos-167-book-lemma.jsonl.gz` (323 B)
-- **Upstream Git Size:** `259.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `346.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-26T05:58:27Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Tuza's Inequality for Books over Triangle-Free Cores and for Graphs with Two Vertices Meeting Every Triangle in Lean 4: .
 

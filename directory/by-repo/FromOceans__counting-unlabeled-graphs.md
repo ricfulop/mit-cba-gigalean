@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/FromOceans/counting-unlabeled-graphs
 - **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9106937ab5813fa746a9b0764a8347bc9cdf4afb`
-- **Formal Proof Files:** `464` (out of `472` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/FromOceans__counting-unlabeled-graphs.jsonl.gz` (4.2 KB)
-- **Upstream Git Size:** `2.63 MB` | **Stars:** `3` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T06:18:16Z`
+- **Pinned Commit (`main`):** `e678efe551fe744b8ea078ed1acacabaa337d23c`
+- **Formal Proof Files:** `503` (out of `512` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/FromOceans__counting-unlabeled-graphs.jsonl.gz` (4.6 KB)
+- **Upstream Git Size:** `3.03 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T07:28:05Z`
 - **Notes:** Lean 4 formalization of the complexity of counting unlabeled graphs.
 
 ## Agent Commands
@@ -18,15 +18,15 @@ python3 scripts/gigalean.py fetch FromOceans/counting-unlabeled-graphs --dest .c
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 464 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 503 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `lean` | 464 |
+| `tactics-meta-infrastructure` | `lean` | 503 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/Audit.lean`](https://github.com/FromOceans/counting-unlabeled-graphs/blob/9106937ab5813fa746a9b0764a8347bc9cdf4afb/lean/Audit.lean)
-- `tactics-meta-infrastructure`: [`lean/GraphCounts.lean`](https://github.com/FromOceans/counting-unlabeled-graphs/blob/9106937ab5813fa746a9b0764a8347bc9cdf4afb/lean/GraphCounts.lean)
-- `tactics-meta-infrastructure`: [`lean/GraphCounts/AddressTrace.lean`](https://github.com/FromOceans/counting-unlabeled-graphs/blob/9106937ab5813fa746a9b0764a8347bc9cdf4afb/lean/GraphCounts/AddressTrace.lean)
+- `tactics-meta-infrastructure`: [`lean/Audit.lean`](https://github.com/FromOceans/counting-unlabeled-graphs/blob/e678efe551fe744b8ea078ed1acacabaa337d23c/lean/Audit.lean)
+- `tactics-meta-infrastructure`: [`lean/GraphCounts.lean`](https://github.com/FromOceans/counting-unlabeled-graphs/blob/e678efe551fe744b8ea078ed1acacabaa337d23c/lean/GraphCounts.lean)
+- `tactics-meta-infrastructure`: [`lean/GraphCounts/AddressTrace.lean`](https://github.com/FromOceans/counting-unlabeled-graphs/blob/e678efe551fe744b8ea078ed1acacabaa337d23c/lean/GraphCounts/AddressTrace.lean)
