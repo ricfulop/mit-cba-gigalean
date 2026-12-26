@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/IgnatiusPang/collatz-lean4-draft-manuscripts
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`lean_zulip`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a87f93851d23d9bb1e19da18fb2fa02db4fd0c84`
-- **Formal Proof Files:** `1,020` (out of `1,608` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/IgnatiusPang__collatz-lean4-draft-manuscripts.jsonl.gz` (21.5 KB)
+- **Pinned Commit (`main`):** `8008fe46bf7e5802071a6aa5a20cd133968b4443`
+- **Formal Proof Files:** `1,025` (out of `1,613` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/IgnatiusPang__collatz-lean4-draft-manuscripts.jsonl.gz` (21.6 KB)
 - **Upstream Git Size:** `35.86 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T04:49:51Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T06:48:17Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Machine Learning for Theorem Proving).
 
 ## Agent Commands
@@ -18,8 +18,8 @@ python3 scripts/gigalean.py fetch IgnatiusPang/collatz-lean4-draft-manuscripts -
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`number-theory`](../by-domain/number-theory.md) | 907 |
-| [`analysis`](../by-domain/analysis.md) | 64 |
+| [`number-theory`](../by-domain/number-theory.md) | 911 |
+| [`analysis`](../by-domain/analysis.md) | 65 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 16 |
 | [`information-game-theory`](../by-domain/information-game-theory.md) | 6 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 6 |
@@ -36,10 +36,10 @@ python3 scripts/gigalean.py fetch IgnatiusPang/collatz-lean4-draft-manuscripts -
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `number-theory` | `stern-brocot-delta2-cycles` | 780 |
-| `number-theory` | `post-tao-density-bridge` | 127 |
+| `number-theory` | `stern-brocot-delta2-cycles` | 781 |
+| `number-theory` | `post-tao-density-bridge` | 130 |
 | `analysis` | `stern-brocot-delta2-cycles` | 48 |
-| `analysis` | `post-tao-density-bridge` | 16 |
+| `analysis` | `post-tao-density-bridge` | 17 |
 | `tensors-ml-gpu` | `stern-brocot-delta2-cycles` | 10 |
 | `tensors-ml-gpu` | `post-tao-density-bridge` | 6 |
 | `information-game-theory` | `post-tao-density-bridge` | 6 |
@@ -57,21 +57,21 @@ python3 scripts/gigalean.py fetch IgnatiusPang/collatz-lean4-draft-manuscripts -
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`post-tao-density-bridge/lean4/PostTaoBridge/UnconditionalPolynomialNaturalDensity.lean`](https://github.com/IgnatiusPang/collatz-lean4-draft-manuscripts/blob/a87f93851d23d9bb1e19da18fb2fa02db4fd0c84/post-tao-density-bridge/lean4/PostTaoBridge/UnconditionalPolynomialNaturalDensity.lean)
-- `analysis`: [`post-tao-density-bridge/lean4/PostTaoBridge/DoubleExpStationaryLp.lean`](https://github.com/IgnatiusPang/collatz-lean4-draft-manuscripts/blob/a87f93851d23d9bb1e19da18fb2fa02db4fd0c84/post-tao-density-bridge/lean4/PostTaoBridge/DoubleExpStationaryLp.lean)
-- `analysis`: [`post-tao-density-bridge/lean4/PostTaoBridge/DynamicalTauberianWeightAbsorption.lean`](https://github.com/IgnatiusPang/collatz-lean4-draft-manuscripts/blob/a87f93851d23d9bb1e19da18fb2fa02db4fd0c84/post-tao-density-bridge/lean4/PostTaoBridge/DynamicalTauberianWeightAbsorption.lean)
-- `analysis`: [`post-tao-density-bridge/lean4/PostTaoBridge/DynamicalTauberianWindowCore.lean`](https://github.com/IgnatiusPang/collatz-lean4-draft-manuscripts/blob/a87f93851d23d9bb1e19da18fb2fa02db4fd0c84/post-tao-density-bridge/lean4/PostTaoBridge/DynamicalTauberianWindowCore.lean)
-- `combinatorics`: [`post-tao-density-bridge/lean4/PostTaoBridge/SyracuseFixedSliceCombinatoricsBase.lean`](https://github.com/IgnatiusPang/collatz-lean4-draft-manuscripts/blob/a87f93851d23d9bb1e19da18fb2fa02db4fd0c84/post-tao-density-bridge/lean4/PostTaoBridge/SyracuseFixedSliceCombinatoricsBase.lean)
-- `computer-science-verification`: [`post-tao-density-bridge/lean4/PostTaoBridge/KappaOnePlusEpsCycleCompression.lean`](https://github.com/IgnatiusPang/collatz-lean4-draft-manuscripts/blob/a87f93851d23d9bb1e19da18fb2fa02db4fd0c84/post-tao-density-bridge/lean4/PostTaoBridge/KappaOnePlusEpsCycleCompression.lean)
-- `geometry-topology`: [`post-tao-density-bridge/lean4/PostTaoBridge/ProjectiveLiftMultiScaleDecayBridge.lean`](https://github.com/IgnatiusPang/collatz-lean4-draft-manuscripts/blob/a87f93851d23d9bb1e19da18fb2fa02db4fd0c84/post-tao-density-bridge/lean4/PostTaoBridge/ProjectiveLiftMultiScaleDecayBridge.lean)
-- `geometry-topology`: [`post-tao-density-bridge/lean4/PostTaoBridge/ProjectiveRenewalMixtureBase.lean`](https://github.com/IgnatiusPang/collatz-lean4-draft-manuscripts/blob/a87f93851d23d9bb1e19da18fb2fa02db4fd0c84/post-tao-density-bridge/lean4/PostTaoBridge/ProjectiveRenewalMixtureBase.lean)
-- `geometry-topology`: [`post-tao-density-bridge/lean4/PostTaoBridge/ProjectiveTopTritBase.lean`](https://github.com/IgnatiusPang/collatz-lean4-draft-manuscripts/blob/a87f93851d23d9bb1e19da18fb2fa02db4fd0c84/post-tao-density-bridge/lean4/PostTaoBridge/ProjectiveTopTritBase.lean)
-- `hardware-circuits-zk`: [`stern-brocot-delta2-cycles/lean4/CollatzAnalytic/BitAdderPolytopeFormalModelBase.lean`](https://github.com/IgnatiusPang/collatz-lean4-draft-manuscripts/blob/a87f93851d23d9bb1e19da18fb2fa02db4fd0c84/stern-brocot-delta2-cycles/lean4/CollatzAnalytic/BitAdderPolytopeFormalModelBase.lean)
-- `hardware-circuits-zk`: [`stern-brocot-delta2-cycles/lean4/CollatzAnalytic/BitAdderPolytopeSoundnessBase.lean`](https://github.com/IgnatiusPang/collatz-lean4-draft-manuscripts/blob/a87f93851d23d9bb1e19da18fb2fa02db4fd0c84/stern-brocot-delta2-cycles/lean4/CollatzAnalytic/BitAdderPolytopeSoundnessBase.lean)
-- `hardware-circuits-zk`: [`stern-brocot-delta2-cycles/lean4/CollatzAnalytic/BroxCircuitLogCascade.lean`](https://github.com/IgnatiusPang/collatz-lean4-draft-manuscripts/blob/a87f93851d23d9bb1e19da18fb2fa02db4fd0c84/stern-brocot-delta2-cycles/lean4/CollatzAnalytic/BroxCircuitLogCascade.lean)
-- `information-game-theory`: [`post-tao-density-bridge/lean4/PostTaoBridge/CondEntropyCarryFlattening.lean`](https://github.com/IgnatiusPang/collatz-lean4-draft-manuscripts/blob/a87f93851d23d9bb1e19da18fb2fa02db4fd0c84/post-tao-density-bridge/lean4/PostTaoBridge/CondEntropyCarryFlattening.lean)
-- `information-game-theory`: [`post-tao-density-bridge/lean4/PostTaoBridge/CycleWordEntropyAnnihilation.lean`](https://github.com/IgnatiusPang/collatz-lean4-draft-manuscripts/blob/a87f93851d23d9bb1e19da18fb2fa02db4fd0c84/post-tao-density-bridge/lean4/PostTaoBridge/CycleWordEntropyAnnihilation.lean)
-- `information-game-theory`: [`post-tao-density-bridge/lean4/PostTaoBridge/FiniteCondEntropyCore.lean`](https://github.com/IgnatiusPang/collatz-lean4-draft-manuscripts/blob/a87f93851d23d9bb1e19da18fb2fa02db4fd0c84/post-tao-density-bridge/lean4/PostTaoBridge/FiniteCondEntropyCore.lean)
-- `measure-dynamics`: [`post-tao-density-bridge/lean4/PostTaoBridge/ErgodicStoppingWindowCore.lean`](https://github.com/IgnatiusPang/collatz-lean4-draft-manuscripts/blob/a87f93851d23d9bb1e19da18fb2fa02db4fd0c84/post-tao-density-bridge/lean4/PostTaoBridge/ErgodicStoppingWindowCore.lean)
-- `measure-dynamics`: [`post-tao-density-bridge/lean4/PostTaoBridge/ExactErgodicStoppingTimeLaw.lean`](https://github.com/IgnatiusPang/collatz-lean4-draft-manuscripts/blob/a87f93851d23d9bb1e19da18fb2fa02db4fd0c84/post-tao-density-bridge/lean4/PostTaoBridge/ExactErgodicStoppingTimeLaw.lean)
-- `measure-dynamics`: [`post-tao-density-bridge/lean4/PostTaoBridge/QuantitativeErgodicNaturalDensityRateCore.lean`](https://github.com/IgnatiusPang/collatz-lean4-draft-manuscripts/blob/a87f93851d23d9bb1e19da18fb2fa02db4fd0c84/post-tao-density-bridge/lean4/PostTaoBridge/QuantitativeErgodicNaturalDensityRateCore.lean)
+- `algebra`: [`post-tao-density-bridge/lean4/PostTaoBridge/UnconditionalPolynomialNaturalDensity.lean`](https://github.com/IgnatiusPang/collatz-lean4-draft-manuscripts/blob/8008fe46bf7e5802071a6aa5a20cd133968b4443/post-tao-density-bridge/lean4/PostTaoBridge/UnconditionalPolynomialNaturalDensity.lean)
+- `analysis`: [`post-tao-density-bridge/lean4/PostTaoBridge/DoubleExpStationaryLp.lean`](https://github.com/IgnatiusPang/collatz-lean4-draft-manuscripts/blob/8008fe46bf7e5802071a6aa5a20cd133968b4443/post-tao-density-bridge/lean4/PostTaoBridge/DoubleExpStationaryLp.lean)
+- `analysis`: [`post-tao-density-bridge/lean4/PostTaoBridge/DynamicalTauberianWeightAbsorption.lean`](https://github.com/IgnatiusPang/collatz-lean4-draft-manuscripts/blob/8008fe46bf7e5802071a6aa5a20cd133968b4443/post-tao-density-bridge/lean4/PostTaoBridge/DynamicalTauberianWeightAbsorption.lean)
+- `analysis`: [`post-tao-density-bridge/lean4/PostTaoBridge/DynamicalTauberianWindowCore.lean`](https://github.com/IgnatiusPang/collatz-lean4-draft-manuscripts/blob/8008fe46bf7e5802071a6aa5a20cd133968b4443/post-tao-density-bridge/lean4/PostTaoBridge/DynamicalTauberianWindowCore.lean)
+- `combinatorics`: [`post-tao-density-bridge/lean4/PostTaoBridge/SyracuseFixedSliceCombinatoricsBase.lean`](https://github.com/IgnatiusPang/collatz-lean4-draft-manuscripts/blob/8008fe46bf7e5802071a6aa5a20cd133968b4443/post-tao-density-bridge/lean4/PostTaoBridge/SyracuseFixedSliceCombinatoricsBase.lean)
+- `computer-science-verification`: [`post-tao-density-bridge/lean4/PostTaoBridge/KappaOnePlusEpsCycleCompression.lean`](https://github.com/IgnatiusPang/collatz-lean4-draft-manuscripts/blob/8008fe46bf7e5802071a6aa5a20cd133968b4443/post-tao-density-bridge/lean4/PostTaoBridge/KappaOnePlusEpsCycleCompression.lean)
+- `geometry-topology`: [`post-tao-density-bridge/lean4/PostTaoBridge/ProjectiveLiftMultiScaleDecayBridge.lean`](https://github.com/IgnatiusPang/collatz-lean4-draft-manuscripts/blob/8008fe46bf7e5802071a6aa5a20cd133968b4443/post-tao-density-bridge/lean4/PostTaoBridge/ProjectiveLiftMultiScaleDecayBridge.lean)
+- `geometry-topology`: [`post-tao-density-bridge/lean4/PostTaoBridge/ProjectiveRenewalMixtureBase.lean`](https://github.com/IgnatiusPang/collatz-lean4-draft-manuscripts/blob/8008fe46bf7e5802071a6aa5a20cd133968b4443/post-tao-density-bridge/lean4/PostTaoBridge/ProjectiveRenewalMixtureBase.lean)
+- `geometry-topology`: [`post-tao-density-bridge/lean4/PostTaoBridge/ProjectiveTopTritBase.lean`](https://github.com/IgnatiusPang/collatz-lean4-draft-manuscripts/blob/8008fe46bf7e5802071a6aa5a20cd133968b4443/post-tao-density-bridge/lean4/PostTaoBridge/ProjectiveTopTritBase.lean)
+- `hardware-circuits-zk`: [`stern-brocot-delta2-cycles/lean4/CollatzAnalytic/BitAdderPolytopeFormalModelBase.lean`](https://github.com/IgnatiusPang/collatz-lean4-draft-manuscripts/blob/8008fe46bf7e5802071a6aa5a20cd133968b4443/stern-brocot-delta2-cycles/lean4/CollatzAnalytic/BitAdderPolytopeFormalModelBase.lean)
+- `hardware-circuits-zk`: [`stern-brocot-delta2-cycles/lean4/CollatzAnalytic/BitAdderPolytopeSoundnessBase.lean`](https://github.com/IgnatiusPang/collatz-lean4-draft-manuscripts/blob/8008fe46bf7e5802071a6aa5a20cd133968b4443/stern-brocot-delta2-cycles/lean4/CollatzAnalytic/BitAdderPolytopeSoundnessBase.lean)
+- `hardware-circuits-zk`: [`stern-brocot-delta2-cycles/lean4/CollatzAnalytic/BroxCircuitLogCascade.lean`](https://github.com/IgnatiusPang/collatz-lean4-draft-manuscripts/blob/8008fe46bf7e5802071a6aa5a20cd133968b4443/stern-brocot-delta2-cycles/lean4/CollatzAnalytic/BroxCircuitLogCascade.lean)
+- `information-game-theory`: [`post-tao-density-bridge/lean4/PostTaoBridge/CondEntropyCarryFlattening.lean`](https://github.com/IgnatiusPang/collatz-lean4-draft-manuscripts/blob/8008fe46bf7e5802071a6aa5a20cd133968b4443/post-tao-density-bridge/lean4/PostTaoBridge/CondEntropyCarryFlattening.lean)
+- `information-game-theory`: [`post-tao-density-bridge/lean4/PostTaoBridge/CycleWordEntropyAnnihilation.lean`](https://github.com/IgnatiusPang/collatz-lean4-draft-manuscripts/blob/8008fe46bf7e5802071a6aa5a20cd133968b4443/post-tao-density-bridge/lean4/PostTaoBridge/CycleWordEntropyAnnihilation.lean)
+- `information-game-theory`: [`post-tao-density-bridge/lean4/PostTaoBridge/FiniteCondEntropyCore.lean`](https://github.com/IgnatiusPang/collatz-lean4-draft-manuscripts/blob/8008fe46bf7e5802071a6aa5a20cd133968b4443/post-tao-density-bridge/lean4/PostTaoBridge/FiniteCondEntropyCore.lean)
+- `measure-dynamics`: [`post-tao-density-bridge/lean4/PostTaoBridge/ErgodicStoppingWindowCore.lean`](https://github.com/IgnatiusPang/collatz-lean4-draft-manuscripts/blob/8008fe46bf7e5802071a6aa5a20cd133968b4443/post-tao-density-bridge/lean4/PostTaoBridge/ErgodicStoppingWindowCore.lean)
+- `measure-dynamics`: [`post-tao-density-bridge/lean4/PostTaoBridge/ExactErgodicStoppingTimeLaw.lean`](https://github.com/IgnatiusPang/collatz-lean4-draft-manuscripts/blob/8008fe46bf7e5802071a6aa5a20cd133968b4443/post-tao-density-bridge/lean4/PostTaoBridge/ExactErgodicStoppingTimeLaw.lean)
+- `measure-dynamics`: [`post-tao-density-bridge/lean4/PostTaoBridge/QuantitativeErgodicNaturalDensityRateCore.lean`](https://github.com/IgnatiusPang/collatz-lean4-draft-manuscripts/blob/8008fe46bf7e5802071a6aa5a20cd133968b4443/post-tao-density-bridge/lean4/PostTaoBridge/QuantitativeErgodicNaturalDensityRateCore.lean)
