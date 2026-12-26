@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-26T06:30:55Z",
-  "reference_count": 2032,
+  "checked_at_utc": "2026-12-26T07:38:54Z",
+  "reference_count": 2227,
   "repositories": [
     {
       "full_name": "0thernes/erdos-142-atlas",
@@ -1091,7 +1091,7 @@
       "formal_files": 27952,
       "distinct_files": 27025,
       "source_files": 27025,
-      "failed_rechecks": 47
+      "failed_rechecks": 48
     },
     {
       "full_name": "hodge-computer/sextics",
