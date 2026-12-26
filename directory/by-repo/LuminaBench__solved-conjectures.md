@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/LuminaBench/solved-conjectures
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3095af08cf2189d8e494784f08906d47693f7c7d`
-- **Formal Proof Files:** `342` (out of `1,603` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/LuminaBench__solved-conjectures.jsonl.gz` (4.8 KB)
-- **Upstream Git Size:** `129.08 MB` | **Stars:** `27` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T00:21:31Z`
+- **Pinned Commit (`main`):** `f19616e17f8646116942c925ba02d8c33b18ae7f`
+- **Formal Proof Files:** `350` (out of `1,647` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/LuminaBench__solved-conjectures.jsonl.gz` (4.9 KB)
+- **Upstream Git Size:** `133.12 MB` | **Stars:** `27` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T21:31:03Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch LuminaBench/solved-conjectures --dest .cache/c
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 271 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 279 |
 | [`number-theory`](../by-domain/number-theory.md) | 26 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 22 |
 | [`algebra`](../by-domain/algebra.md) | 8 |
@@ -32,7 +32,7 @@ python3 scripts/gigalean.py fetch LuminaBench/solved-conjectures --dest .cache/c
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `solves` | 271 |
+| `tactics-meta-infrastructure` | `solves` | 279 |
 | `number-theory` | `solves` | 26 |
 | `combinatorics` | `solves` | 22 |
 | `algebra` | `solves` | 8 |
@@ -45,21 +45,21 @@ python3 scripts/gigalean.py fetch LuminaBench/solved-conjectures --dest .cache/c
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`solves/cover-ideal-gap/Proof.lean`](https://github.com/LuminaBench/solved-conjectures/blob/3095af08cf2189d8e494784f08906d47693f7c7d/solves/cover-ideal-gap/Proof.lean)
-- `algebra`: [`solves/cover-ideal-gap/Spec.lean`](https://github.com/LuminaBench/solved-conjectures/blob/3095af08cf2189d8e494784f08906d47693f7c7d/solves/cover-ideal-gap/Spec.lean)
-- `algebra`: [`solves/path-polynomial-extrema/Proof.lean`](https://github.com/LuminaBench/solved-conjectures/blob/3095af08cf2189d8e494784f08906d47693f7c7d/solves/path-polynomial-extrema/Proof.lean)
-- `algebraic-geometry`: [`solves/lunar-divisor-inequality/Proof.lean`](https://github.com/LuminaBench/solved-conjectures/blob/3095af08cf2189d8e494784f08906d47693f7c7d/solves/lunar-divisor-inequality/Proof.lean)
-- `algebraic-geometry`: [`solves/lunar-divisor-inequality/Spec.lean`](https://github.com/LuminaBench/solved-conjectures/blob/3095af08cf2189d8e494784f08906d47693f7c7d/solves/lunar-divisor-inequality/Spec.lean)
-- `analysis`: [`solves/semigroup-majority/Proof.lean`](https://github.com/LuminaBench/solved-conjectures/blob/3095af08cf2189d8e494784f08906d47693f7c7d/solves/semigroup-majority/Proof.lean)
-- `analysis`: [`solves/semigroup-majority/Spec.lean`](https://github.com/LuminaBench/solved-conjectures/blob/3095af08cf2189d8e494784f08906d47693f7c7d/solves/semigroup-majority/Spec.lean)
-- `analysis`: [`solves/spectral-rank-bounds/Proof.lean`](https://github.com/LuminaBench/solved-conjectures/blob/3095af08cf2189d8e494784f08906d47693f7c7d/solves/spectral-rank-bounds/Proof.lean)
-- `category-theory`: [`solves/blanchet-sadri-chen-hawes-abelian-borders/Proof.lean`](https://github.com/LuminaBench/solved-conjectures/blob/3095af08cf2189d8e494784f08906d47693f7c7d/solves/blanchet-sadri-chen-hawes-abelian-borders/Proof.lean)
-- `category-theory`: [`solves/blanchet-sadri-chen-hawes-abelian-borders/Spec.lean`](https://github.com/LuminaBench/solved-conjectures/blob/3095af08cf2189d8e494784f08906d47693f7c7d/solves/blanchet-sadri-chen-hawes-abelian-borders/Spec.lean)
-- `combinatorics`: [`solves/ho-bipartite-expansion/Proof.lean`](https://github.com/LuminaBench/solved-conjectures/blob/3095af08cf2189d8e494784f08906d47693f7c7d/solves/ho-bipartite-expansion/Proof.lean)
-- `combinatorics`: [`solves/ho-bipartite-expansion/Spec.lean`](https://github.com/LuminaBench/solved-conjectures/blob/3095af08cf2189d8e494784f08906d47693f7c7d/solves/ho-bipartite-expansion/Spec.lean)
-- `combinatorics`: [`solves/kendrick-young-graph-cyclic-family/Proof.lean`](https://github.com/LuminaBench/solved-conjectures/blob/3095af08cf2189d8e494784f08906d47693f7c7d/solves/kendrick-young-graph-cyclic-family/Proof.lean)
-- `information-game-theory`: [`solves/linewise-game-periods/Proof.lean`](https://github.com/LuminaBench/solved-conjectures/blob/3095af08cf2189d8e494784f08906d47693f7c7d/solves/linewise-game-periods/Proof.lean)
-- `information-game-theory`: [`solves/linewise-game-periods/Spec.lean`](https://github.com/LuminaBench/solved-conjectures/blob/3095af08cf2189d8e494784f08906d47693f7c7d/solves/linewise-game-periods/Spec.lean)
-- `linear-representation`: [`solves/digit-sum-frobenius-v2/Proof.lean`](https://github.com/LuminaBench/solved-conjectures/blob/3095af08cf2189d8e494784f08906d47693f7c7d/solves/digit-sum-frobenius-v2/Proof.lean)
-- `linear-representation`: [`solves/digit-sum-frobenius-v2/Spec.lean`](https://github.com/LuminaBench/solved-conjectures/blob/3095af08cf2189d8e494784f08906d47693f7c7d/solves/digit-sum-frobenius-v2/Spec.lean)
-- `linear-representation`: [`solves/heisenberg-distance-clt/Proof.lean`](https://github.com/LuminaBench/solved-conjectures/blob/3095af08cf2189d8e494784f08906d47693f7c7d/solves/heisenberg-distance-clt/Proof.lean)
+- `algebra`: [`solves/cover-ideal-gap/Proof.lean`](https://github.com/LuminaBench/solved-conjectures/blob/f19616e17f8646116942c925ba02d8c33b18ae7f/solves/cover-ideal-gap/Proof.lean)
+- `algebra`: [`solves/cover-ideal-gap/Spec.lean`](https://github.com/LuminaBench/solved-conjectures/blob/f19616e17f8646116942c925ba02d8c33b18ae7f/solves/cover-ideal-gap/Spec.lean)
+- `algebra`: [`solves/path-polynomial-extrema/Proof.lean`](https://github.com/LuminaBench/solved-conjectures/blob/f19616e17f8646116942c925ba02d8c33b18ae7f/solves/path-polynomial-extrema/Proof.lean)
+- `algebraic-geometry`: [`solves/lunar-divisor-inequality/Proof.lean`](https://github.com/LuminaBench/solved-conjectures/blob/f19616e17f8646116942c925ba02d8c33b18ae7f/solves/lunar-divisor-inequality/Proof.lean)
+- `algebraic-geometry`: [`solves/lunar-divisor-inequality/Spec.lean`](https://github.com/LuminaBench/solved-conjectures/blob/f19616e17f8646116942c925ba02d8c33b18ae7f/solves/lunar-divisor-inequality/Spec.lean)
+- `analysis`: [`solves/semigroup-majority/Proof.lean`](https://github.com/LuminaBench/solved-conjectures/blob/f19616e17f8646116942c925ba02d8c33b18ae7f/solves/semigroup-majority/Proof.lean)
+- `analysis`: [`solves/semigroup-majority/Spec.lean`](https://github.com/LuminaBench/solved-conjectures/blob/f19616e17f8646116942c925ba02d8c33b18ae7f/solves/semigroup-majority/Spec.lean)
+- `analysis`: [`solves/spectral-rank-bounds/Proof.lean`](https://github.com/LuminaBench/solved-conjectures/blob/f19616e17f8646116942c925ba02d8c33b18ae7f/solves/spectral-rank-bounds/Proof.lean)
+- `category-theory`: [`solves/blanchet-sadri-chen-hawes-abelian-borders/Proof.lean`](https://github.com/LuminaBench/solved-conjectures/blob/f19616e17f8646116942c925ba02d8c33b18ae7f/solves/blanchet-sadri-chen-hawes-abelian-borders/Proof.lean)
+- `category-theory`: [`solves/blanchet-sadri-chen-hawes-abelian-borders/Spec.lean`](https://github.com/LuminaBench/solved-conjectures/blob/f19616e17f8646116942c925ba02d8c33b18ae7f/solves/blanchet-sadri-chen-hawes-abelian-borders/Spec.lean)
+- `combinatorics`: [`solves/ho-bipartite-expansion/Proof.lean`](https://github.com/LuminaBench/solved-conjectures/blob/f19616e17f8646116942c925ba02d8c33b18ae7f/solves/ho-bipartite-expansion/Proof.lean)
+- `combinatorics`: [`solves/ho-bipartite-expansion/Spec.lean`](https://github.com/LuminaBench/solved-conjectures/blob/f19616e17f8646116942c925ba02d8c33b18ae7f/solves/ho-bipartite-expansion/Spec.lean)
+- `combinatorics`: [`solves/kendrick-young-graph-cyclic-family/Proof.lean`](https://github.com/LuminaBench/solved-conjectures/blob/f19616e17f8646116942c925ba02d8c33b18ae7f/solves/kendrick-young-graph-cyclic-family/Proof.lean)
+- `information-game-theory`: [`solves/linewise-game-periods/Proof.lean`](https://github.com/LuminaBench/solved-conjectures/blob/f19616e17f8646116942c925ba02d8c33b18ae7f/solves/linewise-game-periods/Proof.lean)
+- `information-game-theory`: [`solves/linewise-game-periods/Spec.lean`](https://github.com/LuminaBench/solved-conjectures/blob/f19616e17f8646116942c925ba02d8c33b18ae7f/solves/linewise-game-periods/Spec.lean)
+- `linear-representation`: [`solves/digit-sum-frobenius-v2/Proof.lean`](https://github.com/LuminaBench/solved-conjectures/blob/f19616e17f8646116942c925ba02d8c33b18ae7f/solves/digit-sum-frobenius-v2/Proof.lean)
+- `linear-representation`: [`solves/digit-sum-frobenius-v2/Spec.lean`](https://github.com/LuminaBench/solved-conjectures/blob/f19616e17f8646116942c925ba02d8c33b18ae7f/solves/digit-sum-frobenius-v2/Spec.lean)
+- `linear-representation`: [`solves/heisenberg-distance-clt/Proof.lean`](https://github.com/LuminaBench/solved-conjectures/blob/f19616e17f8646116942c925ba02d8c33b18ae7f/solves/heisenberg-distance-clt/Proof.lean)

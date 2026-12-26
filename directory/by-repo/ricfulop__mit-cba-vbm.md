@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ricfulop/mit-cba-vbm
 - **Tier:** [`mit-cba`](../by-tier/mit-cba.md) | **Trust:** `verified_core` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8d7a159d32fc16ead2b71a077c91de64e5651e43`
+- **Pinned Commit (`main`):** `c41428d9cc4ada3cb68df439674b7bab28e06e3a`
 - **Formal Proof Files:** `96` (out of `727` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ricfulop__mit-cba-vbm.jsonl.gz` (2.1 KB)
-- **Upstream Git Size:** `21.48 MB` | **Stars:** `0` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T20:18:30Z`
+- **Upstream Git Size:** `21.52 MB` | **Stars:** `0` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T21:19:01Z`
 - **Notes:** Verified Block Models (VBM): canonical v10 Lean 4.37.1 inference daemons (inference/v10/lean_v8/) and all 89 interactive VBM & MIT CBA Innovation demos (543 kernel-verified Lean 4.37.1 theorems in lean_demos/, live at https://vbm.gigalean.org).
 
 ## Agent Commands
@@ -42,21 +42,21 @@ python3 scripts/gigalean.py fetch ricfulop/mit-cba-vbm --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `ai-provers-benchmarks`: [`inference/v10/lean_v8/VbmV8.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/inference/v10/lean_v8/VbmV8.lean)
-- `ai-provers-benchmarks`: [`inference/v10/lean_v8/VbmV8/AuditCore.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/inference/v10/lean_v8/VbmV8/AuditCore.lean)
-- `ai-provers-benchmarks`: [`inference/v10/lean_v8/VbmV8/AuditDaemon.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/inference/v10/lean_v8/VbmV8/AuditDaemon.lean)
-- `computer-science-verification`: [`lean_demos/cba_innovations/CbaAqufpZeptojoule.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/cba_innovations/CbaAqufpZeptojoule.lean)
-- `computer-science-verification`: [`lean_demos/cba_innovations/CbaAsynchronousLogicAutomata.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/cba_innovations/CbaAsynchronousLogicAutomata.lean)
-- `computer-science-verification`: [`lean_demos/cba_innovations/CbaDigitalMaterials.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/cba_innovations/CbaDigitalMaterials.lean)
-- `hardware-circuits-zk`: [`lean_demos/hardware/HwFifoDepth.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/hardware/HwFifoDepth.lean)
-- `hardware-circuits-zk`: [`lean_demos/hardware/HwPowerRailDrop.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/hardware/HwPowerRailDrop.lean)
-- `hardware-circuits-zk`: [`lean_demos/hardware/HwStaTiming.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/hardware/HwStaTiming.lean)
-- `materials-science-mechanics`: [`lean_demos/aerospace/AeroAtcSeparation.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/aerospace/AeroAtcSeparation.lean)
-- `materials-science-mechanics`: [`lean_demos/aerospace/AeroCobotIso.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/aerospace/AeroCobotIso.lean)
-- `materials-science-mechanics`: [`lean_demos/aerospace/AeroDroneHeadwind.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/aerospace/AeroDroneHeadwind.lean)
-- `optimization-numerical`: [`lean_demos/biomed/BioBloodBank.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/biomed/BioBloodBank.lean)
-- `optimization-numerical`: [`lean_demos/biomed/BioInfusionPump.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/biomed/BioInfusionPump.lean)
-- `optimization-numerical`: [`lean_demos/biomed/BioPacemakerRate.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/biomed/BioPacemakerRate.lean)
-- `theoretical-physics-quantum-gravity`: [`lean_demos/physics/PhysBellChsh.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/physics/PhysBellChsh.lean)
-- `theoretical-physics-quantum-gravity`: [`lean_demos/physics/PhysCarnotThermo.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/physics/PhysCarnotThermo.lean)
-- `theoretical-physics-quantum-gravity`: [`lean_demos/physics/PhysCondensedSupercond.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/physics/PhysCondensedSupercond.lean)
+- `ai-provers-benchmarks`: [`inference/v10/lean_v8/VbmV8.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/c41428d9cc4ada3cb68df439674b7bab28e06e3a/inference/v10/lean_v8/VbmV8.lean)
+- `ai-provers-benchmarks`: [`inference/v10/lean_v8/VbmV8/AuditCore.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/c41428d9cc4ada3cb68df439674b7bab28e06e3a/inference/v10/lean_v8/VbmV8/AuditCore.lean)
+- `ai-provers-benchmarks`: [`inference/v10/lean_v8/VbmV8/AuditDaemon.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/c41428d9cc4ada3cb68df439674b7bab28e06e3a/inference/v10/lean_v8/VbmV8/AuditDaemon.lean)
+- `computer-science-verification`: [`lean_demos/cba_innovations/CbaAqufpZeptojoule.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/c41428d9cc4ada3cb68df439674b7bab28e06e3a/lean_demos/cba_innovations/CbaAqufpZeptojoule.lean)
+- `computer-science-verification`: [`lean_demos/cba_innovations/CbaAsynchronousLogicAutomata.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/c41428d9cc4ada3cb68df439674b7bab28e06e3a/lean_demos/cba_innovations/CbaAsynchronousLogicAutomata.lean)
+- `computer-science-verification`: [`lean_demos/cba_innovations/CbaDigitalMaterials.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/c41428d9cc4ada3cb68df439674b7bab28e06e3a/lean_demos/cba_innovations/CbaDigitalMaterials.lean)
+- `hardware-circuits-zk`: [`lean_demos/hardware/HwFifoDepth.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/c41428d9cc4ada3cb68df439674b7bab28e06e3a/lean_demos/hardware/HwFifoDepth.lean)
+- `hardware-circuits-zk`: [`lean_demos/hardware/HwPowerRailDrop.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/c41428d9cc4ada3cb68df439674b7bab28e06e3a/lean_demos/hardware/HwPowerRailDrop.lean)
+- `hardware-circuits-zk`: [`lean_demos/hardware/HwStaTiming.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/c41428d9cc4ada3cb68df439674b7bab28e06e3a/lean_demos/hardware/HwStaTiming.lean)
+- `materials-science-mechanics`: [`lean_demos/aerospace/AeroAtcSeparation.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/c41428d9cc4ada3cb68df439674b7bab28e06e3a/lean_demos/aerospace/AeroAtcSeparation.lean)
+- `materials-science-mechanics`: [`lean_demos/aerospace/AeroCobotIso.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/c41428d9cc4ada3cb68df439674b7bab28e06e3a/lean_demos/aerospace/AeroCobotIso.lean)
+- `materials-science-mechanics`: [`lean_demos/aerospace/AeroDroneHeadwind.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/c41428d9cc4ada3cb68df439674b7bab28e06e3a/lean_demos/aerospace/AeroDroneHeadwind.lean)
+- `optimization-numerical`: [`lean_demos/biomed/BioBloodBank.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/c41428d9cc4ada3cb68df439674b7bab28e06e3a/lean_demos/biomed/BioBloodBank.lean)
+- `optimization-numerical`: [`lean_demos/biomed/BioInfusionPump.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/c41428d9cc4ada3cb68df439674b7bab28e06e3a/lean_demos/biomed/BioInfusionPump.lean)
+- `optimization-numerical`: [`lean_demos/biomed/BioPacemakerRate.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/c41428d9cc4ada3cb68df439674b7bab28e06e3a/lean_demos/biomed/BioPacemakerRate.lean)
+- `theoretical-physics-quantum-gravity`: [`lean_demos/physics/PhysBellChsh.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/c41428d9cc4ada3cb68df439674b7bab28e06e3a/lean_demos/physics/PhysBellChsh.lean)
+- `theoretical-physics-quantum-gravity`: [`lean_demos/physics/PhysCarnotThermo.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/c41428d9cc4ada3cb68df439674b7bab28e06e3a/lean_demos/physics/PhysCarnotThermo.lean)
+- `theoretical-physics-quantum-gravity`: [`lean_demos/physics/PhysCondensedSupercond.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/c41428d9cc4ada3cb68df439674b7bab28e06e3a/lean_demos/physics/PhysCondensedSupercond.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `8c95743db43600d829d675bf3f8675be65e1ef10`
 - **Formal Proof Files:** `161` (out of `184` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/stat-lib__statlib.jsonl.gz` (2.5 KB)
-- **Upstream Git Size:** `743.0 KB` | **Stars:** `30` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `743.0 KB` | **Stars:** `31` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-03T06:53:29Z`
 - **Notes:** LEAN library supporting statistics formalization
 

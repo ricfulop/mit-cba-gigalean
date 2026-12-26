@@ -2,15 +2,15 @@
 
 Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scientific computing.
 
-- **Total Formal Files:** `81,401`
-- **Contributing Repositories:** `779`
+- **Total Formal Files:** `82,236`
+- **Contributing Repositories:** `820`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain optimization-numerical`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 7,766 | 348,276 | `a0acd89e` |
-| [`humanfia/math`](../by-repo/humanfia__math.md) | 5,976 | 336,571 | `c4085e59` |
+| [`humanfia/math`](../by-repo/humanfia__math.md) | 5,982 | 337,216 | `b0edcd2b` |
 | [`RBarish-UTokyo/Convex-Polyhedron-Edge-Unfolding-Complexity`](../by-repo/RBarish-UTokyo__Convex-Polyhedron-Edge-Unfolding-Complexity.md) | 3,920 | 4,113 | `24dfca43` |
 | [`k3nfalt/longtails`](../by-repo/k3nfalt__longtails.md) | 3,866 | 5,540 | `6dca8930` |
 | [`eunomia-bpf/bpf-benchmark`](../by-repo/eunomia-bpf__bpf-benchmark.md) | 3,695 | 4,160 | `ac59fa9a` |
@@ -21,12 +21,12 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | [`formal-math-library/quantum-topology`](../by-repo/formal-math-library__quantum-topology.md) | 2,334 | 356,344 | `4934c65b` |
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 2,127 | 38,418 | `35194a3e` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,792 | 175,187 | `7cbf7a0c` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,732 | 119,919 | `690662e8` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,732 | 122,011 | `173003fc` |
 | [`lean-dojo/FloatLib`](../by-repo/lean-dojo__FloatLib.md) | 1,732 | 2,380 | `fdbbf094` |
 | [`exaspec/leanexe`](../by-repo/exaspec__leanexe.md) | 1,668 | 6,456 | `390be4f5` |
 | [`competemath/tengoku`](../by-repo/competemath__tengoku.md) | 1,033 | 48,770 | `0f45cd93` |
 | [`artnoage/lean_for_optimal_transport`](../by-repo/artnoage__lean_for_optimal_transport.md) | 847 | 1,278 | `cb0ff45b` |
-| [`FractalDevTeam/Principia-Fractalis`](../by-repo/FractalDevTeam__Principia-Fractalis.md) | 781 | 11,206 | `e1486fa9` |
+| [`FractalDevTeam/Principia-Fractalis`](../by-repo/FractalDevTeam__Principia-Fractalis.md) | 781 | 11,206 | `816beab6` |
 | [`iroha1203/AlgebraicArchitectureTheoryV2`](../by-repo/iroha1203__AlgebraicArchitectureTheoryV2.md) | 741 | 13,927 | `009a53a5` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 720 | 43,827 | `f9d1bd91` |
 
@@ -49,22 +49,22 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | `Library` | 1,620 |
 | `Development` | 1,536 |
 | `FloatLib` | 1,535 |
-| `NumericalAnalysis` | 1,502 |
+| `NumericalAnalysis` | 1,507 |
 | `NLA` | 1,475 |
 | `ProofProject` | 1,161 |
 | `Tengoku` | 1,033 |
 
 ## Sample Indexed Modules
 
-- [`ricfulop/mit-cba-vbm` `lean_demos/biomed/BioBloodBank.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/biomed/BioBloodBank.lean)
-- [`ricfulop/mit-cba-vbm` `lean_demos/biomed/BioInfusionPump.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/biomed/BioInfusionPump.lean)
-- [`ricfulop/mit-cba-vbm` `lean_demos/biomed/BioPacemakerRate.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/biomed/BioPacemakerRate.lean)
-- [`ricfulop/mit-cba-vbm` `lean_demos/biomed/BioRadiotherapy.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/biomed/BioRadiotherapy.lean)
-- [`ricfulop/mit-cba-vbm` `lean_demos/biomed/BioRenalDosing.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/biomed/BioRenalDosing.lean)
-- [`ricfulop/mit-cba-vbm` `lean_demos/biomed/BioVentilatorPressure.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/biomed/BioVentilatorPressure.lean)
-- [`ricfulop/mit-cba-vbm` `lean_demos/gnc_orbital/GncAttitudeSlewCmg.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/gnc_orbital/GncAttitudeSlewCmg.lean)
-- [`ricfulop/mit-cba-vbm` `lean_demos/gnc_orbital/GncHohmannTransfer.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/gnc_orbital/GncHohmannTransfer.lean)
-- [`ricfulop/mit-cba-vbm` `lean_demos/gnc_orbital/GncIssRendezvousKoz.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/gnc_orbital/GncIssRendezvousKoz.lean)
-- [`ricfulop/mit-cba-vbm` `lean_demos/gnc_orbital/GncOrbitalConjunction.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/gnc_orbital/GncOrbitalConjunction.lean)
-- [`ricfulop/mit-cba-vbm` `lean_demos/gnc_orbital/GncPropNavIntercept.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/gnc_orbital/GncPropNavIntercept.lean)
-- [`ricfulop/mit-cba-vbm` `lean_demos/gnc_orbital/GncZermeloPoweredDescent.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/8d7a159d32fc16ead2b71a077c91de64e5651e43/lean_demos/gnc_orbital/GncZermeloPoweredDescent.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/biomed/BioBloodBank.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/c41428d9cc4ada3cb68df439674b7bab28e06e3a/lean_demos/biomed/BioBloodBank.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/biomed/BioInfusionPump.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/c41428d9cc4ada3cb68df439674b7bab28e06e3a/lean_demos/biomed/BioInfusionPump.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/biomed/BioPacemakerRate.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/c41428d9cc4ada3cb68df439674b7bab28e06e3a/lean_demos/biomed/BioPacemakerRate.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/biomed/BioRadiotherapy.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/c41428d9cc4ada3cb68df439674b7bab28e06e3a/lean_demos/biomed/BioRadiotherapy.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/biomed/BioRenalDosing.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/c41428d9cc4ada3cb68df439674b7bab28e06e3a/lean_demos/biomed/BioRenalDosing.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/biomed/BioVentilatorPressure.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/c41428d9cc4ada3cb68df439674b7bab28e06e3a/lean_demos/biomed/BioVentilatorPressure.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/gnc_orbital/GncAttitudeSlewCmg.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/c41428d9cc4ada3cb68df439674b7bab28e06e3a/lean_demos/gnc_orbital/GncAttitudeSlewCmg.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/gnc_orbital/GncHohmannTransfer.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/c41428d9cc4ada3cb68df439674b7bab28e06e3a/lean_demos/gnc_orbital/GncHohmannTransfer.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/gnc_orbital/GncIssRendezvousKoz.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/c41428d9cc4ada3cb68df439674b7bab28e06e3a/lean_demos/gnc_orbital/GncIssRendezvousKoz.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/gnc_orbital/GncOrbitalConjunction.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/c41428d9cc4ada3cb68df439674b7bab28e06e3a/lean_demos/gnc_orbital/GncOrbitalConjunction.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/gnc_orbital/GncPropNavIntercept.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/c41428d9cc4ada3cb68df439674b7bab28e06e3a/lean_demos/gnc_orbital/GncPropNavIntercept.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/gnc_orbital/GncZermeloPoweredDescent.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/c41428d9cc4ada3cb68df439674b7bab28e06e3a/lean_demos/gnc_orbital/GncZermeloPoweredDescent.lean)

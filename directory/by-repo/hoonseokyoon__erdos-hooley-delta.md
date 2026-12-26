@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `952` (out of `963` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hoonseokyoon__erdos-hooley-delta.jsonl.gz` (8.7 KB)
 - **Upstream Git Size:** `1.57 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-22T13:28:13Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-26T06:04:29Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Sharp orders of the Erdős–Hooley Δ-function and resolution of FGK Conjectures 1 and 2.
 
 ## Agent Commands

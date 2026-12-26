@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/carlok/diaz-modulus-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`lean_zulip`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `ac47318a7f4a4ad5ad06c085b76791a35cd0839e`
+- **Pinned Commit (`master`):** `5fbb7151c14defadf35c4d3a409aa21d6e38cfb4`
 - **Formal Proof Files:** `782` (out of `2,877` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/carlok__diaz-modulus-lean.jsonl.gz` (12.2 KB)
-- **Upstream Git Size:** `22.86 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-25T20:22:25Z`
+- **Upstream Git Size:** `22.87 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-25T21:09:28Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Machine Learning for Theorem Proving).
 
 ## Agent Commands
@@ -48,21 +48,21 @@ python3 scripts/gigalean.py fetch carlok/diaz-modulus-lean --dest .cache/checkou
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Diaz/Mirror/baker_number_field_basis.lean`](https://github.com/carlok/diaz-modulus-lean/blob/ac47318a7f4a4ad5ad06c085b76791a35cd0839e/Diaz/Mirror/baker_number_field_basis.lean)
-- `algebra`: [`Diaz/Mirror/boxHilb_torusIdeal.lean`](https://github.com/carlok/diaz-modulus-lean/blob/ac47318a7f4a4ad5ad06c085b76791a35cd0839e/Diaz/Mirror/boxHilb_torusIdeal.lean)
-- `algebra`: [`Diaz/Mirror/card_le_height_add_of_ringKrullDim_quotient_le.lean`](https://github.com/carlok/diaz-modulus-lean/blob/ac47318a7f4a4ad5ad06c085b76791a35cd0839e/Diaz/Mirror/card_le_height_add_of_ringKrullDim_quotient_le.lean)
-- `algebraic-geometry`: [`Diaz/Mirror/exists_fixed_scheme_of_not_two_by_three_configuration.lean`](https://github.com/carlok/diaz-modulus-lean/blob/ac47318a7f4a4ad5ad06c085b76791a35cd0839e/Diaz/Mirror/exists_fixed_scheme_of_not_two_by_three_configuration.lean)
-- `algebraic-geometry`: [`Diaz/Mirror/reflect_comp_add_const_image_fixed_scheme.lean`](https://github.com/carlok/diaz-modulus-lean/blob/ac47318a7f4a4ad5ad06c085b76791a35cd0839e/Diaz/Mirror/reflect_comp_add_const_image_fixed_scheme.lean)
-- `algebraic-geometry`: [`Diaz/Mirror/two_by_three_configuration_of_fixed_scheme_of_natDegree_eq.lean`](https://github.com/carlok/diaz-modulus-lean/blob/ac47318a7f4a4ad5ad06c085b76791a35cd0839e/Diaz/Mirror/two_by_three_configuration_of_fixed_scheme_of_natDegree_eq.lean)
-- `analysis`: [`Diaz/HilbertBox.lean`](https://github.com/carlok/diaz-modulus-lean/blob/ac47318a7f4a4ad5ad06c085b76791a35cd0839e/Diaz/HilbertBox.lean)
-- `analysis`: [`Diaz/HilbertSide.lean`](https://github.com/carlok/diaz-modulus-lean/blob/ac47318a7f4a4ad5ad06c085b76791a35cd0839e/Diaz/HilbertSide.lean)
-- `analysis`: [`Diaz/Mirror/boxHilb_hilbert_side.lean`](https://github.com/carlok/diaz-modulus-lean/blob/ac47318a7f4a4ad5ad06c085b76791a35cd0839e/Diaz/Mirror/boxHilb_hilbert_side.lean)
-- `combinatorics`: [`Diaz/Mirror/exp_monomials_deriv_lattice.lean`](https://github.com/carlok/diaz-modulus-lean/blob/ac47318a7f4a4ad5ad06c085b76791a35cd0839e/Diaz/Mirror/exp_monomials_deriv_lattice.lean)
-- `combinatorics`: [`Diaz/Mirror/rank_le_of_injOn_lattice.lean`](https://github.com/carlok/diaz-modulus-lean/blob/ac47318a7f4a4ad5ad06c085b76791a35cd0839e/Diaz/Mirror/rank_le_of_injOn_lattice.lean)
-- `computer-science-verification`: [`Diaz/Mirror/fv_lambda_squares.lean`](https://github.com/carlok/diaz-modulus-lean/blob/ac47318a7f4a4ad5ad06c085b76791a35cd0839e/Diaz/Mirror/fv_lambda_squares.lean)
-- `geometry-topology`: [`Diaz/Mirror/dalag_cor_12_23_affine.lean`](https://github.com/carlok/diaz-modulus-lean/blob/ac47318a7f4a4ad5ad06c085b76791a35cd0839e/Diaz/Mirror/dalag_cor_12_23_affine.lean)
-- `linear-representation`: [`Diaz/Mirror/aligned_norm_free_no_rational_log_matrix.lean`](https://github.com/carlok/diaz-modulus-lean/blob/ac47318a7f4a4ad5ad06c085b76791a35cd0839e/Diaz/Mirror/aligned_norm_free_no_rational_log_matrix.lean)
-- `linear-representation`: [`Diaz/Mirror/circle_point_config_constant_matrix_det_ne_zero.lean`](https://github.com/carlok/diaz-modulus-lean/blob/ac47318a7f4a4ad5ad06c085b76791a35cd0839e/Diaz/Mirror/circle_point_config_constant_matrix_det_ne_zero.lean)
-- `linear-representation`: [`Diaz/Mirror/dalag_prop_12_5_matrix.lean`](https://github.com/carlok/diaz-modulus-lean/blob/ac47318a7f4a4ad5ad06c085b76791a35cd0839e/Diaz/Mirror/dalag_prop_12_5_matrix.lean)
-- `number-theory`: [`Challenge.lean`](https://github.com/carlok/diaz-modulus-lean/blob/ac47318a7f4a4ad5ad06c085b76791a35cd0839e/Challenge.lean)
-- `number-theory`: [`Challenge/Multipliers.lean`](https://github.com/carlok/diaz-modulus-lean/blob/ac47318a7f4a4ad5ad06c085b76791a35cd0839e/Challenge/Multipliers.lean)
+- `algebra`: [`Diaz/Mirror/baker_number_field_basis.lean`](https://github.com/carlok/diaz-modulus-lean/blob/5fbb7151c14defadf35c4d3a409aa21d6e38cfb4/Diaz/Mirror/baker_number_field_basis.lean)
+- `algebra`: [`Diaz/Mirror/boxHilb_torusIdeal.lean`](https://github.com/carlok/diaz-modulus-lean/blob/5fbb7151c14defadf35c4d3a409aa21d6e38cfb4/Diaz/Mirror/boxHilb_torusIdeal.lean)
+- `algebra`: [`Diaz/Mirror/card_le_height_add_of_ringKrullDim_quotient_le.lean`](https://github.com/carlok/diaz-modulus-lean/blob/5fbb7151c14defadf35c4d3a409aa21d6e38cfb4/Diaz/Mirror/card_le_height_add_of_ringKrullDim_quotient_le.lean)
+- `algebraic-geometry`: [`Diaz/Mirror/exists_fixed_scheme_of_not_two_by_three_configuration.lean`](https://github.com/carlok/diaz-modulus-lean/blob/5fbb7151c14defadf35c4d3a409aa21d6e38cfb4/Diaz/Mirror/exists_fixed_scheme_of_not_two_by_three_configuration.lean)
+- `algebraic-geometry`: [`Diaz/Mirror/reflect_comp_add_const_image_fixed_scheme.lean`](https://github.com/carlok/diaz-modulus-lean/blob/5fbb7151c14defadf35c4d3a409aa21d6e38cfb4/Diaz/Mirror/reflect_comp_add_const_image_fixed_scheme.lean)
+- `algebraic-geometry`: [`Diaz/Mirror/two_by_three_configuration_of_fixed_scheme_of_natDegree_eq.lean`](https://github.com/carlok/diaz-modulus-lean/blob/5fbb7151c14defadf35c4d3a409aa21d6e38cfb4/Diaz/Mirror/two_by_three_configuration_of_fixed_scheme_of_natDegree_eq.lean)
+- `analysis`: [`Diaz/HilbertBox.lean`](https://github.com/carlok/diaz-modulus-lean/blob/5fbb7151c14defadf35c4d3a409aa21d6e38cfb4/Diaz/HilbertBox.lean)
+- `analysis`: [`Diaz/HilbertSide.lean`](https://github.com/carlok/diaz-modulus-lean/blob/5fbb7151c14defadf35c4d3a409aa21d6e38cfb4/Diaz/HilbertSide.lean)
+- `analysis`: [`Diaz/Mirror/boxHilb_hilbert_side.lean`](https://github.com/carlok/diaz-modulus-lean/blob/5fbb7151c14defadf35c4d3a409aa21d6e38cfb4/Diaz/Mirror/boxHilb_hilbert_side.lean)
+- `combinatorics`: [`Diaz/Mirror/exp_monomials_deriv_lattice.lean`](https://github.com/carlok/diaz-modulus-lean/blob/5fbb7151c14defadf35c4d3a409aa21d6e38cfb4/Diaz/Mirror/exp_monomials_deriv_lattice.lean)
+- `combinatorics`: [`Diaz/Mirror/rank_le_of_injOn_lattice.lean`](https://github.com/carlok/diaz-modulus-lean/blob/5fbb7151c14defadf35c4d3a409aa21d6e38cfb4/Diaz/Mirror/rank_le_of_injOn_lattice.lean)
+- `computer-science-verification`: [`Diaz/Mirror/fv_lambda_squares.lean`](https://github.com/carlok/diaz-modulus-lean/blob/5fbb7151c14defadf35c4d3a409aa21d6e38cfb4/Diaz/Mirror/fv_lambda_squares.lean)
+- `geometry-topology`: [`Diaz/Mirror/dalag_cor_12_23_affine.lean`](https://github.com/carlok/diaz-modulus-lean/blob/5fbb7151c14defadf35c4d3a409aa21d6e38cfb4/Diaz/Mirror/dalag_cor_12_23_affine.lean)
+- `linear-representation`: [`Diaz/Mirror/aligned_norm_free_no_rational_log_matrix.lean`](https://github.com/carlok/diaz-modulus-lean/blob/5fbb7151c14defadf35c4d3a409aa21d6e38cfb4/Diaz/Mirror/aligned_norm_free_no_rational_log_matrix.lean)
+- `linear-representation`: [`Diaz/Mirror/circle_point_config_constant_matrix_det_ne_zero.lean`](https://github.com/carlok/diaz-modulus-lean/blob/5fbb7151c14defadf35c4d3a409aa21d6e38cfb4/Diaz/Mirror/circle_point_config_constant_matrix_det_ne_zero.lean)
+- `linear-representation`: [`Diaz/Mirror/dalag_prop_12_5_matrix.lean`](https://github.com/carlok/diaz-modulus-lean/blob/5fbb7151c14defadf35c4d3a409aa21d6e38cfb4/Diaz/Mirror/dalag_prop_12_5_matrix.lean)
+- `number-theory`: [`Challenge.lean`](https://github.com/carlok/diaz-modulus-lean/blob/5fbb7151c14defadf35c4d3a409aa21d6e38cfb4/Challenge.lean)
+- `number-theory`: [`Challenge/Multipliers.lean`](https://github.com/carlok/diaz-modulus-lean/blob/5fbb7151c14defadf35c4d3a409aa21d6e38cfb4/Challenge/Multipliers.lean)

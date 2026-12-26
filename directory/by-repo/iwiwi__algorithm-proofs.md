@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/iwiwi/algorithm-proofs
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ec14c50ce77af55b171f402dd951498e9dc2e795`
+- **Pinned Commit (`main`):** `73ed7f69876a13fb5821001833d21c53cd9c2b50`
 - **Formal Proof Files:** `5,364` (out of `5,844` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/iwiwi__algorithm-proofs.jsonl.gz` (58.3 KB)
 - **Upstream Git Size:** `56.01 MB` | **Stars:** `6` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T09:26:44Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T03:09:38Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Comparison sorting with polynomially sublinear excess.
 
 ## Agent Commands
@@ -47,9 +47,9 @@ python3 scripts/gigalean.py fetch iwiwi/algorithm-proofs --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`07-Exact-dynamic-interval-scheduling-with-polylogarithmic-update-time/verify/DeviceCheck.lean`](https://github.com/iwiwi/algorithm-proofs/blob/ec14c50ce77af55b171f402dd951498e9dc2e795/07-Exact-dynamic-interval-scheduling-with-polylogarithmic-update-time/verify/DeviceCheck.lean)
-- `computer-science-verification`: [`07-Exact-dynamic-interval-scheduling-with-polylogarithmic-update-time/verify/FormatCheck.lean`](https://github.com/iwiwi/algorithm-proofs/blob/ec14c50ce77af55b171f402dd951498e9dc2e795/07-Exact-dynamic-interval-scheduling-with-polylogarithmic-update-time/verify/FormatCheck.lean)
-- `computer-science-verification`: [`07-Exact-dynamic-interval-scheduling-with-polylogarithmic-update-time/verify/ModelAudit.lean`](https://github.com/iwiwi/algorithm-proofs/blob/ec14c50ce77af55b171f402dd951498e9dc2e795/07-Exact-dynamic-interval-scheduling-with-polylogarithmic-update-time/verify/ModelAudit.lean)
-- `tactics-meta-infrastructure`: [`01-Comparison-sorting-with-polynomially-sublinear-excess/lean/Audit.lean`](https://github.com/iwiwi/algorithm-proofs/blob/ec14c50ce77af55b171f402dd951498e9dc2e795/01-Comparison-sorting-with-polynomially-sublinear-excess/lean/Audit.lean)
-- `tactics-meta-infrastructure`: [`01-Comparison-sorting-with-polynomially-sublinear-excess/lean/Challenge.lean`](https://github.com/iwiwi/algorithm-proofs/blob/ec14c50ce77af55b171f402dd951498e9dc2e795/01-Comparison-sorting-with-polynomially-sublinear-excess/lean/Challenge.lean)
-- `tactics-meta-infrastructure`: [`01-Comparison-sorting-with-polynomially-sublinear-excess/lean/Demo.lean`](https://github.com/iwiwi/algorithm-proofs/blob/ec14c50ce77af55b171f402dd951498e9dc2e795/01-Comparison-sorting-with-polynomially-sublinear-excess/lean/Demo.lean)
+- `computer-science-verification`: [`07-Exact-dynamic-interval-scheduling-with-polylogarithmic-update-time/verify/DeviceCheck.lean`](https://github.com/iwiwi/algorithm-proofs/blob/73ed7f69876a13fb5821001833d21c53cd9c2b50/07-Exact-dynamic-interval-scheduling-with-polylogarithmic-update-time/verify/DeviceCheck.lean)
+- `computer-science-verification`: [`07-Exact-dynamic-interval-scheduling-with-polylogarithmic-update-time/verify/FormatCheck.lean`](https://github.com/iwiwi/algorithm-proofs/blob/73ed7f69876a13fb5821001833d21c53cd9c2b50/07-Exact-dynamic-interval-scheduling-with-polylogarithmic-update-time/verify/FormatCheck.lean)
+- `computer-science-verification`: [`07-Exact-dynamic-interval-scheduling-with-polylogarithmic-update-time/verify/ModelAudit.lean`](https://github.com/iwiwi/algorithm-proofs/blob/73ed7f69876a13fb5821001833d21c53cd9c2b50/07-Exact-dynamic-interval-scheduling-with-polylogarithmic-update-time/verify/ModelAudit.lean)
+- `tactics-meta-infrastructure`: [`01-Comparison-sorting-with-polynomially-sublinear-excess/lean/Audit.lean`](https://github.com/iwiwi/algorithm-proofs/blob/73ed7f69876a13fb5821001833d21c53cd9c2b50/01-Comparison-sorting-with-polynomially-sublinear-excess/lean/Audit.lean)
+- `tactics-meta-infrastructure`: [`01-Comparison-sorting-with-polynomially-sublinear-excess/lean/Challenge.lean`](https://github.com/iwiwi/algorithm-proofs/blob/73ed7f69876a13fb5821001833d21c53cd9c2b50/01-Comparison-sorting-with-polynomially-sublinear-excess/lean/Challenge.lean)
+- `tactics-meta-infrastructure`: [`01-Comparison-sorting-with-polynomially-sublinear-excess/lean/Demo.lean`](https://github.com/iwiwi/algorithm-proofs/blob/73ed7f69876a13fb5821001833d21c53cd9c2b50/01-Comparison-sorting-with-polynomially-sublinear-excess/lean/Demo.lean)
