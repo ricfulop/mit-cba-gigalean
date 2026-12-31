@@ -21,12 +21,15 @@ from __future__ import annotations
 from datetime import datetime, timezone
 import hashlib
 import json
+import math
 import os
 from pathlib import Path
+import re
 import socket
 import sqlite3
 import subprocess
 import tempfile
+import threading
 import time
 from typing import Any, Iterable
 
@@ -65,6 +68,127 @@ def make_pool_key(lean_toolchain: str | None, mathlib_rev: str | None) -> str:
     tc = normalize_toolchain_id(lean_toolchain) if (lean_toolchain or "").strip() else ""
     rev = (mathlib_rev or "").strip().lower()
     return f"{tc}|{rev}"
+
+
+# Only official upstream Lean 4 releases/RCs may be auto-installed on ephemeral Spot workers.
+_OFFICIAL_LEAN_TOOLCHAIN_RE = re.compile(r"^leanprover/lean4:v?4\.\d+\.\d+(?:-[A-Za-z0-9.]+)?$")
+_TOOLCHAIN_INSTALL_LOCKS_GUARD = threading.Lock()
+_TOOLCHAIN_INSTALL_LOCKS: dict[str, threading.Lock] = {}
+
+
+def is_official_lean_toolchain(toolchain: str | None) -> bool:
+    """Return True iff `toolchain` normalizes to an official `leanprover/lean4:v4.x.y[-rcN]` tag."""
+    if not (toolchain or "").strip():
+        return False
+    tc_norm = normalize_toolchain_id(toolchain)
+    return bool(_OFFICIAL_LEAN_TOOLCHAIN_RE.match(tc_norm))
+
+
+def ensure_official_toolchain_installed(
+    toolchain: str,
+    *,
+    timeout_s: float = 300.0,
+) -> tuple[bool, str]:
+    """Thread-safely install a pinned official Lean 4 release via `elan` if not yet present."""
+    tc_norm = normalize_toolchain_id(toolchain)
+    if not is_official_lean_toolchain(tc_norm):
+        return False, f"refusing to auto-install non-official toolchain '{tc_norm}'"
+
+    if tc_norm in discover_installed_toolchains():
+        return True, ""
+
+    with _TOOLCHAIN_INSTALL_LOCKS_GUARD:
+        lock = _TOOLCHAIN_INSTALL_LOCKS.setdefault(tc_norm, threading.Lock())
+
+    with lock:
+        if tc_norm in discover_installed_toolchains():
+            return True, ""
+        try:
+            proc = subprocess.run(
+                ["elan", "toolchain", "install", tc_norm],
+                env=_build_env(),
+                capture_output=True,
+                text=True,
+                timeout=timeout_s,
+            )
+        except FileNotFoundError:
+            return False, "elan binary not found on PATH"
+        except subprocess.TimeoutExpired:
+            return False, f"elan toolchain install {tc_norm} timed out ({int(timeout_s)}s)"
+        if proc.returncode != 0:
+            detail = (proc.stderr or proc.stdout).strip()[-300:]
+            return False, f"elan toolchain install {tc_norm} failed: {detail}"
+        if tc_norm not in discover_installed_toolchains():
+            return False, f"toolchain '{tc_norm}' still absent after elan install"
+        return True, ""
+
+
+def assign_queue_shards(
+    items: list[dict[str, Any]],
+    shard_count: int,
+) -> list[list[dict[str, Any]]]:
+    """Partition a ranked work queue into `shard_count` disjoint pool-affine shards.
+
+    Groups projects by `(lean_toolchain, mathlib_rev)` pool key so each Spot worker warms
+    only its assigned Mathlib `.olean` base pools (minimizing NVMe & download duplication).
+    If a single giant pool exceeds `1.35 * average_shard_weight`, splits that pool across
+    the minimum number of shards needed to keep wall-clock completion balanced.
+    """
+    n = max(1, int(shard_count))
+    if n == 1:
+        return [list(items)]
+    if not items:
+        return [[] for _ in range(n)]
+
+    def _item_weight(x: dict[str, Any]) -> int:
+        return max(1, int(x.get("unverified_unique_cones") or x.get("unverified_files") or 1))
+
+    # Remember original priority order so each shard preserves priority ordering.
+    indexed = list(enumerate(items))
+    pools: dict[str, list[tuple[int, dict[str, Any]]]] = {}
+    for orig_idx, item in indexed:
+        pk = str(item.get("pool_key") or make_pool_key(item.get("lean_toolchain"), item.get("mathlib_rev")))
+        pools.setdefault(pk, []).append((orig_idx, item))
+
+    total_weight = sum(_item_weight(item) for _, item in indexed)
+    target_per_shard = max(1.0, total_weight / float(n))
+
+    pool_entries = [
+        (sum(_item_weight(it) for _, it in entries), pk, entries)
+        for pk, entries in pools.items()
+    ]
+    pool_entries.sort(key=lambda t: (-t[0], t[1]))
+
+    shard_buckets: list[list[tuple[int, dict[str, Any]]]] = [[] for _ in range(n)]
+    shard_loads: list[int] = [0 for _ in range(n)]
+
+    for pool_weight, _pk, entries in pool_entries:
+        if pool_weight > target_per_shard * 1.35 and len(entries) > 1:
+            k_split = min(n, max(2, math.ceil(pool_weight / target_per_shard)))
+            target_shards = sorted(range(n), key=lambda s: (shard_loads[s], s))[:k_split]
+            sorted_entries = sorted(
+                entries,
+                key=lambda pair: (
+                    -_item_weight(pair[1]),
+                    str(pair[1].get("repo") or ""),
+                    str(pair[1].get("project_root") or ""),
+                    pair[0],
+                ),
+            )
+            for orig_idx, item in sorted_entries:
+                best_s = min(target_shards, key=lambda s: (shard_loads[s], s))
+                shard_buckets[best_s].append((orig_idx, item))
+                shard_loads[best_s] += _item_weight(item)
+        else:
+            best_s = min(range(n), key=lambda s: (shard_loads[s], s))
+            shard_buckets[best_s].extend(entries)
+            shard_loads[best_s] += pool_weight
+
+    out: list[list[dict[str, Any]]] = []
+    for bucket in shard_buckets:
+        bucket.sort(key=lambda pair: pair[0])
+        out.append([it for _, it in bucket])
+    return out
 
 
 def resolve_t0_receipts_db_path(
@@ -855,8 +979,16 @@ def select_unverified_t0_work_queue(
     toolchain: str | None = None,
     prefer_warmed_pools: bool = True,
     installed_toolchains_only: bool = False,
+    shard_index: int | None = None,
+    shard_count: int = 1,
 ) -> list[dict[str, Any]]:
-    """Select Lake projects with remaining unverified `t0_eligible` cones, boosting warmed pools."""
+    """Select Lake projects with remaining unverified `t0_eligible` cones, boosting warmed pools.
+
+    When `shard_count > 1` and `shard_index` is set (`0 <= shard_index < shard_count`),
+    partitions the full unverified queue across `shard_count` disjoint pool-affine shards
+    via `assign_queue_shards()` before applying `limit`, so parallel Spot VMs never duplicate
+    work and each VM warms only its own Mathlib `.olean` pools.
+    """
     t3_p = Path(t3_db_path)
     t0_p = Path(t0_db_path)
     if not t3_p.is_file():
@@ -942,7 +1074,10 @@ def select_unverified_t0_work_queue(
         pool_totals: dict[str, int] = {}
         items: list[dict[str, Any]] = []
         for r in raw_rows:
-            tc = str(r[3] or "")
+            tc = str(r[3] or "").strip()
+            # Skip non-elan local build paths (e.g. `build/release/stage1` in lean4 compiler tests).
+            if not tc or tc.startswith((".", "/", "~")) or "\\" in tc or ("/" in tc and ":" not in tc):
+                continue
             if installed_set is not None and normalize_toolchain_id(tc) not in installed_set:
                 continue
             mrev = r[4] or None
@@ -981,6 +1116,12 @@ def select_unverified_t0_work_queue(
                 x["project_root"],
             )
         )
+        eff_shards = max(1, int(shard_count))
+        if eff_shards > 1 and shard_index is not None:
+            idx = int(shard_index)
+            if idx < 0 or idx >= eff_shards:
+                return []
+            items = assign_queue_shards(items, eff_shards)[idx]
         return items[: max(1, min(int(limit), 5000))]
     finally:
         conn.close()
@@ -1009,6 +1150,8 @@ def verify_lake_project_t0(
     max_memory_mb: int = 4096,
     timeout_s: float = 300.0,
     fetch_mathlib_cache: bool = True,
+    auto_install_toolchains: bool = False,
+    lean_num_threads: int | None = None,
     worker_id: str | None = None,
     persist: bool = True,
 ) -> dict[str, Any]:
@@ -1145,13 +1288,23 @@ def verify_lake_project_t0(
             error_summary="project missing lean-toolchain",
         )
     installed_tcs = discover_installed_toolchains()
-    if installed_tcs and tc_norm not in installed_tcs:
-        return _finish(
-            "t0_toolchain_missing",
-            cached_cnt=cached_cnt,
-            failed_cnt=len(uncached_eligible),
-            error_summary=f"pinned toolchain '{tc_norm}' not installed on worker (installed: {', '.join(installed_tcs[:6])})",
-        )
+    if tc_norm not in installed_tcs:
+        if auto_install_toolchains:
+            inst_ok, inst_err = ensure_official_toolchain_installed(tc_norm, timeout_s=min(300.0, timeout_s))
+            if not inst_ok:
+                return _finish(
+                    "t0_toolchain_missing",
+                    cached_cnt=cached_cnt,
+                    failed_cnt=len(uncached_eligible),
+                    error_summary=inst_err,
+                )
+        elif installed_tcs:
+            return _finish(
+                "t0_toolchain_missing",
+                cached_cnt=cached_cnt,
+                failed_cnt=len(uncached_eligible),
+                error_summary=f"pinned toolchain '{tc_norm}' not installed on worker (installed: {', '.join(installed_tcs[:6])})",
+            )
 
     # Gate 4: Seed pre-warmed Mathlib pool if available (zero-copy hardlink overlay)
     pool_hit = False
@@ -1181,7 +1334,12 @@ def verify_lake_project_t0(
     seed_hex, cached_pub = ensure_signing_key(eff_state_dir)
     mode = "untrusted" if bwrap_ok else "trusted"
     sandbox_backend = "bwrap" if bwrap_ok else "trusted_host"
-    ci_env = _build_env({"TURBO_LEAN_RECEIPT_SIGNING_KEY": seed_hex})
+    extra_env: dict[str, str] = {"TURBO_LEAN_RECEIPT_SIGNING_KEY": seed_hex}
+    if lean_num_threads is not None and int(lean_num_threads) > 0:
+        nth = str(int(lean_num_threads))
+        extra_env["LEAN_NUM_THREADS"] = nth
+        extra_env["LAKE_JOBS"] = nth
+    ci_env = _build_env(extra_env)
 
     # Ensure lean-toolchain exists inside nested project dir when inherited from an ancestor directory
     inherited_tc_created = False

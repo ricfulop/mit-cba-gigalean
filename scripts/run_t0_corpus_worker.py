@@ -19,12 +19,15 @@ Examples:
 from __future__ import annotations
 
 import argparse
+from concurrent.futures import ThreadPoolExecutor, as_completed
 import json
 import os
 from pathlib import Path
+import signal
 import subprocess
 import sys
 import tempfile
+import threading
 import time
 from typing import Any
 import urllib.error
@@ -39,14 +42,16 @@ sys.path.insert(0, _REPO_ROOT_STR)
 
 from gigalean.common import read_json
 from gigalean.t0_corpus import (
+    ensure_official_toolchain_installed,
     init_t0_receipts_db,
+    make_pool_key,
     query_cone_receipt,
     query_t0_coverage,
     resolve_t0_receipts_db_path,
     select_unverified_t0_work_queue,
     verify_lake_project_t0,
 )
-from gigalean.t0_pools import prune_pools, resolve_t0_pools_dir, warm_mathlib_pool
+from gigalean.t0_pools import find_ready_pool_dir, prune_pools, resolve_t0_pools_dir, warm_mathlib_pool
 from gigalean.t0_verifier import resolve_t0_state_dir
 from gigalean.t3_audit import (
     audit_repo_directory,
@@ -110,11 +115,16 @@ def _fetch_remote_queue(
     limit: int,
     toolchain: str | None = None,
     api_key: str | None = None,
+    shard_index: int | None = None,
+    shard_count: int = 1,
 ) -> list[dict[str, Any]]:
     base = api_url.rstrip("/")
     params: dict[str, str] = {"limit": str(limit)}
     if toolchain:
         params["toolchain"] = toolchain
+    if shard_count > 1 and shard_index is not None:
+        params["shard_index"] = str(int(shard_index))
+        params["shard_count"] = str(int(shard_count))
     url = f"{base}/api/v1/t0/queue?{urllib.parse.urlencode(params)}"
     headers = {"User-Agent": "gigalean-t0-corpus-worker/1.0"}
     if api_key:
@@ -173,7 +183,14 @@ def main(argv: list[str] | None = None) -> int:
     # Queue & execution options
     parser.add_argument("--api-url", type=str, default=None, help="Optional remote GigaLean API URL for queue pull & receipt push.")
     parser.add_argument("--api-key", type=str, default=os.environ.get("GIGALEAN_API_KEY", ""), help="API key for POST /api/v1/t0/receipts.")
-    parser.add_argument("--max-projects", type=int, default=20, help="Maximum projects to process in one --run-queue run.")
+    parser.add_argument("--max-projects", type=int, default=20, help="Maximum projects per batch in --run-queue mode.")
+    parser.add_argument("--shard-index", type=int, default=None, help="Zero-based pool-affine shard index for distributed Spot workers.")
+    parser.add_argument("--shard-count", type=int, default=1, help="Total number of distributed shards (default: 1).")
+    parser.add_argument("--concurrency", type=int, default=1, help="Parallel project worker threads inside this VM (e.g. 10 on 60-vCPU Spot).")
+    parser.add_argument("--auto-install-toolchains", action="store_true", help="Allow on-demand `elan toolchain install` for official leanprover/lean4 releases.")
+    parser.add_argument("--auto-warm-pools", action="store_true", help="Automatically warm a Mathlib .olean base pool before verifying its first project.")
+    parser.add_argument("--drain", action="store_true", help="Keep pulling batches for this shard until empty (or --max-runtime-min / SIGTERM).")
+    parser.add_argument("--max-runtime-min", type=float, default=0.0, help="Optional soft runtime deadline in minutes for graceful exit.")
     parser.add_argument("--toolchain", type=str, default=None, help="Filter queue to a specific Lean toolchain.")
     parser.add_argument("--installed-only", action="store_true", help="Only pick projects whose toolchain is installed locally.")
     parser.add_argument("--require-sandbox", action="store_true", help="Fail closed unless bwrap OS sandbox is available.")
@@ -282,46 +299,137 @@ def main(argv: list[str] | None = None) -> int:
         pres = prune_pools(pools_dir, t0_db, max_bytes=int(args.prune_pools_gb * (1024**3)))
         print(json.dumps(pres, indent=2))
 
-    # Mode 4: Batch queue worker
+    # Mode 4: Batch queue worker (supports pool-affine sharding, concurrency, auto-warm, and Spot SIGTERM)
     if args.run_queue:
         ran_any = True
         init_t0_receipts_db(t0_db)
-        if args.api_url:
-            queue = _fetch_remote_queue(
-                args.api_url,
-                limit=args.max_projects,
-                toolchain=args.toolchain,
-                api_key=args.api_key or None,
-            )
-        else:
-            queue = select_unverified_t0_work_queue(
+        eff_shard_count = max(1, int(args.shard_count))
+        eff_shard_index = args.shard_index
+        if eff_shard_count > 1 and eff_shard_index is None:
+            parser.error("--shard-index is required when --shard-count > 1")
+        if eff_shard_index is not None and (eff_shard_index < 0 or eff_shard_index >= eff_shard_count):
+            parser.error(f"--shard-index {eff_shard_index} out of range [0, {eff_shard_count - 1}]")
+
+        def _pull_queue_batch() -> list[dict[str, Any]]:
+            if args.api_url:
+                return _fetch_remote_queue(
+                    args.api_url,
+                    limit=args.max_projects,
+                    toolchain=args.toolchain,
+                    api_key=args.api_key or None,
+                    shard_index=eff_shard_index,
+                    shard_count=eff_shard_count,
+                )
+            return select_unverified_t0_work_queue(
                 t3_db,
                 t0_db,
                 limit=args.max_projects,
                 toolchain=args.toolchain,
                 prefer_warmed_pools=True,
                 installed_toolchains_only=args.installed_only,
+                shard_index=eff_shard_index,
+                shard_count=eff_shard_count,
             )
 
         if args.dry_run:
-            print(json.dumps({"dry_run": True, "count": len(queue), "queue": queue}, indent=2))
+            queue = _pull_queue_batch()
+            print(
+                json.dumps(
+                    {
+                        "dry_run": True,
+                        "shard_index": eff_shard_index,
+                        "shard_count": eff_shard_count,
+                        "count": len(queue),
+                        "queue": queue,
+                    },
+                    indent=2,
+                )
+            )
         else:
+            stop_event = threading.Event()
+            prev_sigterm = signal.getsignal(signal.SIGTERM)
+            prev_sigint = signal.getsignal(signal.SIGINT)
+
+            def _handle_stop(signum: int, _frame: Any) -> None:
+                if not stop_event.is_set():
+                    print(
+                        f"[t0-worker] Received signal {signum} (preemption/shutdown) — draining in-flight receipts and stopping cleanly...",
+                        flush=True,
+                    )
+                    stop_event.set()
+
+            try:
+                signal.signal(signal.SIGTERM, _handle_stop)
+                signal.signal(signal.SIGINT, _handle_stop)
+            except ValueError:
+                pass
+
             repos_doc = read_json(repo_root / "api" / "repos.json", {}) or {}
             git_urls = {
                 r["full_name"]: r.get("git_url")
                 for r in repos_doc.get("repositories", [])
                 if isinstance(r, dict) and r.get("full_name")
             }
-            print(
-                f"[t0-worker] Queue={len(queue)} projects | t0_db={t0_db} | pools={pools_dir} | sandbox={args.require_sandbox}",
-                flush=True,
-            )
-            t_all = time.monotonic()
-            totals = {"verified": 0, "cached": 0, "rejected": 0, "failed": 0, "projects": 0}
-            for idx, item in enumerate(queue, start=1):
+            concurrency = max(1, int(args.concurrency))
+            cpu_cnt = max(1, int(os.cpu_count() or 1))
+            lean_threads = max(2, cpu_cnt // concurrency) if concurrency > 1 else None
+            deadline_mono = (time.monotonic() + float(args.max_runtime_min) * 60.0) if args.max_runtime_min > 0 else None
+
+            pool_locks_guard = threading.Lock()
+            pool_locks: dict[str, threading.Lock] = {}
+            failed_pools: set[str] = set()
+            print_lock = threading.Lock()
+
+            def _maybe_warm_pool(tc: str, mrev: str | None) -> None:
+                if not args.auto_warm_pools or not mrev or not tc:
+                    return
+                pk = make_pool_key(tc, mrev)
+                if pk in failed_pools:
+                    return
+                if find_ready_pool_dir(t0_db, pools_dir, lean_toolchain=tc, mathlib_rev=mrev) is not None:
+                    return
+                with pool_locks_guard:
+                    lock = pool_locks.setdefault(pk, threading.Lock())
+                with lock:
+                    if pk in failed_pools:
+                        return
+                    if find_ready_pool_dir(t0_db, pools_dir, lean_toolchain=tc, mathlib_rev=mrev) is not None:
+                        return
+                    if args.auto_install_toolchains:
+                        inst_ok, inst_err = ensure_official_toolchain_installed(tc, timeout_s=min(300.0, args.timeout_s))
+                        if not inst_ok:
+                            failed_pools.add(pk)
+                            with print_lock:
+                                print(f"[t0-pools] Skip warm {pk}: {inst_err}", flush=True)
+                            return
+                    with print_lock:
+                        print(f"[t0-pools] Auto-warming {tc} @ mathlib {mrev[:12]}...", flush=True)
+                    wres = warm_mathlib_pool(
+                        pools_dir,
+                        t0_db,
+                        lean_toolchain=tc,
+                        mathlib_rev=mrev,
+                        timeout_s=max(600.0, args.timeout_s),
+                        run_seed_oleans=args.seed_oleans,
+                    )
+                    if not wres.get("ok"):
+                        failed_pools.add(pk)
+                        with print_lock:
+                            print(f"[t0-pools] WARN pool warm failed for {pk}: {wres.get('error_summary', '')[:160]}", flush=True)
+
+            def _process_one(idx: int, batch_len: int, item: dict[str, Any]) -> dict[str, int]:
+                if stop_event.is_set() or (deadline_mono is not None and time.monotonic() >= deadline_mono):
+                    return {"projects": 0, "verified": 0, "cached": 0, "rejected": 0, "failed": 0, "skipped": 1}
                 repo = str(item["repo"])
                 pr = str(item.get("project_root") or "")
                 sha = str(item.get("head_sha") or "")
+                tc = str(item.get("lean_toolchain") or "")
+                mrev = item.get("mathlib_rev") or None
+
+                _maybe_warm_pool(tc, mrev)
+                if stop_event.is_set():
+                    return {"projects": 0, "verified": 0, "cached": 0, "rejected": 0, "failed": 0, "skipped": 1}
+
                 with tempfile.TemporaryDirectory(prefix="gigalean_t0_proj_") as td:
                     td_p = Path(td)
                     err = _clone_full_project_at_sha(
@@ -332,9 +440,9 @@ def main(argv: list[str] | None = None) -> int:
                         timeout_s=min(300.0, args.timeout_s),
                     )
                     if err is not None:
-                        totals["failed"] += int(item.get("unverified_files") or 0)
-                        print(f"  [{idx:3d}/{len(queue)}] {repo} ({pr or '.'}) -> CLONE ERR: {err[:140]}", flush=True)
-                        continue
+                        with print_lock:
+                            print(f"  [{idx:3d}/{batch_len}] {repo} ({pr or '.'}) -> CLONE ERR: {err[:140]}", flush=True)
+                        return {"projects": 1, "verified": 0, "cached": 0, "rejected": 0, "failed": int(item.get("unverified_files") or 0), "skipped": 0}
                     rep = audit_repo_directory(td_p, full_name=repo, head_sha=sha)
                     res = verify_lake_project_t0(
                         td_p,
@@ -349,20 +457,18 @@ def main(argv: list[str] | None = None) -> int:
                         max_memory_mb=args.max_memory_mb,
                         timeout_s=args.timeout_s,
                         fetch_mathlib_cache=not args.no_mathlib_cache,
+                        auto_install_toolchains=args.auto_install_toolchains,
+                        lean_num_threads=lean_threads,
                     )
-                totals["projects"] += 1
-                totals["verified"] += int(res.get("files_verified") or 0)
-                totals["cached"] += int(res.get("files_cached_cone") or 0)
-                totals["rejected"] += int(res.get("files_rejected") or 0)
-                totals["failed"] += int(res.get("files_failed") or 0)
-                print(
-                    f"  [{idx:3d}/{len(queue)}] {repo} ({pr or '.'}) -> {res['status']} "
-                    f"ver={res['files_verified']} cached={res['files_cached_cone']} "
-                    f"rej={res['files_rejected']} pool_hit={res['pool_hit']} ({res['elapsed_sec']}s)",
-                    flush=True,
-                )
 
-                # Optional remote receipt push for distributed Spot/Hetzner workers
+                with print_lock:
+                    print(
+                        f"  [{idx:3d}/{batch_len}] {repo} ({pr or '.'}) -> {res['status']} "
+                        f"ver={res['files_verified']} cached={res['files_cached_cone']} "
+                        f"rej={res['files_rejected']} pool_hit={res['pool_hit']} ({res['elapsed_sec']}s)",
+                        flush=True,
+                    )
+
                 if args.api_url and args.api_key and res.get("files_verified", 0) > 0:
                     verified_payloads: list[dict[str, Any]] = []
                     for f in rep.get("files", []):
@@ -377,9 +483,79 @@ def main(argv: list[str] | None = None) -> int:
                                 api_key=args.api_key,
                                 receipts=verified_payloads,
                             )
-                            print(f"    -> pushed {push_res.get('accepted', 0)} verified cone receipts to {args.api_url}", flush=True)
+                            with print_lock:
+                                print(
+                                    f"    -> pushed {push_res.get('accepted', 0)} verified cone receipts to {args.api_url}",
+                                    flush=True,
+                                )
                         except Exception as pexc:
-                            print(f"    -> WARN remote receipt push failed: {pexc}", flush=True)
+                            with print_lock:
+                                print(f"    -> WARN remote receipt push failed: {pexc}", flush=True)
+
+                return {
+                    "projects": 1,
+                    "verified": int(res.get("files_verified") or 0),
+                    "cached": int(res.get("files_cached_cone") or 0),
+                    "rejected": int(res.get("files_rejected") or 0),
+                    "failed": int(res.get("files_failed") or 0),
+                    "skipped": 0,
+                }
+
+            t_all = time.monotonic()
+            totals = {"verified": 0, "cached": 0, "rejected": 0, "failed": 0, "projects": 0}
+            seen_attempts: set[tuple[str, str, str]] = set()
+            wave = 0
+            try:
+                while not stop_event.is_set():
+                    if deadline_mono is not None and time.monotonic() >= deadline_mono:
+                        print("[t0-worker] Reached --max-runtime-min soft deadline; stopping cleanly.", flush=True)
+                        break
+                    wave += 1
+                    raw_queue = _pull_queue_batch()
+                    queue = [
+                        it
+                        for it in raw_queue
+                        if (str(it.get("repo") or ""), str(it.get("project_root") or ""), str(it.get("head_sha") or ""))
+                        not in seen_attempts
+                    ]
+                    if not queue:
+                        print(f"[t0-worker] Wave {wave}: shard queue drained (0 remaining eligible projects).", flush=True)
+                        break
+                    for it in queue:
+                        seen_attempts.add(
+                            (str(it.get("repo") or ""), str(it.get("project_root") or ""), str(it.get("head_sha") or ""))
+                        )
+                    print(
+                        f"[t0-worker] Wave {wave} | shard={eff_shard_index}/{eff_shard_count} | "
+                        f"queue={len(queue)} | concurrency={concurrency} | lean_threads={lean_threads or 'auto'} | "
+                        f"auto_install={args.auto_install_toolchains} | sandbox={args.require_sandbox}",
+                        flush=True,
+                    )
+                    if concurrency == 1:
+                        for idx, item in enumerate(queue, start=1):
+                            if stop_event.is_set():
+                                break
+                            r = _process_one(idx, len(queue), item)
+                            for k in totals:
+                                totals[k] += r[k]
+                    else:
+                        with ThreadPoolExecutor(max_workers=concurrency) as pool:
+                            futs = [
+                                pool.submit(_process_one, idx, len(queue), item)
+                                for idx, item in enumerate(queue, start=1)
+                            ]
+                            for fut in as_completed(futs):
+                                r = fut.result()
+                                for k in totals:
+                                    totals[k] += r[k]
+                    if not args.drain:
+                        break
+            finally:
+                try:
+                    signal.signal(signal.SIGTERM, prev_sigterm)
+                    signal.signal(signal.SIGINT, prev_sigint)
+                except ValueError:
+                    pass
 
             print(
                 f"[t0-worker] Done in {round(time.monotonic() - t_all, 1)}s: "

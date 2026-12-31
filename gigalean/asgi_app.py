@@ -2022,6 +2022,11 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
             min_unv = _clamp_int(q1("min_unverified_files"), 1, 1, 100000)
             tc_filter = (q1("toolchain") or "").strip() or None
             pref_warm = (q1("prefer_warmed_pools", "true") or "true").lower() not in ("0", "false", "no")
+            shard_count_q = _clamp_int(q1("shard_count"), 1, 1, 128)
+            raw_shard_idx = q1("shard_index")
+            shard_index_q: int | None = None
+            if raw_shard_idx is not None and str(raw_shard_idx).strip() != "":
+                shard_index_q = _clamp_int(raw_shard_idx, 0, 0, max(0, shard_count_q - 1))
             t3_p = resolve_t3_db_path(runtime.repo_root)
             t0_p = resolve_t0_receipts_db_path(runtime.repo_root, t3_db_path=t3_p)
             queue = await asyncio.to_thread(
@@ -2032,11 +2037,20 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 min_unverified_files=min_unv,
                 toolchain=tc_filter,
                 prefer_warmed_pools=pref_warm,
+                shard_index=shard_index_q,
+                shard_count=shard_count_q,
             )
             await _send_bytes(
                 send,
                 200,
-                runtime._encode_json({"count": len(queue), "queue": queue}),
+                runtime._encode_json(
+                    {
+                        "count": len(queue),
+                        "shard_index": shard_index_q,
+                        "shard_count": shard_count_q,
+                        "queue": queue,
+                    }
+                ),
                 cache_control=b"no-store",
                 head_only=head_only,
             )
