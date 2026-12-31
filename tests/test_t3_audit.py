@@ -573,3 +573,41 @@ def test_audit_repo_directory_with_symlinked_root_and_explicit_lean_files(tmp_pa
     assert report["total_files"] == 1
     assert report["t0_eligible_files"] == 1
     assert report["files"][0]["path"] == "Sym/Main.lean"
+
+
+def test_mathlib_meta_patterns_do_not_false_positive_as_sorry(tmp_path: Path) -> None:
+    from gigalean.t3_audit import analyze_lean_file, normalize_toolchain_text
+
+    # Relative build-tree toolchain paths (lean4 test suite) must be rejected as non-elan toolchains
+    assert normalize_toolchain_text("../build/release/stage1\n") is None
+    assert normalize_toolchain_text("leanprover/lean4:v4.37.1\n") == "leanprover/lean4:v4.37.1"
+
+    meta_src = '''
+import Lean
+def checkSorry (e : Lean.Expr) : Bool :=
+  e.isConstOf ``sorryAx || e.isConstOf `sorry
+@[deprecated "this option has no effect. Use `linter.deprecated.syntax` to control warnings for \\
+  all deprecated syntax" (since := "2026-12-18")]
+register_option linter.style.refine : Bool := {
+  defValue := false
+  descr := "deprecated: -- not a comment inside string!"
+}
+@[deprecated "second backslash-continued string \\
+  should never desync quote parity" (since := "2026-12-18")]
+register_option linter.style.admit : Bool := {
+  defValue := true
+  descr := "enable the admit linter (uses `sorry` instead)"
+}
+def rawExample : String := r#"raw string with sorry and admit and --"#
+def quoteChar : Char := '"'
+#check (sorry : Nat)
+theorem truly_clean : 1 + 1 = 2 := rfl
+'''
+    info = analyze_lean_file("Mathlib/Lean/Expr/Basic.lean", meta_src)
+    assert info["local_sorry"] is False
+
+    # Actual _root_.sorryAx or real `by sorry` MUST still be caught!
+    real_bad = "theorem sneak : False := _root_.sorryAx False false\n"
+    assert analyze_lean_file("Pkg/Sneak.lean", real_bad)["local_sorry"] is True
+    real_bad2 = "theorem sneak2 : False := by sorry\n"
+    assert analyze_lean_file("Pkg/Sneak2.lean", real_bad2)["local_sorry"] is True

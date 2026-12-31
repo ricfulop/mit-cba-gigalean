@@ -88,8 +88,12 @@ _AXIOM_LINE_RE = re.compile(
 )
 _AXIOM_FALSE_RE = re.compile(r":\s*False\s*(?:$|(?:\s*--))")
 _MEGA_ATTR_RE = re.compile(r"@\[[^\]]*\bmegatheorem\b")
-_SORRY_RE = re.compile(r"(?<![A-Za-z0-9_'])(?:sorry|admit|sorryAx)(?![A-Za-z0-9_'])")
-_NATIVE_DECIDE_RE = re.compile(r"(?<![A-Za-z0-9_'])native_decide(?![A-Za-z0-9_'])")
+_SORRY_RE = re.compile(
+    r"(?<![A-Za-z0-9_'`.])(?:sorry|admit|sorryAx)(?![A-Za-z0-9_'])"
+    r"|(?<![A-Za-z0-9_'`])_root_\.sorryAx(?![A-Za-z0-9_'])"
+)
+_DIAGNOSTIC_CMD_RE = re.compile(r"^\s*#(?:check|check_failure|print|about|help|where)\b")
+_NATIVE_DECIDE_RE = re.compile(r"(?<![A-Za-z0-9_'`.])native_decide(?![A-Za-z0-9_'])")
 _IMPL_EXTERN_CSIMP_RE = re.compile(r"@\[[^\]]*\b(?:implemented_by|extern|csimp)\b")
 _UNSAFE_DECL_RE = re.compile(
     r"^\s*(?:(?:private|protected|public)\s+)*unsafe\s+(?:def|opaque|abbrev|axiom|partial|instance)\b"
@@ -150,9 +154,143 @@ def normalize_toolchain_text(raw: str | None) -> str | None:
         return None
     for line in raw.splitlines():
         s = line.strip()
-        if s and not s.startswith("#"):
-            return s
+        if not s or s.startswith("#"):
+            continue
+        # Reject local relative/absolute build-tree paths (e.g. `../build/release/stage1` in lean4 tests).
+        if s.startswith((".", "/", "~")) or "\\" in s:
+            return None
+        return s
     return None
+
+
+def _strip_comments_and_strings(text: str) -> list[str]:
+    """Single-pass Lean 4 lexer stripper that blanks comments and string literals while preserving line count.
+
+    Handles nested `/- ... -/` block comments, `--` line comments, single- and multi-line `"..."`
+    strings (including `\\`-continued lines and `\\"` escapes), `r#"..."#` raw strings, char literals
+    like `'"'`, and guillemet identifiers `«...»` in one unified pass so comment stripping can never
+    desync quote parity.
+    """
+    if not text:
+        return []
+    out_lines: list[str] = []
+    cur: list[str] = []
+    n = len(text)
+    i = 0
+    block_depth = 0
+    in_str = False
+    raw_hashes = 0  # >0 when inside Lean raw string `r#..."#` (stores number of `#` delimiters)
+
+    while i < n:
+        ch = text[i]
+
+        if ch == "\n":
+            out_lines.append("".join(cur))
+            cur = []
+            i += 1
+            continue
+        if ch == "\r":
+            i += 1
+            continue
+
+        if block_depth > 0:
+            if ch == "/" and i + 1 < n and text[i + 1] == "-":
+                block_depth += 1
+                cur.append("  ")
+                i += 2
+            elif ch == "-" and i + 1 < n and text[i + 1] == "/":
+                block_depth -= 1
+                cur.append("  ")
+                i += 2
+            else:
+                cur.append(" ")
+                i += 1
+            continue
+
+        if raw_hashes > 0:
+            if ch == '"' and text[i + 1 : i + 1 + raw_hashes] == "#" * raw_hashes:
+                cur.append(" " * (1 + raw_hashes))
+                i += 1 + raw_hashes
+                raw_hashes = 0
+            else:
+                cur.append(" ")
+                i += 1
+            continue
+
+        if in_str:
+            if ch == "\\":
+                cur.append(" ")
+                if i + 1 < n and text[i + 1] not in ("\n", "\r"):
+                    cur.append(" ")
+                    i += 2
+                else:
+                    i += 1
+            elif ch == '"':
+                in_str = False
+                cur.append(" ")
+                i += 1
+            else:
+                cur.append(" ")
+                i += 1
+            continue
+
+        # Normal code state
+        if ch == "/" and i + 1 < n and text[i + 1] == "-":
+            block_depth = 1
+            cur.append("  ")
+            i += 2
+            continue
+
+        if ch == "-" and i + 1 < n and text[i + 1] == "-":
+            # Line comment: skip until newline.
+            while i < n and text[i] not in ("\n", "\r"):
+                i += 1
+            continue
+
+        # Guillemet identifier `«...»` (keep literal identifier, do not scan quotes/comments inside).
+        if ch == "«":
+            end = text.find("»", i + 1)
+            if end != -1 and "\n" not in text[i:end]:
+                cur.append(text[i : end + 1])
+                i = end + 1
+                continue
+
+        # Char literal like `'"'` or `'\"'` (must not start a string literal).
+        if ch == "'":
+            if i + 2 < n and text[i + 1] not in ("\\", "\n", "\r") and text[i + 2] == "'":
+                cur.append(text[i : i + 3])
+                i += 3
+                continue
+            if i + 3 < n and text[i + 1] == "\\" and text[i + 2] not in ("\n", "\r") and text[i + 3] == "'":
+                cur.append(text[i : i + 4])
+                i += 4
+                continue
+
+        # Lean raw string literal `r#"..."#` (only if `r` is not continuing an identifier).
+        if ch == "r" and (i == 0 or not (text[i - 1].isalnum() or text[i - 1] in ("_", "'"))):
+            j = i + 1
+            while j < n and text[j] == "#":
+                j += 1
+            if j > i + 1 and j < n and text[j] == '"':
+                raw_hashes = j - (i + 1)
+                cur.append(" " * (j - i + 1))
+                i = j + 1
+                continue
+
+        if ch == '"':
+            in_str = True
+            cur.append(" ")
+            i += 1
+            continue
+
+        cur.append(ch)
+        i += 1
+
+    if cur or text.endswith("\n"):
+        # Match str.splitlines() semantics: trailing newline does not add an extra empty line.
+        if cur:
+            out_lines.append("".join(cur))
+    return out_lines
 
 
 def _sha256_text(text: str) -> str:
@@ -607,6 +745,8 @@ def analyze_lean_file(
     raw_imports = [str(imp["module"]) for imp in raw_import_entries]
     imports = list(dict.fromkeys(_strip_guillemets(m) for m in raw_imports if m))
 
+    masked_lines = _strip_comments_and_strings(text)
+
     local_sorry = False
     local_axiom_false = False
     local_custom_axiom = False
@@ -615,10 +755,9 @@ def analyze_lean_file(
     local_unsafe_or_extern = False
 
     pending_megatheorem = False
-    for line_no, line in enumerate(uncommented, start=1):
+    for line_no, code in enumerate(masked_lines, start=1):
         if line_no in import_line_nos:
             continue
-        code = _STRING_LITERAL_RE.sub(" ", line)
         stripped = code.strip()
         if not stripped:
             continue
@@ -650,7 +789,7 @@ def analyze_lean_file(
         elif not stripped.startswith("@["):
             pending_megatheorem = False
 
-        if _SORRY_RE.search(code):
+        if not _DIAGNOSTIC_CMD_RE.match(code) and _SORRY_RE.search(code):
             local_sorry = True
         if _NATIVE_DECIDE_RE.search(code):
             local_native_decide = True
