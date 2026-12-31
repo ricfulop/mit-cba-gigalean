@@ -93,6 +93,9 @@ _SORRY_RE = re.compile(
     r"|(?<![A-Za-z0-9_'`])_root_\.sorryAx(?![A-Za-z0-9_'])"
 )
 _DIAGNOSTIC_CMD_RE = re.compile(r"^\s*#(?:check|check_failure|print|about|help|where)\b")
+_INDUCTIVE_SORRY_CTOR_RE = re.compile(r"^\s*\|\s*(?:sorry|admit)\s*:")
+_SYNTAX_QUOTE_OPEN_RE = re.compile(r"`\(\s*[A-Za-z_][A-Za-z0-9_.]*\s*\|")
+_QQ_QUOTE_OPEN_RE = re.compile(r"(?<![A-Za-z0-9_'])q\(")
 _NATIVE_DECIDE_RE = re.compile(r"(?<![A-Za-z0-9_'`.])native_decide(?![A-Za-z0-9_'])")
 _IMPL_EXTERN_CSIMP_RE = re.compile(r"@\[[^\]]*\b(?:implemented_by|extern|csimp)\b")
 _UNSAFE_DECL_RE = re.compile(
@@ -291,6 +294,39 @@ def _strip_comments_and_strings(text: str) -> list[str]:
         if cur:
             out_lines.append("".join(cur))
     return out_lines
+
+
+def _strip_meta_quotations_for_sorry(line: str) -> str:
+    """Blank out single-line balanced Lean syntax quotes `` `(<cat>|...) `` and Qq quotes `q(...)`.
+
+    Used only for T3 triage `local_sorry` detection so Mathlib tactic/widget meta code
+    (e.g. `Mathlib/Tactic/Widget/Calc.lean` and `Mathlib/Tactic/TFAE.lean`) does not
+    falsely taint thousands of downstream clean theorems. T0 kernel verification remains
+    the soundness authority and catches any `sorryAx` emitted by macros or tactics.
+    """
+    if "`(" not in line and "q(" not in line:
+        return line
+    chars = list(line)
+    n = len(chars)
+    for pattern in (_SYNTAX_QUOTE_OPEN_RE, _QQ_QUOTE_OPEN_RE):
+        for m in pattern.finditer(line):
+            start = m.start()
+            # Find the opening '(' inside the matched prefix.
+            open_paren = line.find("(", start)
+            if open_paren == -1:
+                continue
+            depth = 1
+            j = open_paren + 1
+            while j < n and depth > 0:
+                if line[j] == "(":
+                    depth += 1
+                elif line[j] == ")":
+                    depth -= 1
+                j += 1
+            if depth == 0:
+                for k in range(start, j):
+                    chars[k] = " "
+    return "".join(chars)
 
 
 def _sha256_text(text: str) -> str:
@@ -789,7 +825,11 @@ def analyze_lean_file(
         elif not stripped.startswith("@["):
             pending_megatheorem = False
 
-        if not _DIAGNOSTIC_CMD_RE.match(code) and _SORRY_RE.search(code):
+        if (
+            not _DIAGNOSTIC_CMD_RE.match(code)
+            and not _INDUCTIVE_SORRY_CTOR_RE.match(code)
+            and _SORRY_RE.search(_strip_meta_quotations_for_sorry(code))
+        ):
             local_sorry = True
         if _NATIVE_DECIDE_RE.search(code):
             local_native_decide = True

@@ -600,14 +600,22 @@ register_option linter.style.admit : Bool := {
 }
 def rawExample : String := r#"raw string with sorry and admit and --"#
 def quoteChar : Char := '"'
+inductive TacticProof where
+  | sorry : TacticProof
+def widgetCalcHelper : Unit :=
+  let _s := `(tactic| calc $(← Lean.PrettyPrinter.delab (← getMainTarget)) := by sorry)
+  let _t := q(sorry : $Pi)
+  ()
 #check (sorry : Nat)
 theorem truly_clean : 1 + 1 = 2 := rfl
 '''
     info = analyze_lean_file("Mathlib/Lean/Expr/Basic.lean", meta_src)
     assert info["local_sorry"] is False
 
-    # Actual _root_.sorryAx or real `by sorry` MUST still be caught!
+    # Actual _root_.sorryAx, real `by sorry`, and match-arm `=> sorry` MUST still be caught!
     real_bad = "theorem sneak : False := _root_.sorryAx False false\n"
     assert analyze_lean_file("Pkg/Sneak.lean", real_bad)["local_sorry"] is True
     real_bad2 = "theorem sneak2 : False := by sorry\n"
     assert analyze_lean_file("Pkg/Sneak2.lean", real_bad2)["local_sorry"] is True
+    real_bad3 = "theorem sneak3 (n : Nat) : n = n := match n with\n  | 0 => rfl\n  | _ => sorry\n"
+    assert analyze_lean_file("Pkg/Sneak3.lean", real_bad3)["local_sorry"] is True
