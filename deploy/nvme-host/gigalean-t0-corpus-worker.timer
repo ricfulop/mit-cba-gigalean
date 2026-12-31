@@ -1,0 +1,11 @@
+[Unit]
+Description=Run GigaLean Milestone 2 Batch T0 Corpus Verifier hourly
+
+[Timer]
+OnBootSec=10min
+OnUnitActiveSec=60min
+Persistent=true
+RandomizedDelaySec=120
+
+[Install]
+WantedBy=timers.target

@@ -53,7 +53,17 @@ from .submissions import (
 from .analytics import query_analytics_summary, record_site_event, resolve_analytics_db_path
 from .clm_bridge import DEFAULT_LEAN_TOOLCHAIN
 from .spec_alignment import audit_statement_alignment
-from .t0_verifier import read_verifier_status, resolve_t0_state_dir
+from .t0_corpus import (
+    list_base_pools,
+    query_cone_receipt,
+    query_file_t0,
+    query_t0_coverage,
+    record_cone_receipts,
+    resolve_t0_receipts_db_path,
+    select_unverified_t0_work_queue,
+    validate_receipt_soundness,
+)
+from .t0_verifier import find_turbo_lean_binary, read_verifier_status, resolve_t0_state_dir
 from .t3_audit import (
     export_t0_work_queue,
     query_file_t3,
@@ -1343,6 +1353,119 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 await _send_bytes(send, 200, runtime._encode_json(res), cache_control=b"no-store")
                 return
 
+            if norm_path == "/api/v1/t0/receipts":
+                worker_keys = {
+                    k.strip()
+                    for k in (
+                        os.environ.get("GIGALEAN_T0_WORKER_KEYS", "")
+                        + ","
+                        + os.environ.get("GIGALEAN_API_KEYS", "")
+                    ).split(",")
+                    if k.strip()
+                }
+                presented_key = (header_api_key or req_bearer).strip()
+                if not worker_keys or not presented_key or presented_key not in worker_keys:
+                    await _send_bytes(
+                        send,
+                        401,
+                        runtime._encode_json(
+                            {
+                                "ok": False,
+                                "error": "Unauthorized: valid worker X-GigaLean-Key or Bearer token required for T0 receipt submission.",
+                            }
+                        ),
+                    )
+                    return
+                if not isinstance(payload, dict) or not isinstance(payload.get("receipts"), list):
+                    await _send_bytes(
+                        send,
+                        400,
+                        runtime._encode_json({"ok": False, "error": "Expected JSON object with 'receipts' list."}),
+                    )
+                    return
+                raw_items = payload.get("receipts") or []
+                if len(raw_items) > 500:
+                    await _send_bytes(
+                        send,
+                        400,
+                        runtime._encode_json({"ok": False, "error": f"Batch size {len(raw_items)} exceeds maximum of 500 receipts."}),
+                    )
+                    return
+                trusted_pubs_raw = os.environ.get("GIGALEAN_T0_TRUSTED_PUBKEYS", "").strip()
+                trusted_pubs = {p.strip() for p in trusted_pubs_raw.split(",") if p.strip()} if trusted_pubs_raw else None
+                verify_sig_mode = (os.environ.get("GIGALEAN_T0_VERIFY_SIGNATURES", "auto") or "auto").strip().lower()
+                if verify_sig_mode in {"0", "false", "no", "off"}:
+                    do_verify_sig = False
+                elif verify_sig_mode in {"1", "true", "yes", "on"}:
+                    do_verify_sig = True
+                else:
+                    do_verify_sig = bool(find_turbo_lean_binary())
+
+                def _ingest_batch() -> dict[str, Any]:
+                    accepted_rows: list[dict[str, Any]] = []
+                    rejected_details: list[dict[str, Any]] = []
+                    for idx, item in enumerate(raw_items):
+                        if not isinstance(item, dict):
+                            rejected_details.append({"index": idx, "errors": ["receipt entry must be an object"]})
+                            continue
+                        cone = str(item.get("cone_sha256") or "").strip().lower()
+                        if len(cone) < 32:
+                            rejected_details.append({"index": idx, "cone_sha256": cone, "errors": ["missing or invalid cone_sha256"]})
+                            continue
+                        rcpt = item.get("receipt") if isinstance(item.get("receipt"), dict) else {}
+                        ax_list = item.get("allowed_axioms")
+                        ok_sound, errs = validate_receipt_soundness(
+                            rcpt,
+                            allowed_axioms=ax_list if isinstance(ax_list, list) else None,
+                            verify_signature=do_verify_sig,
+                            trusted_pubkeys=trusted_pubs,
+                        )
+                        if not ok_sound:
+                            rejected_details.append({"index": idx, "cone_sha256": cone, "errors": errs})
+                            continue
+                        prov = item.get("provenance") if isinstance(item.get("provenance"), dict) else {}
+                        accepted_rows.append(
+                            {
+                                "cone_sha256": cone,
+                                "source_sha256": str(item.get("source_sha256") or ""),
+                                "lean_toolchain": str(item.get("lean_toolchain") or rcpt.get("lean_toolchain") or ""),
+                                "mathlib_rev": item.get("mathlib_rev") or None,
+                                "manifest_deps_hash": str(item.get("manifest_deps_hash") or ""),
+                                "status": "t0_verified",
+                                "interface_hash": str(item.get("interface_hash") or rcpt.get("interface_hash") or ""),
+                                "kernel_engine": str(item.get("kernel_engine") or rcpt.get("kernel_engine") or "standard"),
+                                "allowed_axioms": ax_list if isinstance(ax_list, list) else ["propext", "Classical.choice", "Quot.sound"],
+                                "forbidden_constructs": 0,
+                                "receipt_blake3": str(rcpt.get("receipt_blake3") or item.get("receipt_blake3") or ""),
+                                "ed25519_pubkey": str(rcpt.get("ed25519_pubkey") or item.get("ed25519_pubkey") or ""),
+                                "ed25519_signature": str(rcpt.get("ed25519_signature") or item.get("ed25519_signature") or ""),
+                                "receipt_verified": bool(do_verify_sig or item.get("receipt_verified")),
+                                "receipt": rcpt,
+                                "turbo_lean_version": str(item.get("turbo_lean_version") or ""),
+                                "sandbox_backend": str(item.get("sandbox_backend") or "remote_worker"),
+                                "lane": str(item.get("lane") or "federated_worker"),
+                                "source_repo": str(prov.get("repo") or item.get("source_repo") or ""),
+                                "source_path": str(prov.get("path") or item.get("source_path") or ""),
+                                "source_head_sha": str(prov.get("head_sha") or item.get("source_head_sha") or ""),
+                                "elapsed_ms": float(item.get("elapsed_ms") or 0.0),
+                            }
+                        )
+                    t3_p = resolve_t3_db_path(runtime.repo_root)
+                    t0_p = resolve_t0_receipts_db_path(runtime.repo_root, t3_db_path=t3_p)
+                    db_stats = record_cone_receipts(t0_p, accepted_rows) if accepted_rows else {"inserted": 0, "updated": 0, "preserved_verified": 0}
+                    return {
+                        "ok": True,
+                        "accepted": len(accepted_rows),
+                        "rejected": len(rejected_details),
+                        "signature_verified": do_verify_sig,
+                        **db_stats,
+                        "rejected_details": rejected_details[:20],
+                    }
+
+                ingest_res = await asyncio.to_thread(_ingest_batch)
+                await _send_bytes(send, 200, runtime._encode_json(ingest_res), cache_control=b"no-store")
+                return
+
             if norm_path in {"/api/v1/vbm/blocks", "/api/v1/vbm/register"}:
                 auth_ok, _auth_handle = await asyncio.to_thread(
                     runtime.core.authorize_researcher_write, header_api_key, req_bearer
@@ -1813,6 +1936,108 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 200,
                 runtime._encode_json({"count": len(queue), "queue": queue}),
                 cache_control=b"public, max-age=60, s-maxage=120",
+                head_only=head_only,
+            )
+            return
+
+        if path == "/api/v1/t0/coverage":
+            top_pools = _clamp_int(q1("top_pools"), 20, 1, 100)
+            t3_p = resolve_t3_db_path(runtime.repo_root)
+            t0_p = resolve_t0_receipts_db_path(runtime.repo_root, t3_db_path=t3_p)
+            cov = await asyncio.to_thread(query_t0_coverage, t3_p, t0_p, top_pools=top_pools)
+            await _send_bytes(
+                send,
+                200,
+                runtime._encode_json(cov),
+                cache_control=b"public, max-age=30, s-maxage=60",
+                head_only=head_only,
+            )
+            return
+
+        if path == "/api/v1/t0/receipt":
+            cone_q = (q1("cone") or q1("cone_sha256") or "").strip()
+            repo_q = (q1("repo") or "").strip()
+            file_q = (q1("path") or "").strip()
+            t3_p = resolve_t3_db_path(runtime.repo_root)
+            t0_p = resolve_t0_receipts_db_path(runtime.repo_root, t3_db_path=t3_p)
+            if cone_q:
+                rec = await asyncio.to_thread(query_cone_receipt, t0_p, cone_q)
+                if rec is None:
+                    await _send_bytes(
+                        send,
+                        404,
+                        runtime._encode_json({"error": f"No T0 receipt for cone_sha256: {cone_q}"}),
+                        head_only=head_only,
+                    )
+                    return
+                await _send_bytes(
+                    send,
+                    200,
+                    runtime._encode_json(rec),
+                    cache_control=b"public, max-age=60, s-maxage=120",
+                    head_only=head_only,
+                )
+                return
+            if repo_q and file_q:
+                f_rec = await asyncio.to_thread(query_file_t0, t3_p, t0_p, repo_q, file_q)
+                if f_rec is None:
+                    await _send_bytes(
+                        send,
+                        404,
+                        runtime._encode_json({"error": f"No T3/T0 record for {repo_q}:{file_q}"}),
+                        head_only=head_only,
+                    )
+                    return
+                await _send_bytes(
+                    send,
+                    200,
+                    runtime._encode_json(f_rec),
+                    cache_control=b"public, max-age=60, s-maxage=120",
+                    head_only=head_only,
+                )
+                return
+            await _send_bytes(
+                send,
+                400,
+                runtime._encode_json({"error": "Provide either 'cone' (cone_sha256) or both 'repo' and 'path'"}),
+                head_only=head_only,
+            )
+            return
+
+        if path == "/api/v1/t0/pools":
+            t3_p = resolve_t3_db_path(runtime.repo_root)
+            t0_p = resolve_t0_receipts_db_path(runtime.repo_root, t3_db_path=t3_p)
+            pools = await asyncio.to_thread(list_base_pools, t0_p)
+            await _send_bytes(
+                send,
+                200,
+                runtime._encode_json({"count": len(pools), "pools": pools}),
+                cache_control=b"public, max-age=30, s-maxage=60",
+                head_only=head_only,
+            )
+            return
+
+        if path == "/api/v1/t0/queue":
+            limit_q = _clamp_int(q1("limit"), 200, 1, 1000)
+            min_unv = _clamp_int(q1("min_unverified_files"), 1, 1, 100000)
+            tc_filter = (q1("toolchain") or "").strip() or None
+            pref_warm = (q1("prefer_warmed_pools", "true") or "true").lower() not in ("0", "false", "no")
+            t3_p = resolve_t3_db_path(runtime.repo_root)
+            t0_p = resolve_t0_receipts_db_path(runtime.repo_root, t3_db_path=t3_p)
+            queue = await asyncio.to_thread(
+                select_unverified_t0_work_queue,
+                t3_p,
+                t0_p,
+                limit=limit_q,
+                min_unverified_files=min_unv,
+                toolchain=tc_filter,
+                prefer_warmed_pools=pref_warm,
+            )
+            await _send_bytes(
+                send,
+                200,
+                runtime._encode_json({"count": len(queue), "queue": queue}),
+                cache_control=b"no-store",
                 head_only=head_only,
             )
             return

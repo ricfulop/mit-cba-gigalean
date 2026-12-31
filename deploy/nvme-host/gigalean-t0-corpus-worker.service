@@ -1,0 +1,21 @@
+[Unit]
+Description=GigaLean Milestone 2 Batch T0 Corpus Verifier (turbo-lean + bubblewrap + Mathlib base pools)
+After=network-online.target gigalean-t0-verifier.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=ricfulop
+Group=ricfulop
+WorkingDirectory=/opt/gigalean
+Environment=PYTHONUNBUFFERED=1
+Environment=ELAN_HOME=/mnt/gigalean-data/elan
+Environment=TURBO_LEAN_HOME=/mnt/gigalean-data/turbo-lean-cache
+Environment=GIGALEAN_T3_DB=/mnt/gigalean-data/gigalean_t3_audit.db
+Environment=GIGALEAN_T0_RECEIPTS_DB=/mnt/gigalean-data/gigalean_t0_receipts.db
+Environment=GIGALEAN_T0_POOLS_DIR=/mnt/gigalean-data/t0-pools
+Environment=GIGALEAN_T0_STATE_DIR=/mnt/gigalean-data/t0-verifier
+Environment=PATH=/mnt/gigalean-data/bin:/mnt/gigalean-data/elan/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/usr/bin/python3 /opt/gigalean/scripts/run_t0_corpus_worker.py --run-queue --max-projects 25 --installed-only --require-sandbox --max-memory-mb 4096 --timeout-s 300 --nice 15
+Nice=15
+MemoryMax=8G

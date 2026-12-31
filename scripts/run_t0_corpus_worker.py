@@ -1,0 +1,404 @@
+#!/usr/bin/env python3
+"""Milestone 2 batch T0 corpus verification worker & Mathlib base-pool manager.
+
+Examples:
+  1. Verify a local Lean 4 repo/project immediately into gigalean_t0_receipts.db:
+       python3 scripts/run_t0_corpus_worker.py --local-dir /path/to/repo --repo owner/repo
+
+  2. Pre-warm top N (lean_toolchain, mathlib_rev) base pools from gigalean_t3_audit.db:
+       python3 scripts/run_t0_corpus_worker.py --warm-pools 10 --pools-dir /mnt/gigalean-data/t0-pools
+
+  3. Run batch T0 verification consuming prioritized unverified projects (local DB or remote API):
+       python3 scripts/run_t0_corpus_worker.py --run-queue --max-projects 50 --require-sandbox
+       python3 scripts/run_t0_corpus_worker.py --run-queue --api-url https://api.gigalean.org --api-key "$KEY"
+
+  4. Inspect corpus T0 coverage metrics (cross-DB join of T3 + content-addressed T0 receipts):
+       python3 scripts/run_t0_corpus_worker.py --coverage
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+import time
+from typing import Any
+import urllib.error
+import urllib.parse
+import urllib.request
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+_REPO_ROOT_STR = str(REPO_ROOT)
+if _REPO_ROOT_STR in sys.path:
+    sys.path.remove(_REPO_ROOT_STR)
+sys.path.insert(0, _REPO_ROOT_STR)
+
+from gigalean.common import read_json
+from gigalean.t0_corpus import (
+    init_t0_receipts_db,
+    query_cone_receipt,
+    query_t0_coverage,
+    resolve_t0_receipts_db_path,
+    select_unverified_t0_work_queue,
+    verify_lake_project_t0,
+)
+from gigalean.t0_pools import prune_pools, resolve_t0_pools_dir, warm_mathlib_pool
+from gigalean.t0_verifier import resolve_t0_state_dir
+from gigalean.t3_audit import (
+    audit_repo_directory,
+    init_t3_audit_db,
+    query_t3_summary,
+    resolve_t3_db_path,
+    upsert_repo_t3_audit,
+)
+
+
+def _detect_git_head(local_dir: Path) -> str | None:
+    try:
+        res = subprocess.run(
+            ["git", "-C", str(local_dir), "rev-parse", "HEAD"],
+            capture_output=True,
+            text=True,
+            timeout=10,
+        )
+        if res.returncode == 0 and res.stdout.strip():
+            return res.stdout.strip()
+    except Exception:
+        pass
+    return None
+
+
+def _clone_full_project_at_sha(
+    full_name: str,
+    head_sha: str,
+    dest_dir: Path,
+    *,
+    git_url: str | None = None,
+    timeout_s: float = 300.0,
+) -> str | None:
+    remote = git_url or f"https://github.com/{full_name}.git"
+    rev = head_sha.strip() or "HEAD"
+    cmds = (
+        ["git", "init", "--quiet"],
+        ["git", "fetch", "--depth=1", "--no-tags", remote, rev],
+        ["git", "checkout", "--quiet", "--detach", "FETCH_HEAD"],
+    )
+    for cmd in cmds:
+        try:
+            proc = subprocess.run(
+                cmd,
+                cwd=str(dest_dir),
+                capture_output=True,
+                text=True,
+                timeout=timeout_s,
+                env={**os.environ, "GIT_TERMINAL_PROMPT": "0"},
+            )
+        except subprocess.TimeoutExpired:
+            return f"git {cmd[1]} timed out ({int(timeout_s)}s)"
+        if proc.returncode != 0:
+            return (proc.stderr or proc.stdout).strip()[-400:]
+    return None
+
+
+def _fetch_remote_queue(
+    api_url: str,
+    *,
+    limit: int,
+    toolchain: str | None = None,
+    api_key: str | None = None,
+) -> list[dict[str, Any]]:
+    base = api_url.rstrip("/")
+    params: dict[str, str] = {"limit": str(limit)}
+    if toolchain:
+        params["toolchain"] = toolchain
+    url = f"{base}/api/v1/t0/queue?{urllib.parse.urlencode(params)}"
+    headers = {"User-Agent": "gigalean-t0-corpus-worker/1.0"}
+    if api_key:
+        headers["X-GigaLean-Key"] = api_key
+    req = urllib.request.Request(url, headers=headers)
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        doc = json.loads(resp.read().decode("utf-8"))
+    return list(doc.get("queue") or [])
+
+
+def _push_receipts_remote(
+    api_url: str,
+    *,
+    api_key: str,
+    receipts: list[dict[str, Any]],
+) -> dict[str, Any]:
+    if not receipts:
+        return {"ok": True, "accepted": 0, "rejected": 0}
+    url = f"{api_url.rstrip('/')}/api/v1/t0/receipts"
+    body = json.dumps({"receipts": receipts}).encode("utf-8")
+    req = urllib.request.Request(
+        url,
+        data=body,
+        method="POST",
+        headers={
+            "Content-Type": "application/json",
+            "X-GigaLean-Key": api_key,
+            "User-Agent": "gigalean-t0-corpus-worker/1.0",
+        },
+    )
+    with urllib.request.urlopen(req, timeout=60) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(
+        description="GigaLean Milestone 2: Pre-warmed Mathlib pools & batch content-addressed T0 kernel verifier."
+    )
+    parser.add_argument("--root", type=Path, default=REPO_ROOT, help="GigaLean repository root.")
+    parser.add_argument("--t3-db", type=Path, default=None, help="Path to gigalean_t3_audit.db.")
+    parser.add_argument("--t0-db", type=Path, default=None, help="Path to gigalean_t0_receipts.db.")
+    parser.add_argument("--state-dir", type=Path, default=None, help="T0 signing key & verifier state dir.")
+    parser.add_argument("--pools-dir", type=Path, default=None, help="Pre-warmed Mathlib .olean pools dir.")
+
+    # Action modes
+    parser.add_argument("--local-dir", type=Path, default=None, help="Audit & T0-verify a local Lean 4 repo checkout.")
+    parser.add_argument("--repo", type=str, default=None, help="owner/repo label for --local-dir.")
+    parser.add_argument("--project-root", type=str, default=None, help="Optional subproject root within --local-dir.")
+    parser.add_argument("--head-sha", type=str, default=None, help="Optional commit SHA for --local-dir.")
+    parser.add_argument("--warm-pools", type=int, default=0, help="Pre-warm top N Mathlib pools from t3_audit.db.")
+    parser.add_argument("--seed-oleans", action="store_true", help="Also seed turbo-lean CAS after warming a pool.")
+    parser.add_argument("--prune-pools-gb", type=float, default=0.0, help="LRU-evict pools above this size cap (GiB).")
+    parser.add_argument("--run-queue", action="store_true", help="Consume prioritized unverified T0 queue and verify projects.")
+    parser.add_argument("--coverage", action="store_true", help="Print cross-DB T0 coverage report JSON.")
+
+    # Queue & execution options
+    parser.add_argument("--api-url", type=str, default=None, help="Optional remote GigaLean API URL for queue pull & receipt push.")
+    parser.add_argument("--api-key", type=str, default=os.environ.get("GIGALEAN_API_KEY", ""), help="API key for POST /api/v1/t0/receipts.")
+    parser.add_argument("--max-projects", type=int, default=20, help="Maximum projects to process in one --run-queue run.")
+    parser.add_argument("--toolchain", type=str, default=None, help="Filter queue to a specific Lean toolchain.")
+    parser.add_argument("--installed-only", action="store_true", help="Only pick projects whose toolchain is installed locally.")
+    parser.add_argument("--require-sandbox", action="store_true", help="Fail closed unless bwrap OS sandbox is available.")
+    parser.add_argument("--max-memory-mb", type=int, default=4096, help="Memory budget per project build (MiB).")
+    parser.add_argument("--timeout-s", type=float, default=300.0, help="Per-project T0 timeout in seconds.")
+    parser.add_argument("--no-mathlib-cache", action="store_true", help="Disable `lake exe cache get` fallback on pool miss.")
+    parser.add_argument("--dry-run", action="store_true", help="List selected queue / pools without executing Lean.")
+    parser.add_argument("--nice", type=int, default=10, help="POSIX niceness for background worker runs.")
+    args = parser.parse_args(argv)
+
+    if args.nice > 0 and hasattr(os, "nice"):
+        try:
+            os.nice(args.nice)
+        except OSError:
+            pass
+
+    repo_root = args.root.resolve()
+    t3_db = resolve_t3_db_path(repo_root, explicit=args.t3_db)
+    t0_db = resolve_t0_receipts_db_path(repo_root, t3_db_path=t3_db, explicit=args.t0_db)
+    state_dir = (args.state_dir.resolve() if args.state_dir else resolve_t0_state_dir(repo_root))
+    pools_dir = resolve_t0_pools_dir(repo_root, explicit=args.pools_dir)
+
+    ran_any = False
+
+    # Mode 1: Local directory audit + T0 verify
+    if args.local_dir is not None:
+        ran_any = True
+        local_dir = args.local_dir.resolve()
+        if not local_dir.is_dir():
+            parser.error(f"--local-dir not found: {local_dir}")
+        full_name = (args.repo or local_dir.name).strip()
+        head_sha = args.head_sha or _detect_git_head(local_dir)
+        report = audit_repo_directory(local_dir, full_name=full_name, head_sha=head_sha)
+        init_t3_audit_db(t3_db)
+        upsert_repo_t3_audit(t3_db, report)
+        init_t0_receipts_db(t0_db)
+
+        target_roots = (
+            [args.project_root.strip("/")]
+            if args.project_root is not None
+            else [str(p["project_root"]) for p in report.get("projects", [])]
+        )
+        runs: list[dict[str, Any]] = []
+        for pr in target_roots:
+            res = verify_lake_project_t0(
+                local_dir,
+                full_name=full_name,
+                project_root=pr,
+                head_sha=head_sha,
+                t0_db_path=t0_db,
+                state_dir=state_dir,
+                pools_dir=pools_dir,
+                audit_report=report,
+                require_sandbox=args.require_sandbox,
+                max_memory_mb=args.max_memory_mb,
+                timeout_s=args.timeout_s,
+                fetch_mathlib_cache=not args.no_mathlib_cache,
+            )
+            runs.append(res)
+        print(
+            json.dumps(
+                {
+                    "repo": full_name,
+                    "head_sha": head_sha or "",
+                    "t3_db": str(t3_db),
+                    "t0_db": str(t0_db),
+                    "runs": runs,
+                },
+                indent=2,
+            )
+        )
+
+    # Mode 2: Pre-warm top N Mathlib pools
+    if args.warm_pools > 0:
+        ran_any = True
+        summ = query_t3_summary(t3_db, top_pools=max(args.warm_pools * 2, 20))
+        candidates = [
+            p
+            for p in summ.get("top_toolchain_pools", [])
+            if p.get("mathlib_rev") and p.get("lean_toolchain")
+        ][: args.warm_pools]
+        if args.dry_run:
+            print(json.dumps({"dry_run": True, "pools_to_warm": candidates}, indent=2))
+        else:
+            warmed: list[dict[str, Any]] = []
+            for p in candidates:
+                print(
+                    f"[t0-pools] Warming {p['lean_toolchain']} @ mathlib {str(p['mathlib_rev'])[:12]} "
+                    f"({p['t0_eligible_files']} eligible files across {p['projects']} projects)...",
+                    flush=True,
+                )
+                wres = warm_mathlib_pool(
+                    pools_dir,
+                    t0_db,
+                    lean_toolchain=str(p["lean_toolchain"]),
+                    mathlib_rev=str(p["mathlib_rev"]),
+                    timeout_s=max(600.0, args.timeout_s),
+                    run_seed_oleans=args.seed_oleans,
+                )
+                warmed.append(wres)
+            print(json.dumps({"warmed": warmed}, indent=2))
+
+    # Mode 3: Prune pools above disk budget
+    if args.prune_pools_gb > 0:
+        ran_any = True
+        pres = prune_pools(pools_dir, t0_db, max_bytes=int(args.prune_pools_gb * (1024**3)))
+        print(json.dumps(pres, indent=2))
+
+    # Mode 4: Batch queue worker
+    if args.run_queue:
+        ran_any = True
+        init_t0_receipts_db(t0_db)
+        if args.api_url:
+            queue = _fetch_remote_queue(
+                args.api_url,
+                limit=args.max_projects,
+                toolchain=args.toolchain,
+                api_key=args.api_key or None,
+            )
+        else:
+            queue = select_unverified_t0_work_queue(
+                t3_db,
+                t0_db,
+                limit=args.max_projects,
+                toolchain=args.toolchain,
+                prefer_warmed_pools=True,
+                installed_toolchains_only=args.installed_only,
+            )
+
+        if args.dry_run:
+            print(json.dumps({"dry_run": True, "count": len(queue), "queue": queue}, indent=2))
+        else:
+            repos_doc = read_json(repo_root / "api" / "repos.json", {}) or {}
+            git_urls = {
+                r["full_name"]: r.get("git_url")
+                for r in repos_doc.get("repositories", [])
+                if isinstance(r, dict) and r.get("full_name")
+            }
+            print(
+                f"[t0-worker] Queue={len(queue)} projects | t0_db={t0_db} | pools={pools_dir} | sandbox={args.require_sandbox}",
+                flush=True,
+            )
+            t_all = time.monotonic()
+            totals = {"verified": 0, "cached": 0, "rejected": 0, "failed": 0, "projects": 0}
+            for idx, item in enumerate(queue, start=1):
+                repo = str(item["repo"])
+                pr = str(item.get("project_root") or "")
+                sha = str(item.get("head_sha") or "")
+                with tempfile.TemporaryDirectory(prefix="gigalean_t0_proj_") as td:
+                    td_p = Path(td)
+                    err = _clone_full_project_at_sha(
+                        repo,
+                        sha,
+                        td_p,
+                        git_url=git_urls.get(repo),
+                        timeout_s=min(300.0, args.timeout_s),
+                    )
+                    if err is not None:
+                        totals["failed"] += int(item.get("unverified_files") or 0)
+                        print(f"  [{idx:3d}/{len(queue)}] {repo} ({pr or '.'}) -> CLONE ERR: {err[:140]}", flush=True)
+                        continue
+                    rep = audit_repo_directory(td_p, full_name=repo, head_sha=sha)
+                    res = verify_lake_project_t0(
+                        td_p,
+                        full_name=repo,
+                        project_root=pr,
+                        head_sha=sha,
+                        t0_db_path=t0_db,
+                        state_dir=state_dir,
+                        pools_dir=pools_dir,
+                        audit_report=rep,
+                        require_sandbox=args.require_sandbox,
+                        max_memory_mb=args.max_memory_mb,
+                        timeout_s=args.timeout_s,
+                        fetch_mathlib_cache=not args.no_mathlib_cache,
+                    )
+                totals["projects"] += 1
+                totals["verified"] += int(res.get("files_verified") or 0)
+                totals["cached"] += int(res.get("files_cached_cone") or 0)
+                totals["rejected"] += int(res.get("files_rejected") or 0)
+                totals["failed"] += int(res.get("files_failed") or 0)
+                print(
+                    f"  [{idx:3d}/{len(queue)}] {repo} ({pr or '.'}) -> {res['status']} "
+                    f"ver={res['files_verified']} cached={res['files_cached_cone']} "
+                    f"rej={res['files_rejected']} pool_hit={res['pool_hit']} ({res['elapsed_sec']}s)",
+                    flush=True,
+                )
+
+                # Optional remote receipt push for distributed Spot/Hetzner workers
+                if args.api_url and args.api_key and res.get("files_verified", 0) > 0:
+                    verified_payloads: list[dict[str, Any]] = []
+                    for f in rep.get("files", []):
+                        if str(f.get("project_root") or "") == pr and f.get("t0_eligible"):
+                            rec = query_cone_receipt(t0_db, f["cone_sha256"])
+                            if rec and rec.get("verified"):
+                                verified_payloads.append(rec)
+                    if verified_payloads:
+                        try:
+                            push_res = _push_receipts_remote(
+                                args.api_url,
+                                api_key=args.api_key,
+                                receipts=verified_payloads,
+                            )
+                            print(f"    -> pushed {push_res.get('accepted', 0)} verified cone receipts to {args.api_url}", flush=True)
+                        except Exception as pexc:
+                            print(f"    -> WARN remote receipt push failed: {pexc}", flush=True)
+
+            print(
+                f"[t0-worker] Done in {round(time.monotonic() - t_all, 1)}s: "
+                f"projects={totals['projects']} verified={totals['verified']} "
+                f"cached={totals['cached']} rejected={totals['rejected']} failed={totals['failed']}",
+                flush=True,
+            )
+
+    # Mode 5: Coverage report
+    if args.coverage:
+        ran_any = True
+        cov = query_t0_coverage(t3_db, t0_db)
+        print(json.dumps(cov, indent=2))
+
+    if not ran_any:
+        parser.print_help()
+        return 2
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
