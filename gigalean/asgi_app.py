@@ -54,6 +54,13 @@ from .analytics import query_analytics_summary, record_site_event, resolve_analy
 from .clm_bridge import DEFAULT_LEAN_TOOLCHAIN
 from .spec_alignment import audit_statement_alignment
 from .t0_verifier import read_verifier_status, resolve_t0_state_dir
+from .t3_audit import (
+    export_t0_work_queue,
+    query_file_t3,
+    query_repo_t3,
+    query_t3_summary,
+    resolve_t3_db_path,
+)
 
 REPO_ROOT = Path(os.environ.get("GIGALEAN_ROOT", Path(__file__).resolve().parent.parent)).resolve()
 MIRROR_ROOT = os.environ.get("GIGALEAN_MIRROR_ROOT") or None
@@ -1689,6 +1696,123 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 200,
                 runtime._encode_json(t0_stat),
                 cache_control=b"no-store",
+                head_only=head_only,
+            )
+            return
+
+        if path == "/api/v1/t3/summary":
+            top_pools = _clamp_int(q1("top_pools"), 20, 1, 100)
+            t3_summary = await asyncio.to_thread(
+                query_t3_summary,
+                resolve_t3_db_path(runtime.repo_root),
+                top_pools=top_pools,
+            )
+            await _send_bytes(
+                send,
+                200,
+                runtime._encode_json(t3_summary),
+                cache_control=b"public, max-age=60, s-maxage=120",
+                head_only=head_only,
+            )
+            return
+
+        if path == "/api/v1/t3/repo":
+            repo_q = (q1("repo") or "").strip()
+            if not repo_q:
+                await _send_bytes(
+                    send,
+                    400,
+                    runtime._encode_json({"error": "Missing required query parameter 'repo'"}),
+                    head_only=head_only,
+                )
+                return
+            include_files = (q1("include_files", "false") or "false").lower() in ("1", "true", "yes")
+            t3_status_f = (q1("t3_status") or "").strip() or None
+            t0_elig_raw = (q1("t0_eligible") or "").strip().lower()
+            t0_elig_f: bool | None
+            if t0_elig_raw in ("1", "true", "yes"):
+                t0_elig_f = True
+            elif t0_elig_raw in ("0", "false", "no"):
+                t0_elig_f = False
+            else:
+                t0_elig_f = None
+            limit_f = _clamp_int(q1("limit"), 100, 1, 500)
+            repo_t3 = await asyncio.to_thread(
+                query_repo_t3,
+                resolve_t3_db_path(runtime.repo_root),
+                repo_q,
+                include_files=include_files,
+                t3_status=t3_status_f,
+                t0_eligible=t0_elig_f,
+                limit=limit_f,
+            )
+            if repo_t3 is None:
+                await _send_bytes(
+                    send,
+                    404,
+                    runtime._encode_json({"error": f"No transitive T3 audit record for repo: {repo_q}"}),
+                    head_only=head_only,
+                )
+                return
+            await _send_bytes(
+                send,
+                200,
+                runtime._encode_json(repo_t3),
+                cache_control=b"public, max-age=60, s-maxage=120",
+                head_only=head_only,
+            )
+            return
+
+        if path == "/api/v1/t3/file":
+            repo_q = (q1("repo") or "").strip()
+            file_q = (q1("path") or "").strip()
+            if not repo_q or not file_q:
+                await _send_bytes(
+                    send,
+                    400,
+                    runtime._encode_json({"error": "Missing required query parameters 'repo' and 'path'"}),
+                    head_only=head_only,
+                )
+                return
+            file_t3 = await asyncio.to_thread(
+                query_file_t3,
+                resolve_t3_db_path(runtime.repo_root),
+                repo_q,
+                file_q,
+            )
+            if file_t3 is None:
+                await _send_bytes(
+                    send,
+                    404,
+                    runtime._encode_json({"error": f"No transitive T3 audit record for {repo_q}:{file_q}"}),
+                    head_only=head_only,
+                )
+                return
+            await _send_bytes(
+                send,
+                200,
+                runtime._encode_json(file_t3),
+                cache_control=b"public, max-age=60, s-maxage=120",
+                head_only=head_only,
+            )
+            return
+
+        if path == "/api/v1/t3/queue":
+            limit_q = _clamp_int(q1("limit"), 200, 1, 1000)
+            min_elig = _clamp_int(q1("min_eligible_files"), 1, 1, 100000)
+            tc_filter = (q1("toolchain") or "").strip() or None
+            queue = await asyncio.to_thread(
+                export_t0_work_queue,
+                resolve_t3_db_path(runtime.repo_root),
+                limit=limit_q,
+                min_eligible_files=min_elig,
+                toolchain=tc_filter,
+            )
+            await _send_bytes(
+                send,
+                200,
+                runtime._encode_json({"count": len(queue), "queue": queue}),
+                cache_control=b"public, max-age=60, s-maxage=120",
                 head_only=head_only,
             )
             return

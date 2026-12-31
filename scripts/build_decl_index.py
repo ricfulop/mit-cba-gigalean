@@ -45,6 +45,25 @@ from gigalean.loogle_engine import (
     write_decl_shards,
 )
 from gigalean.snapshot import activate_snapshot_symlink, compute_snapshot_id
+from gigalean.t3_audit import (
+    audit_repo_directory,
+    init_t3_audit_db,
+    resolve_t3_db_path,
+    upsert_repo_t3_audit,
+)
+
+# Sparse-checkout patterns fetch every Lean source file plus Lake project/toolchain/manifest metadata
+# (root and nested) in the same single clone pass for both declaration indexing and transitive T3 audit.
+SPARSE_CHECKOUT_PATTERNS: tuple[str, ...] = (
+    "**/*.lean",
+    "*.lean",
+    "**/lean-toolchain",
+    "lean-toolchain",
+    "**/lakefile.toml",
+    "lakefile.toml",
+    "**/lake-manifest.json",
+    "lake-manifest.json",
+)
 
 DEFAULT_FLAGSHIP_REPOS: list[str] = [
     "ricfulop/fuzzy-null-cone-gravity",
@@ -121,23 +140,24 @@ def _clone_repo_lean_files(
         total_files >= 500 and formal_files > 0 and (formal_files / total_files) < 0.25
     )
 
+    remote_git_url = str(repo_meta.get("git_url") or f"https://github.com/{full_name}.git")
     if use_sparse:
         commands: tuple[list[str], ...] = (
             ["git", "init", "--quiet"],
-            ["git", "remote", "add", "origin", f"https://github.com/{full_name}.git"],
+            ["git", "remote", "add", "origin", remote_git_url],
             ["git", "config", "core.sparseCheckout", "true"],
             ["git", "sparse-checkout", "init", "--no-cone"],
-            ["git", "sparse-checkout", "set", "--no-cone", "**/*.lean", "*.lean"],
+            ["git", "sparse-checkout", "set", "--no-cone", *SPARSE_CHECKOUT_PATTERNS],
             ["git", "fetch", "--depth=1", "--no-tags", "--filter=blob:none", "origin", revision],
             ["git", "checkout", "--quiet", "--detach", "FETCH_HEAD"],
         )
     else:
         commands = (
             ["git", "init", "--quiet"],
-            ["git", "fetch", "--depth=1", "--no-tags", f"https://github.com/{full_name}.git", revision],
+            ["git", "fetch", "--depth=1", "--no-tags", remote_git_url, revision],
             # A full pack avoids per-blob fetches, but checking out thousands of
             # unrelated JSON/binary assets starves concurrent SQLite reads on /data.
-            ["git", "sparse-checkout", "set", "--no-cone", "*.lean"],
+            ["git", "sparse-checkout", "set", "--no-cone", *SPARSE_CHECKOUT_PATTERNS],
             ["git", "checkout", "--quiet", "--detach", "FETCH_HEAD"],
         )
     for cmd in commands:
@@ -520,6 +540,8 @@ def main() -> None:
     parser.add_argument("--all", dest="all_repos", action="store_true", help="Index ALL Lean 4 repositories in api/repos.json.")
     parser.add_argument("--incremental", action="store_true", help="Stream directly into SQLite DB, skipping repos whose head_sha is already indexed.")
     parser.add_argument("--db-path", type=Path, default=None, help="Target SQLite DB path (default: .cache/gigalean_decls.db).")
+    parser.add_argument("--t3-db-path", type=Path, default=None, help="Target SQLite DB path for transitive T3 & Lake-root audit (default: sibling gigalean_t3_audit.db).")
+    parser.add_argument("--skip-t3-audit", action="store_true", help="Skip computing/persisting transitive T3 import-graph & Lake-root audits during incremental sync.")
     parser.add_argument("--seed-from", type=Path, default=None, help="Optional read-only source DB to copy into staging before incremental writes.")
     parser.add_argument("--staging-swap", action="store_true", help="Publish completed staging DB + B-tree lookup sidecar via atomic snapshots/current symlink swap.")
     parser.add_argument("--vacuum-staging", action="store_true", help="Run VACUUM on staging DB after dropping duplicate inline decls_index (only when disk headroom permits).")
@@ -595,6 +617,10 @@ def main() -> None:
     if args.incremental or args.all_repos:
         db_path = (args.db_path or (repo_root / ".cache" / "gigalean_decls_full.db")).resolve()
         db_path.parent.mkdir(parents=True, exist_ok=True)
+        t3_db_path: Path | None = None
+        if not args.skip_t3_audit:
+            t3_db_path = resolve_t3_db_path(repo_root, decls_db_path=db_path, explicit=args.t3_db_path)
+            init_t3_audit_db(t3_db_path)
         skip_inline_idx = bool(args.staging_swap)
         batch_size = max(0, int(args.batch_size or 0))
         total_errors = 0
@@ -654,9 +680,27 @@ def main() -> None:
             )
 
             db_lock = threading.Lock()
+            t3_db_lock = threading.Lock()
             done_count = 0
             errors = 0
             wave_changed_repos: set[str] = set()
+
+            def _persist_t3(fn: str, root_p: Path, meta: dict[str, Any], lean_files: list[Path]) -> None:
+                if t3_db_path is None:
+                    return
+                if args.max_files_per_repo > 0 and len(lean_files) >= args.max_files_per_repo:
+                    return
+                try:
+                    t3_report = audit_repo_directory(
+                        root_p,
+                        full_name=fn,
+                        head_sha=meta.get("head_sha"),
+                        lean_files=lean_files,
+                    )
+                    with t3_db_lock:
+                        upsert_repo_t3_audit(t3_db_path, t3_report)
+                except Exception as t3_exc:
+                    print(f"  [t3-audit] {fn}: {t3_exc}", flush=True)
 
             def _worker(fn: str) -> tuple[str, int, int, float, str | None]:
                 wt0 = time.monotonic()
@@ -675,6 +719,7 @@ def main() -> None:
                         return fn, 0, 0, round(time.monotonic() - wt0, 2), err
                     root_p = Path(tmpdir)
                     nfiles = len(lean_files)
+                    _persist_t3(fn, root_p, meta, lean_files)
                     if nfiles >= 2500:
                         # Stream mega-repos directly into SQLite in 10k-row chunks (O(1) RAM).
                         with db_lock:

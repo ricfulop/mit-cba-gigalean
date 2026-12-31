@@ -35,6 +35,7 @@ from .discovery_global import (
 from .indexer import derive_trust_level, read_shard_paths, write_catalog_and_apis, write_repo_shards
 from .integrity import integrity_fields_for_repo
 from .repository_screen import ContentIndex, Fingerprint, screen_repositories
+from .t3_audit import discover_tree_lake_metadata
 
 _CACHED_TOKEN: str | None = None
 
@@ -1504,6 +1505,7 @@ def _scan_and_shard_one(
                     "discovery_source": discovery_source,
                     "has_lean_toolchain": bool(rec.get("has_lean_toolchain", bool(rec.get("lean_toolchain")))),
                     "has_lakefile": bool(rec.get("has_lakefile", False)),
+                    "has_lake_manifest": bool(rec.get("has_lake_manifest", False)),
                     "has_formalization_yaml": bool(rec.get("has_formalization_yaml", False)),
                     "has_diffo_config": bool(rec.get("has_diffo_config", False)),
                     "sync_status": "cached_sha_hit",
@@ -1525,8 +1527,12 @@ def _scan_and_shard_one(
             formal_paths = read_shard_paths(repo_root, prev_shards)
             total_repo_files = int(prev_repo.get("total_repo_files", len(formal_paths)))
             lean_toolchain = prev_repo.get("lean_toolchain")
+            lean_toolchains = list(prev_repo.get("lean_toolchains") or [])
             has_lean_toolchain = bool(prev_repo.get("has_lean_toolchain", bool(lean_toolchain)))
             has_lakefile = bool(prev_repo.get("has_lakefile", False))
+            has_lake_manifest = bool(prev_repo.get("has_lake_manifest", False))
+            lake_project_count = int(prev_repo.get("lake_project_count") or 0)
+            lake_project_roots = list(prev_repo.get("lake_project_roots") or [])
             has_formalization_yaml = bool(prev_repo.get("has_formalization_yaml", False))
             has_diffo_config = bool(prev_repo.get("has_diffo_config", False))
             manifest_paper_dirs = list(prev_repo.get("manifest_paper_dirs") or [])
@@ -1565,15 +1571,18 @@ def _scan_and_shard_one(
                     status = "api_trees_fallback"
 
             total_repo_files = len(all_paths)
-            all_path_set = set(all_paths)
             formal_paths = [p for p in all_paths if p.endswith(exts)]
-            has_lean_toolchain = any(p == "lean-toolchain" or p.endswith("/lean-toolchain") for p in all_paths)
-            has_lakefile = any(
-                p in ("lakefile.lean", "lakefile.toml")
-                or p.endswith("/lakefile.lean")
-                or p.endswith("/lakefile.toml")
-                for p in all_paths
+            lake_meta = discover_tree_lake_metadata(
+                all_paths,
+                None if is_external_forge else (lambda p: fetch_raw_text(full_name, head_sha, p)),
             )
+            has_lean_toolchain = bool(lake_meta["has_lean_toolchain"])
+            has_lakefile = bool(lake_meta["has_lakefile"])
+            has_lake_manifest = bool(lake_meta["has_lake_manifest"])
+            lean_toolchain = lake_meta["lean_toolchain"]
+            lean_toolchains = list(lake_meta["lean_toolchains"])
+            lake_project_count = int(lake_meta["lake_project_count"])
+            lake_project_roots = list(lake_meta["lake_project_roots"])
             has_formalization_yaml = any(p == "formalization.yaml" or p.endswith("/formalization.yaml") for p in all_paths)
             manifest_paths = sorted(
                 p
@@ -1594,11 +1603,6 @@ def _scan_and_shard_one(
                 else {}
             )
             has_diffo_config = any(p == "diffo.toml" or p.endswith("/diffo.toml") for p in all_paths)
-            lean_toolchain = (
-                fetch_raw_text(full_name, head_sha, "lean-toolchain")
-                if ("lean-toolchain" in all_path_set and not is_external_forge)
-                else None
-            )
 
         classify_cfg = {
             **repo_cfg,
@@ -1641,8 +1645,12 @@ def _scan_and_shard_one(
             **({"homepage": homepage} if homepage else {}),
             **({"paper_ids": merged_paper_ids} if merged_paper_ids else {}),
             "lean_toolchain": lean_toolchain,
+            **({"lean_toolchains": lean_toolchains} if lean_toolchains else {}),
             "has_lean_toolchain": has_lean_toolchain,
             "has_lakefile": has_lakefile,
+            **({"has_lake_manifest": True} if has_lake_manifest else {}),
+            **({"lake_project_count": lake_project_count} if lake_project_count else {}),
+            **({"lake_project_roots": lake_project_roots} if lake_project_roots else {}),
             "has_formalization_yaml": has_formalization_yaml,
             **({"manifest_paper_dirs": manifest_paper_dirs} if manifest_paper_dirs else {}),
             **({"manifest_papers": manifest_papers} if manifest_papers else {}),
