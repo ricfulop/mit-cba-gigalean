@@ -26,7 +26,14 @@ from .loogle_engine import StaleSnapshotError, parse_optional_bool
 from .profiles import GigaLeanProfileStore
 from .rlm_env import GigaLeanRLMEnv
 from .spec_alignment import audit_statement_alignment
-from .submissions import audit_lean_code, list_submissions, render_formalization_yaml, save_submission
+from .submissions import (
+    audit_lean_code,
+    get_submission,
+    get_submission_receipt,
+    list_submissions,
+    render_formalization_yaml,
+    save_submission,
+)
 
 
 def configured_write_keys() -> set[str]:
@@ -74,7 +81,7 @@ def negotiate_mcp_protocol_version(requested: str | None) -> str:
 
 SERVER_INFO = {
     "name": "mit-cba-gigalean",
-    "version": "1.2.0",
+    "version": "1.3.0",
     "websiteUrl": "https://gigalean.org",
 }
 
@@ -109,7 +116,7 @@ MCP_TOOLS: list[dict[str, Any]] = [
     },
     {
         "name": "gigalean_search_papers",
-        "description": "Search 25,259+ formalized research papers (arXiv, journals, MIT CBA manuscripts) and 1,043 Isabelle AFP entries.",
+        "description": "Search 29,000+ formalized research papers (arXiv, journals, MIT CBA manuscripts) and 1,043+ Isabelle AFP entries.",
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -232,6 +239,7 @@ MCP_TOOLS: list[dict[str, Any]] = [
                 "t0_only": {"type": "boolean", "default": False, "description": "If true, return only T0 kernel-verified declarations carrying a valid cone receipt."},
                 "lean_version": {"type": "string", "description": "Optional Lean toolchain version filter (e.g. '4.37.1')."},
                 "commit_sha": {"type": "string", "description": "Optional commit SHA prefix filter."},
+                "snapshot_id": {"type": "string", "description": "Optional expected snapshot_id (returns stale_snapshot if changed)."},
                 "include_upstream": {"type": "boolean", "default": True, "description": "Also merge live Mathlib4 .olean type-unification matches from external upstream."},
                 "include_compiled": {"type": "boolean", "default": True, "description": "Also search local compiled .olean elaborated types (non-Mathlib + core Lean libraries) when indexed."},
                 "deduplicate": {"type": "boolean", "default": True, "description": "Collapse identical cross-repo/mirror declaration copies while preserving canonical provenance and also_in."},
@@ -288,6 +296,8 @@ MCP_TOOLS: list[dict[str, Any]] = [
                 "commit_sha": {"type": "string"},
                 "snapshot_id": {"type": "string"},
                 "include_upstream": {"type": "boolean", "default": False},
+                "include_compiled": {"type": "boolean", "default": True, "description": "Also search local compiled .olean elaborated types when indexed."},
+                "deduplicate": {"type": "boolean", "default": True, "description": "Collapse identical cross-repo/mirror declaration copies while preserving canonical provenance and also_in."},
                 "limit": {"type": "integer", "default": 12, "minimum": 1, "maximum": 100},
                 "paper_limit": {"type": "integer", "default": 6, "minimum": 1, "maximum": 50},
             },
@@ -318,6 +328,8 @@ MCP_TOOLS: list[dict[str, Any]] = [
                 "commit_sha": {"type": "string"},
                 "snapshot_id": {"type": "string"},
                 "include_upstream": {"type": "boolean", "default": False},
+                "include_compiled": {"type": "boolean", "default": True, "description": "Also search local compiled .olean elaborated types when indexed."},
+                "deduplicate": {"type": "boolean", "default": True, "description": "Collapse identical cross-repo/mirror declaration copies while preserving canonical provenance and also_in."},
                 "limit_per_query": {"type": "integer", "default": 4, "minimum": 1, "maximum": 50},
                 "merged_limit": {"type": "integer", "default": 8, "minimum": 1, "maximum": 100},
             },
@@ -519,6 +531,97 @@ MCP_TOOLS: list[dict[str, Any]] = [
             },
         },
     },
+    {
+        "name": "gigalean_get_submission",
+        "description": "Check the status, static audit, and T0 verification state of a submitted proof or repository by submission_id (sub-...).",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "submission_id": {"type": "string", "description": "Submission identifier returned by gigalean_submit_proof (e.g. 'sub-0123456789ab')."},
+            },
+            "required": ["submission_id"],
+        },
+    },
+    {
+        "name": "gigalean_submission_receipt",
+        "description": "Fetch the cryptographic T0 verification receipt (axiom check, kernel replay metadata, and signature) for a completed proof submission.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "submission_id": {"type": "string", "description": "Submission identifier (e.g. 'sub-0123456789ab')."},
+            },
+            "required": ["submission_id"],
+        },
+    },
+    {
+        "name": "gigalean_verifier_status",
+        "description": "Return live status of GigaLean's T0 Lean 4 verifier daemon: online state, pinned Lean toolchain, bwrap sandbox status, turbo-lean version, and queue heartbeat.",
+        "inputSchema": {"type": "object", "properties": {}, "additionalProperties": False},
+    },
+    {
+        "name": "gigalean_t3_summary",
+        "description": "Return corpus-wide Transitive-T3 static audit summary: dependency-cone clean vs sorry/axiom counts, T0-eligible file counts, and top Lean toolchain / Mathlib base pools.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "top_pools": {"type": "integer", "minimum": 1, "maximum": 100, "default": 20},
+            },
+        },
+    },
+    {
+        "name": "gigalean_t3_repo",
+        "description": "Inspect the Transitive-T3 static audit report for a specific tracked repository, optionally including per-file transitive status and T0 eligibility.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "repo": {"type": "string", "description": "Repository full name (owner/repo)."},
+                "include_files": {"type": "boolean", "default": False, "description": "If true, include per-file T3 status rows."},
+                "t3_status": {"type": "string", "description": "Optional filter on per-file T3 status (e.g. 't3_clean', 't3_sorry', 't3_axiom')."},
+                "t0_eligible": {"type": "boolean", "description": "Optional filter for files eligible for T0 kernel replay."},
+                "limit": {"type": "integer", "minimum": 1, "maximum": 500, "default": 100},
+            },
+            "required": ["repo"],
+        },
+    },
+    {
+        "name": "gigalean_t3_file",
+        "description": "Inspect the Transitive-T3 static audit record (transitive sorry/axiom status, cone_sha256, and T0 eligibility) for one pinned (repo, path).",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "repo": {"type": "string", "description": "Repository full name (owner/repo)."},
+                "path": {"type": "string", "description": "Relative file path inside the repository."},
+            },
+            "required": ["repo", "path"],
+        },
+    },
+    {
+        "name": "gigalean_audit_lean",
+        "description": "Run a fast deterministic static audit on a raw Lean 4 snippet: detects sorry/admit/sorryAx, unproved axioms, @[megatheorem] annotations, imports, and declarations.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "lean_code": {"type": "string", "description": "Raw Lean 4 source code to audit."},
+            },
+            "required": ["lean_code"],
+        },
+    },
+    {
+        "name": "gigalean_vbm_list_blocks",
+        "description": "Layer 3 VBM (Verified Block Model): list or search registered verified blocks by keyword, domain, status, lean_toolchain, or name-invariant structural_query (alpha-normalized Lean statement). Note: the hosted registry is a convenience cache; keep authoritative proof state locally.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "query": {"type": "string", "description": "Optional keyword filter across block_id, statement, lean_code, and domain."},
+                "domain": {"type": "string", "description": "Optional domain slug filter."},
+                "status": {"type": "string", "enum": ["ACTIVE", "RETRACTED"], "description": "Optional block status filter."},
+                "lean_toolchain": {"type": "string", "description": "Optional Lean toolchain filter (e.g. 'leanprover/lean4:v4.37.1')."},
+                "structural_query": {"type": "string", "description": "Optional Lean 4 statement matched name-invariantly (declaration name and bound variables normalized)."},
+                "limit": {"type": "integer", "minimum": 1, "maximum": 100, "default": 50},
+                "offset": {"type": "integer", "minimum": 0, "default": 0},
+            },
+        },
+    },
 ]
 
 MCP_RESOURCES: list[dict[str, Any]] = [
@@ -538,6 +641,18 @@ MCP_RESOURCES: list[dict[str, Any]] = [
         "uri": "gigalean://api/leaderboard.json",
         "name": "GigaLean Missing Lemma & Megatheorem Leaderboard",
         "description": "Ranked high-impact sorrys, PaperLib @[megatheorem] axioms, and blueprint axioms with pinned SHAs and downstream fan-out.",
+        "mimeType": "application/json",
+    },
+    {
+        "uri": "gigalean://api/openapi.json",
+        "name": "GigaLean OpenAPI 3.1 Specification",
+        "description": "Machine-readable OpenAPI 3.1.0 schema covering every live REST and MCP endpoint.",
+        "mimeType": "application/json",
+    },
+    {
+        "uri": "gigalean://api/t0-coverage.json",
+        "name": "GigaLean Live T0 Verification Coverage",
+        "description": "Live corpus-wide T0 kernel verification coverage, deduplication amplification, and transitive-T3 audit breakdown.",
         "mimeType": "application/json",
     },
     {
@@ -695,25 +810,31 @@ class GigaLeanMCPCore:
             inc = args.get("include_upstream")
             if inc is None:
                 inc = args.get("include_loogle", True)
-            return self.env.type_search(
-                str(args["query"]),
-                repo=args.get("repo"),
-                domain=args.get("domain"),
-                kind=args.get("kind"),
-                exclude_private=bool(args.get("exclude_private", False)),
-                prefer_mathlib=bool(args.get("prefer_mathlib", False)),
-                prefer_cslib=parse_optional_bool(args.get("prefer_cslib")),
-                lake_manifest=args.get("lake_manifest"),
-                sorry_free=bool(args.get("sorry_free", True)),
-                t0_only=bool(args.get("t0_only", False)),
-                lean_version=args.get("lean_version"),
-                commit_sha=args.get("commit_sha"),
-                include_upstream=bool(inc),
-                include_compiled=bool(args.get("include_compiled", True)),
-                deduplicate=bool(args.get("deduplicate", True)),
-                limit=int(args.get("limit", 20)),
-                timing_out=timing_out,
-            )
+            try:
+                return self.env.type_search(
+                    str(args["query"]),
+                    repo=args.get("repo"),
+                    domain=args.get("domain"),
+                    kind=args.get("kind"),
+                    exclude_private=bool(args.get("exclude_private", False)),
+                    prefer_mathlib=bool(args.get("prefer_mathlib", False)),
+                    prefer_cslib=parse_optional_bool(args.get("prefer_cslib")),
+                    lake_manifest=args.get("lake_manifest"),
+                    sorry_free=bool(args.get("sorry_free", True)),
+                    t0_only=bool(args.get("t0_only", False)),
+                    lean_version=args.get("lean_version"),
+                    commit_sha=args.get("commit_sha"),
+                    snapshot_id=args.get("snapshot_id"),
+                    include_upstream=bool(inc),
+                    include_compiled=bool(args.get("include_compiled", True)),
+                    deduplicate=bool(args.get("deduplicate", True)),
+                    limit=int(args.get("limit", 20)),
+                    timing_out=timing_out,
+                )
+            except StaleSnapshotError as exc:
+                return {**read_error("stale_snapshot"), "active_snapshot_id": exc.active_snapshot_id}
+            except ValueError as exc:
+                return {"ok": False, "error": str(exc)}
         if name in ("gigalean_type_search_batch", "gigalean_loogle_batch"):
             inc = args.get("include_upstream")
             if inc is None:
@@ -761,6 +882,8 @@ class GigaLeanMCPCore:
                     commit_sha=args.get("commit_sha"),
                     snapshot_id=args.get("snapshot_id"),
                     include_upstream=bool(args.get("include_upstream", False)),
+                    include_compiled=bool(args.get("include_compiled", True)),
+                    deduplicate=bool(args.get("deduplicate", True)),
                     limit=int(args.get("limit", 12)),
                     paper_limit=int(args.get("paper_limit", 6)),
                     timing_out=timing_out,
@@ -790,6 +913,8 @@ class GigaLeanMCPCore:
                     commit_sha=args.get("commit_sha"),
                     snapshot_id=args.get("snapshot_id"),
                     include_upstream=bool(args.get("include_upstream", False)),
+                    include_compiled=bool(args.get("include_compiled", True)),
+                    deduplicate=bool(args.get("deduplicate", True)),
                     limit_per_query=int(args.get("limit_per_query", 4)),
                     merged_limit=int(args.get("merged_limit", 8)),
                     timing_out=timing_out,
@@ -847,6 +972,7 @@ class GigaLeanMCPCore:
                 deps=list(args["dependencies"]),
                 lean_toolchain=lean_tc,
                 lean_commit=lean_commit,
+                domain=str(args.get("domain") or "").strip(),
                 spec_audit={
                     "alignment_status": spec_audit.get("alignment_status"),
                     "severity_counts": spec_audit.get("severity_counts"),
@@ -999,13 +1125,83 @@ class GigaLeanMCPCore:
                 run_turbo_lean=bool(args.get("run_turbo_lean", False)),
                 run_falsify=bool(args.get("run_falsify", False)),
             )
+        if name == "gigalean_get_submission":
+            sub_id = str(args.get("submission_id") or "").strip()
+            if not sub_id:
+                return {"ok": False, "error": "Missing submission_id"}
+            rec = get_submission(self.repo_root, sub_id)
+            if not rec:
+                return {"ok": False, "error": "not_found", "submission_id": sub_id}
+            return {"ok": True, "submission": rec}
+        if name == "gigalean_submission_receipt":
+            sub_id = str(args.get("submission_id") or "").strip()
+            if not sub_id:
+                return {"ok": False, "error": "Missing submission_id"}
+            rcpt = get_submission_receipt(self.repo_root, sub_id)
+            if not rcpt:
+                return {"ok": False, "error": "not_found", "submission_id": sub_id}
+            return {"ok": True, "submission_id": sub_id, "receipt": rcpt}
+        if name == "gigalean_verifier_status":
+            from .t0_verifier import read_verifier_status, resolve_t0_state_dir
+
+            return read_verifier_status(resolve_t0_state_dir(self.repo_root))
+        if name == "gigalean_t3_summary":
+            from .t3_audit import query_t3_summary, resolve_t3_db_path
+
+            top_pools = max(1, min(100, int(args.get("top_pools", 20))))
+            return query_t3_summary(resolve_t3_db_path(self.repo_root), top_pools=top_pools)
+        if name == "gigalean_t3_repo":
+            from .t3_audit import query_repo_t3, resolve_t3_db_path
+
+            repo_q = str(args.get("repo") or "").strip()
+            if not repo_q:
+                return {"ok": False, "error": "Missing repo"}
+            t0_elig = args.get("t0_eligible")
+            res = query_repo_t3(
+                resolve_t3_db_path(self.repo_root),
+                repo_q,
+                include_files=bool(args.get("include_files", False)),
+                t3_status=str(args.get("t3_status") or "").strip() or None,
+                t0_eligible=bool(t0_elig) if t0_elig is not None else None,
+                limit=max(1, min(500, int(args.get("limit", 100)))),
+            )
+            return res if res is not None else {"ok": False, "error": "not_found", "repo": repo_q}
+        if name == "gigalean_t3_file":
+            from .t3_audit import query_file_t3, resolve_t3_db_path
+
+            repo_q = str(args.get("repo") or "").strip()
+            path_q = str(args.get("path") or "").strip()
+            if not repo_q or not path_q:
+                return {"ok": False, "error": "Provide both repo and path"}
+            res = query_file_t3(resolve_t3_db_path(self.repo_root), repo_q, path_q)
+            return res if res is not None else {"ok": False, "error": "not_found", "repo": repo_q, "path": path_q}
+        if name == "gigalean_audit_lean":
+            return {"ok": True, "audit": audit_lean_code(str(args.get("lean_code") or ""))}
+        if name == "gigalean_vbm_list_blocks":
+            return self.clm.search_blocks(
+                query=str(args.get("query") or args.get("q") or "").strip() or None,
+                domain=str(args.get("domain") or "").strip() or None,
+                status=str(args.get("status") or "").strip() or None,
+                lean_toolchain=str(args.get("lean_toolchain") or "").strip() or None,
+                structural_query=str(args.get("structural_query") or "").strip() or None,
+                limit=max(1, min(100, int(args.get("limit", 50)))),
+                offset=max(0, int(args.get("offset", 0))),
+            )
         raise ValueError(f"Unknown tool: {name}")
 
     def read_resource(self, uri: str) -> dict[str, Any]:
+        if uri == "gigalean://api/t0-coverage.json":
+            cov = self.call_tool("gigalean_t0_coverage", {"top_pools": 20})
+            return {
+                "uri": uri,
+                "mimeType": "application/json",
+                "text": json.dumps(cov, indent=2, ensure_ascii=False),
+            }
         mapping = {
             "gigalean://llms.txt": (self.repo_root / "llms.txt", "text/markdown"),
             "gigalean://api/summary.json": (self.repo_root / "api" / "summary.json", "application/json"),
             "gigalean://api/leaderboard.json": (self.repo_root / "api" / "leaderboard.json", "application/json"),
+            "gigalean://api/openapi.json": (self.repo_root / "api" / "openapi.json", "application/json"),
             "gigalean://skills/gigalean/SKILL.md": (self.repo_root / "skills" / "gigalean" / "SKILL.md", "text/markdown"),
         }
         if uri not in mapping:
@@ -1040,12 +1236,19 @@ class GigaLeanMCPCore:
                     "instructions": (
                         "MIT CBA GigaLean Directory (https://gigalean.org). Follow the v10 + Chat 1.2 Verify-mode loop: "
                         "(1) Run initial hybrid retrieval across declarations, repos, and papers with gigalean_hybrid_search "
-                        "(prefer_mathlib=true, exclude_private=true); (2) issue up to 5 model-directed follow-up queries "
-                        "via gigalean_type_search_batch / gigalean_search / gigalean_search_papers; (3) when a Lean proof "
-                        "attempt fails, run P1 mid-proof retrieval with gigalean_subgoal_retrieve using the failed proof, "
-                        "Lean diagnostics, and extracted stuck goal (up to 4 queries per repair round); (4) adaptively repair "
-                        "using directly_callable (is_mathlib_core=true) lemmas first and treat external_reference hits as "
-                        "blueprints. Inspect pinned headers with gigalean_get_decl or gigalean_read_decls."
+                        "(prefer_mathlib=true, exclude_private=true, sorry_free=true; pass lake_manifest or domain for "
+                        "auto-detected leanprover/cslib boosting and t0_only=true for cryptographic kernel receipts); "
+                        "(2) issue up to 5 model-directed follow-up queries via gigalean_type_search_batch / gigalean_search / "
+                        "gigalean_search_papers; (3) when a Lean proof attempt fails, run P1 mid-proof retrieval with "
+                        "gigalean_subgoal_retrieve using the failed proof, Lean diagnostics, and extracted stuck goal "
+                        "(up to 4 queries per repair round); (4) adaptively repair using directly_callable "
+                        "(is_foundation_core=true: Mathlib 4 core + CSLib when active) lemmas first and treat external_reference "
+                        "hits as blueprints. Inspect pinned headers with gigalean_get_decl or gigalean_read_decls, run "
+                        "gigalean_spec_audit before trusting or submitting a theorem statement, check T0/T3 receipts via "
+                        "gigalean_t0_coverage / gigalean_t0_receipt / gigalean_t3_* / gigalean_verifier_status, track "
+                        "submissions with gigalean_get_submission / gigalean_submission_receipt, and treat the hosted "
+                        "VBM registry (gigalean_vbm_*) as a convenience cache—keep authoritative proof state locally "
+                        "and use gigalean_vbm_export_bundle / gigalean_vbm_audit_toolchain."
                     ),
                 }
             elif method == "ping":
@@ -1249,11 +1452,83 @@ def make_http_handler(core: GigaLeanMCPCore) -> type[BaseHTTPRequestHandler]:
                 self._send_json(200, res)
                 return
 
-            if path in {"/api/v1/typesearch", "/api/v1/loogle", "/api/v1/typesearch/stats",
-                        "/api/v1/loogle/stats", "/api/v1/leaderboard"}:
+            if path in {"/api/v1/typesearch", "/api/v1/loogle"}:
+                content_len = int(self.headers.get("Content-Length", "0") or "0")
+                if content_len > 0:
+                    try:
+                        payload = self._read_json_body()
+                    except Exception as exc:
+                        self._send_json(400, {"ok": False, "error": str(exc)})
+                        return
+                    ts_q = str(payload.get("query") or payload.get("q") or "").strip()
+                    if not ts_q:
+                        self._send_json(400, {"ok": False, "error": "Missing required field 'query' (or 'q')"})
+                        return
+                    inc_ts = payload.get("include_upstream")
+                    if inc_ts is None:
+                        inc_ts = payload.get("include_loogle", True)
+                    try:
+                        res = core.env.type_search(
+                            ts_q,
+                            repo=payload.get("repo"),
+                            domain=payload.get("domain"),
+                            kind=payload.get("kind"),
+                            include_upstream=bool(inc_ts),
+                            include_compiled=bool(payload.get("include_compiled", True)),
+                            deduplicate=bool(payload.get("deduplicate", True)),
+                            exclude_private=bool(payload.get("exclude_private", False)),
+                            prefer_mathlib=bool(payload.get("prefer_mathlib", False)),
+                            prefer_cslib=parse_optional_bool(payload.get("prefer_cslib")),
+                            lake_manifest=payload.get("lake_manifest"),
+                            sorry_free=bool(payload.get("sorry_free", True)),
+                            t0_only=bool(payload.get("t0_only", False)),
+                            lean_version=payload.get("lean_version"),
+                            commit_sha=payload.get("commit_sha"),
+                            snapshot_id=payload.get("snapshot_id"),
+                            limit=min(100, max(1, int(payload.get("limit", 25)))),
+                        )
+                    except StaleSnapshotError as exc:
+                        self._send_json(
+                            409,
+                            {**read_error("stale_snapshot"), "active_snapshot_id": exc.active_snapshot_id},
+                        )
+                        return
+                    except ValueError as exc:
+                        self._send_json(400, {"ok": False, "error": str(exc)})
+                        return
+                    self._send_json(200, res)
+                    return
+                self.close_connection = True
+                self.do_GET()
+                return
+
+            if path in {"/api/v1/typesearch/stats", "/api/v1/loogle/stats", "/api/v1/leaderboard"}:
                 # Legacy POST aliases use the same query parameters as GET.
                 self.close_connection = True
                 self.do_GET()
+                return
+
+            if path == "/api/v1/spec-audit":
+                try:
+                    payload = self._read_json_body()
+                except Exception as exc:
+                    self._send_json(400, {"ok": False, "error": str(exc)})
+                    return
+                src = str(payload.get("source") or payload.get("lean_code") or "").strip()
+                if not src:
+                    self._send_json(400, {"ok": False, "error": "Provide 'source' (or 'lean_code')."})
+                    return
+                self._send_json(
+                    200,
+                    audit_statement_alignment(
+                        src,
+                        informal_statement=payload.get("informal_statement"),
+                        register=str(payload.get("register") or "est"),
+                        mode=str(payload.get("mode") or "declaration"),
+                        run_turbo_lean=bool(payload.get("run_turbo_lean", False)),
+                        run_falsify=bool(payload.get("run_falsify", False)),
+                    ),
+                )
                 return
             if path == "/api/v1/submissions":
                 header_key = (self.headers.get("X-GigaLean-Key") or "").strip()
@@ -1417,6 +1692,69 @@ def make_http_handler(core: GigaLeanMCPCore) -> type[BaseHTTPRequestHandler]:
                 return
             if path == "/api/v1/submissions":
                 self._send_json(200, {"submissions": list_submissions(core.repo_root)})
+                return
+            if path.startswith("/api/v1/submissions/"):
+                sub_parts = path.rstrip("/").split("/")
+                if len(sub_parts) == 5 and sub_parts[4] == "receipt":
+                    rcpt = get_submission_receipt(core.repo_root, sub_parts[3])
+                    if not rcpt:
+                        self._send_json(404, {"error": f"No T0 receipt for {sub_parts[3]}"})
+                        return
+                    self._send_json(200, {"submission_id": sub_parts[3], "receipt": rcpt})
+                    return
+                if len(sub_parts) == 4:
+                    rec = get_submission(core.repo_root, sub_parts[3])
+                    if not rec:
+                        self._send_json(404, {"error": f"Submission {sub_parts[3]} not found"})
+                        return
+                    self._send_json(200, {"submission": rec})
+                    return
+            if path == "/api/v1/verifier/status":
+                self._send_json(200, core.call_tool("gigalean_verifier_status", {}))
+                return
+            if path == "/api/v1/t0/coverage":
+                self._send_json(200, core.call_tool("gigalean_t0_coverage", {"top_pools": int(q1("top_pools", "20") or "20")}))
+                return
+            if path == "/api/v1/t0/receipt":
+                out = core.call_tool(
+                    "gigalean_t0_receipt",
+                    {"cone_sha256": q1("cone") or q1("cone_sha256") or "", "repo": q1("repo") or "", "path": q1("path") or ""},
+                )
+                self._send_json(404 if out.get("error") == "not_found" else (400 if out.get("ok") is False else 200), out)
+                return
+            if path == "/api/v1/t3/summary":
+                self._send_json(200, core.call_tool("gigalean_t3_summary", {"top_pools": int(q1("top_pools", "20") or "20")}))
+                return
+            if path == "/api/v1/t3/repo":
+                out = core.call_tool(
+                    "gigalean_t3_repo",
+                    {
+                        "repo": q1("repo") or "",
+                        "include_files": (q1("include_files", "false") or "").lower() in {"1", "true", "yes"},
+                        "t3_status": q1("t3_status"),
+                        "t0_eligible": parse_optional_bool(q1("t0_eligible")),
+                        "limit": int(q1("limit", "100") or "100"),
+                    },
+                )
+                self._send_json(404 if out.get("error") == "not_found" else (400 if out.get("ok") is False else 200), out)
+                return
+            if path == "/api/v1/t3/file":
+                out = core.call_tool("gigalean_t3_file", {"repo": q1("repo") or "", "path": q1("path") or ""})
+                self._send_json(404 if out.get("error") == "not_found" else (400 if out.get("ok") is False else 200), out)
+                return
+            if path.rstrip("/") == "/api/v1/vbm/blocks":
+                self._send_json(
+                    200,
+                    core.clm.search_blocks(
+                        query=q1("q") or q1("query"),
+                        domain=q1("domain"),
+                        status=q1("status"),
+                        lean_toolchain=q1("lean_toolchain"),
+                        structural_query=q1("structural_query"),
+                        limit=min(100, max(1, int(q1("limit", "50") or "50"))),
+                        offset=max(0, int(q1("offset", "0") or "0")),
+                    ),
+                )
                 return
             if path in ("/api/v1/vbm/audit", "/api/v1/clm/audit"):
                 changes_path = core.repo_root / "api" / "changes.json"

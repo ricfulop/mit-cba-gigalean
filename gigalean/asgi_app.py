@@ -167,6 +167,8 @@ class TieredRateLimiter:
             "/api/v1/spec-audit",
             "/api/v1/translate",
             "/api/v1/decls/batch",
+            "/api/v1/typesearch",
+            "/api/v1/loogle",
             "/api/v1/typesearch/batch",
             "/api/v1/loogle/batch",
             "/api/v1/search/hybrid",
@@ -1478,6 +1480,73 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 await _send_bytes(send, 200, runtime._encode_json(resp))
                 return
 
+            if norm_path in {"/api/v1/typesearch", "/api/v1/loogle"}:
+                if not isinstance(payload, dict):
+                    await _send_bytes(
+                        send,
+                        400,
+                        runtime._encode_json({"ok": False, "error": "Expected JSON object with 'query' (or 'q')."}),
+                    )
+                    return
+                ts_q = str(payload.get("query") or payload.get("q") or "").strip()
+                if not ts_q:
+                    await _send_bytes(
+                        send,
+                        400,
+                        runtime._encode_json({"ok": False, "error": "Missing required field 'query' (or 'q')."}),
+                    )
+                    return
+                if len(ts_q) > MAX_QUERY_CHARS:
+                    await _send_bytes(
+                        send,
+                        400,
+                        runtime._encode_json({"ok": False, "error": f"Query too long (max {MAX_QUERY_CHARS} chars)."}),
+                    )
+                    return
+                inc_ts = payload.get("include_upstream")
+                if inc_ts is None:
+                    inc_ts = payload.get("include_loogle", True)
+                try:
+                    res = await asyncio.to_thread(
+                        runtime.core.env.type_search,
+                        ts_q,
+                        repo=payload.get("repo"),
+                        domain=payload.get("domain"),
+                        kind=payload.get("kind"),
+                        exclude_private=bool(payload.get("exclude_private", False)),
+                        prefer_mathlib=bool(payload.get("prefer_mathlib", False)),
+                        prefer_cslib=parse_optional_bool(payload.get("prefer_cslib")),
+                        lake_manifest=payload.get("lake_manifest"),
+                        sorry_free=bool(payload.get("sorry_free", True)),
+                        t0_only=bool(payload.get("t0_only", False)),
+                        lean_version=payload.get("lean_version"),
+                        commit_sha=payload.get("commit_sha"),
+                        snapshot_id=payload.get("snapshot_id"),
+                        include_upstream=bool(inc_ts),
+                        include_compiled=bool(payload.get("include_compiled", True)),
+                        deduplicate=bool(payload.get("deduplicate", True)),
+                        limit=_clamp_int(str(payload.get("limit") or 25), 25, 1, MAX_LIMIT),
+                        timing_out=req_timing,
+                    )
+                except StaleSnapshotError as exc:
+                    await _send_bytes(
+                        send,
+                        409,
+                        runtime._encode_json(
+                            {
+                                **read_error("stale_snapshot"),
+                                "active_snapshot_id": exc.active_snapshot_id,
+                            }
+                        ),
+                    )
+                    return
+                except ValueError as exc:
+                    await _send_bytes(send, 400, runtime._encode_json({"ok": False, "error": str(exc)}))
+                    return
+                req_timing["db_ms"] = float(res.get("db_ms") or 0.0)
+                await _send_bytes(send, 200, runtime._encode_json(res), cache_control=b"no-store")
+                return
+
             if norm_path in {"/api/v1/typesearch/batch", "/api/v1/loogle/batch"}:
                 if not isinstance(payload, dict) or not isinstance(payload.get("queries"), list):
                     await _send_bytes(
@@ -1572,6 +1641,8 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                         commit_sha=payload.get("commit_sha"),
                         snapshot_id=payload.get("snapshot_id"),
                         include_upstream=bool(payload.get("include_upstream", False)),
+                        include_compiled=bool(payload.get("include_compiled", True)),
+                        deduplicate=bool(payload.get("deduplicate", True)),
                         limit=_clamp_int(str(payload.get("limit") or 12), 12, 1, MAX_LIMIT),
                         paper_limit=_clamp_int(str(payload.get("paper_limit") or 6), 6, 1, 50),
                         timing_out=req_timing,
@@ -1627,6 +1698,8 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                         commit_sha=payload.get("commit_sha"),
                         snapshot_id=payload.get("snapshot_id"),
                         include_upstream=bool(payload.get("include_upstream", False)),
+                        include_compiled=bool(payload.get("include_compiled", True)),
+                        deduplicate=bool(payload.get("deduplicate", True)),
                         limit_per_query=_clamp_int(str(payload.get("limit_per_query") or 4), 4, 1, 50),
                         merged_limit=_clamp_int(str(payload.get("merged_limit") or 8), 8, 1, MAX_LIMIT),
                         timing_out=req_timing,
@@ -2227,6 +2300,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                     verification_tier=str(payload.get("verification_tier") or "t0"),
                     lean_toolchain=lean_tc,
                     lean_commit=lean_commit,
+                    domain=str(payload.get("domain") or "").strip(),
                     spec_audit={
                         "alignment_status": spec_audit.get("alignment_status"),
                         "severity_counts": spec_audit.get("severity_counts"),
@@ -2962,6 +3036,8 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                     commit_sha=q1("commit_sha"),
                     snapshot_id=q1("snapshot_id"),
                     include_upstream=(q1("include_upstream", "false") or "false").lower() in ("1", "true", "yes"),
+                    include_compiled=(q1("include_compiled", "true") or "true").lower() not in ("0", "false", "no", "off"),
+                    deduplicate=(q1("deduplicate", "true") or "true").lower() not in ("0", "false", "no", "off"),
                     limit=_clamp_int(q1("limit"), 12, 1, MAX_LIMIT),
                     paper_limit=_clamp_int(q1("paper_limit"), 6, 1, 50),
                     timing_out=req_timing,
@@ -3195,25 +3271,43 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
             prefer_cslib = parse_optional_bool(q1("prefer_cslib"))
             sorry_free = (q1("sorry_free", "true") or "true").lower() not in ("0", "false", "no", "off")
             t0_only = (q1("t0_only", "false") or "false").lower() in ("1", "true", "yes")
-            res = await asyncio.to_thread(
-                runtime.core.env.type_search,
-                query,
-                repo=q1("repo"),
-                domain=q1("domain"),
-                kind=q1("kind"),
-                exclude_private=exclude_private,
-                prefer_mathlib=prefer_mathlib,
-                prefer_cslib=prefer_cslib,
-                sorry_free=sorry_free,
-                t0_only=t0_only,
-                lean_version=q1("lean_version"),
-                commit_sha=q1("commit_sha"),
-                include_upstream=include_upstream,
-                include_compiled=include_compiled,
-                deduplicate=deduplicate,
-                limit=limit,
-                timing_out=req_timing,
-            )
+            try:
+                res = await asyncio.to_thread(
+                    runtime.core.env.type_search,
+                    query,
+                    repo=q1("repo"),
+                    domain=q1("domain"),
+                    kind=q1("kind"),
+                    exclude_private=exclude_private,
+                    prefer_mathlib=prefer_mathlib,
+                    prefer_cslib=prefer_cslib,
+                    sorry_free=sorry_free,
+                    t0_only=t0_only,
+                    lean_version=q1("lean_version"),
+                    commit_sha=q1("commit_sha"),
+                    snapshot_id=q1("snapshot_id"),
+                    include_upstream=include_upstream,
+                    include_compiled=include_compiled,
+                    deduplicate=deduplicate,
+                    limit=limit,
+                    timing_out=req_timing,
+                )
+            except StaleSnapshotError as exc:
+                await _send_bytes(
+                    send,
+                    409,
+                    runtime._encode_json(
+                        {
+                            **read_error("stale_snapshot"),
+                            "active_snapshot_id": exc.active_snapshot_id,
+                        }
+                    ),
+                    head_only=head_only,
+                )
+                return
+            except ValueError as exc:
+                await _send_bytes(send, 400, runtime._encode_json({"ok": False, "error": str(exc)}), head_only=head_only)
+                return
             await _send_bytes(
                 send,
                 200,
@@ -3405,6 +3499,26 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
         if re.fullmatch(r"/api/v1/auth/(github|orcid)(/callback)?", path):
             await _send_bytes(
                 send, 501, runtime._encode_json({"ok": False, "error": "Use your GigaLean sign-in key."}),
+                head_only=head_only,
+            )
+            return
+
+        if path.rstrip("/") == "/api/v1/vbm/blocks":
+            res = await asyncio.to_thread(
+                runtime.core.clm.search_blocks,
+                query=(q1("q") or q1("query") or "")[:MAX_QUERY_CHARS] or None,
+                domain=(q1("domain") or "").strip() or None,
+                status=(q1("status") or "").strip() or None,
+                lean_toolchain=(q1("lean_toolchain") or "").strip() or None,
+                structural_query=(q1("structural_query") or "")[:MAX_QUERY_CHARS] or None,
+                limit=_clamp_int(q1("limit"), 50, 1, MAX_LIMIT),
+                offset=_clamp_int(q1("offset"), 0, 0, MAX_OFFSET),
+            )
+            await _send_bytes(
+                send,
+                200,
+                runtime._encode_json(res),
+                cache_control=b"no-store",
                 head_only=head_only,
             )
             return

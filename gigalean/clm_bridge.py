@@ -57,6 +57,211 @@ def _shas_match(pinned_sha: str | None, curr_sha: str | None) -> bool:
     return False
 
 
+_LEAN_RESERVED_TOKENS: frozenset[str] = frozenset(
+    {
+        "Prop",
+        "Type",
+        "Sort",
+        "Nat",
+        "Int",
+        "Rat",
+        "Real",
+        "Complex",
+        "Bool",
+        "String",
+        "Char",
+        "List",
+        "Array",
+        "Set",
+        "Finset",
+        "Multiset",
+        "Option",
+        "Fin",
+        "Eq",
+        "And",
+        "Or",
+        "Not",
+        "True",
+        "False",
+        "Iff",
+        "Exists",
+        "Prod",
+        "Sum",
+        "Unit",
+        "Empty",
+        "Sigma",
+        "Subtype",
+        "BitVec",
+        "ZMod",
+        "ENat",
+        "ENNReal",
+        "NNReal",
+        "forall",
+        "exists",
+        "fun",
+        "let",
+        "in",
+        "if",
+        "then",
+        "else",
+        "match",
+        "with",
+        "where",
+        "by",
+        "sorry",
+        "admit",
+        "have",
+        "show",
+        "from",
+        "do",
+        "return",
+        "deriving",
+        "structure",
+        "class",
+        "inductive",
+        "theorem",
+        "lemma",
+        "def",
+        "abbrev",
+        "axiom",
+        "opaque",
+        "instance",
+        "private",
+        "protected",
+        "noncomputable",
+        "partial",
+        "unsafe",
+        "scoped",
+        "local",
+        "attribute",
+        "open",
+        "namespace",
+        "section",
+        "end",
+        "import",
+        "variable",
+        "universe",
+    }
+)
+
+_DECL_PREFIX_RE = re.compile(
+    r"^(?:@\[[^\]]*\]\s*)*"
+    r"(?:(?:private|protected|noncomputable|partial|unsafe|scoped|local)\s+)*"
+    r"(?:theorem|lemma|def|abbrev|axiom|opaque|instance)\b"
+    r"(?:\s+[A-Za-z_][A-Za-z0-9_.']*)?"
+    r"(?:\.\{[^}]*\})?",
+    re.DOTALL,
+)
+_BINDER_GROUP_RE = re.compile(r"[\(\{\[⦃]\s*([A-Za-z_][A-Za-z0-9_'\s]*?)\s*:")
+_QUANT_BINDER_RE = re.compile(r"(?:∀|∃|λ|\bforall\b|\bexists\b|\bfun\b)\s*([A-Za-z_][A-Za-z0-9_'\s]*?)(?:\s*:|\s*,|\s*=>)")
+_IDENT_RE = re.compile(r"(?<![A-Za-z0-9_.'])([A-Za-z_][A-Za-z0-9_']*)(?![A-Za-z0-9_'])")
+
+
+def _strip_lean_comments(text: str) -> str:
+    # Remove nested /- ... -/ block comments and -- line comments.
+    out: list[str] = []
+    i = 0
+    n = len(text)
+    depth = 0
+    while i < n:
+        if depth == 0 and text[i : i + 2] == "--":
+            nl = text.find("\n", i + 2)
+            if nl == -1:
+                break
+            out.append("\n")
+            i = nl + 1
+            continue
+        if text[i : i + 2] == "/-":
+            depth += 1
+            i += 2
+            continue
+        if depth > 0 and text[i : i + 2] == "-/":
+            depth -= 1
+            i += 2
+            continue
+        if depth == 0:
+            out.append(text[i])
+        i += 1
+    return "".join(out)
+
+
+def _split_statement_header(lean_code: str) -> str:
+    """Strip comments, leading imports/attributes/decl name, and trailing proof body (`:= ...`)."""
+    cleaned = _strip_lean_comments(lean_code or "").strip()
+    lines = [
+        ln
+        for ln in cleaned.splitlines()
+        if not re.match(r"^\s*(?:import|open|set_option|universe|variable|namespace|section|end)\b", ln)
+    ]
+    body = "\n".join(lines).strip()
+    if not body:
+        return ""
+    body = _DECL_PREFIX_RE.sub("", body, count=1).strip()
+
+    # Cut at first top-level `:=` outside parens/brackets/braces.
+    depth = 0
+    cut = len(body)
+    i = 0
+    n = len(body)
+    while i < n:
+        ch = body[i]
+        if ch in "([{⦃":
+            depth += 1
+        elif ch in ")]}⦄":
+            depth = max(0, depth - 1)
+        elif depth == 0 and body[i : i + 2] == ":=":
+            cut = i
+            break
+        i += 1
+    return body[:cut].strip()
+
+
+def anonymize_lean_statement(lean_code: str) -> str:
+    """Return a name-invariant canonical statement form with bound variables alpha-normalized to `_v0, _v1, ...`."""
+    header = _split_statement_header(lean_code)
+    if not header:
+        return ""
+
+    # Collect bound variable names in order of appearance from explicit binders and quantifiers.
+    bound_map: dict[str, str] = {}
+
+    def _register_vars(raw_names: str) -> None:
+        for tok in raw_names.split():
+            if (
+                tok
+                and re.fullmatch(r"[A-Za-z_][A-Za-z0-9_']*", tok)
+                and tok not in _LEAN_RESERVED_TOKENS
+                and not tok[0].isupper()
+                and tok not in bound_map
+            ):
+                bound_map[tok] = f"_v{len(bound_map)}"
+
+    for m in _BINDER_GROUP_RE.finditer(header):
+        _register_vars(m.group(1))
+    for m in _QUANT_BINDER_RE.finditer(header):
+        _register_vars(m.group(1))
+
+    if bound_map:
+        header = _IDENT_RE.sub(lambda m: bound_map.get(m.group(1), m.group(1)), header)
+
+    # Normalize Unicode/ASCII synonyms and collapse whitespace for deterministic structural comparison.
+    header = header.replace("∀", "forall").replace("∃", "exists").replace("→", "->").replace("↔", "<->")
+    header = header.replace("≤", "<=").replace("≥", ">=").replace("≠", "!=").replace("∧", "/\\").replace("∨", "\\/")
+    header = " ".join(header.split())
+    return header
+
+
+def extract_structural_signature(lean_code: str) -> str:
+    """Extract deterministic name-invariant structural signature for cross-problem VBM block retrieval."""
+    return anonymize_lean_statement(lean_code)
+
+
+def structural_signature_hash(lean_code: str) -> str:
+    """Short SHA-256 fingerprint of a statement's structural signature."""
+    sig = extract_structural_signature(lean_code)
+    return hashlib.sha256(sig.encode("utf-8")).hexdigest()[:16] if sig else ""
+
+
 class CLMVerifiedStore:
     """Stores Lean-verified RLM syntheses with pinned upstream dependencies and retraction cascades."""
 
@@ -88,7 +293,9 @@ class CLMVerifiedStore:
                     retraction_reason TEXT,
                     lean_toolchain TEXT NOT NULL DEFAULT 'leanprover/lean4:v4.37.1',
                     lean_commit TEXT NOT NULL DEFAULT '',
-                    spec_audit_json TEXT
+                    spec_audit_json TEXT,
+                    domain TEXT NOT NULL DEFAULT '',
+                    structural_signature TEXT NOT NULL DEFAULT ''
                 );
                 CREATE TABLE IF NOT EXISTS block_deps (
                     block_id TEXT NOT NULL,
@@ -114,8 +321,18 @@ class CLMVerifiedStore:
                 conn.execute("ALTER TABLE blocks ADD COLUMN lean_commit TEXT NOT NULL DEFAULT ''")
             if "spec_audit_json" not in existing_cols:
                 conn.execute("ALTER TABLE blocks ADD COLUMN spec_audit_json TEXT")
+            if "domain" not in existing_cols:
+                conn.execute("ALTER TABLE blocks ADD COLUMN domain TEXT NOT NULL DEFAULT ''")
+            if "structural_signature" not in existing_cols:
+                conn.execute("ALTER TABLE blocks ADD COLUMN structural_signature TEXT NOT NULL DEFAULT ''")
             conn.execute(
                 "CREATE INDEX IF NOT EXISTS idx_blocks_toolchain ON blocks(lean_toolchain, status)"
+            )
+            conn.execute(
+                "CREATE INDEX IF NOT EXISTS idx_blocks_domain ON blocks(status, domain)"
+            )
+            conn.execute(
+                "CREATE INDEX IF NOT EXISTS idx_blocks_struct_sig ON blocks(structural_signature)"
             )
 
     def register_block(
@@ -129,19 +346,23 @@ class CLMVerifiedStore:
         lean_toolchain: str = DEFAULT_LEAN_TOOLCHAIN,
         lean_commit: str = "",
         spec_audit: dict[str, Any] | None = None,
+        domain: str = "",
     ) -> dict[str, Any]:
-        """Persist a verified lemma/synthesis block with pinned deps and pinned Lean toolchain."""
+        """Persist a verified lemma/synthesis block with pinned deps, toolchain, domain, and structural signature."""
         stmt_hash = hashlib.sha256(statement.encode("utf-8")).hexdigest()[:16]
         norm_tc = normalize_toolchain(lean_toolchain)
         spec_json = json.dumps(spec_audit, ensure_ascii=False, sort_keys=True) if isinstance(spec_audit, dict) else None
+        norm_domain = str(domain or "").strip()
+        struct_sig = extract_structural_signature(lean_code)
         now = utcnow_iso()
         with self._connect() as conn:
             conn.execute(
                 """
                 INSERT OR REPLACE INTO blocks
                 (block_id, statement, lean_code, statement_hash, verification_tier, status,
-                 created_at, retracted_at, retraction_reason, lean_toolchain, lean_commit, spec_audit_json)
-                VALUES (?, ?, ?, ?, ?, 'ACTIVE', ?, NULL, NULL, ?, ?, ?)
+                 created_at, retracted_at, retraction_reason, lean_toolchain, lean_commit,
+                 spec_audit_json, domain, structural_signature)
+                VALUES (?, ?, ?, ?, ?, 'ACTIVE', ?, NULL, NULL, ?, ?, ?, ?, ?)
                 """,
                 (
                     block_id,
@@ -153,6 +374,8 @@ class CLMVerifiedStore:
                     norm_tc,
                     str(lean_commit or "").strip(),
                     spec_json,
+                    norm_domain,
+                    struct_sig,
                 ),
             )
             conn.execute("DELETE FROM block_deps WHERE block_id = ?", (block_id,))
@@ -175,6 +398,8 @@ class CLMVerifiedStore:
             "statement_hash": stmt_hash,
             "status": "ACTIVE",
             "deps": len(deps),
+            "domain": norm_domain,
+            "structural_signature": struct_sig,
             "lean_toolchain": norm_tc,
             "lean_commit": str(lean_commit or "").strip(),
             "authority_policy": HOSTED_AUTHORITY_POLICY,
@@ -184,7 +409,8 @@ class CLMVerifiedStore:
         with self._connect() as conn:
             row = conn.execute(
                 "SELECT block_id, statement, lean_code, statement_hash, verification_tier, status, "
-                "created_at, retracted_at, retraction_reason, lean_toolchain, lean_commit, spec_audit_json "
+                "created_at, retracted_at, retraction_reason, lean_toolchain, lean_commit, spec_audit_json, "
+                "domain, structural_signature "
                 "FROM blocks WHERE block_id = ?",
                 (block_id,),
             ).fetchone()
@@ -200,6 +426,7 @@ class CLMVerifiedStore:
                 spec_audit = json.loads(row[11])
             except json.JSONDecodeError:
                 spec_audit = None
+        struct_sig = str(row[13] or "") or extract_structural_signature(str(row[2] or ""))
         return {
             "block_id": row[0],
             "statement": row[1],
@@ -213,6 +440,8 @@ class CLMVerifiedStore:
             "lean_toolchain": normalize_toolchain(row[9]),
             "lean_commit": str(row[10] or ""),
             "spec_audit": spec_audit,
+            "domain": str(row[12] or ""),
+            "structural_signature": struct_sig,
             "deps": [
                 {"repo": d[0], "path": d[1], "pinned_sha": d[2], "is_megatheorem": bool(d[3])}
                 for d in deps
@@ -289,7 +518,13 @@ class CLMVerifiedStore:
             "minimal_dependency_slice": minimal_slice,
         }
 
-    def list_blocks(self, *, status: str | None = None, lean_toolchain: str | None = None) -> list[dict[str, Any]]:
+    def list_blocks(
+        self,
+        *,
+        status: str | None = None,
+        lean_toolchain: str | None = None,
+        domain: str | None = None,
+    ) -> list[dict[str, Any]]:
         clauses: list[str] = []
         params: list[Any] = []
         if status:
@@ -298,26 +533,134 @@ class CLMVerifiedStore:
         if lean_toolchain:
             clauses.append("lean_toolchain = ?")
             params.append(normalize_toolchain(lean_toolchain))
+        if domain:
+            clauses.append("domain = ?")
+            params.append(str(domain).strip())
         where = f"WHERE {' AND '.join(clauses)}" if clauses else ""
         with self._connect() as conn:
             rows = conn.execute(
-                f"SELECT block_id, statement, verification_tier, status, created_at, retraction_reason, "
-                f"lean_toolchain, lean_commit FROM blocks {where} ORDER BY created_at",
+                f"SELECT block_id, statement, lean_code, verification_tier, status, created_at, "
+                f"retraction_reason, lean_toolchain, lean_commit, domain, structural_signature "
+                f"FROM blocks {where} ORDER BY created_at",
                 params,
             ).fetchall()
         return [
             {
                 "block_id": r[0],
                 "statement": r[1],
-                "verification_tier": r[2],
-                "status": r[3],
-                "created_at": r[4],
-                "retraction_reason": r[5],
-                "lean_toolchain": normalize_toolchain(r[6]),
-                "lean_commit": str(r[7] or ""),
+                "verification_tier": r[3],
+                "status": r[4],
+                "created_at": r[5],
+                "retraction_reason": r[6],
+                "lean_toolchain": normalize_toolchain(r[7]),
+                "lean_commit": str(r[8] or ""),
+                "domain": str(r[9] or ""),
+                "structural_signature": str(r[10] or "") or extract_structural_signature(str(r[2] or "")),
             }
             for r in rows
         ]
+
+    def search_blocks(
+        self,
+        *,
+        query: str | None = None,
+        domain: str | None = None,
+        status: str | None = None,
+        lean_toolchain: str | None = None,
+        structural_query: str | None = None,
+        limit: int = 50,
+        offset: int = 0,
+    ) -> dict[str, Any]:
+        """List or search VBM blocks by keyword, domain, status, toolchain, or name-invariant structural signature."""
+        clauses: list[str] = []
+        params: list[Any] = []
+        if status:
+            clauses.append("status = ?")
+            params.append(str(status).strip().upper())
+        if domain:
+            clauses.append("domain = ?")
+            params.append(str(domain).strip())
+        if lean_toolchain:
+            clauses.append("lean_toolchain = ?")
+            params.append(normalize_toolchain(lean_toolchain))
+        where = f"WHERE {' AND '.join(clauses)}" if clauses else ""
+        with self._connect() as conn:
+            rows = conn.execute(
+                f"SELECT block_id, statement, lean_code, statement_hash, verification_tier, status, "
+                f"created_at, retracted_at, retraction_reason, lean_toolchain, lean_commit, domain, structural_signature "
+                f"FROM blocks {where} ORDER BY created_at DESC",
+                params,
+            ).fetchall()
+            dep_counts = {
+                str(r[0]): int(r[1])
+                for r in conn.execute("SELECT block_id, COUNT(*) FROM block_deps GROUP BY block_id").fetchall()
+            }
+
+        norm_sq = extract_structural_signature(structural_query) if structural_query and structural_query.strip() else ""
+        q_tokens = [tok.lower() for tok in re.findall(r"[A-Za-z0-9_.:/-]+", query or "") if tok]
+
+        matched: list[tuple[int, dict[str, Any]]] = []
+        for r in rows:
+            bid = str(r[0])
+            stmt = str(r[1] or "")
+            code = str(r[2] or "")
+            dom = str(r[11] or "")
+            sig = str(r[12] or "") or extract_structural_signature(code)
+
+            rank = 0
+            if norm_sq:
+                if sig == norm_sq:
+                    rank = 2
+                elif norm_sq in sig or sig in norm_sq:
+                    rank = 1
+                else:
+                    continue
+            if q_tokens:
+                hay = f"{bid}\n{stmt}\n{code}\n{dom}\n{sig}".lower()
+                if not all(tok in hay for tok in q_tokens):
+                    continue
+
+            matched.append(
+                (
+                    rank,
+                    {
+                        "block_id": bid,
+                        "statement": stmt,
+                        "statement_hash": str(r[3] or ""),
+                        "verification_tier": str(r[4] or ""),
+                        "status": str(r[5] or ""),
+                        "created_at": str(r[6] or ""),
+                        "retracted_at": r[7],
+                        "retraction_reason": r[8],
+                        "lean_toolchain": normalize_toolchain(r[9]),
+                        "lean_commit": str(r[10] or ""),
+                        "domain": dom,
+                        "structural_signature": sig,
+                        "structural_match": ("exact" if rank == 2 else "partial") if norm_sq else None,
+                        "dep_count": dep_counts.get(bid, 0),
+                    },
+                )
+            )
+
+        if norm_sq:
+            matched.sort(key=lambda pair: (-pair[0], pair[1]["created_at"]), reverse=False)
+            # Keep exact matches first, then newest first within the same rank.
+            matched.sort(key=lambda pair: pair[0], reverse=True)
+
+        eff_limit = max(1, min(100, int(limit)))
+        eff_offset = max(0, int(offset))
+        total = len(matched)
+        page = [item for _, item in matched[eff_offset : eff_offset + eff_limit]]
+        return {
+            "ok": True,
+            "total": total,
+            "count": len(page),
+            "limit": eff_limit,
+            "offset": eff_offset,
+            "structural_query_normalized": norm_sq or None,
+            "blocks": page,
+            "authority_policy": dict(HOSTED_AUTHORITY_POLICY),
+        }
 
     def stats(self) -> dict[str, Any]:
         """Return summary counts for active/retracted blocks, toolchains, and pinned dependencies."""

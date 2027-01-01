@@ -105,10 +105,13 @@ with automatic fallback to static CDN snapshots at https://gigalean.org.
 from __future__ import annotations
 
 import argparse
+import base64
+import io
 import json
 import os
 import shutil
 import sys
+import tarfile
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -117,7 +120,35 @@ from typing import Any
 
 DEFAULT_API_URL = os.environ.get("GIGALEAN_API_URL", "https://api.gigalean.org").rstrip("/")
 DEFAULT_SITE_URL = os.environ.get("GIGALEAN_SITE_URL", "https://gigalean.org").rstrip("/")
-USER_AGENT = "gigalean-cli/1.1 (+https://gigalean.org)"
+USER_AGENT = "gigalean-cli/1.3 (+https://gigalean.org)"
+
+
+def _read_lake_manifest_inline(path: Path | None) -> str | None:
+    if path is None:
+        return None
+    if not path.is_file():
+        raise SystemExit(f"lake-manifest file not found: {path}")
+    raw = path.read_text(encoding="utf-8")
+    if len(raw.encode("utf-8")) > 256 * 1024:
+        raise SystemExit("lake-manifest.json exceeds 256 KiB inline limit.")
+    return raw
+
+
+def _parse_tri_bool(raw: str | None) -> bool | None:
+    if raw is None or raw == "auto":
+        return None
+    return str(raw).lower() in ("1", "true", "yes")
+
+
+def _auth_headers(key: str | None = None, token: str | None = None) -> dict[str, str]:
+    eff_key = key or os.environ.get("GIGALEAN_KEY") or os.environ.get("GIGALEAN_API_KEY") or ""
+    eff_tok = token or os.environ.get("GIGALEAN_TOKEN") or ""
+    out: dict[str, str] = {}
+    if eff_key:
+        out["X-GigaLean-Key"] = eff_key
+    if eff_tok:
+        out["Authorization"] = f"Bearer {eff_tok}"
+    return out
 
 
 def _http_json(
@@ -295,8 +326,14 @@ def main() -> None:
     p_search.add_argument("--domain", default=None)
     p_search.add_argument("--repo", default=None)
     p_search.add_argument("--tier", default=None)
+    p_search.add_argument("--trust-level", choices=["verified_core", "curated", "community"], default=None)
+    p_search.add_argument("--verified-only", action="store_true")
+    p_search.add_argument("--exclude-flagged", action="store_true")
     p_search.add_argument("--sorry-free", action="store_true", help="Exclude modules containing sorry/admit/sorryAx (default ON).")
     p_search.add_argument("--include-sorry", action="store_true", help="Include incomplete proofs containing sorry/admit/sorryAx.")
+    p_search.add_argument("--t0-only", action="store_true", help="Return only T0 kernel-verified modules with cryptographic cone receipts.")
+    p_search.add_argument("--lean-version", default=None, help="Filter to repos matching Lean version (e.g. 4.37.1; 'auto' reads lean-toolchain).")
+    p_search.add_argument("--commit-sha", default=None, help="Filter to commit SHA prefix.")
     p_search.add_argument("--limit", type=int, default=20)
     add_json(p_search)
 
@@ -306,12 +343,19 @@ def main() -> None:
     p_ts.add_argument("--domain", default=None)
     p_ts.add_argument("--kind", default=None)
     p_ts.add_argument("--no-upstream", action="store_true")
+    p_ts.add_argument("--no-compiled", action="store_true", help="Disable compiled .olean elaborated-type index.")
+    p_ts.add_argument("--no-deduplicate", action="store_true", help="Return duplicate cross-repo/mirror declaration copies uncollapsed.")
     p_ts.add_argument("--include-private", action="store_true", help="Include private/internal declarations (hidden by default).")
     p_ts.add_argument("--prefer-mathlib", action="store_true", default=None, help="Rank directly importable Mathlib/Lean core lemmas first (default when --repo is omitted).")
     p_ts.add_argument("--no-prefer-mathlib", action="store_true", help="Disable Mathlib/Lean core prioritization.")
+    p_ts.add_argument("--prefer-cslib", nargs="?", const="true", choices=["auto", "true", "false"], default="auto", help="Boost leanprover/cslib into directly_callable foundation core (default: auto).")
+    p_ts.add_argument("--lake-manifest", type=Path, default=None, help="Local lake-manifest.json sent inline via POST /api/v1/typesearch to auto-detect cslib.")
     p_ts.add_argument("--sorry-free", action="store_true", help="Exclude declarations containing sorry/admit/sorryAx (default ON).")
     p_ts.add_argument("--include-sorry", action="store_true", help="Include declarations containing sorry/admit/sorryAx.")
+    p_ts.add_argument("--t0-only", action="store_true", help="Return only T0 kernel-verified declarations.")
     p_ts.add_argument("--lean-version", default=None, help="Filter to repos matching Lean version (e.g. 4.37.1; use 'auto' to read lean-toolchain).")
+    p_ts.add_argument("--commit-sha", default=None)
+    p_ts.add_argument("--snapshot-id", default=None)
     p_ts.add_argument("--limit", type=int, default=20)
     add_json(p_ts)
 
@@ -321,11 +365,18 @@ def main() -> None:
     p_tsb.add_argument("--domain", default=None)
     p_tsb.add_argument("--kind", default=None)
     p_tsb.add_argument("--include-upstream", action="store_true")
+    p_tsb.add_argument("--no-compiled", action="store_true")
+    p_tsb.add_argument("--no-deduplicate", action="store_true")
     p_tsb.add_argument("--include-private", action="store_true")
     p_tsb.add_argument("--no-prefer-mathlib", action="store_true")
+    p_tsb.add_argument("--prefer-cslib", nargs="?", const="true", choices=["auto", "true", "false"], default="auto")
+    p_tsb.add_argument("--lake-manifest", type=Path, default=None)
     p_tsb.add_argument("--sorry-free", action="store_true", help="Exclude declarations containing sorry/admit/sorryAx (default ON).")
     p_tsb.add_argument("--include-sorry", action="store_true", help="Include declarations containing sorry/admit/sorryAx.")
+    p_tsb.add_argument("--t0-only", action="store_true")
     p_tsb.add_argument("--lean-version", default=None)
+    p_tsb.add_argument("--commit-sha", default=None)
+    p_tsb.add_argument("--snapshot-id", default=None)
     p_tsb.add_argument("--limit-per-query", type=int, default=6)
     p_tsb.add_argument("--merged-limit", type=int, default=12)
     add_json(p_tsb)
@@ -337,9 +388,16 @@ def main() -> None:
     p_hyb.add_argument("--verified-only", action="store_true")
     p_hyb.add_argument("--include-private", action="store_true")
     p_hyb.add_argument("--no-prefer-mathlib", action="store_true")
+    p_hyb.add_argument("--prefer-cslib", nargs="?", const="true", choices=["auto", "true", "false"], default="auto")
+    p_hyb.add_argument("--lake-manifest", type=Path, default=None)
+    p_hyb.add_argument("--no-compiled", action="store_true")
+    p_hyb.add_argument("--no-deduplicate", action="store_true")
     p_hyb.add_argument("--sorry-free", action="store_true", help="Exclude declarations/modules containing sorry/admit/sorryAx (default ON).")
     p_hyb.add_argument("--include-sorry", action="store_true", help="Include declarations/modules containing sorry/admit/sorryAx.")
+    p_hyb.add_argument("--t0-only", action="store_true")
     p_hyb.add_argument("--lean-version", default=None)
+    p_hyb.add_argument("--commit-sha", default=None)
+    p_hyb.add_argument("--snapshot-id", default=None)
     p_hyb.add_argument("--limit", type=int, default=12)
     p_hyb.add_argument("--paper-limit", type=int, default=6)
     add_json(p_hyb)
@@ -354,7 +412,14 @@ def main() -> None:
     p_subg.add_argument("--repo", default=None)
     p_subg.add_argument("--domain", default=None)
     p_subg.add_argument("--lean-version", default=None)
+    p_subg.add_argument("--commit-sha", default=None)
+    p_subg.add_argument("--snapshot-id", default=None)
     p_subg.add_argument("--no-prefer-mathlib", action="store_true")
+    p_subg.add_argument("--prefer-cslib", nargs="?", const="true", choices=["auto", "true", "false"], default="auto")
+    p_subg.add_argument("--lake-manifest", type=Path, default=None)
+    p_subg.add_argument("--no-compiled", action="store_true")
+    p_subg.add_argument("--no-deduplicate", action="store_true")
+    p_subg.add_argument("--t0-only", action="store_true")
     p_subg.add_argument("--allow-sorry", action="store_true")
     p_subg.add_argument("--merged-limit", type=int, default=8)
     add_json(p_subg)
@@ -402,7 +467,97 @@ def main() -> None:
     p_trans.add_argument("--repo", default=None, help="Indexed owner/repo to translate.")
     p_trans.add_argument("--path", default=None, help="File path inside --repo to translate.")
     p_trans.add_argument("--register", choices=["est", "ste"], default="est")
+    p_trans.add_argument("--include-spec-audit", action="store_true", help="Attach deterministic statement-specification alignment checks.")
+    p_trans.add_argument("--informal", default=None, help="Optional informal claim to cross-check when --include-spec-audit is set.")
     add_json(p_trans)
+
+    p_sa = sub.add_parser("spec-audit", help="Statement-specification alignment audit (Nat subtraction, div-by-zero, vacuous hypotheses, informal cross-check).")
+    p_sa.add_argument("source", nargs="?", default=None, help="Lean 4 declaration or proposition (or use --file).")
+    p_sa.add_argument("--file", type=Path, default=None, help="Read Lean 4 source from a local file.")
+    p_sa.add_argument("--informal", default=None, help="Optional informal claim to cross-check against the formal statement.")
+    p_sa.add_argument("--register", choices=["est", "ste"], default="est")
+    p_sa.add_argument("--mode", choices=["declaration", "proposition"], default="declaration")
+    p_sa.add_argument("--run-turbo-lean", action="store_true")
+    p_sa.add_argument("--run-falsify", action="store_true")
+    add_json(p_sa)
+
+    p_t0cov = sub.add_parser("t0-coverage", help="Show live corpus-wide T0 cryptographic kernel verification coverage.")
+    p_t0cov.add_argument("--top-pools", type=int, default=20)
+    add_json(p_t0cov)
+
+    p_t0rcpt = sub.add_parser("t0-receipt", help="Fetch a cryptographic T0 kernel receipt by --cone or --repo + --path.")
+    p_t0rcpt.add_argument("--cone", default=None, help="64-hex Merkle dependency cone SHA-256.")
+    p_t0rcpt.add_argument("--repo", default=None)
+    p_t0rcpt.add_argument("--path", default=None)
+    add_json(p_t0rcpt)
+
+    p_t0rep = sub.add_parser("t0-replay", help="Upload a local .olean bundle (.tar.gz or directory) for T0 kernel replay.")
+    p_t0rep.add_argument("--repo", required=True, help="Repository name (owner/repo).")
+    p_t0rep.add_argument("--lean-toolchain", required=True, help="Lean toolchain (e.g. leanprover/lean4:v4.37.1).")
+    p_t0rep.add_argument("--bundle", type=Path, default=None, help="Existing .tar.gz bundle of .olean files.")
+    p_t0rep.add_argument("--olean-dir", type=Path, default=None, help="Directory of .olean files to package into .tar.gz automatically.")
+    p_t0rep.add_argument("--module", dest="modules", action="append", default=[], help="Module name(s) to replay (repeatable).")
+    p_t0rep.add_argument("--project-root", default="")
+    p_t0rep.add_argument("--head-sha", default="")
+    p_t0rep.add_argument("--key", default=None)
+    p_t0rep.add_argument("--token", default=None)
+    add_json(p_t0rep)
+
+    p_t3 = sub.add_parser("t3", help="Inspect Transitive-T3 static dependency-cone audit reports (summary, repo, file).")
+    p_t3_sub = p_t3.add_subparsers(dest="t3_cmd", required=True)
+    p_t3_sum = p_t3_sub.add_parser("summary", help="Corpus-wide T3 summary.")
+    p_t3_sum.add_argument("--top-pools", type=int, default=20)
+    add_json(p_t3_sum)
+    p_t3_repo = p_t3_sub.add_parser("repo", help="T3 audit for one repository.")
+    p_t3_repo.add_argument("repo")
+    p_t3_repo.add_argument("--include-files", action="store_true")
+    p_t3_repo.add_argument("--t3-status", default=None)
+    p_t3_repo.add_argument("--t0-eligible", choices=["true", "false"], default=None)
+    p_t3_repo.add_argument("--limit", type=int, default=100)
+    add_json(p_t3_repo)
+    p_t3_file = p_t3_sub.add_parser("file", help="T3 audit for one file.")
+    p_t3_file.add_argument("repo")
+    p_t3_file.add_argument("path")
+    add_json(p_t3_file)
+
+    p_vbm = sub.add_parser("vbm", help="Layer 3 VBM registry tools (list, get, audit, audit-toolchain, export).")
+    p_vbm_sub = p_vbm.add_subparsers(dest="vbm_cmd", required=True)
+    p_vbm_list = p_vbm_sub.add_parser("list", help="List/search VBM blocks by keyword, domain, toolchain, or structural query.")
+    p_vbm_list.add_argument("-q", "--query", default=None)
+    p_vbm_list.add_argument("--domain", default=None)
+    p_vbm_list.add_argument("--status", choices=["ACTIVE", "RETRACTED"], default=None)
+    p_vbm_list.add_argument("--lean-toolchain", default=None)
+    p_vbm_list.add_argument("--structural-query", default=None, help="Name-invariant Lean statement to match structurally.")
+    p_vbm_list.add_argument("--limit", type=int, default=50)
+    p_vbm_list.add_argument("--offset", type=int, default=0)
+    add_json(p_vbm_list)
+    p_vbm_get = p_vbm_sub.add_parser("get", help="Fetch one VBM block with T0 receipt and minimal dependency slice.")
+    p_vbm_get.add_argument("block_id")
+    add_json(p_vbm_get)
+    add_json(p_vbm_sub.add_parser("audit", help="Audit VBM blocks against upstream SHA/toolchain changes."))
+    p_vbm_tc = p_vbm_sub.add_parser("audit-toolchain", help="Audit (or retract) VBM blocks against a target Lean toolchain.")
+    p_vbm_tc.add_argument("--target-toolchain", default="leanprover/lean4:v4.37.1")
+    p_vbm_tc.add_argument("--retract", action="store_true")
+    p_vbm_tc.add_argument("--key", default=None)
+    p_vbm_tc.add_argument("--token", default=None)
+    add_json(p_vbm_tc)
+    p_vbm_exp = p_vbm_sub.add_parser("export", help="Export portable local-first Lean 4 VBM bundle for offline recheck.")
+    p_vbm_exp.add_argument("--block-ids", default=None, help="Comma-separated subset of block IDs.")
+    p_vbm_exp.add_argument("--include-retracted", action="store_true")
+    p_vbm_exp.add_argument("--target-toolchain", default=None)
+    p_vbm_exp.add_argument("--out-dir", type=Path, default=None, help="Optional directory to materialize exported bundle files.")
+    add_json(p_vbm_exp)
+
+    add_json(sub.add_parser("verifier-status", help="Show live T0 Lean 4.37.1 verifier daemon status."))
+
+    p_subm = sub.add_parser("submission", help="Inspect submitted proof status or T0 receipt (get, receipt).")
+    p_subm_sub = p_subm.add_subparsers(dest="subm_cmd", required=True)
+    p_subm_get = p_subm_sub.add_parser("get", help="Get submission status and static/T0 audit.")
+    p_subm_get.add_argument("submission_id")
+    add_json(p_subm_get)
+    p_subm_rcpt = p_subm_sub.add_parser("receipt", help="Get signed T0 verification receipt for a submission.")
+    p_subm_rcpt.add_argument("submission_id")
+    add_json(p_subm_rcpt)
 
     p_audit = sub.add_parser("audit", help="Run static sorry/axiom/@[megatheorem] audit on a local .lean file.")
     p_audit.add_argument("file", type=Path)
@@ -415,6 +570,7 @@ def main() -> None:
     p_sub.add_argument("--kind", choices=["proof_snippet", "repo"], default="proof_snippet")
     p_sub.add_argument("--affiliation", default="")
     p_sub.add_argument("--paper-id", default="")
+    p_sub.add_argument("--lean-toolchain", default="leanprover/lean4:v4.37.1", help="Pinned Lean toolchain (default: leanprover/lean4:v4.37.1).")
     p_sub.add_argument("--file", type=Path, default=None, help="Local .lean file for proof_snippet submission.")
     p_sub.add_argument("--lean-code", default=None, help="Inline Lean 4 source for proof_snippet submission.")
     p_sub.add_argument("--repo-url", default=None, help="Git repository URL for repo submission.")
@@ -430,6 +586,7 @@ def main() -> None:
     if args.cmd == "stats":
         _emit(_api_get(api, "/api/v1/stats", fallback_static="/api/summary.json"), args.json)
     elif args.cmd == "search":
+        lv = _detect_lean_version() if args.lean_version == "auto" else args.lean_version
         res = _api_get(
             api,
             "/api/v1/search",
@@ -438,7 +595,13 @@ def main() -> None:
                 "domain": args.domain,
                 "repo": args.repo,
                 "tier": args.tier,
+                "trust_level": args.trust_level,
+                "verified_only": "true" if args.verified_only else None,
+                "exclude_flagged": "true" if args.exclude_flagged else None,
                 "sorry_free": "false" if args.include_sorry else "true",
+                "t0_only": "true" if args.t0_only else "false",
+                "lean_version": lv,
+                "commit_sha": args.commit_sha,
                 "limit": args.limit,
             },
         )
@@ -448,57 +611,105 @@ def main() -> None:
         if args.repo:
             prefer_ml = False
         lv = _detect_lean_version() if args.lean_version == "auto" else args.lean_version
-        res = _api_get(
-            api,
-            "/api/v1/typesearch",
-            {
-                "q": args.query,
-                "repo": args.repo,
-                "domain": args.domain,
-                "kind": args.kind,
-                "include_upstream": "false" if args.no_upstream else "true",
-                "exclude_private": "false" if args.include_private else "true",
-                "prefer_mathlib": "true" if prefer_ml else "false",
-                "sorry_free": "false" if args.include_sorry else "true",
-                "lean_version": lv,
+        pref_cs = _parse_tri_bool(args.prefer_cslib)
+        manifest_inline = _read_lake_manifest_inline(args.lake_manifest)
+        if manifest_inline is not None:
+            body: dict[str, Any] = {
+                "query": args.query,
+                "include_upstream": not bool(args.no_upstream),
+                "include_compiled": not bool(args.no_compiled),
+                "deduplicate": not bool(args.no_deduplicate),
+                "exclude_private": not bool(args.include_private),
+                "prefer_mathlib": prefer_ml,
+                "sorry_free": not bool(args.include_sorry),
+                "t0_only": bool(args.t0_only),
+                "lake_manifest": manifest_inline,
                 "limit": args.limit,
-            },
-        )
+            }
+            if pref_cs is not None:
+                body["prefer_cslib"] = pref_cs
+            for k, v in (("repo", args.repo), ("domain", args.domain), ("kind", args.kind), ("lean_version", lv), ("commit_sha", args.commit_sha), ("snapshot_id", args.snapshot_id)):
+                if v:
+                    body[k] = v
+            res = _http_json(f"{api}/api/v1/typesearch", method="POST", body=body)
+        else:
+            res = _api_get(
+                api,
+                "/api/v1/typesearch",
+                {
+                    "q": args.query,
+                    "repo": args.repo,
+                    "domain": args.domain,
+                    "kind": args.kind,
+                    "include_upstream": "false" if args.no_upstream else "true",
+                    "include_compiled": "false" if args.no_compiled else "true",
+                    "deduplicate": "false" if args.no_deduplicate else "true",
+                    "exclude_private": "false" if args.include_private else "true",
+                    "prefer_mathlib": "true" if prefer_ml else "false",
+                    "prefer_cslib": None if pref_cs is None else ("true" if pref_cs else "false"),
+                    "sorry_free": "false" if args.include_sorry else "true",
+                    "t0_only": "true" if args.t0_only else "false",
+                    "lean_version": lv,
+                    "commit_sha": args.commit_sha,
+                    "snapshot_id": args.snapshot_id,
+                    "limit": args.limit,
+                },
+            )
         _emit(res if args.json else res.get("hits", []), args.json)
     elif args.cmd in ("typesearch-batch", "batch-search"):
         lv = _detect_lean_version() if args.lean_version == "auto" else args.lean_version
-        body: dict[str, Any] = {
+        pref_cs = _parse_tri_bool(args.prefer_cslib)
+        manifest_inline = _read_lake_manifest_inline(args.lake_manifest)
+        body = {
             "queries": args.queries[:16],
             "include_upstream": bool(args.include_upstream),
+            "include_compiled": not bool(args.no_compiled),
+            "deduplicate": not bool(args.no_deduplicate),
             "exclude_private": not bool(args.include_private),
             "prefer_mathlib": (not bool(args.no_prefer_mathlib)) and (not bool(args.repo)),
             "sorry_free": not bool(args.include_sorry),
+            "t0_only": bool(args.t0_only),
             "limit_per_query": args.limit_per_query,
             "merged_limit": args.merged_limit,
         }
-        for k, v in (("repo", args.repo), ("domain", args.domain), ("kind", args.kind), ("lean_version", lv)):
+        if pref_cs is not None:
+            body["prefer_cslib"] = pref_cs
+        if manifest_inline is not None:
+            body["lake_manifest"] = manifest_inline
+        for k, v in (("repo", args.repo), ("domain", args.domain), ("kind", args.kind), ("lean_version", lv), ("commit_sha", args.commit_sha), ("snapshot_id", args.snapshot_id)):
             if v:
                 body[k] = v
         res = _http_json(f"{api}/api/v1/typesearch/batch", method="POST", body=body)
         _emit(res if args.json else res.get("merged_hits", []), args.json)
     elif args.cmd == "hybrid":
         lv = _detect_lean_version() if args.lean_version == "auto" else args.lean_version
+        pref_cs = _parse_tri_bool(args.prefer_cslib)
+        manifest_inline = _read_lake_manifest_inline(args.lake_manifest)
         body = {
             "query": args.query,
             "verified_only": bool(args.verified_only),
             "exclude_private": not bool(args.include_private),
             "prefer_mathlib": (not bool(args.no_prefer_mathlib)) and (not bool(args.repo)),
+            "include_compiled": not bool(args.no_compiled),
+            "deduplicate": not bool(args.no_deduplicate),
             "sorry_free": not bool(args.include_sorry),
+            "t0_only": bool(args.t0_only),
             "limit": args.limit,
             "paper_limit": args.paper_limit,
         }
-        for k, v in (("repo", args.repo), ("domain", args.domain), ("lean_version", lv)):
+        if pref_cs is not None:
+            body["prefer_cslib"] = pref_cs
+        if manifest_inline is not None:
+            body["lake_manifest"] = manifest_inline
+        for k, v in (("repo", args.repo), ("domain", args.domain), ("lean_version", lv), ("commit_sha", args.commit_sha), ("snapshot_id", args.snapshot_id)):
             if v:
                 body[k] = v
         res = _http_json(f"{api}/api/v1/search/hybrid", method="POST", body=body)
         _emit(res, args.json)
     elif args.cmd in ("subgoal-retrieve", "p1-retrieve"):
         lv = _detect_lean_version() if args.lean_version == "auto" else args.lean_version
+        pref_cs = _parse_tri_bool(args.prefer_cslib)
+        manifest_inline = _read_lake_manifest_inline(args.lake_manifest)
         failed_code = args.failed_code or (args.file.read_text(encoding="utf-8") if args.file else "")
         body = {
             "goal_statement": args.goal,
@@ -506,12 +717,19 @@ def main() -> None:
             "failed_code": failed_code,
             "max_queries": args.max_queries,
             "prefer_mathlib": (not bool(args.no_prefer_mathlib)) and (not bool(args.repo)),
+            "include_compiled": not bool(args.no_compiled),
+            "deduplicate": not bool(args.no_deduplicate),
             "sorry_free": not bool(args.allow_sorry),
+            "t0_only": bool(args.t0_only),
             "merged_limit": args.merged_limit,
         }
+        if pref_cs is not None:
+            body["prefer_cslib"] = pref_cs
+        if manifest_inline is not None:
+            body["lake_manifest"] = manifest_inline
         if args.queries:
             body["queries"] = args.queries[:16]
-        for k, v in (("repo", args.repo), ("domain", args.domain), ("lean_version", lv)):
+        for k, v in (("repo", args.repo), ("domain", args.domain), ("lean_version", lv), ("commit_sha", args.commit_sha), ("snapshot_id", args.snapshot_id)):
             if v:
                 body[k] = v
         res = _http_json(f"{api}/api/v1/subgoal-retrieve", method="POST", body=body)
@@ -551,20 +769,148 @@ def main() -> None:
             src = args.file.read_text(encoding="utf-8") if args.file else (args.source or "")
             if not src.strip():
                 raise SystemExit("Provide Lean 4 source text, --file <path>, or --repo + --path.")
-            res = _http_json(f"{api}/api/v1/translate", method="POST", body={"source": src, "register": args.register})
+            t_body: dict[str, Any] = {
+                "source": src,
+                "register": args.register,
+                "include_spec_audit": bool(args.include_spec_audit),
+            }
+            if args.informal:
+                t_body["informal_statement"] = args.informal
+            res = _http_json(f"{api}/api/v1/translate", method="POST", body=t_body)
         _emit(res, args.json)
+    elif args.cmd == "spec-audit":
+        src = args.file.read_text(encoding="utf-8") if args.file else (args.source or "")
+        if not src.strip():
+            raise SystemExit("Provide Lean 4 source text or --file <path>.")
+        sa_body: dict[str, Any] = {
+            "source": src,
+            "register": args.register,
+            "mode": args.mode,
+            "run_turbo_lean": bool(args.run_turbo_lean),
+            "run_falsify": bool(args.run_falsify),
+        }
+        if args.informal:
+            sa_body["informal_statement"] = args.informal
+        res = _http_json(f"{api}/api/v1/spec-audit", method="POST", body=sa_body)
+        _emit(res, args.json)
+    elif args.cmd == "t0-coverage":
+        _emit(_api_get(api, "/api/v1/t0/coverage", {"top_pools": args.top_pools}), args.json)
+    elif args.cmd == "t0-receipt":
+        if not args.cone and not (args.repo and args.path):
+            raise SystemExit("Provide --cone <sha256> or both --repo and --path.")
+        _emit(_api_get(api, "/api/v1/t0/receipt", {"cone": args.cone, "repo": args.repo, "path": args.path}), args.json)
+    elif args.cmd == "t0-replay":
+        if args.bundle:
+            raw_tgz = args.bundle.read_bytes()
+        elif args.olean_dir:
+            if not args.olean_dir.is_dir():
+                raise SystemExit(f"Not a directory: {args.olean_dir}")
+            buf = io.BytesIO()
+            with tarfile.open(fileobj=buf, mode="w:gz") as tf:
+                for fp in sorted(args.olean_dir.rglob("*.olean")):
+                    tf.add(fp, arcname=str(fp.relative_to(args.olean_dir)))
+            raw_tgz = buf.getvalue()
+        else:
+            raise SystemExit("Provide --bundle <path.tar.gz> or --olean-dir <dir>.")
+        r_body: dict[str, Any] = {
+            "repo": args.repo,
+            "lean_toolchain": args.lean_toolchain,
+            "olean_bundle_b64": base64.b64encode(raw_tgz).decode("ascii"),
+            "project_root": args.project_root,
+            "head_sha": args.head_sha,
+        }
+        if args.modules:
+            r_body["modules"] = args.modules
+        res = _http_json(f"{api}/api/v1/t0/replay", method="POST", body=r_body, extra_headers=_auth_headers(args.key, args.token), timeout=120.0)
+        _emit(res, args.json)
+    elif args.cmd == "t3":
+        if args.t3_cmd == "summary":
+            _emit(_api_get(api, "/api/v1/t3/summary", {"top_pools": args.top_pools}), args.json)
+        elif args.t3_cmd == "repo":
+            _emit(
+                _api_get(
+                    api,
+                    "/api/v1/t3/repo",
+                    {
+                        "repo": args.repo,
+                        "include_files": "true" if args.include_files else "false",
+                        "t3_status": args.t3_status,
+                        "t0_eligible": args.t0_eligible,
+                        "limit": args.limit,
+                    },
+                ),
+                args.json,
+            )
+        elif args.t3_cmd == "file":
+            _emit(_api_get(api, "/api/v1/t3/file", {"repo": args.repo, "path": args.path}), args.json)
+    elif args.cmd == "vbm":
+        if args.vbm_cmd == "list":
+            _emit(
+                _api_get(
+                    api,
+                    "/api/v1/vbm/blocks",
+                    {
+                        "q": args.query,
+                        "domain": args.domain,
+                        "status": args.status,
+                        "lean_toolchain": args.lean_toolchain,
+                        "structural_query": args.structural_query,
+                        "limit": args.limit,
+                        "offset": args.offset,
+                    },
+                ),
+                args.json,
+            )
+        elif args.vbm_cmd == "get":
+            _emit(_api_get(api, f"/api/v1/vbm/blocks/{urllib.parse.quote(args.block_id, safe='')}"), args.json)
+        elif args.vbm_cmd == "audit":
+            _emit(_api_get(api, "/api/v1/vbm/audit"), args.json)
+        elif args.vbm_cmd == "audit-toolchain":
+            if args.retract:
+                res = _http_json(
+                    f"{api}/api/v1/vbm/audit-toolchain",
+                    method="POST",
+                    body={"target_toolchain": args.target_toolchain, "retract": True},
+                    extra_headers=_auth_headers(args.key, args.token),
+                )
+            else:
+                res = _api_get(api, "/api/v1/vbm/audit-toolchain", {"target_toolchain": args.target_toolchain})
+            _emit(res, args.json)
+        elif args.vbm_cmd == "export":
+            res = _api_get(
+                api,
+                "/api/v1/vbm/export",
+                {
+                    "block_ids": args.block_ids,
+                    "include_retracted": "true" if args.include_retracted else "false",
+                    "target_toolchain": args.target_toolchain,
+                },
+            )
+            if args.out_dir and isinstance(res.get("files"), dict):
+                out_root = args.out_dir.resolve()
+                for rel_p, content in res["files"].items():
+                    dest = (out_root / rel_p).resolve()
+                    if not str(dest).startswith(str(out_root)):
+                        continue
+                    dest.parent.mkdir(parents=True, exist_ok=True)
+                    dest.write_text(str(content), encoding="utf-8")
+                    if rel_p.endswith(".sh"):
+                        dest.chmod(0o755)
+            _emit(res, args.json)
+    elif args.cmd == "verifier-status":
+        _emit(_api_get(api, "/api/v1/verifier/status"), args.json)
+    elif args.cmd == "submission":
+        sid = urllib.parse.quote(args.submission_id, safe="")
+        if args.subm_cmd == "get":
+            _emit(_api_get(api, f"/api/v1/submissions/{sid}"), args.json)
+        elif args.subm_cmd == "receipt":
+            _emit(_api_get(api, f"/api/v1/submissions/{sid}/receipt"), args.json)
     elif args.cmd == "audit":
         code = args.file.read_text(encoding="utf-8")
         res = _http_json(f"{api}/api/v1/audit-lean", method="POST", body={"lean_code": code})
         _emit(res, args.json)
     elif args.cmd == "submit":
-        key = args.key or os.environ.get("GIGALEAN_KEY") or os.environ.get("GIGALEAN_API_KEY") or ""
-        token = args.token or os.environ.get("GIGALEAN_TOKEN") or ""
-        extra: dict[str, str] = {}
-        if key:
-            extra["X-GigaLean-Key"] = key
-        if token:
-            extra["Authorization"] = f"Bearer {token}"
+        extra = _auth_headers(args.key, args.token)
         payload: dict[str, Any] = {
             "kind": args.kind,
             "title": args.title,
@@ -572,6 +918,7 @@ def main() -> None:
             "domain": args.domain,
             "affiliation": args.affiliation,
             "paper_id": args.paper_id,
+            "lean_toolchain": args.lean_toolchain,
         }
         if args.kind == "proof_snippet":
             code = args.file.read_text(encoding="utf-8") if args.file else (args.lean_code or "")

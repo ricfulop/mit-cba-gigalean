@@ -18,9 +18,13 @@
   "install_command": "curl -fsSL https://gigalean.org/install.sh | sh",
   "install_script": "https://gigalean.org/install.sh",
   "leaderboard_url": "https://api.gigalean.org/api/v1/leaderboard",
+  "t0_coverage_url": "https://api.gigalean.org/api/v1/t0/coverage",
+  "verifier_status_url": "https://api.gigalean.org/api/v1/verifier/status",
+  "spec_audit_url": "https://api.gigalean.org/api/v1/spec-audit",
+  "vbm_chat_url": "https://vbm.gigalean.org",
   "skill_url": "https://gigalean.org/skills/gigalean/SKILL.md",
   "llms_txt": "https://gigalean.org/llms.txt",
   "openapi": "https://gigalean.org/api/openapi.json",
   "openresearch_compatible": true,
-  "lean4_ecosystem": ["mathlib4", "TauCeti", "PaperLib", "Physlib", "cslib", "lean-lsp-mcp", "loogle", "leansearch", "reservoir"]
+  "lean4_ecosystem": ["mathlib4", "TauCeti", "PaperLib", "Physlib", "cslib", "turbo-lean", "lean-lsp-mcp", "loogle", "leansearch", "reservoir"]
 }
