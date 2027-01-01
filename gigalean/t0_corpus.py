@@ -41,6 +41,17 @@ from .ed25519 import (
     sign_gigalean_receipt,
     verify_gigalean_receipt_signature,
 )
+from .header_snapshots import (
+    BWRAP_OVERLAY_MOUNT_PATH,
+    BWRAP_STATS_MOUNT_DIR,
+    build_sysroot_overlay,
+    header_snapshots_enabled,
+    list_ready_header_snapshots,
+    read_snapshot_wrapper_stats,
+    resolve_toolchain_dir,
+    stdlib_snapshots_dir,
+    supports_header_snapshots,
+)
 from .t0_verifier import (
     _build_env,
     _cache_pubkey,
@@ -320,22 +331,50 @@ def _locate_built_olean(proj_dir: Path, module_name: str) -> Path | None:
 
 def _resolve_toolchain_dir(elan_home: str, toolchain: str) -> Path | None:
     """Resolve the concrete `$ELAN_HOME/toolchains/<dir>` for `toolchain` to bypass `elan` shims inside read-only `bwrap`."""
-    tc_norm = normalize_toolchain_id(toolchain) if (toolchain or "").strip() else ""
-    if not tc_norm or not elan_home:
-        return None
-    tc_root = Path(elan_home) / "toolchains"
-    if not tc_root.is_dir():
-        return None
-    direct = tc_root / tc_norm.replace("/", "--").replace(":", "---")
-    if direct.is_dir() and (direct / "bin").is_dir():
-        return direct
-    for entry in tc_root.iterdir():
-        if not entry.is_dir() or not (entry / "bin").is_dir():
-            continue
-        cand_id = normalize_toolchain_id(entry.name.replace("---", ":").replace("--", "/"))
-        if cand_id == tc_norm:
-            return entry
-    return None
+    return resolve_toolchain_dir(elan_home, toolchain)
+
+
+def _build_offline_bwrap_argv(
+    *,
+    bwrap_bin: str,
+    proj_dir: Path,
+    scrubbed_env: dict[str, str],
+    eff_cmd: list[str],
+    overlay_host_dir: Path | None = None,
+    stats_host_dir: Path | None = None,
+) -> list[str]:
+    """Assemble strict networkless, read-only-host `bwrap` argv (with optional read-only toolchain overlay)."""
+    cmd = [
+        bwrap_bin,
+        "--unshare-all",
+        "--ro-bind",
+        "/",
+        "/",
+        "--dev",
+        "/dev",
+        "--proc",
+        "/proc",
+        "--tmpfs",
+        "/tmp",
+        "--bind",
+        str(proj_dir),
+        str(proj_dir),
+    ]
+    if overlay_host_dir is not None:
+        cmd.extend(["--ro-bind", str(overlay_host_dir), BWRAP_OVERLAY_MOUNT_PATH])
+    if stats_host_dir is not None:
+        cmd.extend(["--bind", str(stats_host_dir), BWRAP_STATS_MOUNT_DIR])
+    cmd.extend(
+        [
+            "--die-with-parent",
+            "--",
+            "env",
+            "-i",
+            *(f"{k}={v}" for k, v in scrubbed_env.items()),
+            *eff_cmd,
+        ]
+    )
+    return cmd
 
 
 def _run_offline_bwrap_command(
@@ -347,77 +386,121 @@ def _run_offline_bwrap_command(
     lean_num_threads: int | None,
     timeout_s: float,
     toolchain: str = "",
+    header_snapshots: dict[str, Path] | None = None,
+    snapshot_stats_out: dict[str, int] | None = None,
+    extra_env: dict[str, str] | None = None,
 ) -> subprocess.CompletedProcess[str]:
     """Run a Lean/Lake command inside a strict networkless, read-only-host `bwrap` sandbox."""
     base_env = _build_env()
     path_parts = [p for p in base_env.get("PATH", "/usr/local/bin:/usr/bin:/bin").split(os.pathsep) if p]
     eff_cmd = list(cmd_args)
     tc_dir = _resolve_toolchain_dir(elan_home, toolchain) if toolchain else None
+    use_bwrap = bool(bwrap_ok and platform.system() == "Linux")
     scrubbed_env: dict[str, str] = {
-        "HOME": "/tmp" if bwrap_ok else base_env.get("HOME", "/tmp"),
+        "HOME": "/tmp" if use_bwrap else base_env.get("HOME", "/tmp"),
         "ELAN_HOME": elan_home,
         "LC_ALL": "C.UTF-8",
     }
-    if tc_dir is not None:
-        tc_bin = tc_dir / "bin"
-        elan_bin = str((Path(elan_home) / "bin").resolve()) if elan_home else ""
-        filtered_path = [
-            p for p in path_parts if not elan_bin or str(Path(p).resolve()) != elan_bin
-        ]
-        scrubbed_env["PATH"] = os.pathsep.join([str(tc_bin), *filtered_path])
-        scrubbed_env["LEAN_SYSROOT"] = str(tc_dir)
-        if eff_cmd and eff_cmd[0] in ("lake", "lean"):
-            direct_bin = tc_bin / eff_cmd[0]
-            if direct_bin.is_file() and os.access(direct_bin, os.X_OK):
-                eff_cmd[0] = str(direct_bin)
-    else:
-        scrubbed_env["PATH"] = os.pathsep.join(path_parts)
-
-    if lean_num_threads is not None and int(lean_num_threads) > 0:
-        nth = str(int(lean_num_threads))
-        scrubbed_env["LEAN_NUM_THREADS"] = nth
-        scrubbed_env["LAKE_JOBS"] = nth
-
-    if bwrap_ok and platform.system() == "Linux":
-        bwrap_bin = shutil.which("bwrap") or "/usr/bin/bwrap"
-        full_cmd = [
-            bwrap_bin,
-            "--unshare-all",
-            "--ro-bind",
-            "/",
-            "/",
-            "--dev",
-            "/dev",
-            "--proc",
-            "/proc",
-            "--tmpfs",
-            "/tmp",
-            "--bind",
-            str(proj_dir),
-            str(proj_dir),
-            "--die-with-parent",
-            "--",
-            "env",
-            "-i",
-            *(f"{k}={v}" for k, v in scrubbed_env.items()),
-            *eff_cmd,
-        ]
-        return subprocess.run(
-            full_cmd,
-            cwd=str(proj_dir),
-            capture_output=True,
-            text=True,
-            timeout=timeout_s,
-        )
-
-    return subprocess.run(
-        eff_cmd,
-        cwd=str(proj_dir),
-        env=scrubbed_env,
-        capture_output=True,
-        text=True,
-        timeout=timeout_s,
+    use_overlay = bool(
+        header_snapshots
+        and tc_dir is not None
+        and header_snapshots_enabled()
+        and supports_header_snapshots(toolchain, elan_home=elan_home)
     )
+
+    overlay_ctx: tempfile.TemporaryDirectory[str] | None = None
+    overlay_host_dir: Path | None = None
+    stats_host_dir: Path | None = None
+    stats_host_file: Path | None = None
+
+    try:
+        if use_overlay and tc_dir is not None:
+            overlay_ctx = tempfile.TemporaryDirectory(prefix="gigalean_snap_ov_")
+            ov_root = Path(overlay_ctx.name).resolve()
+            overlay_host_dir = ov_root / "tc"
+            stats_host_dir = ov_root / "stats"
+            stats_host_dir.mkdir(parents=True, exist_ok=True)
+            stats_host_file = stats_host_dir / "stats"
+            wrapper_stats_path = (
+                f"{BWRAP_STATS_MOUNT_DIR}/stats" if use_bwrap else str(stats_host_file)
+            )
+            build_sysroot_overlay(
+                tc_dir,
+                overlay_host_dir,
+                header_snapshots=header_snapshots or {},
+                stats_path=wrapper_stats_path,
+            )
+            eff_tc_root = Path(BWRAP_OVERLAY_MOUNT_PATH) if use_bwrap else overlay_host_dir
+            eff_tc_bin = eff_tc_root / "bin"
+            elan_bin = str((Path(elan_home) / "bin").resolve()) if elan_home else ""
+            filtered_path = [
+                p for p in path_parts if not elan_bin or str(Path(p).resolve()) != elan_bin
+            ]
+            scrubbed_env["PATH"] = os.pathsep.join([str(eff_tc_bin), *filtered_path])
+            scrubbed_env["LEAN_SYSROOT"] = str(eff_tc_root)
+            if eff_cmd and eff_cmd[0] in ("lake", "lean"):
+                if (overlay_host_dir / "bin" / eff_cmd[0]).is_file():
+                    eff_cmd[0] = str(eff_tc_bin / eff_cmd[0])
+        elif tc_dir is not None:
+            tc_bin = tc_dir / "bin"
+            elan_bin = str((Path(elan_home) / "bin").resolve()) if elan_home else ""
+            filtered_path = [
+                p for p in path_parts if not elan_bin or str(Path(p).resolve()) != elan_bin
+            ]
+            scrubbed_env["PATH"] = os.pathsep.join([str(tc_bin), *filtered_path])
+            scrubbed_env["LEAN_SYSROOT"] = str(tc_dir)
+            if eff_cmd and eff_cmd[0] in ("lake", "lean"):
+                direct_bin = tc_bin / eff_cmd[0]
+                if direct_bin.is_file() and os.access(direct_bin, os.X_OK):
+                    eff_cmd[0] = str(direct_bin)
+        else:
+            scrubbed_env["PATH"] = os.pathsep.join(path_parts)
+
+        if lean_num_threads is not None and int(lean_num_threads) > 0:
+            nth = str(int(lean_num_threads))
+            scrubbed_env["LEAN_NUM_THREADS"] = nth
+            scrubbed_env["LAKE_JOBS"] = nth
+
+        if extra_env:
+            for k, v in extra_env.items():
+                if v is not None:
+                    scrubbed_env[str(k)] = str(v)
+
+        if use_bwrap:
+            bwrap_bin = shutil.which("bwrap") or "/usr/bin/bwrap"
+            full_cmd = _build_offline_bwrap_argv(
+                bwrap_bin=bwrap_bin,
+                proj_dir=proj_dir,
+                scrubbed_env=scrubbed_env,
+                eff_cmd=eff_cmd,
+                overlay_host_dir=overlay_host_dir,
+                stats_host_dir=stats_host_dir,
+            )
+            proc = subprocess.run(
+                full_cmd,
+                cwd=str(proj_dir),
+                capture_output=True,
+                text=True,
+                timeout=timeout_s,
+            )
+        else:
+            proc = subprocess.run(
+                eff_cmd,
+                cwd=str(proj_dir),
+                env=scrubbed_env,
+                capture_output=True,
+                text=True,
+                timeout=timeout_s,
+            )
+
+        if snapshot_stats_out is not None and stats_host_file is not None:
+            st = read_snapshot_wrapper_stats(stats_host_file)
+            snapshot_stats_out["hits"] = int(snapshot_stats_out.get("hits", 0)) + st["hits"]
+            snapshot_stats_out["misses"] = int(snapshot_stats_out.get("misses", 0)) + st["misses"]
+        return proc
+    finally:
+        if overlay_ctx is not None:
+            overlay_ctx.cleanup()
 
 
 def is_official_lean_toolchain(toolchain: str | None) -> bool:
@@ -2057,6 +2140,8 @@ def verify_lake_project_t0(
     lean_num_threads: int | None = None,
     worker_id: str | None = None,
     persist: bool = True,
+    use_header_snapshots: bool = True,
+    extra_header_snapshots: dict[str, Path] | None = None,
 ) -> dict[str, Any]:
     """Run T0 kernel verification on one Lake project inside `repo_dir` and record per-cone receipts.
 
@@ -2124,6 +2209,8 @@ def verify_lake_project_t0(
         error_summary: str = "",
         receipts_written: list[dict[str, Any]] | None = None,
         lane_override: str | None = None,
+        header_snapshot_hits: int = 0,
+        header_snapshot_misses: int = 0,
     ) -> dict[str, Any]:
         elapsed_sec = round(time.perf_counter() - t_start, 3)
         eff_lane = lane_override or lane
@@ -2154,7 +2241,12 @@ def verify_lake_project_t0(
             if receipts_written:
                 record_cone_receipts(t0_db_path, receipts_written)
             record_project_run(t0_db_path, run_rec)
-        return {"ok": status in ("t0_verified", "t0_cached"), **run_rec}
+        return {
+            "ok": status in ("t0_verified", "t0_cached"),
+            **run_rec,
+            "header_snapshot_hits": int(header_snapshot_hits),
+            "header_snapshot_misses": int(header_snapshot_misses),
+        }
 
     # Gate 1: Refuse lakefile shell-exec alerts before ever touching Lean/Lake
     if proj_meta.get("lakefile_alert"):
@@ -2232,6 +2324,7 @@ def verify_lake_project_t0(
         from .t0_pools import (
             find_ready_pool_dir,
             find_ready_pool_for_toolchain,
+            list_pool_header_snapshots,
             prefetch_manifest_packages,
             seed_workspace_from_pool,
             synthesize_mathlib_manifest,
@@ -2245,9 +2338,9 @@ def verify_lake_project_t0(
             shutil.rmtree(proj_dir / ".lake" / "packages", ignore_errors=True)
 
         # Seed Mathlib .olean base pool via ~33ms symlink overlay (proofwidgets cp -al writable)
+        ready_dir: Path | None = None
+        matched_rev: str | None = effective_mrev
         if uses_mathlib and pools_dir is not None:
-            ready_dir: Path | None = None
-            matched_rev: str | None = effective_mrev
             if effective_mrev:
                 ready_dir = find_ready_pool_dir(t0_db_path, pools_dir, lean_toolchain=tc_norm, mathlib_rev=effective_mrev)
             if ready_dir is None and not effective_mrev:
@@ -2293,18 +2386,47 @@ def verify_lake_project_t0(
         elan_home = _build_env().get("ELAN_HOME") or str(Path.home() / ".elan")
         remaining_s = max(30.0, timeout_s - (time.perf_counter() - t_start))
 
+        # Assemble pre-warmed Lean 4.35+ shared header snapshots (read-only pool + stdlib snapshots)
+        active_snapshots: dict[str, Path] = {}
+        snap_stats: dict[str, int] = {"hits": 0, "misses": 0}
+        if use_header_snapshots and header_snapshots_enabled() and supports_header_snapshots(tc_norm, elan_home=elan_home):
+            if ready_dir is not None:
+                active_snapshots.update(
+                    list_pool_header_snapshots(
+                        ready_dir,
+                        lean_toolchain=tc_norm,
+                        mathlib_rev=matched_rev,
+                        elan_home=elan_home,
+                    )
+                )
+            active_snapshots.update(
+                list_ready_header_snapshots(
+                    stdlib_snapshots_dir(eff_state_dir, tc_norm),
+                    lean_toolchain=tc_norm,
+                    mathlib_rev=None,
+                    elan_home=elan_home,
+                )
+            )
+            if extra_header_snapshots:
+                for hdr_k, sp_v in extra_header_snapshots.items():
+                    if Path(sp_v).is_file():
+                        active_snapshots[hdr_k] = Path(sp_v).resolve()
+
         # Execute offline `lake build --offline <mods>` inside strict bwrap --unshare-all
         build_timed_out = False
         build_cmd = ["lake", "build", "--offline", *target_mods] if target_mods else ["lake", "build", "--offline"]
+        eff_build_cmd = list(build_cmd)
         try:
             build_proc = _run_offline_bwrap_command(
-                build_cmd,
+                eff_build_cmd,
                 proj_dir=proj_dir,
                 bwrap_ok=bwrap_ok,
                 elan_home=elan_home,
                 lean_num_threads=lean_num_threads,
                 timeout_s=remaining_s,
                 toolchain=tc_norm,
+                header_snapshots=active_snapshots or None,
+                snapshot_stats_out=snap_stats if active_snapshots else None,
             )
             combined_out = (build_proc.stderr or "") + "\n" + (build_proc.stdout or "")
             # Older Lean 4.19..4.22 Lake does not support `--offline` ("unknown long option '--offline'");
@@ -2316,17 +2438,20 @@ def verify_lake_project_t0(
                 or "unknown flag '--offline'" in combined_out
                 or ("'--offline'" in combined_out and "unknown" in combined_out.lower())
             ):
-                fallback_cmd = ["lake", "build", *target_mods] if target_mods else ["lake", "build"]
+                eff_build_cmd = ["lake", "build", *target_mods] if target_mods else ["lake", "build"]
                 remaining_s = max(20.0, timeout_s - (time.perf_counter() - t_start))
                 build_proc = _run_offline_bwrap_command(
-                    fallback_cmd,
+                    eff_build_cmd,
                     proj_dir=proj_dir,
                     bwrap_ok=bwrap_ok,
                     elan_home=elan_home,
                     lean_num_threads=lean_num_threads,
                     timeout_s=remaining_s,
                     toolchain=tc_norm,
+                    header_snapshots=active_snapshots or None,
+                    snapshot_stats_out=snap_stats if active_snapshots else None,
                 )
+                combined_out = (build_proc.stderr or "") + "\n" + (build_proc.stdout or "")
             elif build_proc.returncode != 0 and target_mods and (
                 "unknown target" in combined_out.lower()
                 or "unknown module" in combined_out.lower()
@@ -2334,16 +2459,45 @@ def verify_lake_project_t0(
             ):
                 # Custom lakefile targets/srcDir mismatch: build default package targets offline
                 if not any(_locate_built_olean(proj_dir, m) is not None for m in target_mods):
+                    eff_build_cmd = ["lake", "build", "--offline"]
                     remaining_s = max(20.0, timeout_s - (time.perf_counter() - t_start))
                     build_proc = _run_offline_bwrap_command(
-                        ["lake", "build", "--offline"],
+                        eff_build_cmd,
                         proj_dir=proj_dir,
                         bwrap_ok=bwrap_ok,
                         elan_home=elan_home,
                         lean_num_threads=lean_num_threads,
                         timeout_s=remaining_s,
                         toolchain=tc_norm,
+                        header_snapshots=active_snapshots or None,
+                        snapshot_stats_out=snap_stats if active_snapshots else None,
                     )
+                    combined_out = (build_proc.stderr or "") + "\n" + (build_proc.stdout or "")
+
+            # Fail-safe fallback: if header snapshots were injected and the build failed with
+            # zero .olean outputs (or a snapshot/incr-load error), retry once cleanly without snapshots.
+            if (
+                active_snapshots
+                and snap_stats.get("hits", 0) > 0
+                and build_proc.returncode != 0
+                and (
+                    "incr-load" in combined_out.lower()
+                    or "snapshot" in combined_out.lower()
+                    or not any(_locate_built_olean(proj_dir, m) is not None for m in target_mods)
+                )
+            ):
+                remaining_s = max(20.0, timeout_s - (time.perf_counter() - t_start))
+                snap_stats = {"hits": 0, "misses": 0}
+                build_proc = _run_offline_bwrap_command(
+                    eff_build_cmd,
+                    proj_dir=proj_dir,
+                    bwrap_ok=bwrap_ok,
+                    elan_home=elan_home,
+                    lean_num_threads=lean_num_threads,
+                    timeout_s=remaining_s,
+                    toolchain=tc_norm,
+                    header_snapshots=None,
+                )
         except subprocess.TimeoutExpired:
             build_timed_out = True
             build_proc = None
@@ -2670,6 +2824,8 @@ def verify_lake_project_t0(
             error_summary=err_sum,
             receipts_written=receipts_out,
             lane_override=lane2_name,
+            header_snapshot_hits=snap_stats.get("hits", 0),
+            header_snapshot_misses=snap_stats.get("misses", 0),
         )
 
     try:

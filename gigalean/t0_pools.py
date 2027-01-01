@@ -23,6 +23,12 @@ import time
 from typing import Any
 
 from .common import utcnow_iso
+from .header_snapshots import (
+    POOL_SNAPSHOTS_DIRNAME,
+    list_ready_header_snapshots,
+    pool_snapshots_dir,
+    warm_pool_header_snapshots,
+)
 from .t0_corpus import (
     _connect_ro,
     _connect_rw,
@@ -246,7 +252,11 @@ def synthesize_mathlib_manifest(pool_dir: Path, project_dir: Path, *, mathlib_re
                 "manifestFile": "lake-manifest.json",
                 "inputRev": rev,
                 "inherited": False,
-                "configFile": "lakefile.lean",
+                "configFile": (
+                    "lakefile.toml"
+                    if (Path(pool_dir) / "lakefile.toml").is_file() and not (Path(pool_dir) / "lakefile.lean").is_file()
+                    else "lakefile.lean"
+                ),
             }
         )
     doc = {
@@ -256,6 +266,22 @@ def synthesize_mathlib_manifest(pool_dir: Path, project_dir: Path, *, mathlib_re
     }
     dst_manifest.write_text(json.dumps(doc, indent=2) + "\n", encoding="utf-8")
     return True
+
+
+def list_pool_header_snapshots(
+    pool_dir: Path,
+    *,
+    lean_toolchain: str,
+    mathlib_rev: str | None = None,
+    elan_home: str | None = None,
+) -> dict[str, Path]:
+    """Return `{canonical_header_str: snap_path}` for ready header snapshots inside `pool_dir`."""
+    return list_ready_header_snapshots(
+        pool_snapshots_dir(pool_dir),
+        lean_toolchain=lean_toolchain,
+        mathlib_rev=mathlib_rev,
+        elan_home=elan_home,
+    )
 
 
 def _symlink_pkg_with_writable_git(src_pkg: Path, dst_pkg: Path) -> None:
@@ -268,6 +294,8 @@ def _symlink_pkg_with_writable_git(src_pkg: Path, dst_pkg: Path) -> None:
     """
     dst_pkg.mkdir(parents=True, exist_ok=True)
     for entry in sorted(src_pkg.iterdir()):
+        if entry.name == POOL_SNAPSHOTS_DIRNAME:
+            continue
         dst_e = dst_pkg / entry.name
         if dst_e.exists() or dst_e.is_symlink():
             continue
@@ -348,7 +376,7 @@ def seed_workspace_from_pool(
             stats["hardlinked"] += 1
             return
         for dirpath, dirnames, filenames in os.walk(src_root):
-            dirnames[:] = [d for d in dirnames if d != ".git"]
+            dirnames[:] = [d for d in dirnames if d not in (".git", POOL_SNAPSHOTS_DIRNAME)]
             rel_dir = Path(dirpath).relative_to(src_root)
             out_dir = dst_root / rel_dir
             out_dir.mkdir(parents=True, exist_ok=True)
@@ -572,6 +600,7 @@ def warm_mathlib_pool(
     mathlib_rev: str,
     timeout_s: float = 900.0,
     run_seed_oleans: bool = False,
+    warm_header_snapshots: bool = True,
 ) -> dict[str, Any]:
     """Clone Mathlib at pinned `mathlib_rev`, pull prebuilt `.olean` cache, and register pool."""
     t0 = time.perf_counter()
@@ -583,6 +612,17 @@ def warm_mathlib_pool(
 
     existing = find_ready_pool_dir(t0_db_path, pools_dir, lean_toolchain=tc_norm, mathlib_rev=mrev)
     if existing is not None:
+        snap_info: dict[str, Any] = {}
+        if warm_header_snapshots:
+            try:
+                snap_info = warm_pool_header_snapshots(
+                    existing,
+                    lean_toolchain=tc_norm,
+                    mathlib_rev=mrev,
+                    timeout_s=min(300.0, timeout_s),
+                )
+            except Exception as exc:
+                snap_info = {"supported": False, "error": str(exc)[:300], "ready_count": 0}
         oleans, sz = _measure_dir_oleans(existing)
         return {
             "ok": True,
@@ -594,6 +634,7 @@ def warm_mathlib_pool(
             "cached": True,
             "olean_count": oleans,
             "size_bytes": sz,
+            "header_snapshots": snap_info,
             "elapsed_sec": round(time.perf_counter() - t0, 2),
         }
 
@@ -694,6 +735,21 @@ def warm_mathlib_pool(
     if oleans == 0:
         return _fail("lake exe cache get completed but produced 0 .olean artifacts")
 
+    # 4. Best-effort pre-warming of Lean 4.35+ shared header snapshots (`import Mathlib`, `import Mathlib.Tactic`)
+    snap_info: dict[str, Any] = {}
+    if warm_header_snapshots:
+        try:
+            snap_info = warm_pool_header_snapshots(
+                target_dir,
+                lean_toolchain=tc_norm,
+                mathlib_rev=mrev,
+                timeout_s=min(300.0, timeout_s),
+            )
+            if snap_info.get("ready_count", 0) > 0:
+                oleans, sz = _measure_dir_oleans(target_dir)
+        except Exception as exc:
+            snap_info = {"supported": False, "error": str(exc)[:300], "ready_count": 0}
+
     done_at = utcnow_iso()
     upsert_base_pool(
         t0_db_path,
@@ -720,6 +776,7 @@ def warm_mathlib_pool(
         "cached": False,
         "olean_count": oleans,
         "size_bytes": sz,
+        "header_snapshots": snap_info,
         "elapsed_sec": round(time.perf_counter() - t0, 2),
     }
 

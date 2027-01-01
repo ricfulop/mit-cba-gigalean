@@ -241,6 +241,548 @@ def _materialize_project(proj: Path, lean_code: str, *, toolchain: str = DEFAULT
     return src
 
 
+def _resolve_verifier_pools_and_db(
+    pools_dir: Path | None = None,
+    t0_db_path: Path | None = None,
+) -> tuple[Path | None, Path | None]:
+    """Best-effort resolution of host Mathlib base pools directory and T0 receipts DB."""
+    from .t0_corpus import resolve_t0_receipts_db_path
+    from .t0_pools import resolve_t0_pools_dir
+
+    eff_pools: Path | None = Path(pools_dir).resolve() if pools_dir is not None else None
+    if eff_pools is None:
+        cand = resolve_t0_pools_dir()
+        if cand.is_dir():
+            eff_pools = cand
+    eff_db: Path | None = Path(t0_db_path).resolve() if t0_db_path is not None else None
+    if eff_db is None:
+        cand_db = resolve_t0_receipts_db_path()
+        if cand_db.is_file():
+            eff_db = cand_db
+    return eff_pools, eff_db
+
+
+def summarize_verifier_header_snapshots(
+    state_dir: Path,
+    *,
+    pools_dir: Path | None = None,
+    t0_db_path: Path | None = None,
+) -> dict[str, Any]:
+    """Summarize pre-warmed stdlib and Mathlib header snapshots available to this verifier host."""
+    from .header_snapshots import (
+        header_snapshots_enabled,
+        list_header_snapshot_records,
+        pool_snapshots_dir,
+    )
+
+    enabled = header_snapshots_enabled()
+    stdlib_items: list[dict[str, Any]] = []
+    stdlib_root = Path(state_dir).resolve() / "header-snapshots"
+    if enabled and stdlib_root.is_dir():
+        for tc_sub in sorted(stdlib_root.iterdir()):
+            if not tc_sub.is_dir():
+                continue
+            for rec in list_header_snapshot_records(tc_sub):
+                stdlib_items.append(
+                    {
+                        "lean_toolchain": str(rec.get("lean_toolchain") or ""),
+                        "header": str(rec.get("header") or "").strip(),
+                        "snapshot_key": str(rec.get("snapshot_key") or ""),
+                        "size_bytes": int(rec.get("size_bytes") or 0),
+                    }
+                )
+
+    pool_items: list[dict[str, Any]] = []
+    eff_pools, _ = _resolve_verifier_pools_and_db(pools_dir=pools_dir, t0_db_path=t0_db_path)
+    if enabled and eff_pools is not None and eff_pools.is_dir():
+        for entry in sorted(eff_pools.iterdir()):
+            if not entry.is_dir():
+                continue
+            sdir = pool_snapshots_dir(entry)
+            if not sdir.is_dir():
+                continue
+            for rec in list_header_snapshot_records(sdir):
+                pool_items.append(
+                    {
+                        "lean_toolchain": str(rec.get("lean_toolchain") or ""),
+                        "mathlib_rev": rec.get("mathlib_rev"),
+                        "header": str(rec.get("header") or "").strip(),
+                        "snapshot_key": str(rec.get("snapshot_key") or ""),
+                        "size_bytes": int(rec.get("size_bytes") or 0),
+                    }
+                )
+
+    return {
+        "enabled": enabled,
+        "total_ready": len(stdlib_items) + len(pool_items),
+        "stdlib_snapshots": stdlib_items,
+        "mathlib_pool_snapshots": pool_items,
+    }
+
+
+def warm_verifier_header_snapshots(
+    state_dir: Path,
+    *,
+    toolchains: list[str] | tuple[str, ...] | None = None,
+    pools_dir: Path | None = None,
+    t0_db_path: Path | None = None,
+    timeout_s: float = 180.0,
+    force: bool = False,
+) -> dict[str, Any]:
+    """Pre-warm stdlib (`import Std`, `import Lean`) and ready Mathlib pool header snapshots for 4.35+ toolchains."""
+    from .header_snapshots import (
+        header_snapshots_enabled,
+        supports_header_snapshots,
+        warm_pool_header_snapshots,
+        warm_stdlib_header_snapshots,
+    )
+    from .t0_pools import find_ready_pool_for_toolchain
+
+    t0 = time.perf_counter()
+    if not header_snapshots_enabled():
+        return {"enabled": False, "stdlib": [], "mathlib_pools": [], "elapsed_sec": 0.0}
+
+    tc_list = list(toolchains) if toolchains else (discover_installed_toolchains() or [DEFAULT_LEAN_TOOLCHAIN])
+    eff_pools, eff_db = _resolve_verifier_pools_and_db(pools_dir=pools_dir, t0_db_path=t0_db_path)
+
+    stdlib_results: list[dict[str, Any]] = []
+    pool_results: list[dict[str, Any]] = []
+    for raw_tc in tc_list:
+        tc_norm = normalize_toolchain_id(raw_tc)
+        if not supports_header_snapshots(tc_norm):
+            continue
+        stdlib_results.append(
+            warm_stdlib_header_snapshots(
+                state_dir,
+                lean_toolchain=tc_norm,
+                timeout_s=min(120.0, timeout_s),
+                force=force,
+            )
+        )
+        if eff_pools is not None:
+            match = find_ready_pool_for_toolchain(
+                eff_db or (eff_pools.parent / "gigalean_t0_receipts.db"),
+                eff_pools,
+                lean_toolchain=tc_norm,
+            )
+            if match is not None:
+                pdir, mrev = match
+                pool_results.append(
+                    warm_pool_header_snapshots(
+                        pdir,
+                        lean_toolchain=tc_norm,
+                        mathlib_rev=mrev or None,
+                        timeout_s=timeout_s,
+                        force=force,
+                    )
+                )
+
+    return {
+        "enabled": True,
+        "stdlib": stdlib_results,
+        "mathlib_pools": pool_results,
+        "elapsed_sec": round(time.perf_counter() - t0, 3),
+    }
+
+
+def _verify_snippet_direct_kernel(
+    lean_code: str,
+    *,
+    state_dir: Path,
+    toolchain: str,
+    require_sandbox: bool,
+    max_memory_mb: int,
+    timeout_s: float,
+    bwrap_ok: bool,
+    binary: str | None,
+    tl_ver: str,
+    pool_dir: Path | None,
+    mathlib_rev: str | None,
+    matched_snapshot: tuple[str, Path] | None,
+    t0: float,
+    now_iso: str,
+) -> tuple[dict[str, Any], dict[str, Any] | None]:
+    """Verify a standalone snippet via offline `bwrap` + direct `lean [--incr-load=<snap>]` + `trustLevel := 0` audit."""
+    from .ed25519 import sign_gigalean_receipt, verify_gigalean_receipt_signature
+    from .header_snapshots import (
+        collect_pool_lean_paths,
+        collect_pool_shared_lib_dirs,
+        resolve_toolchain_dir,
+    )
+    from .t0_corpus import (
+        _LEAN4_KERNEL_AUDIT_SCRIPT,
+        _parse_kernel_audit_output,
+        _run_offline_bwrap_command,
+        STANDARD_LEAN_AXIOMS,
+    )
+
+    tc_norm = normalize_toolchain_id(toolchain)
+    mode = "untrusted" if bwrap_ok else "trusted"
+    sandbox_backend = "bwrap" if bwrap_ok else "trusted_host"
+    seed_hex, _ = ensure_signing_key(state_dir)
+    env = _build_env()
+    elan_home = str(env.get("ELAN_HOME") or (Path.home() / ".elan"))
+    tc_dir = resolve_toolchain_dir(elan_home, tc_norm)
+    if tc_dir is None:
+        return (
+            {
+                "status": "toolchain_unsupported",
+                "verified": False,
+                "stage": "toolchain_check",
+                "toolchain": tc_norm,
+                "turbo_lean_version": tl_ver,
+                "sandbox_backend": sandbox_backend,
+                "header_snapshot_hit": False,
+                "mathlib_pool_used": pool_dir is not None,
+                "reasons": [f"Lean toolchain '{tc_norm}' not installed under ELAN_HOME"],
+                "checked_at_utc": now_iso,
+                "elapsed_ms": round((time.perf_counter() - t0) * 1000.0, 2),
+            },
+            None,
+        )
+
+    with tempfile.TemporaryDirectory(prefix="gigalean_t0_snap_") as td:
+        proj = Path(td).resolve() / "proj"
+        src = _materialize_project(proj, lean_code, toolchain=tc_norm)
+
+        # Stage 1: fast anti-vacuity / forbidden-syntax static specification audit when turbo-lean is present
+        if binary:
+            spec_proc = subprocess.run(
+                [
+                    binary,
+                    "--no-telemetry",
+                    "audit-spec",
+                    "--json",
+                    "--require-nonempty",
+                    "--project-dir",
+                    str(proj),
+                    str(src),
+                ],
+                cwd=str(proj),
+                env=env,
+                capture_output=True,
+                text=True,
+                timeout=15.0,
+            )
+            spec_raw = _parse_json(spec_proc.stdout, spec_proc.stderr)
+            spec_ok = bool(spec_raw.get("ok", spec_proc.returncode == 0)) if spec_raw else (spec_proc.returncode == 0)
+            if not spec_ok:
+                reason = str(spec_raw.get("error") or spec_proc.stderr.strip() or "audit-spec flagged vacuous/trivial/empty spec")[:400]
+                return (
+                    {
+                        "status": "t0_rejected",
+                        "verified": False,
+                        "stage": "audit_spec",
+                        "toolchain": tc_norm,
+                        "turbo_lean_version": tl_ver,
+                        "sandbox_backend": sandbox_backend,
+                        "header_snapshot_hit": False,
+                        "mathlib_pool_used": pool_dir is not None,
+                        "reasons": [reason],
+                        "audit_spec": spec_raw,
+                        "checked_at_utc": now_iso,
+                        "elapsed_ms": round((time.perf_counter() - t0) * 1000.0, 2),
+                    },
+                    None,
+                )
+
+        lean_paths: list[str] = [str(proj)]
+        direct_env: dict[str, str] = {}
+        if pool_dir is not None:
+            lean_paths.extend(str(p) for p in collect_pool_lean_paths(pool_dir))
+            sh_dirs = [str(p) for p in collect_pool_shared_lib_dirs(pool_dir)]
+            if sh_dirs:
+                sh_joined = os.pathsep.join(sh_dirs)
+                direct_env["LD_LIBRARY_PATH"] = sh_joined
+                direct_env["DYLD_LIBRARY_PATH"] = sh_joined
+        direct_env["LEAN_PATH"] = os.pathsep.join(lean_paths)
+
+        olean_path = proj / "Submission.olean"
+        used_snapshot = matched_snapshot is not None
+        base_compile_args = [
+            "lean",
+            "-M",
+            str(max_memory_mb),
+            "-R",
+            str(proj),
+            "-o",
+            str(olean_path),
+            str(src),
+        ]
+        compile_args = (
+            ["lean", f"--incr-load={matched_snapshot[1]}", *base_compile_args[1:]]
+            if matched_snapshot is not None
+            else base_compile_args
+        )
+
+        # Stage 2: offline bwrap direct kernel elaboration & typechecking
+        try:
+            rem = max(10.0, timeout_s - (time.perf_counter() - t0))
+            comp_proc = _run_offline_bwrap_command(
+                compile_args,
+                proj_dir=proj,
+                bwrap_ok=bwrap_ok,
+                elan_home=elan_home,
+                lean_num_threads=None,
+                timeout_s=rem,
+                toolchain=tc_norm,
+                extra_env=direct_env,
+            )
+            combined_comp = (comp_proc.stderr or "") + "\n" + (comp_proc.stdout or "")
+            if (
+                used_snapshot
+                and comp_proc.returncode != 0
+                and (
+                    "incr-load" in combined_comp.lower()
+                    or "snapshot" in combined_comp.lower()
+                    or "failed to load" in combined_comp.lower()
+                    or (matched_snapshot is not None and str(matched_snapshot[1]) in combined_comp)
+                    or ".snap" in combined_comp.lower()
+                )
+            ):
+                # Fail-safe automatic cold fallback if snapshot load itself errored
+                used_snapshot = False
+                if olean_path.exists():
+                    olean_path.unlink(missing_ok=True)
+                rem = max(10.0, timeout_s - (time.perf_counter() - t0))
+                comp_proc = _run_offline_bwrap_command(
+                    base_compile_args,
+                    proj_dir=proj,
+                    bwrap_ok=bwrap_ok,
+                    elan_home=elan_home,
+                    lean_num_threads=None,
+                    timeout_s=rem,
+                    toolchain=tc_norm,
+                    extra_env=direct_env,
+                )
+                combined_comp = (comp_proc.stderr or "") + "\n" + (comp_proc.stdout or "")
+        except subprocess.TimeoutExpired:
+            return (
+                {
+                    "status": "t0_rejected",
+                    "verified": False,
+                    "stage": "lean_compile",
+                    "toolchain": tc_norm,
+                    "turbo_lean_version": tl_ver,
+                    "sandbox_backend": sandbox_backend,
+                    "header_snapshot_hit": used_snapshot,
+                    "header_snapshot_header": matched_snapshot[0].strip() if used_snapshot and matched_snapshot else None,
+                    "mathlib_pool_used": pool_dir is not None,
+                    "mathlib_rev": mathlib_rev,
+                    "reasons": [f"kernel verification timed out after {int(timeout_s)}s"],
+                    "checked_at_utc": now_iso,
+                    "elapsed_ms": round((time.perf_counter() - t0) * 1000.0, 2),
+                },
+                None,
+            )
+
+        if comp_proc.returncode != 0 or not olean_path.is_file():
+            err_detail = (comp_proc.stderr.strip() or comp_proc.stdout.strip() or "lean kernel compilation failed")[:600]
+            return (
+                {
+                    "status": "t0_rejected",
+                    "verified": False,
+                    "stage": "lean_compile",
+                    "toolchain": tc_norm,
+                    "turbo_lean_version": tl_ver,
+                    "sandbox_backend": sandbox_backend,
+                    "header_snapshot_hit": used_snapshot,
+                    "header_snapshot_header": matched_snapshot[0].strip() if used_snapshot and matched_snapshot else None,
+                    "mathlib_pool_used": pool_dir is not None,
+                    "mathlib_rev": mathlib_rev,
+                    "reasons": [err_detail],
+                    "checked_at_utc": now_iso,
+                    "elapsed_ms": round((time.perf_counter() - t0) * 1000.0, 2),
+                },
+                None,
+            )
+
+        # Stage 3: offline bwrap trustLevel := 0 transitive axiom & unsafe audit
+        audit_script = proj / "_gigalean_t0_audit.lean"
+        audit_script.write_text(_LEAN4_KERNEL_AUDIT_SCRIPT, encoding="utf-8")
+        try:
+            audit_timeout = max(15.0, min(60.0, timeout_s - (time.perf_counter() - t0) + 15.0))
+            audit_proc = _run_offline_bwrap_command(
+                ["lean", "--run", audit_script.name, "Submission"],
+                proj_dir=proj,
+                bwrap_ok=bwrap_ok,
+                elan_home=elan_home,
+                lean_num_threads=None,
+                timeout_s=audit_timeout,
+                toolchain=tc_norm,
+                extra_env=direct_env,
+            )
+            audit_results = _parse_kernel_audit_output(audit_proc.stdout)
+        except subprocess.TimeoutExpired:
+            return (
+                {
+                    "status": "t0_rejected",
+                    "verified": False,
+                    "stage": "kernel_audit",
+                    "toolchain": tc_norm,
+                    "turbo_lean_version": tl_ver,
+                    "sandbox_backend": sandbox_backend,
+                    "header_snapshot_hit": used_snapshot,
+                    "mathlib_pool_used": pool_dir is not None,
+                    "mathlib_rev": mathlib_rev,
+                    "reasons": ["kernel transitive axiom audit timed out"],
+                    "checked_at_utc": now_iso,
+                    "elapsed_ms": round((time.perf_counter() - t0) * 1000.0, 2),
+                },
+                None,
+            )
+        finally:
+            audit_script.unlink(missing_ok=True)
+
+        ares = audit_results.get("Submission")
+        reject_reason = ""
+        if not ares:
+            reject_reason = (audit_proc.stderr.strip() or audit_proc.stdout.strip() or "missing kernel audit entry for Submission")[:500]
+        elif not ares.get("ok"):
+            reject_reason = f"kernel audit error: {ares.get('error', 'unknown')}"[:500]
+        elif int(ares.get("decls") or 0) <= 0:
+            reject_reason = "submission defines 0 kernel declarations"
+        elif ares.get("unsafe"):
+            reject_reason = f"unsafe declarations detected: {', '.join(list(ares['unsafe'])[:8])}"
+        else:
+            extra_ax = sorted(set(ares.get("axioms") or []) - STANDARD_LEAN_AXIOMS)
+            if extra_ax:
+                reject_reason = f"non-standard axioms detected: {', '.join(extra_ax[:8])}"
+
+        if reject_reason:
+            return (
+                {
+                    "status": "t0_rejected",
+                    "verified": False,
+                    "stage": "kernel_audit",
+                    "toolchain": tc_norm,
+                    "turbo_lean_version": tl_ver,
+                    "sandbox_backend": sandbox_backend,
+                    "header_snapshot_hit": used_snapshot,
+                    "header_snapshot_header": matched_snapshot[0].strip() if used_snapshot and matched_snapshot else None,
+                    "mathlib_pool_used": pool_dir is not None,
+                    "mathlib_rev": mathlib_rev,
+                    "reasons": [reject_reason],
+                    "checked_at_utc": now_iso,
+                    "elapsed_ms": round((time.perf_counter() - t0) * 1000.0, 2),
+                },
+                None,
+            )
+
+        # Stage 4: RFC 8032 Ed25519 receipt signing & offline verification
+        olean_sha256 = hashlib.sha256(olean_path.read_bytes()).hexdigest()
+        source_sha256 = hashlib.sha256(src.read_bytes()).hexdigest()
+        used_axioms = sorted(set(ares.get("axioms") or [])) or sorted(STANDARD_LEAN_AXIOMS)
+        raw_receipt = {
+            "schema_version": "gigalean-t0-kernel-v1",
+            "mode": mode,
+            "lane": "interactive_mathlib_snapshot" if pool_dir is not None else "interactive_header_snapshot",
+            "kernel_engine": "lean4-kernel-bwrap",
+            "sandbox_backend": sandbox_backend,
+            "lean_toolchain": tc_norm,
+            "mathlib_rev": mathlib_rev,
+            "source_sha256": source_sha256,
+            "files_audited": 1,
+            "forbidden_constructs_found": 0,
+            "allowed_axioms": used_axioms,
+            "per_file_interfaces": {"Submission.lean": f"sha256:{olean_sha256}"},
+            "header_snapshot_hit": used_snapshot,
+            "header_snapshot_header": matched_snapshot[0].strip() if used_snapshot and matched_snapshot else None,
+            "verified_at_utc": now_iso,
+        }
+        signed_receipt = sign_gigalean_receipt(raw_receipt, seed_hex)
+        pubkey = str(signed_receipt.get("ed25519_pubkey") or "")
+        _cache_pubkey(state_dir, pubkey)
+
+        sig_ok, sig_err = verify_gigalean_receipt_signature(signed_receipt, expected_pubkey=pubkey)
+        receipt_bytes = json.dumps(signed_receipt, sort_keys=True).encode("utf-8")
+        receipt_sha256 = hashlib.sha256(receipt_bytes).hexdigest()
+        if not sig_ok:
+            return (
+                {
+                    "status": "t0_rejected",
+                    "verified": False,
+                    "stage": "verify_receipt",
+                    "toolchain": tc_norm,
+                    "turbo_lean_version": tl_ver,
+                    "sandbox_backend": sandbox_backend,
+                    "header_snapshot_hit": used_snapshot,
+                    "mathlib_pool_used": pool_dir is not None,
+                    "reasons": [sig_err or "receipt signature verification failed"],
+                    "checked_at_utc": now_iso,
+                    "elapsed_ms": round((time.perf_counter() - t0) * 1000.0, 2),
+                },
+                signed_receipt,
+            )
+
+        elaborated_decls = _extract_submission_elaborated_decls(
+            olean_path=olean_path,
+            toolchain=tc_norm,
+            search_paths=[Path(p) for p in lean_paths],
+        )
+
+        t0_result: dict[str, Any] = {
+            "status": "t0_kernel_verified",
+            "verified": True,
+            "toolchain": tc_norm,
+            "turbo_lean_version": tl_ver,
+            "sandbox_backend": sandbox_backend,
+            "kernel_engine": "lean4-kernel-bwrap",
+            "ed25519_pubkey": pubkey,
+            "receipt_blake3": str(signed_receipt.get("receipt_blake3") or ""),
+            "receipt_sha256": receipt_sha256,
+            "receipt_verified": True,
+            "allowed_axioms": used_axioms,
+            "header_snapshot_hit": used_snapshot,
+            "header_snapshot_header": matched_snapshot[0].strip() if used_snapshot and matched_snapshot else None,
+            "mathlib_pool_used": pool_dir is not None,
+            "mathlib_rev": mathlib_rev,
+            "reasons": [],
+            "verified_at_utc": now_iso,
+            "elapsed_ms": round((time.perf_counter() - t0) * 1000.0, 2),
+        }
+        if elaborated_decls:
+            t0_result["elaborated_decls"] = elaborated_decls
+        return t0_result, signed_receipt
+
+
+def _extract_submission_elaborated_decls(
+    *,
+    olean_path: Path,
+    toolchain: str,
+    search_paths: list[Path],
+) -> list[dict[str, Any]]:
+    """Best-effort extraction of kernel-elaborated declaration types from a verified Submission.olean."""
+    if not olean_path.is_file():
+        return []
+    try:
+        from .compiled_types import extract_olean_records, upsert_compiled_records
+
+        raw_decls = extract_olean_records(
+            ["Submission"],
+            repo="gigalean/t0-submissions",
+            toolchain=toolchain,
+            search_paths=search_paths,
+            timeout_sec=20.0,
+        )
+        compiled_db_env = (os.environ.get("GIGALEAN_COMPILED_TYPES_DB") or "").strip()
+        if compiled_db_env and raw_decls:
+            upsert_compiled_records(Path(compiled_db_env), raw_decls)
+        return [
+            {
+                "name": d.get("name"),
+                "kind": d.get("kind"),
+                "elaborated_type": d.get("elaborated_type"),
+                "conclusion": d.get("conclusion"),
+                "const_deps": d.get("const_deps") or [],
+                "sorry_free": bool(d.get("sorry_free", True)),
+            }
+            for d in raw_decls[:64]
+        ]
+    except Exception:
+        return []
+
+
 def verify_lean_snippet_t0(
     lean_code: str,
     *,
@@ -249,40 +791,145 @@ def verify_lean_snippet_t0(
     max_memory_mb: int = 2048,
     timeout_s: float = 90.0,
     toolchain: str = DEFAULT_LEAN_TOOLCHAIN,
+    pools_dir: Path | None = None,
+    t0_db_path: Path | None = None,
+    use_header_snapshots: bool = True,
 ) -> tuple[dict[str, Any], dict[str, Any] | None]:
-    """Run full T0 ``turbo-lean`` + ``bwrap`` kernel verification on a standalone Lean snippet.
+    """Run full T0 kernel verification on a standalone Lean snippet.
+
+    Supports both:
+      - Plain snippets via `turbo-lean ci-verify`, and
+      - `import Mathlib*` / pre-warmed header snapshot snippets (`import Mathlib`,
+        `import Mathlib.Tactic`, `import Std`, `import Lean`) via offline `bwrap` +
+        direct `lean --incr-load=<snap>` + `trustLevel := 0` kernel audit + RFC 8032 Ed25519 receipt.
 
     Returns ``(t0_verification_record, receipt_dict_or_none)``.
     """
+    from .header_snapshots import (
+        header_snapshots_enabled,
+        list_ready_header_snapshots,
+        match_snapshot_for_source,
+        snippet_imports_mathlib,
+        stdlib_snapshots_dir,
+        supports_header_snapshots,
+    )
+    from .t0_pools import find_ready_pool_for_toolchain, list_pool_header_snapshots
+
     t0 = time.perf_counter()
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    tc_norm = normalize_toolchain_id(toolchain)
     binary = find_turbo_lean_binary()
-    if not binary:
+    tl_ver = _turbo_lean_version(binary) if binary else ""
+    bwrap_ok = _has_bwrap()
+
+    if require_sandbox and not bwrap_ok:
         return (
             {
-                "status": "unavailable",
+                "status": "t0_rejected",
                 "verified": False,
-                "toolchain": toolchain,
-                "turbo_lean_version": "",
-                "sandbox_backend": "unavailable",
-                "reasons": ["turbo-lean binary not installed"],
+                "toolchain": tc_norm,
+                "turbo_lean_version": tl_ver,
+                "sandbox_backend": "missing_bwrap",
+                "reasons": ["bwrap sandbox required for untrusted T0 verification"],
                 "checked_at_utc": now_iso,
                 "elapsed_ms": round((time.perf_counter() - t0) * 1000.0, 2),
             },
             None,
         )
 
-    tl_ver = _turbo_lean_version(binary)
-    bwrap_ok = _has_bwrap()
-    if require_sandbox and not bwrap_ok:
+    imports_mathlib = snippet_imports_mathlib(lean_code)
+    snaps_active = bool(use_header_snapshots and header_snapshots_enabled() and supports_header_snapshots(tc_norm))
+
+    if imports_mathlib:
+        eff_pools, eff_db = _resolve_verifier_pools_and_db(pools_dir=pools_dir, t0_db_path=t0_db_path)
+        pool_match = (
+            find_ready_pool_for_toolchain(
+                eff_db or (eff_pools.parent / "gigalean_t0_receipts.db"),
+                eff_pools,
+                lean_toolchain=tc_norm,
+            )
+            if eff_pools is not None
+            else None
+        )
+        if pool_match is None:
+            return (
+                {
+                    "status": "t0_rejected",
+                    "verified": False,
+                    "stage": "mathlib_pool",
+                    "toolchain": tc_norm,
+                    "turbo_lean_version": tl_ver,
+                    "sandbox_backend": "bwrap" if bwrap_ok else "trusted_host",
+                    "header_snapshot_hit": False,
+                    "mathlib_pool_used": False,
+                    "reasons": [
+                        f"Snippet imports Mathlib, but no pre-warmed Mathlib pool for '{tc_norm}' is available on this verifier host."
+                    ],
+                    "checked_at_utc": now_iso,
+                    "elapsed_ms": round((time.perf_counter() - t0) * 1000.0, 2),
+                },
+                None,
+            )
+        pool_dir, mrev = pool_match
+        pool_snaps = (
+            list_pool_header_snapshots(pool_dir, lean_toolchain=tc_norm, mathlib_rev=mrev or None)
+            if snaps_active
+            else {}
+        )
+        matched_snap = match_snapshot_for_source(lean_code, pool_snaps)
+        return _verify_snippet_direct_kernel(
+            lean_code,
+            state_dir=state_dir,
+            toolchain=tc_norm,
+            require_sandbox=require_sandbox,
+            max_memory_mb=max_memory_mb,
+            timeout_s=timeout_s,
+            bwrap_ok=bwrap_ok,
+            binary=binary,
+            tl_ver=tl_ver,
+            pool_dir=pool_dir,
+            mathlib_rev=mrev or None,
+            matched_snapshot=matched_snap,
+            t0=t0,
+            now_iso=now_iso,
+        )
+
+    if snaps_active:
+        stdlib_snaps = list_ready_header_snapshots(
+            stdlib_snapshots_dir(state_dir, tc_norm),
+            lean_toolchain=tc_norm,
+            mathlib_rev=None,
+        )
+        matched_stdlib = match_snapshot_for_source(lean_code, stdlib_snaps)
+        if matched_stdlib is not None:
+            return _verify_snippet_direct_kernel(
+                lean_code,
+                state_dir=state_dir,
+                toolchain=tc_norm,
+                require_sandbox=require_sandbox,
+                max_memory_mb=max_memory_mb,
+                timeout_s=timeout_s,
+                bwrap_ok=bwrap_ok,
+                binary=binary,
+                tl_ver=tl_ver,
+                pool_dir=None,
+                mathlib_rev=None,
+                matched_snapshot=matched_stdlib,
+                t0=t0,
+                now_iso=now_iso,
+            )
+
+    if not binary:
         return (
             {
-                "status": "t0_rejected",
+                "status": "unavailable",
                 "verified": False,
-                "toolchain": toolchain,
-                "turbo_lean_version": tl_ver,
-                "sandbox_backend": "missing_bwrap",
-                "reasons": ["bwrap sandbox required for untrusted T0 verification"],
+                "toolchain": tc_norm,
+                "turbo_lean_version": "",
+                "sandbox_backend": "unavailable",
+                "header_snapshot_hit": False,
+                "mathlib_pool_used": False,
+                "reasons": ["turbo-lean binary not installed"],
                 "checked_at_utc": now_iso,
                 "elapsed_ms": round((time.perf_counter() - t0) * 1000.0, 2),
             },
@@ -418,26 +1065,14 @@ def verify_lean_snippet_t0(
             )
 
         # Optional: extract kernel-elaborated declaration types from compiled Submission.olean
-        elaborated_decls: list[dict[str, Any]] = []
         olean_lib = proj / ".lake" / "build" / "lib" / "lean"
         if not olean_lib.is_dir():
             olean_lib = proj / ".lake" / "build" / "lib"
-        if (olean_lib / "Submission.olean").is_file():
-            try:
-                from .compiled_types import extract_olean_records, upsert_compiled_records
-
-                elaborated_decls = extract_olean_records(
-                    ["Submission"],
-                    repo="gigalean/t0-submissions",
-                    toolchain=str(receipt.get("lean_toolchain") or toolchain),
-                    search_paths=[olean_lib],
-                    timeout_sec=20.0,
-                )
-                compiled_db_env = (os.environ.get("GIGALEAN_COMPILED_TYPES_DB") or "").strip()
-                if compiled_db_env and elaborated_decls:
-                    upsert_compiled_records(Path(compiled_db_env), elaborated_decls)
-            except Exception:
-                elaborated_decls = []
+        elaborated_decls = _extract_submission_elaborated_decls(
+            olean_path=olean_lib / "Submission.olean",
+            toolchain=str(receipt.get("lean_toolchain") or toolchain),
+            search_paths=[olean_lib],
+        )
 
         t0_result: dict[str, Any] = {
             "status": "t0_kernel_verified",
@@ -451,22 +1086,14 @@ def verify_lean_snippet_t0(
             "receipt_sha256": receipt_sha256,
             "receipt_verified": True,
             "allowed_axioms": ["propext", "Classical.choice", "Quot.sound"],
+            "header_snapshot_hit": False,
+            "mathlib_pool_used": False,
             "reasons": [],
             "verified_at_utc": now_iso,
             "elapsed_ms": round((time.perf_counter() - t0) * 1000.0, 2),
         }
         if elaborated_decls:
-            t0_result["elaborated_decls"] = [
-                {
-                    "name": d.get("name"),
-                    "kind": d.get("kind"),
-                    "elaborated_type": d.get("elaborated_type"),
-                    "conclusion": d.get("conclusion"),
-                    "const_deps": d.get("const_deps") or [],
-                    "sorry_free": bool(d.get("sorry_free", True)),
-                }
-                for d in elaborated_decls[:64]
-            ]
+            t0_result["elaborated_decls"] = elaborated_decls
         return t0_result, receipt
 
 
@@ -493,6 +1120,9 @@ def verify_submission_by_id(
     require_sandbox: bool = False,
     max_memory_mb: int = 2048,
     timeout_s: float = 90.0,
+    pools_dir: Path | None = None,
+    t0_db_path: Path | None = None,
+    use_header_snapshots: bool = True,
 ) -> dict[str, Any] | None:
     """Verify ``sub-<id>.json`` on disk and atomically persist T0 status + signed receipt."""
     meta_path = submissions_dir / f"{sub_id}.json"
@@ -537,6 +1167,9 @@ def verify_submission_by_id(
             max_memory_mb=max_memory_mb,
             timeout_s=timeout_s,
             toolchain=requested_toolchain,
+            pools_dir=pools_dir,
+            t0_db_path=t0_db_path,
+            use_header_snapshots=use_header_snapshots,
         )
         t0_info["requested_toolchain"] = requested_toolchain
         verified_tc = normalize_toolchain_id(str(t0_info.get("toolchain") or requested_toolchain))
@@ -608,9 +1241,10 @@ def verify_submission_by_id(
     return record
 
 
-def read_verifier_status(state_dir: Path) -> dict[str, Any]:
+def read_verifier_status(state_dir: Path, *, pools_dir: Path | None = None) -> dict[str, Any]:
     """Read live host verifier heartbeat status (used by ``GET /api/v1/verifier/status``)."""
     installed_toolchains = discover_installed_toolchains()
+    snap_summary = summarize_verifier_header_snapshots(state_dir, pools_dir=pools_dir)
     status_path = state_dir / "status.json"
     if status_path.is_file():
         try:
@@ -621,6 +1255,7 @@ def read_verifier_status(state_dir: Path) -> dict[str, Any]:
             data["online"] = age_s < 120.0
             data.setdefault("supported_toolchains", installed_toolchains or [DEFAULT_LEAN_TOOLCHAIN])
             data.setdefault("authority_note", VERIFIER_AUTHORITY_NOTE)
+            data.setdefault("header_snapshots", snap_summary)
             return data
         except Exception:
             pass
@@ -637,6 +1272,7 @@ def read_verifier_status(state_dir: Path) -> dict[str, Any]:
         "authority_note": VERIFIER_AUTHORITY_NOTE,
         "bwrap_sandbox": _has_bwrap(),
         "ed25519_pubkey": pubkey,
+        "header_snapshots": snap_summary,
         "queue_depth": len(list((state_dir / "queue").glob("sub-*.json"))) if (state_dir / "queue").is_dir() else 0,
     }
 
@@ -662,6 +1298,9 @@ def run_daemon(
     poll_interval_s: float = 1.5,
     max_memory_mb: int = 2048,
     timeout_s: float = 90.0,
+    pools_dir: Path | None = None,
+    use_header_snapshots: bool = True,
+    warm_snapshots_on_start: bool = True,
 ) -> None:
     """Long-running host verification daemon (for ``gigalean-t0-verifier.service``)."""
     try:
@@ -677,6 +1316,23 @@ def run_daemon(
     tl_ver = _turbo_lean_version(binary) if binary else ""
     bwrap_ok = _has_bwrap()
     pubkey = _bootstrap_pubkey(state_dir, require_sandbox=require_sandbox)
+
+    if use_header_snapshots and warm_snapshots_on_start:
+        try:
+            warm_res = warm_verifier_header_snapshots(
+                state_dir,
+                pools_dir=pools_dir,
+                timeout_s=max(120.0, timeout_s),
+            )
+            print(
+                f"[gigalean-t0-verifier] warmed header snapshots: "
+                f"stdlib={sum(r.get('ready_count', 0) for r in warm_res.get('stdlib', []))} "
+                f"mathlib={sum(r.get('ready_count', 0) for r in warm_res.get('mathlib_pools', []))} "
+                f"({warm_res.get('elapsed_sec', 0.0)}s)",
+                flush=True,
+            )
+        except Exception as exc:
+            print(f"[gigalean-t0-verifier] WARN header snapshot warm failed: {exc}", file=sys.stderr, flush=True)
 
     stop = False
 
@@ -706,6 +1362,7 @@ def run_daemon(
                 "bwrap_sandbox": bwrap_ok,
                 "require_sandbox": require_sandbox,
                 "ed25519_pubkey": pubkey,
+                "header_snapshots": summarize_verifier_header_snapshots(state_dir, pools_dir=pools_dir),
                 "verified_count": verified_count,
                 "rejected_count": rejected_count,
                 "queue_depth": len(list(qdir.glob("sub-*.json"))),
@@ -756,6 +1413,8 @@ def run_daemon(
                         require_sandbox=require_sandbox,
                         max_memory_mb=max_memory_mb,
                         timeout_s=timeout_s,
+                        pools_dir=pools_dir,
+                        use_header_snapshots=use_header_snapshots,
                     )
                     if res is not None:
                         t0v = res.get("t0_verification") or {}
@@ -767,6 +1426,8 @@ def run_daemon(
                             rejected_count += 1
                         print(
                             f"[gigalean-t0-verifier] {sid}: status={t0v.get('status')} "
+                            f"snap_hit={bool(t0v.get('header_snapshot_hit'))} "
+                            f"mathlib={bool(t0v.get('mathlib_pool_used'))} "
                             f"elapsed_ms={t0v.get('elapsed_ms')}",
                             flush=True,
                         )
@@ -790,14 +1451,23 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--daemon", action="store_true", help="Run persistent host verification loop")
     parser.add_argument("--submissions-dir", default="/mnt/gigalean-data/submissions/pending")
     parser.add_argument("--state-dir", default="/mnt/gigalean-data/t0-verifier")
+    parser.add_argument("--pools-dir", default="", help="Optional Mathlib base pools directory for Mathlib snippet verification")
     parser.add_argument("--require-sandbox", action="store_true", help="Require Linux bwrap sandbox (fail closed)")
     parser.add_argument("--max-memory-mb", type=int, default=2048)
     parser.add_argument("--timeout-s", type=float, default=90.0)
     parser.add_argument("--verify-id", default="", help="Verify a single submission ID and exit")
+    parser.add_argument("--warm-header-snapshots", action="store_true", help="Pre-warm stdlib and Mathlib header snapshots and exit")
+    parser.add_argument("--no-header-snapshots", action="store_true", help="Disable Lean 4.35+ shared header snapshots")
     args = parser.parse_args(argv)
 
     sub_dir = Path(args.submissions_dir).resolve()
     st_dir = Path(args.state_dir).resolve()
+    p_dir = Path(args.pools_dir).resolve() if args.pools_dir else None
+
+    if args.warm_header_snapshots:
+        res = warm_verifier_header_snapshots(st_dir, pools_dir=p_dir, timeout_s=max(120.0, args.timeout_s))
+        print(json.dumps(res, indent=2))
+        return 0
 
     if args.verify_id:
         res = verify_submission_by_id(
@@ -807,6 +1477,8 @@ def main(argv: list[str] | None = None) -> int:
             require_sandbox=args.require_sandbox,
             max_memory_mb=args.max_memory_mb,
             timeout_s=args.timeout_s,
+            pools_dir=p_dir,
+            use_header_snapshots=not args.no_header_snapshots,
         )
         print(json.dumps(res or {"error": "not_found"}, indent=2))
         return 0 if res else 1
@@ -818,10 +1490,12 @@ def main(argv: list[str] | None = None) -> int:
             require_sandbox=args.require_sandbox,
             max_memory_mb=args.max_memory_mb,
             timeout_s=args.timeout_s,
+            pools_dir=p_dir,
+            use_header_snapshots=not args.no_header_snapshots,
         )
         return 0
 
-    print(json.dumps(read_verifier_status(st_dir), indent=2))
+    print(json.dumps(read_verifier_status(st_dir, pools_dir=p_dir), indent=2))
     return 0
 
 

@@ -250,6 +250,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--max-memory-mb", type=int, default=4096, help="Memory budget per project build (MiB).")
     parser.add_argument("--timeout-s", type=float, default=300.0, help="Per-project T0 timeout in seconds.")
     parser.add_argument("--no-mathlib-cache", action="store_true", help="Disable `lake exe cache get` fallback on pool miss.")
+    parser.add_argument("--no-header-snapshots", action="store_true", help="Disable Lean 4.35+ shared header snapshots during pool warming and Lane 2 builds.")
     parser.add_argument("--dry-run", action="store_true", help="List selected queue / pools without executing Lean.")
     parser.add_argument("--nice", type=int, default=10, help="POSIX niceness for background worker runs.")
     args = parser.parse_args(argv)
@@ -301,6 +302,7 @@ def main(argv: list[str] | None = None) -> int:
                 max_memory_mb=args.max_memory_mb,
                 timeout_s=args.timeout_s,
                 fetch_mathlib_cache=not args.no_mathlib_cache,
+                use_header_snapshots=not args.no_header_snapshots,
             )
             runs.append(res)
         print(
@@ -342,6 +344,7 @@ def main(argv: list[str] | None = None) -> int:
                     mathlib_rev=str(p["mathlib_rev"]),
                     timeout_s=max(600.0, args.timeout_s),
                     run_seed_oleans=args.seed_oleans,
+                    warm_header_snapshots=not args.no_header_snapshots,
                 )
                 warmed.append(wres)
             print(json.dumps({"warmed": warmed}, indent=2))
@@ -464,6 +467,7 @@ def main(argv: list[str] | None = None) -> int:
                         mathlib_rev=mrev,
                         timeout_s=max(600.0, args.timeout_s),
                         run_seed_oleans=args.seed_oleans,
+                        warm_header_snapshots=not args.no_header_snapshots,
                     )
                     if not wres.get("ok"):
                         failed_pools.add(pk)
@@ -512,13 +516,15 @@ def main(argv: list[str] | None = None) -> int:
                         fetch_mathlib_cache=not args.no_mathlib_cache,
                         auto_install_toolchains=args.auto_install_toolchains,
                         lean_num_threads=lean_threads,
+                        use_header_snapshots=not args.no_header_snapshots,
                     )
 
                 with print_lock:
+                    snap_tag = f" snap_hits={res['header_snapshot_hits']}" if res.get("header_snapshot_hits") else ""
                     print(
                         f"  [{idx:3d}/{batch_len}] {repo} ({pr or '.'}) [{res.get('lane', '')}] -> {res['status']} "
                         f"ver={res['files_verified']} cached={res['files_cached_cone']} "
-                        f"rej={res['files_rejected']} pool_hit={res['pool_hit']} ({res['elapsed_sec']}s)",
+                        f"rej={res['files_rejected']} pool_hit={res['pool_hit']}{snap_tag} ({res['elapsed_sec']}s)",
                         flush=True,
                     )
 
