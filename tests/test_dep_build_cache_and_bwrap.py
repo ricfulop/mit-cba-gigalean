@@ -728,3 +728,90 @@ def test_fetch_remote_queue_retries_transient_errors_and_covering_indexes(tmp_pa
         q = worker_mod._fetch_remote_queue("https://api.gigalean.org", limit=5)
     assert calls["n"] == 3
     assert q == [{"repo": "org/demo", "project_root": "."}]
+
+
+def test_monorepo_parent_packages_dir_resolution_and_seeding(tmp_path: Path) -> None:
+    import json
+    from gigalean.t0_pools import (
+        describe_cacheable_dep_packages,
+        prefetch_manifest_packages,
+        resolve_project_packages_dir,
+        seed_workspace_from_pool,
+    )
+
+    repo_root = tmp_path / "monorepo"
+    proj_dir = repo_root / "papers" / "2301.00246"
+    lib_dir = repo_root / "lib"
+    proj_dir.mkdir(parents=True)
+    (lib_dir / ".lake" / "build").mkdir(parents=True)
+    (lib_dir / ".lake" / "build" / "forged.olean").write_bytes(b"forged")
+    (lib_dir / "Topcomb.lean").write_text("-- lib\n", encoding="utf-8")
+
+    tau_rev = "d91980bdc255e6e50506be147ad9bcb88eb9fcc0"
+    (proj_dir / "lake-manifest.json").write_text(
+        json.dumps(
+            {
+                "version": "1.3.0",
+                "packagesDir": "../../.lake/packages",
+                "packages": [
+                    {"type": "path", "name": "topcomb", "dir": "../../lib"},
+                    {
+                        "type": "git",
+                        "name": "TauCeti",
+                        "url": "https://github.com/TauCetiProject/TauCeti",
+                        "rev": tau_rev,
+                    },
+                ],
+            }
+        ),
+        encoding="utf-8",
+    )
+
+    # Resolves safely inside repo_root
+    resolved = resolve_project_packages_dir(proj_dir, repo_root=repo_root)
+    assert resolved == (repo_root / ".lake" / "packages").resolve()
+
+    # Rejects escape outside repo_root
+    escape_proj = repo_root / "bad"
+    escape_proj.mkdir()
+    (escape_proj / "lake-manifest.json").write_text(
+        json.dumps({"packagesDir": "../../../../outside"}), encoding="utf-8"
+    )
+    assert resolve_project_packages_dir(escape_proj, repo_root=repo_root) == (escape_proj / ".lake" / "packages").resolve()
+
+    # Mathlib pool seeding honors shared packagesDir
+    pool_dir = tmp_path / "mathlib_pool"
+    (pool_dir / ".lake" / "packages" / "aesop").mkdir(parents=True)
+    (pool_dir / "Mathlib.lean").write_text("-- m\n", encoding="utf-8")
+    seed_workspace_from_pool(pool_dir, proj_dir, mode="symlink", repo_root=repo_root)
+    assert (repo_root / ".lake" / "packages" / "mathlib").is_dir()
+    assert (repo_root / ".lake" / "packages" / "aesop").is_dir()
+
+    # Prefetch populates git dep in shared packagesDir & cleans sibling path dep's forged build
+    import hashlib
+    from gigalean.t0_pools import _normalize_git_cache_url
+
+    pkg_cache = tmp_path / "pkg-cache"
+    ck = f"TauCeti__{tau_rev[:16]}_{hashlib.sha256(_normalize_git_cache_url('https://github.com/TauCetiProject/TauCeti').encode('utf-8')).hexdigest()[:8]}"
+    cached_tau = pkg_cache / ck
+    (cached_tau / "TauCeti").mkdir(parents=True)
+    (cached_tau / "TauCeti" / "A.lean").write_text("-- tau\n", encoding="utf-8")
+    (cached_tau / ".gigalean_ready").write_text(f"{tau_rev}\n", encoding="utf-8")
+
+    pref = prefetch_manifest_packages(proj_dir, repo_root, pkg_cache_dir=pkg_cache, link_mode="symlink_src")
+    assert pref["cached_git"] == 1
+    assert (repo_root / ".lake" / "packages" / "TauCeti").is_dir()
+    # Forged sibling build cleaned fail-closed, without copying ../../lib into packagesDir
+    assert not (lib_dir / ".lake" / "build").exists()
+    assert not (repo_root / ".lake" / "packages" / "topcomb").exists()
+
+    # Dep-build-cache discovery finds TauCeti in shared packagesDir
+    descs = describe_cacheable_dep_packages(
+        proj_dir,
+        lean_toolchain="leanprover/lean4:v4.36.0",
+        manifest_deps_hash="abc123",
+        dep_cache_dir=tmp_path / "dep-cache",
+        mathlib_rev="fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        repo_root=repo_root,
+    )
+    assert [d["name"] for d in descs] == ["TauCeti"]

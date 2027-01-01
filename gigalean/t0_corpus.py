@@ -3538,6 +3538,7 @@ def verify_lake_project_t0(
             harvest_dep_build_cache,
             list_pool_header_snapshots,
             prefetch_manifest_packages,
+            resolve_project_packages_dir,
             resolve_t0_dep_build_cache_dir,
             resolve_t0_pkg_cache_dir,
             seed_dep_build_cache,
@@ -3552,6 +3553,9 @@ def verify_lake_project_t0(
         shutil.rmtree(proj_dir / "build", ignore_errors=True)
         if not prefetched_already:
             shutil.rmtree(proj_dir / ".lake" / "packages", ignore_errors=True)
+            eff_pkgs_dir = resolve_project_packages_dir(proj_dir, repo_root=root_p)
+            if eff_pkgs_dir != (proj_dir / ".lake" / "packages").resolve():
+                shutil.rmtree(eff_pkgs_dir, ignore_errors=True)
 
         # Seed Mathlib .olean base pool via ~33ms symlink overlay (proofwidgets cp -al writable)
         ready_dir: Path | None = None
@@ -3576,6 +3580,7 @@ def verify_lake_project_t0(
                     proj_dir,
                     mode="symlink",
                     skip_mathlib_self=is_self_mathlib,
+                    repo_root=root_p,
                 )
                 pool_hit = True
                 if not is_self_mathlib and matched_rev and not (proj_dir / "lake-manifest.json").is_file():
@@ -3603,7 +3608,7 @@ def verify_lake_project_t0(
                 mathlib_rev=effective_mrev,
             )
             if cslib_dir is not None:
-                seed_workspace_from_cslib_pool(cslib_dir, proj_dir, mode="symlink")
+                seed_workspace_from_cslib_pool(cslib_dir, proj_dir, mode="symlink", repo_root=root_p)
                 cslib_pool_hit = True
                 pool_hit = True
 
@@ -3632,6 +3637,7 @@ def verify_lake_project_t0(
                 skip_pkg_names=skip_dep_pkgs,
                 link_mode="symlink" if bwrap_ok else "copy",
                 mathlib_rev=effective_mrev,
+                repo_root=root_p,
             )
         t_build_start = time.perf_counter()
         bwrap_writable_root: Path | None = root_p if (root_p != proj_dir and proj_dir.is_relative_to(root_p)) else None
@@ -4851,7 +4857,12 @@ def verify_lake_project_t0(
             if build_chunk_size is not None
             else DEFAULT_LANE2_BUILD_CHUNK_SIZE
         )
-        if uses_mathlib or uses_cslib or not tl_compat or len(uncached_eligible) > lane1_chunk_limit:
+        from .t0_pools import resolve_project_packages_dir
+
+        has_parent_packages_dir = not resolve_project_packages_dir(proj_dir, repo_root=root_p).is_relative_to(
+            proj_dir.resolve()
+        )
+        if uses_mathlib or uses_cslib or not tl_compat or len(uncached_eligible) > lane1_chunk_limit or has_parent_packages_dir:
             return _run_lane2_kernel_bwrap(
                 lane2_name="lane2_cslib" if uses_cslib else ("lane2_mathlib" if uses_mathlib else "lane2_kernel_bwrap"),
                 prefetched_already=False,

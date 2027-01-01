@@ -1454,12 +1454,57 @@ def _read_git_head_rev(pkg_dir: Path) -> str:
     return ""
 
 
+def resolve_project_packages_dir(
+    project_dir: Path,
+    *,
+    repo_root: Path | None = None,
+) -> Path:
+    """Resolve Lake's `packagesDir` for `project_dir`, honoring monorepo parent paths inside `repo_root`.
+
+    Many monorepos (e.g. `Florian-Fr/Lean`, `anthropics/FlashProve`, `Goldbach-Proofs/binary-goldbach-chowla`)
+    declare `"packagesDir": "../../.lake/packages"` or `"../lean/.lake/packages"` in `lake-manifest.json`
+    (or `lakefile.toml`). Whenever that relative path stays strictly inside `repo_root` (and never
+    collides with `repo_root` or `project_dir` itself), honor it so pools, prefetched git deps, and
+    dep-build-caches materialize where `lake build --offline` actually looks.
+    """
+    proj_p = Path(project_dir).resolve()
+    bound_p = Path(repo_root).resolve() if repo_root is not None else proj_p
+    if not proj_p.is_relative_to(bound_p):
+        bound_p = proj_p
+    default_dir = proj_p / ".lake" / "packages"
+    raw_rel = ""
+    manifest_p = proj_p / "lake-manifest.json"
+    if manifest_p.is_file():
+        try:
+            doc = json.loads(manifest_p.read_text(encoding="utf-8"))
+            if isinstance(doc, dict):
+                raw_rel = str(doc.get("packagesDir") or "").strip()
+        except Exception:
+            raw_rel = ""
+    if not raw_rel:
+        toml_p = proj_p / "lakefile.toml"
+        if toml_p.is_file():
+            try:
+                m_pd = re.search(r'^\s*packagesDir\s*=\s*"([^"]+)"', toml_p.read_text(encoding="utf-8", errors="replace"), re.MULTILINE)
+                if m_pd:
+                    raw_rel = m_pd.group(1).strip()
+            except OSError:
+                raw_rel = ""
+    if not raw_rel or raw_rel.startswith(("/", "\\")) or ":" in raw_rel.split("/", 1)[0]:
+        return default_dir
+    cand = (proj_p / raw_rel).resolve()
+    if not cand.is_relative_to(bound_p) or cand == bound_p or cand == proj_p:
+        return default_dir
+    return cand
+
+
 def seed_workspace_from_pool(
     pool_dir: Path,
     project_dir: Path,
     *,
     mode: str = "hardlink",
     skip_mathlib_self: bool = False,
+    repo_root: Path | None = None,
 ) -> dict[str, int]:
     """Overlay pre-warmed Mathlib `.lake` artifacts into `project_dir`.
 
@@ -1478,7 +1523,7 @@ def seed_workspace_from_pool(
     stats = {"hardlinked": 0, "symlinked": 0, "copied": 0, "skipped": 0}
 
     if mode == "symlink":
-        dst_pkgs = dst_proj / ".lake" / "packages"
+        dst_pkgs = resolve_project_packages_dir(dst_proj, repo_root=repo_root)
         dst_pkgs.mkdir(parents=True, exist_ok=True)
         if not skip_mathlib_self:
             mathlib_dst = dst_pkgs / "mathlib"
@@ -1548,7 +1593,7 @@ def seed_workspace_from_pool(
 
     # 1. Dependency packages (per-package so pre-existing packages never get clobbered)
     src_pkgs_root = src_pool / ".lake" / "packages"
-    dst_pkgs_root = dst_proj / ".lake" / "packages"
+    dst_pkgs_root = resolve_project_packages_dir(dst_proj, repo_root=repo_root)
     if src_pkgs_root.is_dir():
         dst_pkgs_root.mkdir(parents=True, exist_ok=True)
         for pkg_entry in sorted(src_pkgs_root.iterdir()):
@@ -1581,15 +1626,16 @@ def seed_workspace_from_cslib_pool(
     *,
     mode: str = "symlink",
     include_transitive_packages: bool = True,
+    repo_root: Path | None = None,
 ) -> dict[str, int]:
-    """Overlay a pre-warmed CSLib `.olean` pool into `project_dir/.lake/packages/cslib`.
+    """Overlay a pre-warmed CSLib `.olean` pool into `project_dir`'s Lake `packagesDir`/cslib.
 
     Also overlays any missing transitive packages (e.g. `mathlib`, `batteries`, `aesop`)
     from `cslib_pool_dir/.lake/packages` without clobbering already-seeded packages.
     """
     src_cslib = Path(cslib_pool_dir).resolve()
     dst_proj = Path(project_dir).resolve()
-    dst_pkgs = dst_proj / ".lake" / "packages"
+    dst_pkgs = resolve_project_packages_dir(dst_proj, repo_root=repo_root)
     dst_pkgs.mkdir(parents=True, exist_ok=True)
     stats = {"hardlinked": 0, "symlinked": 0, "copied": 0, "skipped": 0}
 
@@ -1735,12 +1781,9 @@ def prefetch_manifest_packages(
     if not isinstance(doc, dict) or not isinstance(doc.get("packages"), list):
         return summary
 
-    packages_dir_rel = str(doc.get("packagesDir") or ".lake/packages").strip("/") or ".lake/packages"
-    if ".." in Path(packages_dir_rel).parts or packages_dir_rel.startswith("/"):
-        packages_dir_rel = ".lake/packages"
-    dst_pkgs = (proj_p / packages_dir_rel).resolve()
-    if not dst_pkgs.is_relative_to(proj_p):
-        dst_pkgs = proj_p / ".lake" / "packages"
+    dst_pkgs = resolve_project_packages_dir(proj_p, repo_root=repo_p)
+    pkgs_inside_proj = dst_pkgs.is_relative_to(proj_p)
+    packages_dir_rel = os.path.relpath(dst_pkgs, proj_p).replace("\\", "/")
     dst_pkgs.mkdir(parents=True, exist_ok=True)
 
     cache_root = Path(pkg_cache_dir).resolve() if pkg_cache_dir is not None else resolve_t0_pkg_cache_dir()
@@ -1777,6 +1820,13 @@ def prefetch_manifest_packages(
                 summary["skipped"] += 1
                 continue
             if ".." not in Path(raw_dir).parts:
+                summary["skipped"] += 1
+                continue
+            if not pkgs_inside_proj:
+                # Shared monorepo `packagesDir` (e.g. `../../.lake/packages`): Lane 2 mounts `repo_root`
+                # writable directly, so parent `path` deps (like `../../lib`) work in place without
+                # copying multi-thousand-file sibling libraries. Clean repo-committed builds fail-closed.
+                shutil.rmtree(cand / ".lake" / "build", ignore_errors=True)
                 summary["skipped"] += 1
                 continue
             if not dst_pkg.exists() and not dst_pkg.is_symlink():
@@ -2621,6 +2671,7 @@ def describe_cacheable_dep_packages(
     dep_cache_dir: Path,
     skip_pkg_names: set[str] | None = None,
     mathlib_rev: str | None = None,
+    repo_root: Path | None = None,
 ) -> list[dict[str, Any]]:
     """Return descriptors for prefetched non-core pinned git dependencies eligible for incremental `.lake/build` caching."""
     proj_p = Path(project_dir).resolve()
@@ -2634,11 +2685,8 @@ def describe_cacheable_dep_packages(
     if not isinstance(doc, dict) or not isinstance(doc.get("packages"), list):
         return []
 
-    packages_dir_rel = str(doc.get("packagesDir") or ".lake/packages").strip("/") or ".lake/packages"
-    if ".." in Path(packages_dir_rel).parts or packages_dir_rel.startswith("/"):
-        packages_dir_rel = ".lake/packages"
-    dst_pkgs = (proj_p / packages_dir_rel).resolve()
-    if not dst_pkgs.is_relative_to(proj_p) or not dst_pkgs.is_dir():
+    dst_pkgs = resolve_project_packages_dir(proj_p, repo_root=repo_root)
+    if not dst_pkgs.is_dir():
         return []
 
     cache_root = Path(dep_cache_dir).resolve()
@@ -2715,6 +2763,7 @@ def seed_dep_build_cache(
     link_mode: str = "symlink",
     mathlib_rev: str | None = None,
     gcs_cache_uri: str | None = None,
+    repo_root: Path | None = None,
 ) -> tuple[list[dict[str, Any]], dict[str, int]]:
     """Overlay previously self-built `.lake/build` artifacts for pinned non-core git dependencies.
 
@@ -2730,6 +2779,7 @@ def seed_dep_build_cache(
         dep_cache_dir=dep_cache_dir,
         skip_pkg_names=skip_pkg_names,
         mathlib_rev=mathlib_rev,
+        repo_root=repo_root,
     )
     eff_gcs_uri: str | None = None
     if gcs_cache_uri != "":
