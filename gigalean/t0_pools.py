@@ -18,6 +18,7 @@ import re
 import shutil
 import sqlite3
 import subprocess
+import tempfile
 import threading
 import time
 from typing import Any
@@ -43,9 +44,12 @@ from .t3_audit import parse_lake_manifest
 
 MATHLIB_GIT_URL = "https://github.com/leanprover-community/mathlib4"
 CSLIB_GIT_URL = "https://github.com/leanprover/cslib"
+POOL_GCS_CACHE_SCHEMA_VERSION = "v1"
 
 _SAFE_PKG_NAME_RE = re.compile(r"^[A-Za-z0-9_.-]{1,128}$")
 _SAFE_GIT_REV_RE = re.compile(r"^[0-9a-fA-F]{7,40}$")
+_SAFE_GCS_URI_RE = re.compile(r"^gs://[a-z0-9][a-z0-9._-]{1,220}(/[A-Za-z0-9._/-]+)?$")
+_SAFE_POOL_DIR_NAME_RE = re.compile(r"^[A-Za-z0-9._-]{1,160}$")
 _PKG_FETCH_LOCKS_GUARD = threading.Lock()
 _PKG_FETCH_LOCKS: dict[str, threading.Lock] = {}
 _POOL_WARM_LOCKS_GUARD = threading.Lock()
@@ -101,6 +105,471 @@ def resolve_t0_pools_dir(repo_root: Path | None = None, *, explicit: Path | str 
         return (nvme / "t0-pools").resolve()
     base = Path(repo_root).resolve() if repo_root is not None else Path.cwd().resolve()
     return (base / ".cache" / "t0-pools").resolve()
+
+
+def resolve_t0_pool_gcs_uri(explicit: str | None = None) -> str | None:
+    """Resolve and validate the optional GCS bucket/prefix URI for shared Mathlib pool caching."""
+    raw = (explicit if explicit is not None else os.environ.get("GIGALEAN_T0_POOL_GCS_URI", "")).strip()
+    if not raw:
+        return None
+    norm = raw.rstrip("/")
+    if not _SAFE_GCS_URI_RE.fullmatch(norm) or "/../" in f"{norm}/" or norm.endswith("/.."):
+        raise ValueError(f"Invalid GCS pool cache URI (expected gs://<bucket>[/<prefix>]): {raw!r}")
+    return norm
+
+
+def _pool_cache_platform_tag() -> str:
+    sys_name = platform.system().strip().lower() or "unknown"
+    mach = platform.machine().strip().lower() or "unknown"
+    if mach in ("amd64", "x64"):
+        mach = "x86_64"
+    elif mach == "aarch64":
+        mach = "arm64"
+    return f"{sys_name}-{mach}"
+
+
+def pool_gcs_object_uri(
+    gcs_cache_uri: str,
+    pool_dir_name: str,
+    *,
+    ext: str = ".tar.zst",
+    platform_tag: str | None = None,
+) -> str:
+    """Return canonical platform-scoped GCS object URI for a Mathlib base pool archive."""
+    base = resolve_t0_pool_gcs_uri(gcs_cache_uri)
+    if not base:
+        raise ValueError("gcs_cache_uri is empty")
+    clean_name = pool_dir_name.strip()
+    if not _SAFE_POOL_DIR_NAME_RE.fullmatch(clean_name) or clean_name in (".", ".."):
+        raise ValueError(f"Unsafe pool_dir_name for GCS object key: {pool_dir_name!r}")
+    plat = (platform_tag or _pool_cache_platform_tag()).strip().lower()
+    return f"{base}/{POOL_GCS_CACHE_SCHEMA_VERSION}/{plat}/{clean_name}{ext}"
+
+
+def _find_gcs_cli(env: dict[str, str]) -> tuple[str, str] | None:
+    """Locate `gcloud` (preferred) or `gsutil` binary on PATH."""
+    path_val = env.get("PATH")
+    gcloud_bin = shutil.which("gcloud", path=path_val)
+    if gcloud_bin:
+        return ("gcloud", gcloud_bin)
+    gsutil_bin = shutil.which("gsutil", path=path_val)
+    if gsutil_bin:
+        return ("gsutil", gsutil_bin)
+    return None
+
+
+def _is_gcs_precondition_failed(stderr: str) -> bool:
+    low = (stderr or "").lower()
+    return (
+        "preconditionfailed" in low
+        or "pre-conditions you specified did not hold" in low
+        or "preconditions you specified did not hold" in low
+        or "status=412" in low
+        or "http 412" in low
+        or "412 " in low
+    )
+
+
+def _run_two_stage_pipe(
+    cmd1: list[str],
+    cmd2: list[str],
+    *,
+    env: dict[str, str],
+    timeout_s: float,
+) -> tuple[int, int, str]:
+    """Run `cmd1 | cmd2` safely with independent stderr capture and strict deadline cleanup."""
+    deadline = time.monotonic() + max(5.0, float(timeout_s))
+    with tempfile.TemporaryFile() as err1, tempfile.TemporaryFile() as err2:
+        p1 = subprocess.Popen(cmd1, stdout=subprocess.PIPE, stderr=err1, env=env)
+        try:
+            p2 = subprocess.Popen(cmd2, stdin=p1.stdout, stdout=subprocess.DEVNULL, stderr=err2, env=env)
+        except Exception:
+            p1.kill()
+            p1.wait()
+            raise
+        assert p1.stdout is not None
+        p1.stdout.close()
+        try:
+            rc2 = p2.wait(timeout=max(1.0, deadline - time.monotonic()))
+            rc1 = p1.wait(timeout=max(1.0, deadline - time.monotonic()))
+        except subprocess.TimeoutExpired:
+            for proc in (p2, p1):
+                try:
+                    proc.kill()
+                except OSError:
+                    pass
+            for proc in (p2, p1):
+                try:
+                    proc.wait(timeout=5.0)
+                except Exception:
+                    pass
+            raise
+        err1.seek(0)
+        err2.seek(0)
+        err_msg = (err1.read(2048) + b"\n" + err2.read(2048)).decode("utf-8", errors="replace").strip()
+        return rc1, rc2, err_msg
+
+
+def _validate_extracted_pool_tree(staging_dir: Path) -> tuple[bool, str]:
+    """Validate an archive-restored pool directory before atomic promotion into `pools_dir`."""
+    root = Path(staging_dir).resolve()
+    for dirpath, dirnames, filenames in os.walk(root, followlinks=False):
+        dp = Path(dirpath)
+        for name in (*dirnames, *filenames):
+            p = dp / name
+            if p.is_symlink():
+                try:
+                    raw_target = os.readlink(p)
+                except OSError as exc:
+                    return False, f"unreadable symlink {p.name}: {exc}"
+                if os.path.isabs(raw_target):
+                    return False, f"absolute symlink rejected in pool archive: {p.relative_to(root)} -> {raw_target}"
+                resolved = (p.parent / raw_target).resolve()
+                if not resolved.is_relative_to(root):
+                    return False, f"escaping symlink rejected in pool archive: {p.relative_to(root)} -> {raw_target}"
+
+    # Remove any stray header snapshots from legacy archives so snapshots are always built path-exact locally.
+    stray_snaps = root / POOL_SNAPSHOTS_DIRNAME
+    if stray_snaps.exists() or stray_snaps.is_symlink():
+        if stray_snaps.is_symlink() or stray_snaps.is_file():
+            stray_snaps.unlink(missing_ok=True)
+        else:
+            shutil.rmtree(stray_snaps, ignore_errors=True)
+
+    if not (root / ".lake" / "build").is_dir():
+        return False, "extracted pool archive missing .lake/build directory"
+    oleans, _ = _measure_dir_oleans(root)
+    if oleans <= 0:
+        return False, "extracted pool archive contains 0 .olean artifacts"
+    return True, ""
+
+
+def restore_mathlib_pool_from_gcs(
+    target_dir: Path,
+    *,
+    gcs_cache_uri: str,
+    timeout_s: float = 300.0,
+    platform_tag: str | None = None,
+) -> dict[str, Any]:
+    """Best-effort restore of a pre-warmed Mathlib base pool archive from GCS into `target_dir`.
+
+    Validates archive integrity (zero escaping/absolute symlinks, `.lake/build` + `.olean`s present)
+    in an isolated staging directory before atomically promoting into `target_dir`. Always fails
+    open (`{"hit": False, ...}`) on cache miss or transient errors so callers fall back to GitHub +
+    Mathlib's Azure CDN cache seamlessly.
+    """
+    t0 = time.perf_counter()
+    target = Path(target_dir).resolve()
+    env = _build_env({"CLOUDSDK_CORE_DISABLE_PROMPTS": "1"})
+    cli = _find_gcs_cli(env)
+    if cli is None:
+        return {"hit": False, "reason": "no_gcs_cli", "elapsed_sec": round(time.perf_counter() - t0, 2)}
+    cli_kind, cli_bin = cli
+
+    try:
+        base_uri = resolve_t0_pool_gcs_uri(gcs_cache_uri)
+    except ValueError as exc:
+        return {"hit": False, "reason": "invalid_uri", "error": str(exc), "elapsed_sec": round(time.perf_counter() - t0, 2)}
+    if not base_uri:
+        return {"hit": False, "reason": "disabled", "elapsed_sec": round(time.perf_counter() - t0, 2)}
+
+    zstd_bin = shutil.which("zstd", path=env.get("PATH"))
+    exts = (".tar.zst", ".tar.gz") if zstd_bin else (".tar.gz",)
+    target.parent.mkdir(parents=True, exist_ok=True)
+    nonce = f"{os.getpid()}_{threading.get_ident()}_{int(time.time() * 1000)}"
+    last_err = ""
+
+    for ext in exts:
+        try:
+            obj_uri = pool_gcs_object_uri(base_uri, target.name, ext=ext, platform_tag=platform_tag)
+        except ValueError as exc:
+            return {"hit": False, "reason": "invalid_pool_name", "error": str(exc), "elapsed_sec": round(time.perf_counter() - t0, 2)}
+
+        tmp_archive = target.parent / f".gcs_dl_{target.name}_{nonce}{ext}"
+        staging_dir = target.parent / f".gcs_stage_{target.name}_{nonce}"
+        try:
+            dl_cmd = (
+                [cli_bin, "storage", "cp", obj_uri, str(tmp_archive)]
+                if cli_kind == "gcloud"
+                else [cli_bin, "-q", "cp", obj_uri, str(tmp_archive)]
+            )
+            dl_timeout = max(30.0, float(timeout_s) * 0.6)
+            try:
+                dl_proc = subprocess.run(dl_cmd, env=env, capture_output=True, text=True, timeout=dl_timeout)
+            except subprocess.TimeoutExpired:
+                last_err = f"GCS download timed out after {int(dl_timeout)}s for {obj_uri}"
+                continue
+            if dl_proc.returncode != 0 or not tmp_archive.is_file() or tmp_archive.stat().st_size <= 0:
+                last_err = (dl_proc.stderr or dl_proc.stdout or "").strip()[-300:]
+                continue
+
+            archive_bytes = tmp_archive.stat().st_size
+            shutil.rmtree(staging_dir, ignore_errors=True)
+            staging_dir.mkdir(parents=True, exist_ok=True)
+
+            extract_timeout = max(30.0, float(timeout_s) - (time.perf_counter() - t0))
+            if ext == ".tar.zst":
+                assert zstd_bin is not None
+                try:
+                    rc1, rc2, err_msg = _run_two_stage_pipe(
+                        [zstd_bin, "-dc", "-q", str(tmp_archive)],
+                        ["tar", "--no-same-owner", "--no-same-permissions", "-xf", "-", "-C", str(staging_dir)],
+                        env=env,
+                        timeout_s=extract_timeout,
+                    )
+                except subprocess.TimeoutExpired:
+                    last_err = f"tar/zstd extraction timed out for {obj_uri}"
+                    continue
+                if rc1 != 0 or rc2 != 0:
+                    last_err = f"tar/zstd extraction failed (rc={rc1},{rc2}): {err_msg[-300:]}"
+                    continue
+            else:
+                try:
+                    ex_proc = subprocess.run(
+                        ["tar", "--no-same-owner", "--no-same-permissions", "-xzf", str(tmp_archive), "-C", str(staging_dir)],
+                        env=env,
+                        capture_output=True,
+                        text=True,
+                        timeout=extract_timeout,
+                    )
+                except subprocess.TimeoutExpired:
+                    last_err = f"tar -xzf timed out for {obj_uri}"
+                    continue
+                if ex_proc.returncode != 0:
+                    last_err = f"tar -xzf failed: {(ex_proc.stderr or ex_proc.stdout).strip()[-300:]}"
+                    continue
+
+            ok_valid, valid_err = _validate_extracted_pool_tree(staging_dir)
+            if not ok_valid:
+                last_err = valid_err
+                continue
+
+            oleans, sz = _measure_dir_oleans(staging_dir)
+            backup_dir: Path | None = None
+            if target.exists() or target.is_symlink():
+                backup_dir = target.parent / f".gcs_old_{target.name}_{nonce}"
+                shutil.rmtree(backup_dir, ignore_errors=True)
+                target.rename(backup_dir)
+            try:
+                staging_dir.rename(target)
+            except Exception as exc:
+                if backup_dir is not None and backup_dir.exists() and not target.exists():
+                    try:
+                        backup_dir.rename(target)
+                    except OSError:
+                        pass
+                last_err = f"failed to promote extracted pool: {exc}"
+                continue
+            finally:
+                if backup_dir is not None and backup_dir.exists():
+                    shutil.rmtree(backup_dir, ignore_errors=True)
+
+            return {
+                "hit": True,
+                "object_uri": obj_uri,
+                "archive_bytes": archive_bytes,
+                "olean_count": oleans,
+                "size_bytes": sz,
+                "elapsed_sec": round(time.perf_counter() - t0, 2),
+            }
+        finally:
+            tmp_archive.unlink(missing_ok=True)
+            if staging_dir.exists():
+                shutil.rmtree(staging_dir, ignore_errors=True)
+
+    return {
+        "hit": False,
+        "reason": "miss",
+        "error": last_err[:300],
+        "elapsed_sec": round(time.perf_counter() - t0, 2),
+    }
+
+
+def upload_mathlib_pool_to_gcs(
+    pool_dir: Path,
+    *,
+    gcs_cache_uri: str,
+    pool_key: str = "",
+    lean_toolchain: str = "",
+    mathlib_rev: str = "",
+    olean_count: int = 0,
+    timeout_s: float = 600.0,
+    platform_tag: str | None = None,
+) -> dict[str, Any]:
+    """Pack a warmed Mathlib base pool (excluding machine-local header snapshots) and upload to GCS.
+
+    Uses create-if-absent precondition (`--if-generation-match=0`) so concurrent Spot VMs racing on
+    the same pool never corrupt or overwrite each other (`412 PreconditionFailed` is treated as a
+    clean `already_exists` success).
+    """
+    t0 = time.perf_counter()
+    pdir = Path(pool_dir).resolve()
+    if not pdir.is_dir() or not (pdir / ".lake" / "build").is_dir():
+        return {
+            "ok": False,
+            "uploaded": False,
+            "error": "pool_dir missing .lake/build",
+            "elapsed_sec": round(time.perf_counter() - t0, 2),
+        }
+
+    env = _build_env({"CLOUDSDK_CORE_DISABLE_PROMPTS": "1", "COPYFILE_DISABLE": "1"})
+    cli = _find_gcs_cli(env)
+    if cli is None:
+        return {
+            "ok": False,
+            "uploaded": False,
+            "error": "neither gcloud nor gsutil found in PATH",
+            "elapsed_sec": round(time.perf_counter() - t0, 2),
+        }
+    cli_kind, cli_bin = cli
+
+    try:
+        base_uri = resolve_t0_pool_gcs_uri(gcs_cache_uri)
+        if not base_uri:
+            return {"ok": False, "uploaded": False, "error": "empty gcs_cache_uri", "elapsed_sec": round(time.perf_counter() - t0, 2)}
+        zstd_bin = shutil.which("zstd", path=env.get("PATH"))
+        ext = ".tar.zst" if zstd_bin else ".tar.gz"
+        plat = (platform_tag or _pool_cache_platform_tag()).strip().lower()
+        obj_uri = pool_gcs_object_uri(base_uri, pdir.name, ext=ext, platform_tag=plat)
+        meta_uri = pool_gcs_object_uri(base_uri, pdir.name, ext=".meta.json", platform_tag=plat)
+    except ValueError as exc:
+        return {"ok": False, "uploaded": False, "error": str(exc), "elapsed_sec": round(time.perf_counter() - t0, 2)}
+
+    nonce = f"{os.getpid()}_{threading.get_ident()}_{int(time.time() * 1000)}"
+    tmp_archive = pdir.parent / f".gcs_ul_{pdir.name}_{nonce}{ext}"
+    tmp_meta = pdir.parent / f".gcs_ul_{pdir.name}_{nonce}.meta.json"
+    tar_excludes = [
+        f"--exclude={POOL_SNAPSHOTS_DIRNAME}",
+        f"--exclude=./{POOL_SNAPSHOTS_DIRNAME}",
+    ]
+
+    try:
+        pack_timeout = max(60.0, float(timeout_s) * 0.5)
+        if ext == ".tar.zst":
+            assert zstd_bin is not None
+            try:
+                rc1, rc2, err_msg = _run_two_stage_pipe(
+                    ["tar", "-cf", "-", *tar_excludes, "-C", str(pdir), "."],
+                    [zstd_bin, "-T0", "-3", "-q", "-f", "-o", str(tmp_archive)],
+                    env=env,
+                    timeout_s=pack_timeout,
+                )
+            except subprocess.TimeoutExpired:
+                return {
+                    "ok": False,
+                    "uploaded": False,
+                    "object_uri": obj_uri,
+                    "error": f"tar/zstd packing timed out after {int(pack_timeout)}s",
+                    "elapsed_sec": round(time.perf_counter() - t0, 2),
+                }
+            if rc1 != 0 or rc2 != 0 or not tmp_archive.is_file() or tmp_archive.stat().st_size <= 0:
+                return {
+                    "ok": False,
+                    "uploaded": False,
+                    "object_uri": obj_uri,
+                    "error": f"tar/zstd packing failed (rc={rc1},{rc2}): {err_msg[-300:]}",
+                    "elapsed_sec": round(time.perf_counter() - t0, 2),
+                }
+        else:
+            try:
+                pk_proc = subprocess.run(
+                    ["tar", "-czf", str(tmp_archive), *tar_excludes, "-C", str(pdir), "."],
+                    env=env,
+                    capture_output=True,
+                    text=True,
+                    timeout=pack_timeout,
+                )
+            except subprocess.TimeoutExpired:
+                return {
+                    "ok": False,
+                    "uploaded": False,
+                    "object_uri": obj_uri,
+                    "error": f"tar -czf timed out after {int(pack_timeout)}s",
+                    "elapsed_sec": round(time.perf_counter() - t0, 2),
+                }
+            if pk_proc.returncode != 0 or not tmp_archive.is_file() or tmp_archive.stat().st_size <= 0:
+                return {
+                    "ok": False,
+                    "uploaded": False,
+                    "object_uri": obj_uri,
+                    "error": f"tar -czf failed: {(pk_proc.stderr or pk_proc.stdout).strip()[-300:]}",
+                    "elapsed_sec": round(time.perf_counter() - t0, 2),
+                }
+
+        archive_bytes = tmp_archive.stat().st_size
+        upload_timeout = max(60.0, float(timeout_s) - (time.perf_counter() - t0))
+        ul_cmd = (
+            [cli_bin, "storage", "cp", "--if-generation-match=0", str(tmp_archive), obj_uri]
+            if cli_kind == "gcloud"
+            else [cli_bin, "-q", "-h", "x-goog-if-generation-match:0", "cp", str(tmp_archive), obj_uri]
+        )
+        try:
+            ul_proc = subprocess.run(ul_cmd, env=env, capture_output=True, text=True, timeout=upload_timeout)
+        except subprocess.TimeoutExpired:
+            return {
+                "ok": False,
+                "uploaded": False,
+                "object_uri": obj_uri,
+                "archive_bytes": archive_bytes,
+                "error": f"GCS upload timed out after {int(upload_timeout)}s",
+                "elapsed_sec": round(time.perf_counter() - t0, 2),
+            }
+
+        if ul_proc.returncode != 0:
+            err_txt = (ul_proc.stderr or ul_proc.stdout or "").strip()
+            if _is_gcs_precondition_failed(err_txt):
+                return {
+                    "ok": True,
+                    "uploaded": False,
+                    "already_exists": True,
+                    "object_uri": obj_uri,
+                    "archive_bytes": archive_bytes,
+                    "elapsed_sec": round(time.perf_counter() - t0, 2),
+                }
+            return {
+                "ok": False,
+                "uploaded": False,
+                "object_uri": obj_uri,
+                "archive_bytes": archive_bytes,
+                "error": err_txt[-300:],
+                "elapsed_sec": round(time.perf_counter() - t0, 2),
+            }
+
+        # Best-effort sidecar metadata JSON for pool observability
+        try:
+            meta_doc = {
+                "schema_version": 1,
+                "pool_key": pool_key,
+                "pool_dir_name": pdir.name,
+                "lean_toolchain": lean_toolchain,
+                "mathlib_rev": mathlib_rev,
+                "platform": plat,
+                "archive_uri": obj_uri,
+                "archive_bytes": archive_bytes,
+                "olean_count": int(olean_count),
+                "uploaded_at_utc": utcnow_iso(),
+            }
+            tmp_meta.write_text(json.dumps(meta_doc, indent=2) + "\n", encoding="utf-8")
+            meta_cmd = (
+                [cli_bin, "storage", "cp", "--if-generation-match=0", str(tmp_meta), meta_uri]
+                if cli_kind == "gcloud"
+                else [cli_bin, "-q", "-h", "x-goog-if-generation-match:0", "cp", str(tmp_meta), meta_uri]
+            )
+            subprocess.run(meta_cmd, env=env, capture_output=True, text=True, timeout=30.0)
+        except Exception:
+            pass
+
+        return {
+            "ok": True,
+            "uploaded": True,
+            "already_exists": False,
+            "object_uri": obj_uri,
+            "archive_bytes": archive_bytes,
+            "elapsed_sec": round(time.perf_counter() - t0, 2),
+        }
+    finally:
+        tmp_archive.unlink(missing_ok=True)
+        tmp_meta.unlink(missing_ok=True)
 
 
 def pool_dir_for_key(pools_dir: Path, pool_key: str) -> Path:
@@ -938,8 +1407,9 @@ def warm_mathlib_pool(
     timeout_s: float = 900.0,
     run_seed_oleans: bool = False,
     warm_header_snapshots: bool = True,
+    gcs_cache_uri: str | None = None,
 ) -> dict[str, Any]:
-    """Clone Mathlib at pinned `mathlib_rev`, pull prebuilt `.olean` cache, and register pool."""
+    """Clone Mathlib at pinned `mathlib_rev`, pull prebuilt `.olean` cache (or restore from GCS), and register pool."""
     tc_norm = normalize_toolchain_id(lean_toolchain)
     mrev = mathlib_rev.strip()
     pk = make_pool_key(tc_norm, mrev)
@@ -952,6 +1422,7 @@ def warm_mathlib_pool(
             timeout_s=timeout_s,
             run_seed_oleans=run_seed_oleans,
             warm_header_snapshots=warm_header_snapshots,
+            gcs_cache_uri=gcs_cache_uri,
         )
 
 
@@ -964,6 +1435,7 @@ def _warm_mathlib_pool_locked(
     timeout_s: float = 900.0,
     run_seed_oleans: bool = False,
     warm_header_snapshots: bool = True,
+    gcs_cache_uri: str | None = None,
 ) -> dict[str, Any]:
     t0 = time.perf_counter()
     tc_norm = normalize_toolchain_id(lean_toolchain)
@@ -971,6 +1443,13 @@ def _warm_mathlib_pool_locked(
     pk = make_pool_key(tc_norm, mrev)
     target_dir = pool_dir_for_key(pools_dir, pk)
     init_t0_receipts_db(t0_db_path)
+
+    eff_gcs_uri: str | None = None
+    gcs_uri_error = ""
+    try:
+        eff_gcs_uri = resolve_t0_pool_gcs_uri(gcs_cache_uri)
+    except ValueError as exc:
+        gcs_uri_error = str(exc)
 
     existing = find_ready_pool_dir(t0_db_path, pools_dir, lean_toolchain=tc_norm, mathlib_rev=mrev)
     if existing is not None:
@@ -994,6 +1473,7 @@ def _warm_mathlib_pool_locked(
             "pool_dir": str(existing),
             "status": "ready",
             "cached": True,
+            "gcs_hit": False,
             "olean_count": oleans,
             "size_bytes": sz,
             "header_snapshots": snap_info,
@@ -1016,6 +1496,74 @@ def _warm_mathlib_pool_locked(
 
     env = _build_env()
     target_dir.parent.mkdir(parents=True, exist_ok=True)
+
+    # 0. Fast-path: restore pre-warmed Mathlib pool archive from regional GCS cache (seconds vs 3-6 min CDN fetch)
+    if eff_gcs_uri:
+        gcs_res = restore_mathlib_pool_from_gcs(
+            target_dir,
+            gcs_cache_uri=eff_gcs_uri,
+            timeout_s=min(600.0, timeout_s),
+        )
+        if gcs_res.get("hit"):
+            if run_seed_oleans:
+                binary = find_turbo_lean_binary()
+                if binary:
+                    try:
+                        subprocess.run(
+                            [binary, "--no-telemetry", "seed-oleans", "--json", "--project-dir", str(target_dir)],
+                            cwd=str(target_dir),
+                            env=env,
+                            capture_output=True,
+                            text=True,
+                            timeout=timeout_s,
+                        )
+                    except Exception:
+                        pass
+            snap_info = {}
+            if warm_header_snapshots:
+                try:
+                    snap_info = warm_pool_header_snapshots(
+                        target_dir,
+                        lean_toolchain=tc_norm,
+                        mathlib_rev=mrev,
+                        timeout_s=min(300.0, timeout_s),
+                    )
+                except Exception as exc:
+                    snap_info = {"supported": False, "error": str(exc)[:300], "ready_count": 0}
+            oleans, sz = _measure_dir_oleans(target_dir)
+            done_at = utcnow_iso()
+            upsert_base_pool(
+                t0_db_path,
+                {
+                    "pool_key": pk,
+                    "lean_toolchain": tc_norm,
+                    "mathlib_rev": mrev,
+                    "pool_dir": str(target_dir),
+                    "status": "ready",
+                    "olean_count": oleans,
+                    "size_bytes": sz,
+                    "warmed_at_utc": done_at,
+                    "last_used_at_utc": done_at,
+                    "error_summary": "",
+                },
+            )
+            return {
+                "ok": True,
+                "pool_key": pk,
+                "lean_toolchain": tc_norm,
+                "mathlib_rev": mrev,
+                "pool_dir": str(target_dir),
+                "status": "ready",
+                "cached": True,
+                "gcs_hit": True,
+                "gcs_object_uri": str(gcs_res.get("object_uri") or ""),
+                "gcs_restore_sec": float(gcs_res.get("elapsed_sec") or 0.0),
+                "olean_count": oleans,
+                "size_bytes": sz,
+                "header_snapshots": snap_info,
+                "elapsed_sec": round(time.perf_counter() - t0, 2),
+            }
+
     if target_dir.exists():
         shutil.rmtree(target_dir, ignore_errors=True)
     target_dir.mkdir(parents=True, exist_ok=True)
@@ -1128,7 +1676,26 @@ def _warm_mathlib_pool_locked(
             "error_summary": "",
         },
     )
-    return {
+
+    # 5. Best-effort write-through upload to shared GCS pool cache so future Spot VMs warm in seconds
+    gcs_upload: dict[str, Any] | None = None
+    if eff_gcs_uri:
+        try:
+            gcs_upload = upload_mathlib_pool_to_gcs(
+                target_dir,
+                gcs_cache_uri=eff_gcs_uri,
+                pool_key=pk,
+                lean_toolchain=tc_norm,
+                mathlib_rev=mrev,
+                olean_count=oleans,
+                timeout_s=max(600.0, timeout_s),
+            )
+        except Exception as exc:
+            gcs_upload = {"ok": False, "uploaded": False, "error": str(exc)[:300]}
+    elif gcs_uri_error:
+        gcs_upload = {"ok": False, "uploaded": False, "error": gcs_uri_error}
+
+    res_out: dict[str, Any] = {
         "ok": True,
         "pool_key": pk,
         "lean_toolchain": tc_norm,
@@ -1136,11 +1703,15 @@ def _warm_mathlib_pool_locked(
         "pool_dir": str(target_dir),
         "status": "ready",
         "cached": False,
+        "gcs_hit": False,
         "olean_count": oleans,
         "size_bytes": sz,
         "header_snapshots": snap_info,
         "elapsed_sec": round(time.perf_counter() - t0, 2),
     }
+    if gcs_upload is not None:
+        res_out["gcs_upload"] = gcs_upload
+    return res_out
 
 
 def warm_cslib_pool(
@@ -1155,6 +1726,7 @@ def warm_cslib_pool(
     run_seed_oleans: bool = False,
     warm_header_snapshots: bool = True,
     compiled_types_db: Path | None = None,
+    gcs_cache_uri: str | None = None,
 ) -> dict[str, Any]:
     """Build and cache a pre-warmed `leanprover/cslib` `.olean` overlay pool atop its pinned Mathlib pool."""
     t0 = time.perf_counter()
@@ -1201,6 +1773,7 @@ def warm_cslib_pool(
             run_seed_oleans=run_seed_oleans,
             warm_header_snapshots=warm_header_snapshots,
             compiled_types_db=compiled_types_db,
+            gcs_cache_uri=gcs_cache_uri,
             t0=t0,
         )
 
@@ -1217,6 +1790,7 @@ def _warm_cslib_pool_locked(
     run_seed_oleans: bool = False,
     warm_header_snapshots: bool = True,
     compiled_types_db: Path | None = None,
+    gcs_cache_uri: str | None = None,
     t0: float | None = None,
 ) -> dict[str, Any]:
     t0 = t0 if t0 is not None else time.perf_counter()
@@ -1420,6 +1994,7 @@ def _warm_cslib_pool_locked(
             timeout_s=min(900.0, timeout_s),
             run_seed_oleans=run_seed_oleans,
             warm_header_snapshots=warm_header_snapshots,
+            gcs_cache_uri=gcs_cache_uri,
         )
         if not mres.get("ok"):
             return _fail(f"mathlib base pool warm failed: {mres.get('error_summary', 'unknown')}")

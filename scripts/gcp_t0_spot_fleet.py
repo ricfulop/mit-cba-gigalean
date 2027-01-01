@@ -42,6 +42,7 @@ from gigalean.t0_corpus import (
     resolve_t0_receipts_db_path,
     select_unverified_t0_work_queue,
 )
+from gigalean.t0_pools import resolve_t0_pool_gcs_uri
 from gigalean.t3_audit import resolve_t3_db_path
 
 DEFAULT_PROJECT = "yoloneer"
@@ -232,6 +233,7 @@ def build_spot_create_command(
     turbo_lean_gcs: str = "",
     turbo_lean_url: str = "",
     turbo_lean_sha256: str = DEFAULT_TURBO_LEAN_SHA256,
+    pool_gcs_uri: str = "",
     max_run_hours: int = 16,
     concurrency: int | None = None,
     toolchain_filter: str = "",
@@ -264,6 +266,10 @@ def build_spot_create_command(
         metadata_pairs.append(f"GIGALEAN_TURBO_LEAN_URL={turbo_lean_url}")
     if turbo_lean_sha256:
         metadata_pairs.append(f"GIGALEAN_TURBO_LEAN_SHA256={turbo_lean_sha256}")
+    if pool_gcs_uri:
+        norm_pool_gcs = resolve_t0_pool_gcs_uri(pool_gcs_uri)
+        if norm_pool_gcs:
+            metadata_pairs.append(f"GIGALEAN_POOL_GCS_URI={norm_pool_gcs}")
     if toolchain_filter:
         metadata_pairs.append(f"GIGALEAN_TOOLCHAIN={toolchain_filter}")
 
@@ -498,6 +504,12 @@ def main(argv: list[str] | None = None) -> int:
     p_launch.add_argument("--turbo-lean-gcs", type=str, default="", help="GCS URI for verified Linux x86_64 turbo-lean binary.")
     p_launch.add_argument("--turbo-lean-url", type=str, default="", help="HTTPS URL for verified Linux x86_64 turbo-lean binary.")
     p_launch.add_argument("--turbo-lean-sha256", type=str, default=DEFAULT_TURBO_LEAN_SHA256, help="Expected SHA-256 of turbo-lean binary.")
+    p_launch.add_argument(
+        "--pool-gcs-uri",
+        type=str,
+        default="",
+        help="Optional GCS bucket/prefix URI for shared Mathlib .olean base pool caching (e.g. gs://yoloneer-gigalean-t0-pools).",
+    )
     p_launch.add_argument("--max-run-hours", type=int, default=16, help="Hard GCP --max-run-duration safety cap (hours).")
     p_launch.add_argument("--concurrency", type=int, default=0, help="Override per-VM worker concurrency (0 = machine default).")
     p_launch.add_argument("--service-account", type=str, default="", help="Optional GCP service account email for Spot VMs.")
@@ -560,6 +572,10 @@ def main(argv: list[str] | None = None) -> int:
             parser.error("--zones must specify at least one GCP zone")
         if not args.turbo_lean_gcs and not args.turbo_lean_url:
             parser.error("Provide --turbo-lean-gcs or --turbo-lean-url so Spot VMs can install turbo-lean")
+        try:
+            norm_pool_gcs_uri = resolve_t0_pool_gcs_uri(args.pool_gcs_uri) or ""
+        except ValueError as exc:
+            parser.error(str(exc))
 
         if not args.dry_run:
             auth_ok, auth_err = _check_gcloud_auth(args.project)
@@ -620,6 +636,7 @@ def main(argv: list[str] | None = None) -> int:
                 turbo_lean_gcs=args.turbo_lean_gcs,
                 turbo_lean_url=args.turbo_lean_url,
                 turbo_lean_sha256=args.turbo_lean_sha256,
+                pool_gcs_uri=norm_pool_gcs_uri,
                 max_run_hours=args.max_run_hours,
                 concurrency=args.concurrency if args.concurrency > 0 else None,
                 toolchain_filter=args.toolchain,

@@ -62,6 +62,7 @@ from gigalean.t0_pools import (
     find_ready_cslib_pool_dir,
     find_ready_pool_dir,
     prune_pools,
+    resolve_t0_pool_gcs_uri,
     resolve_t0_pools_dir,
     warm_cslib_pool,
     warm_mathlib_pool,
@@ -691,6 +692,12 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--t0-db", type=Path, default=None, help="Path to gigalean_t0_receipts.db.")
     parser.add_argument("--state-dir", type=Path, default=None, help="T0 signing key & verifier state dir.")
     parser.add_argument("--pools-dir", type=Path, default=None, help="Pre-warmed Mathlib .olean pools dir.")
+    parser.add_argument(
+        "--pool-gcs-uri",
+        type=str,
+        default=os.environ.get("GIGALEAN_T0_POOL_GCS_URI", ""),
+        help="Optional GCS bucket/prefix URI (e.g. gs://yoloneer-gigalean-t0-pools) for shared Mathlib base pool caching.",
+    )
 
     # Action modes
     parser.add_argument("--local-dir", type=Path, default=None, help="Audit & T0-verify a local Lean 4 repo checkout.")
@@ -739,6 +746,12 @@ def main(argv: list[str] | None = None) -> int:
     t0_db = resolve_t0_receipts_db_path(repo_root, t3_db_path=t3_db, explicit=args.t0_db)
     state_dir = (args.state_dir.resolve() if args.state_dir else resolve_t0_state_dir(repo_root))
     pools_dir = resolve_t0_pools_dir(repo_root, explicit=args.pools_dir)
+    try:
+        pool_gcs_uri = resolve_t0_pool_gcs_uri(args.pool_gcs_uri)
+    except ValueError as exc:
+        parser.error(str(exc))
+    if pool_gcs_uri:
+        os.environ["GIGALEAN_T0_POOL_GCS_URI"] = pool_gcs_uri
     compiled_types_db = args.compiled_types_db.resolve() if args.compiled_types_db else None
 
     ran_any = False
@@ -819,6 +832,7 @@ def main(argv: list[str] | None = None) -> int:
                     timeout_s=max(600.0, args.timeout_s),
                     run_seed_oleans=args.seed_oleans,
                     warm_header_snapshots=not args.no_header_snapshots,
+                    gcs_cache_uri=pool_gcs_uri,
                 )
                 warmed.append(wres)
             print(json.dumps({"warmed": warmed}, indent=2))
@@ -852,6 +866,7 @@ def main(argv: list[str] | None = None) -> int:
                     run_seed_oleans=args.seed_oleans,
                     warm_header_snapshots=not args.no_header_snapshots,
                     compiled_types_db=compiled_types_db,
+                    gcs_cache_uri=pool_gcs_uri,
                 )
                 warmed_cslib.append(wres)
             print(json.dumps({"warmed_cslib": warmed_cslib}, indent=2))
@@ -1028,11 +1043,33 @@ def main(argv: list[str] | None = None) -> int:
                         timeout_s=max(600.0, args.timeout_s),
                         run_seed_oleans=args.seed_oleans,
                         warm_header_snapshots=not args.no_header_snapshots,
+                        gcs_cache_uri=pool_gcs_uri,
                     )
                     if not wres.get("ok"):
                         failed_pools.add(pk)
                         with print_lock:
                             print(f"[t0-pools] WARN pool warm failed for {pk}: {wres.get('error_summary', '')[:160]}", flush=True)
+                    elif wres.get("gcs_hit"):
+                        with print_lock:
+                            print(
+                                f"[t0-pools] Restored {tc} @ mathlib {mrev[:12]} from GCS in "
+                                f"{wres.get('gcs_restore_sec', wres.get('elapsed_sec', 0))}s "
+                                f"({wres.get('olean_count', 0)} .oleans)",
+                                flush=True,
+                            )
+                    elif wres.get("gcs_upload"):
+                        ul = wres["gcs_upload"]
+                        ul_state = (
+                            "uploaded"
+                            if ul.get("uploaded")
+                            else ("already_exists" if ul.get("already_exists") else f"err:{str(ul.get('error', ''))[:80]}")
+                        )
+                        with print_lock:
+                            print(
+                                f"[t0-pools] Warmed {tc} @ mathlib {mrev[:12]} in {wres.get('elapsed_sec', 0)}s "
+                                f"({wres.get('olean_count', 0)} .oleans; gcs={ul_state})",
+                                flush=True,
+                            )
 
             def _maybe_warm_cslib_pool(tc: str, mrev: str | None, crev: str | None) -> None:
                 if not args.auto_warm_pools or not crev or not tc:
@@ -1087,6 +1124,7 @@ def main(argv: list[str] | None = None) -> int:
                         run_seed_oleans=args.seed_oleans,
                         warm_header_snapshots=not args.no_header_snapshots,
                         compiled_types_db=compiled_types_db,
+                        gcs_cache_uri=pool_gcs_uri,
                     )
                     if not wres.get("ok"):
                         failed_pools.add(cpk)

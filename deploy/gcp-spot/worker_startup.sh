@@ -49,11 +49,12 @@ GIT_REF="$(meta_attr GIGALEAN_GIT_REF "main")"
 TURBO_LEAN_GCS="$(meta_attr GIGALEAN_TURBO_LEAN_GCS "")"
 TURBO_LEAN_URL="$(meta_attr GIGALEAN_TURBO_LEAN_URL "")"
 TURBO_LEAN_SHA256="$(meta_attr GIGALEAN_TURBO_LEAN_SHA256 "")"
+POOL_GCS_URI="$(meta_attr GIGALEAN_POOL_GCS_URI "")"
 AUTO_DELETE="$(meta_attr GIGALEAN_AUTO_DELETE "1")"
 TOOLCHAIN_FILTER="$(meta_attr GIGALEAN_TOOLCHAIN "")"
 PRUNE_POOLS_GB="$(meta_attr GIGALEAN_PRUNE_POOLS_GB "240")"
 
-echo "[spot-worker] Booting ${INSTANCE_NAME} (${ZONE}) shard=${SHARD_INDEX}/${SHARD_COUNT} concurrency=${CONCURRENCY}"
+echo "[spot-worker] Booting ${INSTANCE_NAME} (${ZONE}) shard=${SHARD_INDEX}/${SHARD_COUNT} concurrency=${CONCURRENCY} pool_gcs=${POOL_GCS_URI:-none}"
 
 WORKER_PID=""
 forward_preemption() {
@@ -167,6 +168,10 @@ cd "$CODE_DIR"
 EXTRA_ARGS=()
 if [ -n "$TOOLCHAIN_FILTER" ]; then
   EXTRA_ARGS+=(--toolchain "$TOOLCHAIN_FILTER")
+fi
+if [ -n "$POOL_GCS_URI" ]; then
+  export GIGALEAN_T0_POOL_GCS_URI="$POOL_GCS_URI"
+  EXTRA_ARGS+=(--pool-gcs-uri "$POOL_GCS_URI")
 fi
 
 echo "[spot-worker] Starting run_t0_corpus_worker.py (shard ${SHARD_INDEX}/${SHARD_COUNT}, drain=true)..."
