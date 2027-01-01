@@ -123,6 +123,11 @@ class GigaLeanRLMEnv:
         if isinstance(doc, dict):
             out = dict(doc)
             out["snapshot_id"] = self.snapshot_id()
+            audit_path = self.repo_root / "api" / "dedup_audit.json"
+            if audit_path.is_file():
+                audit = read_json(audit_path, {})
+                if isinstance(audit, dict) and audit:
+                    out["dedup_audit"] = audit
             return out
         return {}
 
@@ -583,7 +588,8 @@ class GigaLeanRLMEnv:
         )
         from .t0_corpus import enrich_hits_with_assurance
 
-        decl_out = {
+        compiled = self.loogle.lookup_compiled_type(key.name, repo=key.repo)
+        decl_out: dict[str, Any] = {
             "ok": True, "decl_id": decl_id, "pinned": True,
             "repo": key.repo, "path": key.path, "head_sha": key.sha, "commit_sha": key.sha,
             "lean_toolchain": handle.toolchain_for(key.repo),
@@ -592,11 +598,15 @@ class GigaLeanRLMEnv:
             **module_info(key.repo, key.path),
             "url": f"{src['url']}#L{key.line}", "name": key.name, "kind": kind,
             "is_private": bool(item.get("is_private", False)),
-            "source_header": item["signature"], "header_status": "complete", "elaborated_type": None,
+            "source_header": item["signature"], "header_status": "complete",
+            "elaborated_type": compiled["elaborated_type"] if compiled else None,
             "sorry_free": sorry_free, "sorry_scan_scope": "indexed_syntax_window",
             "transitive_status": "unknown",
             **(paper_link or {}),
         }
+        if compiled:
+            decl_out["compiled_const_deps"] = compiled.get("const_deps") or []
+            decl_out["compiled_toolchain"] = compiled.get("lean_toolchain")
         t3_p, t0_p = self._t3_t0_paths()
         enrich_hits_with_assurance([decl_out], t3_db_path=t3_p, t0_db_path=t0_p)
         return decl_out

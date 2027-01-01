@@ -22,6 +22,7 @@ from .classifier import (
     module_name_from_path,
 )
 from .common import github_blob_url, github_tree_url, read_json, repo_slug, sha256_file, write_json
+from .dedup import compute_concentration_stats
 from .formalization_manifest import canonical_paper_url
 
 SHARD_MAX_ROWS = 25_000
@@ -529,6 +530,20 @@ def write_catalog_and_apis(
         trust_level_counts[tl]["repositories"] += 1
         trust_level_counts[tl]["formal_files"] += r["formal_files"]
 
+    lean4_file_counts = {
+        r["full_name"]: int(r.get("formal_files") or 0)
+        for r in repo_records
+        if r.get("proof_assistant") == "lean4"
+    }
+    all_file_counts = {
+        r["full_name"]: int(r.get("formal_files") or 0)
+        for r in repo_records
+    }
+    file_concentration = {
+        "lean4": compute_concentration_stats(lean4_file_counts, top_list_limit=10),
+        "all": compute_concentration_stats(all_file_counts, top_list_limit=10),
+    }
+
     summary: dict[str, Any] = {
         "name": registry["name"],
         "slug": registry["slug"],
@@ -557,6 +572,7 @@ def write_catalog_and_apis(
         "trust_level_counts": dict(sorted(trust_level_counts.items())),
         "assistant_counts": dict(sorted(assistant_counts.items())),
         "domain_counts": {d["slug"]: d["formal_files"] for d in taxonomy["domains"]},
+        "file_concentration": file_concentration,
         "crawl_stats": crawl_stats,
         "truncated_repositories": [r["full_name"] for r in repo_records if r.get("truncated")],
     }

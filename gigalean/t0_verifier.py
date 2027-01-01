@@ -417,25 +417,57 @@ def verify_lean_snippet_t0(
                 receipt,
             )
 
-        return (
-            {
-                "status": "t0_kernel_verified",
-                "verified": True,
-                "toolchain": str(receipt.get("lean_toolchain") or toolchain),
-                "turbo_lean_version": tl_ver,
-                "sandbox_backend": sandbox_backend,
-                "kernel_engine": str(receipt.get("kernel_engine") or "standard"),
-                "ed25519_pubkey": pubkey,
-                "receipt_blake3": str(receipt.get("receipt_blake3") or ""),
-                "receipt_sha256": receipt_sha256,
-                "receipt_verified": True,
-                "allowed_axioms": ["propext", "Classical.choice", "Quot.sound"],
-                "reasons": [],
-                "verified_at_utc": now_iso,
-                "elapsed_ms": round((time.perf_counter() - t0) * 1000.0, 2),
-            },
-            receipt,
-        )
+        # Optional: extract kernel-elaborated declaration types from compiled Submission.olean
+        elaborated_decls: list[dict[str, Any]] = []
+        olean_lib = proj / ".lake" / "build" / "lib" / "lean"
+        if not olean_lib.is_dir():
+            olean_lib = proj / ".lake" / "build" / "lib"
+        if (olean_lib / "Submission.olean").is_file():
+            try:
+                from .compiled_types import extract_olean_records, upsert_compiled_records
+
+                elaborated_decls = extract_olean_records(
+                    ["Submission"],
+                    repo="gigalean/t0-submissions",
+                    toolchain=str(receipt.get("lean_toolchain") or toolchain),
+                    search_paths=[olean_lib],
+                    timeout_sec=20.0,
+                )
+                compiled_db_env = (os.environ.get("GIGALEAN_COMPILED_TYPES_DB") or "").strip()
+                if compiled_db_env and elaborated_decls:
+                    upsert_compiled_records(Path(compiled_db_env), elaborated_decls)
+            except Exception:
+                elaborated_decls = []
+
+        t0_result: dict[str, Any] = {
+            "status": "t0_kernel_verified",
+            "verified": True,
+            "toolchain": str(receipt.get("lean_toolchain") or toolchain),
+            "turbo_lean_version": tl_ver,
+            "sandbox_backend": sandbox_backend,
+            "kernel_engine": str(receipt.get("kernel_engine") or "standard"),
+            "ed25519_pubkey": pubkey,
+            "receipt_blake3": str(receipt.get("receipt_blake3") or ""),
+            "receipt_sha256": receipt_sha256,
+            "receipt_verified": True,
+            "allowed_axioms": ["propext", "Classical.choice", "Quot.sound"],
+            "reasons": [],
+            "verified_at_utc": now_iso,
+            "elapsed_ms": round((time.perf_counter() - t0) * 1000.0, 2),
+        }
+        if elaborated_decls:
+            t0_result["elaborated_decls"] = [
+                {
+                    "name": d.get("name"),
+                    "kind": d.get("kind"),
+                    "elaborated_type": d.get("elaborated_type"),
+                    "conclusion": d.get("conclusion"),
+                    "const_deps": d.get("const_deps") or [],
+                    "sorry_free": bool(d.get("sorry_free", True)),
+                }
+                for d in elaborated_decls[:64]
+            ]
+        return t0_result, receipt
 
 
 def enqueue_t0_verification(sub_id: str, state_dir: Path) -> Path:

@@ -1232,6 +1232,8 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                         commit_sha=payload.get("commit_sha"),
                         snapshot_id=payload.get("snapshot_id"),
                         include_upstream=bool(inc_b),
+                        include_compiled=bool(payload.get("include_compiled", True)),
+                        deduplicate=bool(payload.get("deduplicate", True)),
                         limit_per_query=_clamp_int(str(payload.get("limit_per_query") or 6), 6, 1, 50),
                         merged_limit=_clamp_int(str(payload.get("merged_limit") or 12), 12, 1, MAX_LIMIT),
                         timing_out=req_timing,
@@ -2584,6 +2586,8 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
             limit = _clamp_int(q1("limit"), 25, 1, MAX_LIMIT)
             inc_raw = (q1("include_upstream") or q1("include_loogle") or "true").lower()
             include_upstream = inc_raw not in ("0", "false", "no")
+            include_compiled = (q1("include_compiled", "true") or "true").lower() not in ("0", "false", "no", "off")
+            deduplicate = (q1("deduplicate", "true") or "true").lower() not in ("0", "false", "no", "off")
             exclude_private = (q1("exclude_private", "0") or "0").lower() in ("1", "true", "yes")
             prefer_mathlib = (q1("prefer_mathlib", "0") or "0").lower() in ("1", "true", "yes")
             sorry_free = (q1("sorry_free", "true") or "true").lower() not in ("0", "false", "no", "off")
@@ -2601,6 +2605,8 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 lean_version=q1("lean_version"),
                 commit_sha=q1("commit_sha"),
                 include_upstream=include_upstream,
+                include_compiled=include_compiled,
+                deduplicate=deduplicate,
                 limit=limit,
                 timing_out=req_timing,
             )

@@ -317,12 +317,15 @@ class SnapshotHandle:
         decls_db_path: Path | None,
         lookup_db_path: Path | None,
         files_db_path: Path | None,
+        compiled_types_db_path: Path | None = None,
         repo_commits: dict[str, str],
         indexed_repo_commits: dict[str, str],
         repo_toolchains: dict[str, str],
         repo_meta: dict[str, dict[str, Any]],
         decl_count: int,
         repo_count: int,
+        compiled_decl_count: int = 0,
+        compiled_repo_count: int = 0,
         has_decls_index: bool,
         has_is_private: bool,
         decls_immutable: bool,
@@ -339,12 +342,15 @@ class SnapshotHandle:
         self.decls_db_path = decls_db_path
         self.lookup_db_path = lookup_db_path
         self.files_db_path = files_db_path
+        self.compiled_types_db_path = compiled_types_db_path
         self.repo_commits = repo_commits
         self.indexed_repo_commits = indexed_repo_commits
         self.repo_toolchains = repo_toolchains
         self.repo_meta = repo_meta
         self.decl_count = decl_count
         self.repo_count = repo_count
+        self.compiled_decl_count = compiled_decl_count
+        self.compiled_repo_count = compiled_repo_count
         self.has_decls_index = has_decls_index
         self.has_is_private = has_is_private
         self.has_sorry_free_col = has_sorry_free_col
@@ -388,6 +394,16 @@ class SnapshotHandle:
             if files_db_path and files_db_path.is_file()
             else None
         )
+        self.compiled_types_pool: ReadOnlySQLitePool | None = (
+            ReadOnlySQLitePool(
+                compiled_types_db_path,
+                max_size=min(16, pool_size),
+                immutable=_can_open_immutable(compiled_types_db_path),
+                cache_kib=16384,
+            )
+            if compiled_types_db_path and compiled_types_db_path.is_file()
+            else None
+        )
 
         self._ref_lock = threading.Lock()
         self._in_flight = 0
@@ -417,7 +433,7 @@ class SnapshotHandle:
 
     def _close_pools(self) -> None:
         seen: set[int] = set()
-        for pool in (self.decls_pool, self.lookup_pool, self.files_pool):
+        for pool in (self.decls_pool, self.lookup_pool, self.files_pool, self.compiled_types_pool):
             if pool is not None and id(pool) not in seen:
                 seen.add(id(pool))
                 pool.close_all()
@@ -522,11 +538,12 @@ class SnapshotManager:
         self._active_key: tuple[Any, ...] | None = None
         self._last_check_mono = 0.0
 
-    def _resolve_paths(self) -> tuple[Path | None, Path | None, Path | None, dict[str, Any]]:
-        """Resolve (decls_db, lookup_db, files_db, manifest) supporting blue/green snapshots/current."""
+    def _resolve_paths(self) -> tuple[Path | None, Path | None, Path | None, Path | None, dict[str, Any]]:
+        """Resolve (decls_db, lookup_db, files_db, compiled_types_db, manifest) supporting snapshots/current."""
         manifest: dict[str, Any] = {}
         decls_db: Path | None = None
         lookup_db: Path | None = None
+        compiled_db: Path | None = None
 
         # 1. Check explicit GIGALEAN_SNAPSHOT_DIR or `<data_dir>/snapshots/current`
         env_snap = os.environ.get("GIGALEAN_SNAPSHOT_DIR", "").strip()
@@ -558,8 +575,13 @@ class SnapshotManager:
                 cand_lookup = Path(manifest["lookup_db"])
             if cand_lookup.is_file():
                 lookup_db = cand_lookup.resolve()
+            cand_compiled = snap_dir / "compiled_types.db"
+            if not cand_compiled.is_file() and manifest.get("compiled_types_db"):
+                cand_compiled = Path(manifest["compiled_types_db"])
+            if cand_compiled.is_file():
+                compiled_db = cand_compiled.resolve()
 
-        # 2. Fallback to direct decls_db + optional companion lookup.db
+        # 2. Fallback to direct decls_db + optional companion lookup.db & compiled_types.db
         if decls_db is None and self._explicit_decls_db is not None and self._explicit_decls_db.is_file():
             decls_db = self._explicit_decls_db.resolve()
 
@@ -578,19 +600,34 @@ class SnapshotManager:
                         lookup_db = cand.resolve()
                         break
 
+        if compiled_db is None:
+            env_compiled = os.environ.get("GIGALEAN_COMPILED_TYPES_DB", "").strip()
+            if env_compiled and Path(env_compiled).is_file():
+                compiled_db = Path(env_compiled).resolve()
+            elif decls_db is not None:
+                for cand_name in (
+                    "compiled_types.db",
+                    "gigalean_compiled_types.db",
+                ):
+                    cand = decls_db.parent / cand_name
+                    if cand.is_file():
+                        compiled_db = cand.resolve()
+                        break
+
         files_db = self._explicit_files_db
         if files_db is None:
             cand_files = self.repo_root / ".cache" / "gigalean.db"
             if cand_files.is_file():
                 files_db = cand_files.resolve()
 
-        return decls_db, lookup_db, files_db, manifest
+        return decls_db, lookup_db, files_db, compiled_db, manifest
 
     def _version_key(
         self,
         decls_db: Path | None,
         lookup_db: Path | None,
         files_db: Path | None,
+        compiled_db: Path | None,
         manifest: dict[str, Any],
     ) -> tuple[Any, ...]:
         def _stat_sig(p: Path | None) -> tuple[str, int, int, int, int, int]:
@@ -611,6 +648,7 @@ class SnapshotManager:
             _stat_sig(decls_db),
             _stat_sig(lookup_db),
             _stat_sig(files_db),
+            _stat_sig(compiled_db),
             _stat_sig(repos_json),
         )
 
@@ -619,6 +657,7 @@ class SnapshotManager:
         decls_db: Path | None,
         lookup_db: Path | None,
         files_db: Path | None,
+        compiled_db: Path | None,
         manifest: dict[str, Any],
     ) -> SnapshotHandle:
         repos_doc = read_json(self.repo_root / "api" / "repos.json", {}) or {}
@@ -737,6 +776,20 @@ class SnapshotManager:
             except sqlite3.Error:
                 pass
 
+        compiled_decl_count = 0
+        compiled_repo_count = 0
+        if compiled_db and compiled_db.is_file():
+            try:
+                cconn = open_readonly_sqlite(compiled_db, mmap_bytes=0, cache_kib=1024)
+                try:
+                    cmeta = dict(cconn.execute("SELECT key, value FROM meta").fetchall())
+                    compiled_decl_count = int(cmeta.get("decl_count") or 0)
+                    compiled_repo_count = int(cmeta.get("repo_count") or 0)
+                finally:
+                    cconn.close()
+            except sqlite3.Error:
+                pass
+
         snapshot_id = compute_snapshot_id(decls_db, lookup_db, meta, repo_commits)
         return SnapshotHandle(
             snapshot_id=snapshot_id,
@@ -744,12 +797,15 @@ class SnapshotManager:
             decls_db_path=decls_db,
             lookup_db_path=lookup_db,
             files_db_path=files_db,
+            compiled_types_db_path=compiled_db,
             repo_commits=repo_commits,
             indexed_repo_commits=indexed_repo_commits,
             repo_toolchains=repo_toolchains,
             repo_meta=repo_meta,
             decl_count=decl_count,
             repo_count=repo_count or len(repo_commits),
+            compiled_decl_count=compiled_decl_count,
+            compiled_repo_count=compiled_repo_count,
             has_decls_index=has_decls_index,
             has_is_private=has_is_private,
             has_sorry_free_col=has_sorry_free_col,
@@ -773,11 +829,11 @@ class SnapshotManager:
             if not force_reload and self._active is not None and self._reload_interval_sec > 0.0 and (now - self._last_check_mono) < self._reload_interval_sec:
                 return self._active
             self._last_check_mono = now
-            decls_db, lookup_db, files_db, manifest = self._resolve_paths()
-            key = self._version_key(decls_db, lookup_db, files_db, manifest)
+            decls_db, lookup_db, files_db, compiled_db, manifest = self._resolve_paths()
+            key = self._version_key(decls_db, lookup_db, files_db, compiled_db, manifest)
             if not force_reload and self._active is not None and key == self._active_key:
                 return self._active
-            new_handle = self._build_handle(decls_db, lookup_db, files_db, manifest)
+            new_handle = self._build_handle(decls_db, lookup_db, files_db, compiled_db, manifest)
             old_handle = self._active
             self._active = new_handle
             self._active_key = key

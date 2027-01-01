@@ -32,7 +32,15 @@ from typing import Any
 
 from .classifier import REVIEWED_DOMAINS, contextual_domain
 from .common import github_blob_url, read_json, repo_slug, utcnow_iso
+from .compiled_types import CompiledTypeIndex
 from .decl_identity import DeclKey, module_info
+from .dedup import (
+    compute_concentration_stats,
+    decl_name_sig_fingerprint,
+    decl_sig_fingerprint,
+    deduplicate_decl_hits,
+    normalize_lean_aliases,
+)
 from .formalization_manifest import PaperLinkResolver
 from .lean_source import DECL_START, SCOPE_COMMAND, LeanScopes
 from .snapshot import (
@@ -436,19 +444,52 @@ def extract_lean_declarations(
         line_no = i + 1
         after_name = work_line[m_decl.end() :]
 
-        # Gather continuation lines until `:=`, `where`, blank line, or next declaration (up to 12 lines)
-        sig_parts = [after_name.split("--", 1)[0]]
+        # Gather continuation lines until top-level `:=`, `where`, blank line, or next declaration.
+        # Track balanced delimiter depth so multi-line binder headers (up to 32 lines) keep their conclusion.
+        def _has_top_level_stopper(chunk: str, cur_depth: int) -> tuple[bool, int]:
+            d = cur_depth
+            in_s = False
+            idx_c = 0
+            n_c = len(chunk)
+            while idx_c < n_c:
+                ch_c = chunk[idx_c]
+                if ch_c == '"' and (idx_c == 0 or chunk[idx_c - 1] != "\\"):
+                    in_s = not in_s
+                    idx_c += 1
+                    continue
+                if in_s:
+                    idx_c += 1
+                    continue
+                if ch_c in "([{⦃":
+                    d += 1
+                elif ch_c in ")]}⦄" and d > 0:
+                    d -= 1
+                elif d == 0:
+                    if chunk[idx_c : idx_c + 2] == ":=":
+                        return True, d
+                    if (
+                        chunk[idx_c : idx_c + 5] == "where"
+                        and (idx_c == 0 or chunk[idx_c - 1].isspace())
+                        and (idx_c + 5 == n_c or chunk[idx_c + 5].isspace())
+                    ):
+                        return True, d
+                idx_c += 1
+            return False, d
+
+        first_part = after_name.split("--", 1)[0]
+        sig_parts = [first_part]
         j = i + 1
-        has_stopper = ":=" in sig_parts[0] or bool(re.search(r"\bwhere\b", sig_parts[0]))
-        while j < n_lines and j < i + 12 and not has_stopper:
+        has_stopper, delim_depth = _has_top_level_stopper(first_part, 0)
+        max_header_lines = 32
+        while j < n_lines and j < i + max_header_lines and not has_stopper:
             nxt = lines[j]
             nxt_s = nxt.strip()
             if not nxt_s or nxt_s.startswith(("--", "/-", "@[")) or DECL_START.match(nxt) or SCOPE_COMMAND.match(nxt):
                 break
             code_part = nxt.split("--", 1)[0]
             sig_parts.append(code_part)
-            if ":=" in code_part or re.search(r"\bwhere\b", code_part):
-                has_stopper = True
+            has_stopper, delim_depth = _has_top_level_stopper(code_part, delim_depth)
+            if has_stopper:
                 break
             j += 1
 
@@ -463,8 +504,8 @@ def extract_lean_declarations(
         body_cleaned = strip_lean_comments_and_strings("\n".join(lines[i:k_end]))
         sorry_free = not bool(_SORRY_TOKEN_RE.search(body_cleaned))
 
-        type_sig = _strip_leading_binders_and_get_type(" ".join(sig_parts))[:360]
-        conclusion = extract_conclusion(type_sig)[:240]
+        type_sig = _strip_leading_binders_and_get_type(" ".join(sig_parts))[:600]
+        conclusion = extract_conclusion(type_sig)[:320]
 
         rec: dict[str, Any] = {
             "n": scopes.qualify(short_name),
@@ -1698,19 +1739,156 @@ def parse_loogle_query(query: str) -> dict[str, Any]:
     }
 
 
-def _pattern_to_regex(pattern: str) -> re.Pattern[str]:
+_COARSE_CONCL_HEADS: frozenset[str] = frozenset(
+    {
+        "eq",
+        "eq:+",
+        "eq:*",
+        "eq:-",
+        "eq:/",
+        "eq:^",
+        "eq:sum",
+        "eq:prod",
+        "eq:int",
+        "ne",
+        "le",
+        "le:+",
+        "le:*",
+        "le:^",
+        "ge",
+        "lt",
+        "gt",
+        "iff",
+        "mem",
+        "sub",
+    }
+)
+
+_FTS_GENERIC_TOKENS: frozenset[str] = frozenset(
+    {
+        "prop", "type", "sort", "fun", "let", "in", "by", "of", "to", "if", "then", "else",
+        "match", "with", "for", "and", "or", "not", "iff", "forall", "exists", "true", "false",
+        "nat", "int", "rat", "real", "complex", "bool", "char", "string", "unit", "punit",
+        "empty", "pempty", "option", "prod", "sum", "sigma", "psigma", "subtype", "quot",
+        "quotient", "set", "fin", "finset", "fintype", "multiset", "list", "array", "vector",
+        "matrix", "polynomial", "ring", "field", "group", "monoid", "module", "algebra",
+        "linear", "function", "equiv", "hom", "iso", "functor", "category", "measure",
+        "filter", "topology", "continuous", "norm", "dist", "abs", "max", "min", "sup", "inf",
+        "eq", "le", "lt", "ge", "gt", "ne", "add", "mul", "sub", "div", "pow", "inv", "neg",
+        "succ", "pred", "mod", "rem", "zero", "one", "two", "three", "val", "mk", "map", "id",
+        "length", "size", "card", "count", "mem", "subset", "union", "inter", "insert", "erase",
+        "append", "cons", "nil", "head", "tail", "get", "push", "pop", "fold", "range", "comp",
+        "coe", "cast", "simp", "aux", "main", "base", "step", "case", "lemma", "theorem", "def",
+        "spec", "sound", "valid", "ok", "good", "bad", "left", "right", "fst", "snd", "inl",
+        "inr", "some", "none", "coeff", "compare", "order", "eval", "apply", "check", "state",
+        "init", "next", "prev", "start", "end", "first", "last", "index", "data", "info",
+        "item", "elem", "node", "edge", "path", "tree", "graph", "input", "output", "target",
+        "bounds", "rows", "cols", "test", "proof", "proofs", "verify", "extend", "away",
+        "copy", "is", "has", "be", "at", "on", "from", "into", "as", "the", "all", "any",
+        "each",
+    }
+)
+
+_REPO_FTS_STOPWORDS: frozenset[str] = frozenset(
+    {
+        "the", "lean", "lean4", "math", "mathlib", "formal", "formalization", "formalizations",
+        "proof", "proofs", "theorem", "theorems", "open", "institute", "research", "group",
+        "lab", "labs", "org", "io", "ai", "ml", "project", "projects", "repo", "src", "lib",
+        "core", "base", "test", "demo", "example", "examples", "docs", "doc", "paper", "papers",
+        "notes", "book", "course", "dev", "main", "of", "in", "on", "for", "and", "to", "by",
+        "a", "an", "de", "la", "le", "at", "is", "v1", "v2", "v3", "v4",
+        "2022", "2023", "2024", "2025", "2026",
+    }
+)
+
+_OP_TOKEN_RARITY: dict[str, int] = {
+    "opint": 1,
+    "opprod": 2,
+    "opsum": 3,
+    "opdvd": 4,
+    "opappend": 5,
+    "opinter": 6,
+    "opunion": 7,
+    "opsub": 8,
+    "opmem": 9,
+    "opmod": 10,
+    "oppow": 11,
+    "opdiv": 12,
+    "opmul": 13,
+    "opadd": 14,
+    "opne": 15,
+    "opiff": 16,
+    "oplt": 17,
+    "opgt": 18,
+    "opge": 19,
+    "ople": 20,
+    "opeq": 50,
+    "oparrow": 60,
+}
+
+_LETTER_ALIAS_GROUPS: dict[str, tuple[str, ...]] = {
+    "nat": ("Nat", "ℕ"),
+    "ℕ": ("Nat", "ℕ"),
+    "int": ("Int", "ℤ"),
+    "ℤ": ("Int", "ℤ"),
+    "rat": ("Rat", "ℚ"),
+    "ℚ": ("Rat", "ℚ"),
+    "real": ("Real", "ℝ"),
+    "ℝ": ("Real", "ℝ"),
+    "complex": ("Complex", "ℂ"),
+    "ℂ": ("Complex", "ℂ"),
+}
+
+
+def _rarest_repo_fts_token(repo: str) -> str | None:
+    """Pick the single rarest non-stopword FTS5 token from an `owner/repo` string.
+
+    Avoids multi-token FTS5 phrase merges over high-frequency segments like `"the"`, `"math"`,
+    or `"lean"` while exact `WHERE repo = ?` enforces strict repository equality.
+    """
+    raw_parts = [p for p in re.findall(r"[A-Za-z0-9]+", repo) if len(p) >= 3]
+    if not raw_parts:
+        fallback = [p for p in re.findall(r"[A-Za-z0-9]+", repo) if len(p) >= 2]
+        return max(fallback, key=len) if fallback else None
+    filtered = [p for p in raw_parts if p.lower() not in _REPO_FTS_STOPWORDS and not (p.isdigit() and len(p) <= 3)]
+    cands = filtered or raw_parts
+
+    def _repo_tok_key(tok: str) -> tuple[int, int, int, int]:
+        has_alpha = any(c.isalpha() for c in tok)
+        has_digit = any(c.isdigit() for c in tok)
+        is_alnum_mix = 0 if (has_alpha and has_digit) else 1
+        is_allcaps = 0 if (has_alpha and tok.isupper() and len(tok) >= 4) else 1
+        is_mixed = 0 if (any(c.isupper() for c in tok[1:]) and any(c.islower() for c in tok)) else 1
+        return (is_alnum_mix, is_allcaps, is_mixed, -len(tok))
+
+    return min(cands, key=_repo_tok_key)
+
+_DOT_CALL_RE = re.compile(r"\b[A-Z][A-Za-z0-9_]*\.([a-z_][A-Za-z0-9_']*)\s+((?<![A-Za-z0-9_])_(?![A-Za-z0-9_])|\?[A-Za-z0-9_]+)")
+_REV_DOT_RE = re.compile(r"(?<![A-Za-z0-9_])_\.([a-z_][A-Za-z0-9_']*)")
+
+
+def _pattern_to_regex(pattern: str, *, strict_metavars: bool = False, normalize_aliases: bool = False) -> re.Pattern[str]:
     """Compile a Loogle wildcard pattern (`_`, `?a`, `?x`) into a regex over normalized Lean types.
 
-    Repeated metavariables like `?a + ?b = ?b + ?a` become backreferences when unambiguous.
+    When `strict_metavars=True`, repeated metavariables like `?a + ?b = ?b + ?a` require true
+    backreference unification (`(?P=mv1)`). When `strict_metavars=False`, falls back to `.+?`
+    so slight binder/parenthesis variations still match at lower rank.
     """
-    norm = normalize_lean_expr(pattern)
-    # Collapse consecutive standalone `_` wildcards into one to prevent exponential ReDoS backtracking.
-    norm = re.sub(r"(?:(?<![A-Za-z0-9_])_(?![A-Za-z0-9_])(?:\s+|$)){2,}", "_ ", norm).strip()
+    norm = normalize_lean_aliases(pattern) if normalize_aliases else normalize_lean_expr(pattern)
+    # Collapse consecutive standalone `_` wildcards (including before `)`) to prevent ReDoS backtracking.
+    norm = re.sub(r"(?<![A-Za-z0-9_])_(?![A-Za-z0-9_])(?:\s+(?<![A-Za-z0-9_])_(?![A-Za-z0-9_]))+", "_", norm).strip()
     # Tokenize into metavariables (?ident), wildcards (_), operators/punctuation, identifiers, whitespace
     token_re = re.compile(r"\?[A-Za-z0-9_]+|(?<![A-Za-z0-9_])_(?![A-Za-z0-9_])|[A-Za-z0-9_'.]+|\s+|.")
     parts: list[str] = []
     seen_vars: dict[str, str] = {}
     group_counter = 0
+
+    def _ends_with_wildcard_ignoring_opt_parens(p_list: list[str]) -> bool:
+        for tok_p in reversed(p_list):
+            if tok_p in (r"\s*", r"\s*\(?\s*", r"\s*\)?\s*"):
+                continue
+            return tok_p == r".+?"
+        return False
 
     for m in token_re.finditer(norm):
         tok = m.group(0)
@@ -1718,20 +1896,20 @@ def _pattern_to_regex(pattern: str) -> re.Pattern[str]:
             if not (parts and parts[-1] == r"\s*"):
                 parts.append(r"\s*")
         elif tok == "_":
-            # Avoid back-to-back `.+?` tokens even if punctuation/spaces dropped around wildcards.
-            if parts and parts[-1] == r"\s*" and len(parts) >= 2 and parts[-2] == r".+?":
-                continue
-            if parts and parts[-1] == r".+?":
+            # Avoid back-to-back `.+?` tokens even across optional `(` / `)` or spaces (prevents exponential ReDoS).
+            if _ends_with_wildcard_ignoring_opt_parens(parts):
                 continue
             parts.append(r".+?")
         elif tok.startswith("?"):
             if tok in seen_vars:
-                parts.append(f"(?:{seen_vars[tok]}|.+?)")
+                parts.append(seen_vars[tok] if strict_metavars else f"(?:{seen_vars[tok]}|.+?)")
             else:
                 group_counter += 1
                 gname = f"mv{group_counter}"
                 seen_vars[tok] = f"(?P={gname})"
-                parts.append(f"(?P<{gname}>[^,:=()\\[\\]{{}}]+?)")
+                # Exclude leading/trailing spaces inside metavar captures so `(?a + ?b = ?b + ?a)`
+                # captures `a` and `b` cleanly without swallowing surrounding spaces.
+                parts.append(f"(?P<{gname}>[^\\s,:=()\\[\\]{{}}](?:[^,:=()\\[\\]{{}}]*?[^\\s,:=()\\[\\]{{}}])?)")
         elif tok in ("(", ")"):
             # Parentheses are optional in surface Lean syntax (e.g. `(?a → ?b)` vs `α → β`)
             parts.append(r"\s*" + re.escape(tok) + r"?\s*")
@@ -1742,13 +1920,98 @@ def _pattern_to_regex(pattern: str) -> re.Pattern[str]:
     return re.compile(regex_str, re.IGNORECASE)
 
 
-def _match_parsed_query(rec: dict[str, Any], parsed: dict[str, Any], compiled_concl: list[re.Pattern[str]], compiled_type: list[re.Pattern[str]]) -> float | None:
+def _compile_pattern_spec(pattern: str) -> dict[str, Any]:
+    """Compile a Loogle pattern into strict, relaxed, alias-normalized, and dot-notation matchers."""
+    has_repeated_mv = False
+    mvs = re.findall(r"\?[A-Za-z0-9_]+", pattern)
+    if len(mvs) > len(set(mvs)):
+        has_repeated_mv = True
+
+    strict_rx = _pattern_to_regex(pattern, strict_metavars=True, normalize_aliases=False)
+    relaxed_rx = (
+        _pattern_to_regex(pattern, strict_metavars=False, normalize_aliases=False)
+        if has_repeated_mv
+        else strict_rx
+    )
+    alias_strict_rx = _pattern_to_regex(pattern, strict_metavars=True, normalize_aliases=True)
+    alias_relaxed_rx = (
+        _pattern_to_regex(pattern, strict_metavars=False, normalize_aliases=True)
+        if has_repeated_mv
+        else alias_strict_rx
+    )
+
+    dot_strict_rxs: list[re.Pattern[str]] = []
+    dot_rxs: list[re.Pattern[str]] = []
+    norm = normalize_lean_aliases(pattern)
+    if _DOT_CALL_RE.search(norm):
+        dot_form = _DOT_CALL_RE.sub(r"\2.\1", norm)
+        if dot_form != norm:
+            if has_repeated_mv:
+                dot_strict_rxs.append(_pattern_to_regex(dot_form, strict_metavars=True, normalize_aliases=True))
+            dot_rxs.append(_pattern_to_regex(dot_form, strict_metavars=False, normalize_aliases=True))
+    if _REV_DOT_RE.search(norm):
+        rev_form = _REV_DOT_RE.sub(r".\1 _", norm)
+        if rev_form != norm:
+            dot_rxs.append(_pattern_to_regex(rev_form, strict_metavars=False, normalize_aliases=True))
+
+    return {
+        "raw": pattern,
+        "has_repeated_mv": has_repeated_mv,
+        "strict": strict_rx,
+        "relaxed": relaxed_rx,
+        "alias_strict": alias_strict_rx,
+        "alias_relaxed": alias_relaxed_rx,
+        "dot_strict_rxs": dot_strict_rxs,
+        "dot_rxs": dot_rxs,
+    }
+
+
+def _match_pattern_spec(spec: dict[str, Any] | re.Pattern[str], raw_text: str, alias_text: str) -> float | None:
+    """Match a compiled pattern spec against raw and alias-normalized text, returning match quality score."""
+    if isinstance(spec, re.Pattern):
+        return 3.5 if (raw_text and spec.search(raw_text)) else None
+    if not raw_text and not alias_text:
+        return None
+    if raw_text and spec["strict"].search(raw_text):
+        return 5.0 if spec["has_repeated_mv"] else 4.0
+    if alias_text and spec["alias_strict"].search(alias_text):
+        return 4.5 if spec["has_repeated_mv"] else 3.8
+    for drx in spec.get("dot_strict_rxs") or ():
+        if (alias_text and drx.search(alias_text)) or (raw_text and drx.search(raw_text)):
+            return 4.4
+    for drx in spec["dot_rxs"]:
+        if (alias_text and drx.search(alias_text)) or (raw_text and drx.search(raw_text)):
+            return 2.2 if spec["has_repeated_mv"] else 3.6
+    if spec["has_repeated_mv"]:
+        if raw_text and spec["relaxed"].search(raw_text):
+            return 2.0
+        if alias_text and spec["alias_relaxed"].search(alias_text):
+            return 1.8
+    return None
+
+
+def _has_token_boundary(needle: str, haystack: str) -> bool:
+    """True when `needle` appears in `haystack` bounded by non-alphanumerics (treating `_` and `.` as boundaries)."""
+    if not needle or needle not in haystack:
+        return False
+    return bool(re.search(rf"(?:^|[^a-z0-9]){re.escape(needle)}(?:$|[^a-z0-9])", haystack))
+
+
+def _match_parsed_query(
+    rec: dict[str, Any],
+    parsed: dict[str, Any],
+    compiled_concl: list[Any],
+    compiled_type: list[Any],
+) -> float | None:
     """Verify candidate declaration against all Loogle clauses; return match score or None."""
     name = rec["name"]
     name_low = name.lower()
     type_sig = rec["type_sig"]
     type_low = type_sig.lower()
     concl = rec["conclusion"]
+    alias_type = normalize_lean_aliases(type_sig) if type_sig else ""
+    alias_type_low = alias_type.lower()
+    alias_concl = normalize_lean_aliases(concl) if concl else ""
     score = 0.0
 
     for sub in parsed["name_substrings"]:
@@ -1759,65 +2022,446 @@ def _match_parsed_query(rec: dict[str, Any], parsed: dict[str, Any], compiled_co
 
     for const in parsed["constants"]:
         cl = const.lower()
+        cl_alias = normalize_lean_aliases(const).lower()
         short = cl.rsplit(".", 1)[-1]
-        if cl in name_low or cl in type_low:
-            score += 3.0 if cl == name_low or name_low.endswith("." + cl) else 2.0
-        elif short in type_low or short in name_low:
-            score += 1.2
+        prefix = cl.rsplit(".", 1)[0] if "." in cl else ""
+        if cl == name_low or name_low.endswith("." + cl):
+            score += 3.5
+        elif _has_token_boundary(cl, name_low) or _has_token_boundary(cl, type_low) or _has_token_boundary(cl_alias, alias_type_low):
+            score += 2.6
+        elif cl in name_low or cl in type_low or (cl_alias and cl_alias in alias_type_low):
+            score += 2.0
+        elif prefix and f".{short}" in alias_type_low and (_has_token_boundary(prefix, alias_type_low) or _has_token_boundary(prefix, name_low)):
+            # Lean 4 dot-notation equivalence: `List.map` matches `(l : List α) : l.map f`
+            score += 2.2
+        elif _has_token_boundary(short, alias_type_low) or _has_token_boundary(short, name_low):
+            score += 1.6
+        elif len(short) >= 4 and (short in type_low or short in name_low):
+            # CamelCase fragment fallback (e.g. `StepMat` inside `pivotStepMat`), avoiding 2-char noise
+            score += 1.0
         else:
             return None
 
-    for rx in compiled_concl:
-        if not concl or not rx.search(concl):
+    for spec in compiled_concl:
+        sc = _match_pattern_spec(spec, concl, alias_concl)
+        if sc is None:
             return None
-        score += 3.5
+        score += sc
 
-    for rx in compiled_type:
-        if not type_sig or not rx.search(type_sig):
+    for spec in compiled_type:
+        sc = _match_pattern_spec(spec, type_sig, alias_type)
+        if sc is None:
             return None
-        score += 2.5
+        score += sc * 0.85
 
     if rec.get("sorry_free", True):
         score += 0.5
     return score
 
 
-def _build_fts_narrowing_expr(parsed: dict[str, Any]) -> str | None:
-    """Extract concrete identifiers and operator tokens from parsed Loogle clauses for sub-10ms FTS5 narrowing."""
-    tokens: list[str] = []
-    seen: set[str] = set()
+def _fts_quote(tok: str) -> str:
+    return '"' + tok.replace('"', '""') + '"'
 
-    def _add_tok(tok: str) -> None:
-        clean = tok.strip(".")
-        if len(clean) < 2 or clean.lower() in seen:
+
+def _fts_col_term(
+    col_prefix: str,
+    tok: str,
+    *,
+    prefix_wild: bool = False,
+    expand_aliases: bool = True,
+) -> str:
+    low = tok.lower()
+    if expand_aliases and not prefix_wild and " " not in tok and low in _LETTER_ALIAS_GROUPS:
+        alts = _LETTER_ALIAS_GROUPS[low]
+        return "(" + " OR ".join(f"{col_prefix}{_fts_quote(a)}" for a in alts) + ")"
+    return f"{col_prefix}{_fts_quote(tok)}*" if prefix_wild else f"{col_prefix}{_fts_quote(tok)}"
+
+
+def _best_non_single_char_runs(parts: list[str], *, max_words: int = 4) -> list[str]:
+    """Return the most selective contiguous run of `len >= 2` tokens (avoiding 1-char FTS5 storms)."""
+    runs: list[list[str]] = []
+    cur: list[str] = []
+    for p in parts:
+        if len(p) >= 2:
+            cur.append(p)
+        elif cur:
+            runs.append(cur)
+            cur = []
+    if cur:
+        runs.append(cur)
+    if not runs:
+        return parts[:max_words]
+    best = max(
+        runs,
+        key=lambda r: (
+            any(w.lower() not in _FTS_GENERIC_TOKENS for w in r),
+            any(any(c.isalpha() for c in w) and any(c.isdigit() for c in w) for w in r),
+            max(len(w) for w in r),
+            len(r),
+        ),
+    )
+    if len(best) <= max_words:
+        return best
+    # Center a `max_words` window around the rarest token in the run
+    best_idx = min(range(len(best)), key=lambda i: _token_selectivity_key(best[i]))
+    start = max(0, min(best_idx - max_words // 2, len(best) - max_words))
+    return best[start : start + max_words]
+
+
+def _fts_phrase_for_substr(sub: str, *, prefix_wild: bool = False) -> str | None:
+    parts = re.findall(r"[A-Za-z0-9ℕℤℚℝℂ]+", sub)
+    if not parts:
+        return None
+    chosen = _best_non_single_char_runs(parts, max_words=4)
+    phrase = " ".join(chosen)
+    if prefix_wild:
+        # Never emit a trailing wildcard on a <3 char token (e.g. `"b"*`, `"1"*`, `"re"*`).
+        if len(chosen[-1]) < 3:
+            return None
+        return f"name : {_fts_quote(phrase)}*"
+    return f"name : {_fts_quote(phrase)}"
+
+
+def _is_rare_fts_token(tok: str, *, is_phrase: bool = False) -> bool:
+    """True when an FTS5 token or phrase is genuinely selective (not a ubiquitous Lean/Mathlib word)."""
+    if is_phrase:
+        words = tok.split()
+        if not words:
+            return False
+        if any(any(c.isdigit() for c in w) for w in words) and any(len(w) >= 2 for w in words):
+            return True
+        if any(w.lower() not in _FTS_GENERIC_TOKENS and len(w) >= 3 for w in words):
+            return True
+        return len(words) >= 3 and sum(len(w) for w in words) >= 10
+    low = tok.lower()
+    if low in _FTS_GENERIC_TOKENS:
+        return False
+    has_alpha = any(c.isalpha() for c in tok)
+    has_digit = any(c.isdigit() for c in tok)
+    if has_alpha and has_digit and len(tok) >= 3:
+        return True
+    if tok.isdigit():
+        return len(tok) >= 4
+    return len(tok) >= 3
+
+
+def _token_selectivity_key(
+    tok: str,
+    *,
+    is_leaf: bool = False,
+    is_phrase: bool = False,
+) -> tuple[int, int, int, int, int, int]:
+    """Sort tokens from rarest/most selective to most frequent for 247M-row SQLite FTS5.
+
+    Priority order:
+      1. Rare (non-generic) tokens ahead of ubiquitous Mathlib/Lean words.
+      2. Multi-part snake_case phrases containing digits (e.g. `"act 1975 93"`).
+      3. Alphanumeric tokens containing BOTH letters & digits (e.g. `output10618`, `R5WCrossJoin`).
+      4. Leaf/rightmost dotted segments ahead of namespace prefixes (`output10618` > `InitECandidate`).
+      5. MixedCase domain identifiers (`maskedReadout`, `ReverseBraided`, `bdNorm`) & longer tokens.
+    """
+    is_generic = 0 if _is_rare_fts_token(tok, is_phrase=is_phrase) else 1
+    has_alpha = any(c.isalpha() for c in tok)
+    has_digit = any(c.isdigit() for c in tok)
+    is_digit_phrase = 0 if (is_phrase and has_digit) else 1
+    is_alnum_mix = 0 if ((not is_phrase) and has_alpha and has_digit) else 1
+    leaf_rank = 0 if is_leaf else 1
+    has_mixed_case = 0 if (any(c.isupper() for c in tok) and any(c.islower() for c in tok)) else 1
+    return (is_generic, is_digit_phrase, is_alnum_mix, leaf_rank, has_mixed_case, -len(tok))
+
+
+def _segment_to_fts_tokens(seg: str, *, is_leaf: bool) -> list[tuple[str, bool, bool]]:
+    """Extract `(token_or_phrase, is_leaf, is_phrase)` candidates from one Lean identifier segment.
+
+    Preserves snake_case identifiers (e.g. `act_1975_93`, `events_near_clock`) as clean FTS5
+    adjacent phrases with 1-char noise tokens stripped, plus individual rare sub-tokens.
+    """
+    parts = re.findall(r"[A-Za-z0-9ℕℤℚℝℂ]+", seg)
+    if not parts:
+        return []
+    out: list[tuple[str, bool, bool]] = []
+    if len(parts) == 1:
+        p = parts[0]
+        if len(p) >= 2 or p in _LETTER_ALIAS_GROUPS:
+            out.append((p, is_leaf, False))
+        return out
+
+    run = _best_non_single_char_runs(parts, max_words=4)
+    if len(run) >= 2:
+        phrase = " ".join(run)
+        if sum(len(w) for w in run) >= 4:
+            out.append((phrase, is_leaf, True))
+    elif len(run) == 1 and (len(run[0]) >= 3 or (run[0].isdigit() and len(run[0]) >= 4)):
+        out.append((run[0], is_leaf, False))
+
+    for p in parts:
+        if _is_rare_fts_token(p, is_phrase=False) and (len(p) >= 4 or (any(c.isalpha() for c in p) and any(c.isdigit() for c in p))):
+            out.append((p, is_leaf, False))
+    return out
+
+
+def _extract_pattern_tokens_detailed(pat: str) -> tuple[list[tuple[str, str, bool, bool]], list[str]]:
+    """Extract `(scope, token_or_phrase, is_leaf, is_phrase)` entries and rarity-sorted op_tokens.
+
+    Handles full multi-dot chains (`A.B.C.output10618`) so only the rightmost leaf is tagged
+    `is_leaf=True, scope="concl"` while namespace prefixes are tagged `is_leaf=False, scope="any"`,
+    preserving Lean 4 dot-notation matching (`x.method` vs `Namespace.method x`).
+    """
+    stripped = re.sub(r"\?[A-Za-z0-9_]+", " ", pat)
+    scoped: list[tuple[str, str, bool, bool]] = []
+    seen: set[tuple[str, str, bool]] = set()
+
+    def _add(scope: str, tok: str, is_leaf: bool, is_phrase: bool) -> None:
+        k = (scope, tok.lower(), is_phrase)
+        if k not in seen:
+            seen.add(k)
+            scoped.append((scope, tok, is_leaf, is_phrase))
+
+    dotted_spans: list[tuple[int, int]] = []
+    for m in re.finditer(
+        r"\b([A-Za-zℕℤℚℝℂ][A-Za-z0-9_ℕℤℚℝℂ]*(?:\.[A-Za-zℕℤℚℝℂ][A-Za-z0-9_ℕℤℚℝℂ]*)+)\b",
+        stripped,
+    ):
+        dotted_spans.append((m.start(), m.end()))
+        chain = m.group(1).split(".")
+        leaf = chain[-1]
+        for tok, il, ip in _segment_to_fts_tokens(leaf, is_leaf=True):
+            _add("concl", tok, il, ip)
+        for pref in chain[:-1]:
+            for tok, il, ip in _segment_to_fts_tokens(pref, is_leaf=False):
+                _add("any", tok, il, ip)
+
+    chars = list(stripped)
+    for st, en in dotted_spans:
+        for idx in range(st, en):
+            chars[idx] = " "
+    rest = "".join(chars)
+    for m in re.findall(r"[A-Za-zℕℤℚℝℂ][A-Za-z0-9_ℕℤℚℝℂ]*|\b[0-9]{4,}\b", rest):
+        cleaned = m.strip("_")
+        if not cleaned:
+            continue
+        for tok, il, ip in _segment_to_fts_tokens(cleaned, is_leaf=True):
+            _add("concl", tok, il, ip)
+
+    op_toks = sorted(
+        dict.fromkeys(extract_op_tokens(pat).split()),
+        key=lambda op: _OP_TOKEN_RARITY.get(op, 30),
+    )
+    return scoped, op_toks
+
+
+def _extract_pattern_tokens(pat: str) -> tuple[list[tuple[str, str]], list[str]]:
+    """Backwards-compatible wrapper returning `(scope, token)` pairs and op_tokens."""
+    detailed, op_toks = _extract_pattern_tokens_detailed(pat)
+    return [(s, t) for s, t, _, _ in detailed], op_toks
+
+
+def _query_has_selective_identifiers(parsed: dict[str, Any]) -> bool:
+    """True when query has concrete non-generic identifiers that narrow FTS5 far better than coarse B-tree heads."""
+    if parsed["name_substrings"] or parsed["constants"]:
+        return True
+    for pat in parsed["conclusion_patterns"] + parsed["type_patterns"]:
+        detailed, _ = _extract_pattern_tokens_detailed(pat)
+        for _, tok, _, is_phrase in detailed:
+            if _is_rare_fts_token(tok, is_phrase=is_phrase):
+                return True
+        if len(detailed) >= 2:
+            return True
+    return False
+
+
+def _build_fts_narrowing_plan(parsed: dict[str, Any]) -> list[dict[str, Any]]:
+    """Build ordered SQLite FTS5 narrowing stages tuned for 247M+ declaration scale.
+
+    Core FTS5 performance invariant: intersecting a rare posting list (3-50 rows at high rowid)
+    with a dense posting list (`op_tokens : "opeq"`, `kind : "theorem"`, `repo : "the-..."`,
+    or `Complex OR ℂ`) forces SQLite FTS5 to linearly scan tens of millions of docids.
+    Therefore, whenever >=1 genuinely rare identifier exists:
+      - Stage 1 (`single_rare`): queries ONLY the single rarest token/phrase (0-20 ms; if
+        exhausted, every matching row in the entire 247M corpus is already retrieved!).
+      - Stage 2 (`conjunction`): only runs if Stage 1 hit `cap` (not exhausted) or yielded 0 hits,
+        adding at most ONE second selective term (still no `op_tokens : "opeq"` or alias ORs).
+      - Stage 3 (`relaxed_rare` / `prefix`): only runs if Stages 1-2 yielded 0 verified hits.
+    """
+    stages: list[dict[str, Any]] = []
+    seen_exprs: set[str] = set()
+
+    def _add_stage(parts: list[str], *, kind: str, has_rare: bool) -> None:
+        clean = [p for p in parts if p]
+        if not clean:
             return
-        seen.add(clean.lower())
-        tokens.append(f'"{clean}"*' if len(clean) >= 3 else f'"{clean}"')
+        expr = " AND ".join(clean[:4])
+        if expr not in seen_exprs:
+            seen_exprs.add(expr)
+            stages.append({"expr": expr, "kind": kind, "has_rare": has_rare})
 
+    # Pure name_substrings query: ALWAYS scope strictly to `name :`, no 1-char tokens, prefix only on 0 hits
+    if (
+        parsed["name_substrings"]
+        and not parsed["constants"]
+        and not parsed["conclusion_patterns"]
+        and not parsed["type_patterns"]
+    ):
+        exact_parts = [_fts_phrase_for_substr(s, prefix_wild=False) for s in parsed["name_substrings"]]
+        has_rare_name = any(
+            _is_rare_fts_token(" ".join(_best_non_single_char_runs(re.findall(r"[A-Za-z0-9ℕℤℚℝℂ]+", s))), is_phrase=("_" in s))
+            for s in parsed["name_substrings"]
+        )
+        _add_stage([p for p in exact_parts if p], kind="exact_name", has_rare=has_rare_name)
+        pref_parts = [_fts_phrase_for_substr(s, prefix_wild=True) for s in parsed["name_substrings"]]
+        if all(pref_parts):
+            _add_stage([p for p in pref_parts if p], kind="prefix", has_rare=has_rare_name)
+        return stages
+
+    name_exact: list[str] = []
+    name_prefix: list[str] = []
     for sub in parsed["name_substrings"]:
-        for m in re.findall(r"[A-Za-z0-9]+", sub):
-            _add_tok(m)
+        ep = _fts_phrase_for_substr(sub, prefix_wild=False)
+        pp = _fts_phrase_for_substr(sub, prefix_wild=True)
+        if ep:
+            name_exact.append(ep)
+        if pp:
+            name_prefix.append(pp)
+
+    # Collect (scope, token, is_leaf, is_phrase, source) across constants + conclusion/type patterns
+    ident_entries: list[tuple[str, str, bool, bool, str]] = []
+    seen_ident: dict[tuple[str, bool], int] = {}
+
+    def _scope_rank(sc: str) -> int:
+        return {"concl": 0, "type": 1, "any": 2}.get(sc, 3)
+
+    def _record_ident(scope: str, tok: str, is_leaf: bool, is_phrase: bool, source: str) -> None:
+        key = (tok.lower(), is_phrase)
+        if key in seen_ident:
+            idx = seen_ident[key]
+            old_sc, old_tok, old_leaf, old_ph, old_src = ident_entries[idx]
+            # Prefer narrower scope (`concl` > `type` > `any`) and `is_leaf=True`
+            if _scope_rank(scope) < _scope_rank(old_sc) or (is_leaf and not old_leaf):
+                ident_entries[idx] = (
+                    scope if _scope_rank(scope) <= _scope_rank(old_sc) else old_sc,
+                    old_tok,
+                    is_leaf or old_leaf,
+                    old_ph,
+                    old_src,
+                )
+            return
+        seen_ident[key] = len(ident_entries)
+        ident_entries.append((scope, tok, is_leaf, is_phrase, source))
 
     for const in parsed["constants"]:
-        # Prefer the short suffix split on underscores so FTS5 unicode61 narrows accurately
-        short = const.rsplit(".", 1)[-1]
-        for m in re.findall(r"[A-Za-z0-9]+", short):
-            _add_tok(m)
+        chain = [c for c in const.split(".") if c]
+        if not chain:
+            continue
+        for idx, seg in enumerate(chain):
+            is_leaf = idx == len(chain) - 1
+            for tok, il, ip in _segment_to_fts_tokens(seg, is_leaf=is_leaf):
+                _record_ident("any", tok, il, ip, "const")
 
-    for pat in parsed["conclusion_patterns"] + parsed["type_patterns"]:
-        # Remove ?metavars before extracting identifiers
-        stripped = re.sub(r"\?[A-Za-z0-9_]+", " ", pat)
-        for m in re.findall(r"[A-Za-z][A-Za-z0-9]*", stripped):
-            if m.lower() not in {"type", "prop", "sort", "fun", "let"}:
-                _add_tok(m)
-        for op_tok in extract_op_tokens(pat).split():
-            if op_tok not in seen:
-                seen.add(op_tok)
-                tokens.append(f'"{op_tok}"')
+    pat_ops: list[str] = []
+    seen_op: set[str] = set()
+    for is_type, pat in [(False, p) for p in parsed["conclusion_patterns"]] + [(True, p) for p in parsed["type_patterns"]]:
+        detailed, ops = _extract_pattern_tokens_detailed(pat)
+        for scope, tok, is_leaf, is_phrase in detailed:
+            eff_scope = "type" if is_type else scope
+            _record_ident(eff_scope, tok, is_leaf, is_phrase, "pat")
+        for op in ops:
+            if op not in seen_op:
+                seen_op.add(op)
+                pat_ops.append(op)
+    pat_ops.sort(key=lambda op: _OP_TOKEN_RARITY.get(op, 30))
 
-    if not tokens:
-        return None
-    return " AND ".join(tokens[:10])
+    ident_entries.sort(key=lambda e: _token_selectivity_key(e[1], is_leaf=e[2], is_phrase=e[3]))
+    rare_idents = [e for e in ident_entries if _is_rare_fts_token(e[1], is_phrase=e[3])]
+    generic_idents = [e for e in ident_entries if not _is_rare_fts_token(e[1], is_phrase=e[3])]
+
+    def _scope_prefix(scope: str) -> str:
+        if scope == "concl":
+            return "conclusion : "
+        if scope == "type":
+            return "{type_sig conclusion} : "
+        return "{name type_sig conclusion} : "
+
+    def _distinct_from(e1: tuple[str, str, bool, bool, str], e2: tuple[str, str, bool, bool, str]) -> bool:
+        t1, t2 = e1[1].lower(), e2[1].lower()
+        return t1 != t2 and (t1 not in t2.split()) and (t2 not in t1.split())
+
+    if rare_idents:
+        best = rare_idents[0]
+        best_term = _fts_col_term(_scope_prefix(best[0]), best[1], prefix_wild=False, expand_aliases=False)
+        # Stage 1: SINGLE RAREST TOKEN ALONE — zero FTS5 posting-list merge overhead!
+        _add_stage([best_term], kind="single_rare", has_rare=True)
+
+        # Stage 2: Conjunction with at most ONE second selective term (only if Stage 1 wasn't exhausted!)
+        second_term: str | None = None
+        second_rare = next((e for e in rare_idents[1:] if _distinct_from(best, e)), None)
+        if second_rare is not None:
+            second_term = _fts_col_term(_scope_prefix(second_rare[0]), second_rare[1], prefix_wild=False, expand_aliases=False)
+        elif name_exact:
+            # Prefer a complete non-truncated first segment when a name substring has `_`
+            sub_toks = re.findall(r"[A-Za-z0-9ℕℤℚℝℂ]+", parsed["name_substrings"][0])
+            if len(sub_toks) >= 2 and len(sub_toks[0]) >= 3:
+                second_term = f'name : {_fts_quote(sub_toks[0])}'
+            else:
+                second_term = name_exact[0]
+        elif generic_idents:
+            g0 = generic_idents[0]
+            second_term = _fts_col_term(_scope_prefix(g0[0]), g0[1], prefix_wild=False, expand_aliases=False)
+        elif pat_ops and _OP_TOKEN_RARITY.get(pat_ops[0], 30) <= 15:
+            second_term = f'op_tokens : "{pat_ops[0]}"'
+
+        if second_term:
+            _add_stage([best_term, second_term], kind="conjunction", has_rare=True)
+
+        # Stage 3 (0-hits fallback only): try widened column scope, alternate rare token, or safe prefix
+        if best[0] != "any":
+            wide_best = _fts_col_term("{name type_sig conclusion} : ", best[1], prefix_wild=False, expand_aliases=False)
+            _add_stage([wide_best], kind="prefix", has_rare=True)
+        elif second_rare is not None:
+            alt_term = _fts_col_term("{name type_sig conclusion} : ", second_rare[1], prefix_wild=False, expand_aliases=False)
+            _add_stage([alt_term], kind="prefix", has_rare=True)
+        elif (not best[3]) and len(best[1]) >= 5:
+            pref_best = _fts_col_term("{name type_sig conclusion} : ", best[1], prefix_wild=True, expand_aliases=False)
+            _add_stage([pref_best], kind="prefix", has_rare=True)
+        return stages
+
+    # No rare identifiers (only generic Mathlib/Lean tokens, name substrings, and/or op_tokens)
+    s1_parts: list[str] = []
+    if name_exact:
+        s1_parts.append(name_exact[0])
+    expand_gen = (not name_exact) and len(generic_idents) <= 2
+    for g in generic_idents[:2]:
+        s1_parts.append(_fts_col_term(_scope_prefix(g[0]), g[1], prefix_wild=False, expand_aliases=expand_gen))
+    # Only include rarer op_tokens (`opsum`, `opappend`, `oppow`, `opmul`, `opadd`); skip `opeq` if any other token exists!
+    if pat_ops:
+        if not s1_parts:
+            s1_parts.append(f'op_tokens : "{pat_ops[0]}"')
+        elif _OP_TOKEN_RARITY.get(pat_ops[0], 30) <= 15:
+            s1_parts.append(f'op_tokens : "{pat_ops[0]}"')
+    _add_stage(s1_parts, kind="conjunction", has_rare=False)
+
+    # Stage 2 (0-hits fallback only): prefix name_substring or wider column scope on generic ident
+    s2_parts: list[str] = []
+    if name_prefix:
+        s2_parts.append(name_prefix[0])
+    if generic_idents:
+        g0 = generic_idents[0]
+        s2_parts.append(_fts_col_term("{name type_sig conclusion} : ", g0[1], prefix_wild=False, expand_aliases=True))
+    elif not s2_parts and pat_ops:
+        s2_parts.append(f'op_tokens : "{pat_ops[0]}"')
+    _add_stage(s2_parts, kind="prefix", has_rare=False)
+
+    return stages
+
+
+def _build_fts_narrowing_stages(parsed: dict[str, Any]) -> list[str]:
+    """Return ordered FTS5 narrowing expressions from highest selectivity to relaxed fallbacks."""
+    return [st["expr"] for st in _build_fts_narrowing_plan(parsed)]
+
+
+def _build_fts_narrowing_expr(parsed: dict[str, Any]) -> str | None:
+    """Return primary FTS5 narrowing expression (Stage 1) for backwards compatibility."""
+    stages = _build_fts_narrowing_stages(parsed)
+    return stages[0] if stages else None
 
 
 # Lightweight in-memory LRU cache for live Loogle pass-through (512 entries, 10-min TTL)
@@ -1900,6 +2544,7 @@ def query_upstream_loogle(query: str, *, limit: int = 20, timeout: float = 5.0) 
                 "attributes": [],
                 "url": blob_url,
                 "source": "loogle_olean",
+                "type_match_mode": "loogle_upstream",
             }
         )
 
@@ -1987,7 +2632,7 @@ class GigaLeanLoogleEngine:
             if not force:
                 # Blue/green snapshot swaps prune older snapshots/<old>/decls.db paths while
                 # snapshots/current points cleanly to the newly activated read-only snapshot.
-                active_decls, _, _, _ = self.snapshots._resolve_paths()
+                active_decls = self.snapshots._resolve_paths()[0]
                 if (
                     active_decls is not None
                     and active_decls.is_file()
@@ -2253,6 +2898,24 @@ class GigaLeanLoogleEngine:
         except Exception:
             return {}
 
+    def lookup_compiled_type(
+        self,
+        name: str,
+        *,
+        repo: str | None = None,
+        module: str | None = None,
+    ) -> dict[str, Any] | None:
+        """Look up kernel-elaborated type metadata for `name` in the local compiled `.olean` sidecar."""
+        try:
+            with self.snapshots.acquire() as handle:
+                if handle.compiled_types_pool is None:
+                    return None
+                return CompiledTypeIndex(pool=handle.compiled_types_pool).lookup(
+                    name, repo=repo, module=module
+                )
+        except Exception:
+            return None
+
     def index_stats(self, *, include_repos: bool = False) -> dict[str, Any]:
         self.ensure_db()
         try:
@@ -2260,6 +2923,8 @@ class GigaLeanLoogleEngine:
                 out: dict[str, Any] = {
                     "decl_count": handle.decl_count,
                     "repo_count": handle.repo_count,
+                    "compiled_decl_count": handle.compiled_decl_count,
+                    "compiled_repo_count": handle.compiled_repo_count,
                     "built_at_utc": handle.built_at_utc,
                     "snapshot_id": handle.snapshot_id,
                     "has_btree_index": handle.has_decls_index,
@@ -2275,6 +2940,9 @@ class GigaLeanLoogleEngine:
                                 {"repo": r[0], "decl_count": int(r[1]), "files_parsed": int(r[2]), "head_sha": r[3] or None}
                                 for r in rows
                             ]
+                            out["concentration"] = compute_concentration_stats(
+                                {r[0]: int(r[1]) for r in rows}
+                            )
                         except sqlite3.OperationalError:
                             out["repositories"] = []
                 return out
@@ -2302,18 +2970,29 @@ class GigaLeanLoogleEngine:
         t0_only: bool = False,
         lean_version: str | None = None,
         commit_sha: str | None = None,
+        deduplicate: bool = True,
         limit: int = 25,
         timing_out: dict[str, float] | None = None,
+        dedup_stats_out: dict[str, int] | None = None,
     ) -> list[dict[str, Any]]:
-        """Run Loogle-syntax search using lock-free B-tree fast paths + bounded immutable FTS5."""
+        """Run Loogle-syntax search using selective B-tree fast paths + multi-stage column-scoped FTS5."""
         self.ensure_db()
         parsed = parse_loogle_query(query)
-        compiled_concl = [_pattern_to_regex(p) for p in parsed["conclusion_patterns"]]
-        compiled_type = [_pattern_to_regex(p) for p in parsed["type_patterns"]]
-        fts_expr = _build_fts_narrowing_expr(parsed)
+        compiled_concl = [_compile_pattern_spec(p) for p in parsed["conclusion_patterns"]]
+        compiled_type = [_compile_pattern_spec(p) for p in parsed["type_patterns"]]
+        fts_plan = _build_fts_narrowing_plan(parsed)
+        fts_expr = fts_plan[0]["expr"] if fts_plan else None
+        has_selective_idents = _query_has_selective_identifiers(parsed)
 
-        fetch_cap = max(500, min(limit * 25, 1500)) if t0_only else max(250, min(limit * 15, 1000))
+        fetch_cap = max(500, min(limit * 25, 1500)) if t0_only else max(300, min(limit * 20, 1200))
+        stop_target = min(max(limit * 4, 40), fetch_cap) if t0_only else limit
         names = parsed["constants"] + parsed["name_substrings"]
+        pure_name_substr = bool(
+            parsed["name_substrings"]
+            and not parsed["constants"]
+            and not compiled_concl
+            and not compiled_type
+        )
         qualified = None
         short_exact = None
         if len(names) == 1 and not compiled_concl and not compiled_type:
@@ -2321,16 +3000,6 @@ class GigaLeanLoogleEngine:
                 qualified = names[0]
             elif re.fullmatch(r"[\w']+", names[0]):
                 short_exact = names[0]
-
-        name_tokens: list[str] = []
-        for sub in parsed["name_substrings"]:
-            for tok in re.findall(r"[A-Za-z0-9_]{3,}", sub):
-                name_tokens.append(f'name : "{tok}"')
-        for const in parsed["constants"]:
-            parts = [p for p in re.findall(r"[A-Za-z0-9_]{3,}", const)]
-            if parts:
-                name_tokens.append(f'name : "{parts[-1]}"')
-        name_expr = " AND ".join(name_tokens[:4])
 
         quoted_name = re.fullmatch(r'"([A-Za-z0-9_.\']+)"', query.strip())
         query_timeout = max(0.2, float(os.environ.get("GIGALEAN_SQLITE_QUERY_TIMEOUT_SEC", "3.0") or "3.0"))
@@ -2389,26 +3058,78 @@ class GigaLeanLoogleEngine:
                         seen_row_keys.add(rk)
                         raw_rows.append(r)
 
+            _v_scanned = 0
+            _v_matched = 0
+            _v_raw_matched = 0
+            _v_sigs: set[str] = set()
+
+            def _count_verified_matches(*, stop_at: int | None = None) -> int:
+                """Incrementally count rows in `raw_rows` satisfying all filters & Loogle clauses (O(1) amortized).
+
+                When `deduplicate=True`, counts distinct canonical `(short_name, sig)` matches without
+                re-scanning already-evaluated rows.
+                """
+                nonlocal _v_scanned, _v_matched, _v_raw_matched
+                if stop_at is not None and _v_matched >= stop_at:
+                    return _v_matched
+                n_rows = len(raw_rows)
+                while _v_scanned < n_rows:
+                    r = raw_rows[_v_scanned]
+                    _v_scanned += 1
+                    if sorry_free and not bool(r[9]):
+                        continue
+                    if exclude_private:
+                        attrs_r = [a for a in (r[10] or "").split() if a]
+                        exp_p = r[12] if len(r) > 12 else None
+                        if _infer_is_private(exp_p, attrs_r, str(r[6] or ""), str(r[0] or "")):
+                            continue
+                    tmp_rec = {
+                        "name": str(r[0] or ""),
+                        "kind": str(r[1] or "theorem"),
+                        "type_sig": str(r[2] or ""),
+                        "conclusion": str(r[3] or ""),
+                        "doc": str(r[4] or ""),
+                        "repo": str(r[5] or ""),
+                        "path": str(r[6] or ""),
+                        "sorry_free": bool(r[9]),
+                    }
+                    if _match_parsed_query(tmp_rec, parsed, compiled_concl, compiled_type) is None:
+                        continue
+                    _v_raw_matched += 1
+                    if deduplicate:
+                        nsh = decl_name_sig_fingerprint(
+                            tmp_rec["name"], tmp_rec["kind"], tmp_rec["type_sig"], tmp_rec["conclusion"]
+                        )
+                        if nsh:
+                            if nsh in _v_sigs:
+                                continue
+                            _v_sigs.add(nsh)
+                    _v_matched += 1
+                    if stop_at is not None and _v_matched >= stop_at:
+                        return _v_matched
+                return _v_matched
+
             btree_satisfied = False
+            repo_id_filter: int | None = None
+            core_repo_ids: list[int] = []
+            index_extra_sql: list[str] = []
+            index_extra_params: list[Any] = []
+            sf_overfetch = 1
 
             # --- B-TREE FAST PATHS (0 FTS scan, <5 ms) ---
             if handle.has_decls_index and handle.lookup_pool is not None:
-                repo_id_filter: int | None = None
                 if repo:
                     repo_id_filter = handle.repo_id_for(repo)
                     if repo_id_filter is None:
                         if timing_out is not None:
                             timing_out["db_ms"] = round((time.monotonic() - t_db_start) * 1000.0, 2)
                         return []
-                core_repo_ids: list[int] = []
                 if prefer_mathlib and repo_id_filter is None:
                     for core_name in MATHLIB_CORE_REPOS:
                         cid = handle.repo_id_for(core_name)
                         if cid is not None and cid not in core_repo_ids:
                             core_repo_ids.append(cid)
 
-                index_extra_sql: list[str] = []
-                index_extra_params: list[Any] = []
                 if kind:
                     index_extra_sql.append("kind = ?")
                     index_extra_params.append(kind)
@@ -2440,9 +3161,10 @@ class GigaLeanLoogleEngine:
 
                 # Fast Path 1: Qualified dotted name (`"Nat.add_comm"`, `"List.map_append"`, `Nat.add_comm`)
                 if qualified:
+                    q_cap = max(limit * 8, 220) if deduplicate else max(limit * 6, 150)
                     if repo_id_filter is not None:
                         _fetch_from_index("repo_id = ? AND qualified_name = ?", [repo_id_filter, qualified], max(limit * 4, 100))
-                        if len(raw_rows) < limit:
+                        if _count_verified_matches(stop_at=limit) < limit:
                             _fetch_from_index(
                                 "repo_id = ? AND qualified_name >= ? AND qualified_name < ?",
                                 [repo_id_filter, qualified, _prefix_upper_bound(qualified)],
@@ -2450,8 +3172,8 @@ class GigaLeanLoogleEngine:
                             )
                     else:
                         _fetch_core_first("qualified_name = ?", [qualified], max(limit * 4, 80))
-                        _fetch_from_index("qualified_name = ?", [qualified], max(limit * 6, 150))
-                        if len(raw_rows) < limit:
+                        _fetch_from_index("qualified_name = ?", [qualified], q_cap)
+                        if _count_verified_matches(stop_at=limit) < limit:
                             _fetch_core_first(
                                 "qualified_name >= ? AND qualified_name < ?",
                                 [qualified, _prefix_upper_bound(qualified)],
@@ -2460,18 +3182,12 @@ class GigaLeanLoogleEngine:
                             _fetch_from_index(
                                 "qualified_name >= ? AND qualified_name < ?",
                                 [qualified, _prefix_upper_bound(qualified)],
-                                max(limit * 4, 150),
+                                q_cap,
                             )
                     if quoted_name:
                         btree_satisfied = True
                     else:
-                        matched_name_hits = sum(
-                            1
-                            for r in raw_rows
-                            if (not sorry_free or bool(r[9]))
-                            and (not domain or (contextual_domain(str(r[5] or ""), str(r[6] or "")) or str(r[7] or "")) == domain)
-                        )
-                        if matched_name_hits >= limit:
+                        if _count_verified_matches(stop_at=stop_target) >= stop_target:
                             btree_satisfied = True
                         elif not raw_rows:
                             q_short = _short_name(qualified)
@@ -2480,13 +3196,14 @@ class GigaLeanLoogleEngine:
                                     _fetch_from_index("short_name = ? AND repo_id = ?", [q_short, repo_id_filter], max(limit * 6, 150))
                                 else:
                                     _fetch_core_first("short_name = ?", [q_short], max(limit * 4, 80))
-                                    _fetch_from_index("short_name = ?", [q_short], max(limit * 6, 150))
+                                    _fetch_from_index("short_name = ?", [q_short], q_cap)
 
                 # Fast Path 2: Exact short name (`"add_comm"`, `add_comm`)
                 elif short_exact:
+                    s_cap = max(limit * 10, 250) if deduplicate else max(limit * 8, 250)
                     if repo_id_filter is not None:
                         _fetch_from_index("short_name = ? AND repo_id = ?", [short_exact, repo_id_filter], max(limit * 6, 200))
-                        if len(raw_rows) < limit:
+                        if _count_verified_matches(stop_at=stop_target) < stop_target:
                             _fetch_from_index(
                                 "short_name >= ? AND short_name < ? AND repo_id = ?",
                                 [short_exact, _prefix_upper_bound(short_exact), repo_id_filter],
@@ -2494,8 +3211,8 @@ class GigaLeanLoogleEngine:
                             )
                     else:
                         _fetch_core_first("short_name = ?", [short_exact], max(limit * 4, 100))
-                        _fetch_from_index("short_name = ?", [short_exact], max(limit * 8, 250))
-                        if len(raw_rows) < limit:
+                        _fetch_from_index("short_name = ?", [short_exact], s_cap)
+                        if _count_verified_matches(stop_at=stop_target) < stop_target:
                             _fetch_core_first(
                                 "short_name >= ? AND short_name < ?",
                                 [short_exact, _prefix_upper_bound(short_exact)],
@@ -2504,15 +3221,22 @@ class GigaLeanLoogleEngine:
                             _fetch_from_index(
                                 "short_name >= ? AND short_name < ?",
                                 [short_exact, _prefix_upper_bound(short_exact)],
-                                max(limit * 6, 250),
+                                s_cap,
                             )
-                    if len(raw_rows) >= limit or (quoted_name and repo_id_filter is not None and raw_rows):
+                    if _count_verified_matches(stop_at=stop_target) >= stop_target or (quoted_name and repo_id_filter is not None and raw_rows):
                         btree_satisfied = True
 
-                # Fast Path 3: Conclusion pattern (`|- _ + _ = _ + _`, `|- ContinuousOn _ _`)
+                # Fast Path 3: Selective conclusion head ONLY.
+                # Avoid scanning coarse heads (`eq`, `eq:+`, `le`, `iff`, ...) across alphabetical
+                # `repo_id` when selective identifiers exist: those queries belong on column-scoped FTS5!
                 elif compiled_concl:
                     concl_head = extract_conclusion_head(parsed["conclusion_patterns"][0])
-                    if concl_head:
+                    is_coarse = concl_head in _COARSE_CONCL_HEADS
+                    use_concl_btree = bool(concl_head) and (
+                        (not is_coarse and not parsed["constants"] and not parsed["name_substrings"])
+                        or (not has_selective_idents)
+                    )
+                    if use_concl_btree:
                         concl_cap = max(350, min(limit * 25, 1200))
                         if repo_id_filter is not None:
                             _fetch_from_index(
@@ -2531,22 +3255,10 @@ class GigaLeanLoogleEngine:
                                 [concl_head],
                                 concl_cap,
                             )
-                        # Check if we already have >= limit true regex matches before falling back to FTS5
-                        matched_so_far = 0
-                        for r in raw_rows:
-                            if sorry_free and not bool(r[9]):
-                                continue
-                            tmp_rec = {
-                                "name": r[0], "kind": r[1], "type_sig": r[2], "conclusion": r[3],
-                                "doc": r[4], "repo": r[5], "path": r[6],
-                            }
-                            if _match_parsed_query(tmp_rec, parsed, compiled_concl, compiled_type) is not None:
-                                matched_so_far += 1
-                                if matched_so_far >= limit:
-                                    btree_satisfied = True
-                                    break
+                        if _count_verified_matches(stop_at=stop_target) >= stop_target:
+                            btree_satisfied = True
 
-            # --- BOUNDED IMMUTABLE FTS5 FALLBACK (when B-tree didn't satisfy, or prefer_mathlib found 0 core rows in lookup.db) ---
+            # --- MULTI-STAGE COLUMN-SCOPED IMMUTABLE FTS5 ---
             need_core_fts_only = (
                 btree_satisfied
                 and prefer_mathlib
@@ -2554,36 +3266,65 @@ class GigaLeanLoogleEngine:
                 and not any(is_mathlib_core_repo(str(r[5] or "")) for r in raw_rows)
             )
             if (not btree_satisfied) or need_core_fts_only:
-                filters: list[str] = []
+                # SQL WHERE filters ALWAYS enforce exact repo/kind/domain/sorry_free semantics.
+                # Inside FTS5 `MATCH`, we NEVER inject `kind : "theorem"` (160M rows) when a narrower
+                # expression exists, and for `repo` we run rare-token-first (no `repo :` in MATCH)
+                # falling back to a single rarest repo token (`_rarest_repo_fts_token`) to avoid
+                # multi-token FTS5 phrase scans over stopwords like `"the"`, `"math"`, or `"lean"`.
+                domain_fts_filter: str | None = None
                 clauses: list[str] = []
                 params: list[str] = []
-                for column, value in (("repo", repo), ("kind", kind)):
-                    if value:
-                        phrase = value.replace('"', '""')
-                        filters.append(f'{column} : "{phrase}"')
-                        clauses.append(f"{column} = ?")
-                        params.append(value)
+                if repo:
+                    clauses.append("repo = ?")
+                    params.append(repo)
+                if kind:
+                    clauses.append("kind = ?")
+                    params.append(kind)
                 if domain:
-                    match = _domain_match(domain, repo, narrowed=bool(fts_expr))
-                    if match:
-                        filters.append(match)
+                    domain_fts_filter = _domain_match(domain, repo, narrowed=bool(fts_expr))
                     clauses.append("COALESCE(contextual_domain(repo, path), domain) = ?")
                     params.append(domain)
                 if sorry_free:
                     clauses.append("sorry_free = 1")
 
+                repo_fts_single: str | None = None
+                if repo:
+                    rtok = _rarest_repo_fts_token(repo)
+                    repo_fts_single = f"repo : {_fts_quote(rtok)}" if rtok else _repo_match(repo)
+
                 deadline_mono = time.monotonic() + query_timeout
+                active_deadline = deadline_mono
                 with handle.decls_pool.acquire() as conn:
-                    conn.set_progress_handler(lambda: 1 if time.monotonic() > deadline_mono else 0, 10000)
+                    conn.set_progress_handler(lambda: 1 if time.monotonic() > active_deadline else 0, 10000)
                     try:
-                        def collect(expr: str | None, cap: int, *, exact_name: str | None = None) -> bool:
+                        def collect(
+                            expr: str | None,
+                            cap: int,
+                            *,
+                            exact_name: str | None = None,
+                            include_repo_fts: bool = False,
+                            sub_timeout_sec: float | None = None,
+                        ) -> tuple[bool, int]:
+                            nonlocal active_deadline
+                            now_m = time.monotonic()
+                            if now_m >= deadline_mono:
+                                return False, 0
+                            active_deadline = (
+                                min(deadline_mono, now_m + sub_timeout_sec)
+                                if sub_timeout_sec is not None
+                                else deadline_mono
+                            )
                             predicates = clauses.copy()
                             args = params.copy()
-                            # ALWAYS keep repo/kind filters inside FTS5 MATCH so single-repo queries
-                            # never scan the other 1,700+ repos.
-                            parts = list(filters)
+                            parts: list[str] = []
                             if expr:
-                                parts = [f"({expr})", *parts]
+                                parts.append(f"({expr})")
+                            if include_repo_fts and repo_fts_single:
+                                parts.append(repo_fts_single)
+                            if not expr and not include_repo_fts and kind:
+                                parts.append(f'kind : {_fts_quote(kind)}')
+                            if domain_fts_filter and (not expr or not (repo and include_repo_fts)):
+                                parts.append(domain_fts_filter)
                             if parts:
                                 predicates.insert(0, "decls_fts MATCH ?")
                                 args.insert(0, " AND ".join(parts))
@@ -2603,10 +3344,12 @@ class GigaLeanLoogleEngine:
                                 for fetched, r in enumerate(conn.execute(sql, [*args, cap]), 1):
                                     batch_out.append(r)
                                 _add_rows(batch_out)
-                                return fetched < cap
+                                return (fetched < cap), fetched
                             except sqlite3.OperationalError:
                                 _add_rows(batch_out)
-                                return False
+                                return False, fetched
+                            finally:
+                                active_deadline = deadline_mono
 
                         if prefer_mathlib and not repo and time.monotonic() < deadline_mono:
                             core_cap = max(limit * 3, 25)
@@ -2616,8 +3359,6 @@ class GigaLeanLoogleEngine:
                                 r_match = f'repo : "{core_repo_name}"'
                                 if qualified:
                                     collect(f'name : ^"{qualified}" AND {r_match}', min(40, core_cap), exact_name=qualified)
-                                elif name_expr:
-                                    collect(f"({name_expr}) AND {r_match}", min(60, core_cap))
                                 elif fts_expr:
                                     collect(f"({fts_expr}) AND {r_match}", min(80, core_cap))
                                 if need_core_fts_only and sum(1 for r in raw_rows if is_mathlib_core_repo(str(r[5] or ""))) >= limit:
@@ -2626,17 +3367,113 @@ class GigaLeanLoogleEngine:
                         if not need_core_fts_only:
                             if qualified:
                                 if not handle.has_decls_index:
-                                    collect(f'name : ^"{qualified}"', 150, exact_name=qualified)
-                                if not (repo and len(raw_rows) >= limit) and time.monotonic() < deadline_mono:
-                                    if (not collect(fts_expr, fetch_cap)) and name_expr:
-                                        collect(name_expr, 150)
+                                    collect(
+                                        f'name : ^"{qualified}"',
+                                        150,
+                                        exact_name=qualified,
+                                        include_repo_fts=bool(repo),
+                                    )
+                                if not (repo and _count_verified_matches(stop_at=stop_target) >= stop_target) and time.monotonic() < deadline_mono:
+                                    for stage_idx, stage_info in enumerate(fts_plan[:2]):
+                                        if time.monotonic() >= deadline_mono:
+                                            break
+                                        if stage_idx > 0 and _count_verified_matches(stop_at=stop_target) >= stop_target:
+                                            break
+                                        exhausted, got = collect(
+                                            stage_info["expr"],
+                                            fetch_cap if stage_idx == 0 else min(fetch_cap, 400),
+                                            include_repo_fts=bool(repo and not stage_info["has_rare"]),
+                                        )
+                                        if repo and exhausted and got == 0 and domain:
+                                            break
                             else:
-                                if name_expr:
-                                    collect(name_expr, 150)
-                                if len(raw_rows) < limit and time.monotonic() < deadline_mono:
-                                    collect(fts_expr, fetch_cap)
+                                btree_had_hits = _count_verified_matches(stop_at=stop_target) > 0
+                                for stage_idx, stage_info in enumerate(fts_plan):
+                                    if time.monotonic() >= deadline_mono:
+                                        break
+                                    verified_now = _count_verified_matches(stop_at=stop_target)
+                                    if verified_now >= stop_target:
+                                        break
+                                    s_kind = stage_info["kind"]
+                                    s_expr = stage_info["expr"]
+                                    s_rare = bool(stage_info["has_rare"])
+                                    # Broad prefix / 0-hit fallback stages ONLY run when we have 0 verified matches
+                                    if s_kind == "prefix" and verified_now > 0:
+                                        break
+                                    # If we already have verified hits and spent > 350ms, return promptly
+                                    if stage_idx > 0 and verified_now > 0 and (time.monotonic() - t_db_start) > 0.35:
+                                        break
+
+                                    stage_cap = fetch_cap if stage_idx == 0 else min(fetch_cap, 500)
+                                    if repo and s_rare:
+                                        # Phase A: Rare token WITHOUT `repo :` in MATCH (0.7-25ms when token is rare!).
+                                        rem = max(0.1, deadline_mono - time.monotonic())
+                                        exhausted, _ = collect(
+                                            s_expr,
+                                            stage_cap,
+                                            include_repo_fts=False,
+                                            sub_timeout_sec=min(0.55, rem * 0.45),
+                                        )
+                                        verified_after = _count_verified_matches(stop_at=stop_target)
+                                        if verified_after >= stop_target:
+                                            break
+                                        if exhausted and s_kind == "single_rare" and verified_after > 0:
+                                            break
+                                        # Phase B: If Phase A didn't exhaust (token was common globally), intersect with
+                                        # the single rarest repo token (e.g. `repo : "trureturing"`).
+                                        if not exhausted and time.monotonic() < deadline_mono:
+                                            exhausted_b, _ = collect(
+                                                s_expr,
+                                                stage_cap,
+                                                include_repo_fts=True,
+                                            )
+                                            verified_after = _count_verified_matches(stop_at=stop_target)
+                                            if verified_after >= stop_target:
+                                                break
+                                            if exhausted_b and s_kind == "single_rare" and verified_after > 0:
+                                                break
+                                    else:
+                                        # Cap FTS5 latency tightly when B-tree already found verified `name_substring` hits
+                                        sub_t = 0.30 if (pure_name_substr and btree_had_hits) else None
+                                        exhausted, _ = collect(
+                                            s_expr,
+                                            stage_cap,
+                                            include_repo_fts=bool(repo),
+                                            sub_timeout_sec=sub_t,
+                                        )
+                                        verified_after = _count_verified_matches(stop_at=stop_target)
+                                        if verified_after >= stop_target:
+                                            break
+                                        # If single mandatory rare token exhausted its entire posting list and matched,
+                                        # no stricter conjunction can find any additional row in the database!
+                                        if exhausted and s_kind == "single_rare" and verified_after > 0:
+                                            break
+
+                                # If no FTS stages exist (purely symbolic pattern without op_tokens), scan repo-scoped
+                                if not fts_plan and repo and time.monotonic() < deadline_mono:
+                                    collect(None, fetch_cap, include_repo_fts=True)
                     finally:
                         conn.set_progress_handler(None, 0)
+
+                # Repo-scoped conclusion B-tree fallback ONLY if FTS5 yielded 0 verified hits AND time budget remains
+                if (
+                    repo_id_filter is not None
+                    and compiled_concl
+                    and handle.has_decls_index
+                    and handle.lookup_pool is not None
+                    and _count_verified_matches(stop_at=1) == 0
+                    and time.monotonic() < (t_db_start + query_timeout * 0.75)
+                ):
+                    concl_head = extract_conclusion_head(parsed["conclusion_patterns"][0])
+                    if concl_head:
+                        clauses_fb = ["conclusion_head = ? AND repo_id = ? AND conclusion_head != ''", *index_extra_sql]
+                        sql_fb = f"SELECT decl_rowid, is_private FROM decls_index WHERE {' AND '.join(clauses_fb)} LIMIT ?"
+                        with handle.lookup_pool.acquire() as lconn:
+                            hits_fb = lconn.execute(sql_fb, [concl_head, repo_id_filter, *index_extra_params, 350]).fetchall()
+                        if hits_fb:
+                            rids_fb = [int(h[0]) for h in hits_fb]
+                            pmap_fb = {int(h[0]): int(h[1]) for h in hits_fb}
+                            _add_rows(self._fetch_content_by_rowids(handle, rids_fb, pmap_fb))
 
                 # Hydrate exact `is_private` flags for FTS-fetched rows if lookup sidecar is available
                 if raw_rows and handle.has_decls_index and handle.lookup_pool is not None:
@@ -2673,6 +3510,7 @@ class GigaLeanLoogleEngine:
                 if sc is None:
                     continue
                 rec["is_mathlib_core"] = is_mathlib_core_repo(rec.get("repo"))
+                rec["type_match_mode"] = "syntactic_header"
                 scored.append((sc, rec))
 
             # Batch-enrich candidates with real T3/T0 assurance status, apply soft T0 boost,
@@ -2700,7 +3538,19 @@ class GigaLeanLoogleEngine:
                 return (core_first, not exact_q, not exact_s, hit["is_private"], challenge, -score, len(hit["type_sig"]), hit["name"])
 
             scored.sort(key=rank)
-            hits = [r for _, r in scored[: max(1, min(limit, 100))]]
+            eff_limit = max(1, min(limit, 100))
+            if deduplicate:
+                ranked_recs = [r for _, r in scored]
+                deduped_recs, dstats = deduplicate_decl_hits(ranked_recs, repo_meta=repo_map)
+                if dedup_stats_out is not None:
+                    dedup_stats_out.update(dstats)
+                hits = deduped_recs[:eff_limit]
+            else:
+                if dedup_stats_out is not None:
+                    dedup_stats_out.update(
+                        {"raw_candidates": len(scored), "unique_declarations": len(scored), "collapsed_duplicates": 0}
+                    )
+                hits = [r for _, r in scored[:eff_limit]]
             for hit in hits:
                 key = DeclKey(hit["repo"], hit["head_sha"] or "", hit["path"], hit["line"] or 0, hit["name"])
                 hit["decl_id"] = key.encode() if key.repo in repo_map else None
@@ -2728,6 +3578,7 @@ class GigaLeanLoogleEngine:
         domain: str | None = None,
         kind: str | None = None,
         include_loogle: bool = True,
+        include_compiled: bool = True,
         exclude_private: bool = False,
         prefer_mathlib: bool = False,
         sorry_free: bool = False,
@@ -2735,10 +3586,11 @@ class GigaLeanLoogleEngine:
         lean_version: str | None = None,
         commit_sha: str | None = None,
         snapshot_id: str | None = None,
+        deduplicate: bool = True,
         limit: int = 25,
         timing_out: dict[str, float] | None = None,
     ) -> dict[str, Any]:
-        """Hybrid Loogle search combining GigaLean's lock-free declaration index + optional Loogle .olean pass-through."""
+        """Hybrid Loogle search combining local declaration index, local compiled `.olean` types, and optional upstream Loogle."""
         q = query.strip()
         stats = self.index_stats()
         active_snap = stats.get("snapshot_id")
@@ -2753,8 +3605,11 @@ class GigaLeanLoogleEngine:
                 "snapshot_id": stats.get("snapshot_id"),
                 "sorry_free": bool(sorry_free),
                 "t0_only": bool(t0_only),
+                "deduplicated": bool(deduplicate),
+                "collapsed_duplicates": 0,
                 "count": 0,
                 "local_count": 0,
+                "compiled_count": 0,
                 "loogle_count": 0,
                 "loogle_header": None,
                 "index_stats": stats,
@@ -2770,10 +3625,33 @@ class GigaLeanLoogleEngine:
         )
 
         local_hits: list[dict[str, Any]] = []
+        compiled_hits: list[dict[str, Any]] = []
         loogle_resp: dict[str, Any] = {"ok": False, "count": 0, "header": None, "hits": []}
+        dedup_stats: dict[str, int] = {}
+
+        def _search_compiled() -> list[dict[str, Any]]:
+            if not include_compiled or domain:
+                return []
+            with self.snapshots.acquire() as handle:
+                if handle.compiled_types_pool is None:
+                    return []
+                return CompiledTypeIndex(pool=handle.compiled_types_pool).search(
+                    q,
+                    repo=repo,
+                    kind=kind,
+                    exclude_private=exclude_private,
+                    prefer_mathlib=prefer_mathlib,
+                    sorry_free=sorry_free,
+                    lean_version=lean_version,
+                    commit_sha=commit_sha,
+                    deduplicate=deduplicate,
+                    limit=limit,
+                    repo_meta=self.repo_map(),
+                    timing_out=timing,
+                )
 
         if should_call_loogle:
-            with concurrent.futures.ThreadPoolExecutor(max_workers=2) as ex:
+            with concurrent.futures.ThreadPoolExecutor(max_workers=3) as ex:
                 f_local = ex.submit(
                     self.search_local_decls,
                     q,
@@ -2786,11 +3664,15 @@ class GigaLeanLoogleEngine:
                     t0_only=t0_only,
                     lean_version=lean_version,
                     commit_sha=commit_sha,
+                    deduplicate=deduplicate,
                     limit=limit,
                     timing_out=timing,
+                    dedup_stats_out=dedup_stats,
                 )
+                f_compiled = ex.submit(_search_compiled)
                 f_loogle = ex.submit(query_upstream_loogle, q, limit=limit)
                 local_hits = f_local.result()
+                compiled_hits = f_compiled.result()
                 loogle_resp = f_loogle.result()
         else:
             local_hits = self.search_local_decls(
@@ -2804,12 +3686,57 @@ class GigaLeanLoogleEngine:
                 t0_only=t0_only,
                 lean_version=lean_version,
                 commit_sha=commit_sha,
+                deduplicate=deduplicate,
                 limit=limit,
                 timing_out=timing,
+                dedup_stats_out=dedup_stats,
             )
+            compiled_hits = _search_compiled()
+
+        # Enrich local pinned syntactic hits when the same (repo, name) also matched in compiled `.olean`
+        compiled_by_key: dict[tuple[str, str], dict[str, Any]] = {
+            (str(h.get("repo") or "").lower(), str(h.get("name") or "")): h
+            for h in compiled_hits
+        }
+        enriched_local_hits: list[dict[str, Any]] = []
+        for h in local_hits:
+            ck = (str(h.get("repo") or "").lower(), str(h.get("name") or ""))
+            ch = compiled_by_key.get(ck)
+            if ch is not None:
+                h = dict(h)
+                h["elaborated_type"] = ch.get("elaborated_type")
+                h["const_deps"] = ch.get("const_deps") or []
+                h["type_match_mode"] = "elaborated_olean"
+            enriched_local_hits.append(h)
+        local_hits = enriched_local_hits
+
+        # Compiled-only hits (found via kernel elaboration / dot-notation / coercions but missed syntactically)
+        local_names = {(h["repo"].lower(), h["name"]) for h in local_hits}
+        compiled_only_hits = [
+            dict(h) for h in compiled_hits if (str(h.get("repo") or "").lower(), str(h.get("name") or "")) not in local_names
+        ]
+        if compiled_only_hits:
+            from .t0_corpus import enrich_hits_with_assurance
+
+            t3_p, t0_p = self._t3_t0_paths()
+            enrich_hits_with_assurance(compiled_only_hits, t3_db_path=t3_p, t0_db_path=t0_p)
+            if t0_only:
+                compiled_only_hits = [h for h in compiled_only_hits if h.get("t0_verified")]
+        # Merge compiled-only hits into primary local stream (compiled first for elaborated precision)
+        if compiled_only_hits:
+            combined_local: list[dict[str, Any]] = []
+            ci, li = 0, 0
+            while ci < len(compiled_only_hits) or li < len(local_hits):
+                if ci < len(compiled_only_hits):
+                    combined_local.append(compiled_only_hits[ci])
+                    ci += 1
+                if li < len(local_hits):
+                    combined_local.append(local_hits[li])
+                    li += 1
+            local_hits = combined_local
+            local_names = {(h["repo"].lower(), h["name"]) for h in local_hits}
 
         merged: list[dict[str, Any]] = []
-        local_names = {(h["repo"].lower(), h["name"]) for h in local_hits}
         seen_keys: set[tuple] = set()
         loogle_hits: list[dict[str, Any]] = []
         for h in loogle_resp.get("hits") or []:
@@ -2830,7 +3757,7 @@ class GigaLeanLoogleEngine:
 
         def _append_unique(hit: dict[str, Any]) -> bool:
             k = (hit["repo"].lower(), hit["name"])
-            if hit["source"] == "gigalean_decls":
+            if hit["source"] in ("gigalean_decls", "gigalean_compiled_olean"):
                 k += (hit["path"], hit["line"])
             elif k in local_names:
                 return False
@@ -2893,8 +3820,11 @@ class GigaLeanLoogleEngine:
             "snapshot_id": stats.get("snapshot_id"),
             "sorry_free": bool(sorry_free),
             "t0_only": bool(t0_only),
+            "deduplicated": bool(deduplicate),
+            "collapsed_duplicates": int(dedup_stats.get("collapsed_duplicates") or 0),
             "count": len(final_hits),
             "local_count": len(local_hits),
+            "compiled_count": len(compiled_hits),
             "loogle_count": len(loogle_hits),
             "loogle_total_upstream": int(loogle_resp.get("count") or 0),
             "loogle_header": loogle_resp.get("header"),
@@ -2911,6 +3841,7 @@ class GigaLeanLoogleEngine:
         domain: str | None = None,
         kind: str | None = None,
         include_loogle: bool = False,
+        include_compiled: bool = True,
         exclude_private: bool = True,
         prefer_mathlib: bool = True,
         sorry_free: bool = False,
@@ -2918,6 +3849,7 @@ class GigaLeanLoogleEngine:
         lean_version: str | None = None,
         commit_sha: str | None = None,
         snapshot_id: str | None = None,
+        deduplicate: bool = True,
         limit_per_query: int = 6,
         merged_limit: int = 12,
         timing_out: dict[str, float] | None = None,
@@ -2958,12 +3890,14 @@ class GigaLeanLoogleEngine:
                 domain=domain,
                 kind=kind,
                 include_loogle=include_loogle,
+                include_compiled=include_compiled,
                 exclude_private=exclude_private,
                 prefer_mathlib=prefer_mathlib,
                 sorry_free=sorry_free,
                 t0_only=t0_only,
                 lean_version=lean_version,
                 commit_sha=commit_sha,
+                deduplicate=deduplicate,
                 limit=per_q_limit,
                 timing_out=qt,
             )
