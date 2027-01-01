@@ -543,6 +543,7 @@ def _fetch_remote_queue(
     shard_index: int | None = None,
     shard_count: int = 1,
     max_priority_lane: int | None = None,
+    min_project_files: int | None = None,
     max_project_files: int | None = None,
 ) -> list[dict[str, Any]]:
     base = api_url.rstrip("/")
@@ -554,6 +555,8 @@ def _fetch_remote_queue(
         params["shard_count"] = str(int(shard_count))
     if max_priority_lane is not None:
         params["max_priority_lane"] = str(int(max_priority_lane))
+    if min_project_files is not None and int(min_project_files) > 0:
+        params["min_project_files"] = str(int(min_project_files))
     if max_project_files is not None and int(max_project_files) > 0:
         params["max_project_files"] = str(int(max_project_files))
     url = f"{base}/api/v1/t0/queue?{urllib.parse.urlencode(params)}"
@@ -746,6 +749,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--max-runtime-min", type=float, default=0.0, help="Optional soft runtime deadline in minutes for graceful exit.")
     parser.add_argument("--toolchain", type=str, default=None, help="Filter queue to a specific Lean toolchain.")
     parser.add_argument("--max-priority-lane", type=int, default=None, choices=(0, 1, 2, 3), help="Optional upper priority lane bound (e.g. 2 drains Lanes 0-2 first).")
+    parser.add_argument("--min-project-files", type=int, default=None, help="Optional lower bound on t0_eligible_files per single Lake project (e.g. 2001 for Wave 2 giant repos).")
     parser.add_argument("--max-project-files", type=int, default=None, help="Optional upper bound on t0_eligible_files per single Lake project (e.g. 2000).")
     parser.add_argument("--build-chunk-size", type=int, default=None, help="Optional max target modules per Lane 2 lake build chunk (default: 128).")
     parser.add_argument("--installed-only", action="store_true", help="Only pick projects whose toolchain is installed locally.")
@@ -923,6 +927,7 @@ def main(argv: list[str] | None = None) -> int:
                     shard_index=eff_shard_index,
                     shard_count=eff_shard_count,
                     max_priority_lane=args.max_priority_lane,
+                    min_project_files=args.min_project_files,
                     max_project_files=args.max_project_files,
                 )
             return select_unverified_t0_work_queue(
@@ -935,6 +940,7 @@ def main(argv: list[str] | None = None) -> int:
                 shard_index=eff_shard_index,
                 shard_count=eff_shard_count,
                 max_priority_lane=args.max_priority_lane,
+                min_project_files=args.min_project_files,
                 max_project_files=args.max_project_files,
             )
 
@@ -1206,6 +1212,39 @@ def main(argv: list[str] | None = None) -> int:
 
                 t_proj_start = time.monotonic()
                 started_iso = utcnow_iso()
+                streamed_cones: set[str] = set()
+
+                def _on_chunk_receipts(chunk_rows: list[dict[str, Any]]) -> None:
+                    if not (args.api_url and args.api_key) or not chunk_rows:
+                        return
+                    new_verified: list[dict[str, Any]] = []
+                    for r in chunk_rows:
+                        if str(r.get("status") or "") != "t0_verified":
+                            continue
+                        ch = str(r.get("cone_sha256") or "")
+                        if not ch or ch in streamed_cones:
+                            continue
+                        new_verified.append(r)
+                    if not new_verified:
+                        return
+                    try:
+                        push_res = _push_receipts_remote(
+                            args.api_url,
+                            api_key=args.api_key,
+                            receipts=new_verified,
+                        )
+                        for r in new_verified:
+                            streamed_cones.add(str(r["cone_sha256"]))
+                        with print_lock:
+                            print(
+                                f"    -> [stream] {repo} ({pr or '.'}): +{push_res.get('accepted', 0)} verified cones "
+                                f"(streamed={len(streamed_cones)}, elapsed={round(time.monotonic() - t_proj_start, 1)}s)",
+                                flush=True,
+                            )
+                    except Exception as pexc:
+                        with print_lock:
+                            print(f"    -> WARN streaming receipt push failed for {repo} ({pr or '.'}): {pexc}", flush=True)
+
                 with tempfile.TemporaryDirectory(prefix="gigalean_t0_proj_") as td:
                     td_p = Path(td)
                     err = repo_cache.prepare_workdir(
@@ -1214,7 +1253,7 @@ def main(argv: list[str] | None = None) -> int:
                         pr,
                         td_p,
                         git_url=git_urls.get(repo),
-                        timeout_s=min(300.0, args.timeout_s),
+                        timeout_s=max(300.0, min(900.0, float(args.timeout_s))),
                     )
                     if err is not None:
                         with print_lock:
@@ -1266,6 +1305,8 @@ def main(argv: list[str] | None = None) -> int:
                         auto_install_toolchains=args.auto_install_toolchains,
                         lean_num_threads=lean_threads,
                         use_header_snapshots=not args.no_header_snapshots,
+                        on_chunk_receipts=_on_chunk_receipts if (args.api_url and args.api_key) else None,
+                        stop_event=stop_event,
                     )
 
                 with print_lock:
@@ -1319,7 +1360,7 @@ def main(argv: list[str] | None = None) -> int:
 
                 if args.api_url and args.api_key and res.get("files_verified", 0) > 0:
                     verified_payloads: list[dict[str, Any]] = []
-                    seen_cones: set[str] = set()
+                    seen_cones: set[str] = set(streamed_cones)
                     for f in rep.get("files", []):
                         c_hash = str(f.get("cone_sha256") or "")
                         if not c_hash or c_hash in seen_cones:

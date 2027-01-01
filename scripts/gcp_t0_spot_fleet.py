@@ -105,6 +105,26 @@ SPOT_MACHINE_CATALOG: dict[str, dict[str, Any]] = {
         "default_concurrency": 10,
         "max_memory_mb": 12288,
     },
+    "n2-standard-64": {
+        "vcpus": 64,
+        "memory_gb": 256,
+        "local_ssd_gb": 1500,
+        "local_ssd_count": 4,
+        "lssd_builtin": False,
+        "spot_usd_per_hr": 0.72,
+        "default_concurrency": 10,
+        "max_memory_mb": 12288,
+    },
+    "c2d-standard-56": {
+        "vcpus": 56,
+        "memory_gb": 224,
+        "local_ssd_gb": 1500,
+        "local_ssd_count": 4,
+        "lssd_builtin": False,
+        "spot_usd_per_hr": 0.64,
+        "default_concurrency": 8,
+        "max_memory_mb": 12288,
+    },
 }
 
 
@@ -235,7 +255,10 @@ def build_spot_create_command(
     turbo_lean_sha256: str = DEFAULT_TURBO_LEAN_SHA256,
     pool_gcs_uri: str = "",
     max_priority_lane: int | None = None,
+    min_project_files: int | None = None,
     max_project_files: int | None = None,
+    timeout_s: float | None = None,
+    build_chunk_size: int | None = None,
     max_run_hours: int = 16,
     concurrency: int | None = None,
     toolchain_filter: str = "",
@@ -274,8 +297,14 @@ def build_spot_create_command(
             metadata_pairs.append(f"GIGALEAN_POOL_GCS_URI={norm_pool_gcs}")
     if max_priority_lane is not None:
         metadata_pairs.append(f"GIGALEAN_MAX_PRIORITY_LANE={int(max_priority_lane)}")
+    if min_project_files is not None and int(min_project_files) > 0:
+        metadata_pairs.append(f"GIGALEAN_MIN_PROJECT_FILES={int(min_project_files)}")
     if max_project_files is not None and int(max_project_files) > 0:
         metadata_pairs.append(f"GIGALEAN_MAX_PROJECT_FILES={int(max_project_files)}")
+    if timeout_s is not None and float(timeout_s) > 0:
+        metadata_pairs.append(f"GIGALEAN_TIMEOUT_S={int(round(float(timeout_s)))}")
+    if build_chunk_size is not None and int(build_chunk_size) > 0:
+        metadata_pairs.append(f"GIGALEAN_BUILD_CHUNK_SIZE={int(build_chunk_size)}")
     if toolchain_filter:
         metadata_pairs.append(f"GIGALEAN_TOOLCHAIN={toolchain_filter}")
 
@@ -397,6 +426,7 @@ def _load_queue_and_coverage(
     include_coverage: bool = True,
 ) -> tuple[list[dict[str, Any]], dict[str, Any]]:
     max_pl = getattr(args, "max_priority_lane", None)
+    min_pf = getattr(args, "min_project_files", None)
     max_pf = getattr(args, "max_project_files", None)
     if getattr(args, "t3_db", None) is not None or not getattr(args, "api_url", None):
         repo_root = Path(args.root).resolve()
@@ -409,6 +439,7 @@ def _load_queue_and_coverage(
             limit=5000,
             toolchain=getattr(args, "toolchain", None) or None,
             max_priority_lane=max_pl,
+            min_project_files=min_pf,
             max_project_files=max_pf,
         )
         return queue, cov
@@ -420,6 +451,8 @@ def _load_queue_and_coverage(
         params["toolchain"] = str(args.toolchain)
     if max_pl is not None:
         params["max_priority_lane"] = str(int(max_pl))
+    if min_pf is not None and int(min_pf) > 0:
+        params["min_project_files"] = str(int(min_pf))
     if max_pf is not None and int(max_pf) > 0:
         params["max_project_files"] = str(int(max_pf))
     qdoc = _fetch_json(f"{base}/api/v1/t0/queue?{urllib.parse.urlencode(params)}")
@@ -556,6 +589,7 @@ def main(argv: list[str] | None = None) -> int:
         p.add_argument("--t0-db", type=Path, default=None, help="Optional local gigalean_t0_receipts.db.")
         p.add_argument("--toolchain", type=str, default="", help="Optional Lean toolchain filter.")
         p.add_argument("--max-priority-lane", type=int, default=None, choices=(0, 1, 2, 3), help="Optional upper priority lane bound (e.g. 2 drains Lanes 0-2 first).")
+        p.add_argument("--min-project-files", type=int, default=None, help="Optional lower bound on t0_eligible_files per single Lake project (e.g. 2001 for Wave 2 giant repos).")
         p.add_argument("--max-project-files", type=int, default=None, help="Optional upper bound on t0_eligible_files per single Lake project (e.g. 2000).")
 
     # plan
@@ -592,6 +626,8 @@ def main(argv: list[str] | None = None) -> int:
     )
     p_launch.add_argument("--max-run-hours", type=int, default=16, help="Hard GCP --max-run-duration safety cap (hours).")
     p_launch.add_argument("--concurrency", type=int, default=0, help="Override per-VM worker concurrency (0 = machine default).")
+    p_launch.add_argument("--timeout-s", type=float, default=None, help="Override per-project T0 timeout in seconds (e.g. 28800 for giant Wave 2 repos).")
+    p_launch.add_argument("--build-chunk-size", type=int, default=None, help="Override Lane 2 topological build chunk size (default: 128).")
     p_launch.add_argument("--service-account", type=str, default="", help="Optional GCP service account email for Spot VMs.")
     p_launch.add_argument("--no-auto-delete", action="store_true", help="Keep VMs stopped instead of self-deleting on completion.")
     p_launch.add_argument("--fleet-id", type=str, default="", help="Optional custom fleet label ID.")
@@ -718,7 +754,10 @@ def main(argv: list[str] | None = None) -> int:
                 turbo_lean_sha256=args.turbo_lean_sha256,
                 pool_gcs_uri=norm_pool_gcs_uri,
                 max_priority_lane=args.max_priority_lane,
+                min_project_files=args.min_project_files,
                 max_project_files=args.max_project_files,
+                timeout_s=args.timeout_s,
+                build_chunk_size=args.build_chunk_size,
                 max_run_hours=args.max_run_hours,
                 concurrency=args.concurrency if args.concurrency > 0 else None,
                 toolchain_filter=args.toolchain,

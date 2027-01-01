@@ -51,12 +51,14 @@ TURBO_LEAN_URL="$(meta_attr GIGALEAN_TURBO_LEAN_URL "")"
 TURBO_LEAN_SHA256="$(meta_attr GIGALEAN_TURBO_LEAN_SHA256 "")"
 POOL_GCS_URI="$(meta_attr GIGALEAN_POOL_GCS_URI "")"
 MAX_PRIORITY_LANE="$(meta_attr GIGALEAN_MAX_PRIORITY_LANE "")"
+MIN_PROJECT_FILES="$(meta_attr GIGALEAN_MIN_PROJECT_FILES "")"
 MAX_PROJECT_FILES="$(meta_attr GIGALEAN_MAX_PROJECT_FILES "")"
+BUILD_CHUNK_SIZE="$(meta_attr GIGALEAN_BUILD_CHUNK_SIZE "")"
 AUTO_DELETE="$(meta_attr GIGALEAN_AUTO_DELETE "1")"
 TOOLCHAIN_FILTER="$(meta_attr GIGALEAN_TOOLCHAIN "")"
 PRUNE_POOLS_GB="$(meta_attr GIGALEAN_PRUNE_POOLS_GB "240")"
 
-echo "[spot-worker] Booting ${INSTANCE_NAME} (${ZONE}) shard=${SHARD_INDEX}/${SHARD_COUNT} concurrency=${CONCURRENCY} pool_gcs=${POOL_GCS_URI:-none} max_lane=${MAX_PRIORITY_LANE:-all} max_files=${MAX_PROJECT_FILES:-all}"
+echo "[spot-worker] Booting ${INSTANCE_NAME} (${ZONE}) shard=${SHARD_INDEX}/${SHARD_COUNT} concurrency=${CONCURRENCY} timeout_s=${TIMEOUT_S} pool_gcs=${POOL_GCS_URI:-none} max_lane=${MAX_PRIORITY_LANE:-all} files=${MIN_PROJECT_FILES:-0}..${MAX_PROJECT_FILES:-all}"
 
 WORKER_PID=""
 forward_preemption() {
@@ -116,7 +118,7 @@ export PYTHONUNBUFFERED=1
 #    upgrade git >= 2.46 via ppa:git-core/ppa for turbo-lean trusted-git checks).
 export DEBIAN_FRONTEND=noninteractive
 apt-get update -qq
-apt-get install -y -qq bubblewrap git curl zstd ca-certificates python3 python3-venv software-properties-common >/dev/null
+apt-get install -y -qq bubblewrap git curl zstd ca-certificates python3 python3-venv software-properties-common gcc libc6-dev >/dev/null
 if add-apt-repository -y ppa:git-core/ppa >/dev/null 2>&1; then
   apt-get update -qq
   apt-get install -y -qq git >/dev/null || true
@@ -179,8 +181,14 @@ fi
 if [ -n "$MAX_PRIORITY_LANE" ]; then
   EXTRA_ARGS+=(--max-priority-lane "$MAX_PRIORITY_LANE")
 fi
+if [ -n "$MIN_PROJECT_FILES" ]; then
+  EXTRA_ARGS+=(--min-project-files "$MIN_PROJECT_FILES")
+fi
 if [ -n "$MAX_PROJECT_FILES" ]; then
   EXTRA_ARGS+=(--max-project-files "$MAX_PROJECT_FILES")
+fi
+if [ -n "$BUILD_CHUNK_SIZE" ]; then
+  EXTRA_ARGS+=(--build-chunk-size "$BUILD_CHUNK_SIZE")
 fi
 
 echo "[spot-worker] Starting run_t0_corpus_worker.py (shard ${SHARD_INDEX}/${SHARD_COUNT}, drain=true)..."

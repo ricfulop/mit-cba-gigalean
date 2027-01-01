@@ -771,6 +771,7 @@ class ProductionGigaLeanRuntime:
         shard_count: int = 1,
         priority_lane: int | None = None,
         max_priority_lane: int | None = None,
+        min_project_files: int | None = None,
         max_project_files: int | None = None,
         skip_failed_same_sha: bool = True,
     ) -> list[dict[str, Any]]:
@@ -796,6 +797,7 @@ class ProductionGigaLeanRuntime:
             int(shard_count),
             priority_lane,
             max_priority_lane,
+            min_project_files,
             max_project_files,
             bool(skip_failed_same_sha),
         )
@@ -825,6 +827,7 @@ class ProductionGigaLeanRuntime:
                 repos_json_path=repos_json_p,
                 priority_lane=priority_lane,
                 max_priority_lane=max_priority_lane,
+                min_project_files=min_project_files,
                 max_project_files=max_project_files,
                 skip_failed_same_sha=skip_failed_same_sha,
             )
@@ -2407,6 +2410,10 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
             max_priority_lane_q: int | None = None
             if raw_max_pl is not None and str(raw_max_pl).strip() != "":
                 max_priority_lane_q = _clamp_int(raw_max_pl, 2, 0, 3)
+            raw_min_files = q1("min_project_files")
+            min_project_files_q: int | None = None
+            if raw_min_files is not None and str(raw_min_files).strip() != "":
+                min_project_files_q = _clamp_int(raw_min_files, 1, 1, 1000000)
             raw_max_files = q1("max_project_files")
             max_project_files_q: int | None = None
             if raw_max_files is not None and str(raw_max_files).strip() != "":
@@ -2422,6 +2429,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 shard_count=shard_count_q,
                 priority_lane=priority_lane_q,
                 max_priority_lane=max_priority_lane_q,
+                min_project_files=min_project_files_q,
                 max_project_files=max_project_files_q,
                 skip_failed_same_sha=skip_failed_q,
             )
@@ -2435,6 +2443,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                         "shard_count": shard_count_q,
                         "priority_lane": priority_lane_q,
                         "max_priority_lane": max_priority_lane_q,
+                        "min_project_files": min_project_files_q,
                         "max_project_files": max_project_files_q,
                         "queue": queue,
                     }

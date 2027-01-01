@@ -33,7 +33,7 @@ import subprocess
 import tempfile
 import threading
 import time
-from typing import Any, Iterable
+from typing import Any, Callable, Iterable
 
 from .common import utcnow_iso
 from .ed25519 import (
@@ -70,7 +70,7 @@ T0_RECEIPTS_SCHEMA_VERSION = 1
 
 # Bump whenever a systemic verifier/pool-seeding fix ships so previously failed
 # `(repo, project_root, head_sha)` runs automatically re-enter the queue once.
-T0_VERIFIER_STRATEGY_VERSION = "v5-lake-cache-bin-audit"
+T0_VERIFIER_STRATEGY_VERSION = "v6-stream-giant-cc"
 DEFAULT_FAILED_RETRY_HOURS = 168.0
 DEFAULT_GIANT_PROJECT_FILE_THRESHOLD = 2000
 DEFAULT_LANE2_BUILD_CHUNK_SIZE = 128
@@ -2347,6 +2347,7 @@ def select_unverified_t0_work_queue(
     repos_json_path: Path | None = None,
     priority_lane: int | None = None,
     max_priority_lane: int | None = None,
+    min_project_files: int | None = None,
     max_project_files: int | None = None,
     skip_failed_same_sha: bool = True,
     failed_retry_hours: float | None = None,
@@ -2472,6 +2473,9 @@ def select_unverified_t0_work_queue(
         if toolchain:
             lp_where.append("lp.lean_toolchain = ?")
             lp_params.append(toolchain.strip())
+        if min_project_files is not None and int(min_project_files) > 0:
+            lp_where.append("lp.t0_eligible_files >= ?")
+            lp_params.append(int(min_project_files))
         if max_project_files is not None and int(max_project_files) > 0:
             lp_where.append("lp.t0_eligible_files <= ?")
             lp_params.append(int(max_project_files))
@@ -2672,6 +2676,8 @@ def verify_lake_project_t0(
     use_header_snapshots: bool = True,
     extra_header_snapshots: dict[str, Path] | None = None,
     build_chunk_size: int | None = None,
+    on_chunk_receipts: Callable[[list[dict[str, Any]]], None] | None = None,
+    stop_event: threading.Event | None = None,
 ) -> dict[str, Any]:
     """Run T0 kernel verification on one Lake project inside `repo_dir` and record per-cone receipts.
 
@@ -2869,9 +2875,9 @@ def verify_lake_project_t0(
     ) -> dict[str, Any]:
         nonlocal pool_hit, cslib_pool_hit, effective_mrev
         from .t0_pools import (
+            find_or_restore_gcs_pool_for_toolchain,
             find_ready_cslib_pool_dir,
             find_ready_pool_dir,
-            find_ready_pool_for_toolchain,
             list_pool_header_snapshots,
             prefetch_manifest_packages,
             seed_workspace_from_cslib_pool,
@@ -2893,7 +2899,12 @@ def verify_lake_project_t0(
             if effective_mrev:
                 ready_dir = find_ready_pool_dir(t0_db_path, pools_dir, lean_toolchain=tc_norm, mathlib_rev=effective_mrev)
             if ready_dir is None and not effective_mrev and (uses_mathlib or uses_cslib):
-                match = find_ready_pool_for_toolchain(t0_db_path, pools_dir, lean_toolchain=tc_norm)
+                match = find_or_restore_gcs_pool_for_toolchain(
+                    t0_db_path,
+                    pools_dir,
+                    lean_toolchain=tc_norm,
+                    timeout_s=min(240.0, float(timeout_s)),
+                )
                 if match is not None:
                     ready_dir, matched_rev = match
                     effective_mrev = matched_rev
@@ -3034,14 +3045,270 @@ def verify_lake_project_t0(
             low = (out_txt or "").lower()
             return "compiled configuration is invalid" in low and "-r" in low
 
+        all_proj_mod_names = {str(f.get("module_name") or "").strip() for f in proj_files if f.get("module_name")}
+        verified_cached_mods = {
+            str(f.get("module_name") or "").strip()
+            for f in eligible_files
+            if f["cone_sha256"] in already_verified and f.get("module_name")
+        }
+
+        def _audit_and_sign_batch(
+            batch_files: list[tuple[dict[str, Any], str, Path]],
+            *,
+            audited_clean_mods: set[str],
+        ) -> tuple[list[dict[str, Any]], list[dict[str, Any]], int, int, str, str, bool]:
+            """Kernel-audit, Ed25519-sign, and validate a batch of newly built `.olean` files.
+
+            Returns `(all_rows, verified_rows, verified_cnt, rejected_cnt, receipt_blake3, err_summary, sig_fatal)`.
+            """
+            audit_script = proj_dir / "_gigalean_t0_audit.lean"
+            b_mod_names = list(dict.fromkeys(mn for _, mn, _ in batch_files))
+            b_audit_results: dict[str, dict[str, Any]] = {}
+            b_audit_err = ""
+            try:
+                audit_script.write_text(_render_kernel_audit_script(tc_norm), encoding="utf-8")
+                audit_batch_sz = max(1, DEFAULT_LANE2_AUDIT_CHUNK_SIZE)
+                for a_off in range(0, len(b_mod_names), audit_batch_sz):
+                    a_batch = b_mod_names[a_off : a_off + audit_batch_sz]
+                    # Never starve the axiom audit after a long build: guarantee at least 120s per batch.
+                    audit_timeout = max(120.0, min(240.0, float(timeout_s) - (time.perf_counter() - t_build_start) + 90.0))
+                    try:
+                        audit_proc = _run_offline_bwrap_command(
+                            ["lake", "env", "lean", "--run", audit_script.name, *a_batch],
+                            proj_dir=proj_dir,
+                            bwrap_ok=bwrap_ok,
+                            elan_home=elan_home,
+                            lean_num_threads=lean_num_threads,
+                            timeout_s=audit_timeout,
+                            toolchain=tc_norm,
+                        )
+                        batch_parsed = _parse_kernel_audit_output(audit_proc.stdout)
+                        if batch_parsed:
+                            b_audit_results.update(batch_parsed)
+                        elif not b_audit_err:
+                            b_audit_err = (audit_proc.stderr.strip() or audit_proc.stdout.strip() or "kernel audit returned no output")[:500]
+                    except subprocess.TimeoutExpired as exc:
+                        partial_out = exc.stdout.decode("utf-8", errors="replace") if isinstance(exc.stdout, bytes) else (exc.stdout or "")
+                        partial_parsed = _parse_kernel_audit_output(partial_out)
+                        if partial_parsed:
+                            b_audit_results.update(partial_parsed)
+                        if not b_audit_err:
+                            b_audit_err = "lane2 kernel axiom audit timed out"
+                        break
+            finally:
+                try:
+                    if audit_script.is_file():
+                        audit_script.unlink()
+                except OSError:
+                    pass
+
+            b_mod_clean: dict[str, bool] = {}
+            b_mod_reasons: dict[str, str] = {}
+            for _, mn, _ in batch_files:
+                ares = b_audit_results.get(mn)
+                if not ares:
+                    b_mod_clean[mn] = False
+                    b_mod_reasons[mn] = b_audit_err or f"missing kernel audit entry for {mn}"
+                    continue
+                if not ares.get("ok"):
+                    b_mod_clean[mn] = False
+                    b_mod_reasons[mn] = f"kernel audit error: {ares.get('error', 'unknown')}"
+                    continue
+                unsafes = list(ares.get("unsafe") or [])
+                extra_ax = sorted(set(ares.get("axioms") or []) - STANDARD_LEAN_AXIOMS)
+                if unsafes:
+                    b_mod_clean[mn] = False
+                    b_mod_reasons[mn] = f"unsafe declarations detected: {', '.join(unsafes[:8])}"
+                elif extra_ax:
+                    b_mod_clean[mn] = False
+                    b_mod_reasons[mn] = f"non-standard axioms detected: {', '.join(extra_ax[:8])}"
+                else:
+                    b_mod_clean[mn] = True
+
+            # Defense-in-depth: propagate rejection across local project imports (closes 0-decl aggregator files)
+            changed = True
+            while changed:
+                changed = False
+                for _, mn, _ in batch_files:
+                    if not b_mod_clean.get(mn):
+                        continue
+                    imps = (b_audit_results.get(mn) or {}).get("imports") or []
+                    for imp in imps:
+                        if (
+                            imp in all_proj_mod_names
+                            and imp not in verified_cached_mods
+                            and imp not in audited_clean_mods
+                            and not b_mod_clean.get(imp)
+                        ):
+                            b_mod_clean[mn] = False
+                            b_mod_reasons[mn] = f"imports unverified local module '{imp}'"
+                            changed = True
+                            break
+
+            for mn, is_ok in b_mod_clean.items():
+                if is_ok:
+                    audited_clean_mods.add(mn)
+
+            b_now_iso = utcnow_iso()
+            b_elapsed_ms = round((time.perf_counter() - t_start) * 1000.0, 2)
+            pfi: dict[str, str] = {}
+            union_axioms: set[str] = set()
+            clean_entries: list[tuple[dict[str, Any], str, str, list[str]]] = []
+            for f, mn, olean_p in batch_files:
+                if b_mod_clean.get(mn):
+                    rel_in_proj = _project_rel_path(f["path"], pr_norm)
+                    ohash = f"sha256:{_sha256_file(olean_p)}"
+                    pfi[rel_in_proj] = ohash
+                    f_axioms = list((b_audit_results.get(mn) or {}).get("axioms") or [])
+                    union_axioms.update(f_axioms)
+                    clean_entries.append((f, rel_in_proj, ohash, sorted(set(f_axioms)) or sorted(STANDARD_LEAN_AXIOMS)))
+
+            b_all_rows: list[dict[str, Any]] = []
+            b_verified_rows: list[dict[str, Any]] = []
+            b_ver_cnt = 0
+            b_rej_cnt = 0
+            b_rcpt_b3 = ""
+            b_pubkey = cached_pub or ""
+
+            if clean_entries:
+                sorted_union_ax = sorted(union_axioms) if union_axioms else sorted(STANDARD_LEAN_AXIOMS)
+                raw_receipt = {
+                    "schema_version": "gigalean-t0-kernel-v1",
+                    "mode": mode,
+                    "lane": lane2_name,
+                    "kernel_engine": "lean4-kernel-bwrap",
+                    "sandbox_backend": sandbox_backend,
+                    "lean_toolchain": tc_norm,
+                    "mathlib_rev": effective_mrev,
+                    "repo": full_name,
+                    "project_root": pr_norm,
+                    "head_sha": eff_sha,
+                    "files_audited": len(clean_entries),
+                    "forbidden_constructs_found": 0,
+                    "allowed_axioms": sorted_union_ax,
+                    "per_file_interfaces": pfi,
+                    "verified_at_utc": b_now_iso,
+                }
+                signed_receipt = sign_gigalean_receipt(raw_receipt, seed_hex)
+                b_pubkey = str(signed_receipt.get("ed25519_pubkey") or "")
+                b_rcpt_b3 = str(signed_receipt.get("receipt_blake3") or "")
+                _cache_pubkey(eff_state_dir, b_pubkey)
+
+                sig_ok, sig_err = verify_receipt_signature_cli(signed_receipt, expected_pubkey=b_pubkey)
+                if not sig_ok:
+                    return [], [], 0, len(batch_files), b_rcpt_b3, f"offline Ed25519 receipt verification failed: {sig_err}", True
+
+                for f, rel_in_proj, ohash, f_axioms in clean_entries:
+                    valid, val_errs = validate_receipt_soundness(
+                        signed_receipt,
+                        allowed_axioms=f_axioms,
+                        expected_file_rel=rel_in_proj,
+                        verify_signature=False,
+                    )
+                    if valid:
+                        b_ver_cnt += 1
+                        row_v = {
+                            "cone_sha256": f["cone_sha256"],
+                            "source_sha256": f["source_sha256"],
+                            "lean_toolchain": tc_norm,
+                            "mathlib_rev": effective_mrev,
+                            "manifest_deps_hash": manifest_hash,
+                            "status": "t0_verified",
+                            "interface_hash": ohash,
+                            "kernel_engine": "lean4-kernel-bwrap",
+                            "allowed_axioms": f_axioms,
+                            "forbidden_constructs": 0,
+                            "receipt_blake3": b_rcpt_b3,
+                            "ed25519_pubkey": b_pubkey,
+                            "ed25519_signature": str(signed_receipt.get("ed25519_signature") or ""),
+                            "receipt_verified": True,
+                            "receipt": signed_receipt,
+                            "turbo_lean_version": tl_ver,
+                            "sandbox_backend": sandbox_backend,
+                            "lane": lane2_name,
+                            "source_repo": full_name,
+                            "source_path": f["path"],
+                            "source_head_sha": eff_sha,
+                            "elapsed_ms": b_elapsed_ms,
+                            "error_summary": "",
+                            "verified_at_utc": b_now_iso,
+                        }
+                        b_all_rows.append(row_v)
+                        b_verified_rows.append(row_v)
+                    else:
+                        b_rej_cnt += 1
+                        b_all_rows.append(
+                            {
+                                "cone_sha256": f["cone_sha256"],
+                                "source_sha256": f["source_sha256"],
+                                "lean_toolchain": tc_norm,
+                                "mathlib_rev": effective_mrev,
+                                "manifest_deps_hash": manifest_hash,
+                                "status": "t0_rejected",
+                                "kernel_engine": "lean4-kernel-bwrap",
+                                "receipt_blake3": b_rcpt_b3,
+                                "ed25519_pubkey": b_pubkey,
+                                "turbo_lean_version": tl_ver,
+                                "sandbox_backend": sandbox_backend,
+                                "lane": lane2_name,
+                                "source_repo": full_name,
+                                "source_path": f["path"],
+                                "source_head_sha": eff_sha,
+                                "elapsed_ms": b_elapsed_ms,
+                                "error_summary": "; ".join(val_errs)[:600],
+                                "verified_at_utc": b_now_iso,
+                            }
+                        )
+
+            for f, mn, _ in batch_files:
+                if not b_mod_clean.get(mn):
+                    b_rej_cnt += 1
+                    b_all_rows.append(
+                        {
+                            "cone_sha256": f["cone_sha256"],
+                            "source_sha256": f["source_sha256"],
+                            "lean_toolchain": tc_norm,
+                            "mathlib_rev": effective_mrev,
+                            "manifest_deps_hash": manifest_hash,
+                            "status": "t0_rejected",
+                            "kernel_engine": "lean4-kernel-bwrap",
+                            "turbo_lean_version": tl_ver,
+                            "sandbox_backend": sandbox_backend,
+                            "lane": lane2_name,
+                            "source_repo": full_name,
+                            "source_path": f["path"],
+                            "source_head_sha": eff_sha,
+                            "elapsed_ms": b_elapsed_ms,
+                            "error_summary": b_mod_reasons.get(mn, "kernel axiom audit rejected")[:600],
+                            "verified_at_utc": b_now_iso,
+                        }
+                    )
+
+            err_out = ""
+            if b_ver_cnt == 0:
+                err_out = next((r["error_summary"] for r in b_all_rows if r.get("error_summary")), b_audit_err)
+            return b_all_rows, b_verified_rows, b_ver_cnt, b_rej_cnt, b_rcpt_b3, err_out, False
+
         # Execute offline `lake build --offline <mods>` inside strict bwrap --unshare-all.
         # For large/giant projects (> eff_chunk_size targets), run topological bottom-up batches
-        # with reserved audit time so giant repos verify incrementally instead of hitting E2BIG/timeout.
+        # with reserved audit time (and optional streaming per-chunk audit/sign/push so giant
+        # multi-hour repos persist verified cones every chunk without losing progress on preemption).
         build_timed_out = False
         build_proc: subprocess.CompletedProcess[str] | None = None
         chunked_mode = len(target_mods) > eff_chunk_size
+        streaming_enabled = chunked_mode and (on_chunk_receipts is not None)
         chunked_partial = False
         attempted_mods: set[str] = set()
+        stream_processed_mods: set[str] = set()
+        stream_audited_clean: set[str] = set()
+        stream_pending_files: list[tuple[dict[str, Any], str, Path]] = []
+        stream_pending_mods: set[str] = set()
+        stream_verified_cnt = 0
+        stream_rejected_cnt = 0
+        stream_last_rcpt = ""
+        stream_last_err = ""
+        stream_sig_fatal: tuple[str, str] | None = None
+        stream_any_built = False
 
         if not chunked_mode:
             attempted_mods.update(target_mods)
@@ -3174,8 +3441,87 @@ def verify_lake_project_t0(
             use_offline_flag = True
             use_snaps_chunk = bool(active_snapshots)
             consecutive_zero_progress = 0
+            max_zero_progress = 8 if len(target_mods) > 1000 else 3
+
+            uncached_by_mod: dict[str, list[dict[str, Any]]] = {}
+            local_imports_map: dict[str, list[str]] = {}
+            if streaming_enabled:
+                for f in uncached_eligible:
+                    mn = str(f.get("module_name") or "").strip()
+                    if mn:
+                        uncached_by_mod.setdefault(mn, []).append(f)
+                        local_imports_map[mn] = [
+                            str(im).strip()
+                            for im in (f.get("imports") or [])
+                            if str(im).strip() in all_proj_mod_names
+                        ]
+
+            def _harvest_chunk_built(seed_mods: list[str]) -> None:
+                nonlocal stream_any_built
+                if not streaming_enabled or not seed_mods:
+                    return
+                # Walk local import closure of `seed_mods` (O(chunk_size) stat calls, never O(300K))
+                visited: set[str] = set()
+                stack = list(seed_mods)
+                ordered_cands: list[str] = []
+                while stack:
+                    m = stack.pop()
+                    if m in visited or m in stream_processed_mods or m in stream_pending_mods:
+                        continue
+                    visited.add(m)
+                    ordered_cands.append(m)
+                    for imp in local_imports_map.get(m, ()):
+                        if imp not in visited and imp in uncached_by_mod:
+                            stack.append(imp)
+                for m in ordered_cands:
+                    files_m = uncached_by_mod.get(m)
+                    if not files_m:
+                        continue
+                    ol = _locate_built_olean(proj_dir, m)
+                    if ol is not None:
+                        stream_pending_mods.add(m)
+                        stream_any_built = True
+                        for fm in files_m:
+                            stream_pending_files.append((fm, m, ol))
+
+            def _flush_stream_pending(*, force: bool = False) -> None:
+                nonlocal stream_verified_cnt, stream_rejected_cnt, stream_last_rcpt, stream_last_err, stream_sig_fatal
+                if not streaming_enabled or not stream_pending_files:
+                    return
+                if not force and len(stream_pending_files) < eff_chunk_size:
+                    return
+                to_flush = list(stream_pending_files)
+                stream_pending_files.clear()
+                stream_processed_mods.update(stream_pending_mods)
+                stream_pending_mods.clear()
+                b_all, b_ver, v_d, r_d, b_rcpt, b_err, sig_fatal = _audit_and_sign_batch(
+                    to_flush,
+                    audited_clean_mods=stream_audited_clean,
+                )
+                if sig_fatal:
+                    stream_sig_fatal = (b_rcpt, b_err)
+                    return
+                if persist and b_all:
+                    init_t0_receipts_db(t0_db_path)
+                    record_cone_receipts(t0_db_path, b_all)
+                stream_verified_cnt += v_d
+                stream_rejected_cnt += r_d
+                if b_rcpt:
+                    stream_last_rcpt = b_rcpt
+                if b_err and not stream_last_err:
+                    stream_last_err = b_err
+                if b_ver and on_chunk_receipts is not None:
+                    try:
+                        on_chunk_receipts(b_ver)
+                    except Exception:
+                        pass
 
             for chunk_off in range(0, len(target_mods), eff_chunk_size):
+                if stop_event is not None and stop_event.is_set():
+                    chunked_partial = True
+                    break
+                if stream_sig_fatal is not None:
+                    break
                 rem_build = build_deadline - time.perf_counter()
                 if rem_build <= 5.0:
                     build_timed_out = True
@@ -3184,6 +3530,9 @@ def verify_lake_project_t0(
                 raw_chunk = target_mods[chunk_off : chunk_off + eff_chunk_size]
                 pending_chunk = [m for m in raw_chunk if _locate_built_olean(proj_dir, m) is None]
                 if not pending_chunk:
+                    if streaming_enabled:
+                        _harvest_chunk_built(raw_chunk)
+                        _flush_stream_pending(force=False)
                     continue
                 attempted_mods.update(pending_chunk)
                 chunk_cmd = ["lake", "build", *(["--offline"] if use_offline_flag else []), *pending_chunk]
@@ -3305,17 +3654,160 @@ def verify_lake_project_t0(
                         build_proc = c_proc
 
                     newly_built = sum(1 for m in pending_chunk if _locate_built_olean(proj_dir, m) is not None)
+                    if streaming_enabled:
+                        _harvest_chunk_built(raw_chunk)
+                        _flush_stream_pending(force=False)
+                        if stream_sig_fatal is not None:
+                            break
                     if newly_built > 0 or c_proc.returncode == 0:
                         consecutive_zero_progress = 0
                     else:
                         consecutive_zero_progress += 1
-                        if consecutive_zero_progress >= 3:
+                        if consecutive_zero_progress >= max_zero_progress:
                             chunked_partial = (chunk_off + eff_chunk_size) < len(target_mods)
                             break
                 except subprocess.TimeoutExpired:
+                    if streaming_enabled:
+                        _harvest_chunk_built(raw_chunk)
                     build_timed_out = True
                     chunked_partial = True
                     break
+
+            if streaming_enabled and stream_sig_fatal is None:
+                if (len(uncached_eligible) <= 10000 or not stream_any_built) and not (stop_event is not None and stop_event.is_set()):
+                    for f in uncached_eligible:
+                        mn = str(f.get("module_name") or "").strip()
+                        if not mn or mn in stream_processed_mods or mn in stream_pending_mods:
+                            continue
+                        ol = _locate_built_olean(proj_dir, mn)
+                        if ol is not None:
+                            stream_pending_mods.add(mn)
+                            stream_any_built = True
+                            for fm in uncached_by_mod.get(mn, [f]):
+                                stream_pending_files.append((fm, mn, ol))
+                _flush_stream_pending(force=True)
+
+        if streaming_enabled:
+            if stream_sig_fatal is not None:
+                f_rcpt, f_err = stream_sig_fatal
+                return _finish(
+                    "t0_rejected",
+                    cached_cnt=cached_cnt,
+                    rejected_cnt=len(uncached_eligible),
+                    pool_hit=pool_hit,
+                    cslib_pool_hit=cslib_pool_hit,
+                    receipt_blake3=f_rcpt,
+                    error_summary=f_err,
+                    lane_override=lane2_name,
+                )
+            now_iso = utcnow_iso()
+            elapsed_ms = round((time.perf_counter() - t_start) * 1000.0, 2)
+            if not stream_any_built:
+                if build_timed_out:
+                    err_msg = f"lane2 lake build timed out after {int(timeout_s)}s"
+                    fail_st = "t0_timeout"
+                else:
+                    raw_err = ""
+                    if build_proc is not None:
+                        raw_err = _extract_lake_build_error(build_proc.stdout, build_proc.stderr, max_chars=520)
+                    err_msg = (raw_err or "lane2 lake build produced no .olean outputs")[:600]
+                    if fallback_reason and len(err_msg) < 420:
+                        err_msg = f"{err_msg} (after lane1 fallback: {fallback_reason[:120]})"
+                    fail_st = "t0_build_error"
+                fail_rows = [
+                    {
+                        "cone_sha256": f["cone_sha256"],
+                        "source_sha256": f["source_sha256"],
+                        "lean_toolchain": tc_norm,
+                        "mathlib_rev": effective_mrev,
+                        "manifest_deps_hash": manifest_hash,
+                        "status": fail_st,
+                        "kernel_engine": "lean4-kernel-bwrap",
+                        "turbo_lean_version": tl_ver,
+                        "sandbox_backend": sandbox_backend,
+                        "lane": lane2_name,
+                        "source_repo": full_name,
+                        "source_path": f["path"],
+                        "source_head_sha": eff_sha,
+                        "elapsed_ms": elapsed_ms,
+                        "error_summary": err_msg,
+                        "verified_at_utc": now_iso,
+                    }
+                    for f in uncached_eligible
+                ]
+                return _finish(
+                    fail_st,
+                    cached_cnt=cached_cnt,
+                    failed_cnt=len(uncached_eligible),
+                    pool_hit=pool_hit,
+                    cslib_pool_hit=cslib_pool_hit,
+                    error_summary=err_msg,
+                    receipts_written=fail_rows,
+                    lane_override=lane2_name,
+                )
+
+            unbuilt_fail_rows: list[dict[str, Any]] = []
+            failed_cnt = 0
+            build_err_tail = ""
+            if build_timed_out:
+                build_err_tail = f"partial timeout after {int(timeout_s)}s"
+            elif build_proc is not None:
+                build_err_tail = (build_proc.stderr.strip() or build_proc.stdout.strip())[-300:]
+            skip_unattempted_rows = (chunked_partial or len(uncached_eligible) > 10000) and stream_verified_cnt > 0
+            for f in uncached_eligible:
+                mn = str(f.get("module_name") or "").strip()
+                if mn and mn in stream_processed_mods:
+                    continue
+                if skip_unattempted_rows and mn and mn not in attempted_mods:
+                    continue
+                failed_cnt += 1
+                unbuilt_fail_rows.append(
+                    {
+                        "cone_sha256": f["cone_sha256"],
+                        "source_sha256": f["source_sha256"],
+                        "lean_toolchain": tc_norm,
+                        "mathlib_rev": effective_mrev,
+                        "manifest_deps_hash": manifest_hash,
+                        "status": "t0_timeout" if build_timed_out else "t0_build_error",
+                        "kernel_engine": "lean4-kernel-bwrap",
+                        "turbo_lean_version": tl_ver,
+                        "sandbox_backend": sandbox_backend,
+                        "lane": lane2_name,
+                        "source_repo": full_name,
+                        "source_path": f["path"],
+                        "source_head_sha": eff_sha,
+                        "elapsed_ms": elapsed_ms,
+                        "error_summary": (build_err_tail or "module .olean not built")[:600],
+                        "verified_at_utc": now_iso,
+                    }
+                )
+            run_status = (
+                "t0_verified"
+                if stream_verified_cnt > 0
+                else ("t0_rejected" if stream_rejected_cnt > 0 else "t0_build_error")
+            )
+            err_sum = ""
+            if stream_verified_cnt == 0:
+                err_sum = stream_last_err or (
+                    unbuilt_fail_rows[0]["error_summary"]
+                    if unbuilt_fail_rows
+                    else "lane2 verification produced 0 verified cones"
+                )
+            return _finish(
+                run_status,
+                cached_cnt=cached_cnt,
+                verified_cnt=stream_verified_cnt,
+                rejected_cnt=stream_rejected_cnt,
+                failed_cnt=failed_cnt,
+                pool_hit=pool_hit,
+                cslib_pool_hit=cslib_pool_hit,
+                receipt_blake3=stream_last_rcpt,
+                error_summary=err_sum,
+                receipts_written=unbuilt_fail_rows,
+                lane_override=lane2_name,
+                header_snapshot_hits=snap_stats.get("hits", 0),
+                header_snapshot_misses=snap_stats.get("misses", 0),
+            )
 
         # Discover every uncached_eligible file whose .olean was freshly produced by the kernel
         built_files: list[tuple[dict[str, Any], str, Path]] = []
@@ -3375,240 +3867,23 @@ def verify_lake_project_t0(
                 lane_override=lane2_name,
             )
 
-        # Kernel-level transitive axiom & unsafe audit inside the same offline bwrap sandbox
-        # using importModules (trustLevel := 0) (loadExts := false) (zero untrusted initializers!)
-        audit_script = proj_dir / "_gigalean_t0_audit.lean"
-        built_mod_names = list(dict.fromkeys(mn for _, mn, _ in built_files))
-        audit_results: dict[str, dict[str, Any]] = {}
-        audit_err_summary = ""
-        try:
-            audit_script.write_text(_render_kernel_audit_script(tc_norm), encoding="utf-8")
-            audit_batch_sz = max(1, DEFAULT_LANE2_AUDIT_CHUNK_SIZE)
-            for a_off in range(0, len(built_mod_names), audit_batch_sz):
-                a_batch = built_mod_names[a_off : a_off + audit_batch_sz]
-                # Never starve the axiom audit after a long build: guarantee at least 120s per batch.
-                audit_timeout = max(120.0, min(240.0, float(timeout_s) - (time.perf_counter() - t_build_start) + 90.0))
-                try:
-                    audit_proc = _run_offline_bwrap_command(
-                        ["lake", "env", "lean", "--run", audit_script.name, *a_batch],
-                        proj_dir=proj_dir,
-                        bwrap_ok=bwrap_ok,
-                        elan_home=elan_home,
-                        lean_num_threads=lean_num_threads,
-                        timeout_s=audit_timeout,
-                        toolchain=tc_norm,
-                    )
-                    batch_parsed = _parse_kernel_audit_output(audit_proc.stdout)
-                    if batch_parsed:
-                        audit_results.update(batch_parsed)
-                    elif not audit_err_summary:
-                        audit_err_summary = (audit_proc.stderr.strip() or audit_proc.stdout.strip() or "kernel audit returned no output")[:500]
-                except subprocess.TimeoutExpired as exc:
-                    partial_out = exc.stdout.decode("utf-8", errors="replace") if isinstance(exc.stdout, bytes) else (exc.stdout or "")
-                    partial_parsed = _parse_kernel_audit_output(partial_out)
-                    if partial_parsed:
-                        audit_results.update(partial_parsed)
-                    if not audit_err_summary:
-                        audit_err_summary = "lane2 kernel axiom audit timed out"
-                    break
-        finally:
-            try:
-                if audit_script.is_file():
-                    audit_script.unlink()
-            except OSError:
-                pass
+        receipts_out, _ver_rows, verified_cnt, rejected_cnt, rcpt_b3, batch_err_sum, sig_fatal = _audit_and_sign_batch(
+            built_files,
+            audited_clean_mods=set(),
+        )
+        if sig_fatal:
+            return _finish(
+                "t0_rejected",
+                cached_cnt=cached_cnt,
+                rejected_cnt=len(uncached_eligible),
+                pool_hit=pool_hit,
+                cslib_pool_hit=cslib_pool_hit,
+                receipt_blake3=rcpt_b3,
+                error_summary=batch_err_sum,
+                lane_override=lane2_name,
+            )
 
-        # Classify each built module fail-closed (strict standard axioms, zero unsafe)
-        all_proj_mod_names = {str(f.get("module_name") or "").strip() for f in proj_files if f.get("module_name")}
-        verified_cached_mods = {
-            str(f.get("module_name") or "").strip()
-            for f in eligible_files
-            if f["cone_sha256"] in already_verified and f.get("module_name")
-        }
-
-        mod_clean: dict[str, bool] = {}
-        mod_reasons: dict[str, str] = {}
-        for _, mn, _ in built_files:
-            ares = audit_results.get(mn)
-            if not ares:
-                mod_clean[mn] = False
-                mod_reasons[mn] = audit_err_summary or f"missing kernel audit entry for {mn}"
-                continue
-            if not ares.get("ok"):
-                mod_clean[mn] = False
-                mod_reasons[mn] = f"kernel audit error: {ares.get('error', 'unknown')}"
-                continue
-            unsafes = list(ares.get("unsafe") or [])
-            extra_ax = sorted(set(ares.get("axioms") or []) - STANDARD_LEAN_AXIOMS)
-            if unsafes:
-                mod_clean[mn] = False
-                mod_reasons[mn] = f"unsafe declarations detected: {', '.join(unsafes[:8])}"
-            elif extra_ax:
-                mod_clean[mn] = False
-                mod_reasons[mn] = f"non-standard axioms detected: {', '.join(extra_ax[:8])}"
-            else:
-                mod_clean[mn] = True
-
-        # Defense-in-depth: propagate rejection across local project imports (closes 0-decl aggregator files)
-        changed = True
-        while changed:
-            changed = False
-            for _, mn, _ in built_files:
-                if not mod_clean.get(mn):
-                    continue
-                imps = (audit_results.get(mn) or {}).get("imports") or []
-                for imp in imps:
-                    if imp in all_proj_mod_names and imp not in verified_cached_mods and not mod_clean.get(imp):
-                        mod_clean[mn] = False
-                        mod_reasons[mn] = f"imports unverified local module '{imp}'"
-                        changed = True
-                        break
-
-        # Build canonical project receipt for all clean built files and sign with RFC 8032 Ed25519
-        pfi: dict[str, str] = {}
-        union_axioms: set[str] = set()
-        clean_entries: list[tuple[dict[str, Any], str, str, list[str]]] = []
-        for f, mn, olean_p in built_files:
-            if mod_clean.get(mn):
-                rel_in_proj = _project_rel_path(f["path"], pr_norm)
-                ohash = f"sha256:{_sha256_file(olean_p)}"
-                pfi[rel_in_proj] = ohash
-                f_axioms = list((audit_results.get(mn) or {}).get("axioms") or [])
-                union_axioms.update(f_axioms)
-                clean_entries.append((f, rel_in_proj, ohash, sorted(set(f_axioms)) or sorted(STANDARD_LEAN_AXIOMS)))
-
-        receipts_out: list[dict[str, Any]] = []
-        verified_cnt = 0
-        rejected_cnt = 0
         failed_cnt = 0
-        signed_receipt: dict[str, Any] | None = None
-        rcpt_b3 = ""
-        pubkey = cached_pub or ""
-
-        if clean_entries:
-            sorted_union_ax = sorted(union_axioms) if union_axioms else sorted(STANDARD_LEAN_AXIOMS)
-            raw_receipt = {
-                "schema_version": "gigalean-t0-kernel-v1",
-                "mode": mode,
-                "lane": lane2_name,
-                "kernel_engine": "lean4-kernel-bwrap",
-                "sandbox_backend": sandbox_backend,
-                "lean_toolchain": tc_norm,
-                "mathlib_rev": effective_mrev,
-                "repo": full_name,
-                "project_root": pr_norm,
-                "head_sha": eff_sha,
-                "files_audited": len(clean_entries),
-                "forbidden_constructs_found": 0,
-                "allowed_axioms": sorted_union_ax,
-                "per_file_interfaces": pfi,
-                "verified_at_utc": now_iso,
-            }
-            signed_receipt = sign_gigalean_receipt(raw_receipt, seed_hex)
-            pubkey = str(signed_receipt.get("ed25519_pubkey") or "")
-            rcpt_b3 = str(signed_receipt.get("receipt_blake3") or "")
-            _cache_pubkey(eff_state_dir, pubkey)
-
-            sig_ok, sig_err = verify_receipt_signature_cli(signed_receipt, expected_pubkey=pubkey)
-            if not sig_ok:
-                return _finish(
-                    "t0_rejected",
-                    cached_cnt=cached_cnt,
-                    rejected_cnt=len(uncached_eligible),
-                    pool_hit=pool_hit,
-                    cslib_pool_hit=cslib_pool_hit,
-                    receipt_blake3=rcpt_b3,
-                    error_summary=f"offline Ed25519 receipt verification failed: {sig_err}",
-                    lane_override=lane2_name,
-                )
-
-            for f, rel_in_proj, ohash, f_axioms in clean_entries:
-                valid, val_errs = validate_receipt_soundness(
-                    signed_receipt,
-                    allowed_axioms=f_axioms,
-                    expected_file_rel=rel_in_proj,
-                    verify_signature=False,
-                )
-                if valid:
-                    verified_cnt += 1
-                    receipts_out.append(
-                        {
-                            "cone_sha256": f["cone_sha256"],
-                            "source_sha256": f["source_sha256"],
-                            "lean_toolchain": tc_norm,
-                            "mathlib_rev": effective_mrev,
-                            "manifest_deps_hash": manifest_hash,
-                            "status": "t0_verified",
-                            "interface_hash": ohash,
-                            "kernel_engine": "lean4-kernel-bwrap",
-                            "allowed_axioms": f_axioms,
-                            "forbidden_constructs": 0,
-                            "receipt_blake3": rcpt_b3,
-                            "ed25519_pubkey": pubkey,
-                            "ed25519_signature": str(signed_receipt.get("ed25519_signature") or ""),
-                            "receipt_verified": True,
-                            "receipt": signed_receipt,
-                            "turbo_lean_version": tl_ver,
-                            "sandbox_backend": sandbox_backend,
-                            "lane": lane2_name,
-                            "source_repo": full_name,
-                            "source_path": f["path"],
-                            "source_head_sha": eff_sha,
-                            "elapsed_ms": elapsed_ms,
-                            "error_summary": "",
-                            "verified_at_utc": now_iso,
-                        }
-                    )
-                else:
-                    rejected_cnt += 1
-                    receipts_out.append(
-                        {
-                            "cone_sha256": f["cone_sha256"],
-                            "source_sha256": f["source_sha256"],
-                            "lean_toolchain": tc_norm,
-                            "mathlib_rev": effective_mrev,
-                            "manifest_deps_hash": manifest_hash,
-                            "status": "t0_rejected",
-                            "kernel_engine": "lean4-kernel-bwrap",
-                            "receipt_blake3": rcpt_b3,
-                            "ed25519_pubkey": pubkey,
-                            "turbo_lean_version": tl_ver,
-                            "sandbox_backend": sandbox_backend,
-                            "lane": lane2_name,
-                            "source_repo": full_name,
-                            "source_path": f["path"],
-                            "source_head_sha": eff_sha,
-                            "elapsed_ms": elapsed_ms,
-                            "error_summary": "; ".join(val_errs)[:600],
-                            "verified_at_utc": now_iso,
-                        }
-                    )
-
-        # Record rejected built modules (failed kernel axiom/unsafe gate)
-        for f, mn, _ in built_files:
-            if not mod_clean.get(mn):
-                rejected_cnt += 1
-                receipts_out.append(
-                    {
-                        "cone_sha256": f["cone_sha256"],
-                        "source_sha256": f["source_sha256"],
-                        "lean_toolchain": tc_norm,
-                        "mathlib_rev": effective_mrev,
-                        "manifest_deps_hash": manifest_hash,
-                        "status": "t0_rejected",
-                        "kernel_engine": "lean4-kernel-bwrap",
-                        "turbo_lean_version": tl_ver,
-                        "sandbox_backend": sandbox_backend,
-                        "lane": lane2_name,
-                        "source_repo": full_name,
-                        "source_path": f["path"],
-                        "source_head_sha": eff_sha,
-                        "elapsed_ms": elapsed_ms,
-                        "error_summary": mod_reasons.get(mn, "kernel axiom audit rejected")[:600],
-                        "verified_at_utc": now_iso,
-                    }
-                )
-
         # Record unbuilt modules (partial build failure).
         # In chunked mode when we already verified some cones and stopped due to the time budget,
         # avoid flooding `t0_cone_receipts` / HTTP receipt uploads with hundreds of thousands of
@@ -3649,7 +3924,7 @@ def verify_lake_project_t0(
         run_status = "t0_verified" if verified_cnt > 0 else ("t0_rejected" if rejected_cnt > 0 else "t0_build_error")
         err_sum = ""
         if verified_cnt == 0:
-            err_sum = next((r["error_summary"] for r in receipts_out if r.get("error_summary")), "lane2 verification produced 0 verified cones")
+            err_sum = next((r["error_summary"] for r in receipts_out if r.get("error_summary")), batch_err_sum or "lane2 verification produced 0 verified cones")
         return _finish(
             run_status,
             cached_cnt=cached_cnt,
@@ -3808,7 +4083,7 @@ def verify_lake_project_t0(
 
             if not ci_ok or not receipt_path.is_file():
                 err_msg = str(ci_raw.get("error") or ci_proc.stderr.strip() or ci_proc.stdout.strip() or "ci-verify failed")[:600]
-                if _should_fallback_to_lane2(err_msg) and not hygiene_rejected_rels:
+                if _should_fallback_to_lane2(err_msg):
                     return _run_lane2_kernel_bwrap(
                         lane2_name="lane2_kernel_bwrap",
                         prefetched_already=True,

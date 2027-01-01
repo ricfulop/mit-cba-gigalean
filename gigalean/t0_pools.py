@@ -824,6 +824,113 @@ def find_ready_pool_for_toolchain(
     return None
 
 
+_GCS_POOL_INDEX_LOCK = threading.Lock()
+_GCS_POOL_INDEX_CACHE: dict[tuple[str, str], tuple[float, list[str]]] = {}
+
+
+def _list_gcs_pool_meta_uris(
+    base_uri: str,
+    *,
+    platform_tag: str | None = None,
+    ttl_s: float = 180.0,
+) -> list[str]:
+    """List `<base_uri>/v1/<platform>/*.meta.json` with a short in-process TTL cache."""
+    plat = (platform_tag or _pool_cache_platform_tag()).strip()
+    ckey = (base_uri.rstrip("/"), plat)
+    now = time.monotonic()
+    with _GCS_POOL_INDEX_LOCK:
+        cached = _GCS_POOL_INDEX_CACHE.get(ckey)
+        if cached is not None and (now - cached[0]) < ttl_s:
+            return list(cached[1])
+    env = _build_env({"CLOUDSDK_CORE_DISABLE_PROMPTS": "1"})
+    cli = _find_gcs_cli(env)
+    if cli is None:
+        return []
+    cli_kind, cli_bin = cli
+    prefix_glob = f"{base_uri.rstrip('/')}/v1/{plat}/*.meta.json"
+    cmd = [cli_bin, "storage", "ls", prefix_glob] if cli_kind == "gcloud" else [cli_bin, "ls", prefix_glob]
+    try:
+        proc = subprocess.run(cmd, env=env, capture_output=True, text=True, timeout=20.0)
+    except (subprocess.TimeoutExpired, OSError):
+        return []
+    uris = [ln.strip() for ln in (proc.stdout or "").splitlines() if ln.strip().endswith(".meta.json")]
+    with _GCS_POOL_INDEX_LOCK:
+        _GCS_POOL_INDEX_CACHE[ckey] = (time.monotonic(), uris)
+    return list(uris)
+
+
+def find_or_restore_gcs_pool_for_toolchain(
+    t0_db_path: Path,
+    pools_dir: Path,
+    *,
+    lean_toolchain: str,
+    gcs_cache_uri: str | None = None,
+    timeout_s: float = 240.0,
+) -> tuple[Path, str] | None:
+    """Find a local ready Mathlib pool for `lean_toolchain`, or restore one from GCS if available.
+
+    Used for manifest-less repos (`mathlib_rev=None`) that declare `require mathlib` in their
+    lakefile so offline bwrap builds can seed a compatible pre-warmed Mathlib pool without hitting GitHub.
+    """
+    local_hit = find_ready_pool_for_toolchain(t0_db_path, pools_dir, lean_toolchain=lean_toolchain)
+    if local_hit is not None:
+        return local_hit
+    tc_norm = normalize_toolchain_id(lean_toolchain)
+    if not tc_norm:
+        return None
+    try:
+        eff_gcs = resolve_t0_pool_gcs_uri(gcs_cache_uri)
+    except ValueError:
+        return None
+    if not eff_gcs:
+        return None
+    tc_slug = "".join(ch if ch.isalnum() or ch in "._-" else "_" for ch in tc_norm).strip("_")[:48]
+    if not tc_slug:
+        return None
+    meta_uris = _list_gcs_pool_meta_uris(eff_gcs)
+    cand_uri = ""
+    for uri in meta_uris:
+        fname = uri.rsplit("/", 1)[-1]
+        if fname.startswith(f"{tc_slug}__") and "__cslib_" not in fname:
+            cand_uri = uri
+            break
+    if not cand_uri:
+        return None
+    env = _build_env({"CLOUDSDK_CORE_DISABLE_PROMPTS": "1"})
+    cli = _find_gcs_cli(env)
+    if cli is None:
+        return None
+    cli_kind, cli_bin = cli
+    cat_cmd = [cli_bin, "storage", "cat", cand_uri] if cli_kind == "gcloud" else [cli_bin, "cat", cand_uri]
+    try:
+        proc = subprocess.run(cat_cmd, env=env, capture_output=True, text=True, timeout=20.0)
+    except (subprocess.TimeoutExpired, OSError):
+        return None
+    if proc.returncode != 0 or not proc.stdout.strip():
+        return None
+    try:
+        meta = json.loads(proc.stdout)
+    except json.JSONDecodeError:
+        return None
+    mrev = str(meta.get("mathlib_rev") or "").strip().lower()
+    if not mrev:
+        return None
+    wres = warm_mathlib_pool(
+        pools_dir,
+        t0_db_path,
+        lean_toolchain=tc_norm,
+        mathlib_rev=mrev,
+        timeout_s=timeout_s,
+        warm_header_snapshots=False,
+        gcs_cache_uri=eff_gcs,
+    )
+    if wres.get("ok") and wres.get("pool_dir"):
+        pdir = Path(str(wres["pool_dir"]))
+        if pdir.is_dir() and (pdir / ".lake" / "build").is_dir():
+            return pdir, mrev
+    return None
+
+
 def _find_ready_cslib_pool_match(
     t0_db_path: Path,
     pools_dir: Path,
