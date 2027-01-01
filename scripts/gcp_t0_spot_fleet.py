@@ -299,6 +299,13 @@ def build_spot_create_command(
     max_project_files: int | None = None,
     timeout_s: float | None = None,
     build_chunk_size: int | None = None,
+    use_claim_leases: bool = False,
+    lease_sec: int | None = None,
+    only_repo: str = "",
+    only_project_root: str | None = None,
+    module_shard_index: int | None = None,
+    module_shard_count: int = 1,
+    project_cache_gcs: str = "",
     max_run_hours: int = 16,
     concurrency: int | None = None,
     toolchain_filter: str = "",
@@ -313,6 +320,11 @@ def build_spot_create_command(
     eff_conc = int(concurrency or spec["default_concurrency"])
     max_run_h = max(1, min(int(max_run_hours), 48))
     soft_runtime_min = max(30, max_run_h * 60 - 20)
+    lssd_builtin = bool(spec.get("lssd_builtin", True))
+    lssd_cnt = max(0, int(spec.get("local_ssd_count", 0 if lssd_builtin else 1)))
+    eff_boot_disk_gb = int(boot_disk_gb)
+    if not lssd_builtin and lssd_cnt == 0:
+        eff_boot_disk_gb = max(eff_boot_disk_gb, 300)
 
     metadata_pairs = [
         f"GIGALEAN_API_URL={api_url}",
@@ -345,6 +357,22 @@ def build_spot_create_command(
         metadata_pairs.append(f"GIGALEAN_TIMEOUT_S={int(round(float(timeout_s)))}")
     if build_chunk_size is not None and int(build_chunk_size) > 0:
         metadata_pairs.append(f"GIGALEAN_BUILD_CHUNK_SIZE={int(build_chunk_size)}")
+    if use_claim_leases:
+        metadata_pairs.append("GIGALEAN_USE_CLAIM_LEASES=1")
+    if lease_sec is not None and int(lease_sec) > 0:
+        metadata_pairs.append(f"GIGALEAN_LEASE_SEC={int(lease_sec)}")
+    if only_repo:
+        metadata_pairs.append(f"GIGALEAN_ONLY_REPO={only_repo.strip()}")
+    if only_project_root is not None:
+        metadata_pairs.append(f"GIGALEAN_ONLY_PROJECT_ROOT={only_project_root.strip()}")
+    if int(module_shard_count or 1) > 1:
+        metadata_pairs.append(f"GIGALEAN_MODULE_SHARD_COUNT={int(module_shard_count)}")
+        if module_shard_index is not None:
+            metadata_pairs.append(f"GIGALEAN_MODULE_SHARD_INDEX={int(module_shard_index)}")
+    if project_cache_gcs:
+        norm_proj_gcs = resolve_t0_pool_gcs_uri(project_cache_gcs)
+        if norm_proj_gcs:
+            metadata_pairs.append(f"GIGALEAN_PROJECT_CACHE_GCS={norm_proj_gcs}")
     if toolchain_filter:
         metadata_pairs.append(f"GIGALEAN_TOOLCHAIN={toolchain_filter}")
 
@@ -364,7 +392,7 @@ def build_spot_create_command(
         f"--image-family={image_family}",
         f"--image-project={image_project}",
         "--boot-disk-type=pd-balanced",
-        f"--boot-disk-size={int(boot_disk_gb)}GB",
+        f"--boot-disk-size={eff_boot_disk_gb}GB",
         f"--labels=app=gigalean,role=t0-spot-worker,fleet-id={fleet_id},shard={shard_index}-of-{shard_count}",
         "--scopes=cloud-platform",
         f"--metadata={','.join(metadata_pairs)}",
@@ -372,8 +400,7 @@ def build_spot_create_command(
     ]
     if service_account:
         cmd.append(f"--service-account={service_account}")
-    if not spec.get("lssd_builtin", True):
-        lssd_cnt = max(1, int(spec.get("local_ssd_count", 1)))
+    if not lssd_builtin and lssd_cnt > 0:
         for _ in range(lssd_cnt):
             cmd.append("--local-ssd=interface=NVME")
     return cmd
@@ -668,6 +695,12 @@ def main(argv: list[str] | None = None) -> int:
     p_launch.add_argument("--concurrency", type=int, default=0, help="Override per-VM worker concurrency (0 = machine default).")
     p_launch.add_argument("--timeout-s", type=float, default=None, help="Override per-project T0 timeout in seconds (e.g. 28800 for giant Wave 2 repos).")
     p_launch.add_argument("--build-chunk-size", type=int, default=None, help="Override Lane 2 topological build chunk size (default: 128).")
+    p_launch.add_argument("--use-claim-leases", action="store_true", help="Claim projects dynamically via POST /api/v1/t0/claim (zero shard collisions or idle tail).")
+    p_launch.add_argument("--lease-sec", type=int, default=None, help="Optional lease TTL in seconds when --use-claim-leases is enabled.")
+    p_launch.add_argument("--only-repo", type=str, default="", help="Optional exact owner/repo filter for targeted mega-repo runs.")
+    p_launch.add_argument("--only-project-root", type=str, default=None, help="Optional exact project_root filter alongside --only-repo (use '.' for repo root).")
+    p_launch.add_argument("--wave-fanout", action="store_true", help="Coordinate all --count VMs via GCS DAG wave fan-out on the targeted mega-repo (--module-shard-count=--count).")
+    p_launch.add_argument("--project-cache-gcs", type=str, default="", help="Optional GCS bucket/prefix for multi-VM wave .olean/.trace sync (defaults to --pool-gcs-uri).")
     p_launch.add_argument("--service-account", type=str, default="", help="Optional GCP service account email for Spot VMs.")
     p_launch.add_argument("--no-auto-delete", action="store_true", help="Keep VMs stopped instead of self-deleting on completion.")
     p_launch.add_argument("--fleet-id", type=str, default="", help="Optional custom fleet label ID.")
@@ -772,10 +805,21 @@ def main(argv: list[str] | None = None) -> int:
             plan = estimate_fleet_plan(queue, vm_count=vm_count, machine_type=args.machine_type)
 
         fleet_id = (args.fleet_id.strip().lower() or datetime.now(timezone.utc).strftime("f%Y%m%d%H%M"))
+        norm_proj_cache_gcs = ""
+        if args.project_cache_gcs:
+            try:
+                norm_proj_cache_gcs = resolve_t0_pool_gcs_uri(args.project_cache_gcs)
+            except ValueError as exc:
+                print(f"ERROR: invalid --project-cache-gcs: {exc}", file=sys.stderr)
+                return 2
+        wave_fanout = bool(args.wave_fanout and vm_count > 1)
+        use_claim_leases = bool(args.use_claim_leases and not wave_fanout)
         commands: list[dict[str, Any]] = []
         for idx in range(vm_count):
             zone = zones[idx % len(zones)]
             inst_name = f"gigalean-t0-spot-{fleet_id}-s{idx:02d}"
+            eff_sh_idx = 0 if (wave_fanout or use_claim_leases) else idx
+            eff_sh_cnt = 1 if (wave_fanout or use_claim_leases) else vm_count
             cmd = build_spot_create_command(
                 instance_name=inst_name,
                 project=args.project,
@@ -784,8 +828,8 @@ def main(argv: list[str] | None = None) -> int:
                 network=args.network,
                 startup_script_path=DEFAULT_STARTUP_SCRIPT,
                 fleet_id=fleet_id,
-                shard_index=idx,
-                shard_count=vm_count,
+                shard_index=eff_sh_idx,
+                shard_count=eff_sh_cnt,
                 api_url=args.api_url,
                 secret_name=args.secret_name,
                 git_ref=args.git_ref,
@@ -798,6 +842,13 @@ def main(argv: list[str] | None = None) -> int:
                 max_project_files=args.max_project_files,
                 timeout_s=args.timeout_s,
                 build_chunk_size=args.build_chunk_size,
+                use_claim_leases=use_claim_leases,
+                lease_sec=args.lease_sec,
+                only_repo=args.only_repo,
+                only_project_root=args.only_project_root,
+                module_shard_index=(idx if wave_fanout else None),
+                module_shard_count=(vm_count if wave_fanout else 1),
+                project_cache_gcs=norm_proj_cache_gcs,
                 max_run_hours=args.max_run_hours,
                 concurrency=args.concurrency if args.concurrency > 0 else None,
                 toolchain_filter=args.toolchain,

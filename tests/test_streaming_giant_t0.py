@@ -84,18 +84,23 @@ def test_streaming_chunk_receipts_and_stop_event(tmp_path: Path, monkeypatch: py
 
     def _on_chunk(rows: list[dict[str, Any]]) -> None:
         streamed_batches.append([str(r["cone_sha256"]) for r in rows])
-        # Simulate Spot preemption SIGTERM right after the second streamed chunk (Demo.C + Demo.D)
-        if len(streamed_batches) >= 2:
-            stop_ev.set()
+
+    build_calls = 0
 
     def _fake_bwrap(cmd: list[str], *, proj_dir: Path, **kwargs: Any) -> subprocess.CompletedProcess[str]:
+        nonlocal build_calls
         if cmd[:2] == ["lake", "build"]:
+            build_calls += 1
             for arg in cmd[2:]:
                 if arg.startswith("-"):
                     continue
                 ol = proj_dir / ".lake" / "build" / "lib" / "lean" / (arg.replace(".", "/") + ".olean")
                 ol.parent.mkdir(parents=True, exist_ok=True)
                 ol.write_bytes(f"olean:{arg}".encode("utf-8"))
+            # Simulate Spot preemption SIGTERM arriving right after chunk 2 (Demo.C + Demo.D) finishes building,
+            # before chunk 3 (Demo.E) begins; async streaming flush must still persist chunk 2 cleanly.
+            if build_calls >= 2:
+                stop_ev.set()
             return subprocess.CompletedProcess(cmd, 0, stdout="built", stderr="")
         if cmd[:3] == ["lake", "env", "lean"]:
             lines = []

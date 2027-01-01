@@ -572,3 +572,71 @@ def test_t0_coverage_ttl_cache_and_invalidation_on_receipt_push(tmp_path: Path, 
     assert d3["t0_fully_verified_repos"] == 1
     assert d3["unique_eligible_cones"] == 1
     assert calls == 2
+
+
+def test_t2d_zero_local_ssd_and_lease_wave_fanout_metadata() -> None:
+    # t2d-standard-60 has no local SSD support -> must omit --local-ssd and bump boot disk >= 300GB
+    cmd_t2d = spot_fleet.build_spot_create_command(
+        instance_name="gigalean-t0-spot-t2d-s00",
+        project="yoloneer",
+        zone="us-west1-a",
+        machine_type="t2d-standard-60",
+        network="default",
+        startup_script_path=spot_fleet.DEFAULT_STARTUP_SCRIPT,
+        fleet_id="t2d",
+        shard_index=0,
+        shard_count=1,
+        api_url="https://api.gigalean.org",
+        secret_name="gigalean-t0-worker-key",
+        git_ref="main",
+        use_claim_leases=True,
+        lease_sec=5400,
+    )
+    assert "--local-ssd=interface=NVME" not in cmd_t2d
+    assert "--boot-disk-size=300GB" in cmd_t2d
+    meta_t2d = next(a for a in cmd_t2d if a.startswith("--metadata="))
+    assert "GIGALEAN_USE_CLAIM_LEASES=1" in meta_t2d
+    assert "GIGALEAN_LEASE_SEC=5400" in meta_t2d
+
+    # CLI dry-run for --wave-fanout with --only-repo across 4 VMs
+    proc = subprocess.run(
+        [
+            sys.executable,
+            str(REPO_ROOT / "scripts" / "gcp_t0_spot_fleet.py"),
+            "launch",
+            "--dry-run",
+            "--count",
+            "4",
+            "--machine-type",
+            "c2-standard-60",
+            "--only-repo",
+            "AxiomMath/CFSG",
+            "--only-project-root",
+            ".",
+            "--wave-fanout",
+            "--turbo-lean-gcs",
+            "gs://gigalean-artifacts/bin/turbo-lean",
+            "--pool-gcs-uri",
+            "gs://yoloneer-gigalean-t0-pools",
+            "--project-cache-gcs",
+            "gs://yoloneer-gigalean-t0-pools/waves",
+        ],
+        capture_output=True,
+        text=True,
+        timeout=30,
+    )
+    assert proc.returncode == 0, proc.stderr
+    out = json.loads(proc.stdout)
+    assert len(out["instances"]) == 4
+    for i, inst in enumerate(out["instances"]):
+        meta = next(a for a in inst["command"] if a.startswith("--metadata="))
+        assert "GIGALEAN_SHARD_INDEX=0" in meta
+        assert "GIGALEAN_SHARD_COUNT=1" in meta
+        assert f"GIGALEAN_MODULE_SHARD_INDEX={i}" in meta
+        assert "GIGALEAN_MODULE_SHARD_COUNT=4" in meta
+        assert "GIGALEAN_ONLY_REPO=AxiomMath/CFSG" in meta
+        assert "GIGALEAN_ONLY_PROJECT_ROOT=." in meta
+        assert "GIGALEAN_PROJECT_CACHE_GCS=gs://yoloneer-gigalean-t0-pools/waves" in meta
+        assert "GIGALEAN_USE_CLAIM_LEASES=1" not in meta
+        assert inst["command"].count("--local-ssd=interface=NVME") == 8
+
