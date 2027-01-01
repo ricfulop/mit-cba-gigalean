@@ -1019,6 +1019,8 @@ def warm_cslib_pool(
     timeout_s: float = 1200.0,
     lean_num_threads: int | None = None,
     run_seed_oleans: bool = False,
+    warm_header_snapshots: bool = True,
+    compiled_types_db: Path | None = None,
 ) -> dict[str, Any]:
     """Build and cache a pre-warmed `leanprover/cslib` `.olean` overlay pool atop its pinned Mathlib pool."""
     t0 = time.perf_counter()
@@ -1026,6 +1028,23 @@ def warm_cslib_pool(
     crev = cslib_rev.strip()
     resolved_mrev = (mathlib_rev or "").strip() or None
     init_t0_receipts_db(t0_db_path)
+
+    def _maybe_index_compiled_types(pdir: Path, rev_val: str) -> dict[str, Any] | None:
+        if compiled_types_db is None:
+            return None
+        try:
+            from .compiled_types import index_cslib_pool_compiled_types
+
+            return index_cslib_pool_compiled_types(
+                pdir,
+                compiled_types_db,
+                commit_sha=rev_val,
+                toolchain=tc_norm,
+                append=True,
+                timeout_sec=min(300.0, timeout_s),
+            )
+        except Exception as exc:
+            return {"ok": False, "error": str(exc)[:300]}
 
     existing = find_ready_cslib_pool_dir(
         t0_db_path,
@@ -1037,7 +1056,8 @@ def warm_cslib_pool(
     if existing is not None:
         oleans, sz = _measure_dir_oleans(existing / ".lake" / "build")
         pk_existing = make_cslib_pool_key(tc_norm, resolved_mrev, crev)
-        return {
+        ct_info = _maybe_index_compiled_types(existing, crev)
+        res_cached: dict[str, Any] = {
             "ok": True,
             "pool_key": pk_existing,
             "pool_kind": "cslib",
@@ -1051,6 +1071,9 @@ def warm_cslib_pool(
             "size_bytes": sz,
             "elapsed_sec": round(time.perf_counter() - t0, 2),
         }
+        if ct_info is not None:
+            res_cached["compiled_types"] = ct_info
+        return res_cached
 
     env = _build_env()
     if lean_num_threads is not None and int(lean_num_threads) > 0:
@@ -1143,7 +1166,8 @@ def warm_cslib_pool(
     if existing_resolved is not None:
         shutil.rmtree(staging_dir, ignore_errors=True)
         oleans, sz = _measure_dir_oleans(existing_resolved / ".lake" / "build")
-        return {
+        ct_info = _maybe_index_compiled_types(existing_resolved, crev)
+        res_existing: dict[str, Any] = {
             "ok": True,
             "pool_key": pk,
             "pool_kind": "cslib",
@@ -1157,6 +1181,9 @@ def warm_cslib_pool(
             "size_bytes": sz,
             "elapsed_sec": round(time.perf_counter() - t0, 2),
         }
+        if ct_info is not None:
+            res_existing["compiled_types"] = ct_info
+        return res_existing
 
     if target_dir.exists():
         shutil.rmtree(target_dir, ignore_errors=True)
@@ -1187,6 +1214,7 @@ def warm_cslib_pool(
             mathlib_rev=resolved_mrev,
             timeout_s=min(900.0, timeout_s),
             run_seed_oleans=run_seed_oleans,
+            warm_header_snapshots=warm_header_snapshots,
         )
         if not mres.get("ok"):
             return _fail(f"mathlib base pool warm failed: {mres.get('error_summary', 'unknown')}")
@@ -1250,6 +1278,9 @@ def warm_cslib_pool(
     if oleans == 0:
         return _fail("lake build Cslib completed but produced 0 .olean artifacts")
 
+    # 7. Optionally extract kernel-elaborated CSLib types into `compiled_types.db` (best-effort).
+    ct_info = _maybe_index_compiled_types(target_dir, crev)
+
     done_at = utcnow_iso()
     upsert_base_pool(
         t0_db_path,
@@ -1268,7 +1299,7 @@ def warm_cslib_pool(
             "error_summary": "",
         },
     )
-    return {
+    res_built: dict[str, Any] = {
         "ok": True,
         "pool_key": pk,
         "pool_kind": "cslib",
@@ -1282,6 +1313,9 @@ def warm_cslib_pool(
         "size_bytes": sz,
         "elapsed_sec": round(time.perf_counter() - t0, 2),
     }
+    if ct_info is not None:
+        res_built["compiled_types"] = ct_info
+    return res_built
 
 
 def prune_pools(pools_dir: Path, t0_db_path: Path, *, max_bytes: int) -> dict[str, Any]:

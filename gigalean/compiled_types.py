@@ -205,6 +205,311 @@ def extract_olean_records(
     return records
 
 
+def _manifest_pkg_rev(lake_dir: Path, package_name: str) -> str:
+    manifest_p = lake_dir / "lake-manifest.json"
+    if not manifest_p.is_file():
+        return ""
+    try:
+        doc = json.loads(manifest_p.read_text(encoding="utf-8", errors="replace"))
+    except Exception:
+        return ""
+    target = package_name.strip().lower()
+    for raw in doc.get("packages") or []:
+        if not isinstance(raw, dict):
+            continue
+        pkg = raw.get("git") if isinstance(raw.get("git"), dict) else raw
+        if not isinstance(pkg, dict):
+            continue
+        name = str(pkg.get("name") or raw.get("name") or "").strip().lower()
+        if name == target:
+            rev = str(pkg.get("rev") or "").strip()
+            if rev:
+                return rev
+    return ""
+
+
+def _lake_lib_dir(pkg_root: Path) -> Path | None:
+    for rel in (Path(".lake") / "build" / "lib" / "lean", Path(".lake") / "build" / "lib"):
+        cand = pkg_root / rel
+        if cand.is_dir():
+            return cand
+    return None
+
+
+def discover_lake_olean_modules(
+    lake_dir: Path | str,
+    *,
+    package_name: str | None = None,
+    module_prefix: str | None = None,
+) -> tuple[list[Path], list[str], str, str]:
+    """Discover `.olean` search paths, modules, toolchain, and git SHA for a built Lake project or package.
+
+    When `package_name` is set (e.g. `"cslib"`), extracts target `.olean` modules from
+    `<lake_dir>/.lake/packages/<package_name>` while including the root project and ALL
+    sibling `.lake/packages/*` build libs in `search_paths` so transitive Mathlib/Batteries
+    imports resolve cleanly during `Lean.importModules`.
+    """
+    lake_root = Path(lake_dir).resolve()
+    search_paths: list[Path] = []
+    seen_sp: set[Path] = set()
+
+    def _add_sp(p: Path | None) -> None:
+        if p is None or not p.is_dir():
+            return
+        rp = p.resolve()
+        if rp not in seen_sp:
+            seen_sp.add(rp)
+            search_paths.append(rp)
+
+    root_lib = _lake_lib_dir(lake_root)
+    _add_sp(root_lib)
+
+    pkg_dir = lake_root / ".lake" / "packages"
+    pkg_roots: dict[str, Path] = {}
+    if pkg_dir.is_dir():
+        for pkg in sorted(pkg_dir.iterdir()):
+            real_pkg = pkg.resolve() if pkg.is_symlink() else pkg
+            if not real_pkg.is_dir():
+                continue
+            pkg_roots[pkg.name.lower()] = real_pkg
+            _add_sp(_lake_lib_dir(real_pkg))
+
+    target_root = lake_root
+    target_lib = root_lib
+    if package_name:
+        wanted = package_name.strip().lower()
+        found_pkg = pkg_roots.get(wanted)
+        if found_pkg is not None:
+            target_root = found_pkg
+            target_lib = _lake_lib_dir(found_pkg)
+        else:
+            target_lib = None
+
+    prefix_norm = (module_prefix or "").strip().strip(".")
+    modules: list[str] = []
+    if target_lib is not None and target_lib.is_dir():
+        for olean in sorted(target_lib.rglob("*.olean")):
+            rel = olean.relative_to(target_lib).with_suffix("")
+            mod = ".".join(rel.parts)
+            if not mod:
+                continue
+            if prefix_norm and not (mod == prefix_norm or mod.startswith(prefix_norm + ".")):
+                continue
+            modules.append(mod)
+
+    toolchain = ""
+    for tc_cand in (lake_root / "lean-toolchain", target_root / "lean-toolchain"):
+        if tc_cand.is_file():
+            toolchain = tc_cand.read_text(encoding="utf-8", errors="replace").strip()
+            if toolchain:
+                break
+
+    commit_sha = ""
+    try:
+        proc = subprocess.run(
+            ["git", "-C", str(target_root), "rev-parse", "HEAD"],
+            capture_output=True,
+            text=True,
+            timeout=5.0,
+        )
+        if proc.returncode == 0:
+            commit_sha = proc.stdout.strip()
+    except Exception:
+        pass
+    if not commit_sha and package_name:
+        commit_sha = _manifest_pkg_rev(lake_root, package_name)
+
+    return search_paths, modules, toolchain, commit_sha
+
+
+def index_cslib_pool_compiled_types(
+    pool_dir: Path | str,
+    output_db: Path | str,
+    *,
+    repo: str = "leanprover/cslib",
+    commit_sha: str = "",
+    toolchain: str = "",
+    modules: list[str] | None = None,
+    module_prefix: str = "Cslib",
+    append: bool = True,
+    include_deps: bool = False,
+    include_internal: bool = False,
+    max_decls: int = 0,
+    batch_size: int = 32,
+    lean_bin: Path | str | None = None,
+    sysroot: Path | str | None = None,
+    timeout_sec: float = 300.0,
+) -> dict[str, Any]:
+    """Extract elaborated kernel types from a built CSLib `.olean` pool (or cslib-using Lake project) into `compiled_types.db`."""
+    pool_root = Path(pool_dir).resolve()
+    if not pool_root.is_dir():
+        return {"ok": False, "error": f"CSLib pool directory not found: {pool_root}", "pool_dir": str(pool_root)}
+
+    # Auto-detect standalone leanprover/cslib pool vs downstream project with `.lake/packages/cslib`.
+    sp, discovered_mods, detected_tc, detected_sha = discover_lake_olean_modules(
+        pool_root,
+        package_name=None,
+        module_prefix=module_prefix,
+    )
+    if not discovered_mods:
+        sp, discovered_mods, detected_tc, detected_sha = discover_lake_olean_modules(
+            pool_root,
+            package_name="cslib",
+            module_prefix=module_prefix,
+        )
+
+    target_mods = [str(m).strip() for m in modules if str(m).strip()] if modules else discovered_mods
+    if not target_mods:
+        return {
+            "ok": False,
+            "error": f"No compiled `{module_prefix}` .olean modules found under {pool_root}",
+            "pool_dir": str(pool_root),
+        }
+
+    eff_tc = (toolchain or detected_tc).strip()
+    eff_sha = (commit_sha or detected_sha).strip()
+    if not eff_tc:
+        _, detected_sr = find_lean_binary_and_sysroot()
+        if detected_sr is not None:
+            eff_tc = detected_sr.name.replace("---", ":").replace("--", "/")
+
+    records: list[dict[str, Any]] = []
+    step = max(1, int(batch_size))
+    remaining_cap = int(max_decls) if max_decls > 0 else 0
+    for off in range(0, len(target_mods), step):
+        chunk = target_mods[off : off + step]
+        chunk_max = remaining_cap if max_decls > 0 else 0
+        extracted = extract_olean_records(
+            chunk,
+            repo=repo,
+            commit_sha=eff_sha,
+            toolchain=eff_tc,
+            search_paths=sp,
+            include_deps=include_deps,
+            include_internal=include_internal,
+            max_decls=chunk_max,
+            lean_bin=lean_bin,
+            sysroot=sysroot,
+            timeout_sec=timeout_sec,
+        )
+        records.extend(extracted)
+        if max_decls > 0:
+            remaining_cap = max(0, remaining_cap - len(extracted))
+            if remaining_cap == 0:
+                break
+
+    if not records:
+        return {
+            "ok": False,
+            "error": f"Extracted 0 declarations from {len(target_mods)} CSLib module(s) in {pool_root}",
+            "pool_dir": str(pool_root),
+            "modules_scanned": len(target_mods),
+        }
+
+    out_path = Path(output_db).resolve()
+    if append and out_path.is_file():
+        meta = upsert_compiled_records(out_path, records)
+    else:
+        meta = build_compiled_types_db(out_path, records)
+    return {
+        "ok": True,
+        "output": str(out_path),
+        "pool_dir": str(pool_root),
+        "repo": repo,
+        "commit_sha": eff_sha,
+        "toolchain": eff_tc,
+        "modules_extracted": len(target_mods),
+        "extracted_decls": len(records),
+        **meta,
+    }
+
+
+def index_ready_cslib_pools(
+    t0_db_path: Path | str,
+    pools_dir: Path | str,
+    output_db: Path | str,
+    *,
+    append: bool = True,
+    module_prefix: str = "Cslib",
+    batch_size: int = 32,
+    max_decls: int = 0,
+    lean_bin: Path | str | None = None,
+    sysroot: Path | str | None = None,
+    timeout_sec: float = 300.0,
+) -> dict[str, Any]:
+    """Sweep all ready pre-warmed CSLib `.olean` pools registered in `t0_receipts.db` into `compiled_types.db`."""
+    from .t0_corpus import list_base_pools
+
+    t0_p = Path(t0_db_path)
+    out_p = Path(output_db).resolve()
+    results: list[dict[str, Any]] = []
+    seen_dirs: set[Path] = set()
+    first = True
+
+    if t0_p.is_file():
+        for pool in list_base_pools(t0_p):
+            if str(pool.get("status") or "") != "ready":
+                continue
+            is_cslib = str(pool.get("pool_kind") or "") == "cslib" or bool(pool.get("cslib_rev"))
+            if not is_cslib:
+                continue
+            pdir = Path(str(pool.get("pool_dir") or "")).resolve()
+            if not pdir.is_dir() or pdir in seen_dirs:
+                continue
+            seen_dirs.add(pdir)
+            res = index_cslib_pool_compiled_types(
+                pdir,
+                out_p,
+                commit_sha=str(pool.get("cslib_rev") or ""),
+                toolchain=str(pool.get("lean_toolchain") or ""),
+                module_prefix=module_prefix,
+                append=(append or not first),
+                batch_size=batch_size,
+                max_decls=max_decls,
+                lean_bin=lean_bin,
+                sysroot=sysroot,
+                timeout_sec=timeout_sec,
+            )
+            results.append(res)
+            if res.get("ok"):
+                first = False
+
+    # Fallback filesystem scan for ready `<toolchain>__cslib_<rev>__<hash>` dirs not yet in SQLite
+    p_root = Path(pools_dir).resolve()
+    if p_root.is_dir():
+        for entry in sorted(p_root.iterdir()):
+            if not entry.is_dir() or "__cslib_" not in entry.name:
+                continue
+            rp = entry.resolve()
+            if rp in seen_dirs or not (rp / ".lake" / "build").is_dir():
+                continue
+            seen_dirs.add(rp)
+            res = index_cslib_pool_compiled_types(
+                rp,
+                out_p,
+                module_prefix=module_prefix,
+                append=(append or not first),
+                batch_size=batch_size,
+                max_decls=max_decls,
+                lean_bin=lean_bin,
+                sysroot=sysroot,
+                timeout_sec=timeout_sec,
+            )
+            results.append(res)
+            if res.get("ok"):
+                first = False
+
+    succeeded = [r for r in results if r.get("ok")]
+    return {
+        "ok": bool(succeeded) or not results,
+        "output": str(out_p),
+        "pools_found": len(results),
+        "pools_indexed": len(succeeded),
+        "total_extracted_decls": sum(int(r.get("extracted_decls") or 0) for r in succeeded),
+        "results": results,
+    }
+
+
 def _init_compiled_schema(conn: sqlite3.Connection) -> None:
     conn.executescript(
         """
@@ -706,9 +1011,11 @@ class CompiledTypeIndex:
         query: str,
         *,
         repo: str | None = None,
+        domain: str | None = None,
         kind: str | None = None,
         exclude_private: bool = False,
         prefer_mathlib: bool = False,
+        prefer_cslib: bool = False,
         sorry_free: bool = False,
         lean_version: str | None = None,
         commit_sha: str | None = None,
@@ -721,9 +1028,11 @@ class CompiledTypeIndex:
         if self._pool is None or not query.strip():
             return []
 
+        from .classifier import classify_file, contextual_domain
         from .loogle_engine import (
             _compile_pattern_spec,
             _match_pattern_spec,
+            is_cslib_core_repo,
             is_mathlib_core_repo,
             parse_loogle_query,
         )
@@ -878,6 +1187,7 @@ class CompiledTypeIndex:
             timing_out["compiled_db_ms"] = round((time.monotonic() - t0) * 1000.0, 2)
 
         csha_req = (commit_sha or "").strip().lower()
+        domain_req = (domain or "").strip().lower()
         scored: list[tuple[float, dict[str, Any]]] = []
         for row in raw_rows:
             (
@@ -903,6 +1213,21 @@ class CompiledTypeIndex:
             if lean_version and not lean_version_matches(r_tc, lean_version):
                 continue
             if csha_req and (not r_sha or not (r_sha.lower() == csha_req or r_sha.lower().startswith(csha_req))):
+                continue
+            r_domain = contextual_domain(r_repo, r_path)
+            if not r_domain:
+                rm = (repo_meta or {}).get(r_repo) or {}
+                r_domain = classify_file(
+                    {
+                        "full_name": r_repo,
+                        "tier": str(rm.get("tier") or ""),
+                        "default_domain": str(
+                            rm.get("primary_domain") or rm.get("default_domain") or "formalized-papers-general"
+                        ),
+                    },
+                    r_path,
+                )[0]
+            if domain_req and (r_domain or "").lower() != domain_req:
                 continue
 
             deps = json.loads(r_deps_j or "[]")
@@ -971,6 +1296,8 @@ class CompiledTypeIndex:
             if concl_consts and all((c in cdeps_set or _short_name(c) in cdeps_set) for c in concl_consts):
                 score += 2.5
 
+            is_mathlib_core = is_mathlib_core_repo(r_repo)
+            is_cslib_core = is_cslib_core_repo(r_repo)
             hit: dict[str, Any] = {
                 "source": "gigalean_compiled_olean",
                 "type_match_mode": "elaborated_olean",
@@ -983,6 +1310,7 @@ class CompiledTypeIndex:
                 "module": r_mod,
                 "repo": r_repo,
                 "path": r_path,
+                "domain": r_domain,
                 "line": None,
                 "head_sha": r_sha or None,
                 "commit_sha": r_sha or None,
@@ -996,15 +1324,22 @@ class CompiledTypeIndex:
                 "const_deps": deps,
                 "conclusion_const_deps": cdeps,
                 "canonical_sig_hash": r_sig_hash,
-                "is_mathlib_core": is_mathlib_core_repo(r_repo),
+                "is_mathlib_core": is_mathlib_core,
+                "is_cslib_core": is_cslib_core,
+                "is_foundation_core": bool(is_mathlib_core or (prefer_cslib and is_cslib_core)),
                 "pinned": bool(r_sha),
                 "decl_id": None,
             }
             scored.append((score, hit))
 
+        use_core_priority = bool(prefer_mathlib or prefer_cslib)
+
         def _rank(pair: tuple[float, dict[str, Any]]) -> tuple[Any, ...]:
             sc, h = pair
-            core_first = (not h.get("is_mathlib_core", False)) if prefer_mathlib else False
+            is_boosted = (prefer_mathlib and h.get("is_mathlib_core", False)) or (
+                prefer_cslib and h.get("is_cslib_core", False)
+            )
+            core_first = (not is_boosted) if use_core_priority else False
             return (core_first, h["is_private"], not h["sorry_free"], -sc, len(h["elaborated_type"]), h["name"])
 
         scored.sort(key=_rank)

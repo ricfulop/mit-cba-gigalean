@@ -260,6 +260,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--timeout-s", type=float, default=300.0, help="Per-project T0 timeout in seconds.")
     parser.add_argument("--no-mathlib-cache", action="store_true", help="Disable `lake exe cache get` fallback on pool miss.")
     parser.add_argument("--no-header-snapshots", action="store_true", help="Disable Lean 4.35+ shared header snapshots during pool warming and Lane 2 builds.")
+    parser.add_argument("--compiled-types-db", type=Path, default=None, help="Optional compiled_types.db path to populate with elaborated CSLib .olean types when warming CSLib pools.")
     parser.add_argument("--dry-run", action="store_true", help="List selected queue / pools without executing Lean.")
     parser.add_argument("--nice", type=int, default=10, help="POSIX niceness for background worker runs.")
     args = parser.parse_args(argv)
@@ -275,6 +276,7 @@ def main(argv: list[str] | None = None) -> int:
     t0_db = resolve_t0_receipts_db_path(repo_root, t3_db_path=t3_db, explicit=args.t0_db)
     state_dir = (args.state_dir.resolve() if args.state_dir else resolve_t0_state_dir(repo_root))
     pools_dir = resolve_t0_pools_dir(repo_root, explicit=args.pools_dir)
+    compiled_types_db = args.compiled_types_db.resolve() if args.compiled_types_db else None
 
     ran_any = False
 
@@ -385,6 +387,8 @@ def main(argv: list[str] | None = None) -> int:
                     mathlib_rev=p.get("mathlib_rev"),
                     timeout_s=max(900.0, args.timeout_s),
                     run_seed_oleans=args.seed_oleans,
+                    warm_header_snapshots=not args.no_header_snapshots,
+                    compiled_types_db=compiled_types_db,
                 )
                 warmed_cslib.append(wres)
             print(json.dumps({"warmed_cslib": warmed_cslib}, indent=2))
@@ -565,6 +569,8 @@ def main(argv: list[str] | None = None) -> int:
                         timeout_s=max(900.0, args.timeout_s),
                         lean_num_threads=lean_threads,
                         run_seed_oleans=args.seed_oleans,
+                        warm_header_snapshots=not args.no_header_snapshots,
+                        compiled_types_db=compiled_types_db,
                     )
                     if not wres.get("ok"):
                         failed_pools.add(cpk)

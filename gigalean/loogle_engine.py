@@ -3767,7 +3767,7 @@ class GigaLeanLoogleEngine:
         dedup_stats: dict[str, int] = {}
 
         def _search_compiled() -> list[dict[str, Any]]:
-            if not include_compiled or domain:
+            if not include_compiled:
                 return []
             with self.snapshots.acquire() as handle:
                 if handle.compiled_types_pool is None:
@@ -3775,9 +3775,11 @@ class GigaLeanLoogleEngine:
                 return CompiledTypeIndex(pool=handle.compiled_types_pool).search(
                     q,
                     repo=repo,
+                    domain=domain,
                     kind=kind,
                     exclude_private=exclude_private,
                     prefer_mathlib=prefer_mathlib,
+                    prefer_cslib=eff_prefer_cslib,
                     sorry_free=sorry_free,
                     lean_version=lean_version,
                     commit_sha=commit_sha,
