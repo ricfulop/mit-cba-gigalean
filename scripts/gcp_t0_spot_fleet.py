@@ -875,17 +875,35 @@ def main(argv: list[str] | None = None) -> int:
             return 1
         targets = json.loads(proc.stdout or "[]")
         deleted: list[dict[str, Any]] = []
-        for t in targets:
-            name = str(t.get("name") or "")
-            zone = str(t.get("zone") or "").rsplit("/", 1)[-1]
-            if not name or not zone:
-                continue
-            cmd = ["gcloud", "compute", "instances", "delete", name, f"--project={args.project}", f"--zone={zone}", "--quiet"]
-            if args.dry_run:
+        if args.dry_run:
+            for t in targets:
+                name = str(t.get("name") or "")
+                zone = str(t.get("zone") or "").rsplit("/", 1)[-1]
+                if not name or not zone:
+                    continue
+                cmd = ["gcloud", "compute", "instances", "delete", name, f"--project={args.project}", f"--zone={zone}", "--quiet"]
                 deleted.append({"name": name, "zone": zone, "command": cmd})
-            else:
-                dproc = subprocess.run(cmd, capture_output=True, text=True, timeout=120, env=env)
-                deleted.append({"name": name, "zone": zone, "ok": dproc.returncode == 0, "stderr": dproc.stderr.strip()[:200]})
+        else:
+            from concurrent.futures import ThreadPoolExecutor
+
+            by_zone: dict[str, list[str]] = {}
+            for t in targets:
+                name = str(t.get("name") or "")
+                zone = str(t.get("zone") or "").rsplit("/", 1)[-1]
+                if name and zone:
+                    by_zone.setdefault(zone, []).append(name)
+
+            def _del_zone(item: tuple[str, list[str]]) -> list[dict[str, Any]]:
+                z, names = item
+                cmd = ["gcloud", "compute", "instances", "delete", *names, f"--project={args.project}", f"--zone={z}", "--quiet"]
+                dproc = subprocess.run(cmd, capture_output=True, text=True, timeout=180, env=env)
+                err_s = dproc.stderr.strip()[:200]
+                return [{"name": nm, "zone": z, "ok": dproc.returncode == 0, "stderr": err_s} for nm in names]
+
+            if by_zone:
+                with ThreadPoolExecutor(max_workers=min(12, len(by_zone))) as ex:
+                    for batch in ex.map(_del_zone, sorted(by_zone.items())):
+                        deleted.extend(batch)
         print(json.dumps({"dry_run": args.dry_run, "targets": deleted}, indent=2))
         return 0
 

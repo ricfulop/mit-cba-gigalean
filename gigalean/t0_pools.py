@@ -1251,6 +1251,35 @@ def _symlink_pkg_with_writable_git(src_pkg: Path, dst_pkg: Path) -> None:
             os.symlink(entry, dst_e)
 
 
+def _detect_patched_package_stems(project_dir: Path) -> set[str]:
+    """Return lowercased patch stems from `project_dir/patches/*.patch` (e.g. `iut-lean4341`)."""
+    patches_dir = Path(project_dir) / "patches"
+    if not patches_dir.is_dir():
+        return set()
+    stems: set[str] = set()
+    try:
+        for p in patches_dir.iterdir():
+            if p.is_file() and p.suffix.lower() == ".patch":
+                stems.add(p.stem.lower())
+    except OSError:
+        return set()
+    return stems
+
+
+def _pkg_has_project_patch(pkg_name: str, patch_stems: set[str]) -> bool:
+    """Return True iff `pkg_name` matches a compatibility patch under `project_dir/patches/`."""
+    if not patch_stems:
+        return False
+    low = pkg_name.strip("«»").strip().lower()
+    if not low:
+        return False
+    if low in patch_stems:
+        return True
+    prefix_dash = low + "-"
+    prefix_under = low + "_"
+    return any(s.startswith(prefix_dash) or s.startswith(prefix_under) for s in patch_stems)
+
+
 def _symlink_pkg_with_writable_lake(
     src_pkg: Path,
     dst_pkg: Path,
@@ -1267,7 +1296,9 @@ def _symlink_pkg_with_writable_lake(
     When `sub_dir` is specified (e.g. `lake-manifest.json` `"subDir": "lean"` for `OAI` or
     `"third_party/..."`), materializes only the path components along `sub_dir` as writable
     directories with a fresh writable `<sub_dir>/.lake/` so Lake never hits EROFS writing into
-    the read-only `/scratch/pkg-cache` bind mount.
+    the read-only `/scratch/pkg-cache` bind mount. Also gives direct nested sub-packages
+    (children containing `lakefile.toml` / `lakefile.lean`, e.g. `Hammer/HammerCore`) a
+    writable `.lake/` directory.
     """
     sub_parts: tuple[str, ...] = ()
     if sub_dir:
@@ -1297,6 +1328,13 @@ def _symlink_pkg_with_writable_lake(
                         os.symlink(g_entry, dst_g)
             elif next_sub is not None and entry.name == next_sub and entry.is_dir():
                 _link_level(entry, dst_e, remaining_sub[1:], is_root=False)
+            elif (
+                is_root
+                and entry.is_dir()
+                and not entry.is_symlink()
+                and ((entry / "lakefile.toml").is_file() or (entry / "lakefile.lean").is_file())
+            ):
+                _link_level(entry, dst_e, (), is_root=False)
             else:
                 os.symlink(entry, dst_e)
         if is_root or not remaining_sub:
@@ -1667,6 +1705,7 @@ def prefetch_manifest_packages(
     dst_pkgs.mkdir(parents=True, exist_ok=True)
 
     cache_root = Path(pkg_cache_dir).resolve() if pkg_cache_dir is not None else resolve_t0_pkg_cache_dir()
+    patch_stems = _detect_patched_package_stems(proj_p)
     manifest_mutated = False
     path_rewrites: list[tuple[str, str]] = []
     git_env = {**os.environ, "GIT_TERMINAL_PROMPT": "0"}
@@ -1784,7 +1823,29 @@ def prefetch_manifest_packages(
                 else:
                     summary["cached_git"] += 1
 
-            if link_mode == "symlink":
+            needs_writable_copy = link_mode == "copy" or _pkg_has_project_patch(name, patch_stems)
+            if needs_writable_copy:
+                # Projects with `patches/<pkg>*.patch` (e.g. `openai/math` running `git apply` in
+                # `lakefile.lean`) require real writable directories (git rejects patching across
+                # symlinks) and exact `origin` URLs without ever mutating shared `pkg_cache_dir`.
+                shutil.copytree(
+                    cached_dir,
+                    dst_pkg,
+                    ignore=shutil.ignore_patterns(".gigalean_ready", POOL_SNAPSHOTS_DIRNAME),
+                    symlinks=True,
+                )
+                if (dst_pkg / ".git").exists():
+                    try:
+                        subprocess.run(
+                            ["git", "-C", str(dst_pkg), "remote", "set-url", "origin", url],
+                            env=git_env,
+                            capture_output=True,
+                            text=True,
+                            timeout=10.0,
+                        )
+                    except Exception:
+                        pass
+            elif link_mode == "symlink":
                 os.symlink(cached_dir, dst_pkg)
             elif link_mode == "symlink_src":
                 sub_dir_val = str(pkg.get("subDir") or "").strip() or None

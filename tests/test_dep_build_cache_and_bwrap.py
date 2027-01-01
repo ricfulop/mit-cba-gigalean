@@ -394,3 +394,65 @@ def test_t0_coverage_swr_cache_behavior(tmp_path: Path, monkeypatch) -> None:
         r5 = rt.t0_coverage_cached()
         assert r5["t0_verified_unique_cones"] == 300
         assert calls["n"] == 3
+
+
+def test_prefetch_copies_patched_packages_with_exact_origin_and_nested_subpkg_lake(tmp_path: Path) -> None:
+    import hashlib
+    import subprocess
+    from gigalean.t0_pools import _normalize_git_cache_url
+
+    proj_dir = tmp_path / "oai_proj"
+    (proj_dir / "patches").mkdir(parents=True)
+    (proj_dir / "patches" / "iut-lean4341.patch").write_text("--- a/Iut/Basic.lean\n+++ b/Iut/Basic.lean\n", encoding="utf-8")
+
+    pkg_cache = tmp_path / "pkg-cache"
+    iut_rev = "d9465c111ec4073709f67e9fccec7e3eb374a816"
+    iut_url_manifest = "https://github.com/lana-agents/iut.git"
+    iut_ck = f"iut__{iut_rev[:16]}_{hashlib.sha256(_normalize_git_cache_url(iut_url_manifest).encode('utf-8')).hexdigest()[:8]}"
+    iut_cache = pkg_cache / iut_ck
+    (iut_cache / "Iut").mkdir(parents=True)
+    (iut_cache / "Iut" / "Basic.lean").write_text("-- original\n", encoding="utf-8")
+    subprocess.run(["git", "init", "--quiet"], cwd=str(iut_cache), check=True)
+    # Deliberately store origin without `.git` in cache to verify exact manifest URL restoration
+    subprocess.run(["git", "remote", "add", "origin", "https://github.com/lana-agents/iut"], cwd=str(iut_cache), check=True)
+    (iut_cache / ".gigalean_ready").write_text(f"{iut_rev}\n", encoding="utf-8")
+
+    hammer_rev = "7837bca6f664176a" + "0" * 24
+    hammer_url = "https://github.com/JOSHCLUNE/LeanHammer.git"
+    hammer_ck = f"Hammer__{hammer_rev[:16]}_{hashlib.sha256(_normalize_git_cache_url(hammer_url).encode('utf-8')).hexdigest()[:8]}"
+    hammer_cache = pkg_cache / hammer_ck
+    (hammer_cache / "HammerCore" / "Src").mkdir(parents=True)
+    (hammer_cache / "HammerCore" / "lakefile.toml").write_text('name = "HammerCore"\n', encoding="utf-8")
+    (hammer_cache / "HammerCore" / "Src" / "Core.lean").write_text("def core := 1\n", encoding="utf-8")
+    (hammer_cache / ".gigalean_ready").write_text(f"{hammer_rev}\n", encoding="utf-8")
+
+    _make_manifest(
+        proj_dir,
+        [
+            {"name": "«iut»", "type": "git", "url": iut_url_manifest, "rev": iut_rev, "subDir": None},
+            {"name": "Hammer", "type": "git", "url": hammer_url, "rev": hammer_rev, "subDir": None},
+        ],
+    )
+
+    res = prefetch_manifest_packages(proj_dir, proj_dir, pkg_cache_dir=pkg_cache, link_mode="symlink_src")
+    assert res["cached_git"] == 2
+
+    # 1. Patched `iut` must be a real writable copy (no symlinks) with exact manifest origin URL
+    dst_iut = proj_dir / ".lake" / "packages" / "iut"
+    assert (dst_iut / "Iut").is_dir() and not (dst_iut / "Iut").is_symlink()
+    assert not (dst_iut / "Iut" / "Basic.lean").is_symlink()
+    (dst_iut / "Iut" / "Basic.lean").write_text("-- patched\n", encoding="utf-8")
+    assert (iut_cache / "Iut" / "Basic.lean").read_text(encoding="utf-8") == "-- original\n"
+    got_origin = subprocess.run(
+        ["git", "-C", str(dst_iut), "remote", "get-url", "origin"],
+        capture_output=True,
+        text=True,
+        check=True,
+    ).stdout.strip()
+    assert got_origin == iut_url_manifest
+
+    # 2. Unpatched `Hammer` with nested sub-package `HammerCore` gets a real writable `HammerCore/.lake`
+    dst_hc = proj_dir / ".lake" / "packages" / "Hammer" / "HammerCore"
+    assert dst_hc.is_dir() and not dst_hc.is_symlink()
+    assert (dst_hc / ".lake").is_dir() and not (dst_hc / ".lake").is_symlink()
+    assert (dst_hc / "Src").is_symlink()

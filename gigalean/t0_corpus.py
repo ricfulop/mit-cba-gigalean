@@ -70,7 +70,7 @@ T0_RECEIPTS_SCHEMA_VERSION = 1
 
 # Bump whenever a systemic verifier/pool-seeding fix ships so previously failed
 # `(repo, project_root, head_sha)` runs automatically re-enter the queue once.
-T0_VERIFIER_STRATEGY_VERSION = "v8-dep-cache-fast-audit"
+T0_VERIFIER_STRATEGY_VERSION = "v9-patched-deps-fast-audit"
 DEFAULT_FAILED_RETRY_HOURS = 168.0
 DEFAULT_GIANT_PROJECT_FILE_THRESHOLD = 2000
 DEFAULT_LANE2_BUILD_CHUNK_SIZE = 128
