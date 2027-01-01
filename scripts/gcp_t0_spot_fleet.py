@@ -234,6 +234,8 @@ def build_spot_create_command(
     turbo_lean_url: str = "",
     turbo_lean_sha256: str = DEFAULT_TURBO_LEAN_SHA256,
     pool_gcs_uri: str = "",
+    max_priority_lane: int | None = None,
+    max_project_files: int | None = None,
     max_run_hours: int = 16,
     concurrency: int | None = None,
     toolchain_filter: str = "",
@@ -270,6 +272,10 @@ def build_spot_create_command(
         norm_pool_gcs = resolve_t0_pool_gcs_uri(pool_gcs_uri)
         if norm_pool_gcs:
             metadata_pairs.append(f"GIGALEAN_POOL_GCS_URI={norm_pool_gcs}")
+    if max_priority_lane is not None:
+        metadata_pairs.append(f"GIGALEAN_MAX_PRIORITY_LANE={int(max_priority_lane)}")
+    if max_project_files is not None and int(max_project_files) > 0:
+        metadata_pairs.append(f"GIGALEAN_MAX_PROJECT_FILES={int(max_project_files)}")
     if toolchain_filter:
         metadata_pairs.append(f"GIGALEAN_TOOLCHAIN={toolchain_filter}")
 
@@ -321,11 +327,77 @@ def _fetch_json(url: str, *, timeout_s: float | None = None) -> dict[str, Any]:
         return json.loads(resp.read().decode("utf-8"))
 
 
+def _is_zone_capacity_error(err_text: str) -> bool:
+    low = (err_text or "").lower()
+    return (
+        "zone_resource_pool_exhausted" in low
+        or "resource_pool_exhausted" in low
+        or "does not have enough resources" in low
+        or "stockout" in low
+        or "quota" in low
+    )
+
+
+def _rewrite_cmd_zone(cmd: list[str], new_zone: str) -> list[str]:
+    return [f"--zone={new_zone}" if arg.startswith("--zone=") else arg for arg in cmd]
+
+
+def launch_spot_commands_with_zone_fallback(
+    commands: list[dict[str, Any]],
+    *,
+    zones: list[str],
+    env: dict[str, str],
+    runner=subprocess.run,
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    """Launch Spot VMs, retrying in alternate configured zones on stockout/quota exhaustion."""
+    launched: list[dict[str, Any]] = []
+    errors: list[dict[str, Any]] = []
+    unique_zones = list(dict.fromkeys(z for z in zones if z))
+
+    for entry in commands:
+        primary_zone = str(entry["zone"])
+        candidate_zones = [primary_zone] + [z for z in unique_zones if z != primary_zone]
+        last_err = ""
+        used_zone = primary_zone
+        ok_launched = False
+
+        for z_idx, cand_zone in enumerate(candidate_zones):
+            used_zone = cand_zone
+            cmd = entry["command"] if z_idx == 0 else _rewrite_cmd_zone(entry["command"], cand_zone)
+            proc = runner(cmd, capture_output=True, text=True, timeout=120, env=env)
+            if proc.returncode == 0:
+                launched.append(
+                    {
+                        "instance_name": entry["instance_name"],
+                        "zone": cand_zone,
+                        "shard_index": entry["shard_index"],
+                        **({"fallback_from_zone": primary_zone} if cand_zone != primary_zone else {}),
+                    }
+                )
+                ok_launched = True
+                break
+            last_err = (proc.stderr or proc.stdout or "").strip()[-400:]
+            if not _is_zone_capacity_error(last_err):
+                break
+
+        if not ok_launched:
+            errors.append(
+                {
+                    "instance_name": entry["instance_name"],
+                    "zone": used_zone,
+                    "error": last_err,
+                }
+            )
+    return launched, errors
+
+
 def _load_queue_and_coverage(
     args: argparse.Namespace,
     *,
     include_coverage: bool = True,
 ) -> tuple[list[dict[str, Any]], dict[str, Any]]:
+    max_pl = getattr(args, "max_priority_lane", None)
+    max_pf = getattr(args, "max_project_files", None)
     if getattr(args, "t3_db", None) is not None or not getattr(args, "api_url", None):
         repo_root = Path(args.root).resolve()
         t3_db = resolve_t3_db_path(repo_root, explicit=getattr(args, "t3_db", None))
@@ -336,6 +408,8 @@ def _load_queue_and_coverage(
             t0_db,
             limit=5000,
             toolchain=getattr(args, "toolchain", None) or None,
+            max_priority_lane=max_pl,
+            max_project_files=max_pf,
         )
         return queue, cov
 
@@ -344,6 +418,10 @@ def _load_queue_and_coverage(
     params = {"limit": "1000"}
     if getattr(args, "toolchain", None):
         params["toolchain"] = str(args.toolchain)
+    if max_pl is not None:
+        params["max_priority_lane"] = str(int(max_pl))
+    if max_pf is not None and int(max_pf) > 0:
+        params["max_project_files"] = str(int(max_pf))
     qdoc = _fetch_json(f"{base}/api/v1/t0/queue?{urllib.parse.urlencode(params)}")
     return list(qdoc.get("queue") or []), cov
 
@@ -477,6 +555,8 @@ def main(argv: list[str] | None = None) -> int:
         p.add_argument("--t3-db", type=Path, default=None, help="Optional local gigalean_t3_audit.db (overrides --api-url).")
         p.add_argument("--t0-db", type=Path, default=None, help="Optional local gigalean_t0_receipts.db.")
         p.add_argument("--toolchain", type=str, default="", help="Optional Lean toolchain filter.")
+        p.add_argument("--max-priority-lane", type=int, default=None, choices=(0, 1, 2, 3), help="Optional upper priority lane bound (e.g. 2 drains Lanes 0-2 first).")
+        p.add_argument("--max-project-files", type=int, default=None, help="Optional upper bound on t0_eligible_files per single Lake project (e.g. 2000).")
 
     # plan
     p_plan = sub.add_parser("plan", help="Compute pool-affine shard plan, runtime, and Spot USD estimate.")
@@ -637,6 +717,8 @@ def main(argv: list[str] | None = None) -> int:
                 turbo_lean_url=args.turbo_lean_url,
                 turbo_lean_sha256=args.turbo_lean_sha256,
                 pool_gcs_uri=norm_pool_gcs_uri,
+                max_priority_lane=args.max_priority_lane,
+                max_project_files=args.max_project_files,
                 max_run_hours=args.max_run_hours,
                 concurrency=args.concurrency if args.concurrency > 0 else None,
                 toolchain_filter=args.toolchain,
@@ -664,20 +746,7 @@ def main(argv: list[str] | None = None) -> int:
             return 0
 
         env = {**os.environ, "CLOUDSDK_CORE_DISABLE_PROMPTS": "1"}
-        launched: list[dict[str, Any]] = []
-        errors: list[dict[str, Any]] = []
-        for entry in commands:
-            proc = subprocess.run(entry["command"], capture_output=True, text=True, timeout=120, env=env)
-            if proc.returncode == 0:
-                launched.append({"instance_name": entry["instance_name"], "zone": entry["zone"], "shard_index": entry["shard_index"]})
-            else:
-                errors.append(
-                    {
-                        "instance_name": entry["instance_name"],
-                        "zone": entry["zone"],
-                        "error": (proc.stderr or proc.stdout).strip()[-400:],
-                    }
-                )
+        launched, errors = launch_spot_commands_with_zone_fallback(commands, zones=zones, env=env)
         print(
             json.dumps(
                 {

@@ -50,11 +50,13 @@ TURBO_LEAN_GCS="$(meta_attr GIGALEAN_TURBO_LEAN_GCS "")"
 TURBO_LEAN_URL="$(meta_attr GIGALEAN_TURBO_LEAN_URL "")"
 TURBO_LEAN_SHA256="$(meta_attr GIGALEAN_TURBO_LEAN_SHA256 "")"
 POOL_GCS_URI="$(meta_attr GIGALEAN_POOL_GCS_URI "")"
+MAX_PRIORITY_LANE="$(meta_attr GIGALEAN_MAX_PRIORITY_LANE "")"
+MAX_PROJECT_FILES="$(meta_attr GIGALEAN_MAX_PROJECT_FILES "")"
 AUTO_DELETE="$(meta_attr GIGALEAN_AUTO_DELETE "1")"
 TOOLCHAIN_FILTER="$(meta_attr GIGALEAN_TOOLCHAIN "")"
 PRUNE_POOLS_GB="$(meta_attr GIGALEAN_PRUNE_POOLS_GB "240")"
 
-echo "[spot-worker] Booting ${INSTANCE_NAME} (${ZONE}) shard=${SHARD_INDEX}/${SHARD_COUNT} concurrency=${CONCURRENCY} pool_gcs=${POOL_GCS_URI:-none}"
+echo "[spot-worker] Booting ${INSTANCE_NAME} (${ZONE}) shard=${SHARD_INDEX}/${SHARD_COUNT} concurrency=${CONCURRENCY} pool_gcs=${POOL_GCS_URI:-none} max_lane=${MAX_PRIORITY_LANE:-all} max_files=${MAX_PROJECT_FILES:-all}"
 
 WORKER_PID=""
 forward_preemption() {
@@ -172,6 +174,12 @@ fi
 if [ -n "$POOL_GCS_URI" ]; then
   export GIGALEAN_T0_POOL_GCS_URI="$POOL_GCS_URI"
   EXTRA_ARGS+=(--pool-gcs-uri "$POOL_GCS_URI")
+fi
+if [ -n "$MAX_PRIORITY_LANE" ]; then
+  EXTRA_ARGS+=(--max-priority-lane "$MAX_PRIORITY_LANE")
+fi
+if [ -n "$MAX_PROJECT_FILES" ]; then
+  EXTRA_ARGS+=(--max-project-files "$MAX_PROJECT_FILES")
 fi
 
 echo "[spot-worker] Starting run_t0_corpus_worker.py (shard ${SHARD_INDEX}/${SHARD_COUNT}, drain=true)..."

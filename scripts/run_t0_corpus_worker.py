@@ -526,6 +526,8 @@ def _fetch_remote_queue(
     api_key: str | None = None,
     shard_index: int | None = None,
     shard_count: int = 1,
+    max_priority_lane: int | None = None,
+    max_project_files: int | None = None,
 ) -> list[dict[str, Any]]:
     base = api_url.rstrip("/")
     params: dict[str, str] = {"limit": str(limit)}
@@ -534,6 +536,10 @@ def _fetch_remote_queue(
     if shard_count > 1 and shard_index is not None:
         params["shard_index"] = str(int(shard_index))
         params["shard_count"] = str(int(shard_count))
+    if max_priority_lane is not None:
+        params["max_priority_lane"] = str(int(max_priority_lane))
+    if max_project_files is not None and int(max_project_files) > 0:
+        params["max_project_files"] = str(int(max_project_files))
     url = f"{base}/api/v1/t0/queue?{urllib.parse.urlencode(params)}"
     headers = {"User-Agent": "gigalean-t0-corpus-worker/1.0"}
     if api_key:
@@ -723,6 +729,9 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--drain", action="store_true", help="Keep pulling batches for this shard until empty (or --max-runtime-min / SIGTERM).")
     parser.add_argument("--max-runtime-min", type=float, default=0.0, help="Optional soft runtime deadline in minutes for graceful exit.")
     parser.add_argument("--toolchain", type=str, default=None, help="Filter queue to a specific Lean toolchain.")
+    parser.add_argument("--max-priority-lane", type=int, default=None, choices=(0, 1, 2, 3), help="Optional upper priority lane bound (e.g. 2 drains Lanes 0-2 first).")
+    parser.add_argument("--max-project-files", type=int, default=None, help="Optional upper bound on t0_eligible_files per single Lake project (e.g. 2000).")
+    parser.add_argument("--build-chunk-size", type=int, default=None, help="Optional max target modules per Lane 2 lake build chunk (default: 128).")
     parser.add_argument("--installed-only", action="store_true", help="Only pick projects whose toolchain is installed locally.")
     parser.add_argument("--require-sandbox", action="store_true", help="Fail closed unless bwrap OS sandbox is available.")
     parser.add_argument("--max-memory-mb", type=int, default=4096, help="Memory budget per project build (MiB).")
@@ -897,6 +906,8 @@ def main(argv: list[str] | None = None) -> int:
                     api_key=args.api_key or None,
                     shard_index=eff_shard_index,
                     shard_count=eff_shard_count,
+                    max_priority_lane=args.max_priority_lane,
+                    max_project_files=args.max_project_files,
                 )
             return select_unverified_t0_work_queue(
                 t3_db,
@@ -907,6 +918,8 @@ def main(argv: list[str] | None = None) -> int:
                 installed_toolchains_only=args.installed_only,
                 shard_index=eff_shard_index,
                 shard_count=eff_shard_count,
+                max_priority_lane=args.max_priority_lane,
+                max_project_files=args.max_project_files,
             )
 
         if args.dry_run:
@@ -1233,6 +1246,7 @@ def main(argv: list[str] | None = None) -> int:
                         max_memory_mb=args.max_memory_mb,
                         timeout_s=args.timeout_s,
                         fetch_mathlib_cache=not args.no_mathlib_cache,
+                        build_chunk_size=args.build_chunk_size,
                         auto_install_toolchains=args.auto_install_toolchains,
                         lean_num_threads=lean_threads,
                         use_header_snapshots=not args.no_header_snapshots,

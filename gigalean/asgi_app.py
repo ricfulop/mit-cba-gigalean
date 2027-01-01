@@ -770,6 +770,8 @@ class ProductionGigaLeanRuntime:
         shard_index: int | None = None,
         shard_count: int = 1,
         priority_lane: int | None = None,
+        max_priority_lane: int | None = None,
+        max_project_files: int | None = None,
         skip_failed_same_sha: bool = True,
     ) -> list[dict[str, Any]]:
         """Cache `/api/v1/t0/queue` in RAM (default 30s TTL) with single-flight locking."""
@@ -793,6 +795,8 @@ class ProductionGigaLeanRuntime:
             shard_index,
             int(shard_count),
             priority_lane,
+            max_priority_lane,
+            max_project_files,
             bool(skip_failed_same_sha),
         )
 
@@ -820,6 +824,8 @@ class ProductionGigaLeanRuntime:
                 analytics_db_path=analytics_p,
                 repos_json_path=repos_json_p,
                 priority_lane=priority_lane,
+                max_priority_lane=max_priority_lane,
+                max_project_files=max_project_files,
                 skip_failed_same_sha=skip_failed_same_sha,
             )
             if ttl > 0.0:
@@ -2397,6 +2403,14 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
             priority_lane_q: int | None = None
             if raw_pl is not None and str(raw_pl).strip() != "":
                 priority_lane_q = _clamp_int(raw_pl, 0, 0, 3)
+            raw_max_pl = q1("max_priority_lane")
+            max_priority_lane_q: int | None = None
+            if raw_max_pl is not None and str(raw_max_pl).strip() != "":
+                max_priority_lane_q = _clamp_int(raw_max_pl, 2, 0, 3)
+            raw_max_files = q1("max_project_files")
+            max_project_files_q: int | None = None
+            if raw_max_files is not None and str(raw_max_files).strip() != "":
+                max_project_files_q = _clamp_int(raw_max_files, 2000, 1, 1000000)
             skip_failed_q = (q1("include_failed", "false") or "false").lower() not in ("1", "true", "yes")
             queue = await asyncio.to_thread(
                 runtime.t0_queue_cached,
@@ -2407,6 +2421,8 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 shard_index=shard_index_q,
                 shard_count=shard_count_q,
                 priority_lane=priority_lane_q,
+                max_priority_lane=max_priority_lane_q,
+                max_project_files=max_project_files_q,
                 skip_failed_same_sha=skip_failed_q,
             )
             await _send_bytes(
@@ -2418,6 +2434,8 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                         "shard_index": shard_index_q,
                         "shard_count": shard_count_q,
                         "priority_lane": priority_lane_q,
+                        "max_priority_lane": max_priority_lane_q,
+                        "max_project_files": max_project_files_q,
                         "queue": queue,
                     }
                 ),
