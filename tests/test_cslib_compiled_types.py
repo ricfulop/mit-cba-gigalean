@@ -452,6 +452,19 @@ def test_index_ready_cslib_pools_and_cli_flags(
     _touch(pool_registered / "lean-toolchain", "leanprover/lean4:v4.37.1\n")
     _touch(pool_registered / ".lake" / "build" / "lib" / "lean" / "Cslib" / "Init.olean")
 
+    pool_newer = pools_dir / "leanprover_lean4_v4_37_1__cslib_dddddddddddd__eeeeeeee"
+    _touch(pool_newer / "lean-toolchain", "leanprover/lean4:v4.37.1\n")
+    _touch(pool_newer / ".lake" / "build" / "lib" / "lean" / "Cslib" / "Init.olean")
+
+    # Failed & warming DB pools with leftover .lake/build MUST NOT be scanned by filesystem fallback
+    pool_failed = pools_dir / "leanprover_lean4_v4_37_1__cslib_ffffffffffff__11111111"
+    _touch(pool_failed / "lean-toolchain", "leanprover/lean4:v4.37.1\n")
+    _touch(pool_failed / ".lake" / "build" / "lib" / "lean" / "Cslib" / "Init.olean")
+
+    pool_warming = pools_dir / "leanprover_lean4_v4_37_1__cslib_222222222222__33333333"
+    _touch(pool_warming / "lean-toolchain", "leanprover/lean4:v4.37.1\n")
+    _touch(pool_warming / ".lake" / "build" / "lib" / "lean" / "Cslib" / "Init.olean")
+
     pool_fs_only = pools_dir / "leanprover_lean4_v4_37_1__cslib_bbbbbbbbbbbb__cccccccc"
     _touch(pool_fs_only / "lean-toolchain", "leanprover/lean4:v4.37.1\n")
     _touch(pool_fs_only / ".lake" / "build" / "lib" / "lean" / "Cslib" / "Init.olean")
@@ -465,25 +478,70 @@ def test_index_ready_cslib_pools_and_cli_flags(
             "cslib_rev": CSLIB_SHA,
             "pool_dir": str(pool_registered),
             "status": "ready",
+            "warmed_at_utc": "2026-01-01T00:00:00Z",
+            "last_used_at_utc": "2026-01-01T00:00:00Z",
+            "pool_kind": "cslib",
+        },
+    )
+    newer_sha = "dddddddddddddddddddddddddddddddddddddddd"
+    upsert_base_pool(
+        t0_db,
+        {
+            "pool_key": pool_newer.name,
+            "lean_toolchain": "leanprover/lean4:v4.37.1",
+            "mathlib_rev": MATHLIB_SHA,
+            "cslib_rev": newer_sha,
+            "pool_dir": str(pool_newer),
+            "status": "ready",
+            "warmed_at_utc": "2026-06-01T00:00:00Z",
+            "last_used_at_utc": "2026-06-01T00:00:00Z",
+            "pool_kind": "cslib",
+        },
+    )
+    upsert_base_pool(
+        t0_db,
+        {
+            "pool_key": pool_failed.name,
+            "lean_toolchain": "leanprover/lean4:v4.37.1",
+            "mathlib_rev": MATHLIB_SHA,
+            "cslib_rev": "f" * 40,
+            "pool_dir": str(pool_failed),
+            "status": "failed",
+            "pool_kind": "cslib",
+        },
+    )
+    upsert_base_pool(
+        t0_db,
+        {
+            "pool_key": pool_warming.name,
+            "lean_toolchain": "leanprover/lean4:v4.37.1",
+            "mathlib_rev": MATHLIB_SHA,
+            "cslib_rev": "2" * 40,
+            "pool_dir": str(pool_warming),
+            "status": "warming",
             "pool_kind": "cslib",
         },
     )
 
+    seen_shas: list[str] = []
+
     def _fake_extract(modules: list[str], **kwargs: Any) -> list[dict[str, Any]]:
+        sha = str(kwargs.get("commit_sha") or "")
+        seen_shas.append(sha)
         return [
             {
                 "repo": kwargs.get("repo") or CSLIB_REPO,
                 "module": modules[0],
-                "name": f"{modules[0]}.demo_thm_{kwargs.get('commit_sha', 'fs')[:6] or 'fs'}",
+                "name": f"{modules[0]}.shared_thm",
                 "kind": "theorem",
-                "elaborated_type": "∀ (n : Nat), n = n",
+                "elaborated_type": f"∀ (n : Nat), n = n -- {sha or 'fs'}",
                 "conclusion": "n = n",
                 "const_deps": ["Nat", "Eq"],
                 "conclusion_const_deps": ["Eq"],
                 "binder_arity": 1,
                 "is_prop": True,
                 "sorry_free": True,
-                "commit_sha": kwargs.get("commit_sha") or "",
+                "commit_sha": sha,
                 "toolchain": kwargs.get("toolchain") or "leanprover/lean4:v4.37.1",
             }
         ]
@@ -492,10 +550,36 @@ def test_index_ready_cslib_pools_and_cli_flags(
 
     summary = index_ready_cslib_pools(t0_db, pools_dir, out_db, append=False)
     assert summary["ok"] is True
-    assert summary["pools_found"] == 2
-    assert summary["pools_indexed"] == 2
-    assert summary["total_extracted_decls"] == 2
+    # Only the 2 ready DB pools + 1 unregistered FS pool should be found (failed & warming MUST be skipped!)
+    assert summary["pools_found"] == 3
+    assert summary["pools_indexed"] == 3
+    assert summary["total_extracted_decls"] == 3
+    assert ("f" * 40) not in seen_shas
+    assert ("2" * 40) not in seen_shas
     assert out_db.is_file()
+
+    # Freshest ready pool (newer_sha) MUST win the upsert over the older ready pool
+    with sqlite3.connect(str(out_db)) as conn:
+        row = conn.execute(
+            "SELECT commit_sha FROM compiled_decls WHERE name = 'Cslib.Init.shared_thm'"
+        ).fetchone()
+        assert row is not None and row[0] == newer_sha
+
+    # Fault isolation: if one pool raises an exception during extraction, healthy pools still index
+    def _flaky_extract(modules: list[str], **kwargs: Any) -> list[dict[str, Any]]:
+        if kwargs.get("commit_sha") == CSLIB_SHA:
+            raise RuntimeError("corrupt olean header")
+        return _fake_extract(modules, **kwargs)
+
+    monkeypatch.setattr("gigalean.compiled_types.extract_olean_records", _flaky_extract)
+    flaky_db = tmp_path / "flaky.db"
+    summary_flaky = index_ready_cslib_pools(t0_db, pools_dir, flaky_db, append=False)
+    assert summary_flaky["ok"] is True
+    assert summary_flaky["pools_found"] == 3
+    assert summary_flaky["pools_indexed"] == 2
+    assert any(not p.get("ok") and "corrupt olean header" in str(p.get("error", "")) for p in summary_flaky["results"])
+
+    monkeypatch.setattr("gigalean.compiled_types.extract_olean_records", _fake_extract)
 
     # Verify single-pool helper directly too
     single = index_cslib_pool_compiled_types(pool_registered, tmp_path / "single.db", append=False)
@@ -530,3 +614,144 @@ def test_index_ready_cslib_pools_and_cli_flags(
     )
     assert cli_mod.main() == 0
     assert (tmp_path / "cli2.db").is_file()
+
+
+def test_compiled_cslib_not_starved_by_large_mathlib_corpus(tmp_path: Path) -> None:
+    """Regression: 300+ short Mathlib decls must NOT starve CSLib/CS hits behind fetch_cap."""
+    db_path = tmp_path / "large_compiled.db"
+    records: list[dict[str, Any]] = []
+    for i in range(300):
+        records.append(
+            {
+                "repo": MATHLIB_REPO,
+                "module": "Mathlib.Data.Nat.Basic",
+                "path": "Mathlib/Data/Nat/Basic.lean",
+                "name": f"Nat.m{i}",
+                "kind": "theorem",
+                "elaborated_type": "Nat → Nat",
+                "conclusion": "Nat",
+                "const_deps": ["Nat"],
+                "conclusion_const_deps": ["Nat"],
+                "binder_arity": 1,
+                "is_prop": True,
+                "sorry_free": True,
+                "commit_sha": MATHLIB_SHA,
+                "toolchain": "leanprover/lean4:v4.37.1",
+            }
+        )
+    # Two longer CSLib Nat declarations that would lose on raw LENGTH(elaborated_type)
+    records.append(
+        {
+            "repo": CSLIB_REPO,
+            "module": "Cslib.Algorithms.Lean.TimeM",
+            "path": "Cslib/Algorithms/Lean/TimeM.lean",
+            "name": "Cslib.Algorithms.Lean.TimeM.time_tick_nat",
+            "kind": "theorem",
+            "elaborated_type": "∀ (n : Nat) (x : Nat) (y : Nat) (z : Nat), n + x + y + z = z + y + x + n",
+            "conclusion": "n + x + y + z = z + y + x + n",
+            "const_deps": ["Nat", "HAdd.hAdd", "Eq"],
+            "conclusion_const_deps": ["Eq"],
+            "binder_arity": 4,
+            "is_prop": True,
+            "sorry_free": True,
+            "commit_sha": CSLIB_SHA,
+            "toolchain": "leanprover/lean4:v4.37.1",
+        }
+    )
+    records.append(
+        {
+            "repo": COMMUNITY_REPO,
+            "module": "AutomataExp.Time",
+            "path": "AutomataExp/Time.lean",
+            "name": "AutomataExp.Time.nat_bound",
+            "kind": "theorem",
+            "elaborated_type": "∀ (a b c d : Nat), a + b + c + d = d + c + b + a",
+            "conclusion": "a + b + c + d = d + c + b + a",
+            "const_deps": ["Nat", "HAdd.hAdd", "Eq"],
+            "conclusion_const_deps": ["Eq"],
+            "binder_arity": 4,
+            "is_prop": True,
+            "sorry_free": True,
+            "commit_sha": COMMUNITY_SHA,
+            "toolchain": "leanprover/lean4:v4.37.1",
+        }
+    )
+    build_compiled_types_db(db_path, records)
+
+    repo_meta = {
+        MATHLIB_REPO: {"primary_domain": "algebra", "trust_level": "verified_core"},
+        CSLIB_REPO: {"primary_domain": "computer-science-verification", "trust_level": "verified_core"},
+        COMMUNITY_REPO: {"primary_domain": "computer-science-verification", "trust_level": "community"},
+    }
+    idx = CompiledTypeIndex(db_path=db_path)
+    try:
+        # 1. Domain-filtered CS search MUST find BOTH CSLib and community CS decls despite 300 shorter Mathlib rows
+        cs_dom_hits = idx.search(
+            "Nat",
+            domain="computer-science-verification",
+            prefer_cslib=True,
+            repo_meta=repo_meta,
+            limit=10,
+        )
+        assert [h["repo"] for h in cs_dom_hits] == [CSLIB_REPO, COMMUNITY_REPO]
+
+        # 2. Global prefer_cslib=True search (no domain filter) MUST still surface CSLib at the top
+        global_cslib_hits = idx.search(
+            "Nat",
+            prefer_cslib=True,
+            repo_meta=repo_meta,
+            limit=10,
+        )
+        assert any(h["repo"] == CSLIB_REPO for h in global_cslib_hits)
+        assert global_cslib_hits[0]["repo"] == CSLIB_REPO
+    finally:
+        idx.close()
+
+
+def test_compiled_types_concurrent_writes_are_thread_safe(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Regression: concurrent compiled_types.db writes serialize cleanly via lock + mkstemp."""
+    import concurrent.futures
+
+    out_db = tmp_path / "concurrent_compiled.db"
+    pools: list[tuple[Path, str]] = []
+    for i in range(4):
+        p = tmp_path / f"pool_{i}"
+        _touch(p / "lean-toolchain", "leanprover/lean4:v4.37.1\n")
+        _touch(p / ".lake" / "build" / "lib" / "lean" / "Cslib" / f"Mod{i}.olean")
+        pools.append((p, f"{i:040x}"))
+
+    def _fake_extract(modules: list[str], **kwargs: Any) -> list[dict[str, Any]]:
+        m = modules[0]
+        return [
+            {
+                "repo": CSLIB_REPO,
+                "module": m,
+                "name": f"{m}.thm",
+                "kind": "theorem",
+                "elaborated_type": "∀ (n : Nat), n = n",
+                "conclusion": "n = n",
+                "const_deps": ["Nat", "Eq"],
+                "conclusion_const_deps": ["Eq"],
+                "binder_arity": 1,
+                "is_prop": True,
+                "sorry_free": True,
+                "commit_sha": kwargs.get("commit_sha") or "",
+                "toolchain": "leanprover/lean4:v4.37.1",
+            }
+        ]
+
+    monkeypatch.setattr("gigalean.compiled_types.extract_olean_records", _fake_extract)
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:
+        futs = [
+            ex.submit(index_cslib_pool_compiled_types, pdir, out_db, commit_sha=sha, append=True)
+            for pdir, sha in pools
+        ]
+        results = [f.result() for f in futs]
+
+    assert all(r["ok"] for r in results)
+    with sqlite3.connect(str(out_db)) as conn:
+        names = {r[0] for r in conn.execute("SELECT name FROM compiled_decls").fetchall()}
+    assert names == {f"Cslib.Mod{i}.thm" for i in range(4)}

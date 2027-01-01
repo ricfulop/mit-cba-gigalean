@@ -124,6 +124,60 @@ end CslibFrontier.Complexity
     repos = {e["repo"] for e in doc["entries"]}
     assert repos == {"google-deepmind/formal-papers", "cslib-community/cslib-frontier"}
 
+    # 4. Scanning a repo inside a `.lake/packages/...` parent dir MUST still find its `.lean` files
+    nested_repo = tmp_path / "workspace" / ".lake" / "packages" / "cslib-frontier"
+    (nested_repo / "CslibFrontier").mkdir(parents=True)
+    (nested_repo / ".lake" / "build").mkdir(parents=True)
+    (nested_repo / "CslibFrontier" / "Goal.lean").write_text(
+        "theorem nested_sorry (n : Nat) : n = n := by sorry\n", encoding="utf-8"
+    )
+    (nested_repo / ".lake" / "build" / "Ignored.lean").write_text(
+        "theorem inner_lake_ignored : True := by sorry\n", encoding="utf-8"
+    )
+    nested_s, _nested_a = extract_repo_dir_sorrys_and_axioms(
+        nested_repo, "cslib-community/cslib-frontier", head_sha="d" * 40
+    )
+    assert [e["name"] for e in nested_s] == ["nested_sorry"]
+
+    # 5. Live `--scan-repo` replaces stale `decls_db` sorry/axiom rows for the same repo (no duplicates)
+    stale_db = tmp_path / "stale_decls.db"
+    upsert_repo_decls(
+        stale_db,
+        "cslib-community/cslib-frontier",
+        "1" * 40,
+        1,
+        [
+            {
+                "n": "CslibFrontier.stale_old_sorry",
+                "k": "theorem",
+                "p": "CslibFrontier/Old.lean",
+                "l": 3,
+                "d": "computer-science-verification",
+                "s": ": True",
+                "has_sorry": 1,
+            },
+            {
+                "n": "CslibFrontier.stale_old_axiom",
+                "k": "axiom",
+                "p": "CslibFrontier/Old.lean",
+                "l": 7,
+                "d": "computer-science-verification",
+                "s": ": True",
+                "has_sorry": 0,
+            },
+        ],
+    )
+    doc_dedup = build_leaderboard(
+        fake_root,
+        decls_db=stale_db,
+        extra_repo_dirs={"cslib-community/cslib-frontier": fake_repo},
+    )
+    names_dedup = {e["name"] for e in doc_dedup["entries"]}
+    assert "CslibFrontier.stale_old_sorry" not in names_dedup
+    assert "CslibFrontier.stale_old_axiom" not in names_dedup
+    assert "CslibFrontier.Complexity.cook_levin_sat_np_complete" in names_dedup
+    assert "CslibFrontier.Complexity.circuit_depth_assumption" in names_dedup
+
 
 def test_area4_registry_curation_and_cslib_domain_classification(tmp_path: Path) -> None:
     reg = json.loads((REPO_ROOT / "config" / "registry.json").read_text(encoding="utf-8"))
@@ -243,6 +297,17 @@ def test_area6_lean_to_english_cslib_vocab_and_skill_docs() -> None:
     assert r_timem["ok"] is True
     assert "time-instrumented computations returning ‹Nat›" in r_timem["english"]
     assert "the step-count time cost of m" in r_timem["english"]
+
+    # Regression: Mathlib CategoryTheory.Limits.IsTerminal MUST NOT be misclassified as CSLib LTS
+    r_cat = translate_lean("theorem term_obj (X : C) : CategoryTheory.Limits.IsTerminal X := by sorry")
+    assert r_cat["ok"] is True
+    assert "in LTS" not in r_cat["english"]
+
+    # Genuine dot-notation and qualified CSLib LTS IsTerminal still render accurately
+    r_lts_term_dot = translate_lean("theorem dot_term (lts : LTS S L) (s : S) : lts.IsTerminal s := by sorry")
+    assert "terminal (has no outgoing transitions) in LTS ‹lts›" in r_lts_term_dot["english"]
+    r_lts_term_qual = translate_lean("theorem qual_term (lts : LTS S L) (s : S) : Cslib.LTS.IsTerminal lts s := by sorry")
+    assert "terminal (has no outgoing transitions) in LTS ‹lts›" in r_lts_term_qual["english"]
 
     skill_txt = (REPO_ROOT / "skills" / "gigalean" / "SKILL.md").read_text(encoding="utf-8")
     assert "prefer_cslib" in skill_txt
@@ -377,3 +442,113 @@ spec {
     assert zero_ax_audit["trust_level"] == "pure_kernel"
     assert zero_ax_audit["tcb_axioms"] == []
     assert zero_ax_audit["standard_axioms_only"] is True
+
+    # ---- Regression suite for audit soundness & validation edge cases ----
+    # 1. Disjunction requires (x < 0 || x >= 10) is NOT vacuous; conjunction (x < 0 && x >= 0) IS vacuous;
+    #    VC theorem with typed binders matches; string literals containing "sorry"/"axiom" are ignored;
+    #    nested `{}` inside spec {} parses cleanly; compiler warning prose in axioms_output is ignored.
+    disj_boole = """
+import StrataBoole.MetaVerifier
+def okProg : StrataDDM.Program :=
+#strata
+program Boole;
+procedure RangeCheck(x : int) returns (r : int)
+spec {
+  requires (x < 0 || x >= 10);
+  ensures (r == x);
+}
+{
+  r := x;
+};
+#end
+def docMsg : String := "never use sorry or axiom here"
+theorem okProg_vc (h : True) : smtVCsCorrectBoole okProg := by
+  gen_smt_vcs_boole
+"""
+    disj_audit = audit_boole_verification_unit(
+        disj_boole,
+        axioms_output=(
+            "warning: unused variable 'h'\n"
+            "'okProg_vc' depends on axioms: [propext, Classical.choice, Quot.sound, "
+            "okProg_vc._genSMTVCsBoole_tcbBridge_1_0]"
+        ),
+    )
+    disj_codes = {f["code"] for f in disj_audit["findings"]}
+    assert "vacuous_requires_precondition" not in disj_codes
+    assert "unproved_escape_hatch" not in disj_codes
+    assert "missing_vc_theorem" not in disj_codes
+    assert "unknown_nonstandard_axiom" not in disj_codes
+    assert disj_audit["trust_level"] == "smt_tcb_bridge"
+
+    # 2. Unknown custom non-standard axiom -> HIGH severity & unverified (both Boole and CSLib paths)
+    unknown_ax_audit = audit_cslib_program_verification(
+        lowered_lts,
+        axioms_output="'CslibBridge.Gate.init_safety_invariant' depends on axioms: [propext, MyCustom.unsoundAx]",
+    )
+    assert unknown_ax_audit["trust_level"] == "unverified"
+    assert any(f["code"] == "unknown_nonstandard_axiom" and f["severity"] == "high" for f in unknown_ax_audit["findings"])
+
+    # 3. `native_decide` is NOT pure_kernel -> caps at smt_tcb_bridge and sets standard_axioms_only=False
+    nd_lts = lowered_lts + "\ntheorem check_dec : 1 + 1 = 2 := by native_decide\n"
+    nd_audit = audit_cslib_program_verification(nd_lts)
+    assert nd_audit["trust_level"] == "smt_tcb_bridge"
+    assert nd_audit["standard_axioms_only"] is False
+    assert any(f["code"] == "native_decide_tcb" for f in nd_audit["findings"])
+
+    # 4. Hybrid Boole + CSLib module: strips `#strata` from CSLib contract, propagates HIGH findings, no duplicate axiom findings
+    hybrid_src = """
+import Cslib.Foundations.Semantics.LTS.Basic
+import StrataBoole.MetaVerifier
+def badHybridProg : StrataDDM.Program :=
+#strata
+program Boole;
+procedure Vac(x : int) returns (r : int)
+spec {
+  requires (x < 0 && x >= 0);
+  ensures (r == 0);
+}
+{
+  r := 0;
+};
+#end
+theorem hybrid_lts_ok : True := trivial
+theorem badHybridProg_vc : smtVCsCorrectBoole badHybridProg := by
+  gen_smt_vcs_boole
+"""
+    hybrid_audit = audit_cslib_program_verification(
+        hybrid_src,
+        axioms_output="'badHybridProg_vc' depends on axioms: [propext, badHybridProg_vc._genSMTVCsBoole_tcbBridge_1_0]",
+    )
+    assert hybrid_audit["mode"] == "hybrid_boole_cslib"
+    assert hybrid_audit["trust_level"] == "unverified"
+    tcb_ax_findings = [f for f in hybrid_audit["findings"] if f["code"] == "nonstandard_tcb_axiom_observed"]
+    assert len(tcb_ax_findings) == 1
+
+    # 5. lower_spec_to_cslib_lts validates namespace, transitions, and init/safe states strictly
+    import pytest
+
+    base_spec = {
+        "namespace": "CslibBridge.Gate",
+        "states": ["closed", "open"],
+        "labels": ["unlock"],
+        "transitions": [{"name": "step_open", "from": "closed", "label": "unlock", "to": "open"}],
+        "safe_states": ["closed", "open"],
+        "init_state": "closed",
+    }
+    for bad_override in (
+        {"namespace": "Bad Namespace; #eval 1"},
+        {"init_state": "nonexistent"},
+        {"safe_states": ["open"], "init_state": "closed"},
+        {"transitions": [{"name": "bad name!", "from": "closed", "label": "unlock", "to": "open"}]},
+        {"transitions": [{"name": "s1", "from": "ghost", "label": "unlock", "to": "open"}]},
+        {"transitions": [{"name": "s1", "from": "closed", "label": "bad_act", "to": "open"}]},
+        {
+            "transitions": [
+                {"name": "dup", "from": "closed", "label": "unlock", "to": "open"},
+                {"name": "dup", "from": "open", "label": "unlock", "to": "closed"},
+            ]
+        },
+    ):
+        bad_spec = {**base_spec, **bad_override}
+        with pytest.raises(ValueError):
+            lower_spec_to_cslib_lts(bad_spec)

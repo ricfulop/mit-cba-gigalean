@@ -132,7 +132,7 @@ _PROC_RE = re.compile(
     r"(?:returns\s*\((?P<returns>[^)]*)\))?",
     re.DOTALL,
 )
-_SPEC_BLOCK_RE = re.compile(r"\bspec\s*\{(?P<body>[^}]*)\}", re.DOTALL)
+_SPEC_START_RE = re.compile(r"\bspec\s*\{", re.DOTALL)
 _REQUIRES_RE = re.compile(r"\brequires\s+(?:\[[^\]]+\]\s*:\s*)?(?P<expr>[^;]+);", re.DOTALL)
 _ENSURES_RE = re.compile(r"\bensures\s+(?:\[[^\]]+\]\s*:\s*)?(?P<expr>[^;]+);", re.DOTALL)
 _MODIFIES_RE = re.compile(r"\bmodifies\s+(?P<vars>[^;]+);", re.DOTALL)
@@ -146,8 +146,9 @@ _ASSERT_RE = re.compile(
 )
 _LOOP_RE = re.compile(r"\b(while|for)\b([^{;]*)\{", re.DOTALL)
 _VC_THEOREM_RE = re.compile(
-    r"\b(?:theorem|lemma)\s+(?P<name>[A-Za-z_][A-Za-z0-9_'.]*)\b[^:]*:\s*"
-    r"[^\n:=]*\bsmtVCsCorrectBoole\s+(?P<prog>[A-Za-z_][A-Za-z0-9_'.]*)",
+    r"\b(?:theorem|lemma)\s+(?P<name>[A-Za-z_][A-Za-z0-9_'.]*)\b"
+    r"(?:\s*(?:\([^()]*\)|\{[^{}]*\}|\[[^\[\]]*\]|⦃[^⦃⦄]*⦄))*\s*:\s*"
+    r"[^:=]*\bsmtVCsCorrectBoole\s+(?P<prog>[A-Za-z_][A-Za-z0-9_'.]*)",
     re.DOTALL,
 )
 _DECL_RE = re.compile(
@@ -159,7 +160,11 @@ _DECL_RE = re.compile(
 )
 _IMPORT_RE = re.compile(r"^\s*(?:public\s+|private\s+)?import\s+([A-Za-z0-9_.]+)", re.MULTILINE)
 _ESCAPE_HATCH_RE = re.compile(r"\b(sorry|admit|axiom|implemented_by|extern|unsafe)\b")
+_NATIVE_DECIDE_RE = re.compile(r"\bnative_decide\b")
 _AXIOM_LINE_RE = re.compile(r"depends on axioms:\s*\[([^\]]*)\]", re.DOTALL)
+_AXIOM_IDENT_LINE_RE = re.compile(r"^[A-Za-z_][A-Za-z0-9_'.]*(?:\s*,\s*[A-Za-z_][A-Za-z0-9_'.]*)*$")
+_LEAN_IDENT_RE = re.compile(r"^[A-Za-z_][A-Za-z0-9_']*$")
+_LEAN_NAMESPACE_RE = re.compile(r"^[A-Za-z_][A-Za-z0-9_']*(?:\.[A-Za-z_][A-Za-z0-9_']*)*$")
 
 
 def _strip_lean_comments(source: str) -> str:
@@ -216,6 +221,58 @@ def _strip_lean_comments(source: str) -> str:
     return "".join(out)
 
 
+def _mask_lean_strings(source: str) -> str:
+    """Replace contents of double-quoted Lean string literals with spaces so token scans ignore prose."""
+    out: list[str] = []
+    in_str = False
+    i = 0
+    n = len(source)
+    while i < n:
+        ch = source[i]
+        if in_str:
+            if ch == "\\" and i + 1 < n:
+                out.append("  ")
+                i += 2
+                continue
+            if ch == '"':
+                in_str = False
+                out.append('"')
+            elif ch == "\n":
+                out.append("\n")
+            else:
+                out.append(" ")
+            i += 1
+            continue
+        if ch == '"':
+            in_str = True
+            out.append('"')
+            i += 1
+            continue
+        out.append(ch)
+        i += 1
+    return "".join(out)
+
+
+def _extract_balanced_spec_body(chunk: str) -> str:
+    m = _SPEC_START_RE.search(chunk)
+    if not m:
+        return ""
+    start = m.end()
+    depth = 1
+    i = start
+    n = len(chunk)
+    while i < n and depth > 0:
+        ch = chunk[i]
+        if ch == "{":
+            depth += 1
+        elif ch == "}":
+            depth -= 1
+            if depth == 0:
+                return chunk[start:i]
+        i += 1
+    return chunk[start:]
+
+
 def _normalize_ws(text: str) -> str:
     return re.sub(r"\s+", " ", text or "").strip()
 
@@ -232,14 +289,17 @@ def _parse_axioms_output(axioms_output: str | None) -> list[str]:
                 if tok and tok not in out:
                     out.append(tok)
         return out
-    lines = [
-        ln.strip()
-        for ln in axioms_output.splitlines()
-        if ln.strip() and "does not depend on any axioms" not in ln
-    ]
-    if not lines:
-        return []
-    return [tok.strip() for ln in lines for tok in re.split(r"[,\s]+", ln) if tok.strip()]
+    out_plain: list[str] = []
+    for raw_ln in axioms_output.splitlines():
+        ln = raw_ln.strip()
+        if not ln or "does not depend on any axioms" in ln:
+            continue
+        if _AXIOM_IDENT_LINE_RE.fullmatch(ln):
+            for tok in ln.split(","):
+                t = tok.strip()
+                if t and t not in out_plain:
+                    out_plain.append(t)
+    return out_plain
 
 
 def extract_boole_program_contract(source: str) -> dict[str, Any]:
@@ -259,8 +319,7 @@ def extract_boole_program_contract(source: str) -> dict[str, Any]:
             end = proc_matches[idx + 1].start() if idx + 1 < len(proc_matches) else len(blk)
             chunk = blk[start:end]
 
-            spec_m = _SPEC_BLOCK_RE.search(chunk)
-            spec_body = spec_m.group("body") if spec_m else ""
+            spec_body = _extract_balanced_spec_body(chunk)
             requires = [_normalize_ws(r.group("expr")) for r in _REQUIRES_RE.finditer(spec_body)]
             ensures = [_normalize_ws(e.group("expr")) for e in _ENSURES_RE.finditer(spec_body)]
             modifies: list[str] = []
@@ -324,16 +383,61 @@ def extract_boole_program_contract(source: str) -> dict[str, Any]:
 
 
 def _is_vacuous_boole_requires(expr: str) -> bool:
-    norm = _normalize_ws(expr).strip("()")
+    norm = _normalize_ws(expr)
+    while norm.startswith("(") and norm.endswith(")"):
+        inner = norm[1:-1].strip()
+        # Only strip outer parens if they actually balance across the expression
+        depth = 0
+        balanced = True
+        for ch in inner:
+            if ch == "(":
+                depth += 1
+            elif ch == ")":
+                depth -= 1
+                if depth < 0:
+                    balanced = False
+                    break
+        if balanced and depth == 0:
+            norm = inner
+        else:
+            break
     if re.fullmatch(r"(?:false|False|0\s*==\s*1|1\s*==\s*0)", norm):
         return True
-    # Detect simple direct contradiction `x < 0 && x > 0` or `x >= c && x < c`
-    m_lt = re.search(r"\b([A-Za-z_][A-Za-z0-9_']*)\s*<\s*(-?\d+)\b", norm)
-    m_gt = re.search(r"\b([A-Za-z_][A-Za-z0-9_']*)\s*(?:>|>=)\s*(-?\d+)\b", norm)
-    if m_lt and m_gt and m_lt.group(1) == m_gt.group(1):
-        if int(m_gt.group(2)) >= int(m_lt.group(2)):
+    # Do not treat disjunctions, implications, or negations as simple conjunctive contradictions.
+    if any(op in norm for op in ("||", "==>", "<==>", "!")):
+        return False
+    conjuncts = [c.strip("() ") for c in norm.split("&&") if c.strip()]
+    upper_strict: dict[str, int] = {}
+    lower_inclusive: dict[str, int] = {}
+    lower_strict: dict[str, int] = {}
+    for c in conjuncts:
+        if re.fullmatch(r"(?:false|False|0\s*==\s*1|1\s*==\s*0)", c):
+            return True
+        m_lt = re.fullmatch(r"([A-Za-z_][A-Za-z0-9_']*)\s*<\s*(-?\d+)", c)
+        if m_lt:
+            v, val = m_lt.group(1), int(m_lt.group(2))
+            upper_strict[v] = min(upper_strict.get(v, val), val)
+            continue
+        m_ge = re.fullmatch(r"([A-Za-z_][A-Za-z0-9_']*)\s*>=\s*(-?\d+)", c)
+        if m_ge:
+            v, val = m_ge.group(1), int(m_ge.group(2))
+            lower_inclusive[v] = max(lower_inclusive.get(v, val), val)
+            continue
+        m_gt = re.fullmatch(r"([A-Za-z_][A-Za-z0-9_']*)\s*>\s*(-?\d+)", c)
+        if m_gt:
+            v, val = m_gt.group(1), int(m_gt.group(2))
+            lower_strict[v] = max(lower_strict.get(v, val), val)
+            continue
+    for v, hi in upper_strict.items():
+        if v in lower_inclusive and lower_inclusive[v] >= hi:
+            return True
+        if v in lower_strict and lower_strict[v] >= hi - 1:
             return True
     return False
+
+
+def _is_known_tcb_axiom(ax: str) -> bool:
+    return "sorryAx" not in ax and any(marker in ax for marker in BOOLE_TCB_AXIOM_MARKERS)
 
 
 def audit_boole_verification_unit(
@@ -365,13 +469,31 @@ def audit_boole_verification_unit(
         )
 
     for ax in tcb_axioms:
-        if any(marker in ax for marker in BOOLE_TCB_AXIOM_MARKERS):
+        if "sorryAx" in ax:
             findings.append(
                 {
                     "code": "nonstandard_tcb_axiom_observed",
-                    "severity": "warning" if "sorryAx" not in ax else "high",
+                    "severity": "high",
+                    "axiom": ax,
+                    "message": f"Observed unsound sorry axiom `{ax}` in `#print axioms` output.",
+                }
+            )
+        elif _is_known_tcb_axiom(ax):
+            findings.append(
+                {
+                    "code": "nonstandard_tcb_axiom_observed",
+                    "severity": "warning",
                     "axiom": ax,
                     "message": f"Observed non-standard trust-boundary axiom `{ax}` in `#print axioms` output.",
+                }
+            )
+        else:
+            findings.append(
+                {
+                    "code": "unknown_nonstandard_axiom",
+                    "severity": "high",
+                    "axiom": ax,
+                    "message": f"Observed unrecognized non-standard axiom `{ax}` in `#print axioms` output.",
                 }
             )
 
@@ -422,9 +544,10 @@ def audit_boole_verification_unit(
             }
         )
 
-    # Strip `#strata ... #end` bodies before checking Lean escape hatches
-    lean_only = _STRATA_BLOCK_RE.sub("", cleaned)
+    # Strip `#strata ... #end` bodies and mask string literals before checking Lean escape hatches
+    lean_only = _mask_lean_strings(_STRATA_BLOCK_RE.sub("", cleaned))
     escape_hits = sorted(set(_ESCAPE_HATCH_RE.findall(lean_only)))
+    uses_native_decide = bool(_NATIVE_DECIDE_RE.search(lean_only))
     if escape_hits:
         findings.append(
             {
@@ -434,11 +557,19 @@ def audit_boole_verification_unit(
                 "message": f"Lean wrapper contains unproved/escape-hatch tokens: {', '.join(escape_hits)}.",
             }
         )
+    if uses_native_decide:
+        findings.append(
+            {
+                "code": "native_decide_tcb",
+                "severity": "warning",
+                "message": "Lean code invokes `native_decide`, which adds Lean compiler evaluation (`Lean.ofReduceBool`) to the TCB.",
+            }
+        )
 
     has_high = any(f["severity"] == "high" for f in findings)
     if has_high or not contract["vc_theorems"]:
         trust_level = "unverified"
-    elif contract["uses_gen_smt_vcs_boole"] or tcb_axioms:
+    elif contract["uses_gen_smt_vcs_boole"] or tcb_axioms or uses_native_decide:
         trust_level = "smt_tcb_bridge"
     else:
         trust_level = "pure_kernel"
@@ -447,7 +578,12 @@ def audit_boole_verification_unit(
         "ok": True,
         "mode": "strata_boole",
         "trust_level": trust_level,
-        "standard_axioms_only": not tcb_axioms and not contract["uses_gen_smt_vcs_boole"] and not escape_hits,
+        "standard_axioms_only": (
+            not tcb_axioms
+            and not contract["uses_gen_smt_vcs_boole"]
+            and not escape_hits
+            and not uses_native_decide
+        ),
         "tcb_axioms": tcb_axioms,
         "contract": contract,
         "findings": findings,
@@ -463,7 +599,8 @@ def audit_boole_verification_unit(
 def extract_cslib_semantics_contract(source: str) -> dict[str, Any]:
     """Extract CSLib operational-semantics families, imports, and declarations from Lean 4 source."""
     cleaned = _strip_lean_comments(source or "")
-    imports = sorted(set(_IMPORT_RE.findall(cleaned)))
+    lean_only = _mask_lean_strings(_STRATA_BLOCK_RE.sub("", cleaned))
+    imports = sorted(set(_IMPORT_RE.findall(lean_only)))
     cslib_imports = [imp for imp in imports if imp == "Cslib" or imp.startswith("Cslib.")]
 
     families: list[str] = []
@@ -475,15 +612,16 @@ def extract_cslib_semantics_contract(source: str) -> dict[str, Any]:
         ):
             families.append(fam_id)
             continue
-        if any(re.search(rf"\b{re.escape(mk)}\b", cleaned) for mk in meta["markers"]):
+        if any(re.search(rf"\b{re.escape(mk)}\b", lean_only) for mk in meta["markers"]):
             families.append(fam_id)
 
     declarations = [
         {"kind": m.group("kind"), "name": m.group("name")}
-        for m in _DECL_RE.finditer(cleaned)
+        for m in _DECL_RE.finditer(lean_only)
     ]
     theorem_names = [d["name"] for d in declarations if d["kind"] in ("theorem", "lemma")]
-    escape_hits = sorted(set(_ESCAPE_HATCH_RE.findall(cleaned)))
+    escape_hits = sorted(set(_ESCAPE_HATCH_RE.findall(lean_only)))
+    uses_native_decide = bool(_NATIVE_DECIDE_RE.search(lean_only))
 
     return {
         "is_cslib_module": bool(cslib_imports) or bool(families),
@@ -495,7 +633,8 @@ def extract_cslib_semantics_contract(source: str) -> dict[str, Any]:
         "theorem_count": len(theorem_names),
         "theorems": theorem_names,
         "escape_hatches": escape_hits,
-        "pure_kernel_eligible": bool(theorem_names) and not escape_hits,
+        "uses_native_decide": uses_native_decide,
+        "pure_kernel_eligible": bool(theorem_names) and not escape_hits and not uses_native_decide,
     }
 
 
@@ -513,45 +652,89 @@ def audit_cslib_program_verification(
 
     parsed_axioms = _parse_axioms_output(axioms_output)
     nonstandard_axioms = [ax for ax in parsed_axioms if ax not in STANDARD_LEAN_AXIOMS]
+    uses_native_decide = bool(cslib_contract.get("uses_native_decide"))
     findings: list[dict[str, Any]] = []
-
-    if cslib_contract["escape_hatches"]:
-        findings.append(
-            {
-                "code": "unproved_escape_hatch",
-                "severity": "high",
-                "tokens": cslib_contract["escape_hatches"],
-                "message": f"Module contains unproved/escape-hatch tokens: {', '.join(cslib_contract['escape_hatches'])}.",
-            }
-        )
-    if nonstandard_axioms:
-        findings.append(
-            {
-                "code": "nonstandard_axiom_observed",
-                "severity": "high" if any("sorryAx" in a for a in nonstandard_axioms) else "warning",
-                "axioms": nonstandard_axioms,
-                "message": f"Non-standard axioms observed: {', '.join(nonstandard_axioms)}.",
-            }
-        )
-    if cslib_contract["is_cslib_module"] and not cslib_contract["theorems"]:
-        findings.append(
-            {
-                "code": "no_proved_theorems",
-                "severity": "warning",
-                "message": "CSLib module defines structures/definitions without proved `theorem`/`lemma` properties.",
-            }
-        )
 
     if boole_contract["is_boole_module"]:
         boole_audit = audit_boole_verification_unit(source, axioms_output=axioms_output)
         findings.extend(boole_audit["findings"])
+        if cslib_contract["is_cslib_module"] and not cslib_contract["theorems"]:
+            findings.append(
+                {
+                    "code": "no_proved_theorems",
+                    "severity": "warning",
+                    "message": "CSLib module defines structures/definitions without proved `theorem`/`lemma` properties.",
+                }
+            )
         mode = "hybrid_boole_cslib"
-        trust_level = boole_audit["trust_level"]
+        if any(f["severity"] == "high" for f in findings) or (
+            not boole_contract["vc_theorems"] and not cslib_contract["theorems"]
+        ):
+            trust_level = "unverified"
+        elif boole_audit["trust_level"] == "unverified":
+            trust_level = "unverified"
+        elif boole_contract["uses_gen_smt_vcs_boole"] or nonstandard_axioms or uses_native_decide:
+            trust_level = "smt_tcb_bridge"
+        else:
+            trust_level = "pure_kernel"
     else:
+        if cslib_contract["escape_hatches"]:
+            findings.append(
+                {
+                    "code": "unproved_escape_hatch",
+                    "severity": "high",
+                    "tokens": cslib_contract["escape_hatches"],
+                    "message": f"Module contains unproved/escape-hatch tokens: {', '.join(cslib_contract['escape_hatches'])}.",
+                }
+            )
+        if uses_native_decide:
+            findings.append(
+                {
+                    "code": "native_decide_tcb",
+                    "severity": "warning",
+                    "message": "Module invokes `native_decide`, which adds Lean compiler evaluation (`Lean.ofReduceBool`) to the TCB.",
+                }
+            )
+        for ax in nonstandard_axioms:
+            if "sorryAx" in ax:
+                findings.append(
+                    {
+                        "code": "nonstandard_axiom_observed",
+                        "severity": "high",
+                        "axiom": ax,
+                        "message": f"Unsound sorry axiom observed: `{ax}`.",
+                    }
+                )
+            elif _is_known_tcb_axiom(ax):
+                findings.append(
+                    {
+                        "code": "nonstandard_tcb_axiom_observed",
+                        "severity": "warning",
+                        "axiom": ax,
+                        "message": f"Non-standard TCB axiom observed: `{ax}`.",
+                    }
+                )
+            else:
+                findings.append(
+                    {
+                        "code": "unknown_nonstandard_axiom",
+                        "severity": "high",
+                        "axiom": ax,
+                        "message": f"Unrecognized non-standard axiom observed: `{ax}`.",
+                    }
+                )
+        if cslib_contract["is_cslib_module"] and not cslib_contract["theorems"]:
+            findings.append(
+                {
+                    "code": "no_proved_theorems",
+                    "severity": "warning",
+                    "message": "CSLib module defines structures/definitions without proved `theorem`/`lemma` properties.",
+                }
+            )
         mode = "cslib_operational_semantics" if cslib_contract["is_cslib_module"] else "generic_lean"
         if any(f["severity"] == "high" for f in findings) or not cslib_contract["theorems"]:
             trust_level = "unverified"
-        elif nonstandard_axioms:
+        elif nonstandard_axioms or uses_native_decide:
             trust_level = "smt_tcb_bridge"
         else:
             trust_level = "pure_kernel"
@@ -560,7 +743,12 @@ def audit_cslib_program_verification(
         "ok": True,
         "mode": mode,
         "trust_level": trust_level,
-        "standard_axioms_only": not nonstandard_axioms and not cslib_contract["escape_hatches"] and not boole_contract["uses_gen_smt_vcs_boole"],
+        "standard_axioms_only": (
+            not nonstandard_axioms
+            and not cslib_contract["escape_hatches"]
+            and not uses_native_decide
+            and not boole_contract["uses_gen_smt_vcs_boole"]
+        ),
         "tcb_axioms": nonstandard_axioms,
         "cslib_contract": cslib_contract,
         "boole_contract": boole_contract if boole_contract["is_boole_module"] else None,
@@ -645,11 +833,43 @@ def lower_spec_to_cslib_lts(spec: dict[str, Any]) -> str:
 
     if not states or not labels or not init_state:
         raise ValueError("LTS spec requires non-empty `states`, `labels`, and `init_state`.")
+    if not _LEAN_NAMESPACE_RE.fullmatch(namespace):
+        raise ValueError(f"Invalid Lean namespace in LTS spec: {namespace!r}")
     for ident in [state_type, label_type, *states, *labels, *safe_states, init_state]:
-        if not re.fullmatch(r"[A-Za-z_][A-Za-z0-9_']*", ident):
+        if not _LEAN_IDENT_RE.fullmatch(ident):
             raise ValueError(f"Invalid Lean identifier in LTS spec: {ident!r}")
 
+    state_set = set(states)
+    label_set = set(labels)
     safe_set = set(safe_states)
+    if init_state not in state_set:
+        raise ValueError(f"LTS spec `init_state` {init_state!r} is not in `states`.")
+    if not safe_set.issubset(state_set):
+        unknown_safe = sorted(safe_set - state_set)
+        raise ValueError(f"LTS spec `safe_states` contains unknown states: {unknown_safe!r}")
+    if init_state not in safe_set:
+        raise ValueError(f"LTS spec `init_state` {init_state!r} must be included in `safe_states`.")
+
+    validated_transitions: list[tuple[str, str, str, str]] = []
+    seen_cnames: set[str] = set()
+    for idx, tr in enumerate(transitions):
+        if not isinstance(tr, dict):
+            raise ValueError(f"Transition #{idx} must be a dict.")
+        src = str(tr.get("from") or "").strip()
+        act = str(tr.get("label") or "").strip()
+        dst = str(tr.get("to") or "").strip()
+        cname = str(tr.get("name") or f"step_{idx}").strip()
+        if not _LEAN_IDENT_RE.fullmatch(cname):
+            raise ValueError(f"Invalid transition constructor name: {cname!r}")
+        if cname in seen_cnames:
+            raise ValueError(f"Duplicate transition constructor name: {cname!r}")
+        seen_cnames.add(cname)
+        if src not in state_set or dst not in state_set:
+            raise ValueError(f"Transition {cname!r} references unknown state ({src!r} -> {dst!r}).")
+        if act not in label_set:
+            raise ValueError(f"Transition {cname!r} references unknown label {act!r}.")
+        validated_transitions.append((cname, src, act, dst))
+
     lines: list[str] = [
         "import Cslib.Foundations.Semantics.LTS.Basic",
         "",
@@ -669,11 +889,7 @@ def lower_spec_to_cslib_lts(spec: dict[str, Any]) -> str:
     lines.append("  deriving DecidableEq, Repr")
     lines.append("")
     lines.append(f"inductive Step : {state_type} → {label_type} → {state_type} → Prop where")
-    for idx, tr in enumerate(transitions):
-        src = str(tr["from"]).strip()
-        act = str(tr["label"]).strip()
-        dst = str(tr["to"]).strip()
-        cname = str(tr.get("name") or f"step_{idx}").strip()
+    for cname, src, act, dst in validated_transitions:
         lines.append(f"  | {cname} : Step .{src} .{act} .{dst}")
     lines.extend(
         [

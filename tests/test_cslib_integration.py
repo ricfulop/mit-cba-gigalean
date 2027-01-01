@@ -232,16 +232,27 @@ def test_cslib_helper_resolution_and_manifest_detection(tmp_path: Path) -> None:
         ],
     }
     manifest_file = _write(tmp_path / "proj", "lake-manifest.json", json.dumps(manifest_doc))
+    manifest_json = json.dumps(manifest_doc)
     assert manifest_requires_cslib(manifest_doc) is True
-    assert manifest_requires_cslib(json.dumps(manifest_doc)) is True
-    assert manifest_requires_cslib(manifest_file) is True
-    assert manifest_requires_cslib(tmp_path / "proj") is True
+    assert manifest_requires_cslib(manifest_json) is True
+    # Safe-by-default: filesystem paths are ignored unless allow_filesystem=True
+    assert manifest_requires_cslib(manifest_file) is False
+    assert manifest_requires_cslib(str(manifest_file)) is False
+    assert manifest_requires_cslib(tmp_path / "proj") is False
+    assert manifest_requires_cslib(manifest_file, allow_filesystem=True) is True
+    assert manifest_requires_cslib(str(manifest_file), allow_filesystem=True) is True
+    assert manifest_requires_cslib(tmp_path / "proj", allow_filesystem=True) is True
+    # Oversized inline JSON (>256 KiB) is rejected
+    oversized = '{"packages":[{"name":"cslib","pad":"' + ("x" * 300_000) + '"}]}'
+    assert manifest_requires_cslib(oversized) is False
     assert manifest_requires_cslib({"packages": [{"name": "mathlib", "rev": MATHLIB_SHA}]}) is False
 
     # Resolution rules
     assert resolve_prefer_cslib(None, domain="computer-science-verification") is True
     assert resolve_prefer_cslib(False, domain="computer-science-verification") is False
-    assert resolve_prefer_cslib(None, domain="algebra", lake_manifest=manifest_file) is True
+    assert resolve_prefer_cslib(None, domain="algebra", lake_manifest=manifest_file) is False
+    assert resolve_prefer_cslib(None, domain="algebra", lake_manifest=manifest_file, allow_filesystem=True) is True
+    assert resolve_prefer_cslib(None, domain="algebra", lake_manifest=manifest_json) is True
     assert resolve_prefer_cslib(None, failed_code="import Cslib.Foundations.Semantics.LTS.Basic\n") is True
     assert resolve_prefer_cslib(None, domain="algebra") is False
 
@@ -254,18 +265,19 @@ def test_cslib_core_boosting_across_engine_verify_loop_rest_and_mcp(
     monkeypatch.setenv("GIGALEAN_VBM_DB", str(tmp_path / "data" / "vbm_store.db"))
     monkeypatch.setenv("GIGALEAN_RATE_LIMIT_ENABLED", "0")
 
+    cslib_manifest_json = json.dumps(
+        {
+            "version": "1.1.0",
+            "packages": [
+                {"name": "mathlib", "type": "git", "rev": MATHLIB_SHA},
+                {"name": "cslib", "type": "git", "url": "https://github.com/leanprover/cslib", "rev": CSLIB_SHA},
+            ],
+        }
+    )
     cslib_manifest = _write(
         tmp_path / "downstream_cslib_proj",
         "lake-manifest.json",
-        json.dumps(
-            {
-                "version": "1.1.0",
-                "packages": [
-                    {"name": "mathlib", "type": "git", "rev": MATHLIB_SHA},
-                    {"name": "cslib", "type": "git", "url": "https://github.com/leanprover/cslib", "rev": CSLIB_SHA},
-                ],
-            }
-        ),
+        cslib_manifest_json,
     )
 
     core = GigaLeanMCPCore(tmp_path)
@@ -310,11 +322,26 @@ def test_cslib_core_boosting_across_engine_verify_loop_rest_and_mcp(
     assert res_override["prefer_cslib"] is False
     assert res_override["cslib_core_count"] == 0
 
-    # (d) lake-manifest.json auto-activates CSLib core boost even without CS domain
-    res_manifest = hybrid_search(env, '"bisim_refl"', lake_manifest=cslib_manifest, include_upstream=False)
+    # (d) inline lake-manifest JSON auto-activates CSLib core boost even without CS domain;
+    #     server filesystem paths MUST be ignored (no arbitrary disk probe).
+    res_manifest = hybrid_search(env, '"bisim_refl"', lake_manifest=cslib_manifest_json, include_upstream=False)
     assert res_manifest["prefer_cslib"] is True
     assert res_manifest["cslib_core_count"] >= 1
     assert res_manifest["directly_callable"][0]["repo"] == CSLIB_REPO
+
+    res_manifest_path_blocked = hybrid_search(
+        env, '"bisim_refl"', lake_manifest=str(cslib_manifest), include_upstream=False
+    )
+    assert res_manifest_path_blocked["prefer_cslib"] is False
+    assert res_manifest_path_blocked["cslib_core_count"] == 0
+
+    # (d2) Filtering explicitly to repo="leanprover/cslib" with prefer_cslib=True keeps CSLib in directly_callable
+    res_cslib_repo = hybrid_search(
+        env, '"bisim_refl"', repo=CSLIB_REPO, prefer_cslib=True, include_upstream=False
+    )
+    assert res_cslib_repo["prefer_cslib"] is True
+    assert res_cslib_repo["cslib_core_count"] >= 1
+    assert any(h["repo"] == CSLIB_REPO for h in res_cslib_repo["directly_callable"])
 
     # (e) subgoal_retrieve detects Cslib import + extracts qualified Cslib.* identifiers
     qs = extract_missing_lemma_queries(
@@ -334,13 +361,20 @@ def test_cslib_core_boosting_across_engine_verify_loop_rest_and_mcp(
     assert sg["cslib_core_count"] >= 1
     assert any(h["repo"] == CSLIB_REPO for h in sg["directly_callable"])
 
-    # (f) MCP tool calls forward prefer_cslib and lake_manifest
+    # (f) MCP tool calls forward inline lake_manifest JSON and reject server filesystem paths
     mcp_res = core.call_tool(
         "gigalean_hybrid_search",
-        {"query": '"bisim_refl"', "lake_manifest": str(cslib_manifest), "include_upstream": False},
+        {"query": '"bisim_refl"', "lake_manifest": cslib_manifest_json, "include_upstream": False},
     )
     assert mcp_res["prefer_cslib"] is True
     assert mcp_res["cslib_core_count"] >= 1
+
+    mcp_path_blocked = core.call_tool(
+        "gigalean_hybrid_search",
+        {"query": '"bisim_refl"', "lake_manifest": str(cslib_manifest), "include_upstream": False},
+    )
+    assert mcp_path_blocked["prefer_cslib"] is False
+    assert mcp_path_blocked["cslib_core_count"] == 0
 
     mcp_ts = core.call_tool(
         "gigalean_type_search",
@@ -349,7 +383,7 @@ def test_cslib_core_boosting_across_engine_verify_loop_rest_and_mcp(
     assert mcp_ts["prefer_cslib"] is True
     assert mcp_ts["hits"][0]["repo"] == CSLIB_REPO
 
-    # (g) ASGI REST endpoints honor prefer_cslib & lake_manifest
+    # (g) ASGI REST endpoints honor prefer_cslib & inline lake_manifest JSON, and ignore filesystem paths
     app = create_asgi_app(tmp_path)
     st_get, _hdrs, body_get = asyncio.run(
         _call_asgi(
@@ -378,7 +412,7 @@ def test_cslib_core_boosting_across_engine_verify_loop_rest_and_mcp(
             body=json.dumps(
                 {
                     "query": '"bisim_refl"',
-                    "lake_manifest": str(cslib_manifest),
+                    "lake_manifest": cslib_manifest_json,
                     "include_upstream": False,
                 }
             ).encode("utf-8"),
@@ -388,6 +422,76 @@ def test_cslib_core_boosting_across_engine_verify_loop_rest_and_mcp(
     doc_hyb = json.loads(body_hyb)
     assert doc_hyb["prefer_cslib"] is True
     assert doc_hyb["cslib_core_count"] >= 1
+
+    st_hyb_fs, _hdrs3, body_hyb_fs = asyncio.run(
+        _call_asgi(
+            app,
+            "POST",
+            "/api/v1/search/hybrid",
+            body=json.dumps(
+                {
+                    "query": '"bisim_refl"',
+                    "lake_manifest": str(cslib_manifest),
+                    "include_upstream": False,
+                }
+            ).encode("utf-8"),
+        )
+    )
+    assert st_hyb_fs == 200
+    doc_hyb_fs = json.loads(body_hyb_fs)
+    assert doc_hyb_fs["prefer_cslib"] is False
+    assert doc_hyb_fs["cslib_core_count"] == 0
+
+    st_batch_fs, _hdrs4, body_batch_fs = asyncio.run(
+        _call_asgi(
+            app,
+            "POST",
+            "/api/v1/typesearch/batch",
+            body=json.dumps(
+                {
+                    "queries": ['"bisim_refl"'],
+                    "lake_manifest": str(cslib_manifest),
+                    "include_upstream": False,
+                }
+            ).encode("utf-8"),
+        )
+    )
+    assert st_batch_fs == 200
+    doc_batch_fs = json.loads(body_batch_fs)
+    assert doc_batch_fs["prefer_cslib"] is False
+    assert doc_batch_fs["foundation_core_count"] == 0
+
+    # (h) Local CLI supports bare `--prefer-cslib` and local filesystem `--lake-manifest`
+    import scripts.gigalean as cli_script
+
+    cli_out: list[dict[str, Any]] = []
+    monkeypatch.setattr(cli_script, "_emit", lambda doc, _as_json: cli_out.append(doc))
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        ["gigalean.py", "--root", str(tmp_path), "typesearch", '"bisim_refl"', "--prefer-cslib", "--no-upstream"],
+    )
+    cli_script.main()
+    assert cli_out[-1]["prefer_cslib"] is True
+    assert cli_out[-1]["hits"][0]["repo"] == CSLIB_REPO
+
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        [
+            "gigalean.py",
+            "--root",
+            str(tmp_path),
+            "typesearch",
+            '"bisim_refl"',
+            "--lake-manifest",
+            str(cslib_manifest),
+            "--no-upstream",
+        ],
+    )
+    cli_script.main()
+    assert cli_out[-1]["prefer_cslib"] is True
+    assert cli_out[-1]["hits"][0]["repo"] == CSLIB_REPO
 
     # Partition helper directly
     dc, ext = partition_foundation_hits(
@@ -419,18 +523,89 @@ def test_t3_audit_extracts_cslib_rev_and_migrates_legacy_db(tmp_path: Path) -> N
     assert parsed["mathlib_rev"] == MATHLIB_SHA
     assert parsed["cslib_rev"] == CSLIB_SHA
 
+    # Reject non-hex / git-flag injection revs in parse_lake_manifest
+    bad_manifest = json.dumps(
+        {
+            "version": "1.1.0",
+            "packages": [
+                {"name": "mathlib", "type": "git", "rev": "--upload-pack=evil"},
+                {"name": "cslib", "type": "git", "rev": "../../etc/passwd"},
+            ],
+        }
+    )
+    parsed_bad = parse_lake_manifest(bad_manifest)
+    assert parsed_bad["mathlib_rev"] is None
+    assert parsed_bad["cslib_rev"] is None
+
     repo_dir = tmp_path / "cs_downstream"
     _write(repo_dir, "lean-toolchain", "leanprover/lean4:v4.37.1\n")
     _write(repo_dir, "lakefile.toml", 'name = "cs_downstream"\n[[require]]\nname = "cslib"\n[[lean_lib]]\nname = "CsDown"\n')
     _write(repo_dir, "lake-manifest.json", manifest_text)
     _write(repo_dir, "CsDown/Main.lean", "import Cslib.Foundations.Semantics.LTS.Basic\ntheorem ok : 1 = 1 := rfl\n")
 
-    # Simulate legacy t3 DB missing cslib_rev column before upgrading
+    # Build a true pre-migration legacy t3 DB (drop cslib_rev from lake_projects)
     t3_db = tmp_path / "legacy_t3.db"
+    init_t3_audit_db(t3_db)
+    legacy_dir = tmp_path / "legacy_repo"
+    _write(legacy_dir, "lean-toolchain", "leanprover/lean4:v4.37.1\n")
+    _write(legacy_dir, "lakefile.toml", 'name = "legacy"\n[[lean_lib]]\nname = "Legacy"\n')
+    _write(legacy_dir, "Legacy/Main.lean", "theorem ok : 1 = 1 := rfl\n")
+    upsert_repo_t3_audit(t3_db, audit_repo_directory(legacy_dir, full_name="legacy/repo", head_sha="0" * 40))
+    with sqlite3.connect(str(t3_db)) as conn:
+        for (idx_name,) in conn.execute(
+            "SELECT name FROM sqlite_master WHERE type='index' AND tbl_name='lake_projects' AND sql LIKE '%cslib_rev%'"
+        ).fetchall():
+            conn.execute(f'DROP INDEX IF EXISTS "{idx_name}"')
+        conn.execute("ALTER TABLE lake_projects DROP COLUMN cslib_rev")
+        cols_before = {str(r[1]) for r in conn.execute("PRAGMA table_info(lake_projects)").fetchall()}
+        assert "cslib_rev" not in cols_before
+
+    # Read-only queries succeed cleanly BEFORE migration
+    pre_summ = query_t3_summary(t3_db)
+    assert pre_summ["top_cslib_pools"] == []
+    pre_repo = query_repo_t3(t3_db, "legacy/repo")
+    assert pre_repo is not None and pre_repo["projects"][0]["cslib_rev"] is None
+    pre_queue = export_t0_work_queue(t3_db)
+    assert pre_queue[0]["cslib_rev"] is None
+
+    # Migration adds cslib_rev cleanly via ALTER TABLE
     init_t3_audit_db(t3_db)
     with sqlite3.connect(str(t3_db)) as conn:
         cols = {str(r[1]) for r in conn.execute("PRAGMA table_info(lake_projects)").fetchall()}
         assert "cslib_rev" in cols
+
+    # True pre-migration legacy t0_receipts.db (drop cslib_rev & pool_kind columns)
+    legacy_t0_db = tmp_path / "legacy_t0.db"
+    init_t0_receipts_db(legacy_t0_db)
+    upsert_base_pool(
+        legacy_t0_db,
+        {
+            "pool_key": "tc__mathlib",
+            "lean_toolchain": "leanprover/lean4:v4.37.1",
+            "mathlib_rev": MATHLIB_SHA,
+            "pool_dir": "/tmp/ml",
+            "status": "ready",
+            "olean_count": 10,
+            "size_bytes": 1000,
+        },
+    )
+    with sqlite3.connect(str(legacy_t0_db)) as conn:
+        for (idx_name,) in conn.execute(
+            "SELECT name FROM sqlite_master WHERE type='index' AND tbl_name='t0_base_pools' AND (sql LIKE '%cslib%' OR sql LIKE '%pool_kind%')"
+        ).fetchall():
+            conn.execute(f'DROP INDEX IF EXISTS "{idx_name}"')
+        conn.execute("ALTER TABLE t0_base_pools DROP COLUMN cslib_rev")
+        conn.execute("ALTER TABLE t0_base_pools DROP COLUMN pool_kind")
+        pcols_before = {str(r[1]) for r in conn.execute("PRAGMA table_info(t0_base_pools)").fetchall()}
+        assert "cslib_rev" not in pcols_before and "pool_kind" not in pcols_before
+    pre_pools = list_base_pools(legacy_t0_db)
+    assert len(pre_pools) == 1
+    assert pre_pools[0]["pool_kind"] == "mathlib"
+    assert pre_pools[0]["cslib_rev"] is None
+    init_t0_receipts_db(legacy_t0_db)
+    with sqlite3.connect(str(legacy_t0_db)) as conn:
+        pcols = {str(r[1]) for r in conn.execute("PRAGMA table_info(t0_base_pools)").fetchall()}
+        assert {"pool_kind", "cslib_rev"}.issubset(pcols)
 
     rep = audit_repo_directory(repo_dir, full_name="org/cs-downstream", head_sha="b" * 40)
     assert rep["cslib_revs"] == [CSLIB_SHA]
@@ -447,7 +622,8 @@ def test_t3_audit_extracts_cslib_rev_and_migrates_legacy_db(tmp_path: Path) -> N
     assert repo_q["projects"][0]["cslib_rev"] == CSLIB_SHA
 
     queue = export_t0_work_queue(t3_db)
-    assert queue[0]["cslib_rev"] == CSLIB_SHA
+    by_repo = {item["repo"]: item for item in queue}
+    assert by_repo["org/cs-downstream"]["cslib_rev"] == CSLIB_SHA
 
 
 def test_cslib_t0_pool_warming_seeding_isolation_pruning_and_queue_boost(
@@ -641,6 +817,206 @@ def test_cslib_t0_pool_warming_seeding_isolation_pruning_and_queue_boost(
     assert pruned["evicted_count"] == 2
     assert make_cslib_pool_key(tc, MATHLIB_SHA, CSLIB_SHA) in pruned["evicted_pools"]
     assert make_pool_key(tc, MATHLIB_SHA) in pruned["evicted_pools"]
+
+
+# ---------------------------------------------------------------------------
+# 2b. Security, symlink dereference, cascade pruning, and dep detection regressions
+# ---------------------------------------------------------------------------
+
+
+def test_cslib_pool_rev_validation_and_early_failure_cleanup(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    import gigalean.t0_pools as pools_mod
+
+    pools_dir = tmp_path / "pools"
+    t0_db = tmp_path / "t0_receipts.db"
+    tc = "leanprover/lean4:v4.37.1"
+
+    # Reject non-hex / git flag injection / path traversal revs before spawning subprocesses
+    for bad_crev in ("--upload-pack=evil", "../../etc/passwd", "not-a-hex-sha", "abc"):
+        res = warm_cslib_pool(pools_dir, t0_db, lean_toolchain=tc, cslib_rev=bad_crev)
+        assert res["ok"] is False
+        assert "invalid cslib_rev" in res["error_summary"].lower()
+
+    res_bad_mrev = warm_cslib_pool(
+        pools_dir, t0_db, lean_toolchain=tc, cslib_rev=CSLIB_SHA, mathlib_rev="--exec=pwn"
+    )
+    assert res_bad_mrev["ok"] is False
+    assert "invalid mathlib_rev" in res_bad_mrev["error_summary"].lower()
+
+    # Simulate early git fetch failure -> staging `.tmp_cslib_*` directory MUST be removed & pool_dir == ""
+    def _fail_fetch(cmd: list[str], cwd: str | None = None, **_kw: Any) -> subprocess.CompletedProcess[str]:
+        if cmd[:2] == ["git", "fetch"]:
+            assert "--" in cmd
+            return subprocess.CompletedProcess(cmd, 128, "", "fatal: could not fetch")
+        return subprocess.CompletedProcess(cmd, 0, "", "")
+
+    monkeypatch.setattr(pools_mod.subprocess, "run", _fail_fetch)
+    res_fail = warm_cslib_pool(pools_dir, t0_db, lean_toolchain=tc, cslib_rev=CSLIB_SHA)
+    assert res_fail["ok"] is False
+    assert res_fail["status"] == "failed"
+    assert res_fail["pool_dir"] == ""
+    leftovers = list(pools_dir.glob(".tmp_cslib_*"))
+    assert leftovers == []
+
+
+def test_cslib_pool_hardlink_dereferences_symlinks_and_prune_preserves_backing_mathlib(
+    tmp_path: Path,
+) -> None:
+    from gigalean.header_snapshots import POOL_SNAPSHOTS_DIRNAME
+
+    pools_dir = tmp_path / "pools"
+    t0_db = tmp_path / "t0_receipts.db"
+    tc = "leanprover/lean4:v4.37.1"
+    mrev_a = "1111111111111111111111111111111111111111"
+    mrev_b = "2222222222222222222222222222222222222222"
+
+    # Build Mathlib Pool A (backing CSLib) and Mathlib Pool B (standalone)
+    ml_a = pool_dir_for_key(pools_dir, make_pool_key(tc, mrev_a))
+    _write(ml_a, ".lake/build/lib/lean/Mathlib.olean", "M" * 400)
+    _write(ml_a, f"{POOL_SNAPSHOTS_DIRNAME}/Mathlib.snap", "snap-bytes")
+    _write(ml_a, ".git/config", "[core]\n")
+
+    ml_b = pool_dir_for_key(pools_dir, make_pool_key(tc, mrev_b))
+    _write(ml_b, ".lake/build/lib/lean/Mathlib.olean", "B" * 400)
+
+    # Build CSLib Pool depending on Mathlib Pool A via symlinked `.lake/packages/mathlib/.lake`
+    cs_dir = cslib_pool_dir_for_key(pools_dir, make_cslib_pool_key(tc, mrev_a, CSLIB_SHA))
+    _write(cs_dir, ".lake/build/lib/lean/Cslib.olean", "C" * 300)
+    _write(cs_dir, ".git/config", "[core]\n")
+    (cs_dir / ".lake" / "packages" / "mathlib").mkdir(parents=True, exist_ok=True)
+    (cs_dir / ".lake" / "packages" / "mathlib" / ".lake").symlink_to(ml_a / ".lake")
+    (cs_dir / ".lake" / "packages" / "mathlib" / POOL_SNAPSHOTS_DIRNAME).symlink_to(
+        ml_a / POOL_SNAPSHOTS_DIRNAME
+    )
+
+    # 1. Hardlink seeding MUST dereference symlinked subdirs & skip POOL_SNAPSHOTS_DIRNAME + .git
+    proj = tmp_path / "hardlink_proj"
+    proj.mkdir()
+    stats = seed_workspace_from_cslib_pool(cs_dir, proj, mode="hardlink")
+    assert stats["hardlinked"] + stats["copied"] >= 2
+    cs_olean = proj / ".lake" / "packages" / "cslib" / ".lake" / "build" / "lib" / "lean" / "Cslib.olean"
+    assert cs_olean.is_file() and not cs_olean.is_symlink()
+    ml_olean = proj / ".lake" / "packages" / "mathlib" / ".lake" / "build" / "lib" / "lean" / "Mathlib.olean"
+    assert ml_olean.is_file() and not ml_olean.is_symlink()
+    assert not (proj / ".lake" / "packages" / "mathlib" / POOL_SNAPSHOTS_DIRNAME).exists()
+
+    # 2. Register pools with timestamps: Mathlib A is OLDEST, Mathlib B is MIDDLE, CSLib (on A) is NEWEST
+    upsert_base_pool(
+        t0_db,
+        {
+            "pool_key": make_pool_key(tc, mrev_a),
+            "lean_toolchain": tc,
+            "mathlib_rev": mrev_a,
+            "pool_dir": str(ml_a),
+            "status": "ready",
+            "olean_count": 1,
+            "size_bytes": 500,
+            "warmed_at_utc": "2026-01-01T00:00:00Z",
+            "last_used_at_utc": "2026-01-01T00:00:00Z",
+            "pool_kind": "mathlib",
+        },
+    )
+    upsert_base_pool(
+        t0_db,
+        {
+            "pool_key": make_pool_key(tc, mrev_b),
+            "lean_toolchain": tc,
+            "mathlib_rev": mrev_b,
+            "pool_dir": str(ml_b),
+            "status": "ready",
+            "olean_count": 1,
+            "size_bytes": 500,
+            "warmed_at_utc": "2026-01-02T00:00:00Z",
+            "last_used_at_utc": "2026-01-02T00:00:00Z",
+            "pool_kind": "mathlib",
+        },
+    )
+    upsert_base_pool(
+        t0_db,
+        {
+            "pool_key": make_cslib_pool_key(tc, mrev_a, CSLIB_SHA),
+            "lean_toolchain": tc,
+            "mathlib_rev": mrev_a,
+            "cslib_rev": CSLIB_SHA,
+            "pool_dir": str(cs_dir),
+            "status": "ready",
+            "olean_count": 1,
+            "size_bytes": 300,
+            "warmed_at_utc": "2026-01-03T00:00:00Z",
+            "last_used_at_utc": "2026-01-03T00:00:00Z",
+            "pool_kind": "cslib",
+        },
+    )
+
+    # Budget=850 bytes (total=1300): MUST evict standalone Mathlib B (500) first and KEEP Mathlib A + CSLib (800)!
+    p1 = prune_pools(pools_dir, t0_db, max_bytes=850)
+    assert p1["evicted_pools"] == [make_pool_key(tc, mrev_b)]
+    assert ml_a.is_dir() and cs_dir.is_dir()
+    assert find_ready_cslib_pool_dir(t0_db, pools_dir, lean_toolchain=tc, cslib_rev=CSLIB_SHA) == cs_dir
+    # Verify find_ready_cslib_pool_dir bumped last_used_at_utc on BOTH the CSLib pool and its backing Mathlib pool
+    by_pk = {p["pool_key"]: p for p in list_base_pools(t0_db)}
+    assert by_pk[make_pool_key(tc, mrev_a)]["last_used_at_utc"] > "2026-01-01T00:00:00Z"
+    assert by_pk[make_cslib_pool_key(tc, mrev_a, CSLIB_SHA)]["last_used_at_utc"] > "2026-01-03T00:00:00Z"
+
+    # Now add a fresher standalone Mathlib C (350 bytes) so Mathlib A + CSLib are oldest and get evicted together
+    mrev_c = "3333333333333333333333333333333333333333"
+    ml_c = pool_dir_for_key(pools_dir, make_pool_key(tc, mrev_c))
+    _write(ml_c, ".lake/build/lib/lean/Mathlib.olean", "N" * 350)
+    upsert_base_pool(
+        t0_db,
+        {
+            "pool_key": make_pool_key(tc, mrev_c),
+            "lean_toolchain": tc,
+            "mathlib_rev": mrev_c,
+            "pool_dir": str(ml_c),
+            "status": "ready",
+            "olean_count": 1,
+            "size_bytes": 350,
+            "warmed_at_utc": "2099-01-05T00:00:00Z",
+            "last_used_at_utc": "2099-01-05T00:00:00Z",
+            "pool_kind": "mathlib",
+        },
+    )
+    # Budget=400 bytes (current=500+300+350=1150): evicting Mathlib A MUST cascade-evict CSLib too (zero dangling symlinks!)
+    p2 = prune_pools(pools_dir, t0_db, max_bytes=400)
+    assert make_pool_key(tc, mrev_a) in p2["evicted_pools"]
+    assert make_cslib_pool_key(tc, mrev_a, CSLIB_SHA) in p2["evicted_pools"]
+    assert not cs_dir.exists()
+    assert not ml_a.exists()
+    assert ml_c.is_dir()
+    assert find_ready_cslib_pool_dir(t0_db, pools_dir, lean_toolchain=tc, cslib_rev=CSLIB_SHA) is None
+
+
+def test_project_uses_cslib_avoids_substring_false_positives(tmp_path: Path) -> None:
+    from gigalean.t0_corpus import _project_uses_cslib
+
+    # Unrelated repos whose lakefile contains "tcslib" or "EconCSLib" must NOT be flagged as cslib
+    tcs_dir = tmp_path / "tcslib_proj"
+    _write(tcs_dir, "lakefile.toml", 'name = "tcslib"\n[[lean_lib]]\nname = "TCSLib"\n')
+    assert _project_uses_cslib(tcs_dir, {}, []) is False
+
+    econ_dir = tmp_path / "econ_proj"
+    _write(econ_dir, "lakefile.lean", 'package «EconCSLib»\nrequire mathlib from git "https://github.com/leanprover-community/mathlib4"\n')
+    assert _project_uses_cslib(econ_dir, {}, []) is False
+
+    # Genuine cslib dependency via lakefile.lean, lakefile.toml, or lake-manifest.json IS detected
+    real_lean = tmp_path / "real_lean"
+    _write(real_lean, "lakefile.lean", 'require cslib from git "https://github.com/leanprover/cslib" @ "main"\n')
+    assert _project_uses_cslib(real_lean, {}, []) is True
+
+    real_toml = tmp_path / "real_toml"
+    _write(real_toml, "lakefile.toml", 'name = "demo"\n[[require]]\nname = "cslib"\ngit = "https://github.com/leanprover/cslib"\n')
+    assert _project_uses_cslib(real_toml, {}, []) is True
+
+    real_manifest = tmp_path / "real_manifest"
+    _write(
+        real_manifest,
+        "lake-manifest.json",
+        json.dumps({"version": "1.1.0", "packages": [{"name": "cslib", "rev": CSLIB_SHA}]}),
+    )
+    assert _project_uses_cslib(real_manifest, {}, []) is True
 
 
 # ---------------------------------------------------------------------------

@@ -280,7 +280,7 @@ def hybrid_search(
             lake_manifest=lake_manifest,
             goal_statement=q,
         )
-        and not bool(repo)
+        and (not bool(repo) or is_cslib_core_repo(repo))
     )
 
     t0 = time.monotonic()
@@ -423,7 +423,7 @@ def subgoal_retrieve(
             goal_statement=goal_statement,
             diagnostic=diagnostic,
         )
-        and not bool(repo)
+        and (not bool(repo) or is_cslib_core_repo(repo))
     )
     if not extracted:
         active_snapshot = env.snapshot_id()

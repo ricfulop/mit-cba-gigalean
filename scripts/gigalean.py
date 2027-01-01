@@ -136,9 +136,11 @@ def main() -> None:
     p_ts.add_argument("--prefer-mathlib", action="store_true", help="Prioritize Mathlib 4 / Lean 4 core declarations.")
     p_ts.add_argument(
         "--prefer-cslib",
+        nargs="?",
+        const="true",
         choices=["auto", "true", "false"],
         default="auto",
-        help="Boost leanprover/cslib into core stack (default: auto for CS/verification domains or cslib lake-manifest).",
+        help="Boost leanprover/cslib into core stack (default: auto for CS/verification domains or cslib lake-manifest; bare --prefer-cslib implies true).",
     )
     p_ts.add_argument("--lake-manifest", type=Path, default=None, help="Optional lake-manifest.json path to auto-detect cslib dependency.")
     p_ts.add_argument("--no-upstream", action="store_true", help="Search only GigaLean's local declaration index (skip external Mathlib4 .olean pass-through).")
@@ -231,7 +233,12 @@ def main() -> None:
     elif args.cmd == "fetch":
         _emit(cmd_fetch(env, args), args.json)
     elif args.cmd in ("typesearch", "loogle"):
+        from gigalean.loogle_engine import manifest_requires_cslib
+
         prefer_cslib = None if args.prefer_cslib == "auto" else (args.prefer_cslib == "true")
+        if prefer_cslib is None and args.lake_manifest is not None:
+            if manifest_requires_cslib(args.lake_manifest, allow_filesystem=True):
+                prefer_cslib = True
         res = env.type_search(
             args.query,
             repo=args.repo,
@@ -239,7 +246,6 @@ def main() -> None:
             kind=args.kind,
             prefer_mathlib=bool(args.prefer_mathlib),
             prefer_cslib=prefer_cslib,
-            lake_manifest=args.lake_manifest,
             include_upstream=not args.no_upstream,
             limit=args.limit,
         )

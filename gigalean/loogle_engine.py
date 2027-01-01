@@ -117,32 +117,77 @@ def parse_optional_bool(raw: Any) -> bool | None:
     return None
 
 
-def manifest_requires_cslib(lake_manifest: str | Path | dict[str, Any] | None) -> bool:
-    """Return True if a parsed `lake-manifest.json` dict, JSON string, file, or project dir requires `cslib`."""
+MAX_INLINE_LAKE_MANIFEST_BYTES = 262_144
+MAX_FILE_LAKE_MANIFEST_BYTES = 2 * 1024 * 1024
+
+
+def manifest_requires_cslib(
+    lake_manifest: str | Path | dict[str, Any] | None,
+    *,
+    allow_filesystem: bool = False,
+) -> bool:
+    """Return True if a parsed `lake-manifest.json` dict, inline JSON string, or (when opted-in) local file requires `cslib`.
+
+    By default (`allow_filesystem=False`), only inline JSON dicts or JSON strings starting with `{`
+    (capped at 256 KiB) are inspected so untrusted network/MCP/REST callers can never probe or read
+    arbitrary server filesystem paths. Pass `allow_filesystem=True` only for trusted local CLI paths.
+    """
     if lake_manifest is None:
         return False
     doc: Any = None
     if isinstance(lake_manifest, dict):
         doc = lake_manifest
-    else:
-        raw_str = str(lake_manifest).strip()
-        if not raw_str:
+    elif isinstance(lake_manifest, Path):
+        if not allow_filesystem:
             return False
-        if raw_str.startswith("{"):
-            try:
-                doc = json.loads(raw_str)
-            except Exception:
-                return False
-        else:
-            p = Path(raw_str)
+        p = lake_manifest
+        try:
             if p.is_dir():
                 p = p / "lake-manifest.json"
             if not p.is_file():
                 return False
+            st = p.stat()
+            if st.st_size > MAX_FILE_LAKE_MANIFEST_BYTES:
+                return False
+            with p.open("rb") as fh:
+                raw_bytes = fh.read(MAX_FILE_LAKE_MANIFEST_BYTES + 1)
+            if len(raw_bytes) > MAX_FILE_LAKE_MANIFEST_BYTES:
+                return False
+            doc = json.loads(raw_bytes.decode("utf-8", errors="replace"))
+        except Exception:
+            return False
+    elif isinstance(lake_manifest, str):
+        raw_str = lake_manifest.strip()
+        if not raw_str:
+            return False
+        if raw_str.startswith("{"):
+            if len(raw_str.encode("utf-8", errors="replace")) > MAX_INLINE_LAKE_MANIFEST_BYTES:
+                return False
             try:
-                doc = json.loads(p.read_text(encoding="utf-8", errors="replace"))
+                doc = json.loads(raw_str)
             except Exception:
                 return False
+        elif allow_filesystem:
+            p = Path(raw_str)
+            try:
+                if p.is_dir():
+                    p = p / "lake-manifest.json"
+                if not p.is_file():
+                    return False
+                st = p.stat()
+                if st.st_size > MAX_FILE_LAKE_MANIFEST_BYTES:
+                    return False
+                with p.open("rb") as fh:
+                    raw_bytes = fh.read(MAX_FILE_LAKE_MANIFEST_BYTES + 1)
+                if len(raw_bytes) > MAX_FILE_LAKE_MANIFEST_BYTES:
+                    return False
+                doc = json.loads(raw_bytes.decode("utf-8", errors="replace"))
+            except Exception:
+                return False
+        else:
+            return False
+    else:
+        return False
     if not isinstance(doc, dict):
         return False
     raw_pkgs = doc.get("packages")
@@ -168,6 +213,7 @@ def resolve_prefer_cslib(
     *,
     domain: str | None = None,
     lake_manifest: str | Path | dict[str, Any] | None = None,
+    allow_filesystem: bool = False,
     failed_code: str = "",
     goal_statement: str = "",
     diagnostic: str = "",
@@ -176,13 +222,14 @@ def resolve_prefer_cslib(
 
     - Explicit `True`/`False` in `prefer_cslib` always wins.
     - When `prefer_cslib is None` (auto): activates if `domain` is a CS/verification domain,
-      if `lake_manifest` pins `cslib`, or if proof context references `Cslib`.
+      if inline `lake_manifest` (or local file when `allow_filesystem=True`) pins `cslib`,
+      or if proof context references `Cslib`.
     """
     if prefer_cslib is not None:
         return bool(prefer_cslib)
     if (domain or "").strip().lower() in CSLIB_BOOST_DOMAINS:
         return True
-    if manifest_requires_cslib(lake_manifest):
+    if manifest_requires_cslib(lake_manifest, allow_filesystem=allow_filesystem):
         return True
     for blob in (failed_code, goal_statement, diagnostic):
         if blob and _CSLIB_SOURCE_HINT_RE.search(blob):
@@ -3088,7 +3135,9 @@ class GigaLeanLoogleEngine:
     ) -> list[dict[str, Any]]:
         """Run Loogle-syntax search using selective B-tree fast paths + multi-stage column-scoped FTS5."""
         self.ensure_db()
-        eff_prefer_cslib = resolve_prefer_cslib(prefer_cslib, domain=domain, lake_manifest=lake_manifest)
+        eff_prefer_cslib = resolve_prefer_cslib(
+            prefer_cslib, domain=domain, lake_manifest=lake_manifest, goal_statement=query
+        )
         active_core_repos: set[str] = set()
         if prefer_mathlib:
             active_core_repos.update(MATHLIB_CORE_REPOS)
@@ -3727,7 +3776,9 @@ class GigaLeanLoogleEngine:
     ) -> dict[str, Any]:
         """Hybrid Loogle search combining local declaration index, local compiled `.olean` types, and optional upstream Loogle."""
         q = query.strip()
-        eff_prefer_cslib = resolve_prefer_cslib(prefer_cslib, domain=domain, lake_manifest=lake_manifest)
+        eff_prefer_cslib = resolve_prefer_cslib(
+            prefer_cslib, domain=domain, lake_manifest=lake_manifest, goal_statement=q
+        )
         stats = self.index_stats()
         active_snap = stats.get("snapshot_id")
         if snapshot_id and active_snap and snapshot_id != active_snap:
@@ -4027,7 +4078,9 @@ class GigaLeanLoogleEngine:
             raise ValueError("queries must contain at least one non-empty query string")
 
         self.ensure_db()
-        eff_prefer_cslib = resolve_prefer_cslib(prefer_cslib, domain=domain, lake_manifest=lake_manifest)
+        eff_prefer_cslib = resolve_prefer_cslib(
+            prefer_cslib, domain=domain, lake_manifest=lake_manifest, goal_statement="\n".join(clean_queries)
+        )
         stats = self.index_stats()
         active_snap = stats.get("snapshot_id")
         if snapshot_id and active_snap and snapshot_id != active_snap:

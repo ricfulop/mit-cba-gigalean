@@ -487,7 +487,8 @@ def parse_lake_manifest(text: str) -> dict[str, Any]:
         name = str(pkg.get("name") or item.get("name") or "").strip()
         if not name:
             continue
-        rev = str(pkg.get("rev") or "").strip()
+        rev_raw = str(pkg.get("rev") or "").strip()
+        rev = rev_raw if re.fullmatch(r"[0-9a-fA-F]{7,40}", rev_raw) else ""
         url = str(pkg.get("url") or "").strip()
         scope = str(pkg.get("scope") or "").strip()
         pkg_type = str(pkg.get("type") or item.get("type") or ("git" if rev else "path")).strip()

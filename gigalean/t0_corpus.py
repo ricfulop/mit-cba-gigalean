@@ -266,18 +266,41 @@ def _extract_project_cslib_rev(proj_dir: Path, proj_meta: dict[str, Any]) -> str
     return None
 
 
+_CSLIB_LAKEFILE_DEP_RE = re.compile(
+    r"""(?:github\.com/leanprover/cslib(?:\.git)?(?![A-Za-z0-9_.-])|"""
+    r"""\bname\s*=\s*["']cslib["']|"""
+    r"""\brequire\s+(?:«cslib»|["']cslib["']|cslib(?![A-Za-z0-9_'-])))""",
+    re.IGNORECASE,
+)
+
+
 def _project_uses_cslib(proj_dir: Path, proj_meta: dict[str, Any], files: list[dict[str, Any]]) -> bool:
     if _extract_project_cslib_rev(proj_dir, proj_meta):
         return True
     for dep in proj_meta.get("declared_deps") or []:
         if str(dep).strip().lower() == "cslib":
             return True
-    for lf_name in ("lakefile.toml", "lakefile.lean", "lake-manifest.json"):
+    manifest_p = proj_dir / "lake-manifest.json"
+    if manifest_p.is_file():
+        try:
+            parsed = parse_lake_manifest(manifest_p.read_text(encoding="utf-8", errors="replace"))
+            for d in parsed.get("deps") or []:
+                nl = str(d.get("name") or "").strip().lower()
+                url_l = str(d.get("url") or "").strip().lower().rstrip("/")
+                if (
+                    nl == "cslib"
+                    or url_l.endswith("github.com/leanprover/cslib")
+                    or url_l.endswith("github.com/leanprover/cslib.git")
+                ):
+                    return True
+        except OSError:
+            pass
+    for lf_name in ("lakefile.toml", "lakefile.lean"):
         lf = proj_dir / lf_name
         if lf.is_file():
             try:
-                txt = lf.read_text(encoding="utf-8", errors="replace").lower()
-                if "cslib" in txt:
+                txt = lf.read_text(encoding="utf-8", errors="replace")
+                if _CSLIB_LAKEFILE_DEP_RE.search(txt):
                     return True
             except OSError:
                 pass
@@ -2473,7 +2496,7 @@ def verify_lake_project_t0(
         if (uses_mathlib or uses_cslib) and pools_dir is not None:
             if effective_mrev:
                 ready_dir = find_ready_pool_dir(t0_db_path, pools_dir, lean_toolchain=tc_norm, mathlib_rev=effective_mrev)
-            if ready_dir is None and not effective_mrev and uses_mathlib:
+            if ready_dir is None and not effective_mrev and (uses_mathlib or uses_cslib):
                 match = find_ready_pool_for_toolchain(t0_db_path, pools_dir, lean_toolchain=tc_norm)
                 if match is not None:
                     ready_dir, matched_rev = match

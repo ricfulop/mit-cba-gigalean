@@ -653,9 +653,17 @@ def extract_repo_dir_sorrys_and_axioms(
 
     sha = (head_sha or "").strip()
     if not sha and (repo_dir / ".git").exists():
-        proc = subprocess.run(["git", "-C", str(repo_dir), "rev-parse", "HEAD"], capture_output=True, text=True)
-        if proc.returncode == 0 and proc.stdout.strip():
-            sha = proc.stdout.strip()
+        try:
+            proc = subprocess.run(
+                ["git", "-C", str(repo_dir), "rev-parse", "HEAD"],
+                capture_output=True,
+                text=True,
+                timeout=15.0,
+            )
+            if proc.returncode == 0 and proc.stdout.strip():
+                sha = proc.stdout.strip()
+        except Exception:
+            pass
     if not sha:
         sha = ((repos_meta or {}).get(repo_name) or {}).get("head_sha") or "main"
 
@@ -668,7 +676,7 @@ def extract_repo_dir_sorrys_and_axioms(
 
     lean_files = sorted(
         p for p in repo_dir.rglob("*.lean")
-        if ".lake" not in p.parts and ".git" not in p.parts
+        if ".lake" not in p.relative_to(repo_dir).parts and ".git" not in p.relative_to(repo_dir).parts
     )
     file_texts: dict[str, str] = {}
     raw_sorrys: list[dict[str, Any]] = []
@@ -875,6 +883,10 @@ def build_leaderboard(
         extra_entries.extend(s_list + a_list)
         scanned_repos.add(rname)
 
+    if scanned_repos:
+        sorry_entries = [e for e in sorry_entries if e.get("repo") not in scanned_repos]
+        axiom_entries = [e for e in axiom_entries if e.get("repo") not in scanned_repos]
+
     base_entries: list[dict[str, Any]] = []
     if merge_existing_entries:
         replaced_repos = scanned_repos | {e["repo"] for e in mega_entries + sorry_entries + axiom_entries}
@@ -1007,9 +1019,12 @@ def main() -> None:
 
     extra_repo_dirs: dict[str, Path] = {}
     for spec in args.scan_repo or []:
-        if "=" in spec:
-            rname, rpath = spec.split("=", 1)
-            extra_repo_dirs[rname.strip()] = Path(rpath.strip()).expanduser().resolve()
+        if "=" not in spec:
+            parser.error(f"--scan-repo expects OWNER/REPO=/path/to/checkout, got: {spec!r}")
+        rname, rpath = spec.split("=", 1)
+        if not rname.strip() or not rpath.strip():
+            parser.error(f"--scan-repo expects non-empty OWNER/REPO=/path/to/checkout, got: {spec!r}")
+        extra_repo_dirs[rname.strip()] = Path(rpath.strip()).expanduser().resolve()
 
     existing_entries: list[dict[str, Any]] | None = None
     if args.merge_existing and out_path.is_file():

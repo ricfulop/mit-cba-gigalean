@@ -339,21 +339,28 @@ def _cslib_predicate_reading(s: str) -> str | None:
         return f"state {_exact(args[2])} is weakly bisimilar to state {_exact(args[3])} across LTS {_exact(args[0])} and LTS {_exact(args[1])}"
     if head in ("Cslib.LTS.TraceEq", "LTS.TraceEq", "TraceEq") and len(args) == 4:
         return f"state {_exact(args[2])} is trace-equivalent to state {_exact(args[3])} across LTS {_exact(args[0])} and LTS {_exact(args[1])}"
+    def _is_value_receiver(expr_head: str, suffix: str) -> bool:
+        recv = expr_head[: -len(suffix)]
+        if not recv:
+            return False
+        leaf = recv.rsplit(".", 1)[-1]
+        return bool(leaf) and leaf[0].islower()
+
     if head in ("Cslib.LTS.IsTerminal", "LTS.IsTerminal", "IsTerminal") and len(args) == 2:
         return f"state {_exact(args[1])} is terminal (has no outgoing transitions) in LTS {_exact(args[0])}"
-    if head.endswith(".IsTerminal") and len(args) == 1:
+    if head.endswith(".IsTerminal") and len(args) == 1 and _is_value_receiver(head, ".IsTerminal"):
         lts = head[: -len(".IsTerminal")]
         return f"state {_exact(args[0])} is terminal (has no outgoing transitions) in LTS {_exact(lts)}"
     if head in ("Cslib.LTS.MTr", "LTS.MTr", "MTr") and len(args) == 4:
         return f"state {_exact(args[1])} transitions along trace {_exact(args[2])} to state {_exact(args[3])} in LTS {_exact(args[0])}"
-    if head.endswith(".MTr") and len(args) == 3:
+    if head.endswith(".MTr") and len(args) == 3 and _is_value_receiver(head, ".MTr"):
         lts = head[: -len(".MTr")]
         return f"state {_exact(args[0])} transitions along trace {_exact(args[1])} to state {_exact(args[2])} in LTS {_exact(lts)}"
     if head in ("Cslib.LTS.Tr", "LTS.Tr") and len(args) == 4:
         return f"state {_exact(args[1])} transitions via {_exact(args[2])} to state {_exact(args[3])} in LTS {_exact(args[0])}"
     if head in ("Cslib.CCS.Tr", "CCS.Tr") and len(args) == 3:
         return f"CCS process {_exact(args[0])} transitions via {_exact(args[1])} to {_exact(args[2])}"
-    if head.endswith(".Tr") and len(args) == 3:
+    if head.endswith(".Tr") and len(args) == 3 and _is_value_receiver(head, ".Tr"):
         lts = head[: -len(".Tr")]
         return f"state {_exact(args[0])} transitions via {_exact(args[1])} to state {_exact(args[2])} in LTS {_exact(lts)}"
     if head in ("Cslib.CCS.Terminated", "CCS.Terminated") and len(args) == 1:
@@ -365,7 +372,7 @@ def _cslib_predicate_reading(s: str) -> str | None:
         "DA.FinAcc.Accepts",
     ) and len(args) == 2:
         return f"automaton {_exact(args[0])} accepts input {_exact(args[1])}"
-    if head.endswith(".Accepts") and len(args) == 1:
+    if head.endswith(".Accepts") and len(args) == 1 and _is_value_receiver(head, ".Accepts"):
         aut = head[: -len(".Accepts")]
         return f"automaton {_exact(aut)} accepts input {_exact(args[0])}"
     return None
