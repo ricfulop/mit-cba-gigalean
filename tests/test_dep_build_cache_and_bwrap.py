@@ -674,3 +674,57 @@ def test_v10_dep_cache_gcs_monotonic_merge_and_cas(tmp_path: Path) -> None:
         assert dl["local_modules"] == 4
         for m in ("ModA", "ModB", "ModC", "ModD"):
             assert (vm_fresh / "build" / "lib" / "lean" / "TauCeti" / f"{m}.olean").is_file()
+
+
+def test_fetch_remote_queue_retries_transient_errors_and_covering_indexes(tmp_path: Path) -> None:
+    import io
+    import json
+    import sqlite3
+    import urllib.error
+
+    from gigalean.t0_corpus import init_t0_receipts_db
+    from gigalean.t3_audit import init_t3_audit_db
+    import scripts.run_t0_corpus_worker as worker_mod
+
+    # 1. Covering indexes created cleanly in both schemas
+    t3_db = init_t3_audit_db(tmp_path / "t3.db")
+    t0_db = init_t0_receipts_db(tmp_path / "t0.db")
+    with sqlite3.connect(str(t3_db)) as c3:
+        idx3 = {r[0] for r in c3.execute("SELECT name FROM sqlite_master WHERE type='index'").fetchall()}
+    assert "idx_file_t3_cone_cover" in idx3
+    with sqlite3.connect(str(t0_db)) as c0:
+        idx0 = {r[0] for r in c0.execute("SELECT name FROM sqlite_master WHERE type='index'").fetchall()}
+    assert "idx_t0_cone_status_cone" in idx0
+
+    # 2. _fetch_remote_queue retries TimeoutError + HTTP 503 and returns payload on 3rd try
+    class _FakeResp:
+        def __init__(self, payload: dict) -> None:
+            self._data = json.dumps(payload).encode("utf-8")
+
+        def read(self) -> bytes:
+            return self._data
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *_a):
+            return False
+
+    calls = {"n": 0}
+
+    def fake_urlopen(_req, timeout=None):
+        calls["n"] += 1
+        assert timeout == 90.0
+        if calls["n"] == 1:
+            raise TimeoutError("The read operation timed out")
+        if calls["n"] == 2:
+            raise urllib.error.HTTPError("https://api.gigalean.org/api/v1/t0/queue", 503, "Busy", {}, io.BytesIO(b""))
+        return _FakeResp({"queue": [{"repo": "org/demo", "project_root": "."}]})
+
+    with (
+        patch.object(worker_mod.urllib.request, "urlopen", side_effect=fake_urlopen),
+        patch.object(worker_mod.time, "sleep", return_value=None),
+    ):
+        q = worker_mod._fetch_remote_queue("https://api.gigalean.org", limit=5)
+    assert calls["n"] == 3
+    assert q == [{"repo": "org/demo", "project_root": "."}]

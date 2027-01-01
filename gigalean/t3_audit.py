@@ -1603,6 +1603,7 @@ def _create_t3_schema(conn: sqlite3.Connection) -> None:
             PRIMARY KEY (repo, path)
         );
         CREATE INDEX IF NOT EXISTS idx_file_t3_cone ON file_t3_audit(cone_sha256);
+        CREATE INDEX IF NOT EXISTS idx_file_t3_cone_cover ON file_t3_audit(cone_sha256, t0_eligible, repo, project_root);
         CREATE INDEX IF NOT EXISTS idx_file_t3_source ON file_t3_audit(source_sha256);
         CREATE INDEX IF NOT EXISTS idx_file_t3_eligible ON file_t3_audit(t0_eligible, repo);
         CREATE INDEX IF NOT EXISTS idx_file_t3_status ON file_t3_audit(repo, t3_status);

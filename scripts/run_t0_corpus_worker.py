@@ -24,6 +24,7 @@ import hashlib
 import json
 import os
 from pathlib import Path
+import random
 import re
 import shutil
 import signal
@@ -548,6 +549,8 @@ def _fetch_remote_queue(
     max_priority_lane: int | None = None,
     min_project_files: int | None = None,
     max_project_files: int | None = None,
+    timeout_s: float = 90.0,
+    max_retries: int = 6,
 ) -> list[dict[str, Any]]:
     base = api_url.rstrip("/")
     params: dict[str, str] = {"limit": str(limit)}
@@ -566,10 +569,36 @@ def _fetch_remote_queue(
     headers = {"User-Agent": "gigalean-t0-corpus-worker/1.0"}
     if api_key:
         headers["X-GigaLean-Key"] = api_key
-    req = urllib.request.Request(url, headers=headers)
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        doc = json.loads(resp.read().decode("utf-8"))
-    return list(doc.get("queue") or [])
+    eff_retries = max(1, int(max_retries))
+    eff_timeout = max(5.0, float(timeout_s))
+    attempt = 0
+    while True:
+        attempt += 1
+        req = urllib.request.Request(url, headers=headers)
+        try:
+            with urllib.request.urlopen(req, timeout=eff_timeout) as resp:
+                doc = json.loads(resp.read().decode("utf-8"))
+            return list(doc.get("queue") or [])
+        except urllib.error.HTTPError as exc:
+            if exc.code in (408, 429, 500, 502, 503, 504) and attempt < eff_retries:
+                backoff = min(30.0, 2.0 * (2 ** (attempt - 1))) + random.uniform(0.0, 1.5)
+                print(
+                    f"[t0-worker] /api/v1/t0/queue HTTP {exc.code} (attempt {attempt}/{eff_retries}); retrying in {backoff:.1f}s...",
+                    flush=True,
+                )
+                time.sleep(backoff)
+                continue
+            raise
+        except (urllib.error.URLError, TimeoutError, OSError) as exc:
+            if attempt < eff_retries:
+                backoff = min(30.0, 2.0 * (2 ** (attempt - 1))) + random.uniform(0.0, 1.5)
+                print(
+                    f"[t0-worker] /api/v1/t0/queue transient error ({exc!r}, attempt {attempt}/{eff_retries}); retrying in {backoff:.1f}s...",
+                    flush=True,
+                )
+                time.sleep(backoff)
+                continue
+            raise
 
 
 def _push_receipts_remote(

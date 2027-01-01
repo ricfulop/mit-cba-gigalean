@@ -60,6 +60,26 @@ PRUNE_POOLS_GB="$(meta_attr GIGALEAN_PRUNE_POOLS_GB "240")"
 
 echo "[spot-worker] Booting ${INSTANCE_NAME} (${ZONE}) shard=${SHARD_INDEX}/${SHARD_COUNT} concurrency=${CONCURRENCY} timeout_s=${TIMEOUT_S} pool_gcs=${POOL_GCS_URI:-none} max_lane=${MAX_PRIORITY_LANE:-all} files=${MIN_PROJECT_FILES:-0}..${MAX_PROJECT_FILES:-all}"
 
+retry_cmd() {
+  local attempts="$1"
+  local delay="$2"
+  shift 2
+  local i=1
+  while true; do
+    if "$@"; then
+      return 0
+    fi
+    local rc=$?
+    if [ "$i" -ge "$attempts" ]; then
+      return "$rc"
+    fi
+    echo "[spot-worker] Command failed (attempt ${i}/${attempts}, rc=${rc}); retrying in ${delay}s: $*" >&2
+    sleep "$delay"
+    delay=$((delay * 2))
+    i=$((i + 1))
+  done
+}
+
 WORKER_PID=""
 forward_preemption() {
   echo "[spot-worker] Caught SIGTERM (Spot preemption / shutdown) — forwarding to worker PID ${WORKER_PID}..."
@@ -128,18 +148,17 @@ git --version
 # 3. Install elan (no default toolchain; worker auto-installs official pinned toolchains on demand)
 if [ ! -x "$ELAN_HOME/bin/elan" ]; then
   echo "[spot-worker] Installing elan into ${ELAN_HOME}..."
-  curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
-    | sh -s -- -y --no-modify-path --default-toolchain none
+  retry_cmd 4 5 bash -c 'curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --no-modify-path --default-toolchain none'
 fi
 
 # 4. Install turbo-lean binary with mandatory SHA-256 verification when configured
 if [ ! -x "$SCRATCH_DIR/bin/turbo-lean" ]; then
   if [ -n "$TURBO_LEAN_GCS" ]; then
     echo "[spot-worker] Fetching turbo-lean from ${TURBO_LEAN_GCS}..."
-    gcloud storage cp "$TURBO_LEAN_GCS" "$SCRATCH_DIR/bin/turbo-lean"
+    retry_cmd 4 5 gcloud storage cp "$TURBO_LEAN_GCS" "$SCRATCH_DIR/bin/turbo-lean"
   elif [ -n "$TURBO_LEAN_URL" ]; then
     echo "[spot-worker] Fetching turbo-lean from ${TURBO_LEAN_URL}..."
-    curl -fsSL "$TURBO_LEAN_URL" -o "$SCRATCH_DIR/bin/turbo-lean"
+    retry_cmd 4 5 curl -fsSL "$TURBO_LEAN_URL" -o "$SCRATCH_DIR/bin/turbo-lean"
   else
     echo "[spot-worker] ERROR: Neither GIGALEAN_TURBO_LEAN_GCS nor GIGALEAN_TURBO_LEAN_URL was set." >&2
     exit 1
@@ -155,7 +174,11 @@ bwrap --version
 # 5. Fetch API bearer key from GCP Secret Manager (kept in env only, never echoed)
 GIGALEAN_API_KEY=""
 if [ -n "$API_KEY_SECRET" ] && [ -n "$PROJECT_ID" ]; then
-  GIGALEAN_API_KEY="$(gcloud secrets versions access latest --secret="$API_KEY_SECRET" --project="$PROJECT_ID" 2>/dev/null || true)"
+  for _sec_try in 1 2 3 4; do
+    GIGALEAN_API_KEY="$(gcloud secrets versions access latest --secret="$API_KEY_SECRET" --project="$PROJECT_ID" 2>/dev/null || true)"
+    [ -n "$GIGALEAN_API_KEY" ] && break
+    sleep $((_sec_try * 3))
+  done
 fi
 if [ -z "$GIGALEAN_API_KEY" ]; then
   echo "[spot-worker] ERROR: Failed to read worker API key from Secret Manager secret '${API_KEY_SECRET}'." >&2
@@ -165,8 +188,11 @@ export GIGALEAN_API_KEY
 
 # 6. Shallow-clone GigaLean worker code
 CODE_DIR="$SCRATCH_DIR/gigalean"
-rm -rf "$CODE_DIR"
-git clone --depth=1 --branch "$GIT_REF" "$GIT_REPO" "$CODE_DIR"
+clone_worker_repo() {
+  rm -rf "$CODE_DIR"
+  git clone --depth=1 --branch "$GIT_REF" "$GIT_REPO" "$CODE_DIR"
+}
+retry_cmd 4 5 clone_worker_repo
 
 # 7. Run distributed pool-affine T0 corpus worker in drain mode
 cd "$CODE_DIR"

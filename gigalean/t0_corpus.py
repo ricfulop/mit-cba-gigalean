@@ -1118,6 +1118,8 @@ def init_t0_receipts_db(db_path: Path) -> Path:
 
             CREATE INDEX IF NOT EXISTS idx_t0_cone_status_tc
                 ON t0_cone_receipts(status, lean_toolchain);
+            CREATE INDEX IF NOT EXISTS idx_t0_cone_status_cone
+                ON t0_cone_receipts(status, cone_sha256);
             CREATE INDEX IF NOT EXISTS idx_t0_cone_source
                 ON t0_cone_receipts(source_sha256);
             CREATE INDEX IF NOT EXISTS idx_t0_cone_blake3
