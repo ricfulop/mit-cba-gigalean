@@ -3076,6 +3076,27 @@
       "proof_assistant": "lean4",
       "default_domain": "ai-provers-benchmarks",
       "notes": "CLEVER (Code Lean Evaluation for Verified End-to-end Reasoning): 161-task full-specification Lean 4 verified code generation benchmark (MIT)."
+    },
+    {
+      "full_name": "WolframInstitute/LeanLink",
+      "tier": "ai-provers",
+      "proof_assistant": "lean4",
+      "default_domain": "tactics-meta-infrastructure",
+      "notes": "Native Wolfram Language <-> Lean 4 FFI paclet (ProofToLean, LeanToTypeTheory, LeanVerify) with 81 Lean 4 modules and benchmarks (MIT)."
+    },
+    {
+      "full_name": "WolframInstitute/TuringMachine",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Wolfram Institute Lean 4 formalization of Turing machines, halting/busy-beaver bounds, and computability (95 Lean 4 files)."
+    },
+    {
+      "full_name": "WolframInstitute/Rule30PrizeKit",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "combinatorics",
+      "notes": "Wolfram Rule 30 Prize Lean 4 formalization kit and cellular-automaton problem statements."
     }
   ],
   "auto_discover": [
@@ -3347,6 +3368,11 @@
           "org": "formal-phylogenetics",
           "min_stars": 0,
           "include_all_non_fork": true
+        },
+        {
+          "org": "WolframInstitute",
+          "min_stars": 0,
+          "require_keyword_match": true
         }
       ],
       "exclude": [

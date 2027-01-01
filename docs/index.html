@@ -1178,6 +1178,36 @@ example (a b : Nat) : a + b = b + a := by
                 <p>Run <code>M-x gigalean-search</code>, choose <code>papers</code> and confirm <code>2501.03234</code>. The live test returned a matching paper. Select a result to open its source. <a href="https://github.com/ricfulop/gigalean-vscode/blob/v1.0.1/integrations/README.md">Emacs guide</a></p>
               </div>
             </details>
+            <details class="platform">
+              <summary><strong>Wolfram Language &amp; LeanLink</strong><span class="platform-kind">Wolfram Paclet · v1.0.0</span><span class="tag good">GigaLean + VBM + LLMTool</span></summary>
+              <div class="platform-body">
+                <p>Pure Wolfram Language 14/15 paclet (<code>MITCBA/GigaLean</code>) for Mathematica, Wolfram Desktop, Wolfram Cloud, and <a href="https://github.com/WolframInstitute/LeanLink" target="_blank" rel="noopener"><code>Wolfram/LeanLink</code></a>. Returns native <code>Association</code>, <code>Dataset</code>, and <code>Graph</code> objects for GigaLean search, spec auditing, and VBM Lean 4.37.1 + Mathlib 4 verification, plus native <code>LLMTool</code>s for Wolfram 15 Notebook Assistant / Chatbook.</p>
+                <div class="code-block-wrap">
+                  <button class="copy-btn" type="button" data-copy-target="code-wolfram-install" aria-label="Copy Wolfram paclet install snippet">Copy</button>
+                  <pre class="code-block" id="code-wolfram-install">PacletInstall["https://github.com/ricfulop/gigalean-wolfram/releases/latest/download/MITCBA__GigaLean-1.0.0.paclet"];
+Needs["MITCBA`GigaLean`"];
+
+(* Structural Lean 4 type search &amp; specification audit *)
+GigaLeanTypeSearch["|- _ + _ = _ + _", "Limit" -&gt; 5, "Format" -&gt; "Dataset"]
+GigaLeanSpecAudit["theorem sub_add (n : Nat) : n - 1 + 1 = n := by sorry"]
+
+(* Headless Lean 4.37.1 + Mathlib 4 verification &amp; VBM DAG as a Wolfram Graph *)
+VBMVerifyLean[
+  "theorem Stored.GaussSum (n : Nat) : 2 * (n * (n + 1) / 2) = n * (n + 1) := by omega",
+  "SessionID" -&gt; "wolfram_demo_01", "Admit" -&gt; True
+]
+VBMDag["wolfram_demo_01", "Format" -&gt; "Graph"]</pre>
+                </div>
+                <p>With <code>Wolfram/LeanLink</code> installed, auto-match your local Lean toolchain &amp; <code>lake-manifest.json</code> or verify <code>FindEquationalProof</code> outputs at T0, and attach native <code>LLMTool</code>s to Notebook Assistant:</p>
+                <div class="code-block-wrap">
+                  <button class="copy-btn" type="button" data-copy-target="code-wolfram-leanlink" aria-label="Copy Wolfram LeanLink and LLMTool snippet">Copy</button>
+                  <pre class="code-block" id="code-wolfram-leanlink">Needs["Wolfram`LeanLink`"];
+VBMVerifyProofObject[FindEquationalProof[a == c, {a == b, b == c}], "SessionID" -&gt; "wolfram_demo_01", "Admit" -&gt; True]
+LLMConfiguration["Tools" -&gt; Join[GigaLeanLLMTools[], VBMLLMTools[]]]</pre>
+                </div>
+                <p><a href="https://github.com/ricfulop/gigalean-wolfram/releases/latest/download/MITCBA__GigaLean-1.0.0.paclet">Download .paclet (v1.0.0)</a> · <a href="https://github.com/ricfulop/gigalean-wolfram" target="_blank" rel="noopener">Wolfram paclet repo &amp; docs</a> · <a href="https://vbm.gigalean.org/" target="_blank" rel="noopener">VBM Workbench</a></p>
+              </div>
+            </details>
             <h3 id="agent-setup" tabindex="-1">AI assistants via MCP</h3>
             <p>Keep approval prompts enabled. Review each call before sending project context. The server also offers tools that submit data. For a private instance, replace the host below with your own.</p>
             <div class="code-block-wrap">
@@ -1236,6 +1266,23 @@ claude mcp get gigalean</pre>
 }</pre>
                 </div>
                 <p>Enable the server and try the paper prompt in AI Assistant. The JSON was validated. The IDE connection is untested. <a href="https://raw.githubusercontent.com/ricfulop/gigalean-vscode/v1.0.1/integrations/jetbrains.json">JetBrains JSON</a> · <a href="https://www.jetbrains.com/help/ai-assistant/mcp.html">JetBrains guide</a></p>
+              </div>
+            </details>
+            <details class="platform">
+              <summary><strong>VBM Headless + Wolfram Dual-MCP</strong><span class="platform-kind">Streamable HTTP MCP</span><span class="tag good">GigaLean + VBM + Wolfram</span></summary>
+              <div class="platform-body">
+                <p>Pair <strong>GigaLean MCP</strong> (search &amp; spec audit), <strong>VBM Headless MCP</strong> (live Lean 4.37.1 + Mathlib 4 kernel verification, <code>turbo-lean</code> audit, T4 screening, and persistent <code>.olean</code> DAGs), and <strong>Wolfram MCP</strong> (<code>Wolfram/AgentTools</code> local or Wolfram Cloud symbolic algebra &amp; counterexamples) in any MCP client:</p>
+                <div class="code-block-wrap">
+                  <button class="copy-btn" type="button" data-copy-target="code-dual-mcp-wolfram" aria-label="Copy GigaLean, VBM, and Wolfram MCP configuration">Copy</button>
+                  <pre class="code-block" id="code-dual-mcp-wolfram">{
+  "mcpServers": {
+    "gigalean": { "url": "https://api.gigalean.org/mcp/v1" },
+    "vbm":      { "url": "https://vbm.gigalean.org/mcp/v1" },
+    "wolfram":  { "url": "https://services.wolfram.com/api/mcp" }
+  }
+}</pre>
+                </div>
+                <p><a href="https://vbm.gigalean.org/.well-known/mcp.json" target="_blank" rel="noopener">VBM mcp.json</a> · <a href="https://vbm.gigalean.org/openapi.json" target="_blank" rel="noopener">VBM OpenAPI</a> · <a href="https://github.com/WolframInstitute/ClaudePluginComputationalResearch" target="_blank" rel="noopener">Wolfram Computational Research Plugin</a></p>
               </div>
             </details>
             <details class="guide-extra" id="native-guide">
@@ -1434,6 +1481,9 @@ vbm.register_block("Bridge lemma", "theorem ...", "algebraic-geometry", [
               <a class="act-pill" href="https://github.com/hypatiaa/FVLT" target="_blank" rel="noopener">hypatiaa/FVLT</a>
               <a class="act-pill" href="https://github.com/pae-labs/Diffo" target="_blank" rel="noopener">Diffo Differential Auditor</a>
               <a class="act-pill" href="https://arxiv.org/abs/2612.15219" target="_blank" rel="noopener">Diffo Paper (arXiv:2612.15219)</a>
+              <a class="act-pill" href="https://github.com/ricfulop/gigalean-wolfram" target="_blank" rel="noopener">GigaLean for Wolfram (MITCBA/GigaLean)</a>
+              <a class="act-pill" href="https://vbm.gigalean.org/" target="_blank" rel="noopener">VBM Headless MCP (vbm.gigalean.org/mcp/v1)</a>
+              <a class="act-pill" href="https://github.com/WolframInstitute/LeanLink" target="_blank" rel="noopener">Wolfram/LeanLink</a>
               <a class="act-pill" href="https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean" target="_blank" rel="noopener">MIT CBA Forgejo Repo</a>
             </div>
           </div>
