@@ -139,9 +139,12 @@ def test_official_toolchain_nightly_opt_in_and_fail_closed_default() -> None:
 def test_render_kernel_audit_script_gates_load_exts_by_lean_version() -> None:
     s36 = _render_kernel_audit_script("leanprover/lean4:v4.36.0")
     assert "(loadExts := false)" in s36
-    assert "NameMap (Array Name)" in s36
+    assert "NameHashSet" in s36
+    assert "collectUnionAxioms" in s36
+    assert "isStandardAxiom" in s36
     assert "isCompilerAuxUnsafe" in s36
-    assert "partial def auditBatch" in s36
+    assert "def auditBatch" in s36
+    assert "SPLIT|" in s36
     assert "(← IO.getStdout).flush" in s36
 
     s17 = _render_kernel_audit_script("leanprover/lean4:v4.17.0-rc1")
@@ -153,7 +156,7 @@ def test_render_kernel_audit_script_gates_load_exts_by_lean_version() -> None:
 
     assert _lean4_minor_version("leanprover/lean4:v4.17.0-rc1") == 17
     assert _lean4_minor_version("leanprover/lean4:nightly-2026-11-05") == 20
-    assert T0_VERIFIER_STRATEGY_VERSION == "v7-dep-cache-bwrap-root"
+    assert T0_VERIFIER_STRATEGY_VERSION == "v8-dep-cache-fast-audit"
 
 
 def test_extract_lake_build_error_surfaces_stdout_erofs_over_stderr_local_changes() -> None:

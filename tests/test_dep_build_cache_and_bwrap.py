@@ -210,3 +210,187 @@ def test_seed_workspace_skip_mathlib_self_and_prefetch_replaces_rev_mismatch(tmp
     assert summary["skipped"] == 1  # aesop matched exact rev and stayed untouched!
     assert _read_git_head_rev(proj_dir / ".lake" / "packages" / "batteries") == want_rev
     assert (proj_dir / ".lake" / "packages" / "batteries" / "Batteries.lean").is_file()
+
+
+def test_audit_repo_directory_exposes_imports_for_dep_build_cache(tmp_path: Path) -> None:
+    from gigalean.t3_audit import audit_repo_directory
+
+    repo = tmp_path / "formal_paper"
+    (repo / "Paper").mkdir(parents=True)
+    tau = repo / ".lake" / "packages" / "TauCeti"
+    (tau / "TauCeti" / "Prob").mkdir(parents=True)
+    (tau / "TauCeti" / "Prob" / "Cdf.lean").write_text("def cdf := 1\n", encoding="utf-8")
+    (repo / "lean-toolchain").write_text("leanprover/lean4:v4.36.0\n", encoding="utf-8")
+    (repo / "lakefile.toml").write_text('name = "paper"\n[[lean_lib]]\nname = "Paper"\n', encoding="utf-8")
+    _make_manifest(
+        repo,
+        [
+            {
+                "name": "TauCeti",
+                "type": "git",
+                "url": "https://github.com/TauCetiProject/TauCeti",
+                "rev": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+                "subDir": None,
+            }
+        ],
+    )
+    (repo / "Paper" / "Main.lean").write_text(
+        "import TauCeti.Prob.Cdf\ntheorem ok : True := trivial\n",
+        encoding="utf-8",
+    )
+
+    audit = audit_repo_directory(repo, full_name="google-deepmind/formal-papers-demo", head_sha="a" * 40)
+    files = audit["files"]
+    assert len(files) == 1
+    assert files[0]["imports"] == ["TauCeti.Prob.Cdf"]
+
+    descs, _ = seed_dep_build_cache(
+        repo,
+        lean_toolchain="leanprover/lean4:v4.36.0",
+        manifest_deps_hash="mhash123",
+        dep_cache_dir=tmp_path / "dep-cache",
+    )
+    missing = find_uncached_dep_imports(descs, files[0]["imports"], local_modules={"Paper.Main"})
+    assert missing == ["TauCeti.Prob.Cdf"]
+
+
+def test_parse_kernel_audit_signals_and_out_of_process_conflict_eviction(tmp_path: Path) -> None:
+    import subprocess
+    from gigalean.t0_corpus import _parse_kernel_audit_signals, verify_lake_project_t0
+
+    bad_mod, needs_split, err_msg = _parse_kernel_audit_signals(
+        "SPLIT|import Def.Data.Nat.MaxPrimeFac failed, environment already contains 'Nat.maxPrimeFac'\n"
+    )
+    assert bad_mod == "Def.Data.Nat.MaxPrimeFac"
+    assert needs_split is True
+    assert "Nat.maxPrimeFac" in err_msg
+
+    repo_dir = tmp_path / "conflict_repo"
+    (repo_dir / "Demo").mkdir(parents=True)
+    (repo_dir / "lean-toolchain").write_text("leanprover/lean4:v4.36.0\n", encoding="utf-8")
+    (repo_dir / "lakefile.toml").write_text(
+        'name = "demo"\n[[require]]\nname = "mathlib"\n[[lean_lib]]\nname = "Demo"\n',
+        encoding="utf-8",
+    )
+    for mod in ("A", "Bad", "C"):
+        (repo_dir / "Demo" / f"{mod}.lean").write_text(f"theorem t_{mod} : True := trivial\n", encoding="utf-8")
+
+    audit_calls: list[list[str]] = []
+
+    def fake_bwrap(cmd_args, *, proj_dir, **_kwargs):
+        if cmd_args[:2] == ["lake", "build"]:
+            for mod in ("A", "Bad", "C"):
+                ol = Path(proj_dir) / ".lake" / "build" / "lib" / "lean" / "Demo" / f"{mod}.olean"
+                ol.parent.mkdir(parents=True, exist_ok=True)
+                ol.write_bytes(b"fake-olean")
+            return subprocess.CompletedProcess(cmd_args, 0, stdout="ok", stderr="")
+        mods = list(cmd_args[5:])
+        audit_calls.append(mods)
+        if "Demo.Bad" in mods and len(mods) > 1:
+            return subprocess.CompletedProcess(
+                cmd_args,
+                0,
+                stdout="SPLIT|import Demo.Bad failed, environment already contains 'Nat.maxPrimeFac'\n",
+                stderr="",
+            )
+        if mods == ["Demo.Bad"]:
+            return subprocess.CompletedProcess(
+                cmd_args,
+                0,
+                stdout="ERR|Demo.Bad|import Demo.Bad failed, environment already contains 'Nat.maxPrimeFac'\n",
+                stderr="",
+            )
+        lines = [f"OK|{m}|decls=1|axioms=propext|unsafe=|imports=" for m in mods]
+        return subprocess.CompletedProcess(cmd_args, 0, stdout="\n".join(lines) + "\n", stderr="")
+
+    with (
+        patch("gigalean.t0_corpus.discover_installed_toolchains", return_value=["leanprover/lean4:v4.36.0"]),
+        patch("gigalean.t0_corpus._has_bwrap", return_value=False),
+        patch("gigalean.t0_corpus._run_offline_bwrap_command", side_effect=fake_bwrap),
+        patch("gigalean.t0_corpus.header_snapshots_enabled", return_value=False),
+    ):
+        res = verify_lake_project_t0(
+            repo_dir,
+            full_name="org/conflict-demo",
+            project_root="",
+            head_sha="c" * 40,
+            t0_db_path=tmp_path / "t0.db",
+            state_dir=tmp_path / "state",
+            fetch_mathlib_cache=False,
+        )
+
+    assert res["status"] == "t0_verified"
+    assert res["files_verified"] == 2
+    assert res["files_rejected"] == 1
+    assert audit_calls == [
+        ["Demo.A", "Demo.Bad", "Demo.C"],
+        ["Demo.Bad"],
+        ["Demo.A", "Demo.C"],
+    ]
+
+
+def test_pool_matches_expected_toolchain(tmp_path: Path) -> None:
+    from gigalean.t0_pools import _pool_matches_expected_toolchain
+
+    pdir = tmp_path / "pool"
+    pdir.mkdir()
+    assert _pool_matches_expected_toolchain(pdir, "leanprover/lean4:v4.33.1")
+    (pdir / "lean-toolchain").write_text("leanprover/lean4:v4.33.0\n", encoding="utf-8")
+    assert not _pool_matches_expected_toolchain(pdir, "leanprover/lean4:v4.33.1")
+    assert _pool_matches_expected_toolchain(pdir, "leanprover/lean4:v4.33.0")
+
+
+def test_t0_coverage_swr_cache_behavior(tmp_path: Path, monkeypatch) -> None:
+    import time
+    from gigalean.asgi_app import ProductionGigaLeanRuntime
+
+    rt = ProductionGigaLeanRuntime.__new__(ProductionGigaLeanRuntime)
+    import threading
+
+    rt.repo_root = tmp_path
+    rt._t0_coverage_cache = {}
+    rt._t0_coverage_stale = set()
+    rt._t0_coverage_refreshing = set()
+    rt._t0_coverage_lock = threading.Lock()
+    rt._t0_queue_cache = {}
+    rt._t0_queue_lock = threading.Lock()
+
+    calls = {"n": 0}
+
+    def fake_query(*_args, **_kwargs):
+        calls["n"] += 1
+        return {"available": True, "t0_verified_unique_cones": calls["n"] * 100}
+
+    monkeypatch.setenv("GIGALEAN_T0_COVERAGE_CACHE_TTL_SEC", "60")
+    monkeypatch.setenv("GIGALEAN_T0_COVERAGE_SWR_SEC", "0.02")
+
+    with patch("gigalean.asgi_app.query_t0_coverage", side_effect=fake_query):
+        r1 = rt.t0_coverage_cached()
+        assert r1["t0_verified_unique_cones"] == 100
+        assert calls["n"] == 1
+
+        # Write invalidation under SWR marks stale without evicting or blocking
+        rt.invalidate_t0_coverage_cache()
+        r2 = rt.t0_coverage_cached()
+        assert r2["t0_verified_unique_cones"] == 100
+        assert calls["n"] == 1
+
+        # Once SWR interval passes, next request returns stale immediately and refreshes in background
+        time.sleep(0.03)
+        r3 = rt.t0_coverage_cached()
+        assert r3["t0_verified_unique_cones"] == 100
+        for _ in range(50):
+            if calls["n"] >= 2:
+                break
+            time.sleep(0.01)
+        assert calls["n"] == 2
+        time.sleep(0.01)
+        r4 = rt.t0_coverage_cached()
+        assert r4["t0_verified_unique_cones"] == 200
+
+        # When SWR=0 (default), invalidation clears synchronously
+        monkeypatch.setenv("GIGALEAN_T0_COVERAGE_SWR_SEC", "0")
+        rt.invalidate_t0_coverage_cache()
+        r5 = rt.t0_coverage_cached()
+        assert r5["t0_verified_unique_cones"] == 300
+        assert calls["n"] == 3

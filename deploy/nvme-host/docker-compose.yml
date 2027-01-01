@@ -20,6 +20,7 @@ services:
       GIGALEAN_T3_DB: "/data/gigalean_t3_audit.db"
       GIGALEAN_T0_RECEIPTS_DB: "/data/gigalean_t0_receipts.db"
       GIGALEAN_T0_VERIFY_SIGNATURES: "1"
+      GIGALEAN_T0_COVERAGE_SWR_SEC: "30"
       TURBO_LEAN_BIN: "/data/bin/turbo-lean"
       GIGALEAN_REQUIRE_DECLS_VOLUME: "1"
       GIGALEAN_VBM_DB: "/data/vbm_store.db"

@@ -2190,6 +2190,19 @@ def warm_mathlib_pool(
         )
 
 
+def _pool_matches_expected_toolchain(pdir: Path, expected_tc: str) -> bool:
+    """Return True iff `pdir/lean-toolchain` (if present) matches `expected_tc` after normalization."""
+    tc_p = pdir / "lean-toolchain"
+    if not tc_p.is_file():
+        return True
+    try:
+        actual_tc = normalize_toolchain_id(tc_p.read_text(encoding="utf-8", errors="replace").strip())
+    except OSError:
+        return True
+    want_tc = normalize_toolchain_id(expected_tc)
+    return not actual_tc or not want_tc or actual_tc == want_tc
+
+
 def _warm_mathlib_pool_locked(
     pools_dir: Path,
     t0_db_path: Path,
@@ -2216,6 +2229,9 @@ def _warm_mathlib_pool_locked(
         gcs_uri_error = str(exc)
 
     existing = find_ready_pool_dir(t0_db_path, pools_dir, lean_toolchain=tc_norm, mathlib_rev=mrev)
+    if existing is not None and not _pool_matches_expected_toolchain(existing, tc_norm):
+        shutil.rmtree(existing, ignore_errors=True)
+        existing = None
     if existing is not None:
         normalize_pool_hash_files(existing)
         snap_info: dict[str, Any] = {}
@@ -2269,6 +2285,9 @@ def _warm_mathlib_pool_locked(
             gcs_cache_uri=eff_gcs_uri,
             timeout_s=min(600.0, timeout_s),
         )
+        if gcs_res.get("hit") and not _pool_matches_expected_toolchain(target_dir, tc_norm):
+            shutil.rmtree(target_dir, ignore_errors=True)
+            gcs_res = {"hit": False, "error": "gcs_pool_toolchain_mismatch"}
         if gcs_res.get("hit"):
             normalize_pool_hash_files(target_dir, force=True)
             if run_seed_oleans:
@@ -2373,6 +2392,17 @@ def _warm_mathlib_pool_locked(
         if res.returncode != 0:
             return _fail(f"git {cmd[1]} failed: {(res.stderr or res.stdout).strip()[-400:]}")
 
+    # 1b. Enforce exact requested lean-toolchain when a downstream repo pins a patch toolchain
+    #     (e.g. v4.33.1) against a mathlib commit whose own `lean-toolchain` says v4.33.0.
+    tc_overridden = False
+    pool_tc_file = target_dir / "lean-toolchain"
+    if pool_tc_file.is_file() and not _pool_matches_expected_toolchain(target_dir, tc_norm):
+        try:
+            pool_tc_file.write_text(f"{tc_norm}\n", encoding="utf-8")
+            tc_overridden = True
+        except OSError:
+            pass
+
     # 2. Fetch prebuilt .oleans from Mathlib's official Azure CDN cache (avoids 45-min local compile)
     try:
         cache_proc = subprocess.run(
@@ -2388,7 +2418,23 @@ def _warm_mathlib_pool_locked(
     except FileNotFoundError:
         return _fail("lake binary not found in PATH / ELAN_HOME")
 
-    if cache_proc.returncode != 0:
+    oleans_after_cache, _ = _measure_dir_oleans(target_dir)
+    if (cache_proc.returncode != 0 or oleans_after_cache == 0) and tc_overridden:
+        rem_build_s = max(60.0, float(timeout_s) - (time.perf_counter() - t0))
+        try:
+            build_proc = subprocess.run(
+                ["lake", "build", "Mathlib"],
+                cwd=str(target_dir),
+                env=env,
+                capture_output=True,
+                text=True,
+                timeout=rem_build_s,
+            )
+            if build_proc.returncode != 0:
+                return _fail(f"lake build Mathlib (toolchain override {tc_norm}) failed: {(build_proc.stderr or build_proc.stdout).strip()[-400:]}")
+        except subprocess.TimeoutExpired:
+            return _fail(f"lake build Mathlib (toolchain override {tc_norm}) timed out after {int(rem_build_s)}s")
+    elif cache_proc.returncode != 0:
         return _fail(f"lake exe cache get failed: {(cache_proc.stderr or cache_proc.stdout).strip()[-400:]}")
 
     # 3. Optionally adopt .oleans into turbo-lean's shared machine CAS

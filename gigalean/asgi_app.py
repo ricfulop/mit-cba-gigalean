@@ -547,6 +547,8 @@ class ProductionGigaLeanRuntime:
         self._trending_cache: tuple[float, float, dict[str, Any], frozenset[str]] | None = None
         self._ts_stats_cache: dict[bool, tuple[float, dict[str, Any]]] = {}
         self._t0_coverage_cache: dict[tuple[str, str, str, int], tuple[float, dict[str, Any]]] = {}
+        self._t0_coverage_stale: set[tuple[str, str, str, int]] = set()
+        self._t0_coverage_refreshing: set[tuple[str, str, str, int]] = set()
         self._t0_coverage_lock = threading.Lock()
         self._t0_queue_cache: dict[tuple[Any, ...], tuple[float, list[dict[str, Any]]]] = {}
         self._t0_queue_lock = threading.Lock()
@@ -753,10 +755,25 @@ class ProductionGigaLeanRuntime:
         out["auto_sync"] = self.decl_autosync.status()
         return out
 
+    def _t0_coverage_swr_sec(self) -> float:
+        try:
+            return max(0.0, float(os.environ.get("GIGALEAN_T0_COVERAGE_SWR_SEC", "0")))
+        except ValueError:
+            return 0.0
+
     def invalidate_t0_coverage_cache(self) -> None:
-        """Clear cached `/api/v1/t0/coverage` and `/api/v1/t0/queue` snapshots after new T0 writes land."""
+        """Clear or mark stale cached `/api/v1/t0/coverage` and `/api/v1/t0/queue` snapshots after new T0 writes."""
+        swr = self._t0_coverage_swr_sec()
+        stale = getattr(self, "_t0_coverage_stale", None)
+        if stale is None:
+            stale = set()
+            self._t0_coverage_stale = stale
         with self._t0_coverage_lock:
-            self._t0_coverage_cache.clear()
+            if swr > 0.0:
+                stale.update(self._t0_coverage_cache.keys())
+            else:
+                self._t0_coverage_cache.clear()
+                stale.clear()
         with self._t0_queue_lock:
             self._t0_queue_cache.clear()
 
@@ -838,33 +855,78 @@ class ProductionGigaLeanRuntime:
             return list(fresh)
 
     def t0_coverage_cached(self, *, top_pools: int = 20) -> dict[str, Any]:
-        """Cache `/api/v1/t0/coverage` in RAM (default 60s TTL) with single-flight locking."""
+        """Cache `/api/v1/t0/coverage` in RAM (default 60s TTL) with optional stale-while-revalidate."""
         try:
             ttl = max(0.0, float(os.environ.get("GIGALEAN_T0_COVERAGE_CACHE_TTL_SEC", "60")))
         except ValueError:
             ttl = 60.0
+        swr = self._t0_coverage_swr_sec()
         t3_p = resolve_t3_db_path(self.repo_root)
         t0_p = resolve_t0_receipts_db_path(self.repo_root, t3_db_path=t3_p)
         analytics_p = resolve_analytics_db_path(self.repo_root)
         key = (str(t3_p), str(t0_p), str(analytics_p), int(top_pools))
 
+        stale = getattr(self, "_t0_coverage_stale", None)
+        if stale is None:
+            stale = set()
+            self._t0_coverage_stale = stale
+        refreshing = getattr(self, "_t0_coverage_refreshing", None)
+        if refreshing is None:
+            refreshing = set()
+            self._t0_coverage_refreshing = refreshing
+
+        def _spawn_bg_refresh() -> None:
+            def _worker() -> None:
+                try:
+                    fresh = query_t0_coverage(t3_p, t0_p, analytics_db_path=analytics_p, top_pools=top_pools)
+                    with self._t0_coverage_lock:
+                        if len(self._t0_coverage_cache) >= 16:
+                            self._t0_coverage_cache.clear()
+                        self._t0_coverage_cache[key] = (time.monotonic(), fresh)
+                        stale.discard(key)
+                except Exception:
+                    pass
+                finally:
+                    with self._t0_coverage_lock:
+                        refreshing.discard(key)
+
+            t = threading.Thread(target=_worker, daemon=True, name="t0-coverage-swr")
+            t.start()
+
         now = time.monotonic()
         if ttl > 0.0:
-            cached = self._t0_coverage_cache.get(key)
-            if cached is not None and (now - cached[0]) < ttl:
-                return dict(cached[1])
+            with self._t0_coverage_lock:
+                cached = self._t0_coverage_cache.get(key)
+                if cached is not None:
+                    age = now - cached[0]
+                    is_stale = key in stale
+                    if age < ttl and not is_stale:
+                        return dict(cached[1])
+                    if swr > 0.0:
+                        if age >= swr and key not in refreshing:
+                            refreshing.add(key)
+                            _spawn_bg_refresh()
+                        return dict(cached[1])
 
         with self._t0_coverage_lock:
             now = time.monotonic()
             if ttl > 0.0:
                 cached = self._t0_coverage_cache.get(key)
-                if cached is not None and (now - cached[0]) < ttl:
-                    return dict(cached[1])
+                if cached is not None:
+                    age = now - cached[0]
+                    if age < ttl and key not in stale:
+                        return dict(cached[1])
+                    if swr > 0.0:
+                        if age >= swr and key not in refreshing:
+                            refreshing.add(key)
+                            _spawn_bg_refresh()
+                        return dict(cached[1])
             fresh = query_t0_coverage(t3_p, t0_p, analytics_db_path=analytics_p, top_pools=top_pools)
             if ttl > 0.0:
                 if len(self._t0_coverage_cache) >= 16:
                     self._t0_coverage_cache.clear()
                 self._t0_coverage_cache[key] = (time.monotonic(), fresh)
+                stale.discard(key)
             return dict(fresh)
 
     def search_fast(

@@ -70,11 +70,11 @@ T0_RECEIPTS_SCHEMA_VERSION = 1
 
 # Bump whenever a systemic verifier/pool-seeding fix ships so previously failed
 # `(repo, project_root, head_sha)` runs automatically re-enter the queue once.
-T0_VERIFIER_STRATEGY_VERSION = "v7-dep-cache-bwrap-root"
+T0_VERIFIER_STRATEGY_VERSION = "v8-dep-cache-fast-audit"
 DEFAULT_FAILED_RETRY_HOURS = 168.0
 DEFAULT_GIANT_PROJECT_FILE_THRESHOLD = 2000
 DEFAULT_LANE2_BUILD_CHUNK_SIZE = 128
-DEFAULT_LANE2_AUDIT_CHUNK_SIZE = 256
+DEFAULT_LANE2_AUDIT_CHUNK_SIZE = 64
 
 STANDARD_LEAN_AXIOMS: frozenset[str] = frozenset({"propext", "Classical.choice", "Quot.sound"})
 
@@ -153,10 +153,12 @@ _LANE1_FALLBACK_MARKERS: tuple[str, ...] = (
 )
 
 # Portable Lean 4 kernel axiom + unsafe auditor executed strictly inside offline bwrap.
-# Uses O(V+E) `NameMap (Array Name)` memoization so every imported constant (whether clean or
-# non-standard) is traversed at most once across all 256 modules in a batch, and ignores
-# Lean compiler-generated codegen helpers (`*.ctorIdx._impl`, `*._cstage1`, `*._cstage2`,
-# `*._boxed`) in `unsafeDecls` while still collecting all transitive axioms for every constant.
+# Uses an iterative `NameHashSet` worklist with a sound batch-union fast path (if the union of
+# transitive axioms across all loaded modules is a subset of `{propext, Classical.choice, Quot.sound}`,
+# every module in the batch is mathematically guaranteed clean in one pass; otherwise it binary-splits
+# in memory without reloading `.olean`s). Calls `importModules` at most ONCE per OS process so a
+# duplicate-declaration or broken-import error emits `SPLIT|<err>` and exits immediately, letting the
+# OS reclaim 100% of mmap'd `.olean` pages instead of leaking multi-GiB arenas across retries.
 _LEAN4_KERNEL_AUDIT_SCRIPT_TEMPLATE = """import Lean
 open Lean
 
@@ -167,34 +169,34 @@ def isCompilerAuxUnsafe (n : Name) : Bool :=
     (s == "_impl" && match p with | .str _ "ctorIdx" => true | _ => false)
   | _ => false
 
-partial def collectAxiomsMemo (env : Environment) (n : Name)
-    (memo : NameMap (Array Name)) (visiting : NameSet) : (NameMap (Array Name) × Array Name) :=
-  match memo.find? n with
-  | some axs => (memo, axs)
-  | none =>
-    if visiting.contains n then (memo, #[])
-    else
-      let visiting := visiting.insert n
-      match env.find? n with
-      | none => (memo.insert n #[], #[])
-      | some (.axiomInfo _) => (memo.insert n #[n], #[n])
-      | some cinfo =>
-        let (memo, axSet) := cinfo.getUsedConstantsAsSet.toList.foldl
-          (fun (m, acc) u =>
-            let (m, uAxs) := collectAxiomsMemo env u m visiting
-            let acc := uAxs.foldl (fun s a => s.insert a) acc
-            (m, acc))
-          (memo, ({} : NameSet))
-        let arr := axSet.toList.toArray
-        (memo.insert n arr, arr)
+def isStandardAxiom (n : Name) : Bool :=
+  n == `propext || n == `Classical.choice || n == `Quot.sound
 
-def auditModuleInEnv (env : Environment) (modName : Name) (memo : NameMap (Array Name)) : IO (NameMap (Array Name)) := do
+def collectUnionAxioms (env : Environment) (roots : Array Name) : NameSet := Id.run do
+  let mut visited : NameHashSet := {}
+  let mut axioms : NameSet := {}
+  let mut stack : Array Name := roots
+  while !stack.isEmpty do
+    let n := stack[stack.size - 1]!
+    stack := stack.pop
+    if !visited.contains n then
+      visited := visited.insert n
+      match env.find? n with
+      | none => pure ()
+      | some (.axiomInfo _) =>
+        axioms := axioms.insert n
+      | some cinfo =>
+        for u in cinfo.getUsedConstantsAsSet.toList do
+          if !visited.contains u then
+            stack := stack.push u
+  return axioms
+
+def emitModuleOk (env : Environment) (modName : Name) (axioms : NameSet) : IO Unit := do
   let some modIdx := env.getModuleIdx? modName | do
     IO.println s!"ERR|{modName}|module_not_found"
-    return memo
+    (← IO.getStdout).flush
+    return
   let mdata := env.header.moduleData[modIdx.toNat]!
-  let mut memo := memo
-  let mut modAxioms : NameSet := {}
   let mut declCount : Nat := 0
   let mut unsafeDecls : Array Name := #[]
   for n in mdata.constNames do
@@ -202,35 +204,55 @@ def auditModuleInEnv (env : Environment) (modName : Name) (memo : NameMap (Array
       declCount := declCount + 1
       if cinfo.isUnsafe && !isCompilerAuxUnsafe n then
         unsafeDecls := unsafeDecls.push n
-      let (m, axs) := collectAxiomsMemo env n memo {}
-      memo := m
-      for ax in axs do
-        modAxioms := modAxioms.insert ax
-  let axStr := ",".intercalate (modAxioms.toList.map toString)
+  let axStr := ",".intercalate (axioms.toList.map toString)
   let uStr := ",".intercalate (unsafeDecls.toList.map toString)
   let impStr := ",".intercalate (mdata.imports.toList.map fun i => toString i.module)
   IO.println s!"OK|{modName}|decls={declCount}|axioms={axStr}|unsafe={uStr}|imports={impStr}"
   (← IO.getStdout).flush
-  return memo
 
-partial def auditBatch (modNames : Array Name) : IO Unit := do
+partial def auditInEnv (env : Environment) (modNames : Array Name) : IO Unit := do
+  if modNames.isEmpty then
+    return
+  let mut roots : Array Name := #[]
+  let mut present : Array Name := #[]
+  for m in modNames do
+    match env.getModuleIdx? m with
+    | none =>
+      IO.println s!"ERR|{m}|module_not_found"
+      (← IO.getStdout).flush
+    | some modIdx =>
+      present := present.push m
+      let mdata := env.header.moduleData[modIdx.toNat]!
+      for n in mdata.constNames do
+        roots := roots.push n
+  if present.isEmpty then
+    return
+  let axioms := collectUnionAxioms env roots
+  let allStd := axioms.toList.all isStandardAxiom
+  if allStd || present.size <= 1 then
+    for m in present do
+      emitModuleOk env m axioms
+  else
+    let mid := present.size / 2
+    auditInEnv env (present.extract 0 mid)
+    auditInEnv env (present.extract mid present.size)
+
+def auditBatch (modNames : Array Name) : IO Unit := do
   if modNames.isEmpty then
     return
   let imports := modNames.map fun m => { module := m : Import }
   try
     let env ← importModules imports __IMPORT_OPTS__
-    let mut memo : NameMap (Array Name) := {}
-    for m in modNames do
-      memo ← auditModuleInEnv env m memo
+    auditInEnv env modNames
   catch e =>
+    let msg := (toString e).replace "\\n" " "
     if modNames.size <= 1 then
       for m in modNames do
-        IO.println s!"ERR|{m}|{e}"
+        IO.println s!"ERR|{m}|{msg}"
         (← IO.getStdout).flush
     else
-      let mid := modNames.size / 2
-      auditBatch (modNames.extract 0 mid)
-      auditBatch (modNames.extract mid modNames.size)
+      IO.println s!"SPLIT|{msg}"
+      (← IO.getStdout).flush
 
 def main (args : List String) : IO UInt32 := do
   initSearchPath (← findSysroot)
@@ -525,6 +547,66 @@ def _parse_kernel_audit_output(stdout: str) -> dict[str, dict[str, Any]]:
                     "error": parts[2].strip() if len(parts) > 2 else "audit error",
                 }
     return out
+
+
+_IMPORT_FAILED_MOD_RE = re.compile(
+    r"import\s+[`'\"]?([A-Za-z0-9_.\u0080-\uffff'«»-]+)[`'\"]?\s+failed",
+    re.IGNORECASE,
+)
+_LEAN_HEADER_IMPORT_RE = re.compile(
+    r"^\s*(?:(?:public|private|meta)\s+)*import\s+([A-Za-z0-9_.\u0080-\uffff'«»-]+)"
+)
+
+
+def _parse_kernel_audit_signals(stdout: str) -> tuple[str | None, bool, str]:
+    """Parse out-of-process `SPLIT|<err>` or `CONFLICT|<mod>|<err>` signals from `_gigalean_t0_audit.lean`."""
+    conflict_mod: str | None = None
+    needs_split = False
+    err_msg = ""
+    for raw_line in (stdout or "").splitlines():
+        line = raw_line.strip()
+        if line.startswith("CONFLICT|"):
+            parts = line.split("|", 2)
+            if len(parts) >= 2:
+                cand = parts[1].strip().replace("\u00ab", "").replace("\u00bb", "")
+                conflict_mod = cand or conflict_mod
+                needs_split = True
+                if len(parts) >= 3 and parts[2].strip():
+                    err_msg = parts[2].strip()
+        elif line.startswith("SPLIT|"):
+            needs_split = True
+            msg = line.split("|", 1)[1].strip()
+            if msg:
+                err_msg = msg
+                m = _IMPORT_FAILED_MOD_RE.search(msg)
+                if m and not conflict_mod:
+                    conflict_mod = m.group(1).strip().replace("\u00ab", "").replace("\u00bb", "")
+    return conflict_mod, needs_split, err_msg
+
+
+def _extract_imports_from_lean_file(path: Path) -> list[str]:
+    """Fast header-only fallback parser for top-level Lean `import` statements."""
+    imports: list[str] = []
+    try:
+        with path.open("r", encoding="utf-8", errors="replace") as fh:
+            for idx, raw_ln in enumerate(fh):
+                if idx >= 120:
+                    break
+                ln = raw_ln.strip()
+                if not ln or ln.startswith("--"):
+                    continue
+                if ln.startswith("module") or ln.startswith("prelude"):
+                    continue
+                m = _LEAN_HEADER_IMPORT_RE.match(raw_ln)
+                if m:
+                    mod = m.group(1).strip().replace("\u00ab", "").replace("\u00bb", "")
+                    if mod:
+                        imports.append(mod)
+                elif imports:
+                    break
+    except OSError:
+        return []
+    return imports
 
 
 def _locate_built_olean(proj_dir: Path, module_name: str) -> Path | None:
@@ -2114,53 +2196,63 @@ def query_t0_coverage(
                 t0_uri = t0_p.resolve().as_uri() + "?mode=ro"
                 conn.execute("ATTACH DATABASE ? AS t0db", (t0_uri,))
                 try:
-                    # Drive all receipt joins from the much smaller `t0db.t0_cone_receipts` table
-                    # using `CROSS JOIN` so SQLite uses `idx_t0_cone_status_tc` -> `idx_file_t3_cone`
-                    # instead of scanning millions of rows in `file_t3_audit`.
-                    jrow = conn.execute(
-                        """
-                        SELECT
-                            COUNT(*),
-                            COALESCE(SUM(CASE WHEN f.t0_eligible = 1 THEN 1 ELSE 0 END), 0),
-                            COUNT(DISTINCT CASE WHEN f.t0_eligible = 1 THEN f.cone_sha256 END),
-                            COUNT(DISTINCT f.repo)
-                        FROM t0db.t0_cone_receipts r
-                        CROSS JOIN file_t3_audit f
-                            ON f.cone_sha256 = r.cone_sha256
-                        WHERE r.status = 't0_verified'
-                        """
-                    ).fetchone()
-                    t0_verified_files = int(jrow[0] or 0)
-                    t0_verified_eligible_files = int(jrow[1] or 0)
-                    t0_verified_eligible_cones = int(jrow[2] or 0)
-                    t0_verified_repos = int(jrow[3] or 0)
-
-                    # Count repositories where 100% of t0_eligible_files are T0 verified.
+                    # Single-pass receipt-driven join across `t0db.t0_cone_receipts` -> `file_t3_audit`
+                    # rolled up in Python against `repo_t3_state` and `lake_projects`. Because `CROSS JOIN`
+                    # drives strictly from `t0_cone_receipts` (where `cone_sha256` is PRIMARY KEY), all
+                    # matching `file_t3_audit` rows per cone arrive contiguously, cutting 3 separate multi-
+                    # hundred-thousand-row random heap probes down to 1 streaming pass.
                     elig_by_repo = {
                         str(r[0]): int(r[1] or 0)
                         for r in conn.execute(
                             "SELECT repo, t0_eligible_files FROM repo_t3_state WHERE t0_eligible_files > 0"
                         ).fetchall()
                     }
-                    ver_by_repo = conn.execute(
+                    proj_pool_map: dict[tuple[str, str], tuple[str, str]] = {
+                        (str(r[0]), str(r[1])): (str(r[2] or ""), str(r[3] or ""))
+                        for r in conn.execute(
+                            """
+                            SELECT repo, project_root, COALESCE(lean_toolchain, ''), COALESCE(mathlib_rev, '')
+                            FROM lake_projects
+                            WHERE COALESCE(lean_toolchain, '') != ''
+                            """
+                        ).fetchall()
+                    }
+
+                    verified_repos_set: set[str] = set()
+                    ver_elig_by_repo: dict[str, int] = {}
+                    ver_pool_map: dict[tuple[str, str], int] = {}
+                    last_elig_cone: str | None = None
+                    for cone_sha, repo_name, proj_root, is_elig in conn.execute(
                         """
-                        SELECT f.repo, COUNT(*)
+                        SELECT r.cone_sha256, f.repo, f.project_root, f.t0_eligible
                         FROM t0db.t0_cone_receipts r
                         CROSS JOIN file_t3_audit f
                             ON f.cone_sha256 = r.cone_sha256
-                           AND f.t0_eligible = 1
                         WHERE r.status = 't0_verified'
-                        GROUP BY f.repo
                         """
-                    ).fetchall()
+                    ):
+                        t0_verified_files += 1
+                        repo_s = str(repo_name)
+                        verified_repos_set.add(repo_s)
+                        if is_elig:
+                            t0_verified_eligible_files += 1
+                            cone_s = str(cone_sha)
+                            if cone_s != last_elig_cone:
+                                t0_verified_eligible_cones += 1
+                                last_elig_cone = cone_s
+                            ver_elig_by_repo[repo_s] = ver_elig_by_repo.get(repo_s, 0) + 1
+                        pool_pair = proj_pool_map.get((repo_s, str(proj_root or "")))
+                        if pool_pair is not None:
+                            ver_pool_map[pool_pair] = ver_pool_map.get(pool_pair, 0) + 1
+
+                    t0_verified_repos = len(verified_repos_set)
                     t0_fully_verified_repos = sum(
                         1
-                        for repo_name, v_cnt in ver_by_repo
-                        if elig_by_repo.get(str(repo_name), 0) > 0 and int(v_cnt or 0) >= elig_by_repo[str(repo_name)]
+                        for repo_name, v_cnt in ver_elig_by_repo.items()
+                        if elig_by_repo.get(repo_name, 0) > 0 and v_cnt >= elig_by_repo[repo_name]
                     )
 
-                    # Pool-level coverage + readiness (split into fast `lake_projects` aggregate +
-                    # receipt-driven verified join to avoid multi-million-row LEFT JOIN scans).
+                    # Pool-level coverage + readiness from `lake_projects` + single-pass `ver_pool_map`.
                     ready_keys = {
                         str(r[0])
                         for r in conn.execute("SELECT pool_key FROM t0db.t0_base_pools WHERE status = 'ready'").fetchall()
@@ -2182,25 +2274,6 @@ def query_t0_coverage(
                         """,
                         (max(1, min(int(top_pools), 100)),),
                     ).fetchall()
-                    ver_pool_map: dict[tuple[str, str], int] = {
-                        (str(r[0] or ""), str(r[1] or "")): int(r[2] or 0)
-                        for r in conn.execute(
-                            """
-                            SELECT
-                                COALESCE(lp.lean_toolchain, ''),
-                                COALESCE(lp.mathlib_rev, ''),
-                                COUNT(*)
-                            FROM t0db.t0_cone_receipts r
-                            CROSS JOIN file_t3_audit f
-                                ON f.cone_sha256 = r.cone_sha256
-                            CROSS JOIN lake_projects lp
-                                ON lp.repo = f.repo AND lp.project_root = f.project_root
-                            WHERE r.status = 't0_verified'
-                              AND COALESCE(lp.lean_toolchain, '') != ''
-                            GROUP BY COALESCE(lp.lean_toolchain, ''), COALESCE(lp.mathlib_rev, '')
-                            """
-                        ).fetchall()
-                    }
                     for pr in base_pool_rows:
                         tc = str(pr[0] or "")
                         mrev_str = str(pr[1] or "")
@@ -3104,10 +3177,17 @@ def verify_lake_project_t0(
         if dep_descs and is_declarative_toml and not (stop_event is not None and stop_event.is_set()):
             ext_imports_seen: set[str] = set()
             for f in uncached_eligible:
-                for im in f.get("imports") or ():
-                    im_s = str(im or "").strip()
-                    if im_s:
-                        ext_imports_seen.add(im_s)
+                f_imps = f.get("imports")
+                if f_imps:
+                    for im in f_imps:
+                        im_s = str(im or "").strip()
+                        if im_s:
+                            ext_imports_seen.add(im_s)
+                else:
+                    rel_f = _project_rel_path(str(f.get("path") or ""), pr_norm)
+                    if rel_f:
+                        for im_s in _extract_imports_from_lean_file(proj_dir / rel_f):
+                            ext_imports_seen.add(im_s)
             missing_dep_mods = find_uncached_dep_imports(
                 dep_descs,
                 ext_imports_seen,
@@ -3194,10 +3274,34 @@ def verify_lake_project_t0(
             try:
                 audit_script.write_text(_render_kernel_audit_script(tc_norm), encoding="utf-8")
                 audit_batch_sz = max(1, DEFAULT_LANE2_AUDIT_CHUNK_SIZE)
-                for a_off in range(0, len(b_mod_names), audit_batch_sz):
-                    a_batch = b_mod_names[a_off : a_off + audit_batch_sz]
+                pending_batches: list[tuple[list[str], int]] = [
+                    (b_mod_names[a_off : a_off + audit_batch_sz], 0)
+                    for a_off in range(0, len(b_mod_names), audit_batch_sz)
+                ]
+                audit_budget_s = max(
+                    180.0,
+                    min(600.0, float(timeout_s) - (time.perf_counter() - t_build_start) + 180.0),
+                )
+                audit_deadline = time.perf_counter() + audit_budget_s
+                max_subprocs = max(32, len(b_mod_names) * 2 + 8)
+                subproc_runs = 0
+                while pending_batches:
+                    if subproc_runs >= max_subprocs:
+                        if not b_audit_err:
+                            b_audit_err = "lane2 kernel axiom audit exceeded split subprocess budget"
+                        break
+                    rem_budget_s = audit_deadline - time.perf_counter()
+                    if rem_budget_s <= 5.0:
+                        if not b_audit_err:
+                            b_audit_err = "lane2 kernel axiom audit timed out"
+                        break
+                    a_batch, evictions = pending_batches.pop(0)
+                    a_batch = [m for m in a_batch if m not in b_audit_results]
+                    if not a_batch:
+                        continue
+                    subproc_runs += 1
                     # Never starve the axiom audit after a long build: guarantee at least 120s per batch.
-                    audit_timeout = max(120.0, min(240.0, float(timeout_s) - (time.perf_counter() - t_build_start) + 90.0))
+                    audit_timeout = max(120.0, min(240.0, rem_budget_s))
                     try:
                         audit_proc = _run_offline_bwrap_command(
                             ["lake", "env", "lean", "--run", audit_script.name, *a_batch],
@@ -3210,10 +3314,36 @@ def verify_lake_project_t0(
                             writable_root=bwrap_writable_root,
                         )
                         batch_parsed = _parse_kernel_audit_output(audit_proc.stdout)
+                        conflict_mod, needs_split, split_err = _parse_kernel_audit_signals(audit_proc.stdout)
                         if batch_parsed:
                             b_audit_results.update(batch_parsed)
-                        elif not b_audit_err:
-                            b_audit_err = (audit_proc.stderr.strip() or audit_proc.stdout.strip() or "kernel audit returned no output")[:500]
+                        if needs_split and len(a_batch) > 1:
+                            rem_mods = [m for m in a_batch if m not in b_audit_results]
+                            if len(rem_mods) == 1:
+                                pending_batches.insert(0, (rem_mods, evictions))
+                            elif len(rem_mods) > 1:
+                                if conflict_mod and conflict_mod in rem_mods and evictions < 4:
+                                    rest = [m for m in rem_mods if m != conflict_mod]
+                                    pending_batches.insert(0, (rest, evictions + 1))
+                                    pending_batches.insert(0, ([conflict_mod], evictions + 1))
+                                else:
+                                    mid = len(rem_mods) // 2
+                                    pending_batches.insert(0, (rem_mods[mid:], evictions))
+                                    pending_batches.insert(0, (rem_mods[:mid], evictions))
+                            if split_err and not b_audit_err:
+                                b_audit_err = split_err[:500]
+                        elif not batch_parsed:
+                            if audit_proc.returncode != 0 and len(a_batch) > 1:
+                                mid = len(a_batch) // 2
+                                pending_batches.insert(0, (a_batch[mid:], evictions))
+                                pending_batches.insert(0, (a_batch[:mid], evictions))
+                            if not b_audit_err:
+                                b_audit_err = (
+                                    split_err
+                                    or audit_proc.stderr.strip()
+                                    or audit_proc.stdout.strip()
+                                    or "kernel audit returned no output"
+                                )[:500]
                     except subprocess.TimeoutExpired as exc:
                         partial_out = exc.stdout.decode("utf-8", errors="replace") if isinstance(exc.stdout, bytes) else (exc.stdout or "")
                         partial_parsed = _parse_kernel_audit_output(partial_out)

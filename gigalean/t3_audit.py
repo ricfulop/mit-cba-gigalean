@@ -1342,6 +1342,7 @@ def audit_repo_directory(
                 "transitive_red_flag": scc_red[scc_id],
                 "direct_internal_deps": len(adj[local_i]),
                 "external_imports": len(ext_imports_per_node[local_i]),
+                "imports": list(fe["imports"]),
                 "cone_depth": scc_depth[scc_id],
                 "t3_status": t3_status,
                 "t0_eligible": t0_ok,
