@@ -960,5 +960,43 @@ def test_fast_strip_comments_and_parallel_t3_audit_equivalence(tmp_path: Path, m
     monkeypatch.setenv("GIGALEAN_T3_PARALLEL", "1")
     monkeypatch.setenv("GIGALEAN_T3_PARALLEL_MIN_FILES", "4")
     parallel = audit_repo_directory(repo, full_name="org/mini_mega")
+    serial.pop("audited_at_utc", None)
+    parallel.pop("audited_at_utc", None)
     assert parallel == serial
     assert len(parallel["files"]) == 24
+
+
+def test_keep_parent_paths_in_place_preserves_manifest_and_cleans_builds(tmp_path: Path) -> None:
+    import json
+    from gigalean.t0_pools import prefetch_manifest_packages
+
+    repo_root = tmp_path / "code_verification"
+    proj_dir = repo_root / "formal" / "Bridge"
+    spec_dir = repo_root / "formal" / "Spec"
+    proj_dir.mkdir(parents=True)
+    (spec_dir / ".lake" / "build").mkdir(parents=True)
+    (spec_dir / ".lake" / "build" / "forged.olean").write_bytes(b"forged")
+    (spec_dir / "build").mkdir(parents=True)
+    (spec_dir / "build" / "legacy.olean").write_bytes(b"forged")
+
+    manifest_raw = json.dumps(
+        {
+            "version": "1.3.0",
+            "packagesDir": ".lake/packages",
+            "packages": [{"type": "path", "name": "spec", "dir": "../Spec"}],
+        }
+    )
+    (proj_dir / "lake-manifest.json").write_text(manifest_raw, encoding="utf-8")
+
+    summary = prefetch_manifest_packages(
+        proj_dir,
+        repo_root,
+        pkg_cache_dir=tmp_path / "pkg-cache",
+        keep_parent_paths_in_place=True,
+    )
+    assert summary["materialized_path"] == 0
+    assert summary["skipped"] == 1
+    assert not (proj_dir / ".lake" / "packages" / "spec").exists()
+    assert not (spec_dir / ".lake" / "build").exists()
+    assert not (spec_dir / "build").exists()
+    assert json.loads((proj_dir / "lake-manifest.json").read_text(encoding="utf-8"))["packages"][0]["dir"] == "../Spec"

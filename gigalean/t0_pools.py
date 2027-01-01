@@ -1755,6 +1755,7 @@ def prefetch_manifest_packages(
     link_mode: str = "hardlink",
     timeout_s: float = 120.0,
     max_packages: int = 128,
+    keep_parent_paths_in_place: bool = False,
 ) -> dict[str, Any]:
     """Safely pre-fetch pinned `lake-manifest.json` packages before entering offline `bwrap`.
 
@@ -1819,14 +1820,16 @@ def prefetch_manifest_packages(
             if not cand.is_dir() or not cand.is_relative_to(repo_p):
                 summary["skipped"] += 1
                 continue
+            # Fail-closed: clean any repo-committed build artifacts in sibling/nested path deps.
+            shutil.rmtree(cand / ".lake" / "build", ignore_errors=True)
+            shutil.rmtree(cand / "build", ignore_errors=True)
             if ".." not in Path(raw_dir).parts:
                 summary["skipped"] += 1
                 continue
-            if not pkgs_inside_proj:
-                # Shared monorepo `packagesDir` (e.g. `../../.lake/packages`): Lane 2 mounts `repo_root`
-                # writable directly, so parent `path` deps (like `../../lib`) work in place without
-                # copying multi-thousand-file sibling libraries. Clean repo-committed builds fail-closed.
-                shutil.rmtree(cand / ".lake" / "build", ignore_errors=True)
+            if keep_parent_paths_in_place or not pkgs_inside_proj:
+                # Lane 2 mounts `repo_root` writable directly (or the project uses a shared parent
+                # `packagesDir`), so sibling `../` path deps work in place without copying them into
+                # `.lake/packages/` (which breaks nested `../` relative paths inside those libraries).
                 summary["skipped"] += 1
                 continue
             if not dst_pkg.exists() and not dst_pkg.is_symlink():

@@ -3613,13 +3613,17 @@ def verify_lake_project_t0(
                 pool_hit = True
 
         # Safely pre-fetch any non-Mathlib pinned git deps (zero-copy read-only source symlinks with
-        # writable `.git/config` + `.lake` for Lane 2 bwrap) and safe ../ paths before build timer starts.
+        # writable `.git/config` + `.lake` for Lane 2 bwrap). In monorepos where Lane 2 mounts
+        # `repo_root` writable, keep sibling `../` path deps in place (cleaning their `.lake/build`
+        # fail-closed) so nested relative path deps inside sibling packages remain intact.
+        bwrap_writable_root: Path | None = root_p if (root_p != proj_dir and proj_dir.is_relative_to(root_p)) else None
         prefetch_manifest_packages(
             proj_dir,
             root_p,
             pkg_cache_dir=resolve_t0_pkg_cache_dir(pools_dir),
             link_mode="symlink_src" if bwrap_ok else "hardlink",
             timeout_s=max(480.0, float(timeout_s)),
+            keep_parent_paths_in_place=(bwrap_writable_root is not None),
         )
 
         # Overlay self-built local NVMe/GCS `.lake/build` artifacts for pinned non-core git dependencies
@@ -3640,7 +3644,6 @@ def verify_lake_project_t0(
                 repo_root=root_p,
             )
         t_build_start = time.perf_counter()
-        bwrap_writable_root: Path | None = root_p if (root_p != proj_dir and proj_dir.is_relative_to(root_p)) else None
 
         # Collect target modules for uncached eligible files in bottom-up topological order
         # (`cone_depth` ascending) so leaf modules compile first in parallel and deeper chunks
@@ -4862,7 +4865,27 @@ def verify_lake_project_t0(
         has_parent_packages_dir = not resolve_project_packages_dir(proj_dir, repo_root=root_p).is_relative_to(
             proj_dir.resolve()
         )
-        if uses_mathlib or uses_cslib or not tl_compat or len(uncached_eligible) > lane1_chunk_limit or has_parent_packages_dir:
+        has_parent_path_dep = False
+        if root_p != proj_dir and proj_dir.is_relative_to(root_p) and (proj_dir / "lake-manifest.json").is_file():
+            try:
+                _mdoc = json.loads((proj_dir / "lake-manifest.json").read_text(encoding="utf-8"))
+                for _item in (_mdoc.get("packages") or []) if isinstance(_mdoc, dict) else []:
+                    _pkg = _item.get("path") if isinstance(_item, dict) and isinstance(_item.get("path"), dict) else _item
+                    if isinstance(_pkg, dict) and str(_pkg.get("type") or _item.get("type") or "").lower() == "path":
+                        _rdir = str(_pkg.get("dir") or "")
+                        if ".." in Path(_rdir).parts:
+                            has_parent_path_dep = True
+                            break
+            except Exception:
+                pass
+        if (
+            uses_mathlib
+            or uses_cslib
+            or not tl_compat
+            or len(uncached_eligible) > lane1_chunk_limit
+            or has_parent_packages_dir
+            or has_parent_path_dep
+        ):
             return _run_lane2_kernel_bwrap(
                 lane2_name="lane2_cslib" if uses_cslib else ("lane2_mathlib" if uses_mathlib else "lane2_kernel_bwrap"),
                 prefetched_already=False,
