@@ -207,6 +207,12 @@ def resolve_toolchain_dir(elan_home: str | None, toolchain: str) -> Path | None:
         cand_tcs.append("leanprover/lean4-nightly:" + tc_norm.split(":", 1)[1])
     elif tc_norm.startswith("leanprover/lean4-nightly:nightly-"):
         cand_tcs.append("leanprover/lean4:" + tc_norm.split(":", 1)[1])
+    elif tc_norm.startswith("leanprover/lean4:"):
+        tag = tc_norm.split(":", 1)[1]
+        if tag and tag[0].isdigit():
+            cand_tcs.append(f"leanprover/lean4:v{tag}")
+        elif tag.startswith("v") and len(tag) > 1 and tag[1].isdigit():
+            cand_tcs.append(f"leanprover/lean4:{tag[1:]}")
     for cand_tc in cand_tcs:
         direct = tc_root / cand_tc.replace("/", "--").replace(":", "---")
         if direct.is_dir() and (direct / "bin").is_dir():

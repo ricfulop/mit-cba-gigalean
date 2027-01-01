@@ -151,7 +151,13 @@ def _detect_relative_parent_deps(repo_dir: Path, project_root: str) -> list[str]
         except ValueError:
             # Blocks escapes outside repository root
             continue
-        if not rel or rel == "." or rel == pr or rel.startswith(pr + "/"):
+        if not rel or rel == ".":
+            # Parent `../` dependency resolved to the repository root itself (e.g. `Blueprint/` -> `..`).
+            if "." not in seen:
+                seen.add(".")
+                resolved.append(".")
+            continue
+        if rel == pr or rel.startswith(pr + "/"):
             continue
         if rel not in seen:
             seen.add(rel)
@@ -207,7 +213,7 @@ def materialize_project_workdir(
     dst_root = dest_dir.resolve()
     dst_root.mkdir(parents=True, exist_ok=True)
 
-    if not pr:
+    if not pr or (extra_rel_dirs and "." in extra_rel_dirs):
         _copy_or_hardlink_tree(src_root, dst_root)
         return
 
@@ -480,6 +486,16 @@ class RepoCheckoutCache:
                                     continue
                                 seen_deps.add(rel_dep)
                                 extra_deps.append(rel_dep)
+                                if rel_dep == ".":
+                                    if entry["mode"] == "sparse":
+                                        ok, _err = _run_git(
+                                            ["git", "sparse-checkout", "disable"],
+                                            cwd=repo_dir,
+                                            timeout_s=timeout_s,
+                                        )
+                                        if ok:
+                                            entry["mode"] = "full"
+                                    continue
                                 next_frontier.append(rel_dep)
                                 if entry["mode"] == "sparse" and rel_dep not in entry["roots"]:
                                     ok, _err = _run_git(

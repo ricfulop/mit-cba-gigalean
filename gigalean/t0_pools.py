@@ -1080,6 +1080,80 @@ def _symlink_pkg_with_writable_git(src_pkg: Path, dst_pkg: Path) -> None:
             os.symlink(entry, dst_e)
 
 
+def _symlink_pkg_with_writable_lake(src_pkg: Path, dst_pkg: Path) -> None:
+    """Create a ~1 ms zero-copy symlinked package dir for prefetched source repos with writable `.git` and `.lake`.
+
+    Used for huge prefetched git dependencies (e.g. `PaperLib` 85K files, `TauCeti` 34K files,
+    `cslib-frontier` 14K files) inside Lane 2 offline `bwrap`: keeps immutable source trees as
+    single top-level symlinks into `pkg_cache_dir` while giving `.git/{config,HEAD,FETCH_HEAD}`
+    tiny writable copies and `.lake/` a fresh writable workspace directory.
+    """
+    dst_pkg.mkdir(parents=True, exist_ok=True)
+    for entry in sorted(src_pkg.iterdir()):
+        if entry.name in (POOL_SNAPSHOTS_DIRNAME, ".gigalean_ready", ".lake"):
+            continue
+        dst_e = dst_pkg / entry.name
+        if dst_e.exists() or dst_e.is_symlink():
+            continue
+        if entry.name == ".git" and entry.is_dir():
+            dst_e.mkdir(parents=True, exist_ok=True)
+            for g_entry in sorted(entry.iterdir()):
+                dst_g = dst_e / g_entry.name
+                if dst_g.exists() or dst_g.is_symlink():
+                    continue
+                if g_entry.name in ("config", "HEAD", "FETCH_HEAD") and g_entry.is_file():
+                    shutil.copy2(g_entry, dst_g)
+                else:
+                    os.symlink(g_entry, dst_g)
+        else:
+            os.symlink(entry, dst_e)
+    (dst_pkg / ".lake").mkdir(parents=True, exist_ok=True)
+
+
+def _normalize_git_cache_url(url: str) -> str:
+    """Normalize HTTPS git URL for cache-key deduplication (strips trailing `/` and `.git`)."""
+    u = (url or "").strip().rstrip("/")
+    if u.lower().endswith(".git"):
+        u = u[:-4]
+    return u.lower()
+
+
+def _copy_parent_path_pkg(cand: Path, dst_pkg: Path, *, proj_p: Path) -> None:
+    """Materialize a local `../` path dependency into `dst_pkg`, guarding against self-recursion when `cand` is an ancestor of `proj_p`."""
+    cand_real = cand.resolve()
+    proj_real = proj_p.resolve()
+    if proj_real == cand_real or proj_real.is_relative_to(cand_real):
+        # `cand` is an ancestor directory (e.g. `dir = ".."` pointing to repo root):
+        # skip `proj_p`'s top-level branch as well as `.git`/`.lake` so we never recurse into `dst_pkg`.
+        rel_proj = proj_real.relative_to(cand_real)
+        skip_top = rel_proj.parts[0] if rel_proj.parts else ""
+        dst_pkg.mkdir(parents=True, exist_ok=True)
+        for entry in sorted(cand_real.iterdir()):
+            if entry.name in (".git", ".lake", skip_top):
+                continue
+            dst_e = dst_pkg / entry.name
+            if dst_e.exists() or dst_e.is_symlink():
+                continue
+            if entry.is_symlink():
+                try:
+                    os.symlink(os.readlink(entry), dst_e)
+                except OSError:
+                    pass
+            elif entry.is_dir():
+                if not _cp_hardlink_dir(entry, dst_e):
+                    shutil.rmtree(dst_e, ignore_errors=True)
+                    shutil.copytree(entry, dst_e, ignore=shutil.ignore_patterns(".git", ".lake"), symlinks=True)
+            else:
+                try:
+                    os.link(entry, dst_e)
+                except OSError:
+                    shutil.copy2(entry, dst_e)
+        return
+    if not _cp_hardlink_dir(cand_real, dst_pkg):
+        shutil.rmtree(dst_pkg, ignore_errors=True)
+        shutil.copytree(cand_real, dst_pkg, ignore=shutil.ignore_patterns(".git", ".lake"), symlinks=True)
+
+
 def seed_workspace_from_pool(
     pool_dir: Path,
     project_dir: Path,
@@ -1402,9 +1476,7 @@ def prefetch_manifest_packages(
                 summary["skipped"] += 1
                 continue
             if not dst_pkg.exists() and not dst_pkg.is_symlink():
-                if not _cp_hardlink_dir(cand, dst_pkg):
-                    shutil.rmtree(dst_pkg, ignore_errors=True)
-                    shutil.copytree(cand, dst_pkg, ignore=shutil.ignore_patterns(".git", ".lake"), symlinks=True)
+                _copy_parent_path_pkg(cand, dst_pkg, proj_p=proj_p)
             new_rel = f"{packages_dir_rel}/{name}"
             pkg["dir"] = new_rel
             manifest_mutated = True
@@ -1422,7 +1494,8 @@ def prefetch_manifest_packages(
             if not url.startswith("https://") or not _SAFE_GIT_REV_RE.match(rev):
                 summary["skipped"] += 1
                 continue
-            cache_key = f"{name}__{rev[:16]}_{hashlib.sha256(url.encode('utf-8')).hexdigest()[:8]}"
+            norm_url = _normalize_git_cache_url(url)
+            cache_key = f"{name}__{rev[:16]}_{hashlib.sha256(norm_url.encode('utf-8')).hexdigest()[:8]}"
             cached_dir = cache_root / cache_key
             with _PKG_FETCH_LOCKS_GUARD:
                 lock = _PKG_FETCH_LOCKS.setdefault(cache_key, threading.Lock())
@@ -1432,7 +1505,7 @@ def prefetch_manifest_packages(
                     shutil.rmtree(cached_dir, ignore_errors=True)
                     cached_dir.mkdir(parents=True, exist_ok=True)
                     ok_fetch = True
-                    per_cmd_timeout = min(240.0, max(120.0, float(timeout_s)))
+                    per_cmd_timeout = max(480.0, float(timeout_s))
                     for cmd in (
                         ["git", "init", "--quiet"],
                         ["git", "remote", "add", "origin", url],
@@ -1467,6 +1540,8 @@ def prefetch_manifest_packages(
 
             if link_mode == "symlink":
                 os.symlink(cached_dir, dst_pkg)
+            elif link_mode == "symlink_src":
+                _symlink_pkg_with_writable_lake(cached_dir, dst_pkg)
             elif not _cp_hardlink_dir(cached_dir, dst_pkg):
                 shutil.rmtree(dst_pkg, ignore_errors=True)
                 shutil.copytree(cached_dir, dst_pkg, symlinks=True)

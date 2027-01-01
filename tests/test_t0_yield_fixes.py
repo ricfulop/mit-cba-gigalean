@@ -22,10 +22,17 @@ from gigalean.t0_corpus import (
     _extract_lake_build_error,
     _lean4_minor_version,
     _render_kernel_audit_script,
+    _run_offline_bwrap_command,
+    _should_fallback_to_lane2,
+    _toolchain_nightly_aliases,
     is_official_lean_toolchain,
     verify_lake_project_t0,
 )
-from gigalean.t0_pools import normalize_pool_hash_files, prefetch_manifest_packages
+from gigalean.t0_pools import (
+    _normalize_git_cache_url,
+    normalize_pool_hash_files,
+    prefetch_manifest_packages,
+)
 
 
 def test_normalize_pool_hash_files_pads_short_hex_and_fixes_mtime(tmp_path: Path) -> None:
@@ -97,17 +104,24 @@ def test_prefetch_manifest_packages_strips_guillemets_and_handles_existing_cache
         ("lean-native", "https://github.com/Th0rgal/lean-native.git", "6a5159a4c3d9dae8f3fe15fe5afdb06c58863f23"),
         ("cslib-frontier", "https://github.com/cslib-community/cslib-frontier.git", "3edaa3ebf95cb6efbcf06b44c874b0aa74d90b6c"),
     ):
-        ck = f"{name}__{rev[:16]}_{hashlib.sha256(url.encode('utf-8')).hexdigest()[:8]}"
+        ck = f"{name}__{rev[:16]}_{hashlib.sha256(_normalize_git_cache_url(url).encode('utf-8')).hexdigest()[:8]}"
         cdir = pkg_cache / ck
         cdir.mkdir(parents=True)
         (cdir / ".gigalean_ready").write_text(f"{rev}\n", encoding="utf-8")
         (cdir / "lakefile.toml").write_text(f'name = "{name}"\n', encoding="utf-8")
+        (cdir / "Src").mkdir()
+        (cdir / "Src" / "Main.lean").write_text("def x := 1\n", encoding="utf-8")
 
-    res = prefetch_manifest_packages(proj_dir, proj_dir, pkg_cache_dir=pkg_cache, link_mode="hardlink")
+    res = prefetch_manifest_packages(proj_dir, proj_dir, pkg_cache_dir=pkg_cache, link_mode="symlink_src")
     assert res["cached_git"] == 2
     assert res["skipped"] == 0
-    assert (proj_dir / ".lake" / "packages" / "lean-native" / "lakefile.toml").is_file()
-    assert (proj_dir / ".lake" / "packages" / "cslib-frontier" / "lakefile.toml").is_file()
+    dst_cf = proj_dir / ".lake" / "packages" / "cslib-frontier"
+    assert (dst_cf / "lakefile.toml").is_file()
+    assert (dst_cf / "Src").is_symlink()
+    assert (dst_cf / ".lake").is_dir() and not (dst_cf / ".lake").is_symlink()
+    assert _normalize_git_cache_url("https://github.com/TauCetiProject/TauCeti.git/") == _normalize_git_cache_url(
+        "https://github.com/TauCetiProject/TauCeti"
+    )
 
 
 def test_official_toolchain_nightly_opt_in_and_fail_closed_default() -> None:
@@ -127,6 +141,8 @@ def test_render_kernel_audit_script_gates_load_exts_by_lean_version() -> None:
     assert "(loadExts := false)" in s36
     assert "NameMap (Array Name)" in s36
     assert "isCompilerAuxUnsafe" in s36
+    assert "partial def auditBatch" in s36
+    assert "(← IO.getStdout).flush" in s36
 
     s17 = _render_kernel_audit_script("leanprover/lean4:v4.17.0-rc1")
     assert "(loadExts := false)" not in s17
@@ -137,7 +153,7 @@ def test_render_kernel_audit_script_gates_load_exts_by_lean_version() -> None:
 
     assert _lean4_minor_version("leanprover/lean4:v4.17.0-rc1") == 17
     assert _lean4_minor_version("leanprover/lean4:nightly-2026-11-05") == 20
-    assert T0_VERIFIER_STRATEGY_VERSION == "v4-hash-norm-memo-audit"
+    assert T0_VERIFIER_STRATEGY_VERSION == "v5-lake-cache-bin-audit"
 
 
 def test_extract_lake_build_error_surfaces_stdout_erofs_over_stderr_local_changes() -> None:
@@ -208,3 +224,126 @@ def test_lane2_filters_non_library_scripts_via_lib_roots(tmp_path: Path) -> None
     assert res["status"] == "t0_verified"
     assert res["files_verified"] == 1
     assert build_cmds[0] == ["lake", "build", "--offline", "MyLib.Thm"]
+
+
+def test_offline_bwrap_disables_lake_artifact_cache_and_sets_writable_cache_dir(tmp_path: Path) -> None:
+    proj_dir = tmp_path / "proj"
+    proj_dir.mkdir()
+    captured: dict[str, object] = {}
+
+    def fake_run(cmd, *, cwd, env=None, **_kwargs):
+        captured["cmd"] = cmd
+        captured["env"] = env
+        return subprocess.CompletedProcess(cmd, 0, stdout="", stderr="")
+
+    with (
+        mock.patch("gigalean.t0_corpus.platform.system", return_value="Linux"),
+        mock.patch("gigalean.t0_corpus.shutil.which", return_value="/usr/bin/bwrap"),
+        mock.patch("gigalean.t0_corpus.subprocess.run", side_effect=fake_run),
+        mock.patch("gigalean.t0_corpus.header_snapshots_enabled", return_value=False),
+    ):
+        _run_offline_bwrap_command(
+            ["lake", "build", "--offline"],
+            proj_dir=proj_dir,
+            bwrap_ok=True,
+            elan_home="/scratch/elan",
+            lean_num_threads=4,
+            timeout_s=60.0,
+        )
+
+    argv = captured["cmd"]
+    assert isinstance(argv, list)
+    assert "LAKE_ARTIFACT_CACHE=false" in argv
+    assert "LAKE_NO_CACHE=1" in argv
+    assert "LAKE_RESTORE_ARTIFACTS=false" in argv
+    assert "LAKE_CACHE_DIR=/tmp/lake-cache" in argv
+
+
+def test_parent_repo_root_path_dep_materializes_without_recursion(tmp_path: Path) -> None:
+    from scripts.run_t0_corpus_worker import _detect_relative_parent_deps, materialize_project_workdir
+
+    repo = tmp_path / "repo"
+    bp = repo / "Blueprint"
+    src = repo / "PDEAtlas"
+    bp.mkdir(parents=True)
+    src.mkdir(parents=True)
+    (repo / "lakefile.toml").write_text('name = "PDEAtlas"\n', encoding="utf-8")
+    (src / "Main.lean").write_text("theorem pde : True := trivial\n", encoding="utf-8")
+    (bp / "lakefile.toml").write_text('name = "bp"\n[[require]]\nname = "PDEAtlas"\npath = ".."\n', encoding="utf-8")
+    (bp / "lake-manifest.json").write_text(
+        json.dumps(
+            {
+                "version": "1.1.0",
+                "packagesDir": ".lake/packages",
+                "packages": [{"type": "path", "name": "PDEAtlas", "dir": ".."}],
+            }
+        ),
+        encoding="utf-8",
+    )
+
+    deps = _detect_relative_parent_deps(repo, "Blueprint")
+    assert "." in deps
+
+    work = tmp_path / "work"
+    materialize_project_workdir(repo, work, "Blueprint", extra_rel_dirs=deps)
+    assert (work / "lakefile.toml").is_file()
+    assert (work / "PDEAtlas" / "Main.lean").is_file()
+
+    res = prefetch_manifest_packages(work / "Blueprint", work, pkg_cache_dir=tmp_path / "pc")
+    assert res["materialized_path"] == 1
+    dst_pkg = work / "Blueprint" / ".lake" / "packages" / "PDEAtlas"
+    assert (dst_pkg / "lakefile.toml").is_file()
+    assert (dst_pkg / "PDEAtlas" / "Main.lean").is_file()
+    assert not (dst_pkg / "Blueprint").exists()
+
+
+def test_toolchain_v_prefix_aliases_and_lane1_fallback_markers() -> None:
+    assert "leanprover/lean4:v4.3.0" in _toolchain_nightly_aliases("leanprover/lean4:4.3.0")
+    assert "leanprover/lean4:4.3.0" in _toolchain_nightly_aliases("leanprover/lean4:v4.3.0")
+    assert _should_fallback_to_lane2("Error: CI native module build failed")
+    assert _should_fallback_to_lane2("turbo-lean: building the proof worker for leanprover/lean4:v4.36.0")
+
+
+def test_lane2_audit_timeout_preserves_partial_verified_modules(tmp_path: Path) -> None:
+    repo_dir = tmp_path / "repo"
+    (repo_dir / "Demo").mkdir(parents=True)
+    (repo_dir / "lean-toolchain").write_text("leanprover/lean4:v4.36.0\n", encoding="utf-8")
+    (repo_dir / "lakefile.toml").write_text(
+        'name = "demo"\n[[require]]\nname = "mathlib"\n[[lean_lib]]\nname = "Demo"\n',
+        encoding="utf-8",
+    )
+    (repo_dir / "Demo" / "A.lean").write_text("theorem a : True := trivial\n", encoding="utf-8")
+    (repo_dir / "Demo" / "B.lean").write_text("theorem b : True := trivial\n", encoding="utf-8")
+
+    def fake_bwrap(cmd_args, *, proj_dir, **_kwargs):
+        if cmd_args[:2] == ["lake", "build"]:
+            for mod in ("A", "B"):
+                ol = Path(proj_dir) / ".lake" / "build" / "lib" / "lean" / "Demo" / f"{mod}.olean"
+                ol.parent.mkdir(parents=True, exist_ok=True)
+                ol.write_bytes(b"fake-olean")
+            return subprocess.CompletedProcess(cmd_args, 0, stdout="ok", stderr="")
+        raise subprocess.TimeoutExpired(
+            cmd_args,
+            120.0,
+            output="OK|Demo.A|decls=1|axioms=propext|unsafe=|imports=\n",
+        )
+
+    with (
+        mock.patch("gigalean.t0_corpus.discover_installed_toolchains", return_value=["leanprover/lean4:v4.36.0"]),
+        mock.patch("gigalean.t0_corpus._has_bwrap", return_value=False),
+        mock.patch("gigalean.t0_corpus._run_offline_bwrap_command", side_effect=fake_bwrap),
+        mock.patch("gigalean.t0_corpus.header_snapshots_enabled", return_value=False),
+    ):
+        res = verify_lake_project_t0(
+            repo_dir,
+            full_name="org/demo",
+            project_root="",
+            head_sha="b" * 40,
+            t0_db_path=tmp_path / "t0.db",
+            state_dir=tmp_path / "state",
+            fetch_mathlib_cache=False,
+        )
+
+    assert res["status"] == "t0_verified"
+    assert res["files_verified"] == 1
+    assert res["files_rejected"] == 1

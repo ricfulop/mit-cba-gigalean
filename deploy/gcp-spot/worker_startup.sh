@@ -107,6 +107,7 @@ chmod 1777 "$SCRATCH_DIR/tmp"
 export ELAN_HOME="$SCRATCH_DIR/elan"
 export TURBO_LEAN_HOME="$SCRATCH_DIR/turbo-lean-cache"
 export GIGALEAN_T0_PKG_CACHE_DIR="$SCRATCH_DIR/pkg-cache"
+export GIGALEAN_ALLOW_OFFICIAL_NIGHTLIES="${GIGALEAN_ALLOW_OFFICIAL_NIGHTLIES:-1}"
 export TMPDIR="$SCRATCH_DIR/tmp"
 export PATH="$SCRATCH_DIR/bin:$ELAN_HOME/bin:/snap/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:${PATH:-}"
 export PYTHONUNBUFFERED=1

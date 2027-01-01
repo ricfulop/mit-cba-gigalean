@@ -70,7 +70,7 @@ T0_RECEIPTS_SCHEMA_VERSION = 1
 
 # Bump whenever a systemic verifier/pool-seeding fix ships so previously failed
 # `(repo, project_root, head_sha)` runs automatically re-enter the queue once.
-T0_VERIFIER_STRATEGY_VERSION = "v4-hash-norm-memo-audit"
+T0_VERIFIER_STRATEGY_VERSION = "v5-lake-cache-bin-audit"
 DEFAULT_FAILED_RETRY_HOURS = 168.0
 DEFAULT_GIANT_PROJECT_FILE_THRESHOLD = 2000
 DEFAULT_LANE2_BUILD_CHUNK_SIZE = 128
@@ -147,6 +147,9 @@ _LANE1_FALLBACK_MARKERS: tuple[str, ...] = (
     "checking-weakening command",
     "Unsupported Lean syntax in",
     "Unsupported or unsafe Lean option",
+    "CI native module build failed",
+    "building the proof worker",
+    "failed to build proof worker",
 )
 
 # Portable Lean 4 kernel axiom + unsafe auditor executed strictly inside offline bwrap.
@@ -207,29 +210,34 @@ def auditModuleInEnv (env : Environment) (modName : Name) (memo : NameMap (Array
   let uStr := ",".intercalate (unsafeDecls.toList.map toString)
   let impStr := ",".intercalate (mdata.imports.toList.map fun i => toString i.module)
   IO.println s!"OK|{modName}|decls={declCount}|axioms={axStr}|unsafe={uStr}|imports={impStr}"
+  (← IO.getStdout).flush
   return memo
 
-def auditSingle (modName : Name) : IO Unit := do
-  try
-    let env ← importModules #[{ module := modName }] __IMPORT_OPTS__
-    let _ ← auditModuleInEnv env modName {}
-  catch e =>
-    IO.println s!"ERR|{modName}|{e}"
-
-def main (args : List String) : IO UInt32 := do
-  initSearchPath (← findSysroot)
-  let modNames := args.map fun a => (a.splitOn ".").foldl Name.mkStr Name.anonymous
+partial def auditBatch (modNames : Array Name) : IO Unit := do
   if modNames.isEmpty then
-    return 0
-  let imports := modNames.toArray.map fun m => { module := m : Import }
+    return
+  let imports := modNames.map fun m => { module := m : Import }
   try
     let env ← importModules imports __IMPORT_OPTS__
     let mut memo : NameMap (Array Name) := {}
     for m in modNames do
       memo ← auditModuleInEnv env m memo
-  catch _ =>
-    for m in modNames do
-      auditSingle m
+  catch e =>
+    if modNames.size <= 1 then
+      for m in modNames do
+        IO.println s!"ERR|{m}|{e}"
+        (← IO.getStdout).flush
+    else
+      let mid := modNames.size / 2
+      auditBatch (modNames.extract 0 mid)
+      auditBatch (modNames.extract mid modNames.size)
+
+def main (args : List String) : IO UInt32 := do
+  initSearchPath (← findSysroot)
+  let modNames := (args.map fun a => (a.splitOn ".").foldl Name.mkStr Name.anonymous).toArray
+  if modNames.isEmpty then
+    return 0
+  auditBatch modNames
   return 0
 """
 
@@ -307,6 +315,12 @@ def _toolchain_nightly_aliases(tc_norm: str) -> list[str]:
         out.append("leanprover/lean4-nightly:" + tc_norm.split(":", 1)[1])
     elif tc_norm.startswith("leanprover/lean4-nightly:nightly-"):
         out.append("leanprover/lean4:" + tc_norm.split(":", 1)[1])
+    elif tc_norm.startswith("leanprover/lean4:"):
+        tag = tc_norm.split(":", 1)[1]
+        if tag and tag[0].isdigit():
+            out.append(f"leanprover/lean4:v{tag}")
+        elif tag.startswith("v") and len(tag) > 1 and tag[1].isdigit():
+            out.append(f"leanprover/lean4:{tag[1:]}")
     return out
 
 
@@ -600,6 +614,14 @@ def _run_offline_bwrap_command(
         "HOME": "/tmp" if use_bwrap else base_env.get("HOME", "/tmp"),
         "ELAN_HOME": elan_home,
         "LC_ALL": "C.UTF-8",
+        # Lake 5.0 (Lean 4.33+) enables local artifact caching under `$ELAN_HOME/toolchains/<tc>/lake`
+        # for packages setting `enableArtifactCache = true` (e.g. `cslib-frontier`, `batteries`).
+        # Inside read-only `bwrap --ro-bind / /`, writing to the toolchain dir crashes with EROFS (30).
+        # Disable Lake's global artifact cache and redirect any fallback cache writes into writable tmpfs.
+        "LAKE_ARTIFACT_CACHE": "false",
+        "LAKE_NO_CACHE": "1",
+        "LAKE_RESTORE_ARTIFACTS": "false",
+        "LAKE_CACHE_DIR": "/tmp/lake-cache" if use_bwrap else str(proj_dir / ".lake" / "tmp-lake-cache"),
     }
     use_overlay = bool(
         header_snapshots
@@ -2907,13 +2929,18 @@ def verify_lake_project_t0(
                 cslib_pool_hit = True
                 pool_hit = True
 
-        # Safely pre-fetch any non-Mathlib pinned git deps (writable cp -al) and safe ../ paths
+        # Safely pre-fetch any non-Mathlib pinned git deps (zero-copy read-only source symlinks with
+        # writable `.git/config` + `.lake` for Lane 2 bwrap) and safe ../ paths before build timer starts.
+        from .t0_pools import resolve_t0_pkg_cache_dir
+
         prefetch_manifest_packages(
             proj_dir,
             root_p,
-            link_mode="hardlink",
-            timeout_s=min(240.0, timeout_s),
+            pkg_cache_dir=resolve_t0_pkg_cache_dir(pools_dir),
+            link_mode="symlink_src" if bwrap_ok else "hardlink",
+            timeout_s=max(480.0, float(timeout_s)),
         )
+        t_build_start = time.perf_counter()
 
         # Collect target modules for uncached eligible files in bottom-up topological order
         # (`cone_depth` ascending) so leaf modules compile first in parallel and deeper chunks
@@ -2959,7 +2986,7 @@ def verify_lake_project_t0(
                 eff_chunk_size = DEFAULT_LANE2_BUILD_CHUNK_SIZE
 
         elan_home = _build_env().get("ELAN_HOME") or str(Path.home() / ".elan")
-        remaining_s = max(30.0, timeout_s - (time.perf_counter() - t_start))
+        remaining_s = max(30.0, float(timeout_s) - (time.perf_counter() - t_build_start))
 
         # Assemble pre-warmed Lean 4.35+ shared header snapshots (read-only pool + stdlib snapshots)
         active_snapshots: dict[str, Path] = {}
@@ -3037,7 +3064,7 @@ def verify_lake_project_t0(
                 # retry without it (still strictly inside networkless `bwrap --unshare-all`!).
                 if build_proc.returncode != 0 and _is_offline_flag_unsupported(combined_out):
                     eff_build_cmd = ["lake", "build", *target_mods] if target_mods else ["lake", "build"]
-                    remaining_s = max(20.0, timeout_s - (time.perf_counter() - t_start))
+                    remaining_s = max(20.0, float(timeout_s) - (time.perf_counter() - t_build_start))
                     build_proc = _run_offline_bwrap_command(
                         eff_build_cmd,
                         proj_dir=proj_dir,
@@ -3052,7 +3079,7 @@ def verify_lake_project_t0(
                     combined_out = (build_proc.stderr or "") + "\n" + (build_proc.stdout or "")
                 elif build_proc.returncode != 0 and _needs_reconfigure_err(combined_out):
                     eff_build_cmd = ["lake", "build", "-R", *eff_build_cmd[2:]]
-                    remaining_s = max(20.0, timeout_s - (time.perf_counter() - t_start))
+                    remaining_s = max(20.0, float(timeout_s) - (time.perf_counter() - t_build_start))
                     build_proc = _run_offline_bwrap_command(
                         eff_build_cmd,
                         proj_dir=proj_dir,
@@ -3066,28 +3093,53 @@ def verify_lake_project_t0(
                     )
                     combined_out = (build_proc.stderr or "") + "\n" + (build_proc.stdout or "")
                 elif build_proc.returncode != 0 and target_mods and _is_unknown_target_err(combined_out):
-                    # Strip any unknown non-library targets (or fall back to default targets) and retry
+                    # Strip any unknown non-library targets (looping up to 3x since `lake build` stops
+                    # at the first unknown target) or fall back cleanly to default targets.
                     if not any(_locate_built_olean(proj_dir, m) is not None for m in target_mods):
-                        bad_targets = _extract_unknown_targets(combined_out)
-                        kept_mods = [m for m in target_mods if m not in bad_targets] if bad_targets else []
-                        eff_build_cmd = (
-                            ["lake", "build", "--offline", *kept_mods]
-                            if (kept_mods and len(kept_mods) < len(target_mods))
-                            else ["lake", "build", "--offline"]
-                        )
-                        remaining_s = max(20.0, timeout_s - (time.perf_counter() - t_start))
-                        build_proc = _run_offline_bwrap_command(
-                            eff_build_cmd,
-                            proj_dir=proj_dir,
-                            bwrap_ok=bwrap_ok,
-                            elan_home=elan_home,
-                            lean_num_threads=lean_num_threads,
-                            timeout_s=remaining_s,
-                            toolchain=tc_norm,
-                            header_snapshots=active_snapshots or None,
-                            snapshot_stats_out=snap_stats if active_snapshots else None,
-                        )
-                        combined_out = (build_proc.stderr or "") + "\n" + (build_proc.stdout or "")
+                        kept_mods = list(target_mods)
+                        offline_args = ["--offline"] if "--offline" in eff_build_cmd else []
+                        for _strip_round in range(3):
+                            bad_targets = _extract_unknown_targets(combined_out)
+                            next_mods = [m for m in kept_mods if m not in bad_targets] if bad_targets else []
+                            if not next_mods or len(next_mods) >= len(kept_mods):
+                                kept_mods = []
+                                break
+                            kept_mods = next_mods
+                            eff_build_cmd = ["lake", "build", *offline_args, *kept_mods]
+                            remaining_s = max(20.0, float(timeout_s) - (time.perf_counter() - t_build_start))
+                            build_proc = _run_offline_bwrap_command(
+                                eff_build_cmd,
+                                proj_dir=proj_dir,
+                                bwrap_ok=bwrap_ok,
+                                elan_home=elan_home,
+                                lean_num_threads=lean_num_threads,
+                                timeout_s=remaining_s,
+                                toolchain=tc_norm,
+                                header_snapshots=active_snapshots or None,
+                                snapshot_stats_out=snap_stats if active_snapshots else None,
+                            )
+                            combined_out = (build_proc.stderr or "") + "\n" + (build_proc.stdout or "")
+                            if build_proc.returncode == 0 or not _is_unknown_target_err(combined_out):
+                                break
+                        if (
+                            build_proc.returncode != 0
+                            and _is_unknown_target_err(combined_out)
+                            and not any(_locate_built_olean(proj_dir, m) is not None for m in target_mods)
+                        ):
+                            eff_build_cmd = ["lake", "build", *offline_args]
+                            remaining_s = max(20.0, float(timeout_s) - (time.perf_counter() - t_build_start))
+                            build_proc = _run_offline_bwrap_command(
+                                eff_build_cmd,
+                                proj_dir=proj_dir,
+                                bwrap_ok=bwrap_ok,
+                                elan_home=elan_home,
+                                lean_num_threads=lean_num_threads,
+                                timeout_s=remaining_s,
+                                toolchain=tc_norm,
+                                header_snapshots=active_snapshots or None,
+                                snapshot_stats_out=snap_stats if active_snapshots else None,
+                            )
+                            combined_out = (build_proc.stderr or "") + "\n" + (build_proc.stdout or "")
 
                 # Fail-safe fallback: if header snapshots were injected and the build failed with
                 # zero .olean outputs (or a snapshot/incr-load error), retry once cleanly without snapshots.
@@ -3101,7 +3153,7 @@ def verify_lake_project_t0(
                         or not any(_locate_built_olean(proj_dir, m) is not None for m in target_mods)
                     )
                 ):
-                    remaining_s = max(20.0, timeout_s - (time.perf_counter() - t_start))
+                    remaining_s = max(20.0, float(timeout_s) - (time.perf_counter() - t_build_start))
                     snap_stats = {"hits": 0, "misses": 0}
                     build_proc = _run_offline_bwrap_command(
                         eff_build_cmd,
@@ -3118,7 +3170,7 @@ def verify_lake_project_t0(
                 build_proc = None
         else:
             audit_reserve_s = min(90.0, max(25.0, float(timeout_s) * 0.2))
-            build_deadline = t_start + max(15.0, float(timeout_s) - audit_reserve_s)
+            build_deadline = t_build_start + max(15.0, float(timeout_s) - audit_reserve_s)
             use_offline_flag = True
             use_snaps_chunk = bool(active_snapshots)
             consecutive_zero_progress = 0
@@ -3182,10 +3234,15 @@ def verify_lake_project_t0(
                         c_out = (c_proc.stderr or "") + "\n" + (c_proc.stdout or "")
                     elif c_proc.returncode != 0 and _is_unknown_target_err(c_out):
                         if not any(_locate_built_olean(proj_dir, m) is not None for m in pending_chunk):
-                            bad_targets = _extract_unknown_targets(c_out)
-                            kept_chunk = [m for m in pending_chunk if m not in bad_targets] if bad_targets else []
-                            rem_retry = max(10.0, build_deadline - time.perf_counter())
-                            if kept_chunk and len(kept_chunk) < len(pending_chunk):
+                            kept_chunk = list(pending_chunk)
+                            for _strip_round in range(3):
+                                bad_targets = _extract_unknown_targets(c_out)
+                                next_chunk = [m for m in kept_chunk if m not in bad_targets] if bad_targets else []
+                                if not next_chunk or len(next_chunk) >= len(kept_chunk):
+                                    kept_chunk = []
+                                    break
+                                kept_chunk = next_chunk
+                                rem_retry = max(10.0, build_deadline - time.perf_counter())
                                 c_proc = _run_offline_bwrap_command(
                                     ["lake", "build", *(["--offline"] if use_offline_flag else []), *kept_chunk],
                                     proj_dir=proj_dir,
@@ -3198,7 +3255,16 @@ def verify_lake_project_t0(
                                     snapshot_stats_out=(snap_stats if use_snaps_chunk else None),
                                 )
                                 build_proc = c_proc
-                            elif chunk_off == 0:
+                                c_out = (c_proc.stderr or "") + "\n" + (c_proc.stdout or "")
+                                if c_proc.returncode == 0 or not _is_unknown_target_err(c_out):
+                                    break
+                            if (
+                                c_proc.returncode != 0
+                                and _is_unknown_target_err(c_out)
+                                and chunk_off == 0
+                                and not any(_locate_built_olean(proj_dir, m) is not None for m in pending_chunk)
+                            ):
+                                rem_retry = max(10.0, build_deadline - time.perf_counter())
                                 c_proc = _run_offline_bwrap_command(
                                     ["lake", "build", *(["--offline"] if use_offline_flag else [])],
                                     proj_dir=proj_dir,
@@ -3320,23 +3386,31 @@ def verify_lake_project_t0(
             audit_batch_sz = max(1, DEFAULT_LANE2_AUDIT_CHUNK_SIZE)
             for a_off in range(0, len(built_mod_names), audit_batch_sz):
                 a_batch = built_mod_names[a_off : a_off + audit_batch_sz]
-                audit_timeout = max(30.0, min(180.0, timeout_s - (time.perf_counter() - t_start) + 30.0))
-                audit_proc = _run_offline_bwrap_command(
-                    ["lake", "env", "lean", "--run", audit_script.name, *a_batch],
-                    proj_dir=proj_dir,
-                    bwrap_ok=bwrap_ok,
-                    elan_home=elan_home,
-                    lean_num_threads=lean_num_threads,
-                    timeout_s=audit_timeout,
-                    toolchain=tc_norm,
-                )
-                batch_parsed = _parse_kernel_audit_output(audit_proc.stdout)
-                if batch_parsed:
-                    audit_results.update(batch_parsed)
-                elif not audit_err_summary:
-                    audit_err_summary = (audit_proc.stderr.strip() or audit_proc.stdout.strip() or "kernel audit returned no output")[:500]
-        except subprocess.TimeoutExpired:
-            audit_err_summary = "lane2 kernel axiom audit timed out"
+                # Never starve the axiom audit after a long build: guarantee at least 120s per batch.
+                audit_timeout = max(120.0, min(240.0, float(timeout_s) - (time.perf_counter() - t_build_start) + 90.0))
+                try:
+                    audit_proc = _run_offline_bwrap_command(
+                        ["lake", "env", "lean", "--run", audit_script.name, *a_batch],
+                        proj_dir=proj_dir,
+                        bwrap_ok=bwrap_ok,
+                        elan_home=elan_home,
+                        lean_num_threads=lean_num_threads,
+                        timeout_s=audit_timeout,
+                        toolchain=tc_norm,
+                    )
+                    batch_parsed = _parse_kernel_audit_output(audit_proc.stdout)
+                    if batch_parsed:
+                        audit_results.update(batch_parsed)
+                    elif not audit_err_summary:
+                        audit_err_summary = (audit_proc.stderr.strip() or audit_proc.stdout.strip() or "kernel audit returned no output")[:500]
+                except subprocess.TimeoutExpired as exc:
+                    partial_out = exc.stdout.decode("utf-8", errors="replace") if isinstance(exc.stdout, bytes) else (exc.stdout or "")
+                    partial_parsed = _parse_kernel_audit_output(partial_out)
+                    if partial_parsed:
+                        audit_results.update(partial_parsed)
+                    if not audit_err_summary:
+                        audit_err_summary = "lane2 kernel axiom audit timed out"
+                    break
         finally:
             try:
                 if audit_script.is_file():
@@ -3593,9 +3667,15 @@ def verify_lake_project_t0(
         )
 
     try:
-        # Route Mathlib / CSLib projects and Lean toolchains outside turbo-lean's native .olean window
-        # directly to Lane 2 (offline bwrap + pinned Lean 4 kernel + trustLevel=0 axiom audit).
-        if uses_mathlib or uses_cslib or not tl_compat:
+        # Route Mathlib / CSLib projects, toolchains outside turbo-lean's native .olean window,
+        # and large (> chunk_size) Lane 1 projects directly to Lane 2 so large Mathlib-free repos
+        # verify incrementally in topological chunks instead of hitting all-or-nothing ci-verify timeouts.
+        lane1_chunk_limit = (
+            max(1, int(build_chunk_size))
+            if build_chunk_size is not None
+            else DEFAULT_LANE2_BUILD_CHUNK_SIZE
+        )
+        if uses_mathlib or uses_cslib or not tl_compat or len(uncached_eligible) > lane1_chunk_limit:
             return _run_lane2_kernel_bwrap(
                 lane2_name="lane2_cslib" if uses_cslib else ("lane2_mathlib" if uses_mathlib else "lane2_kernel_bwrap"),
                 prefetched_already=False,
