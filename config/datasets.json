@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "description": "Curated Hugging Face Lean 4 training & benchmark datasets tracked separately from live repository search so LLM training pipelines can pull full statement/proof corpora without polluting search results.",
+  "description": "Curated Lean 4 training, benchmark, and CS-verification datasets (Hugging Face and flagship CS foundation corpora) tracked separately from live repository search so LLM training and evaluation pipelines can pull full statement/proof corpora without polluting search results.",
   "datasets": [
     {
       "id": "internlm/Lean-Workbook",
@@ -50,6 +50,46 @@
       "kind": "verified_proofs",
       "license": "Apache-2.0",
       "notes": "Best-first search generated Lean 4 tactic trajectories and verified proofs."
+    },
+    {
+      "id": "sunblaze-ucb/verina",
+      "url": "https://huggingface.co/datasets/sunblaze-ucb/verina",
+      "kind": "verified_code_benchmark",
+      "domain": "computer-science-verification",
+      "license": "Apache-2.0",
+      "notes": "Verina (Verifiable Code Generation Arena): 189 manually curated Lean 4 tasks evaluating code, formal specification, and proof generation."
+    },
+    {
+      "id": "quinn-dougherty/fvapps",
+      "url": "https://huggingface.co/datasets/quinn-dougherty/fvapps",
+      "kind": "verified_code_benchmark",
+      "domain": "computer-science-verification",
+      "license": "MIT",
+      "notes": "FVAPPS (Formally Verified Automated Programming Progress Standards): 4,715 Lean 4 verified program synthesis and property-proof samples."
+    },
+    {
+      "id": "amitayusht/clever",
+      "url": "https://huggingface.co/datasets/amitayusht/clever",
+      "kind": "verified_code_benchmark",
+      "domain": "computer-science-verification",
+      "license": "MIT",
+      "notes": "CLEVER (Curated Benchmark for Formally Verified Code Generation): 161 Lean 4 problems requiring end-to-end formal specification and full-behavior correctness proofs."
+    },
+    {
+      "id": "leanprover/cslib",
+      "url": "https://github.com/leanprover/cslib",
+      "kind": "cs_foundation_corpus",
+      "domain": "computer-science-verification",
+      "license": "Apache-2.0",
+      "notes": "Official Lean Computer Science Library (CSLib) theorem & operational-semantics corpus covering automata (DA/NFA), LTS/bisimulation, CCS, lambda calculus, complexity circuits, TimeM algorithms, and logics."
+    },
+    {
+      "id": "cslib-community/cslib-frontier",
+      "url": "https://github.com/cslib-community/cslib-frontier",
+      "kind": "cs_frontier_corpus",
+      "domain": "computer-science-verification",
+      "license": "Apache-2.0",
+      "notes": "CSLib Frontier theoretical computer science formalization corpus built atop leanprover/cslib."
     }
   ]
 }

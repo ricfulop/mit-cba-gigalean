@@ -451,11 +451,12 @@ def parse_lakefile_lean(text: str) -> dict[str, Any]:
 
 
 def parse_lake_manifest(text: str) -> dict[str, Any]:
-    """Parse lake-manifest.json to extract pinned dependency SHAs (especially mathlib & batteries)."""
+    """Parse lake-manifest.json to extract pinned dependency SHAs (mathlib, batteries, cslib)."""
     out: dict[str, Any] = {
         "deps": [],
         "mathlib_rev": None,
         "batteries_rev": None,
+        "cslib_rev": None,
         "manifest_deps_hash": "",
     }
     try:
@@ -471,6 +472,7 @@ def parse_lake_manifest(text: str) -> dict[str, Any]:
     deps: list[dict[str, str]] = []
     mathlib_rev: str | None = None
     batteries_rev: str | None = None
+    cslib_rev: str | None = None
     sig_parts: list[str] = []
 
     for item in raw_pkgs:
@@ -499,10 +501,17 @@ def parse_lake_manifest(text: str) -> dict[str, Any]:
         deps.append(entry)
 
         nl = name.lower()
+        url_l = url.lower().rstrip("/")
         if nl in ("mathlib", "mathlib4") and rev and mathlib_rev is None:
             mathlib_rev = rev
         elif nl in ("batteries", "std", "std4") and rev and batteries_rev is None:
             batteries_rev = rev
+        elif (
+            nl == "cslib"
+            or url_l.endswith("github.com/leanprover/cslib")
+            or url_l.endswith("github.com/leanprover/cslib.git")
+        ) and rev and cslib_rev is None:
+            cslib_rev = rev
         sig_parts.append(f"{nl}={rev or url or pkg_type}")
 
     deps.sort(key=lambda d: d["name"].lower())
@@ -510,6 +519,7 @@ def parse_lake_manifest(text: str) -> dict[str, Any]:
     out["deps"] = deps
     out["mathlib_rev"] = mathlib_rev
     out["batteries_rev"] = batteries_rev
+    out["cslib_rev"] = cslib_rev
     out["manifest_deps_hash"] = (
         hashlib.sha256("\n".join(sig_parts).encode("utf-8")).hexdigest()[:24] if sig_parts else ""
     )
@@ -621,7 +631,7 @@ def discover_lake_projects(repo_dir: Path) -> tuple[list[dict[str, Any]], set[st
                 try:
                     parsed_m = parse_lake_manifest(full_p.read_text(encoding="utf-8", errors="replace"))
                 except OSError:
-                    parsed_m = {"deps": [], "mathlib_rev": None, "batteries_rev": None, "manifest_deps_hash": ""}
+                    parsed_m = {"deps": [], "mathlib_rev": None, "batteries_rev": None, "cslib_rev": None, "manifest_deps_hash": ""}
                 manifests_by_dir[rel_dir] = (rel_p, parsed_m)
 
     projects: list[dict[str, Any]] = []
@@ -663,7 +673,13 @@ def discover_lake_projects(repo_dir: Path) -> tuple[list[dict[str, Any]], set[st
 
         # Resolve nearest lake-manifest.json walking up from proj_dir to repo root.
         manifest_path: str | None = None
-        manifest_meta: dict[str, Any] = {"deps": [], "mathlib_rev": None, "batteries_rev": None, "manifest_deps_hash": ""}
+        manifest_meta: dict[str, Any] = {
+            "deps": [],
+            "mathlib_rev": None,
+            "batteries_rev": None,
+            "cslib_rev": None,
+            "manifest_deps_hash": "",
+        }
         for anc in _ancestor_dirs(proj_dir):
             if anc in manifests_by_dir:
                 manifest_path, manifest_meta = manifests_by_dir[anc]
@@ -684,6 +700,7 @@ def discover_lake_projects(repo_dir: Path) -> tuple[list[dict[str, Any]], set[st
                 "manifest_path": manifest_path,
                 "mathlib_rev": manifest_meta.get("mathlib_rev"),
                 "batteries_rev": manifest_meta.get("batteries_rev"),
+                "cslib_rev": manifest_meta.get("cslib_rev"),
                 "manifest_deps_hash": manifest_meta.get("manifest_deps_hash") or "",
                 "deps": list(manifest_meta.get("deps") or []),
                 "lakefile_findings": lake_findings,
@@ -1334,6 +1351,7 @@ def audit_repo_directory(
     project_records: list[dict[str, Any]] = []
     tc_weights: Counter[str] = Counter()
     mathlib_revs: set[str] = set()
+    cslib_revs: set[str] = set()
     lakefile_alert_count = 0
 
     for p in projects:
@@ -1343,6 +1361,8 @@ def audit_repo_directory(
             tc_weights[tc] += max(1, st["lean_file_count"])
         if p.get("mathlib_rev"):
             mathlib_revs.add(str(p["mathlib_rev"]))
+        if p.get("cslib_rev"):
+            cslib_revs.add(str(p["cslib_rev"]))
         if p.get("lakefile_alert"):
             lakefile_alert_count += 1
         project_records.append(
@@ -1356,6 +1376,7 @@ def audit_repo_directory(
                 "toolchain_path": p.get("toolchain_path"),
                 "mathlib_rev": p.get("mathlib_rev"),
                 "batteries_rev": p.get("batteries_rev"),
+                "cslib_rev": p.get("cslib_rev"),
                 "manifest_deps_hash": p.get("manifest_deps_hash") or "",
                 "deps": p.get("deps") or [],
                 "lib_roots": p.get("lib_roots") or [],
@@ -1379,6 +1400,7 @@ def audit_repo_directory(
         "primary_toolchain": primary_tc,
         "toolchains": sorted(tc_weights.keys()),
         "mathlib_revs": sorted(mathlib_revs),
+        "cslib_revs": sorted(cslib_revs),
         "total_files": total_files,
         "lake_owned_files": lake_owned_files,
         "local_sorry_files": local_sorry_files,
@@ -1470,6 +1492,7 @@ def _create_t3_schema(conn: sqlite3.Connection) -> None:
             toolchain_path TEXT,
             mathlib_rev TEXT,
             batteries_rev TEXT,
+            cslib_rev TEXT,
             manifest_deps_hash TEXT NOT NULL DEFAULT '',
             deps_json TEXT NOT NULL DEFAULT '[]',
             lib_roots_json TEXT NOT NULL DEFAULT '[]',
@@ -1519,6 +1542,10 @@ def _create_t3_schema(conn: sqlite3.Connection) -> None:
         CREATE INDEX IF NOT EXISTS idx_lake_projects_repo ON lake_projects(repo);
         """
     )
+    lp_cols = {str(r[1]) for r in conn.execute("PRAGMA table_info(lake_projects)").fetchall()}
+    if "cslib_rev" not in lp_cols:
+        conn.execute("ALTER TABLE lake_projects ADD COLUMN cslib_rev TEXT")
+    conn.execute("CREATE INDEX IF NOT EXISTS idx_lake_projects_cslib ON lake_projects(lean_toolchain, cslib_rev)")
 
 
 def init_t3_audit_db(db_path: Path) -> Path:
@@ -1577,6 +1604,7 @@ def upsert_repo_t3_audit(db_path: Path, audit: dict[str, Any]) -> None:
                 p.get("toolchain_path"),
                 p.get("mathlib_rev"),
                 p.get("batteries_rev"),
+                p.get("cslib_rev"),
                 str(p.get("manifest_deps_hash") or ""),
                 json.dumps(p.get("deps") or [], ensure_ascii=False, separators=(",", ":")),
                 json.dumps(p.get("lib_roots") or [], ensure_ascii=False, separators=(",", ":")),
@@ -1595,11 +1623,11 @@ def upsert_repo_t3_audit(db_path: Path, audit: dict[str, Any]) -> None:
                 """
                 INSERT INTO lake_projects (
                     repo, project_root, lakefile_path, lakefile_kind, package_name, src_dir,
-                    lean_toolchain, toolchain_path, mathlib_rev, batteries_rev, manifest_deps_hash,
+                    lean_toolchain, toolchain_path, mathlib_rev, batteries_rev, cslib_rev, manifest_deps_hash,
                     deps_json, lib_roots_json, lakefile_alert, lean_file_count,
                     transitive_clean_files, t0_eligible_files, transitive_sorry_files,
                     transitive_axiom_files, head_sha
-                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
                 """,
                 proj_rows,
             )
@@ -1726,6 +1754,7 @@ def query_t3_summary(db_path: Path, *, top_pools: int = 20) -> dict[str, Any]:
             "unique_cones": 0,
             "unique_t0_eligible_cones": 0,
             "top_toolchain_pools": [],
+            "top_cslib_pools": [],
             "ineligible_reasons": {},
         }
     try:
@@ -1820,6 +1849,39 @@ def query_t3_summary(db_path: Path, *, top_pools: int = 20) -> dict[str, Any]:
             ).fetchall()
         ]
 
+        lp_cols = {str(r[1]) for r in conn.execute("PRAGMA table_info(lake_projects)").fetchall()}
+        cslib_pools: list[dict[str, Any]] = []
+        if "cslib_rev" in lp_cols:
+            cslib_pools = [
+                {
+                    "lean_toolchain": str(r[0] or ""),
+                    "mathlib_rev": r[1] or None,
+                    "cslib_rev": str(r[2] or ""),
+                    "projects": int(r[3] or 0),
+                    "repos": int(r[4] or 0),
+                    "lean_files": int(r[5] or 0),
+                    "t0_eligible_files": int(r[6] or 0),
+                }
+                for r in conn.execute(
+                    """
+                    SELECT
+                        COALESCE(lean_toolchain, ''),
+                        COALESCE(mathlib_rev, ''),
+                        COALESCE(cslib_rev, ''),
+                        COUNT(*),
+                        COUNT(DISTINCT repo),
+                        COALESCE(SUM(lean_file_count), 0),
+                        COALESCE(SUM(t0_eligible_files), 0)
+                    FROM lake_projects
+                    WHERE COALESCE(lean_toolchain, '') != '' AND COALESCE(cslib_rev, '') != ''
+                    GROUP BY COALESCE(lean_toolchain, ''), COALESCE(mathlib_rev, ''), COALESCE(cslib_rev, '')
+                    ORDER BY SUM(t0_eligible_files) DESC, SUM(lean_file_count) DESC
+                    LIMIT ?
+                    """,
+                    (max(1, min(int(top_pools), 100)),),
+                ).fetchall()
+            ]
+
         dedup_savings_pct = (
             round(100.0 * (1.0 - (uniq_elig_cones / t0_eligible)), 2) if t0_eligible > 0 else 0.0
         )
@@ -1853,6 +1915,7 @@ def query_t3_summary(db_path: Path, *, top_pools: int = 20) -> dict[str, Any]:
             "eligible_cone_dedup_savings_pct": dedup_savings_pct,
             "ineligible_reasons": reasons,
             "top_toolchain_pools": pools,
+            "top_cslib_pools": cslib_pools,
         }
     finally:
         conn.close()
@@ -1893,6 +1956,8 @@ def query_repo_t3(
         if row is None:
             return None
         actual_repo = str(row[0])
+        lp_cols = {str(c[1]) for c in conn.execute("PRAGMA table_info(lake_projects)").fetchall()}
+        cslib_col = "cslib_rev" if "cslib_rev" in lp_cols else "NULL AS cslib_rev"
         projects = [
             {
                 "project_root": str(p[0]),
@@ -1904,21 +1969,22 @@ def query_repo_t3(
                 "toolchain_path": p[6],
                 "mathlib_rev": p[7],
                 "batteries_rev": p[8],
-                "manifest_deps_hash": str(p[9] or ""),
-                "deps": json.loads(p[10] or "[]"),
-                "lib_roots": json.loads(p[11] or "[]"),
-                "lakefile_alert": bool(p[12]),
-                "lean_file_count": int(p[13] or 0),
-                "transitive_clean_files": int(p[14] or 0),
-                "t0_eligible_files": int(p[15] or 0),
-                "transitive_sorry_files": int(p[16] or 0),
-                "transitive_axiom_files": int(p[17] or 0),
+                "cslib_rev": p[9],
+                "manifest_deps_hash": str(p[10] or ""),
+                "deps": json.loads(p[11] or "[]"),
+                "lib_roots": json.loads(p[12] or "[]"),
+                "lakefile_alert": bool(p[13]),
+                "lean_file_count": int(p[14] or 0),
+                "transitive_clean_files": int(p[15] or 0),
+                "t0_eligible_files": int(p[16] or 0),
+                "transitive_sorry_files": int(p[17] or 0),
+                "transitive_axiom_files": int(p[18] or 0),
             }
             for p in conn.execute(
-                """
+                f"""
                 SELECT
                     project_root, lakefile_path, lakefile_kind, package_name, src_dir,
-                    lean_toolchain, toolchain_path, mathlib_rev, batteries_rev, manifest_deps_hash,
+                    lean_toolchain, toolchain_path, mathlib_rev, batteries_rev, {cslib_col}, manifest_deps_hash,
                     deps_json, lib_roots_json, lakefile_alert, lean_file_count,
                     transitive_clean_files, t0_eligible_files, transitive_sorry_files,
                     transitive_axiom_files
@@ -2053,9 +2119,11 @@ def query_file_t3(db_path: Path, repo: str, path: str) -> dict[str, Any] | None:
         )
         proj_info = None
         if r[2] is not None:
+            lp_cols = {str(c[1]) for c in conn.execute("PRAGMA table_info(lake_projects)").fetchall()}
+            cslib_col = "cslib_rev" if "cslib_rev" in lp_cols else "NULL AS cslib_rev"
             pr = conn.execute(
-                """
-                SELECT lakefile_path, lean_toolchain, mathlib_rev, batteries_rev, head_sha
+                f"""
+                SELECT lakefile_path, lean_toolchain, mathlib_rev, batteries_rev, {cslib_col}, head_sha
                 FROM lake_projects
                 WHERE repo = ? AND project_root = ?
                 """,
@@ -2068,7 +2136,8 @@ def query_file_t3(db_path: Path, repo: str, path: str) -> dict[str, Any] | None:
                     "lean_toolchain": pr[1],
                     "mathlib_rev": pr[2],
                     "batteries_rev": pr[3],
-                    "head_sha": str(pr[4] or ""),
+                    "cslib_rev": pr[4],
+                    "head_sha": str(pr[5] or ""),
                 }
         return {
             "repo": str(r[0]),
@@ -2131,11 +2200,13 @@ def export_t0_work_queue(
             where.append("lean_toolchain = ?")
             params.append(toolchain)
         params.append(max(1, min(int(limit), 10_000)))
+        lp_cols = {str(c[1]) for c in conn.execute("PRAGMA table_info(lake_projects)").fetchall()}
+        cslib_col = "cslib_rev" if "cslib_rev" in lp_cols else "NULL AS cslib_rev"
         rows = conn.execute(
             f"""
             SELECT
                 repo, project_root, lakefile_path, lean_toolchain, mathlib_rev, batteries_rev,
-                manifest_deps_hash, lean_file_count, t0_eligible_files, head_sha
+                {cslib_col}, manifest_deps_hash, lean_file_count, t0_eligible_files, head_sha
             FROM lake_projects
             WHERE {' AND '.join(where)}
             ORDER BY t0_eligible_files DESC, repo ASC, project_root ASC
@@ -2151,10 +2222,11 @@ def export_t0_work_queue(
                 "lean_toolchain": str(r[3]),
                 "mathlib_rev": r[4],
                 "batteries_rev": r[5],
-                "manifest_deps_hash": str(r[6] or ""),
-                "lean_file_count": int(r[7] or 0),
-                "t0_eligible_files": int(r[8] or 0),
-                "head_sha": str(r[9] or ""),
+                "cslib_rev": r[6],
+                "manifest_deps_hash": str(r[7] or ""),
+                "lean_file_count": int(r[8] or 0),
+                "t0_eligible_files": int(r[9] or 0),
+                "head_sha": str(r[10] or ""),
             }
             for r in rows
         ]

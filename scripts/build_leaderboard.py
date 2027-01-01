@@ -90,6 +90,15 @@ FLAGSHIP_REPO_META: dict[str, dict[str, Any]] = {
     "lean-dojo/TorchLean": {"boost": 11.5, "cap_sorry": 8, "cap_axiom": 5, "label": "TorchLean"},
     "TensorLean/TensorLean": {"boost": 11.5, "cap_sorry": 8, "cap_axiom": 5, "label": "TensorLean"},
     "matheconlib/matheconlib": {"boost": 11.0, "cap_sorry": 8, "cap_axiom": 5, "label": "MathEconLib"},
+    "leanprover/cslib": {"boost": 15.0, "cap_sorry": 15, "cap_axiom": 5, "label": "CSLib (Lean CS Library)"},
+    "cslib-community/cslib-frontier": {"boost": 14.5, "cap_sorry": 20, "cap_axiom": 6, "label": "CSLib Frontier (TCS)"},
+    "cslib-community/AlgoLib": {"boost": 12.0, "cap_sorry": 10, "cap_axiom": 5, "label": "CSLib AlgoLib"},
+    "cslib-community/bignum": {"boost": 12.5, "cap_sorry": 10, "cap_axiom": 5, "label": "CSLib s2n-bignum"},
+    "cslib-community/fad": {"boost": 11.5, "cap_sorry": 8, "cap_axiom": 4, "label": "CSLib Functional Algorithms"},
+    "strata-org/Strata": {"boost": 12.5, "cap_sorry": 12, "cap_axiom": 6, "label": "Strata (IVL Framework)"},
+    "strata-org/Strata-Boole": {"boost": 12.0, "cap_sorry": 10, "cap_axiom": 6, "label": "Strata-Boole (CSLib IVL)"},
+    "sunblaze-ucb/verina": {"boost": 12.0, "cap_sorry": 12, "cap_axiom": 5, "label": "Verina (Verified Code)"},
+    "trishullab/clever": {"boost": 11.5, "cap_sorry": 10, "cap_axiom": 5, "label": "CLEVER (Verified Code)"},
     "leanprover-community/mathlib4": {"boost": 10.0, "cap_sorry": 10, "cap_axiom": 0, "label": "Mathlib4"},
 }
 
@@ -98,7 +107,11 @@ _LANDMARK_RE = re.compile(
     r"(?:riemann|navier|yang_?mills|hodge|birch|swinnerton|poincare|p_?vs_?np|goldbach|collatz|"
     r"twin_?prime|erdos|fermat|mazur|odlyzko|carleson|hironaka|deligne|weil|langlands|gromov|"
     r"fefferman|kac|chebyshev|prime_?number|zeta|szemeredi|freiman|ruzsa|spectral_?gap|bellman|"
-    r"kakeya|abc_?conjecture|schanuel|leopoldt|stark|k_?theory|milnor|serre|grothendieck)",
+    r"kakeya|abc_?conjecture|schanuel|leopoldt|stark|k_?theory|milnor|serre|grothendieck|"
+    r"bisimulation|myhill_?nerode|kleene|cook_?levin|savitch|immerman|turing|rice_?theorem|"
+    r"church_?rosser|strong_?norm|confluence|soundness|completeness|termination|safety|liveness|"
+    r"noninterference|barrington|valiant|shannon|hoare|wp_?sound|vc_?sound|mergesort|quicksort|"
+    r"dijkstra|bignum|montgomery|sha256|ecdsa|tfnp|ppad|eopl)",
     re.IGNORECASE,
 )
 
@@ -614,12 +627,220 @@ def extract_decls_sorrys_and_axioms(
     }
 
 
+_DECL_SCAN_RE = re.compile(
+    r"^(?P<indent>[ \t]*)(?:@\[[^\]]*\]\s*)*"
+    r"(?:(?:public|private|protected|noncomputable|unsafe|partial|local|scoped)\s+)*"
+    r"(?P<kind>theorem|lemma|axiom)\s+(?P<name>[A-Za-z_][A-Za-z0-9_'.]*)"
+)
+_SORRY_BODY_RE = re.compile(r"\b(?:sorry|admit)\b")
+
+
+def extract_repo_dir_sorrys_and_axioms(
+    repo_dir: Path,
+    repo_name: str,
+    *,
+    head_sha: str | None = None,
+    repos_meta: dict[str, dict[str, Any]] | None = None,
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    """Scan a checked-out Lean 4 repository directly for leaderboard `sorry` and `axiom` targets.
+
+    Enables incremental leaderboard updates for CSLib / CS-verification repositories without
+    requiring a full rebuild of `gigalean_decls.db` or PaperLib.
+    """
+    repo_dir = Path(repo_dir).resolve()
+    if not repo_dir.is_dir():
+        return [], []
+
+    sha = (head_sha or "").strip()
+    if not sha and (repo_dir / ".git").exists():
+        proc = subprocess.run(["git", "-C", str(repo_dir), "rev-parse", "HEAD"], capture_output=True, text=True)
+        if proc.returncode == 0 and proc.stdout.strip():
+            sha = proc.stdout.strip()
+    if not sha:
+        sha = ((repos_meta or {}).get(repo_name) or {}).get("head_sha") or "main"
+
+    cfg = FLAGSHIP_REPO_META.get(
+        repo_name,
+        {"boost": 11.0, "cap_sorry": 12, "cap_axiom": 5, "label": repo_name},
+    )
+    repo_info = (repos_meta or {}).get(repo_name) or {"full_name": repo_name}
+    tier = repo_info.get("tier") or "core-foundation"
+
+    lean_files = sorted(
+        p for p in repo_dir.rglob("*.lean")
+        if ".lake" not in p.parts and ".git" not in p.parts
+    )
+    file_texts: dict[str, str] = {}
+    raw_sorrys: list[dict[str, Any]] = []
+    raw_axioms: list[dict[str, Any]] = []
+
+    for fp in lean_files:
+        rel_path = fp.relative_to(repo_dir).as_posix()
+        if _NOISE_PATH_RE.search(rel_path):
+            continue
+        text = fp.read_text(encoding="utf-8", errors="ignore")
+        file_texts[rel_path] = text
+        lines = text.splitlines()
+        in_block = _strip_comments_mask(lines)
+        ns_stack: list[tuple[str, str]] = []
+
+        for idx, line in enumerate(lines):
+            if in_block[idx]:
+                continue
+            st = line.strip()
+            if not st or st.startswith("--") or st.startswith("/-"):
+                continue
+            m_open = _NS_OPEN_RE.match(line)
+            if m_open:
+                kw = "namespace" if "namespace" in line.split()[0:2] else "section"
+                ns_stack.append((kw, m_open.group(1)))
+                continue
+            m_end = _NS_END_RE.match(line)
+            if m_end and ns_stack:
+                ns_stack.pop()
+                continue
+
+            m = _DECL_SCAN_RE.match(line)
+            if not m:
+                continue
+            dkind = m.group("kind")
+            short_name = m.group("name").rstrip(".")
+            if len(short_name) < 4 or _NOISE_NAME_RE.search(short_name):
+                continue
+
+            # Gather declaration span until the next top-level declaration or EOF (bounded)
+            end_idx = min(len(lines), idx + 80)
+            for k in range(idx + 1, end_idx):
+                if in_block[k]:
+                    continue
+                if _DECL_SCAN_RE.match(lines[k]) or lines[k].startswith(("def ", "structure ", "inductive ", "class ", "instance ", "end ")):
+                    end_idx = k
+                    break
+            block_lines = [
+                re.sub(r"--.*$", "", lines[k])
+                for k in range(idx, end_idx)
+                if not in_block[k]
+            ]
+            block_text = "\n".join(block_lines)
+            if dkind in ("theorem", "lemma") and not _SORRY_BODY_RE.search(block_text):
+                continue
+
+            sig = _extract_megatheorem_sig(lines, idx, line[m.end() :])
+            if ":" not in sig or len(sig) < 10:
+                continue
+            ns_prefix = ".".join(n for kw, n in ns_stack if kw == "namespace")
+            full_name = f"{ns_prefix}.{short_name}" if ns_prefix and not short_name.startswith(ns_prefix + ".") else short_name
+            if _NOISE_NAME_RE.search(full_name):
+                continue
+
+            doc = _extract_doc_above(lines, idx)
+            dom, subarea, _, _ = classify_file(repo_info, rel_path)
+            item = {
+                "name": full_name,
+                "short_name": short_name.split(".")[-1],
+                "decl_kind": dkind,
+                "type_sig": sig[:460],
+                "doc": doc,
+                "repo": repo_name,
+                "path": rel_path,
+                "domain": dom,
+                "subarea": subarea or (Path(rel_path).parent.name or "general"),
+                "line": idx + 1,
+                "attrs": [],
+            }
+            if dkind == "axiom":
+                raw_axioms.append(item)
+            else:
+                raw_sorrys.append(item)
+
+    def _finalize_scanned(items: list[dict[str, Any]], kind_label: str, cap_key: str) -> list[dict[str, Any]]:
+        cap = int(cfg.get(cap_key, 0))
+        if cap <= 0 or not items:
+            return []
+        scored: list[dict[str, Any]] = []
+        seen: set[str] = set()
+        for it in items:
+            if it["name"] in seen:
+                continue
+            seen.add(it["name"])
+            sn = it["short_name"]
+            refs = 0
+            if len(sn) >= 6 and sn.lower() not in _GENERIC_SHORT_NAMES:
+                pat = re.compile(rf"\b{re.escape(sn)}\b")
+                for fpath, ftext in file_texts.items():
+                    c = len(pat.findall(ftext))
+                    if fpath == it["path"]:
+                        c = max(0, c - 1)
+                    refs += c
+            is_landmark = bool(_LANDMARK_RE.search(it["name"] + " " + it["path"] + " " + it["doc"]))
+            base = 46.0 if kind_label == "axiom" else 40.0
+            score = round(
+                min(
+                    96.5,
+                    base
+                    + float(cfg["boost"])
+                    + 6.5 * math.log1p(refs)
+                    + (3.5 if it["doc"] else 0.0)
+                    + (6.5 if is_landmark else 0.0)
+                    + (2.0 if 20 <= len(it["type_sig"]) <= 280 else 0.0),
+                ),
+                1,
+            )
+            if kind_label == "axiom":
+                reason = (
+                    f"Custom axiom in {cfg['label']} referenced {refs} times in repository"
+                    if refs > 0
+                    else f"Unproved external assumption in {cfg['label']} ({Path(it['path']).name})"
+                )
+            else:
+                reason = (
+                    f"Open sorry in {cfg['label']} referenced {refs} times in repository"
+                    if refs > 0
+                    else f"Open sorry in {cfg['label']} ({Path(it['path']).name})"
+                )
+            scored.append(
+                {
+                    "id": f"{kind_label}:{repo_name}:{it['path']}:{it['line']}:{it['name']}",
+                    "kind": kind_label,
+                    "decl_kind": it["decl_kind"],
+                    "name": it["name"],
+                    "short_name": sn,
+                    "repo": repo_name,
+                    "path": it["path"],
+                    "line": it["line"],
+                    "head_sha": sha,
+                    "url": f"{github_blob_url(repo_name, sha, it['path'])}#L{it['line']}",
+                    "domain": it["domain"],
+                    "subarea": it["subarea"],
+                    "tier": tier,
+                    "attributes": it["attrs"],
+                    "type_sig": it["type_sig"],
+                    "doc": it["doc"],
+                    "downstream_files": 0,
+                    "downstream_corollaries": 0,
+                    "downstream_refs": refs,
+                    "impact_score": score,
+                    "impact_reason": reason,
+                    "vbm_ref": f"{repo_name}:{it['path']}@{sha}#L{it['line']}",
+                }
+            )
+        scored.sort(key=lambda x: (-x["impact_score"], -x["downstream_refs"], x["name"]))
+        return scored[:cap]
+
+    return (
+        _finalize_scanned(raw_sorrys, "sorry", "cap_sorry"),
+        _finalize_scanned(raw_axioms, "axiom", "cap_axiom"),
+    )
+
+
 def build_leaderboard(
     repo_root: Path,
     *,
     paperlib_dir: Path | None = None,
     decls_db: Path | None = None,
     decls_full_db: Path | None = None,
+    extra_repo_dirs: dict[str, Path] | None = None,
+    merge_existing_entries: list[dict[str, Any]] | None = None,
     max_megatheorems: int = 220,
 ) -> dict[str, Any]:
     """Build the complete Missing Lemma / Megatheorem Leaderboard JSON document."""
@@ -647,7 +868,29 @@ def build_leaderboard(
     db_path = decls_db or (repo_root / ".cache" / "gigalean_decls.db")
     sorry_entries, axiom_entries, db_meta = extract_decls_sorrys_and_axioms(db_path, repos_meta)
 
-    all_entries = mega_entries[:max_megatheorems] + sorry_entries + axiom_entries
+    scanned_repos: set[str] = set()
+    extra_entries: list[dict[str, Any]] = []
+    for rname, rdir in (extra_repo_dirs or {}).items():
+        s_list, a_list = extract_repo_dir_sorrys_and_axioms(rdir, rname, repos_meta=repos_meta)
+        extra_entries.extend(s_list + a_list)
+        scanned_repos.add(rname)
+
+    base_entries: list[dict[str, Any]] = []
+    if merge_existing_entries:
+        replaced_repos = scanned_repos | {e["repo"] for e in mega_entries + sorry_entries + axiom_entries}
+        base_entries = [dict(e) for e in merge_existing_entries if e.get("repo") not in replaced_repos]
+
+    combined = base_entries + mega_entries[:max_megatheorems] + sorry_entries + axiom_entries + extra_entries
+    deduped: list[dict[str, Any]] = []
+    seen_entry_ids: set[str] = set()
+    for e in combined:
+        eid = str(e.get("id") or "")
+        if eid and eid in seen_entry_ids:
+            continue
+        if eid:
+            seen_entry_ids.add(eid)
+        deduped.append(e)
+    all_entries = deduped
     all_entries.sort(
         key=lambda x: (
             -x["impact_score"],
@@ -743,6 +986,17 @@ def main() -> None:
     parser.add_argument("--paperlib-dir", type=Path, default=Path("/tmp/paperlib-scan"))
     parser.add_argument("--decls-db", type=Path, default=None)
     parser.add_argument("--decls-full-db", type=Path, default=None)
+    parser.add_argument(
+        "--scan-repo",
+        action="append",
+        default=[],
+        help="Optional repo_name=/path/to/checkout entries to scan directly for sorry/axiom targets.",
+    )
+    parser.add_argument(
+        "--merge-existing",
+        action="store_true",
+        help="Preserve existing leaderboard entries for repos not rebuilt in this invocation.",
+    )
     parser.add_argument("--out", type=Path, default=None)
     args = parser.parse_args()
 
@@ -751,11 +1005,24 @@ def main() -> None:
     decls_full_db = args.decls_full_db or (root / ".cache" / "gigalean_decls_full.db")
     out_path = args.out or (root / "api" / "leaderboard.json")
 
+    extra_repo_dirs: dict[str, Path] = {}
+    for spec in args.scan_repo or []:
+        if "=" in spec:
+            rname, rpath = spec.split("=", 1)
+            extra_repo_dirs[rname.strip()] = Path(rpath.strip()).expanduser().resolve()
+
+    existing_entries: list[dict[str, Any]] | None = None
+    if args.merge_existing and out_path.is_file():
+        existing_doc = read_json(out_path) or {}
+        existing_entries = list(existing_doc.get("entries") or [])
+
     doc = build_leaderboard(
         root,
         paperlib_dir=args.paperlib_dir if args.paperlib_dir.exists() else None,
         decls_db=decls_db,
         decls_full_db=decls_full_db if decls_full_db.exists() else None,
+        extra_repo_dirs=extra_repo_dirs or None,
+        merge_existing_entries=existing_entries,
     )
     write_json(out_path, doc)
 

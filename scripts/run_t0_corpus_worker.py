@@ -44,6 +44,7 @@ from gigalean.common import read_json
 from gigalean.t0_corpus import (
     ensure_official_toolchain_installed,
     init_t0_receipts_db,
+    make_cslib_pool_key,
     make_pool_key,
     query_cone_receipt,
     query_t0_coverage,
@@ -51,7 +52,14 @@ from gigalean.t0_corpus import (
     select_unverified_t0_work_queue,
     verify_lake_project_t0,
 )
-from gigalean.t0_pools import find_ready_pool_dir, prune_pools, resolve_t0_pools_dir, warm_mathlib_pool
+from gigalean.t0_pools import (
+    find_ready_cslib_pool_dir,
+    find_ready_pool_dir,
+    prune_pools,
+    resolve_t0_pools_dir,
+    warm_cslib_pool,
+    warm_mathlib_pool,
+)
 from gigalean.t0_verifier import resolve_t0_state_dir
 from gigalean.t3_audit import (
     audit_repo_directory,
@@ -228,6 +236,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--project-root", type=str, default=None, help="Optional subproject root within --local-dir.")
     parser.add_argument("--head-sha", type=str, default=None, help="Optional commit SHA for --local-dir.")
     parser.add_argument("--warm-pools", type=int, default=0, help="Pre-warm top N Mathlib pools from t3_audit.db.")
+    parser.add_argument("--warm-cslib-pools", type=int, default=0, help="Pre-warm top N CSLib overlay pools atop Mathlib from t3_audit.db.")
     parser.add_argument("--seed-oleans", action="store_true", help="Also seed turbo-lean CAS after warming a pool.")
     parser.add_argument("--prune-pools-gb", type=float, default=0.0, help="LRU-evict pools above this size cap (GiB).")
     parser.add_argument("--run-queue", action="store_true", help="Consume prioritized unverified T0 queue and verify projects.")
@@ -348,6 +357,37 @@ def main(argv: list[str] | None = None) -> int:
                 )
                 warmed.append(wres)
             print(json.dumps({"warmed": warmed}, indent=2))
+
+    # Mode 2b: Pre-warm top N CSLib overlay pools atop their pinned Mathlib pools
+    if args.warm_cslib_pools > 0:
+        ran_any = True
+        summ = query_t3_summary(t3_db, top_pools=max(args.warm_cslib_pools * 2, 20))
+        candidates = [
+            p
+            for p in summ.get("top_cslib_pools", [])
+            if p.get("cslib_rev") and p.get("lean_toolchain")
+        ][: args.warm_cslib_pools]
+        if args.dry_run:
+            print(json.dumps({"dry_run": True, "cslib_pools_to_warm": candidates}, indent=2))
+        else:
+            warmed_cslib: list[dict[str, Any]] = []
+            for p in candidates:
+                print(
+                    f"[t0-pools] Warming CSLib {p['lean_toolchain']} @ cslib {str(p['cslib_rev'])[:12]} "
+                    f"({p['t0_eligible_files']} eligible files across {p['projects']} projects)...",
+                    flush=True,
+                )
+                wres = warm_cslib_pool(
+                    pools_dir,
+                    t0_db,
+                    lean_toolchain=str(p["lean_toolchain"]),
+                    cslib_rev=str(p["cslib_rev"]),
+                    mathlib_rev=p.get("mathlib_rev"),
+                    timeout_s=max(900.0, args.timeout_s),
+                    run_seed_oleans=args.seed_oleans,
+                )
+                warmed_cslib.append(wres)
+            print(json.dumps({"warmed_cslib": warmed_cslib}, indent=2))
 
     # Mode 3: Prune pools above disk budget
     if args.prune_pools_gb > 0:
@@ -474,6 +514,63 @@ def main(argv: list[str] | None = None) -> int:
                         with print_lock:
                             print(f"[t0-pools] WARN pool warm failed for {pk}: {wres.get('error_summary', '')[:160]}", flush=True)
 
+            def _maybe_warm_cslib_pool(tc: str, mrev: str | None, crev: str | None) -> None:
+                if not args.auto_warm_pools or not crev or not tc:
+                    return
+                cpk = make_cslib_pool_key(tc, mrev, crev)
+                if cpk in failed_pools:
+                    return
+                if (
+                    find_ready_cslib_pool_dir(
+                        t0_db,
+                        pools_dir,
+                        lean_toolchain=tc,
+                        cslib_rev=crev,
+                        mathlib_rev=mrev,
+                    )
+                    is not None
+                ):
+                    return
+                with pool_locks_guard:
+                    lock = pool_locks.setdefault(cpk, threading.Lock())
+                with lock:
+                    if cpk in failed_pools:
+                        return
+                    if (
+                        find_ready_cslib_pool_dir(
+                            t0_db,
+                            pools_dir,
+                            lean_toolchain=tc,
+                            cslib_rev=crev,
+                            mathlib_rev=mrev,
+                        )
+                        is not None
+                    ):
+                        return
+                    if args.auto_install_toolchains:
+                        inst_ok, inst_err = ensure_official_toolchain_installed(tc, timeout_s=min(300.0, args.timeout_s))
+                        if not inst_ok:
+                            failed_pools.add(cpk)
+                            with print_lock:
+                                print(f"[t0-pools] Skip CSLib warm {cpk}: {inst_err}", flush=True)
+                            return
+                    with print_lock:
+                        print(f"[t0-pools] Auto-warming CSLib overlay {tc} @ cslib {crev[:12]}...", flush=True)
+                    wres = warm_cslib_pool(
+                        pools_dir,
+                        t0_db,
+                        lean_toolchain=tc,
+                        cslib_rev=crev,
+                        mathlib_rev=mrev,
+                        timeout_s=max(900.0, args.timeout_s),
+                        lean_num_threads=lean_threads,
+                        run_seed_oleans=args.seed_oleans,
+                    )
+                    if not wres.get("ok"):
+                        failed_pools.add(cpk)
+                        with print_lock:
+                            print(f"[t0-pools] WARN CSLib pool warm failed for {cpk}: {wres.get('error_summary', '')[:160]}", flush=True)
+
             def _process_one(idx: int, batch_len: int, item: dict[str, Any]) -> dict[str, int]:
                 if stop_event.is_set() or (deadline_mono is not None and time.monotonic() >= deadline_mono):
                     return {"projects": 0, "verified": 0, "cached": 0, "rejected": 0, "failed": 0, "skipped": 1}
@@ -482,8 +579,11 @@ def main(argv: list[str] | None = None) -> int:
                 sha = str(item.get("head_sha") or "")
                 tc = str(item.get("lean_toolchain") or "")
                 mrev = item.get("mathlib_rev") or None
+                crev = item.get("cslib_rev") or None
 
                 _maybe_warm_pool(tc, mrev)
+                if crev and repo.lower() != "leanprover/cslib":
+                    _maybe_warm_cslib_pool(tc, mrev, crev)
                 if stop_event.is_set():
                     return {"projects": 0, "verified": 0, "cached": 0, "rejected": 0, "failed": 0, "skipped": 1}
 

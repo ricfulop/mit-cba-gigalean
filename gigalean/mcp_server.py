@@ -22,7 +22,7 @@ from .clm_bridge import CLMVerifiedStore, DEFAULT_LEAN_TOOLCHAIN
 from .decl_identity import read_error, read_status
 from .leaderboard import GigaLeanLeaderboard
 from .lean_to_english import translate_declarations, translate_lean
-from .loogle_engine import StaleSnapshotError
+from .loogle_engine import StaleSnapshotError, parse_optional_bool
 from .profiles import GigaLeanProfileStore
 from .rlm_env import GigaLeanRLMEnv
 from .spec_alignment import audit_statement_alignment
@@ -226,6 +226,8 @@ MCP_TOOLS: list[dict[str, Any]] = [
                 "kind": {"type": "string", "enum": ["theorem", "lemma", "def", "abbrev", "structure", "class", "inductive", "axiom", "opaque", "instance"], "description": "Optional declaration kind filter."},
                 "exclude_private": {"type": "boolean", "default": False, "description": "If true, filter out private declarations (e.g. private Init.Omega.IntList collisions)."},
                 "prefer_mathlib": {"type": "boolean", "default": False, "description": "If true, prioritize directly importable Mathlib 4 / Lean 4 core / Batteries declarations ahead of community repos."},
+                "prefer_cslib": {"type": "boolean", "description": "Optional override to boost canonical leanprover/cslib into the directly importable foundation stack. Omit for auto-detection (activates on computer-science-verification domain or lake_manifest requiring cslib)."},
+                "lake_manifest": {"type": "string", "description": "Optional path to a project directory or lake-manifest.json (or inline JSON) so cslib dependencies auto-enable CSLib core boosting."},
                 "sorry_free": {"type": "boolean", "default": True, "description": "Default true: exclude declarations containing sorry/admit/sorryAx. Pass false to include incomplete declarations."},
                 "t0_only": {"type": "boolean", "default": False, "description": "If true, return only T0 kernel-verified declarations carrying a valid cone receipt."},
                 "lean_version": {"type": "string", "description": "Optional Lean toolchain version filter (e.g. '4.37.1')."},
@@ -250,6 +252,8 @@ MCP_TOOLS: list[dict[str, Any]] = [
                 "kind": {"type": "string", "enum": ["theorem", "lemma", "def", "abbrev", "structure", "class", "inductive", "axiom", "opaque", "instance"]},
                 "exclude_private": {"type": "boolean", "default": True},
                 "prefer_mathlib": {"type": "boolean", "default": True},
+                "prefer_cslib": {"type": "boolean", "description": "Optional override to include leanprover/cslib in the foundation core stack; omit for auto-detection."},
+                "lake_manifest": {"type": "string", "description": "Optional lake-manifest.json path/dir or inline JSON to detect cslib dependencies."},
                 "sorry_free": {"type": "boolean", "default": True, "description": "Default true: exclude declarations containing sorry/admit/sorryAx. Pass false to include them."},
                 "t0_only": {"type": "boolean", "default": False, "description": "If true, return only T0 kernel-verified declarations."},
                 "lean_version": {"type": "string"},
@@ -266,7 +270,7 @@ MCP_TOOLS: list[dict[str, Any]] = [
     },
     {
         "name": "gigalean_hybrid_search",
-        "description": "Chat 1.2 Stage 1 hybrid retrieval: search declarations (Mathlib-first, public-only by default), repository modules, and formalized papers in one call, partitioning declaration hits into directly_callable (is_mathlib_core=true) vs external_reference.",
+        "description": "Chat 1.2 Stage 1 hybrid retrieval: search declarations (Mathlib-first, plus CSLib auto-boost in CS/verification domains or cslib projects, public-only by default), repository modules, and formalized papers in one call, partitioning declaration hits into directly_callable (is_foundation_core=true) vs external_reference.",
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -275,6 +279,8 @@ MCP_TOOLS: list[dict[str, Any]] = [
                 "repo": {"type": "string"},
                 "verified_only": {"type": "boolean", "default": False},
                 "prefer_mathlib": {"type": "boolean", "default": True},
+                "prefer_cslib": {"type": "boolean", "description": "Optional override to include leanprover/cslib in directly_callable foundation hits; omit for auto-detection."},
+                "lake_manifest": {"type": "string", "description": "Optional lake-manifest.json path/dir or inline JSON to detect cslib dependencies."},
                 "exclude_private": {"type": "boolean", "default": True},
                 "sorry_free": {"type": "boolean", "default": True, "description": "Default true: exclude declarations and modules containing sorry/admit/sorryAx. Pass false to include them."},
                 "t0_only": {"type": "boolean", "default": False, "description": "If true, return only T0 kernel-verified declarations and modules."},
@@ -290,7 +296,7 @@ MCP_TOOLS: list[dict[str, Any]] = [
     },
     {
         "name": "gigalean_subgoal_retrieve",
-        "description": "v10 P1 mid-proof retrieval: extract up to 4 (max 16) missing-lemma queries from a failed Lean proof, compiler diagnostic, and stuck goal statement, then run a single-RTT Mathlib-first sorry-free batched lookup partitioned into directly_callable vs external_reference hits.",
+        "description": "v10 P1 mid-proof retrieval: extract up to 4 (max 16) missing-lemma queries from a failed Lean proof, compiler diagnostic, and stuck goal statement, then run a single-RTT foundation-first (Mathlib + auto-detected CSLib) sorry-free batched lookup partitioned into directly_callable vs external_reference hits.",
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -303,6 +309,8 @@ MCP_TOOLS: list[dict[str, Any]] = [
                 "domain": {"type": "string"},
                 "kind": {"type": "string", "enum": ["theorem", "lemma", "def", "abbrev", "structure", "class", "inductive", "axiom", "opaque", "instance"]},
                 "prefer_mathlib": {"type": "boolean", "default": True},
+                "prefer_cslib": {"type": "boolean", "description": "Optional override to boost leanprover/cslib into directly_callable; omit for auto-detection from domain, lake_manifest, or Cslib imports."},
+                "lake_manifest": {"type": "string", "description": "Optional lake-manifest.json path/dir or inline JSON to detect cslib dependencies."},
                 "exclude_private": {"type": "boolean", "default": True},
                 "sorry_free": {"type": "boolean", "default": True},
                 "t0_only": {"type": "boolean", "default": False, "description": "If true, return only T0 kernel-verified declarations."},
@@ -694,6 +702,8 @@ class GigaLeanMCPCore:
                 kind=args.get("kind"),
                 exclude_private=bool(args.get("exclude_private", False)),
                 prefer_mathlib=bool(args.get("prefer_mathlib", False)),
+                prefer_cslib=parse_optional_bool(args.get("prefer_cslib")),
+                lake_manifest=args.get("lake_manifest"),
                 sorry_free=bool(args.get("sorry_free", True)),
                 t0_only=bool(args.get("t0_only", False)),
                 lean_version=args.get("lean_version"),
@@ -716,6 +726,8 @@ class GigaLeanMCPCore:
                     kind=args.get("kind"),
                     exclude_private=bool(args.get("exclude_private", True)),
                     prefer_mathlib=bool(args.get("prefer_mathlib", True)),
+                    prefer_cslib=parse_optional_bool(args.get("prefer_cslib")),
+                    lake_manifest=args.get("lake_manifest"),
                     sorry_free=bool(args.get("sorry_free", True)),
                     t0_only=bool(args.get("t0_only", False)),
                     lean_version=args.get("lean_version"),
@@ -740,6 +752,8 @@ class GigaLeanMCPCore:
                     repo=args.get("repo"),
                     verified_only=bool(args.get("verified_only", False)),
                     prefer_mathlib=bool(args.get("prefer_mathlib", True)),
+                    prefer_cslib=parse_optional_bool(args.get("prefer_cslib")),
+                    lake_manifest=args.get("lake_manifest"),
                     exclude_private=bool(args.get("exclude_private", True)),
                     sorry_free=bool(args.get("sorry_free", True)),
                     t0_only=bool(args.get("t0_only", False)),
@@ -767,6 +781,8 @@ class GigaLeanMCPCore:
                     domain=args.get("domain"),
                     kind=args.get("kind"),
                     prefer_mathlib=bool(args.get("prefer_mathlib", True)),
+                    prefer_cslib=parse_optional_bool(args.get("prefer_cslib")),
+                    lake_manifest=args.get("lake_manifest"),
                     exclude_private=bool(args.get("exclude_private", True)),
                     sorry_free=bool(args.get("sorry_free", True)),
                     t0_only=bool(args.get("t0_only", False)),
@@ -1215,6 +1231,8 @@ def make_http_handler(core: GigaLeanMCPCore) -> type[BaseHTTPRequestHandler]:
                         include_upstream=bool(payload.get("include_upstream", False)),
                         exclude_private=bool(payload.get("exclude_private", True)),
                         prefer_mathlib=bool(payload.get("prefer_mathlib", True)),
+                        prefer_cslib=parse_optional_bool(payload.get("prefer_cslib")),
+                        lake_manifest=payload.get("lake_manifest"),
                         sorry_free=bool(payload.get("sorry_free", True)),
                         lean_version=payload.get("lean_version"),
                         commit_sha=payload.get("commit_sha"),
@@ -1356,6 +1374,7 @@ def make_http_handler(core: GigaLeanMCPCore) -> type[BaseHTTPRequestHandler]:
                 include_upstream = inc_raw not in ("0", "false", "no")
                 exclude_private = (q1("exclude_private", "0") or "0").lower() in ("1", "true", "yes")
                 prefer_mathlib = (q1("prefer_mathlib", "0") or "0").lower() in ("1", "true", "yes")
+                prefer_cslib = parse_optional_bool(q1("prefer_cslib"))
                 sorry_free = (q1("sorry_free", "true") or "true").lower() not in ("0", "false", "no", "off")
                 try:
                     res = core.env.type_search(
@@ -1366,6 +1385,7 @@ def make_http_handler(core: GigaLeanMCPCore) -> type[BaseHTTPRequestHandler]:
                         include_upstream=include_upstream,
                         exclude_private=exclude_private,
                         prefer_mathlib=prefer_mathlib,
+                        prefer_cslib=prefer_cslib,
                         sorry_free=sorry_free,
                         lean_version=q1("lean_version"),
                         commit_sha=q1("commit_sha"),

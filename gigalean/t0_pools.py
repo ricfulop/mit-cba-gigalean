@@ -34,12 +34,15 @@ from .t0_corpus import (
     _connect_rw,
     init_t0_receipts_db,
     list_base_pools,
+    make_cslib_pool_key,
     make_pool_key,
     upsert_base_pool,
 )
 from .t0_verifier import _build_env, find_turbo_lean_binary, normalize_toolchain_id
+from .t3_audit import parse_lake_manifest
 
 MATHLIB_GIT_URL = "https://github.com/leanprover-community/mathlib4"
+CSLIB_GIT_URL = "https://github.com/leanprover/cslib"
 
 _SAFE_PKG_NAME_RE = re.compile(r"^[A-Za-z0-9_.-]{1,128}$")
 _SAFE_GIT_REV_RE = re.compile(r"^[0-9a-fA-F]{7,40}$")
@@ -96,6 +99,18 @@ def pool_dir_for_key(pools_dir: Path, pool_key: str) -> Path:
     rev_slug = (rev[:12] if rev else "nomathlib")
     digest = hashlib.sha256(pool_key.encode("utf-8")).hexdigest()[:10]
     return Path(pools_dir).resolve() / f"{tc_slug}__{rev_slug}__{digest}"
+
+
+def cslib_pool_dir_for_key(pools_dir: Path, pool_key: str) -> Path:
+    """Deterministic filesystem-safe directory path for a pre-warmed CSLib `.olean` overlay pool."""
+    parts = pool_key.split("|")
+    tc = parts[0] if parts else ""
+    crev_part = parts[2] if len(parts) >= 3 else ""
+    crev = crev_part.removeprefix("cslib:")
+    tc_slug = "".join(ch if ch.isalnum() or ch in "._-" else "_" for ch in tc).strip("_")[:40] or "lean"
+    crev_slug = (crev[:12] if crev else "nocslib")
+    digest = hashlib.sha256(pool_key.encode("utf-8")).hexdigest()[:10]
+    return Path(pools_dir).resolve() / f"{tc_slug}__cslib_{crev_slug}__{digest}"
 
 
 def _measure_dir_oleans(root: Path) -> tuple[int, int]:
@@ -181,11 +196,15 @@ def find_ready_pool_for_toolchain(
         try:
             conn = _connect_ro(t0_db)
             try:
+                cols = {str(c[1]) for c in conn.execute("PRAGMA table_info(t0_base_pools)").fetchall()}
+                cslib_filter = "AND COALESCE(cslib_rev, '') = ''" if "cslib_rev" in cols else ""
+                kind_filter = "AND COALESCE(pool_kind, 'mathlib') = 'mathlib'" if "pool_kind" in cols else ""
                 rows = conn.execute(
-                    """
+                    f"""
                     SELECT pool_dir, mathlib_rev
                     FROM t0_base_pools
                     WHERE status = 'ready' AND lean_toolchain = ? AND COALESCE(mathlib_rev, '') != ''
+                          {cslib_filter} {kind_filter}
                     ORDER BY last_used_at_utc DESC, olean_count DESC
                     """,
                     (tc_norm,),
@@ -203,11 +222,110 @@ def find_ready_pool_for_toolchain(
     if p_root.is_dir():
         tc_slug = "".join(ch if ch.isalnum() or ch in "._-" else "_" for ch in tc_norm).strip("_")[:48]
         for entry in sorted(p_root.iterdir()):
-            if entry.is_dir() and entry.name.startswith(f"{tc_slug}__") and (entry / ".lake" / "build").is_dir():
+            if (
+                entry.is_dir()
+                and entry.name.startswith(f"{tc_slug}__")
+                and "__cslib_" not in entry.name
+                and (entry / ".lake" / "build").is_dir()
+            ):
                 parts = entry.name.split("__")
                 rev_guess = parts[1] if len(parts) >= 2 else ""
                 return entry, rev_guess
     return None
+
+
+def find_ready_cslib_pool_dir(
+    t0_db_path: Path,
+    pools_dir: Path,
+    *,
+    lean_toolchain: str,
+    cslib_rev: str | None = None,
+    mathlib_rev: str | None = None,
+) -> Path | None:
+    """Return path to a ready pre-warmed CSLib `.olean` overlay pool (and bump `last_used_at_utc`)."""
+    tc_norm = normalize_toolchain_id(lean_toolchain) if (lean_toolchain or "").strip() else ""
+    if not tc_norm:
+        return None
+    crev = (cslib_rev or "").strip().lower()
+    mrev = (mathlib_rev or "").strip().lower()
+    t0_db = Path(t0_db_path)
+    pool_path: Path | None = None
+    matched_key: str | None = None
+
+    if t0_db.is_file():
+        try:
+            conn = _connect_ro(t0_db)
+            try:
+                cols = {str(c[1]) for c in conn.execute("PRAGMA table_info(t0_base_pools)").fetchall()}
+                if crev and mrev:
+                    pk = make_cslib_pool_key(tc_norm, mrev, crev)
+                    row = conn.execute(
+                        "SELECT pool_key, pool_dir, status FROM t0_base_pools WHERE pool_key = ?",
+                        (pk,),
+                    ).fetchone()
+                    if row and str(row[2]) == "ready":
+                        cand = Path(str(row[1]))
+                        if cand.is_dir() and (cand / ".lake" / "build").is_dir():
+                            matched_key = str(row[0])
+                            pool_path = cand
+                if pool_path is None and crev and "cslib_rev" in cols:
+                    rows = conn.execute(
+                        """
+                        SELECT pool_key, pool_dir
+                        FROM t0_base_pools
+                        WHERE status = 'ready' AND lean_toolchain = ? AND LOWER(COALESCE(cslib_rev, '')) = ?
+                        ORDER BY last_used_at_utc DESC, olean_count DESC
+                        """,
+                        (tc_norm, crev),
+                    ).fetchall()
+                    for pk_s, pdir_s in rows:
+                        cand = Path(str(pdir_s))
+                        if cand.is_dir() and (cand / ".lake" / "build").is_dir():
+                            matched_key = str(pk_s)
+                            pool_path = cand
+                            break
+                if pool_path is None and not crev and "pool_kind" in cols:
+                    rows = conn.execute(
+                        """
+                        SELECT pool_key, pool_dir
+                        FROM t0_base_pools
+                        WHERE status = 'ready' AND pool_kind = 'cslib' AND lean_toolchain = ?
+                        ORDER BY last_used_at_utc DESC, olean_count DESC
+                        """,
+                        (tc_norm,),
+                    ).fetchall()
+                    for pk_s, pdir_s in rows:
+                        cand = Path(str(pdir_s))
+                        if cand.is_dir() and (cand / ".lake" / "build").is_dir():
+                            matched_key = str(pk_s)
+                            pool_path = cand
+                            break
+            finally:
+                conn.close()
+        except sqlite3.Error:
+            pass
+
+    if pool_path is None and crev and mrev:
+        pk = make_cslib_pool_key(tc_norm, mrev, crev)
+        cand = cslib_pool_dir_for_key(pools_dir, pk)
+        if cand.is_dir() and (cand / ".lake" / "build").is_dir():
+            matched_key = pk
+            pool_path = cand
+
+    if pool_path is not None and matched_key and t0_db.is_file():
+        try:
+            conn_w = _connect_rw(t0_db)
+            try:
+                conn_w.execute(
+                    "UPDATE t0_base_pools SET last_used_at_utc = ? WHERE pool_key = ?",
+                    (utcnow_iso(), matched_key),
+                )
+                conn_w.commit()
+            finally:
+                conn_w.close()
+        except sqlite3.Error:
+            pass
+    return pool_path
 
 
 def synthesize_mathlib_manifest(pool_dir: Path, project_dir: Path, *, mathlib_rev: str = "") -> bool:
@@ -419,6 +537,116 @@ def seed_workspace_from_pool(
     for meta_fn in ("Mathlib.lean", "lakefile.lean", "lakefile.toml", "lake-manifest.json", "lean-toolchain"):
         sf = src_pool / meta_fn
         df = mathlib_dst / meta_fn
+        if sf.is_file() and not df.exists():
+            df.parent.mkdir(parents=True, exist_ok=True)
+            try:
+                os.link(sf, df)
+                stats["hardlinked"] += 1
+            except OSError:
+                shutil.copy2(sf, df)
+                stats["copied"] += 1
+
+    return stats
+
+
+def seed_workspace_from_cslib_pool(
+    cslib_pool_dir: Path,
+    project_dir: Path,
+    *,
+    mode: str = "symlink",
+    include_transitive_packages: bool = True,
+) -> dict[str, int]:
+    """Overlay a pre-warmed CSLib `.olean` pool into `project_dir/.lake/packages/cslib`.
+
+    Also overlays any missing transitive packages (e.g. `mathlib`, `batteries`, `aesop`)
+    from `cslib_pool_dir/.lake/packages` without clobbering already-seeded packages.
+    """
+    src_cslib = Path(cslib_pool_dir).resolve()
+    dst_proj = Path(project_dir).resolve()
+    dst_pkgs = dst_proj / ".lake" / "packages"
+    dst_pkgs.mkdir(parents=True, exist_ok=True)
+    stats = {"hardlinked": 0, "symlinked": 0, "copied": 0, "skipped": 0}
+
+    cslib_dst = dst_pkgs / "cslib"
+    if mode == "symlink":
+        if not cslib_dst.exists() and not cslib_dst.is_symlink():
+            _symlink_pkg_with_writable_git(src_cslib, cslib_dst)
+            stats["symlinked"] += 1
+        else:
+            stats["skipped"] += 1
+        if include_transitive_packages:
+            src_pkgs = src_cslib / ".lake" / "packages"
+            if src_pkgs.is_dir():
+                for entry in sorted(src_pkgs.iterdir()):
+                    dst_p = dst_pkgs / entry.name
+                    if dst_p.exists() or dst_p.is_symlink():
+                        stats["skipped"] += 1
+                        continue
+                    real_entry = entry.resolve() if entry.is_symlink() else entry
+                    if entry.name in _WRITABLE_POOL_PACKAGES and real_entry.is_dir():
+                        if _cp_hardlink_dir(real_entry, dst_p):
+                            stats["hardlinked"] += 1
+                        else:
+                            shutil.copytree(real_entry, dst_p, symlinks=True)
+                            stats["copied"] += 1
+                    elif real_entry.is_dir():
+                        _symlink_pkg_with_writable_git(real_entry, dst_p)
+                        stats["symlinked"] += 1
+                    else:
+                        os.symlink(real_entry, dst_p)
+                        stats["symlinked"] += 1
+        return stats
+
+    def _overlay_tree(src_root: Path, dst_root: Path) -> None:
+        if not src_root.is_dir():
+            return
+        if not dst_root.exists() and _cp_hardlink_dir(src_root, dst_root):
+            git_sub = dst_root / ".git"
+            if git_sub.is_dir():
+                shutil.rmtree(git_sub, ignore_errors=True)
+            stats["hardlinked"] += 1
+            return
+        for dirpath, dirnames, filenames in os.walk(src_root):
+            dirnames[:] = [d for d in dirnames if d != ".git"]
+            rel_dir = Path(dirpath).relative_to(src_root)
+            out_dir = dst_root / rel_dir
+            out_dir.mkdir(parents=True, exist_ok=True)
+            for fn in filenames:
+                src_f = Path(dirpath) / fn
+                dst_f = out_dir / fn
+                if dst_f.exists() or dst_f.is_symlink():
+                    stats["skipped"] += 1
+                    continue
+                if src_f.is_symlink():
+                    try:
+                        os.symlink(os.readlink(src_f), dst_f)
+                        stats["hardlinked"] += 1
+                    except OSError:
+                        stats["skipped"] += 1
+                    continue
+                try:
+                    os.link(src_f, dst_f)
+                    stats["hardlinked"] += 1
+                except OSError:
+                    try:
+                        shutil.copy2(src_f, dst_f)
+                        stats["copied"] += 1
+                    except OSError:
+                        stats["skipped"] += 1
+
+    if include_transitive_packages:
+        src_pkgs = src_cslib / ".lake" / "packages"
+        if src_pkgs.is_dir():
+            for pkg_entry in sorted(src_pkgs.iterdir()):
+                real_pkg = pkg_entry.resolve() if pkg_entry.is_symlink() else pkg_entry
+                if real_pkg.is_dir() and not (dst_pkgs / pkg_entry.name).exists():
+                    _overlay_tree(real_pkg, dst_pkgs / pkg_entry.name)
+
+    _overlay_tree(src_cslib / ".lake" / "build", cslib_dst / ".lake" / "build")
+    _overlay_tree(src_cslib / "Cslib", cslib_dst / "Cslib")
+    for meta_fn in ("Cslib.lean", "lakefile.toml", "lakefile.lean", "lake-manifest.json", "lean-toolchain"):
+        sf = src_cslib / meta_fn
+        df = cslib_dst / meta_fn
         if sf.is_file() and not df.exists():
             df.parent.mkdir(parents=True, exist_ok=True)
             try:
@@ -777,6 +1005,281 @@ def warm_mathlib_pool(
         "olean_count": oleans,
         "size_bytes": sz,
         "header_snapshots": snap_info,
+        "elapsed_sec": round(time.perf_counter() - t0, 2),
+    }
+
+
+def warm_cslib_pool(
+    pools_dir: Path,
+    t0_db_path: Path,
+    *,
+    lean_toolchain: str,
+    cslib_rev: str,
+    mathlib_rev: str | None = None,
+    timeout_s: float = 1200.0,
+    lean_num_threads: int | None = None,
+    run_seed_oleans: bool = False,
+) -> dict[str, Any]:
+    """Build and cache a pre-warmed `leanprover/cslib` `.olean` overlay pool atop its pinned Mathlib pool."""
+    t0 = time.perf_counter()
+    tc_norm = normalize_toolchain_id(lean_toolchain)
+    crev = cslib_rev.strip()
+    resolved_mrev = (mathlib_rev or "").strip() or None
+    init_t0_receipts_db(t0_db_path)
+
+    existing = find_ready_cslib_pool_dir(
+        t0_db_path,
+        pools_dir,
+        lean_toolchain=tc_norm,
+        cslib_rev=crev,
+        mathlib_rev=resolved_mrev,
+    )
+    if existing is not None:
+        oleans, sz = _measure_dir_oleans(existing / ".lake" / "build")
+        pk_existing = make_cslib_pool_key(tc_norm, resolved_mrev, crev)
+        return {
+            "ok": True,
+            "pool_key": pk_existing,
+            "pool_kind": "cslib",
+            "lean_toolchain": tc_norm,
+            "mathlib_rev": resolved_mrev,
+            "cslib_rev": crev,
+            "pool_dir": str(existing),
+            "status": "ready",
+            "cached": True,
+            "olean_count": oleans,
+            "size_bytes": sz,
+            "elapsed_sec": round(time.perf_counter() - t0, 2),
+        }
+
+    env = _build_env()
+    if lean_num_threads is not None and int(lean_num_threads) > 0:
+        nth = str(int(lean_num_threads))
+        env["LEAN_NUM_THREADS"] = nth
+        env["LAKE_JOBS"] = nth
+
+    pools_root = Path(pools_dir).resolve()
+    pools_root.mkdir(parents=True, exist_ok=True)
+    staging_dir = pools_root / f".tmp_cslib_{crev[:12]}_{os.getpid()}_{int(time.time() * 1000)}"
+    if staging_dir.exists():
+        shutil.rmtree(staging_dir, ignore_errors=True)
+    staging_dir.mkdir(parents=True, exist_ok=True)
+
+    target_dir: Path = staging_dir
+    pk = make_cslib_pool_key(tc_norm, resolved_mrev, crev)
+
+    def _fail(msg: str) -> dict[str, Any]:
+        if staging_dir.exists() and staging_dir != target_dir:
+            shutil.rmtree(staging_dir, ignore_errors=True)
+        upsert_base_pool(
+            t0_db_path,
+            {
+                "pool_key": pk,
+                "pool_kind": "cslib",
+                "lean_toolchain": tc_norm,
+                "mathlib_rev": resolved_mrev,
+                "cslib_rev": crev,
+                "pool_dir": str(target_dir),
+                "status": "failed",
+                "error_summary": msg[:600],
+            },
+        )
+        return {
+            "ok": False,
+            "pool_key": pk,
+            "pool_kind": "cslib",
+            "lean_toolchain": tc_norm,
+            "mathlib_rev": resolved_mrev,
+            "cslib_rev": crev,
+            "pool_dir": str(target_dir),
+            "status": "failed",
+            "error_summary": msg[:600],
+            "elapsed_sec": round(time.perf_counter() - t0, 2),
+        }
+
+    # 1. Shallow-clone leanprover/cslib at exact pinned commit SHA.
+    git_steps = (
+        ["git", "init", "--quiet"],
+        ["git", "remote", "add", "origin", CSLIB_GIT_URL],
+        ["git", "fetch", "--depth=1", "--no-tags", "origin", crev],
+        ["git", "checkout", "--quiet", "--detach", "FETCH_HEAD"],
+    )
+    for cmd in git_steps:
+        try:
+            res = subprocess.run(
+                cmd,
+                cwd=str(staging_dir),
+                env=env,
+                capture_output=True,
+                text=True,
+                timeout=min(300.0, timeout_s),
+            )
+        except subprocess.TimeoutExpired:
+            return _fail(f"git {cmd[1]} timed out while fetching cslib {crev[:12]}")
+        if res.returncode != 0:
+            return _fail(f"git {cmd[1]} failed: {(res.stderr or res.stdout).strip()[-400:]}")
+
+    # 2. Discover pinned mathlib_rev from cslib's lake-manifest.json if caller did not supply one.
+    manifest_p = staging_dir / "lake-manifest.json"
+    if not resolved_mrev and manifest_p.is_file():
+        try:
+            parsed_m = parse_lake_manifest(manifest_p.read_text(encoding="utf-8", errors="replace"))
+            if parsed_m.get("mathlib_rev"):
+                resolved_mrev = str(parsed_m["mathlib_rev"]).strip()
+        except OSError:
+            pass
+
+    pk = make_cslib_pool_key(tc_norm, resolved_mrev, crev)
+    target_dir = cslib_pool_dir_for_key(pools_dir, pk)
+
+    # Check cache again now that resolved_mrev is known.
+    existing_resolved = find_ready_cslib_pool_dir(
+        t0_db_path,
+        pools_dir,
+        lean_toolchain=tc_norm,
+        cslib_rev=crev,
+        mathlib_rev=resolved_mrev,
+    )
+    if existing_resolved is not None:
+        shutil.rmtree(staging_dir, ignore_errors=True)
+        oleans, sz = _measure_dir_oleans(existing_resolved / ".lake" / "build")
+        return {
+            "ok": True,
+            "pool_key": pk,
+            "pool_kind": "cslib",
+            "lean_toolchain": tc_norm,
+            "mathlib_rev": resolved_mrev,
+            "cslib_rev": crev,
+            "pool_dir": str(existing_resolved),
+            "status": "ready",
+            "cached": True,
+            "olean_count": oleans,
+            "size_bytes": sz,
+            "elapsed_sec": round(time.perf_counter() - t0, 2),
+        }
+
+    if target_dir.exists():
+        shutil.rmtree(target_dir, ignore_errors=True)
+    staging_dir.rename(target_dir)
+
+    now = utcnow_iso()
+    upsert_base_pool(
+        t0_db_path,
+        {
+            "pool_key": pk,
+            "pool_kind": "cslib",
+            "lean_toolchain": tc_norm,
+            "mathlib_rev": resolved_mrev,
+            "cslib_rev": crev,
+            "pool_dir": str(target_dir),
+            "status": "warming",
+            "warmed_at_utc": now,
+            "last_used_at_utc": now,
+        },
+    )
+
+    # 3. Warm/reuse CSLib's pinned Mathlib base pool and overlay it via zero-copy symlinks.
+    if resolved_mrev:
+        mres = warm_mathlib_pool(
+            pools_dir,
+            t0_db_path,
+            lean_toolchain=tc_norm,
+            mathlib_rev=resolved_mrev,
+            timeout_s=min(900.0, timeout_s),
+            run_seed_oleans=run_seed_oleans,
+        )
+        if not mres.get("ok"):
+            return _fail(f"mathlib base pool warm failed: {mres.get('error_summary', 'unknown')}")
+        seed_workspace_from_pool(Path(str(mres["pool_dir"])), target_dir, mode="symlink")
+
+    # 4. Prefetch any non-Mathlib pinned dependencies declared by CSLib's lake-manifest.json.
+    prefetch_manifest_packages(
+        target_dir,
+        target_dir,
+        pkg_cache_dir=resolve_t0_pkg_cache_dir(pools_dir),
+        link_mode="hardlink",
+        timeout_s=min(120.0, timeout_s),
+    )
+
+    # 5. Compile Cslib .oleans against the seeded Mathlib pool.
+    remaining_s = max(60.0, timeout_s - (time.perf_counter() - t0))
+    try:
+        build_proc = subprocess.run(
+            ["lake", "build", "--offline", "Cslib"],
+            cwd=str(target_dir),
+            env=env,
+            capture_output=True,
+            text=True,
+            timeout=remaining_s,
+        )
+        combined = (build_proc.stderr or "") + "\n" + (build_proc.stdout or "")
+        if build_proc.returncode != 0 and "--offline" in combined and "unknown" in combined.lower():
+            build_proc = subprocess.run(
+                ["lake", "build", "Cslib"],
+                cwd=str(target_dir),
+                env=env,
+                capture_output=True,
+                text=True,
+                timeout=max(60.0, timeout_s - (time.perf_counter() - t0)),
+            )
+    except subprocess.TimeoutExpired:
+        return _fail(f"lake build Cslib timed out after {int(timeout_s)}s")
+    except FileNotFoundError:
+        return _fail("lake binary not found in PATH / ELAN_HOME")
+
+    if build_proc.returncode != 0:
+        return _fail(f"lake build Cslib failed: {(build_proc.stderr or build_proc.stdout).strip()[-400:]}")
+
+    # 6. Optionally adopt built Cslib .oleans into turbo-lean CAS.
+    if run_seed_oleans:
+        binary = find_turbo_lean_binary()
+        if binary:
+            try:
+                subprocess.run(
+                    [binary, "--no-telemetry", "seed-oleans", "--json", "--project-dir", str(target_dir)],
+                    cwd=str(target_dir),
+                    env=env,
+                    capture_output=True,
+                    text=True,
+                    timeout=min(300.0, timeout_s),
+                )
+            except Exception:
+                pass
+
+    oleans, sz = _measure_dir_oleans(target_dir / ".lake" / "build")
+    if oleans == 0:
+        return _fail("lake build Cslib completed but produced 0 .olean artifacts")
+
+    done_at = utcnow_iso()
+    upsert_base_pool(
+        t0_db_path,
+        {
+            "pool_key": pk,
+            "pool_kind": "cslib",
+            "lean_toolchain": tc_norm,
+            "mathlib_rev": resolved_mrev,
+            "cslib_rev": crev,
+            "pool_dir": str(target_dir),
+            "status": "ready",
+            "olean_count": oleans,
+            "size_bytes": sz,
+            "warmed_at_utc": done_at,
+            "last_used_at_utc": done_at,
+            "error_summary": "",
+        },
+    )
+    return {
+        "ok": True,
+        "pool_key": pk,
+        "pool_kind": "cslib",
+        "lean_toolchain": tc_norm,
+        "mathlib_rev": resolved_mrev,
+        "cslib_rev": crev,
+        "pool_dir": str(target_dir),
+        "status": "ready",
+        "cached": False,
+        "olean_count": oleans,
+        "size_bytes": sz,
         "elapsed_sec": round(time.perf_counter() - t0, 2),
     }
 

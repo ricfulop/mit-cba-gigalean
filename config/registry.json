@@ -85,7 +85,7 @@
       "proof_assistant": "lean4",
       "default_domain": "formalized-papers-general",
       "paper_style": "mit-cba-vbm",
-      "notes": "Verified Block Models (VBM): canonical v10 Lean 4.37.1 inference daemons (inference/v10/lean_v8/) and all 89 interactive VBM & MIT CBA Innovation demos (543 kernel-verified Lean 4.37.1 theorems in lean_demos/, live at https://vbm.gigalean.org)."
+      "notes": "Verified Block Models (VBM): canonical v10 Lean 4.37.1 inference daemons (inference/v10/lean_v8/), 89 standalone interactive demos (543 kernel-verified Lean 4.37.1 theorems in lean_demos/, live at https://vbm.gigalean.org), and 4 CSLib-backed CS verification demos (27 kernel-verified theorems in cslib_demos/)."
     },
     {
       "full_name": "leanprover-community/mathlib4",
@@ -3013,6 +3013,69 @@
       "proof_assistant": "lean4",
       "default_domain": "computer-science-verification",
       "notes": "Ryan Williams (rwilliamspbg-ops): Lean 4 formalization bridging causal lattice space and Mohawk epoch rotations with preserved safety properties (Apache-2.0)."
+    },
+    {
+      "full_name": "cslib-community/AlgoLib",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "CSLib Community algorithm design and complexity library built atop leanprover/cslib in Lean 4 (Apache-2.0)."
+    },
+    {
+      "full_name": "cslib-community/bignum",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "CSLib Community Lean 4 port of s2n-bignum verified cryptographic arithmetic routines (Apache-2.0)."
+    },
+    {
+      "full_name": "cslib-community/CSwL",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "CSLib Community Computational Semantics with Lean formalization library (Apache-2.0)."
+    },
+    {
+      "full_name": "cslib-community/alc",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "CSLib Community formalization of the ALC description logic in Lean 4 (Apache-2.0)."
+    },
+    {
+      "full_name": "strata-org/Strata-Boole",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "StrataBoole: CSLib Pillar 2 Boole intermediate verification language (IVL) dialect in Lean 4 with imperative specs, loop invariants, and SMT VC generation (Apache-2.0)."
+    },
+    {
+      "full_name": "strata-org/Strata-Python",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Strata-Python: Python-to-Strata/Boole formal verification frontend in Lean 4 (Apache-2.0)."
+    },
+    {
+      "full_name": "Shilun-Allan-Li/tcslib",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Lean 4 Theoretical Computer Science library complementing CSLib (Apache-2.0)."
+    },
+    {
+      "full_name": "gametheoryinlean/EconCSLib",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "information-game-theory",
+      "notes": "Lean 4 library and knowledge base for computational economics, auctions, and algorithmic game theory (Apache-2.0)."
+    },
+    {
+      "full_name": "trishullab/clever",
+      "tier": "ai-provers",
+      "proof_assistant": "lean4",
+      "default_domain": "ai-provers-benchmarks",
+      "notes": "CLEVER (Code Lean Evaluation for Verified End-to-end Reasoning): 161-task full-specification Lean 4 verified code generation benchmark (MIT)."
     }
   ],
   "auto_discover": [
@@ -3248,6 +3311,10 @@
         },
         {
           "org": "strata-org",
+          "min_stars": 0
+        },
+        {
+          "org": "cslib-community",
           "min_stars": 0
         },
         {

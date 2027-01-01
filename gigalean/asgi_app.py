@@ -32,7 +32,7 @@ from urllib.parse import parse_qs, unquote
 from .common import github_blob_url, raw_github_url, read_json, repo_slug, utcnow_iso, write_json
 from .decl_identity import is_commit, read_error
 from .lean_to_english import translate_declarations, translate_lean
-from .loogle_engine import StaleSnapshotError
+from .loogle_engine import StaleSnapshotError, parse_optional_bool
 from .mcp_server import (
     GigaLeanMCPCore,
     MCP_PROTOCOL_VERSION,
@@ -1226,6 +1226,8 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                         kind=payload.get("kind"),
                         exclude_private=bool(payload.get("exclude_private", True)),
                         prefer_mathlib=bool(payload.get("prefer_mathlib", True)),
+                        prefer_cslib=parse_optional_bool(payload.get("prefer_cslib")),
+                        lake_manifest=payload.get("lake_manifest"),
                         sorry_free=bool(payload.get("sorry_free", True)),
                         t0_only=bool(payload.get("t0_only", False)),
                         lean_version=payload.get("lean_version"),
@@ -1281,6 +1283,8 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                         repo=payload.get("repo"),
                         verified_only=bool(payload.get("verified_only", False)),
                         prefer_mathlib=bool(payload.get("prefer_mathlib", True)),
+                        prefer_cslib=parse_optional_bool(payload.get("prefer_cslib")),
+                        lake_manifest=payload.get("lake_manifest"),
                         exclude_private=bool(payload.get("exclude_private", True)),
                         sorry_free=bool(payload.get("sorry_free", True)),
                         t0_only=bool(payload.get("t0_only", False)),
@@ -1334,6 +1338,8 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                         domain=payload.get("domain"),
                         kind=payload.get("kind"),
                         prefer_mathlib=bool(payload.get("prefer_mathlib", True)),
+                        prefer_cslib=parse_optional_bool(payload.get("prefer_cslib")),
+                        lake_manifest=payload.get("lake_manifest"),
                         exclude_private=bool(payload.get("exclude_private", True)),
                         sorry_free=bool(payload.get("sorry_free", True)),
                         t0_only=bool(payload.get("t0_only", False)),
@@ -2353,6 +2359,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                     repo=q1("repo"),
                     verified_only=(q1("verified_only", "false") or "false").lower() in ("1", "true", "yes"),
                     prefer_mathlib=(q1("prefer_mathlib", "true") or "true").lower() not in ("0", "false", "no"),
+                    prefer_cslib=parse_optional_bool(q1("prefer_cslib")),
                     exclude_private=(q1("exclude_private", "true") or "true").lower() not in ("0", "false", "no"),
                     sorry_free=(q1("sorry_free", "true") or "true").lower() not in ("0", "false", "no", "off"),
                     t0_only=(q1("t0_only", "false") or "false").lower() in ("1", "true", "yes"),
@@ -2590,6 +2597,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
             deduplicate = (q1("deduplicate", "true") or "true").lower() not in ("0", "false", "no", "off")
             exclude_private = (q1("exclude_private", "0") or "0").lower() in ("1", "true", "yes")
             prefer_mathlib = (q1("prefer_mathlib", "0") or "0").lower() in ("1", "true", "yes")
+            prefer_cslib = parse_optional_bool(q1("prefer_cslib"))
             sorry_free = (q1("sorry_free", "true") or "true").lower() not in ("0", "false", "no", "off")
             t0_only = (q1("t0_only", "false") or "false").lower() in ("1", "true", "yes")
             res = await asyncio.to_thread(
@@ -2600,6 +2608,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 kind=q1("kind"),
                 exclude_private=exclude_private,
                 prefer_mathlib=prefer_mathlib,
+                prefer_cslib=prefer_cslib,
                 sorry_free=sorry_free,
                 t0_only=t0_only,
                 lean_version=q1("lean_version"),

@@ -13,9 +13,15 @@ from __future__ import annotations
 
 import re
 import time
+from pathlib import Path
 from typing import TYPE_CHECKING, Any, Sequence
 
-from .loogle_engine import StaleSnapshotError, is_mathlib_core_repo
+from .loogle_engine import (
+    StaleSnapshotError,
+    is_cslib_core_repo,
+    is_mathlib_core_repo,
+    resolve_prefer_cslib,
+)
 
 if TYPE_CHECKING:
     from .rlm_env import GigaLeanRLMEnv
@@ -116,7 +122,7 @@ _UNKNOWN_IDENT_RE = re.compile(
 _QUALIFIED_PUBLIC_RE = re.compile(
     r"\b(?:List|Nat|Int|Rat|Real|Complex|Array|String|Fin|Finset|Set|Option|Bool|Prod|Sum|Eq|And|Or|"
     r"Matrix|Polynomial|Multiset|Fintype|LinearMap|Submodule|MeasureTheory|Filter|Topology|Order|"
-    r"Group|Ring|Field|Algebra|CategoryTheory|Function|Rel|BitVec|ZMod|ENat|ENNReal|NNReal)"
+    r"Group|Ring|Field|Algebra|CategoryTheory|Function|Rel|BitVec|ZMod|ENat|ENNReal|NNReal|Cslib)"
     r"\.[A-Za-z_][A-Za-z0-9_.']*\b"
 )
 
@@ -190,20 +196,53 @@ def extract_missing_lemma_queries(
     return queries[:cap]
 
 
-def partition_mathlib_hits(hits: Sequence[dict[str, Any]]) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
-    """Split declaration hits into directly callable Mathlib/Lean core vs external reference hits."""
+def partition_foundation_hits(
+    hits: Sequence[dict[str, Any]],
+    *,
+    include_cslib: bool = False,
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    """Split declaration hits into directly callable foundation core vs external reference hits.
+
+    Always treats Lean 4 / Mathlib 4 core as directly callable; also includes canonical
+    `leanprover/cslib` when `include_cslib=True`.
+    """
     directly_callable: list[dict[str, Any]] = []
     external_reference: list[dict[str, Any]] = []
     for hit in hits:
-        is_core = hit.get("is_mathlib_core")
-        if is_core is None:
-            is_core = is_mathlib_core_repo(hit.get("repo"))
-        item = hit if "is_mathlib_core" in hit else {**hit, "is_mathlib_core": bool(is_core)}
-        if is_core:
+        is_mathlib = hit.get("is_mathlib_core")
+        if is_mathlib is None:
+            is_mathlib = is_mathlib_core_repo(hit.get("repo"))
+        is_cslib = hit.get("is_cslib_core")
+        if is_cslib is None:
+            is_cslib = is_cslib_core_repo(hit.get("repo"))
+        is_foundation = bool(is_mathlib) or (bool(include_cslib) and bool(is_cslib))
+        if (
+            "is_mathlib_core" in hit
+            and "is_cslib_core" in hit
+            and hit.get("is_foundation_core") == is_foundation
+        ):
+            item = hit
+        else:
+            item = {
+                **hit,
+                "is_mathlib_core": bool(is_mathlib),
+                "is_cslib_core": bool(is_cslib),
+                "is_foundation_core": bool(is_foundation),
+            }
+        if is_foundation:
             directly_callable.append(item)
         else:
             external_reference.append(item)
     return directly_callable, external_reference
+
+
+def partition_mathlib_hits(
+    hits: Sequence[dict[str, Any]],
+    *,
+    include_cslib: bool = False,
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    """Split declaration hits into directly callable foundation core vs external reference hits."""
+    return partition_foundation_hits(hits, include_cslib=include_cslib)
 
 
 def hybrid_search(
@@ -214,6 +253,8 @@ def hybrid_search(
     repo: str | None = None,
     verified_only: bool = False,
     prefer_mathlib: bool = True,
+    prefer_cslib: bool | None = None,
+    lake_manifest: str | Path | dict[str, Any] | None = None,
     exclude_private: bool = True,
     sorry_free: bool = True,
     t0_only: bool = False,
@@ -232,6 +273,15 @@ def hybrid_search(
     eff_limit = max(1, min(100, int(limit)))
     eff_paper_limit = max(1, min(50, int(paper_limit)))
     eff_prefer_mathlib = bool(prefer_mathlib) and not bool(repo)
+    eff_prefer_cslib = (
+        resolve_prefer_cslib(
+            prefer_cslib,
+            domain=domain,
+            lake_manifest=lake_manifest,
+            goal_statement=q,
+        )
+        and not bool(repo)
+    )
 
     t0 = time.monotonic()
     db_ms = 0.0
@@ -247,6 +297,8 @@ def hybrid_search(
         domain=domain,
         exclude_private=bool(exclude_private),
         prefer_mathlib=eff_prefer_mathlib,
+        prefer_cslib=eff_prefer_cslib,
+        lake_manifest=lake_manifest,
         sorry_free=bool(sorry_free),
         t0_only=bool(t0_only),
         lean_version=lean_version,
@@ -262,10 +314,13 @@ def hybrid_search(
             h
             for h in decls
             if h.get("is_mathlib_core")
+            or h.get("is_cslib_core")
             or h.get("trust_level") in ("verified_core", "curated")
             or h.get("sorry_free") is True
         ]
-    directly_callable, external_reference = partition_mathlib_hits(decls)
+    directly_callable, external_reference = partition_foundation_hits(decls, include_cslib=eff_prefer_cslib)
+    mathlib_core_count = sum(1 for h in directly_callable if h.get("is_mathlib_core"))
+    cslib_core_count = sum(1 for h in directly_callable if h.get("is_cslib_core"))
 
     modules: list[dict[str, Any]] = []
     try:
@@ -304,6 +359,7 @@ def hybrid_search(
         "query": q,
         "snapshot_id": active_snapshot,
         "prefer_mathlib": eff_prefer_mathlib,
+        "prefer_cslib": eff_prefer_cslib,
         "exclude_private": bool(exclude_private),
         "sorry_free": bool(sorry_free),
         "t0_only": bool(t0_only),
@@ -312,7 +368,9 @@ def hybrid_search(
         "external_reference": external_reference,
         "modules": modules,
         "papers": papers,
-        "mathlib_core_count": len(directly_callable),
+        "mathlib_core_count": mathlib_core_count,
+        "cslib_core_count": cslib_core_count,
+        "foundation_core_count": len(directly_callable),
         "external_count": len(external_reference),
         "module_count": len(modules),
         "paper_count": len(papers),
@@ -333,6 +391,8 @@ def subgoal_retrieve(
     domain: str | None = None,
     kind: str | None = None,
     prefer_mathlib: bool = True,
+    prefer_cslib: bool | None = None,
+    lake_manifest: str | Path | dict[str, Any] | None = None,
     exclude_private: bool = True,
     sorry_free: bool = True,
     t0_only: bool = False,
@@ -354,6 +414,17 @@ def subgoal_retrieve(
         explicit_queries=queries or (),
     )
     eff_prefer_mathlib = bool(prefer_mathlib) and not bool(repo)
+    eff_prefer_cslib = (
+        resolve_prefer_cslib(
+            prefer_cslib,
+            domain=domain,
+            lake_manifest=lake_manifest,
+            failed_code=failed_code,
+            goal_statement=goal_statement,
+            diagnostic=diagnostic,
+        )
+        and not bool(repo)
+    )
     if not extracted:
         active_snapshot = env.snapshot_id()
         if snapshot_id and active_snapshot and snapshot_id != active_snapshot:
@@ -366,6 +437,7 @@ def subgoal_retrieve(
             "generated_queries": [],
             "query_count": 0,
             "prefer_mathlib": eff_prefer_mathlib,
+            "prefer_cslib": eff_prefer_cslib,
             "exclude_private": bool(exclude_private),
             "sorry_free": bool(sorry_free),
             "t0_only": bool(t0_only),
@@ -374,6 +446,8 @@ def subgoal_retrieve(
             "merged_hits": [],
             "merged_count": 0,
             "mathlib_core_count": 0,
+            "cslib_core_count": 0,
+            "foundation_core_count": 0,
             "external_count": 0,
             "results": [],
             "db_ms": 0.0,
@@ -386,6 +460,8 @@ def subgoal_retrieve(
         kind=kind,
         exclude_private=bool(exclude_private),
         prefer_mathlib=eff_prefer_mathlib,
+        prefer_cslib=eff_prefer_cslib,
+        lake_manifest=lake_manifest,
         sorry_free=bool(sorry_free),
         t0_only=bool(t0_only),
         lean_version=lean_version,
@@ -397,12 +473,17 @@ def subgoal_retrieve(
         timing_out=timing_out,
     )
     merged_hits = list(batch.get("merged_hits") or [])
-    directly_callable, external_reference = partition_mathlib_hits(merged_hits)
+    directly_callable, external_reference = partition_foundation_hits(merged_hits, include_cslib=eff_prefer_cslib)
+    mathlib_core_count = sum(1 for h in directly_callable if h.get("is_mathlib_core"))
+    cslib_core_count = sum(1 for h in directly_callable if h.get("is_cslib_core"))
     return {
         **batch,
         "generated_queries": extracted,
+        "prefer_cslib": eff_prefer_cslib,
         "directly_callable": directly_callable,
         "external_reference": external_reference,
-        "mathlib_core_count": len(directly_callable),
+        "mathlib_core_count": mathlib_core_count,
+        "cslib_core_count": cslib_core_count,
+        "foundation_core_count": len(directly_callable),
         "external_count": len(external_reference),
     }

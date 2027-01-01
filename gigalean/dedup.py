@@ -88,6 +88,7 @@ _CORE_REPOS: frozenset[str] = frozenset(
         "leanprover-community/qq",
         "leanprover-community/importgraph",
         "leanprover-community/proofwidgets4",
+        "leanprover/cslib",
     }
 )
 
@@ -302,7 +303,11 @@ def _provenance_rank(
     """Rank canonical owner among duplicate declarations: core > curated > community, non-mirror, sorry-free."""
     repo = str(hit.get("repo") or "")
     rm = (repo_meta or {}).get(repo) or {}
-    is_core = 0 if (repo.lower() in _CORE_REPOS or bool(hit.get("is_mathlib_core"))) else 1
+    is_core = 0 if (
+        repo.lower() in _CORE_REPOS
+        or bool(hit.get("is_mathlib_core"))
+        or bool(hit.get("is_cslib_core"))
+    ) else 1
     tl = str(rm.get("trust_level") or ("verified_core" if is_core == 0 else "community"))
     tl_rank = _TRUST_RANK.get(tl, 2)
     is_mirror = 1 if (mirror_repos and repo in mirror_repos) else 0

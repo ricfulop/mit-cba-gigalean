@@ -37,12 +37,24 @@ _TYPE_WORDS: dict[str, str] = {
     "Bool": "Boolean values",
     "String": "strings",
     "Unit": "the unit type",
+    "Cslib.LTS": "labelled transition systems",
+    "LTS": "labelled transition systems",
+    "Cslib.Automata.DA.FinAcc": "deterministic finite-acceptance automata",
+    "DA.FinAcc": "deterministic finite-acceptance automata",
+    "Cslib.CCS.Process": "CCS processes",
+    "CCS.Process": "CCS processes",
+    "Cslib.CCS.Act": "CCS actions",
+    "CCS.Act": "CCS actions",
+    "Cslib.TimeM": "time-instrumented computations",
+    "TimeM": "time-instrumented computations",
 }
 
 _ATOM_WORDS: dict[str, str] = {
     "Complex.I": "the imaginary unit i",
     "Real.pi": "pi (π)",
     "Complex.pi": "‹Complex.pi›",
+    "CCS.Act.τ": "the internal (silent) CCS action τ",
+    "Act.τ": "the internal (silent) CCS action τ",
 }
 
 _FUNC_WORDS: dict[str, str] = {
@@ -55,6 +67,14 @@ _FUNC_WORDS: dict[str, str] = {
     "Real.sqrt": "the real square root",
     "Complex.conj": "complex conjugation",
     "Complex.abs": "complex absolute value",
+    "Cslib.TimeM.ret": "the return value",
+    "TimeM.ret": "the return value",
+    "Cslib.TimeM.time": "the step-count time cost",
+    "TimeM.time": "the step-count time cost",
+    "Cslib.TimeM.pure": "the zero-cost pure computation",
+    "TimeM.pure": "the zero-cost pure computation",
+    "Cslib.Automata.DA.run": "the deterministic automaton run",
+    "DA.run": "the deterministic automaton run",
 }
 
 _REL_OPS = ("≤", "≥", "≠", "∈", "∉", "⊆", "⊂", "∣", "<=", ">=", "!=", "=", "<", ">")
@@ -243,8 +263,129 @@ def _exact(s: str) -> str:
     return "‹" + re.sub(r"\s+", " ", s.strip()) + "›"
 
 
+def _split_app_tokens(s: str) -> list[str]:
+    """Split a Lean application expression into top-level whitespace-delimited tokens."""
+    tokens: list[str] = []
+    buf: list[str] = []
+    stack: list[str] = []
+    quote = False
+    i = 0
+    n = len(s)
+    while i < n:
+        c = s[i]
+        if quote:
+            buf.append(c)
+            if c == "\\" and i + 1 < n:
+                buf.append(s[i + 1])
+                i += 2
+                continue
+            if c == '"':
+                quote = False
+            i += 1
+            continue
+        if c == '"':
+            quote = True
+            buf.append(c)
+            i += 1
+            continue
+        if c in _OPEN_DELIMS:
+            stack.append(c)
+            buf.append(c)
+            i += 1
+            continue
+        if c in _CLOSE_DELIMS:
+            if stack:
+                stack.pop()
+            buf.append(c)
+            i += 1
+            continue
+        if not stack and c.isspace():
+            if buf:
+                tokens.append("".join(buf))
+                buf = []
+            i += 1
+            continue
+        buf.append(c)
+        i += 1
+    if buf:
+        tokens.append("".join(buf))
+    return tokens
+
+
+_CSLIB_BISIM_INFIX_RE = re.compile(r"^(.+?)\s+(~|≈)\[([^\]]+)\]\s+(.+)$", re.UNICODE)
+
+
+def _cslib_predicate_reading(s: str) -> str | None:
+    """Deterministically render canonical CSLib operational-semantics and automata predicates."""
+    m_bisim = _CSLIB_BISIM_INFIX_RE.fullmatch(s)
+    if m_bisim:
+        lhs, op, lts_spec, rhs = (g.strip() for g in m_bisim.groups())
+        if lhs and rhs and lts_spec:
+            rel_word = "is bisimilar to" if op == "~" else "is weakly bisimilar to"
+            return f"{_exact(lhs)} {rel_word} {_exact(rhs)} under LTS {_exact(lts_spec)}"
+
+    toks = _split_app_tokens(s)
+    if len(toks) < 2:
+        return None
+    head, args = toks[0], toks[1:]
+
+    if head in ("Cslib.LTS.IsBisimulation", "LTS.IsBisimulation", "IsBisimulation") and len(args) == 3:
+        return f"relation {_exact(args[2])} is a bisimulation between LTS {_exact(args[0])} and LTS {_exact(args[1])}"
+    if head in ("Cslib.LTS.IsWeakBisimulation", "LTS.IsWeakBisimulation", "IsWeakBisimulation") and len(args) == 3:
+        return f"relation {_exact(args[2])} is a weak bisimulation between LTS {_exact(args[0])} and LTS {_exact(args[1])}"
+    if head in ("Cslib.LTS.Bisimilarity", "LTS.Bisimilarity", "Bisimilarity") and len(args) == 4:
+        return f"state {_exact(args[2])} is bisimilar to state {_exact(args[3])} across LTS {_exact(args[0])} and LTS {_exact(args[1])}"
+    if head in ("Cslib.LTS.WeakBisimilarity", "LTS.WeakBisimilarity", "WeakBisimilarity") and len(args) == 4:
+        return f"state {_exact(args[2])} is weakly bisimilar to state {_exact(args[3])} across LTS {_exact(args[0])} and LTS {_exact(args[1])}"
+    if head in ("Cslib.LTS.TraceEq", "LTS.TraceEq", "TraceEq") and len(args) == 4:
+        return f"state {_exact(args[2])} is trace-equivalent to state {_exact(args[3])} across LTS {_exact(args[0])} and LTS {_exact(args[1])}"
+    if head in ("Cslib.LTS.IsTerminal", "LTS.IsTerminal", "IsTerminal") and len(args) == 2:
+        return f"state {_exact(args[1])} is terminal (has no outgoing transitions) in LTS {_exact(args[0])}"
+    if head.endswith(".IsTerminal") and len(args) == 1:
+        lts = head[: -len(".IsTerminal")]
+        return f"state {_exact(args[0])} is terminal (has no outgoing transitions) in LTS {_exact(lts)}"
+    if head in ("Cslib.LTS.MTr", "LTS.MTr", "MTr") and len(args) == 4:
+        return f"state {_exact(args[1])} transitions along trace {_exact(args[2])} to state {_exact(args[3])} in LTS {_exact(args[0])}"
+    if head.endswith(".MTr") and len(args) == 3:
+        lts = head[: -len(".MTr")]
+        return f"state {_exact(args[0])} transitions along trace {_exact(args[1])} to state {_exact(args[2])} in LTS {_exact(lts)}"
+    if head in ("Cslib.LTS.Tr", "LTS.Tr") and len(args) == 4:
+        return f"state {_exact(args[1])} transitions via {_exact(args[2])} to state {_exact(args[3])} in LTS {_exact(args[0])}"
+    if head in ("Cslib.CCS.Tr", "CCS.Tr") and len(args) == 3:
+        return f"CCS process {_exact(args[0])} transitions via {_exact(args[1])} to {_exact(args[2])}"
+    if head.endswith(".Tr") and len(args) == 3:
+        lts = head[: -len(".Tr")]
+        return f"state {_exact(args[0])} transitions via {_exact(args[1])} to state {_exact(args[2])} in LTS {_exact(lts)}"
+    if head in ("Cslib.CCS.Terminated", "CCS.Terminated") and len(args) == 1:
+        return f"CCS process {_exact(args[0])} is terminated"
+    if head in (
+        "Cslib.Automata.Acceptor.Accepts",
+        "Cslib.Automata.DA.FinAcc.Accepts",
+        "Acceptor.Accepts",
+        "DA.FinAcc.Accepts",
+    ) and len(args) == 2:
+        return f"automaton {_exact(args[0])} accepts input {_exact(args[1])}"
+    if head.endswith(".Accepts") and len(args) == 1:
+        aut = head[: -len(".Accepts")]
+        return f"automaton {_exact(aut)} accepts input {_exact(args[0])}"
+    return None
+
+
 def _type_words(t: str) -> str:
-    return _TYPE_WORDS.get(t, f"the Lean type {_exact(t)}")
+    if t in _TYPE_WORDS:
+        return _TYPE_WORDS[t]
+    toks = _split_app_tokens(t.strip())
+    if len(toks) == 3 and toks[0] in ("Cslib.LTS", "LTS"):
+        return f"labelled transition systems over {_exact(toks[1])} with labels {_exact(toks[2])}"
+    if len(toks) == 3 and toks[0] in ("Cslib.Automata.DA.FinAcc", "DA.FinAcc"):
+        return f"deterministic finite-acceptance automata over states {_exact(toks[1])} and alphabet {_exact(toks[2])}"
+    if len(toks) == 2 and toks[0] in ("Cslib.TimeM", "TimeM"):
+        return f"time-instrumented computations returning {_exact(toks[1])}"
+    if len(toks) == 3 and toks[0] in ("Cslib.CCS.Process", "CCS.Process"):
+        return f"CCS processes over channel names {_exact(toks[1])} and constants {_exact(toks[2])}"
+    if len(toks) == 2 and toks[0] in ("Cslib.CCS.Act", "CCS.Act"):
+        return f"CCS actions over channel names {_exact(toks[1])}"
+    return f"the Lean type {_exact(t)}"
 
 
 def _split_binder(raw: str, delim: str) -> dict[str, Any]:
@@ -414,6 +555,9 @@ def translate_lean(
         pm = _PRIME_RE.fullmatch(s)
         if pm:
             return f"{_exact(pm.group(1))} is a prime natural number"
+        cslib_reading = _cslib_predicate_reading(s)
+        if cslib_reading is not None:
+            return cslib_reading
         _add_note("Unexpanded Lean predicates and expressions are retained in ‹source notation›.")
         return f"{_exact(s)} holds"
 
@@ -424,6 +568,8 @@ def translate_lean(
         if not b["type"]:
             return f"Let {names} be inferred by Lean."
         ty = _strip_parens(b["type"])
+        if _cslib_predicate_reading(ty) is not None:
+            return f"Assume ({_render(ty)}) (named {names})."
         if (
             _top(ty, ["↔", "→", "∨", "∧", "≤", "≥", "≠", "∈", "∉", "⊆", "⊂", "∣", "=", "<", ">"]) is not None
             and not re.match(r"^(?:Type|Sort)\b", ty)

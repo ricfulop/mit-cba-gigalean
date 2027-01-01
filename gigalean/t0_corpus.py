@@ -64,7 +64,7 @@ from .t0_verifier import (
     normalize_toolchain_id,
     resolve_t0_state_dir,
 )
-from .t3_audit import audit_repo_directory, resolve_t3_db_path
+from .t3_audit import audit_repo_directory, parse_lake_manifest, resolve_t3_db_path
 
 T0_RECEIPTS_SCHEMA_VERSION = 1
 
@@ -82,10 +82,22 @@ VALID_T0_STATUSES: frozenset[str] = frozenset(
 
 
 def make_pool_key(lean_toolchain: str | None, mathlib_rev: str | None) -> str:
-    """Build canonical pool key `<normalized_toolchain>|<mathlib_rev or ''>`."""
+    """Build canonical Mathlib pool key `<normalized_toolchain>|<mathlib_rev or ''>`."""
     tc = normalize_toolchain_id(lean_toolchain) if (lean_toolchain or "").strip() else ""
     rev = (mathlib_rev or "").strip().lower()
     return f"{tc}|{rev}"
+
+
+def make_cslib_pool_key(
+    lean_toolchain: str | None,
+    mathlib_rev: str | None,
+    cslib_rev: str | None,
+) -> str:
+    """Build canonical CSLib overlay pool key `<normalized_toolchain>|<mathlib_rev>|cslib:<cslib_rev>`."""
+    tc = normalize_toolchain_id(lean_toolchain) if (lean_toolchain or "").strip() else ""
+    mrev = (mathlib_rev or "").strip().lower()
+    crev = (cslib_rev or "").strip().lower()
+    return f"{tc}|{mrev}|cslib:{crev}"
 
 
 # Only official upstream Lean 4 releases/RCs may be auto-installed on ephemeral Spot workers.
@@ -223,6 +235,65 @@ def _should_fallback_to_lane2(error_text: str) -> bool:
     if "CI Hygiene & Axiom Gate FAILED" in txt:
         return False
     return any(marker in txt for marker in _LANE1_FALLBACK_MARKERS)
+
+
+def _extract_project_cslib_rev(proj_dir: Path, proj_meta: dict[str, Any]) -> str | None:
+    """Resolve pinned `cslib` commit SHA from project audit metadata or `lake-manifest.json`."""
+    direct = str(proj_meta.get("cslib_rev") or "").strip()
+    if direct:
+        return direct
+    for dep in proj_meta.get("deps") or []:
+        if not isinstance(dep, dict):
+            continue
+        nl = str(dep.get("name") or "").strip().lower()
+        url_l = str(dep.get("url") or "").strip().lower().rstrip("/")
+        rev = str(dep.get("rev") or "").strip()
+        if rev and (
+            nl == "cslib"
+            or url_l.endswith("github.com/leanprover/cslib")
+            or url_l.endswith("github.com/leanprover/cslib.git")
+        ):
+            return rev
+    manifest_p = proj_dir / "lake-manifest.json"
+    if manifest_p.is_file():
+        try:
+            parsed = parse_lake_manifest(manifest_p.read_text(encoding="utf-8", errors="replace"))
+            crev = str(parsed.get("cslib_rev") or "").strip()
+            if crev:
+                return crev
+        except OSError:
+            pass
+    return None
+
+
+def _project_uses_cslib(proj_dir: Path, proj_meta: dict[str, Any], files: list[dict[str, Any]]) -> bool:
+    if _extract_project_cslib_rev(proj_dir, proj_meta):
+        return True
+    for dep in proj_meta.get("declared_deps") or []:
+        if str(dep).strip().lower() == "cslib":
+            return True
+    for lf_name in ("lakefile.toml", "lakefile.lean", "lake-manifest.json"):
+        lf = proj_dir / lf_name
+        if lf.is_file():
+            try:
+                txt = lf.read_text(encoding="utf-8", errors="replace").lower()
+                if "cslib" in txt:
+                    return True
+            except OSError:
+                pass
+    pr_norm = str(proj_meta.get("project_root") or "").replace("\\", "/").strip("/")
+    for f in files[:25]:
+        rel_in_proj = _project_rel_path(str(f.get("path") or ""), pr_norm)
+        fp = proj_dir / rel_in_proj
+        if not fp.is_file():
+            continue
+        try:
+            head = fp.read_text(encoding="utf-8", errors="replace")[:4096]
+            if re.search(r"^\s*(?:public\s+)?import\s+Cslib(?:\.|\s|$)", head, re.MULTILINE):
+                return True
+        except OSError:
+            pass
+    return False
 
 
 def _project_uses_mathlib(proj_dir: Path, proj_meta: dict[str, Any], files: list[dict[str, Any]]) -> bool:
@@ -728,6 +799,8 @@ def init_t0_receipts_db(db_path: Path) -> Path:
                 pool_key TEXT PRIMARY KEY,
                 lean_toolchain TEXT NOT NULL,
                 mathlib_rev TEXT,
+                pool_kind TEXT NOT NULL DEFAULT 'mathlib',
+                cslib_rev TEXT,
                 pool_dir TEXT NOT NULL,
                 status TEXT NOT NULL,
                 olean_count INTEGER NOT NULL DEFAULT 0,
@@ -754,6 +827,14 @@ def init_t0_receipts_db(db_path: Path) -> Path:
             CREATE INDEX IF NOT EXISTS idx_t0_pools_status_tc
                 ON t0_base_pools(status, lean_toolchain, mathlib_rev);
             """
+        )
+        pool_cols = {str(r[1]) for r in conn.execute("PRAGMA table_info(t0_base_pools)").fetchall()}
+        if "pool_kind" not in pool_cols:
+            conn.execute("ALTER TABLE t0_base_pools ADD COLUMN pool_kind TEXT NOT NULL DEFAULT 'mathlib'")
+        if "cslib_rev" not in pool_cols:
+            conn.execute("ALTER TABLE t0_base_pools ADD COLUMN cslib_rev TEXT")
+        conn.execute(
+            "CREATE INDEX IF NOT EXISTS idx_t0_pools_cslib ON t0_base_pools(status, pool_kind, lean_toolchain, cslib_rev)"
         )
         now = utcnow_iso()
         conn.execute(
@@ -1025,25 +1106,30 @@ def record_project_run(db_path: Path, run: dict[str, Any]) -> None:
 
 
 def upsert_base_pool(db_path: Path, pool: dict[str, Any]) -> None:
-    """Record or update a pre-warmed (lean_toolchain, mathlib_rev) .olean base pool."""
+    """Record or update a pre-warmed Mathlib or CSLib `.olean` base/overlay pool."""
     db_path = init_t0_receipts_db(db_path)
     now = utcnow_iso()
     tc = str(pool.get("lean_toolchain") or "")
     mrev = pool.get("mathlib_rev") or None
-    pkey = str(pool.get("pool_key") or make_pool_key(tc, mrev))
+    crev = (str(pool.get("cslib_rev") or "").strip() or None)
+    pkind = str(pool.get("pool_kind") or ("cslib" if crev else "mathlib")).strip().lower() or "mathlib"
+    default_key = make_cslib_pool_key(tc, mrev, crev) if crev else make_pool_key(tc, mrev)
+    pkey = str(pool.get("pool_key") or default_key)
     conn = _connect_rw(db_path)
     try:
         conn.execute(
             """
             INSERT OR REPLACE INTO t0_base_pools (
-                pool_key, lean_toolchain, mathlib_rev, pool_dir, status,
+                pool_key, lean_toolchain, mathlib_rev, pool_kind, cslib_rev, pool_dir, status,
                 olean_count, size_bytes, warmed_at_utc, last_used_at_utc, error_summary
-            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
             """,
             (
                 pkey,
                 tc,
                 mrev,
+                pkind,
+                crev,
                 str(pool.get("pool_dir") or ""),
                 str(pool.get("status") or "ready"),
                 int(pool.get("olean_count") or 0),
@@ -1193,7 +1279,7 @@ def query_file_t0(t3_db_path: Path, t0_db_path: Path, repo: str, path: str) -> d
 
 
 def list_base_pools(t0_db_path: Path) -> list[dict[str, Any]]:
-    """Return all recorded (lean_toolchain, mathlib_rev) .olean base pools."""
+    """Return all recorded Mathlib and CSLib `.olean` base/overlay pools."""
     t0_db_path = Path(t0_db_path)
     if not t0_db_path.is_file():
         return []
@@ -1202,10 +1288,13 @@ def list_base_pools(t0_db_path: Path) -> list[dict[str, Any]]:
     except sqlite3.Error:
         return []
     try:
+        cols = {str(c[1]) for c in conn.execute("PRAGMA table_info(t0_base_pools)").fetchall()}
+        kind_col = "COALESCE(pool_kind, 'mathlib')" if "pool_kind" in cols else "'mathlib'"
+        cslib_col = "cslib_rev" if "cslib_rev" in cols else "NULL"
         rows = conn.execute(
-            """
+            f"""
             SELECT
-                pool_key, lean_toolchain, mathlib_rev, pool_dir, status,
+                pool_key, lean_toolchain, mathlib_rev, {kind_col}, {cslib_col}, pool_dir, status,
                 olean_count, size_bytes, warmed_at_utc, last_used_at_utc, error_summary
             FROM t0_base_pools
             ORDER BY CASE status WHEN 'ready' THEN 0 WHEN 'warming' THEN 1 ELSE 2 END,
@@ -1217,13 +1306,15 @@ def list_base_pools(t0_db_path: Path) -> list[dict[str, Any]]:
                 "pool_key": str(r[0]),
                 "lean_toolchain": str(r[1]),
                 "mathlib_rev": r[2],
-                "pool_dir": str(r[3]),
-                "status": str(r[4]),
-                "olean_count": int(r[5] or 0),
-                "size_bytes": int(r[6] or 0),
-                "warmed_at_utc": str(r[7] or ""),
-                "last_used_at_utc": str(r[8] or ""),
-                "error_summary": str(r[9] or ""),
+                "pool_kind": str(r[3] or "mathlib"),
+                "cslib_rev": r[4],
+                "pool_dir": str(r[5]),
+                "status": str(r[6]),
+                "olean_count": int(r[7] or 0),
+                "size_bytes": int(r[8] or 0),
+                "warmed_at_utc": str(r[9] or ""),
+                "last_used_at_utc": str(r[10] or ""),
+                "error_summary": str(r[11] or ""),
             }
             for r in rows
         ]
@@ -1968,6 +2059,9 @@ def select_unverified_t0_work_queue(
                 except sqlite3.Error:
                     break
 
+        lp_cols = {str(c[1]) for c in conn.execute("PRAGMA table_info(lake_projects)").fetchall()}
+        cslib_col = "lp.cslib_rev" if "cslib_rev" in lp_cols else "NULL AS cslib_rev"
+
         where = ["lp.lakefile_alert = 0", "COALESCE(lp.lean_toolchain, '') != ''", "f.t0_eligible = 1"]
         params: list[Any] = []
         if toolchain:
@@ -1983,6 +2077,7 @@ def select_unverified_t0_work_queue(
                     lp.lean_toolchain,
                     lp.mathlib_rev,
                     lp.batteries_rev,
+                    {cslib_col},
                     lp.manifest_deps_hash,
                     lp.head_sha,
                     lp.lean_file_count,
@@ -2007,6 +2102,7 @@ def select_unverified_t0_work_queue(
                     lp.lean_toolchain,
                     lp.mathlib_rev,
                     lp.batteries_rev,
+                    {cslib_col},
                     lp.manifest_deps_hash,
                     lp.head_sha,
                     lp.lean_file_count,
@@ -2026,6 +2122,11 @@ def select_unverified_t0_work_queue(
         if has_t0:
             conn.execute("DETACH DATABASE t0db")
 
+        # Rank projects:
+        #   1. 4-lane priority (hot search hits -> verified_core/curated/papers -> small repos -> large)
+        #   2. Already-warmed pool (or mathlib/cslib-free Lane 1) first when prefer_warmed_pools=True
+        #   3. Larger shared pool size first (maximizes base-pool amortization)
+        #   4. Highest unverified_unique_cones count
         pool_totals: dict[str, int] = {}
         items: list[dict[str, Any]] = []
         for r in raw_rows:
@@ -2038,12 +2139,16 @@ def select_unverified_t0_work_queue(
             repo_name = str(r[0])
             proj_root = str(r[1] or "")
             mrev = r[4] or None
+            crev = (str(r[6]).strip() or None) if r[6] else None
             pk = make_pool_key(tc, mrev)
-            is_mathlib_free = mrev is None
+            cslib_pk = make_cslib_pool_key(tc, mrev, crev) if crev else None
+            is_mathlib_free = mrev is None and crev is None
             pool_ready = (pk in ready_keys) or is_mathlib_free
-            lean_file_count = int(r[8] or 0)
-            unv_cones = int(r[11] or 0)
-            pool_totals[pk] = pool_totals.get(pk, 0) + unv_cones
+            cslib_pool_ready = (cslib_pk in ready_keys) if cslib_pk else False
+            lean_file_count = int(r[9] or 0)
+            unv_cones = int(r[12] or 0)
+            affinity_key = cslib_pk or pk
+            pool_totals[affinity_key] = pool_totals.get(affinity_key, 0) + unv_cones
 
             # Determine 4-lane priority
             hot_hits = int(hot_project_hits.get((repo_name, proj_root), 0))
@@ -2064,7 +2169,6 @@ def select_unverified_t0_work_queue(
 
             if priority_lane is not None and p_lane != int(priority_lane):
                 continue
-
             items.append(
                 {
                     "repo": repo_name,
@@ -2073,15 +2177,18 @@ def select_unverified_t0_work_queue(
                     "lean_toolchain": tc,
                     "mathlib_rev": mrev,
                     "batteries_rev": r[5] or None,
-                    "manifest_deps_hash": str(r[6] or ""),
-                    "head_sha": str(r[7] or ""),
+                    "cslib_rev": crev,
+                    "manifest_deps_hash": str(r[7] or ""),
+                    "head_sha": str(r[8] or ""),
                     "lean_file_count": lean_file_count,
-                    "t0_eligible_files": int(r[9] or 0),
-                    "unverified_files": int(r[10] or 0),
+                    "t0_eligible_files": int(r[10] or 0),
+                    "unverified_files": int(r[11] or 0),
                     "unverified_unique_cones": unv_cones,
                     "pool_key": pk,
                     "pool_ready": pool_ready,
-                    "lane": "lane1_lake" if is_mathlib_free else "lane2_mathlib",
+                    "cslib_pool_key": cslib_pk,
+                    "cslib_pool_ready": cslib_pool_ready,
+                    "lane": "lane2_cslib" if crev else ("lane1_lake" if is_mathlib_free else "lane2_mathlib"),
                     "priority_lane": p_lane,
                     "priority_label": PRIORITY_LANE_LABELS.get(p_lane, f"lane{p_lane}"),
                     "hot_hit_count": hot_hits,
@@ -2090,12 +2197,21 @@ def select_unverified_t0_work_queue(
                 }
             )
 
+        def _warm_rank(x: dict[str, Any]) -> int:
+            if not prefer_warmed_pools:
+                return 0
+            if x.get("cslib_rev"):
+                if x["cslib_pool_ready"]:
+                    return 0
+                return 1 if x["pool_ready"] else 2
+            return 0 if x["pool_ready"] else 2
+
         items.sort(
             key=lambda x: (
                 x["priority_lane"],
                 -x["hot_hit_count"] if x["priority_lane"] == 0 else 0,
-                0 if (prefer_warmed_pools and x["pool_ready"]) else 1,
-                -pool_totals.get(x["pool_key"], 0),
+                _warm_rank(x),
+                -pool_totals.get(str(x.get("cslib_pool_key") or x["pool_key"]), 0),
                 -x["unverified_unique_cones"],
                 -x["unverified_files"],
                 x["repo"],
@@ -2193,9 +2309,12 @@ def verify_lake_project_t0(
     ineligible_files = [f for f in proj_files if not f.get("t0_eligible")]
 
     uses_mathlib = _project_uses_mathlib(proj_dir, proj_meta, proj_files)
+    is_self_cslib = full_name.strip().lower() == "leanprover/cslib"
+    effective_crev: str | None = None if is_self_cslib else _extract_project_cslib_rev(proj_dir, proj_meta)
+    uses_cslib = (not is_self_cslib) and _project_uses_cslib(proj_dir, proj_meta, proj_files)
     effective_mrev: str | None = mrev
     pkey = make_pool_key(tc_norm, effective_mrev)
-    lane = "lane2_mathlib" if uses_mathlib else "lane1_lake"
+    lane = "lane2_cslib" if uses_cslib else ("lane2_mathlib" if uses_mathlib else "lane1_lake")
 
     def _finish(
         status: str,
@@ -2205,6 +2324,7 @@ def verify_lake_project_t0(
         rejected_cnt: int = 0,
         failed_cnt: int = 0,
         pool_hit: bool = False,
+        cslib_pool_hit: bool = False,
         receipt_blake3: str = "",
         error_summary: str = "",
         receipts_written: list[dict[str, Any]] | None = None,
@@ -2214,12 +2334,18 @@ def verify_lake_project_t0(
     ) -> dict[str, Any]:
         elapsed_sec = round(time.perf_counter() - t_start, 3)
         eff_lane = lane_override or lane
+        eff_pool_key = (
+            make_cslib_pool_key(tc_norm, effective_mrev, effective_crev)
+            if (cslib_pool_hit and effective_crev)
+            else make_pool_key(tc_norm, effective_mrev)
+        )
         run_rec = {
             "repo": full_name,
             "project_root": pr_norm,
             "head_sha": eff_sha,
             "lean_toolchain": tc_norm,
             "mathlib_rev": effective_mrev,
+            "cslib_rev": effective_crev,
             "lane": eff_lane,
             "status": status,
             "files_eligible": len(eligible_files),
@@ -2227,8 +2353,9 @@ def verify_lake_project_t0(
             "files_verified": verified_cnt,
             "files_rejected": rejected_cnt,
             "files_failed": failed_cnt,
-            "pool_key": make_pool_key(tc_norm, effective_mrev),
+            "pool_key": eff_pool_key,
             "pool_hit": pool_hit,
+            "cslib_pool_hit": cslib_pool_hit,
             "elapsed_sec": elapsed_sec,
             "worker_id": worker_label,
             "receipt_blake3": receipt_blake3,
@@ -2313,6 +2440,7 @@ def verify_lake_project_t0(
         inherited_tc_created = True
 
     pool_hit = False
+    cslib_pool_hit = False
 
     def _run_lane2_kernel_bwrap(
         *,
@@ -2320,12 +2448,14 @@ def verify_lake_project_t0(
         prefetched_already: bool = False,
         fallback_reason: str = "",
     ) -> dict[str, Any]:
-        nonlocal pool_hit, effective_mrev
+        nonlocal pool_hit, cslib_pool_hit, effective_mrev
         from .t0_pools import (
+            find_ready_cslib_pool_dir,
             find_ready_pool_dir,
             find_ready_pool_for_toolchain,
             list_pool_header_snapshots,
             prefetch_manifest_packages,
+            seed_workspace_from_cslib_pool,
             seed_workspace_from_pool,
             synthesize_mathlib_manifest,
         )
@@ -2340,10 +2470,10 @@ def verify_lake_project_t0(
         # Seed Mathlib .olean base pool via ~33ms symlink overlay (proofwidgets cp -al writable)
         ready_dir: Path | None = None
         matched_rev: str | None = effective_mrev
-        if uses_mathlib and pools_dir is not None:
+        if (uses_mathlib or uses_cslib) and pools_dir is not None:
             if effective_mrev:
                 ready_dir = find_ready_pool_dir(t0_db_path, pools_dir, lean_toolchain=tc_norm, mathlib_rev=effective_mrev)
-            if ready_dir is None and not effective_mrev:
+            if ready_dir is None and not effective_mrev and uses_mathlib:
                 match = find_ready_pool_for_toolchain(t0_db_path, pools_dir, lean_toolchain=tc_norm)
                 if match is not None:
                     ready_dir, matched_rev = match
@@ -2353,7 +2483,7 @@ def verify_lake_project_t0(
                 pool_hit = True
                 if matched_rev and not (proj_dir / "lake-manifest.json").is_file():
                     synthesize_mathlib_manifest(ready_dir, proj_dir, mathlib_rev=matched_rev)
-            elif fetch_mathlib_cache and not require_sandbox:
+            elif uses_mathlib and fetch_mathlib_cache and not require_sandbox:
                 try:
                     subprocess.run(
                         ["lake", "exe", "cache", "get"],
@@ -2365,6 +2495,20 @@ def verify_lake_project_t0(
                     )
                 except Exception:
                     pass
+
+        # Overlay pre-warmed CSLib .olean pool atop Mathlib so downstream cslib repos verify in seconds
+        if uses_cslib and pools_dir is not None:
+            cslib_dir = find_ready_cslib_pool_dir(
+                t0_db_path,
+                pools_dir,
+                lean_toolchain=tc_norm,
+                cslib_rev=effective_crev,
+                mathlib_rev=effective_mrev,
+            )
+            if cslib_dir is not None:
+                seed_workspace_from_cslib_pool(cslib_dir, proj_dir, mode="symlink")
+                cslib_pool_hit = True
+                pool_hit = True
 
         # Safely pre-fetch any non-Mathlib pinned git deps (writable cp -al) and safe ../ paths
         prefetch_manifest_packages(
@@ -2554,6 +2698,7 @@ def verify_lake_project_t0(
                 cached_cnt=cached_cnt,
                 failed_cnt=len(uncached_eligible),
                 pool_hit=pool_hit,
+                cslib_pool_hit=cslib_pool_hit,
                 error_summary=err_msg,
                 receipts_written=fail_rows,
                 lane_override=lane2_name,
@@ -2687,6 +2832,7 @@ def verify_lake_project_t0(
                     cached_cnt=cached_cnt,
                     rejected_cnt=len(uncached_eligible),
                     pool_hit=pool_hit,
+                    cslib_pool_hit=cslib_pool_hit,
                     receipt_blake3=rcpt_b3,
                     error_summary=f"offline Ed25519 receipt verification failed: {sig_err}",
                     lane_override=lane2_name,
@@ -2820,6 +2966,7 @@ def verify_lake_project_t0(
             rejected_cnt=rejected_cnt,
             failed_cnt=failed_cnt,
             pool_hit=pool_hit,
+            cslib_pool_hit=cslib_pool_hit,
             receipt_blake3=rcpt_b3,
             error_summary=err_sum,
             receipts_written=receipts_out,
@@ -2829,11 +2976,11 @@ def verify_lake_project_t0(
         )
 
     try:
-        # Route Mathlib projects and Lean toolchains outside turbo-lean's native .olean window
+        # Route Mathlib / CSLib projects and Lean toolchains outside turbo-lean's native .olean window
         # directly to Lane 2 (offline bwrap + pinned Lean 4 kernel + trustLevel=0 axiom audit).
-        if uses_mathlib or not tl_compat:
+        if uses_mathlib or uses_cslib or not tl_compat:
             return _run_lane2_kernel_bwrap(
-                lane2_name="lane2_mathlib" if uses_mathlib else "lane2_kernel_bwrap",
+                lane2_name="lane2_cslib" if uses_cslib else ("lane2_mathlib" if uses_mathlib else "lane2_kernel_bwrap"),
                 prefetched_already=False,
             )
 

@@ -155,7 +155,19 @@ DOMAIN_BY_SLUG: dict[str, dict[str, str]] = {d["slug"]: d for d in CANONICAL_DOM
 # "lattice", "ideal", "transport" or "elasticity" anywhere in a filename.
 MATERIALS = "materials-science-mechanics"
 LANGLANDS = "langlands-automorphic"
+CS_VERIFICATION = "computer-science-verification"
 REVIEWED_DOMAINS: dict[str, dict[str, str]] = {
+    "leanprover/cslib": {"": CS_VERIFICATION},
+    "cslib-community/cslib-frontier": {"": CS_VERIFICATION},
+    "cslib-community/AlgoLib": {"": CS_VERIFICATION},
+    "cslib-community/bignum": {"": CS_VERIFICATION},
+    "cslib-community/fad": {"": CS_VERIFICATION},
+    "cslib-community/CSwL": {"": CS_VERIFICATION},
+    "cslib-community/alc": {"": CS_VERIFICATION},
+    "strata-org/Strata": {"": CS_VERIFICATION},
+    "strata-org/Strata-Boole": {"": CS_VERIFICATION},
+    "strata-org/Strata-Python": {"": CS_VERIFICATION},
+    "Shilun-Allan-Li/tcslib": {"": CS_VERIFICATION},
     "constantterm/gln": {"": LANGLANDS},
     "math-yiluo/Langlands-lib": {"": LANGLANDS},
     "Deicyde/Langlands": {"": LANGLANDS},
@@ -291,6 +303,17 @@ NAMESPACE_AREA_MAP: dict[str, str] = {
     "units": "theoretical-physics-quantum-gravity",
     "mathematics": "tactics-meta-infrastructure",
     "cslib": "computer-science-verification",
+    "cslibfrontier": "computer-science-verification",
+    "cslibdemos": "computer-science-verification",
+    "boole": "computer-science-verification",
+    "strataboole": "computer-science-verification",
+    "strata": "computer-science-verification",
+    "ccs": "computer-science-verification",
+    "lts": "computer-science-verification",
+    "flts": "computer-science-verification",
+    "algolib": "computer-science-verification",
+    "bignum": "computer-science-verification",
+    "tcslib": "computer-science-verification",
     "automata": "computer-science-verification",
     "languages": "computer-science-verification",
     "algorithms": "computer-science-verification",
@@ -589,6 +612,9 @@ def _subarea_for_mit_cba_vbm(rel_path: str) -> tuple[str, str | None, str | None
         if cat in _VBM_DEMO_CATEGORIES:
             return _VBM_DEMO_CATEGORIES[cat]
         return f"VBM Demos: {cat}", f"mit-cba:vbm-{cat}", None
+    if top == "cslib_demos":
+        domain = parts[2] if len(parts) >= 3 and parts[1] == "CslibDemos" else (parts[1] if len(parts) >= 2 else "Core")
+        return f"VBM CSLib Demos: {domain}", "mit-cba:vbm-cslib-demos", CS_VERIFICATION
     if top == "inference":
         return "VBM v10 Lean Kernel Daemon", "mit-cba:vbm-kernel-v10", "ai-provers-benchmarks"
     return top, "mit-cba:vbm", None
