@@ -1319,11 +1319,72 @@ def _pkg_has_project_patch(pkg_name: str, patch_stems: set[str]) -> bool:
     return any(s.startswith(prefix_dash) or s.startswith(prefix_under) for s in patch_stems)
 
 
+_SUBPKG_DISCOVERY_SKIP_DIRS = frozenset(
+    {
+        ".git",
+        ".lake",
+        "build",
+        "node_modules",
+        ".venv",
+        "venv",
+        "__pycache__",
+        ".github",
+        ".cache",
+        "target",
+        "dist",
+        POOL_SNAPSHOTS_DIRNAME,
+    }
+)
+
+
+def _discover_nested_subpackages(
+    src_root: Path,
+    *,
+    max_depth: int = 3,
+    max_dirs_scanned: int = 512,
+) -> set[tuple[str, ...]]:
+    """Bounded BFS discovering nested Lake subpackages (containing `lakefile.{toml,lean}`) up to `max_depth`."""
+    from collections import deque
+
+    found: set[tuple[str, ...]] = set()
+    q: deque[tuple[Path, tuple[str, ...]]] = deque([(src_root, ())])
+    scanned = 0
+    while q and scanned < max_dirs_scanned:
+        cur_dir, rel_parts = q.popleft()
+        depth = len(rel_parts)
+        if depth >= max_depth:
+            continue
+        try:
+            entries = sorted(os.scandir(cur_dir), key=lambda e: e.name)
+        except OSError:
+            continue
+        for entry in entries:
+            name = entry.name
+            if name in _SUBPKG_DISCOVERY_SKIP_DIRS or name.startswith("."):
+                continue
+            try:
+                if not entry.is_dir(follow_symlinks=False):
+                    continue
+            except OSError:
+                continue
+            scanned += 1
+            if scanned > max_dirs_scanned:
+                break
+            child_path = Path(entry.path)
+            child_rel = (*rel_parts, name)
+            if (child_path / "lakefile.toml").is_file() or (child_path / "lakefile.lean").is_file():
+                found.add(child_rel)
+            if len(child_rel) < max_depth:
+                q.append((child_path, child_rel))
+    return found
+
+
 def _symlink_pkg_with_writable_lake(
     src_pkg: Path,
     dst_pkg: Path,
     *,
     sub_dir: str | None = None,
+    max_subpkg_depth: int = 3,
 ) -> None:
     """Create a ~1 ms zero-copy symlinked package dir for prefetched source repos with writable `.git` and `.lake`.
 
@@ -1335,26 +1396,41 @@ def _symlink_pkg_with_writable_lake(
     When `sub_dir` is specified (e.g. `lake-manifest.json` `"subDir": "lean"` for `OAI` or
     `"third_party/..."`), materializes only the path components along `sub_dir` as writable
     directories with a fresh writable `<sub_dir>/.lake/` so Lake never hits EROFS writing into
-    the read-only `/scratch/pkg-cache` bind mount. Also gives direct nested sub-packages
-    (children containing `lakefile.toml` / `lakefile.lean`, e.g. `Hammer/HammerCore`) a
-    writable `.lake/` directory.
+    the read-only `/scratch/pkg-cache` bind mount. Also discovers nested sub-packages up to
+    depth `max_subpkg_depth` (e.g. `Hammer/HammerCore`, `IsaWitness/model/runtime`) and gives
+    every nested sub-package writable ancestor directories and a fresh writable `.lake/`.
     """
+    writable_subpkg_paths: set[tuple[str, ...]] = set()
     sub_parts: tuple[str, ...] = ()
     if sub_dir:
         cleaned = str(sub_dir).replace("\\", "/").strip("/")
         raw_parts = [p for p in cleaned.split("/") if p and p not in (".", "..")]
         if raw_parts:
             sub_parts = tuple(raw_parts)
+            writable_subpkg_paths.add(sub_parts)
 
-    def _link_level(cur_src: Path, cur_dst: Path, remaining_sub: tuple[str, ...], *, is_root: bool) -> None:
+    writable_subpkg_paths.update(_discover_nested_subpackages(src_pkg, max_depth=max_subpkg_depth))
+    if sub_parts:
+        sub_root = src_pkg.joinpath(*sub_parts)
+        if sub_root.is_dir() and not sub_root.is_symlink():
+            for nested in _discover_nested_subpackages(sub_root, max_depth=max_subpkg_depth):
+                writable_subpkg_paths.add(sub_parts + nested)
+
+    ancestor_dirs: set[tuple[str, ...]] = set()
+    for sp in writable_subpkg_paths:
+        for i in range(1, len(sp) + 1):
+            ancestor_dirs.add(sp[:i])
+
+    def _link_level(cur_src: Path, cur_dst: Path, cur_rel: tuple[str, ...]) -> None:
+        is_root = len(cur_rel) == 0
         cur_dst.mkdir(parents=True, exist_ok=True)
-        next_sub = remaining_sub[0] if remaining_sub else None
         for entry in sorted(cur_src.iterdir()):
             if entry.name in (POOL_SNAPSHOTS_DIRNAME, ".gigalean_ready", ".lake"):
                 continue
             dst_e = cur_dst / entry.name
             if dst_e.exists() or dst_e.is_symlink():
                 continue
+            child_rel = (*cur_rel, entry.name)
             if is_root and entry.name == ".git" and entry.is_dir():
                 dst_e.mkdir(parents=True, exist_ok=True)
                 for g_entry in sorted(entry.iterdir()):
@@ -1365,21 +1441,280 @@ def _symlink_pkg_with_writable_lake(
                         shutil.copy2(g_entry, dst_g)
                     else:
                         os.symlink(g_entry, dst_g)
-            elif next_sub is not None and entry.name == next_sub and entry.is_dir():
-                _link_level(entry, dst_e, remaining_sub[1:], is_root=False)
-            elif (
-                is_root
-                and entry.is_dir()
-                and not entry.is_symlink()
-                and ((entry / "lakefile.toml").is_file() or (entry / "lakefile.lean").is_file())
-            ):
-                _link_level(entry, dst_e, (), is_root=False)
+            elif child_rel in ancestor_dirs and entry.is_dir() and not entry.is_symlink():
+                _link_level(entry, dst_e, child_rel)
             else:
                 os.symlink(entry, dst_e)
-        if is_root or not remaining_sub:
+        if is_root or cur_rel in writable_subpkg_paths:
             (cur_dst / ".lake").mkdir(parents=True, exist_ok=True)
 
-    _link_level(src_pkg, dst_pkg, sub_parts, is_root=True)
+    _link_level(src_pkg, dst_pkg, ())
+
+
+def _copy_file_writable(src: Path, dst: Path) -> None:
+    """Copy a single file to a brand-new writable regular file (never hardlinking shared pools)."""
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(src, dst)
+    try:
+        st_mode = src.stat().st_mode & 0o777
+        os.chmod(dst, st_mode | 0o600)
+    except OSError:
+        pass
+
+
+def _copy_tree_writable(
+    src: Path,
+    dst: Path,
+    *,
+    skip_names: frozenset[str] = frozenset(),
+) -> None:
+    """Real byte-copy `src` into `dst`, dereferencing symlinks so every output file is an independent writable inode.
+
+    CRITICAL SOUNDNESS/SAFETY INVARIANT: Never hardlinks into shared `/scratch/pools`,
+    `/scratch/pkg-cache`, or `/scratch/dep-build-cache` so mutations inside `bwrap` can never
+    corrupt shared read-only caches.
+    """
+    src_real = src.resolve()
+    if src_real.is_file():
+        _copy_file_writable(src_real, dst)
+        return
+    if not src_real.is_dir():
+        return
+
+    if not skip_names and shutil.which("cp"):
+        proc = subprocess.run(
+            ["cp", "-R", "-L", str(src_real), str(dst)],
+            capture_output=True,
+            text=True,
+        )
+        if proc.returncode == 0:
+            if shutil.which("chmod"):
+                subprocess.run(["chmod", "-R", "u+w", str(dst)], capture_output=True, text=True)
+            return
+        shutil.rmtree(dst, ignore_errors=True)
+
+    dst.mkdir(parents=True, exist_ok=True)
+    for entry in sorted(src_real.iterdir()):
+        if entry.name in skip_names:
+            continue
+        dst_e = dst / entry.name
+        try:
+            target = entry.resolve(strict=True)
+        except OSError:
+            continue
+        if target.is_dir():
+            _copy_tree_writable(target, dst_e)
+        elif target.is_file():
+            _copy_file_writable(target, dst_e)
+
+
+def _materialize_symlink_entry_writable(
+    entry: Path,
+    *,
+    skip_names: frozenset[str] = frozenset(),
+    keep_symlinks_named: frozenset[str] = frozenset(),
+) -> bool:
+    """Replace a symlink `entry` with an independent writable copy (never hardlinking source)."""
+    if not entry.is_symlink():
+        return False
+    try:
+        real = entry.resolve(strict=True)
+    except OSError:
+        entry.unlink(missing_ok=True)
+        return True
+    tmp_dst = entry.parent / f".tmp_rw_{entry.name}_{os.getpid()}_{threading.get_ident()}"
+    shutil.rmtree(tmp_dst, ignore_errors=True)
+    try:
+        if real.is_dir() and keep_symlinks_named:
+            tmp_dst.mkdir(parents=True, exist_ok=True)
+            for child in sorted(real.iterdir()):
+                if child.name in skip_names:
+                    continue
+                dst_c = tmp_dst / child.name
+                if child.name in keep_symlinks_named:
+                    os.symlink(child.resolve(), dst_c)
+                else:
+                    _copy_tree_writable(child, dst_c)
+        else:
+            _copy_tree_writable(real, tmp_dst, skip_names=skip_names)
+        entry.unlink()
+        tmp_dst.rename(entry)
+        return True
+    except Exception:
+        shutil.rmtree(tmp_dst, ignore_errors=True)
+        return False
+
+
+def _dereference_symlinks_in_dir(root_dir: Path) -> int:
+    """Replace any symlinked files/dirs inside `root_dir` with independent writable copies."""
+    replaced = 0
+    if not root_dir.is_dir() or root_dir.is_symlink():
+        return 0
+    for dirpath, dirnames, filenames in os.walk(root_dir):
+        dp = Path(dirpath)
+        for dn in list(dirnames):
+            cand = dp / dn
+            if cand.is_symlink():
+                if _materialize_symlink_entry_writable(cand):
+                    replaced += 1
+                dirnames.remove(dn)
+        for fn in filenames:
+            cand = dp / fn
+            if cand.is_symlink():
+                if _materialize_symlink_entry_writable(cand):
+                    replaced += 1
+    return replaced
+
+
+_ROFS_PKG_PATH_RE = re.compile(r"(?:^|[/\\])packages[/\\]([A-Za-z0-9._-]+)(?:[/\\]|$)")
+_ROFS_PKGCACHE_RE = re.compile(r"pkg-cache[/\\]([A-Za-z0-9._-]+?)__[0-9a-fA-F]{8,}")
+
+
+def materialize_writable_package_builds(
+    project_dir: Path,
+    *,
+    repo_root: Path | None = None,
+    err_text: str = "",
+) -> list[str]:
+    """Convert read-only symlinked pool/pkg-cache packages into writable copies after Lake hits EROFS.
+
+    Preserves pre-built `.olean`/`.trace` files via real copies (NEVER hardlinks!) so Lake only
+    rebuilds the few stale modules (e.g. when a project sets custom package-wide `leanOptions`
+    causing `importGraph` or `batteries` to rebuild 1 module) without mutating shared pools or
+    `pkg-cache`.
+
+    When `err_text` names specific failing packages (via `.lake/packages/<pkg>/`,
+    `pkg-cache/<pkg>__<rev>`, or a resolved symlink target inside `err_text`), materializes ONLY
+    those packages first. Falls back to remaining symlinked packages (non-`mathlib` before
+    `mathlib`) if no named package needed conversion.
+    """
+    pkgs_dir = resolve_project_packages_dir(project_dir, repo_root=repo_root)
+    if not pkgs_dir.is_dir():
+        return []
+
+    all_pkgs: dict[str, Path] = {}
+    try:
+        for entry in sorted(pkgs_dir.iterdir()):
+            if entry.name.startswith(".tmp_rw_"):
+                continue
+            if entry.is_symlink() or entry.is_dir():
+                all_pkgs[entry.name] = entry
+    except OSError:
+        return []
+    if not all_pkgs:
+        return []
+
+    by_lower = {name.lower(): name for name in all_pkgs}
+    matched_names: list[str] = []
+    seen_matched: set[str] = set()
+
+    def _add_match(raw_name: str) -> None:
+        key = raw_name.strip("«»").strip().lower()
+        canonical = by_lower.get(key)
+        if canonical and canonical not in seen_matched:
+            seen_matched.add(canonical)
+            matched_names.append(canonical)
+
+    txt = err_text or ""
+    if txt:
+        for m in _ROFS_PKG_PATH_RE.finditer(txt):
+            _add_match(m.group(1))
+        for m in _ROFS_PKGCACHE_RE.finditer(txt):
+            _add_match(m.group(1))
+        # Also match resolved realpaths (e.g. `/scratch/pools/lean_4_36__<rev>/.lake/build/...` -> `mathlib`).
+        for name, p_dir in all_pkgs.items():
+            if name in seen_matched:
+                continue
+            probe_paths: list[Path] = [p_dir, p_dir / ".lake", p_dir / ".lake" / "build"]
+            for pp in probe_paths:
+                if pp.is_symlink():
+                    try:
+                        rp = str(pp.resolve())
+                    except OSError:
+                        continue
+                    if rp and rp in txt:
+                        _add_match(name)
+                        break
+
+    def _materialize_pkg(pkg_dir: Path) -> bool:
+        if pkg_dir.is_symlink():
+            return _materialize_symlink_entry_writable(
+                pkg_dir,
+                skip_names=frozenset({POOL_SNAPSHOTS_DIRNAME, ".gigalean_ready"}),
+            )
+        lake_dir = pkg_dir / ".lake"
+        if lake_dir.is_symlink():
+            return _materialize_symlink_entry_writable(
+                lake_dir,
+                skip_names=frozenset({POOL_SNAPSHOTS_DIRNAME}),
+                keep_symlinks_named=frozenset({"packages"}),
+            )
+        build_dir = lake_dir / "build"
+        if build_dir.is_symlink():
+            return _materialize_symlink_entry_writable(build_dir)
+        if build_dir.is_dir():
+            if _dereference_symlinks_in_dir(build_dir) > 0:
+                return True
+        # `.lake/build` is already writable (or absent): EROFS came from a symlinked subdir
+        # (e.g. deep nested subpackage or generated files) or a symlinked `.lake`/`.git` entry.
+        changed = False
+        try:
+            top_entries = sorted(pkg_dir.iterdir())
+        except OSError:
+            return False
+        symlink_entries = [e for e in top_entries if e.is_symlink() and e.name not in (".lake", ".git")]
+        if txt and symlink_entries:
+            targeted = []
+            for e in symlink_entries:
+                try:
+                    rp = str(e.resolve())
+                except OSError:
+                    rp = ""
+                if (f"/{e.name}/" in txt or f"/{e.name}:" in txt) or (rp and rp in txt):
+                    targeted.append(e)
+            for e in targeted:
+                if _materialize_symlink_entry_writable(e):
+                    changed = True
+        if not changed:
+            for e in symlink_entries:
+                if _materialize_symlink_entry_writable(e):
+                    changed = True
+        if not changed and lake_dir.is_dir():
+            for l_e in sorted(lake_dir.iterdir()):
+                if l_e.name == "packages" or not l_e.is_symlink():
+                    continue
+                if _materialize_symlink_entry_writable(l_e):
+                    changed = True
+        if not changed and (pkg_dir / ".git").is_dir():
+            for g_e in sorted((pkg_dir / ".git").iterdir()):
+                if g_e.is_symlink() and g_e.name != "objects":
+                    if _materialize_symlink_entry_writable(g_e):
+                        changed = True
+        return changed
+
+    materialized: list[str] = []
+    for name in matched_names:
+        if _materialize_pkg(all_pkgs[name]):
+            materialized.append(name)
+    if materialized:
+        return materialized
+
+    # Fallback when `err_text` didn't identify a still-symlinked package: materialize remaining
+    # symlinked non-`mathlib` packages first, leaving `mathlib` (~4.5 GB) for a subsequent retry
+    # only if no smaller symlinked package remains.
+    non_mathlib = [n for n in all_pkgs if n.lower() != "mathlib"]
+    for name in non_mathlib:
+        p_dir = all_pkgs[name]
+        if p_dir.is_symlink() or (p_dir / ".lake").is_symlink() or (p_dir / ".lake" / "build").is_symlink():
+            if _materialize_pkg(p_dir):
+                materialized.append(name)
+    if materialized:
+        return materialized
+
+    mathlib_name = by_lower.get("mathlib")
+    if mathlib_name and _materialize_pkg(all_pkgs[mathlib_name]):
+        materialized.append(mathlib_name)
+    return materialized
 
 
 def _normalize_git_cache_url(url: str) -> str:

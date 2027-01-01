@@ -1000,3 +1000,155 @@ def test_keep_parent_paths_in_place_preserves_manifest_and_cleans_builds(tmp_pat
     assert not (spec_dir / ".lake" / "build").exists()
     assert not (spec_dir / "build").exists()
     assert json.loads((proj_dir / "lake-manifest.json").read_text(encoding="utf-8"))["packages"][0]["dir"] == "../Spec"
+
+
+def test_symlink_pkg_with_writable_lake_handles_depth2_and_depth3_nested_subpackages(tmp_path: Path) -> None:
+    from gigalean.t0_pools import _symlink_pkg_with_writable_lake
+
+    src_pkg = tmp_path / "pkg-cache" / "IsaWitness__abcdef1234567890_12345678"
+    (src_pkg / "model" / "runtime" / "Src").mkdir(parents=True)
+    (src_pkg / "model" / "runtime" / "lakefile.toml").write_text('name = "runtime"\n', encoding="utf-8")
+    (src_pkg / "model" / "runtime" / "Src" / "Lib.lean").write_text("def x := 1\n", encoding="utf-8")
+    (src_pkg / "model" / "docs").mkdir(parents=True)
+    (src_pkg / "model" / "docs" / "README.md").write_text("docs\n", encoding="utf-8")
+    (src_pkg / "top_assets").mkdir(parents=True)
+    (src_pkg / "top_assets" / "a.txt").write_text("ok\n", encoding="utf-8")
+
+    dst_pkg = tmp_path / "workspace" / ".lake" / "packages" / "IsaWitness"
+    _symlink_pkg_with_writable_lake(src_pkg, dst_pkg)
+
+    # Ancestor `model` and nested subpackage `model/runtime` must be real writable dirs with `.lake/`
+    assert (dst_pkg / "model").is_dir() and not (dst_pkg / "model").is_symlink()
+    assert (dst_pkg / "model" / "runtime").is_dir() and not (dst_pkg / "model" / "runtime").is_symlink()
+    assert (dst_pkg / "model" / "runtime" / ".lake").is_dir()
+    assert not (dst_pkg / "model" / "runtime" / ".lake").is_symlink()
+    # Unrelated sibling dirs stay zero-copy symlinks
+    assert (dst_pkg / "top_assets").is_symlink()
+    assert (dst_pkg / "model" / "docs").is_symlink()
+    assert (dst_pkg / "model" / "runtime" / "Src").is_symlink()
+    # Writing into nested `.lake/` never touches `src_pkg`
+    (dst_pkg / "model" / "runtime" / ".lake" / "config.trace").write_text("ok\n", encoding="utf-8")
+    assert not (src_pkg / "model" / "runtime" / ".lake").exists()
+
+
+def test_materialize_writable_package_builds_copies_without_mutating_pool(tmp_path: Path) -> None:
+    from gigalean.t0_pools import materialize_writable_package_builds
+
+    pool_dir = tmp_path / "pool"
+    for pkg in ("importGraph", "batteries"):
+        b = pool_dir / ".lake" / "packages" / pkg / ".lake" / "build" / "lib" / "lean" / pkg
+        b.mkdir(parents=True)
+        (b / "Mod.olean").write_bytes(f"pool-{pkg}".encode("utf-8"))
+        (b / "Mod.trace").write_text("orig-trace", encoding="utf-8")
+    ml_b = pool_dir / ".lake" / "build" / "lib" / "lean" / "Mathlib"
+    ml_b.mkdir(parents=True)
+    (ml_b / "Init.olean").write_bytes(b"pool-mathlib")
+
+    proj_dir = tmp_path / "proj"
+    proj_dir.mkdir()
+    seed_workspace_from_pool(pool_dir, proj_dir, mode="symlink")
+
+    ig_build = proj_dir / ".lake" / "packages" / "importGraph" / ".lake" / "build"
+    bat_build = proj_dir / ".lake" / "packages" / "batteries" / ".lake" / "build"
+    ml_build = proj_dir / ".lake" / "packages" / "mathlib" / ".lake" / "build"
+    assert ig_build.is_symlink() and bat_build.is_symlink() and ml_build.is_symlink()
+
+    # Targeted EROFS on `importGraph` materializes ONLY `importGraph`
+    err_ig = (
+        "error: .lake/packages/importGraph/.lake/build/lib/lean/ImportGraph/Widget.trace: "
+        "read-only file system (error code: 30)"
+    )
+    mat1 = materialize_writable_package_builds(proj_dir, err_text=err_ig)
+    assert mat1 == ["importGraph"]
+    assert ig_build.is_dir() and not ig_build.is_symlink()
+    assert bat_build.is_symlink() and ml_build.is_symlink()
+
+    # Verify independent inode copy (writing workspace copy MUST NOT mutate shared pool!)
+    ws_trace = ig_build / "lib" / "lean" / "importGraph" / "Mod.trace"
+    pool_trace = pool_dir / ".lake" / "packages" / "importGraph" / ".lake" / "build" / "lib" / "lean" / "importGraph" / "Mod.trace"
+    assert ws_trace.stat().st_ino != pool_trace.stat().st_ino
+    ws_trace.write_text("rebuilt-trace", encoding="utf-8")
+    assert pool_trace.read_text(encoding="utf-8") == "orig-trace"
+
+    # Unlabeled EROFS falls back to remaining non-mathlib packages (`batteries`), keeping `mathlib` symlinked
+    mat2 = materialize_writable_package_builds(proj_dir, err_text="error: read-only file system (error code: 30)")
+    assert mat2 == ["batteries"]
+    assert bat_build.is_dir() and not bat_build.is_symlink()
+    assert ml_build.is_symlink()
+
+    # Resolved pool realpath in error text targets `mathlib`
+    mat3 = materialize_writable_package_builds(proj_dir, err_text=f"error: {pool_dir}/.lake/build/lib/lean/Mathlib/Init.trace: read-only file system")
+    assert mat3 == ["mathlib"]
+    assert ml_build.is_dir() and not ml_build.is_symlink()
+
+
+def test_lane2_rofs_retry_recovers_non_chunked_and_chunked_builds(tmp_path: Path) -> None:
+    import subprocess
+    from gigalean.t0_corpus import verify_lake_project_t0
+
+    pool_dir = tmp_path / "pool"
+    ig_b = pool_dir / ".lake" / "packages" / "importGraph" / ".lake" / "build" / "lib" / "lean" / "ImportGraph"
+    ig_b.mkdir(parents=True)
+    (ig_b / "Widget.trace").write_text("pool-trace", encoding="utf-8")
+    (pool_dir / ".lake" / "build" / "lib" / "lean").mkdir(parents=True)
+
+    for label, chunk_sz in (("non_chunked", 100), ("chunked", 1)):
+        repo_dir = tmp_path / f"repo_{label}"
+        (repo_dir / "Demo").mkdir(parents=True)
+        (repo_dir / "lean-toolchain").write_text("leanprover/lean4:v4.36.0\n", encoding="utf-8")
+        (repo_dir / "lakefile.toml").write_text(
+            'name = "demo"\n[[require]]\nname = "mathlib"\n[[lean_lib]]\nname = "Demo"\n',
+            encoding="utf-8",
+        )
+        for mod in ("A", "B"):
+            (repo_dir / "Demo" / f"{mod}.lean").write_text(f"theorem t_{mod} : True := trivial\n", encoding="utf-8")
+
+        build_attempts = {"n": 0}
+
+        def fake_bwrap(cmd_args, *, proj_dir, **_kwargs):
+            if cmd_args[:2] == ["lake", "build"]:
+                build_attempts["n"] += 1
+                ig_build_p = Path(proj_dir) / ".lake" / "packages" / "importGraph" / ".lake" / "build"
+                if ig_build_p.is_symlink():
+                    return subprocess.CompletedProcess(
+                        cmd_args,
+                        1,
+                        stdout="",
+                        stderr=(
+                            "error: .lake/packages/importGraph/.lake/build/lib/lean/ImportGraph/Widget.trace: "
+                            "read-only file system (error code: 30)\n"
+                        ),
+                    )
+                for mod in ("A", "B"):
+                    ol = Path(proj_dir) / ".lake" / "build" / "lib" / "lean" / "Demo" / f"{mod}.olean"
+                    ol.parent.mkdir(parents=True, exist_ok=True)
+                    ol.write_bytes(b"fake-olean")
+                return subprocess.CompletedProcess(cmd_args, 0, stdout="ok", stderr="")
+            mods = list(cmd_args[5:])
+            lines = [f"OK|{m}|decls=1|axioms=propext|unsafe=|imports=" for m in mods]
+            return subprocess.CompletedProcess(cmd_args, 0, stdout="\n".join(lines) + "\n", stderr="")
+
+        with (
+            patch("gigalean.t0_corpus.discover_installed_toolchains", return_value=["leanprover/lean4:v4.36.0"]),
+            patch("gigalean.t0_corpus._has_bwrap", return_value=False),
+            patch("gigalean.t0_corpus._run_offline_bwrap_command", side_effect=fake_bwrap),
+            patch("gigalean.t0_corpus.header_snapshots_enabled", return_value=False),
+            patch("gigalean.t0_pools.find_ready_pool_dir", return_value=None),
+            patch("gigalean.t0_pools.find_or_restore_gcs_pool_for_toolchain", return_value=(pool_dir, "a" * 40)),
+        ):
+            res = verify_lake_project_t0(
+                repo_dir,
+                full_name=f"org/rofs-{label}",
+                project_root="",
+                head_sha="d" * 40,
+                t0_db_path=tmp_path / f"t0_{label}.db",
+                state_dir=tmp_path / f"state_{label}",
+                pools_dir=tmp_path / "pools",
+                fetch_mathlib_cache=False,
+                build_chunk_size=chunk_sz,
+            )
+
+        assert res["status"] == "t0_verified", f"{label} failed: {res}"
+        assert res["files_verified"] == 2
+        assert build_attempts["n"] >= 2
+        assert (ig_b / "Widget.trace").read_text(encoding="utf-8") == "pool-trace"

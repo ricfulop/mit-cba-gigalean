@@ -1542,20 +1542,14 @@ def claim_t0_projects(
     conn.isolation_level = None
     claimed: list[dict[str, Any]] = []
     try:
-        conn.execute("BEGIN IMMEDIATE")
-        conn.execute("DELETE FROM t0_project_leases WHERE expires_at_utc < ?", (now_iso,))
-        busy_pairs: set[tuple[str, str]] = {
-            (str(r[0]), str(r[1] or ""))
-            for r in conn.execute(
-                "SELECT repo, project_root FROM t0_project_leases WHERE lease_key = ''"
-            ).fetchall()
-        }
+        # Read-only streaming-repo tail hint BEFORE acquiring the SQLite write lock so
+        # high-throughput receipt ingestion is never blocked during lease claims.
         actively_streaming_repos: set[str] = set()
         if not include_active_streaming and active_stream_protect_files > 0:
             max_rid_row = conn.execute("SELECT COALESCE(MAX(rowid), 0) FROM t0_cone_receipts").fetchone()
             max_rid = int(max_rid_row[0] or 0) if max_rid_row else 0
             if max_rid > 0:
-                tail_start = max(0, max_rid - 8000)
+                tail_start = max(0, max_rid - 150000)
                 for (s_repo,) in conn.execute(
                     """
                     SELECT DISTINCT source_repo
@@ -1566,6 +1560,15 @@ def claim_t0_projects(
                 ).fetchall():
                     if s_repo:
                         actively_streaming_repos.add(str(s_repo))
+
+        conn.execute("BEGIN IMMEDIATE")
+        conn.execute("DELETE FROM t0_project_leases WHERE expires_at_utc < ?", (now_iso,))
+        busy_pairs: set[tuple[str, str]] = {
+            (str(r[0]), str(r[1] or ""))
+            for r in conn.execute(
+                "SELECT repo, project_root FROM t0_project_leases WHERE lease_key = ''"
+            ).fetchall()
+        }
 
         for cand in candidates:
             if len(claimed) >= max_take:
@@ -4138,6 +4141,7 @@ def verify_lake_project_t0(
             find_uncached_dep_imports,
             harvest_dep_build_cache,
             list_pool_header_snapshots,
+            materialize_writable_package_builds,
             prefetch_manifest_packages,
             resolve_project_packages_dir,
             resolve_t0_dep_build_cache_dir,
@@ -4337,6 +4341,20 @@ def verify_lake_project_t0(
         def _needs_reconfigure_err(out_txt: str) -> bool:
             low = (out_txt or "").lower()
             return "compiled configuration is invalid" in low and "-r" in low
+
+        def _recover_rofs_for_retry(out_txt: str, *, retries_used: int, max_retries: int = 3) -> bool:
+            """Materialize read-only symlinked pool/pkg-cache packages writable when Lake hits EROFS."""
+            if retries_used >= max_retries or "read-only file system" not in (out_txt or "").lower():
+                return False
+            mat_pkgs = materialize_writable_package_builds(proj_dir, repo_root=root_p, err_text=out_txt)
+            if mat_pkgs:
+                return True
+            if dep_descs and dep_seed_stats.get("seeded_modules", 0) > 0:
+                for desc in dep_descs:
+                    shutil.rmtree(Path(desc["lake_dir"]) / "build", ignore_errors=True)
+                dep_seed_stats["seeded_modules"] = 0
+                return True
+            return False
 
         all_proj_mod_names = {str(f.get("module_name") or "").strip() for f in proj_files if f.get("module_name")}
         verified_cached_mods = {
@@ -4923,19 +4941,18 @@ def verify_lake_project_t0(
                             )
                             combined_out = (build_proc.stderr or "") + "\n" + (build_proc.stdout or "")
 
-                # Fail-safe fallback: if a seeded dep build cache symlink hit EROFS (e.g. Lake
-                # attempted to rebuild a cached dep module in place), wipe dep builds and retry once.
-                if (
-                    dep_descs
-                    and dep_seed_stats.get("seeded_modules", 0) > 0
-                    and build_proc.returncode != 0
-                    and "read-only file system" in combined_out.lower()
-                    and not any(_locate_built_olean(proj_dir, m) is not None for m in target_mods)
+                # Fail-safe fallback: if a symlinked pool/pkg-cache package or seeded dep cache
+                # hit EROFS (e.g. custom package-wide `leanOptions` forcing Lake to rebuild a stale
+                # `.trace`/`.olean` inside `importGraph`/`batteries`, or a deep nested subpackage),
+                # materialize the failing package(s) as independent writable copies and retry.
+                rofs_retries = 0
+                while build_proc.returncode != 0 and _recover_rofs_for_retry(
+                    combined_out, retries_used=rofs_retries, max_retries=3
                 ):
-                    for desc in dep_descs:
-                        shutil.rmtree(Path(desc["lake_dir"]) / "build", ignore_errors=True)
-                    dep_seed_stats["seeded_modules"] = 0
-                    remaining_s = max(20.0, float(timeout_s) - (time.perf_counter() - t_build_start))
+                    remaining_s = float(timeout_s) - (time.perf_counter() - t_build_start)
+                    if remaining_s <= 20.0:
+                        break
+                    rofs_retries += 1
                     build_proc = _run_offline_bwrap_command(
                         eff_build_cmd,
                         proj_dir=proj_dir,
@@ -4984,6 +5001,7 @@ def verify_lake_project_t0(
             use_offline_flag = True
             use_snaps_chunk = bool(active_snapshots)
             consecutive_zero_progress = 0
+            chunk_rofs_retries_total = 0
             max_zero_progress = 8 if len(target_mods) > 1000 else 3
 
             uncached_by_mod: dict[str, list[dict[str, Any]]] = {}
@@ -5097,7 +5115,7 @@ def verify_lake_project_t0(
                 Returns True if completed without fatal stop/timeout, False if interrupted.
                 """
                 nonlocal build_proc, build_timed_out, chunked_partial, use_offline_flag, use_snaps_chunk
-                nonlocal consecutive_zero_progress, snap_stats
+                nonlocal consecutive_zero_progress, chunk_rofs_retries_total, snap_stats
                 for chunk_off in range(0, len(mod_seq), eff_chunk_size):
                     if stop_event is not None and stop_event.is_set():
                         chunked_partial = True
@@ -5119,8 +5137,9 @@ def verify_lake_project_t0(
                     attempted_mods.update(pending_chunk)
                     chunk_cmd = ["lake", "build", *(["--offline"] if use_offline_flag else []), *pending_chunk]
                     try:
+                        eff_chunk_cmd = list(chunk_cmd)
                         c_proc = _run_offline_bwrap_command(
-                            chunk_cmd,
+                            eff_chunk_cmd,
                             proj_dir=proj_dir,
                             bwrap_ok=bwrap_ok,
                             elan_home=elan_home,
@@ -5135,9 +5154,10 @@ def verify_lake_project_t0(
                         c_out = (c_proc.stderr or "") + "\n" + (c_proc.stdout or "")
                         if c_proc.returncode != 0 and use_offline_flag and _is_offline_flag_unsupported(c_out):
                             use_offline_flag = False
+                            eff_chunk_cmd = ["lake", "build", *pending_chunk]
                             rem_retry = max(10.0, build_deadline - time.perf_counter())
                             c_proc = _run_offline_bwrap_command(
-                                ["lake", "build", *pending_chunk],
+                                eff_chunk_cmd,
                                 proj_dir=proj_dir,
                                 bwrap_ok=bwrap_ok,
                                 elan_home=elan_home,
@@ -5151,9 +5171,10 @@ def verify_lake_project_t0(
                             build_proc = c_proc
                             c_out = (c_proc.stderr or "") + "\n" + (c_proc.stdout or "")
                         elif c_proc.returncode != 0 and _needs_reconfigure_err(c_out):
+                            eff_chunk_cmd = ["lake", "build", "-R", *(["--offline"] if use_offline_flag else []), *pending_chunk]
                             rem_retry = max(10.0, build_deadline - time.perf_counter())
                             c_proc = _run_offline_bwrap_command(
-                                ["lake", "build", "-R", *(["--offline"] if use_offline_flag else []), *pending_chunk],
+                                eff_chunk_cmd,
                                 proj_dir=proj_dir,
                                 bwrap_ok=bwrap_ok,
                                 elan_home=elan_home,
@@ -5175,9 +5196,10 @@ def verify_lake_project_t0(
                                         kept_chunk = []
                                         break
                                     kept_chunk = next_chunk
+                                    eff_chunk_cmd = ["lake", "build", *(["--offline"] if use_offline_flag else []), *kept_chunk]
                                     rem_retry = max(10.0, build_deadline - time.perf_counter())
                                     c_proc = _run_offline_bwrap_command(
-                                        ["lake", "build", *(["--offline"] if use_offline_flag else []), *kept_chunk],
+                                        eff_chunk_cmd,
                                         proj_dir=proj_dir,
                                         bwrap_ok=bwrap_ok,
                                         elan_home=elan_home,
@@ -5199,9 +5221,10 @@ def verify_lake_project_t0(
                                     and not wave_fanout_active
                                     and not any(_locate_built_olean(proj_dir, m) is not None for m in pending_chunk)
                                 ):
+                                    eff_chunk_cmd = ["lake", "build", *(["--offline"] if use_offline_flag else [])]
                                     rem_retry = max(10.0, build_deadline - time.perf_counter())
                                     c_proc = _run_offline_bwrap_command(
-                                        ["lake", "build", *(["--offline"] if use_offline_flag else [])],
+                                        eff_chunk_cmd,
                                         proj_dir=proj_dir,
                                         bwrap_ok=bwrap_ok,
                                         elan_home=elan_home,
@@ -5213,21 +5236,19 @@ def verify_lake_project_t0(
                                         writable_root=bwrap_writable_root,
                                     )
                                     build_proc = c_proc
-                                    break
+                                    c_out = (c_proc.stderr or "") + "\n" + (c_proc.stdout or "")
+                                    if c_proc.returncode == 0:
+                                        break
 
-                        if (
-                            dep_descs
-                            and dep_seed_stats.get("seeded_modules", 0) > 0
-                            and c_proc.returncode != 0
-                            and "read-only file system" in c_out.lower()
-                            and not any(_locate_built_olean(proj_dir, m) is not None for m in pending_chunk)
+                        while c_proc.returncode != 0 and _recover_rofs_for_retry(
+                            c_out, retries_used=chunk_rofs_retries_total, max_retries=4
                         ):
-                            for desc in dep_descs:
-                                shutil.rmtree(Path(desc["lake_dir"]) / "build", ignore_errors=True)
-                            dep_seed_stats["seeded_modules"] = 0
-                            rem_retry = max(10.0, build_deadline - time.perf_counter())
+                            rem_retry = build_deadline - time.perf_counter()
+                            if rem_retry <= 10.0:
+                                break
+                            chunk_rofs_retries_total += 1
                             c_proc = _run_offline_bwrap_command(
-                                ["lake", "build", *(["--offline"] if use_offline_flag else []), *pending_chunk],
+                                eff_chunk_cmd,
                                 proj_dir=proj_dir,
                                 bwrap_ok=bwrap_ok,
                                 elan_home=elan_home,
