@@ -39,6 +39,7 @@ from gigalean.t3_audit import (
     get_audited_repo_shas,
     init_t3_audit_db,
     query_t3_summary,
+    refresh_t3_meta_stats,
     resolve_t3_db_path,
     upsert_repo_t3_audit,
 )
@@ -236,6 +237,16 @@ def main(argv: list[str] | None = None) -> int:
 
         elapsed = round(time.monotonic() - t_start, 2)
         print(f"[t3-backfill] Finished {done} repos (errors={errors}) in {elapsed}s", flush=True)
+        if done > 0:
+            try:
+                m_stats = refresh_t3_meta_stats(db_path)
+                print(
+                    f"[t3-backfill] Persisted meta unique_eligible_cones={m_stats['unique_eligible_cones']:,} "
+                    f"(eligible_files={m_stats['t0_eligible_files']:,})",
+                    flush=True,
+                )
+            except Exception as exc:
+                print(f"[t3-backfill] Warning: refresh_t3_meta_stats failed: {exc}", flush=True)
         if not args.summary and args.export_queue is None:
             return 1 if errors else 0
 

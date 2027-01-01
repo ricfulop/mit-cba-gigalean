@@ -1798,6 +1798,36 @@ def upsert_repo_t3_audit(db_path: Path, audit: dict[str, Any]) -> None:
         conn.close()
 
 
+def refresh_t3_meta_stats(db_path: Path) -> dict[str, int]:
+    """Compute and persist corpus-wide `unique_eligible_cones` into `meta` for fast O(1) coverage reads."""
+    db_path = Path(db_path).resolve()
+    conn = sqlite3.connect(str(db_path), timeout=120.0)
+    try:
+        conn.execute("PRAGMA journal_mode=WAL")
+        conn.execute("PRAGMA synchronous=NORMAL")
+        _create_t3_schema(conn)
+        t0_elig = int(
+            conn.execute("SELECT COALESCE(SUM(t0_eligible_files), 0) FROM repo_t3_state").fetchone()[0] or 0
+        )
+        unique_cones = int(
+            conn.execute("SELECT COUNT(DISTINCT cone_sha256) FROM file_t3_audit WHERE t0_eligible = 1").fetchone()[0]
+            or 0
+        )
+        now = utcnow_iso()
+        conn.executemany(
+            "INSERT OR REPLACE INTO meta VALUES (?, ?)",
+            [
+                ("unique_eligible_cones", str(unique_cones)),
+                ("unique_eligible_cones_for_eligible_files", str(t0_elig)),
+                ("unique_eligible_cones_updated_at_utc", now),
+            ],
+        )
+        conn.commit()
+        return {"t0_eligible_files": t0_elig, "unique_eligible_cones": unique_cones}
+    finally:
+        conn.close()
+
+
 def _open_ro(db_path: Path) -> sqlite3.Connection:
     uri = Path(db_path).resolve().as_uri() + "?mode=ro"
     conn = sqlite3.connect(uri, uri=True, timeout=5.0)

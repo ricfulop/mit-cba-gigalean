@@ -1724,6 +1724,9 @@ def lookup_repos_t0_summary(t3_db_path: Path, t0_db_path: Path, *, ttl_s: float 
 
 _UNIQUE_ELIGIBLE_CONES_LOCK = threading.Lock()
 _UNIQUE_ELIGIBLE_CONES_CACHE: dict[tuple[Any, ...], int] = {}
+_UNIQUE_ELIGIBLE_CONES_TTL_CACHE: dict[str, tuple[float, int]] = {}
+_UNIQUE_ELIGIBLE_CONES_REFRESHING: set[str] = set()
+_LARGE_CORPUS_ELIGIBLE_THRESHOLD = 250_000
 
 
 def _stat_mtime_size(path: Path) -> tuple[int, int]:
@@ -1732,6 +1735,43 @@ def _stat_mtime_size(path: Path) -> tuple[int, int]:
         return int(st.st_mtime_ns), int(st.st_size)
     except OSError:
         return 0, 0
+
+
+def _schedule_unique_eligible_cones_refresh(t3_p: Path) -> None:
+    """Refresh exact global `COUNT(DISTINCT cone_sha256)` asynchronously without blocking HTTP reads."""
+    path_key = str(t3_p.resolve())
+    with _UNIQUE_ELIGIBLE_CONES_LOCK:
+        if path_key in _UNIQUE_ELIGIBLE_CONES_REFRESHING:
+            return
+        _UNIQUE_ELIGIBLE_CONES_REFRESHING.add(path_key)
+
+    def _worker() -> None:
+        conn_bg: sqlite3.Connection | None = None
+        try:
+            conn_bg = _connect_ro(t3_p)
+            cnt = int(
+                conn_bg.execute(
+                    "SELECT COUNT(DISTINCT cone_sha256) FROM file_t3_audit WHERE t0_eligible = 1"
+                ).fetchone()[0]
+                or 0
+            )
+            with _UNIQUE_ELIGIBLE_CONES_LOCK:
+                if len(_UNIQUE_ELIGIBLE_CONES_TTL_CACHE) >= 16:
+                    _UNIQUE_ELIGIBLE_CONES_TTL_CACHE.clear()
+                _UNIQUE_ELIGIBLE_CONES_TTL_CACHE[path_key] = (time.monotonic(), cnt)
+        except Exception:
+            pass
+        finally:
+            if conn_bg is not None:
+                try:
+                    conn_bg.close()
+                except Exception:
+                    pass
+            with _UNIQUE_ELIGIBLE_CONES_LOCK:
+                _UNIQUE_ELIGIBLE_CONES_REFRESHING.discard(path_key)
+
+    t = threading.Thread(target=_worker, name="gigalean-unique-cones-refresh", daemon=True)
+    t.start()
 
 
 def query_t0_coverage(
@@ -1857,7 +1897,8 @@ def query_t0_coverage(
                     COALESCE(SUM(transitive_sorry_files), 0),
                     COALESCE(SUM(transitive_axiom_files), 0),
                     COALESCE(SUM(transitive_unsafe_files), 0),
-                    COALESCE(SUM(t0_eligible_files), 0)
+                    COALESCE(SUM(t0_eligible_files), 0),
+                    COALESCE(SUM(unique_eligible_cone_hashes), 0)
                 FROM repo_t3_state
                 """
             ).fetchone()
@@ -1868,6 +1909,7 @@ def query_t0_coverage(
             t3_axiom_files = int(agg_t3[4] or 0)
             t3_unsafe_files = int(agg_t3[5] or 0)
             t0_eligible_files = int(agg_t3[6] or 0)
+            repo_sum_unique_cones = int(agg_t3[7] or 0)
 
             t3_meta: dict[str, str] = {}
             try:
@@ -1876,9 +1918,19 @@ def query_t0_coverage(
                 t3_meta = {}
 
             meta_cones = t3_meta.get("unique_eligible_cones")
+            meta_cones_for_elig = t3_meta.get("unique_eligible_cones_for_eligible_files")
+            meta_cones_valid = False
             if meta_cones is not None and meta_cones.isdigit():
+                if meta_cones_for_elig is None or not meta_cones_for_elig.isdigit():
+                    meta_cones_valid = True
+                else:
+                    meta_elig_int = int(meta_cones_for_elig)
+                    tol = 0 if t0_eligible_files <= _LARGE_CORPUS_ELIGIBLE_THRESHOLD else max(1000, int(0.02 * t0_eligible_files))
+                    meta_cones_valid = abs(meta_elig_int - t0_eligible_files) <= tol
+
+            if meta_cones_valid and meta_cones is not None:
                 unique_eligible_cones = int(meta_cones)
-            else:
+            elif t0_eligible_files <= _LARGE_CORPUS_ELIGIBLE_THRESHOLD:
                 db_sig = _stat_mtime_size(t3_p)
                 wal_sig = _stat_mtime_size(t3_p.with_name(f"{t3_p.name}-wal"))
                 cache_key = (
@@ -1905,11 +1957,32 @@ def query_t0_coverage(
                         if len(_UNIQUE_ELIGIBLE_CONES_CACHE) >= 16:
                             _UNIQUE_ELIGIBLE_CONES_CACHE.clear()
                         _UNIQUE_ELIGIBLE_CONES_CACHE[cache_key] = unique_eligible_cones
+            else:
+                try:
+                    cones_ttl = max(30.0, float(os.environ.get("GIGALEAN_T0_UNIQUE_CONES_TTL_SEC", "600")))
+                except ValueError:
+                    cones_ttl = 600.0
+                path_key = str(t3_p.resolve())
+                now_mono = time.monotonic()
+                with _UNIQUE_ELIGIBLE_CONES_LOCK:
+                    ttl_entry = _UNIQUE_ELIGIBLE_CONES_TTL_CACHE.get(path_key)
+                if ttl_entry is not None and (now_mono - ttl_entry[0]) < cones_ttl:
+                    unique_eligible_cones = ttl_entry[1]
+                else:
+                    # Stale-while-revalidate: never block HTTP reads on a multi-million-row DISTINCT scan.
+                    _schedule_unique_eligible_cones_refresh(t3_p)
+                    if ttl_entry is not None:
+                        unique_eligible_cones = ttl_entry[1]
+                    else:
+                        unique_eligible_cones = repo_sum_unique_cones if repo_sum_unique_cones > 0 else t0_eligible_files
 
             if has_t0:
                 t0_uri = t0_p.resolve().as_uri() + "?mode=ro"
                 conn.execute("ATTACH DATABASE ? AS t0db", (t0_uri,))
                 try:
+                    # Drive all receipt joins from the much smaller `t0db.t0_cone_receipts` table
+                    # using `CROSS JOIN` so SQLite uses `idx_t0_cone_status_tc` -> `idx_file_t3_cone`
+                    # instead of scanning millions of rows in `file_t3_audit`.
                     jrow = conn.execute(
                         """
                         SELECT
@@ -1917,10 +1990,10 @@ def query_t0_coverage(
                             COALESCE(SUM(CASE WHEN f.t0_eligible = 1 THEN 1 ELSE 0 END), 0),
                             COUNT(DISTINCT CASE WHEN f.t0_eligible = 1 THEN f.cone_sha256 END),
                             COUNT(DISTINCT f.repo)
-                        FROM file_t3_audit f
-                        INNER JOIN t0db.t0_cone_receipts r
-                            ON r.cone_sha256 = f.cone_sha256
-                           AND r.status = 't0_verified'
+                        FROM t0db.t0_cone_receipts r
+                        CROSS JOIN file_t3_audit f
+                            ON f.cone_sha256 = r.cone_sha256
+                        WHERE r.status = 't0_verified'
                         """
                     ).fetchone()
                     t0_verified_files = int(jrow[0] or 0)
@@ -1929,8 +2002,6 @@ def query_t0_coverage(
                     t0_verified_repos = int(jrow[3] or 0)
 
                     # Count repositories where 100% of t0_eligible_files are T0 verified.
-                    # Driving from `t0_cone_receipts` via `idx_file_t3_cone` avoids a full-corpus
-                    # LEFT JOIN scan across millions of unverified `file_t3_audit` rows.
                     elig_by_repo = {
                         str(r[0]): int(r[1] or 0)
                         for r in conn.execute(
@@ -1940,11 +2011,11 @@ def query_t0_coverage(
                     ver_by_repo = conn.execute(
                         """
                         SELECT f.repo, COUNT(*)
-                        FROM file_t3_audit f
-                        INNER JOIN t0db.t0_cone_receipts r
-                            ON r.cone_sha256 = f.cone_sha256
-                           AND r.status = 't0_verified'
-                        WHERE f.t0_eligible = 1
+                        FROM t0db.t0_cone_receipts r
+                        CROSS JOIN file_t3_audit f
+                            ON f.cone_sha256 = r.cone_sha256
+                           AND f.t0_eligible = 1
+                        WHERE r.status = 't0_verified'
                         GROUP BY f.repo
                         """
                     ).fetchall()
@@ -1986,9 +2057,9 @@ def query_t0_coverage(
                                 COALESCE(lp.mathlib_rev, ''),
                                 COUNT(*)
                             FROM t0db.t0_cone_receipts r
-                            INNER JOIN file_t3_audit f
+                            CROSS JOIN file_t3_audit f
                                 ON f.cone_sha256 = r.cone_sha256
-                            INNER JOIN lake_projects lp
+                            CROSS JOIN lake_projects lp
                                 ON lp.repo = f.repo AND lp.project_root = f.project_root
                             WHERE r.status = 't0_verified'
                               AND COALESCE(lp.lean_toolchain, '') != ''
@@ -2266,64 +2337,55 @@ def select_unverified_t0_work_queue(
         lp_cols = {str(c[1]) for c in conn.execute("PRAGMA table_info(lake_projects)").fetchall()}
         cslib_col = "lp.cslib_rev" if "cslib_rev" in lp_cols else "NULL AS cslib_rev"
 
-        where = ["lp.lakefile_alert = 0", "COALESCE(lp.lean_toolchain, '') != ''", "f.t0_eligible = 1"]
-        params: list[Any] = []
+        eff_min_unv = max(1, int(min_unverified_files))
+        lp_where = [
+            "lp.lakefile_alert = 0",
+            "COALESCE(lp.lean_toolchain, '') != ''",
+            "lp.t0_eligible_files >= ?",
+        ]
+        lp_params: list[Any] = [eff_min_unv]
         if toolchain:
-            where.append("lp.lean_toolchain = ?")
-            params.append(toolchain.strip())
+            lp_where.append("lp.lean_toolchain = ?")
+            lp_params.append(toolchain.strip())
 
-        if has_t0:
-            sql = f"""
-                SELECT
-                    lp.repo,
-                    lp.project_root,
-                    lp.lakefile_path,
-                    lp.lean_toolchain,
-                    lp.mathlib_rev,
-                    lp.batteries_rev,
-                    {cslib_col},
-                    lp.manifest_deps_hash,
-                    lp.head_sha,
-                    lp.lean_file_count,
-                    lp.t0_eligible_files,
-                    COUNT(*) AS unverified_files,
-                    COUNT(DISTINCT f.cone_sha256) AS unverified_unique_cones
-                FROM file_t3_audit f
-                INNER JOIN lake_projects lp
-                    ON lp.repo = f.repo AND lp.project_root = f.project_root
-                LEFT JOIN t0db.t0_cone_receipts r
-                    ON r.cone_sha256 = f.cone_sha256 AND r.status = 't0_verified'
-                WHERE {' AND '.join(where)} AND r.cone_sha256 IS NULL
-                GROUP BY lp.repo, lp.project_root
-                HAVING COUNT(*) >= ?
-            """
-        else:
-            sql = f"""
-                SELECT
-                    lp.repo,
-                    lp.project_root,
-                    lp.lakefile_path,
-                    lp.lean_toolchain,
-                    lp.mathlib_rev,
-                    lp.batteries_rev,
-                    {cslib_col},
-                    lp.manifest_deps_hash,
-                    lp.head_sha,
-                    lp.lean_file_count,
-                    lp.t0_eligible_files,
-                    COUNT(*) AS unverified_files,
-                    COUNT(DISTINCT f.cone_sha256) AS unverified_unique_cones
-                FROM file_t3_audit f
-                INNER JOIN lake_projects lp
-                    ON lp.repo = f.repo AND lp.project_root = f.project_root
-                WHERE {' AND '.join(where)}
-                GROUP BY lp.repo, lp.project_root
-                HAVING COUNT(*) >= ?
-            """
-        params.append(max(1, int(min_unverified_files)))
-        raw_rows = conn.execute(sql, params).fetchall()
+        # Receipt-driven work queue: read pre-aggregated `lake_projects` (~30K rows) and subtract
+        # per-project T0-verified counts driven from `t0db.t0_cone_receipts` via `CROSS JOIN` on
+        # `idx_file_t3_cone` (~150ms on 9M+ files instead of a 30s+ full `file_t3_audit` scan).
+        lp_rows = conn.execute(
+            f"""
+            SELECT
+                lp.repo,
+                lp.project_root,
+                lp.lakefile_path,
+                lp.lean_toolchain,
+                lp.mathlib_rev,
+                lp.batteries_rev,
+                {cslib_col},
+                lp.manifest_deps_hash,
+                lp.head_sha,
+                lp.lean_file_count,
+                lp.t0_eligible_files
+            FROM lake_projects lp
+            WHERE {' AND '.join(lp_where)}
+            """,
+            lp_params,
+        ).fetchall()
 
+        verified_by_project: dict[tuple[str, str], int] = {}
         if has_t0:
+            for vr in conn.execute(
+                """
+                SELECT f.repo, f.project_root, COUNT(*) AS verified_files
+                FROM t0db.t0_cone_receipts r
+                CROSS JOIN file_t3_audit f
+                    ON f.cone_sha256 = r.cone_sha256
+                   AND f.t0_eligible = 1
+                WHERE r.status = 't0_verified'
+                  AND f.project_root IS NOT NULL
+                GROUP BY f.repo, f.project_root
+                """
+            ).fetchall():
+                verified_by_project[(str(vr[0]), str(vr[1] or ""))] = int(vr[2] or 0)
             conn.execute("DETACH DATABASE t0db")
 
         # Rank projects:
@@ -2333,7 +2395,7 @@ def select_unverified_t0_work_queue(
         #   4. Highest unverified_unique_cones count
         pool_totals: dict[str, int] = {}
         items: list[dict[str, Any]] = []
-        for r in raw_rows:
+        for r in lp_rows:
             tc = str(r[3] or "").strip()
             # Skip non-elan local build paths (e.g. `build/release/stage1` in lean4 compiler tests).
             if not tc or tc.startswith((".", "/", "~")) or "\\" in tc or ("/" in tc and ":" not in tc):
@@ -2342,6 +2404,11 @@ def select_unverified_t0_work_queue(
                 continue
             repo_name = str(r[0])
             proj_root = str(r[1] or "")
+            elig_files = int(r[10] or 0)
+            ver_files = verified_by_project.get((repo_name, proj_root), 0)
+            unv_files = max(0, elig_files - ver_files)
+            if unv_files < eff_min_unv:
+                continue
             head_sha_val = str(r[8] or "")
             if recent_failed_shas and head_sha_val and (repo_name, proj_root, head_sha_val) in recent_failed_shas:
                 continue
@@ -2353,7 +2420,7 @@ def select_unverified_t0_work_queue(
             pool_ready = (pk in ready_keys) or is_mathlib_free
             cslib_pool_ready = (cslib_pk in ready_keys) if cslib_pk else False
             lean_file_count = int(r[9] or 0)
-            unv_cones = int(r[12] or 0)
+            unv_cones = unv_files
             affinity_key = cslib_pk or pk
             pool_totals[affinity_key] = pool_totals.get(affinity_key, 0) + unv_cones
 
@@ -2386,10 +2453,10 @@ def select_unverified_t0_work_queue(
                     "batteries_rev": r[5] or None,
                     "cslib_rev": crev,
                     "manifest_deps_hash": str(r[7] or ""),
-                    "head_sha": str(r[8] or ""),
+                    "head_sha": head_sha_val,
                     "lean_file_count": lean_file_count,
-                    "t0_eligible_files": int(r[10] or 0),
-                    "unverified_files": int(r[11] or 0),
+                    "t0_eligible_files": elig_files,
+                    "unverified_files": unv_files,
                     "unverified_unique_cones": unv_cones,
                     "pool_key": pk,
                     "pool_ready": pool_ready,

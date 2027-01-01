@@ -548,6 +548,8 @@ class ProductionGigaLeanRuntime:
         self._ts_stats_cache: dict[bool, tuple[float, dict[str, Any]]] = {}
         self._t0_coverage_cache: dict[tuple[str, str, str, int], tuple[float, dict[str, Any]]] = {}
         self._t0_coverage_lock = threading.Lock()
+        self._t0_queue_cache: dict[tuple[Any, ...], tuple[float, list[dict[str, Any]]]] = {}
+        self._t0_queue_lock = threading.Lock()
         self.rate_limiter = TieredRateLimiter()
         self.decl_autosync = DeclAutoSyncManager(self.repo_root, self.core.loogle.db_path)
         self._mcp_info_bytes = self._encode_json(
@@ -752,9 +754,79 @@ class ProductionGigaLeanRuntime:
         return out
 
     def invalidate_t0_coverage_cache(self) -> None:
-        """Clear cached `/api/v1/t0/coverage` snapshots after new T0 receipts land."""
+        """Clear cached `/api/v1/t0/coverage` and `/api/v1/t0/queue` snapshots after new T0 writes land."""
         with self._t0_coverage_lock:
             self._t0_coverage_cache.clear()
+        with self._t0_queue_lock:
+            self._t0_queue_cache.clear()
+
+    def t0_queue_cached(
+        self,
+        *,
+        limit: int = 200,
+        min_unverified_files: int = 1,
+        toolchain: str | None = None,
+        prefer_warmed_pools: bool = True,
+        shard_index: int | None = None,
+        shard_count: int = 1,
+        priority_lane: int | None = None,
+        skip_failed_same_sha: bool = True,
+    ) -> list[dict[str, Any]]:
+        """Cache `/api/v1/t0/queue` in RAM (default 30s TTL) with single-flight locking."""
+        try:
+            ttl = max(0.0, float(os.environ.get("GIGALEAN_T0_QUEUE_CACHE_TTL_SEC", "30")))
+        except ValueError:
+            ttl = 30.0
+        t3_p = resolve_t3_db_path(self.repo_root)
+        t0_p = resolve_t0_receipts_db_path(self.repo_root, t3_db_path=t3_p)
+        analytics_p = resolve_analytics_db_path(self.repo_root)
+        repos_json_p = self.repo_root / "api" / "repos.json"
+        key = (
+            str(t3_p),
+            str(t0_p),
+            str(analytics_p),
+            str(repos_json_p),
+            int(limit),
+            int(min_unverified_files),
+            toolchain or "",
+            bool(prefer_warmed_pools),
+            shard_index,
+            int(shard_count),
+            priority_lane,
+            bool(skip_failed_same_sha),
+        )
+
+        now = time.monotonic()
+        if ttl > 0.0:
+            cached = self._t0_queue_cache.get(key)
+            if cached is not None and (now - cached[0]) < ttl:
+                return list(cached[1])
+
+        with self._t0_queue_lock:
+            now = time.monotonic()
+            if ttl > 0.0:
+                cached = self._t0_queue_cache.get(key)
+                if cached is not None and (now - cached[0]) < ttl:
+                    return list(cached[1])
+            fresh = select_unverified_t0_work_queue(
+                t3_p,
+                t0_p,
+                limit=limit,
+                min_unverified_files=min_unverified_files,
+                toolchain=toolchain,
+                prefer_warmed_pools=prefer_warmed_pools,
+                shard_index=shard_index,
+                shard_count=shard_count,
+                analytics_db_path=analytics_p,
+                repos_json_path=repos_json_p,
+                priority_lane=priority_lane,
+                skip_failed_same_sha=skip_failed_same_sha,
+            )
+            if ttl > 0.0:
+                if len(self._t0_queue_cache) >= 32:
+                    self._t0_queue_cache.clear()
+                self._t0_queue_cache[key] = (time.monotonic(), fresh)
+            return list(fresh)
 
     def t0_coverage_cached(self, *, top_pools: int = 20) -> dict[str, Any]:
         """Cache `/api/v1/t0/coverage` in RAM (default 60s TTL) with single-flight locking."""
@@ -2326,22 +2398,14 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
             if raw_pl is not None and str(raw_pl).strip() != "":
                 priority_lane_q = _clamp_int(raw_pl, 0, 0, 3)
             skip_failed_q = (q1("include_failed", "false") or "false").lower() not in ("1", "true", "yes")
-            t3_p = resolve_t3_db_path(runtime.repo_root)
-            t0_p = resolve_t0_receipts_db_path(runtime.repo_root, t3_db_path=t3_p)
-            analytics_p = resolve_analytics_db_path(runtime.repo_root)
-            repos_json_p = runtime.repo_root / "api" / "repos.json"
             queue = await asyncio.to_thread(
-                select_unverified_t0_work_queue,
-                t3_p,
-                t0_p,
+                runtime.t0_queue_cached,
                 limit=limit_q,
                 min_unverified_files=min_unv,
                 toolchain=tc_filter,
                 prefer_warmed_pools=pref_warm,
                 shard_index=shard_index_q,
                 shard_count=shard_count_q,
-                analytics_db_path=analytics_p,
-                repos_json_path=repos_json_p,
                 priority_lane=priority_lane_q,
                 skip_failed_same_sha=skip_failed_q,
             )

@@ -507,3 +507,166 @@ def test_live_turbo_lean_verify_mixed_project_cone_cache_and_cli(
     out_txt = capsys.readouterr().out
     assert '"t0_cached"' in out_txt
     assert '"t0_verified_pct_of_eligible": 100.0' in out_txt
+
+
+def test_refresh_t3_meta_stats_and_large_corpus_unique_cones_swr(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    import sqlite3
+    import time
+    from gigalean import t0_corpus
+    from gigalean.t3_audit import refresh_t3_meta_stats
+
+    t3_db = tmp_path / "t3.db"
+    t0_db = tmp_path / "t0.db"
+    init_t3_audit_db(t3_db)
+    init_t0_receipts_db(t0_db)
+
+    # Two repos with identical files -> 4 eligible files, 2 unique global cones (repo sum = 4).
+    for name, sha in (("org/dup1", "1" * 40), ("org/dup2", "2" * 40)):
+        rdir = tmp_path / name.replace("/", "_")
+        _write(rdir, "lean-toolchain", "leanprover/lean4:v4.37.1\n")
+        _write(rdir, "lakefile.toml", 'name = "dup"\n[[lean_lib]]\nname = "Dup"\n')
+        _write(rdir, "Dup/A.lean", "theorem a : True := trivial\n")
+        _write(rdir, "Dup/B.lean", "import Dup.A\ntheorem b : True := a\n")
+        upsert_repo_t3_audit(t3_db, audit_repo_directory(rdir, full_name=name, head_sha=sha))
+
+    # 1. refresh_t3_meta_stats persists exact global unique_eligible_cones into meta.
+    stats = refresh_t3_meta_stats(t3_db)
+    assert stats == {"t0_eligible_files": 4, "unique_eligible_cones": 2}
+    cov_meta = query_t0_coverage(t3_db, t0_db)
+    assert cov_meta["t0_eligible_files"] == 4
+    assert cov_meta["unique_eligible_cones"] == 2
+
+    # 2. Clear meta rows and exercise the large-corpus stale-while-revalidate path.
+    conn = sqlite3.connect(str(t3_db))
+    conn.execute("DELETE FROM meta WHERE key LIKE 'unique_eligible_cones%'")
+    conn.commit()
+    conn.close()
+
+    path_key = str(t3_db.resolve())
+    with t0_corpus._UNIQUE_ELIGIBLE_CONES_LOCK:
+        t0_corpus._UNIQUE_ELIGIBLE_CONES_TTL_CACHE.pop(path_key, None)
+        t0_corpus._UNIQUE_ELIGIBLE_CONES_REFRESHING.discard(path_key)
+
+    monkeypatch.setattr(t0_corpus, "_LARGE_CORPUS_ELIGIBLE_THRESHOLD", 1)
+    cov_cold = query_t0_coverage(t3_db, t0_db)
+    assert cov_cold["t0_eligible_files"] == 4
+    assert cov_cold["unique_eligible_cones"] in (2, 4)
+
+    # Wait briefly for the background refresh thread to populate the exact count.
+    deadline = time.monotonic() + 5.0
+    exact_seen = False
+    while time.monotonic() < deadline:
+        with t0_corpus._UNIQUE_ELIGIBLE_CONES_LOCK:
+            entry = t0_corpus._UNIQUE_ELIGIBLE_CONES_TTL_CACHE.get(path_key)
+        if entry is not None:
+            exact_seen = True
+            break
+        time.sleep(0.02)
+    assert exact_seen, "background unique_eligible_cones refresh did not populate TTL cache"
+
+    cov_warm = query_t0_coverage(t3_db, t0_db)
+    assert cov_warm["unique_eligible_cones"] == 2
+
+
+def test_receipt_driven_queue_partial_dedup_and_asgi_cache(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    from gigalean import asgi_app
+
+    t3_db = tmp_path / "t3.db"
+    t0_db = tmp_path / "t0.db"
+    init_t3_audit_db(t3_db)
+    init_t0_receipts_db(t0_db)
+
+    # Repo 1: 3 eligible files on v4.37.1; Repo 2: 2 eligible files (1 shared with Repo 1) on v4.37.1;
+    # Repo 3: 2 eligible files on v4.36.0.
+    r1 = tmp_path / "r1"
+    _write(r1, "lean-toolchain", "leanprover/lean4:v4.37.1\n")
+    _write(r1, "lakefile.toml", 'name = "r1"\n[[lean_lib]]\nname = "R1"\n')
+    _write(r1, "R1/Shared.lean", "theorem shared_t : True := trivial\n")
+    _write(r1, "R1/One.lean", "theorem one_t : 1 = 1 := rfl\n")
+    _write(r1, "R1/Two.lean", "theorem two_t : 2 = 2 := rfl\n")
+    rep1 = audit_repo_directory(r1, full_name="org/r1", head_sha="1" * 40)
+    upsert_repo_t3_audit(t3_db, rep1)
+
+    r2 = tmp_path / "r2"
+    _write(r2, "lean-toolchain", "leanprover/lean4:v4.37.1\n")
+    _write(r2, "lakefile.toml", 'name = "r2"\n[[lean_lib]]\nname = "R2"\n')
+    _write(r2, "R2/Shared.lean", "theorem shared_t : True := trivial\n")
+    _write(r2, "R2/Extra.lean", "theorem extra_t : 3 = 3 := rfl\n")
+    rep2 = audit_repo_directory(r2, full_name="org/r2", head_sha="2" * 40)
+    upsert_repo_t3_audit(t3_db, rep2)
+
+    r3 = tmp_path / "r3"
+    _write(r3, "lean-toolchain", "leanprover/lean4:v4.36.0\n")
+    _write(r3, "lakefile.toml", 'name = "r3"\n[[lean_lib]]\nname = "R3"\n')
+    _write(r3, "R3/A.lean", "theorem r3a : True := trivial\n")
+    _write(r3, "R3/B.lean", "theorem r3b : True := trivial\n")
+    rep3 = audit_repo_directory(r3, full_name="org/r3", head_sha="3" * 40)
+    upsert_repo_t3_audit(t3_db, rep3)
+
+    # Verify Shared.lean and Extra.lean -> org/r2 becomes 100% verified (excluded!), org/r1 drops 3 -> 2!
+    r2_files = {f["path"]: f for f in rep2["files"]}
+    record_cone_receipts(
+        t0_db,
+        [
+            {
+                "cone_sha256": f["cone_sha256"],
+                "source_sha256": f["source_sha256"],
+                "lean_toolchain": "leanprover/lean4:v4.37.1",
+                "status": "t0_verified",
+                "lane": "lane1_lake",
+                "receipt": _fake_receipt(f["path"]),
+                "source_repo": "org/r2",
+                "source_path": f["path"],
+                "source_head_sha": "2" * 40,
+            }
+            for f in r2_files.values()
+        ],
+    )
+
+    q_all = select_unverified_t0_work_queue(t3_db, t0_db)
+    by_repo = {item["repo"]: item for item in q_all}
+    assert "org/r2" not in by_repo
+    assert by_repo["org/r1"]["unverified_files"] == 2
+    assert by_repo["org/r3"]["unverified_files"] == 2
+
+    q_min3 = select_unverified_t0_work_queue(t3_db, t0_db, min_unverified_files=3)
+    assert q_min3 == []
+
+    q_v436 = select_unverified_t0_work_queue(t3_db, t0_db, toolchain="leanprover/lean4:v4.36.0")
+    assert [x["repo"] for x in q_v436] == ["org/r3"]
+
+    # Exercise ProductionGigaLeanRuntime.t0_queue_cached() + invalidation.
+    import threading
+
+    rt = object.__new__(asgi_app.ProductionGigaLeanRuntime)
+    rt.repo_root = tmp_path
+    rt._t0_coverage_cache = {}
+    rt._t0_coverage_lock = threading.Lock()
+    rt._t0_queue_cache = {}
+    rt._t0_queue_lock = threading.Lock()
+
+    monkeypatch.setenv("GIGALEAN_T3_DB", str(t3_db))
+    monkeypatch.setenv("GIGALEAN_T0_DB", str(t0_db))
+    monkeypatch.setenv("GIGALEAN_T0_QUEUE_CACHE_TTL_SEC", "60")
+
+    calls = {"n": 0}
+    real_fn = asgi_app.select_unverified_t0_work_queue
+
+    def _counting_queue(*args, **kwargs):
+        calls["n"] += 1
+        return real_fn(*args, **kwargs)
+
+    monkeypatch.setattr(asgi_app, "select_unverified_t0_work_queue", _counting_queue)
+
+    first = rt.t0_queue_cached(limit=10)
+    second = rt.t0_queue_cached(limit=10)
+    assert calls["n"] == 1
+    assert [x["repo"] for x in first] == [x["repo"] for x in second]
+
+    rt.invalidate_t0_coverage_cache()
+    rt.t0_queue_cached(limit=10)
+    assert calls["n"] == 2
