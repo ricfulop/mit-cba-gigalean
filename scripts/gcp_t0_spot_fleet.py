@@ -125,6 +125,16 @@ SPOT_MACHINE_CATALOG: dict[str, dict[str, Any]] = {
         "default_concurrency": 8,
         "max_memory_mb": 12288,
     },
+    "c2-standard-60": {
+        "vcpus": 60,
+        "memory_gb": 240,
+        "local_ssd_gb": 1500,
+        "local_ssd_count": 4,
+        "lssd_builtin": False,
+        "spot_usd_per_hr": 0.75,
+        "default_concurrency": 10,
+        "max_memory_mb": 12288,
+    },
 }
 
 

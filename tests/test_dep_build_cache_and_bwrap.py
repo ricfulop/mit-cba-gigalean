@@ -815,3 +815,150 @@ def test_monorepo_parent_packages_dir_resolution_and_seeding(tmp_path: Path) -> 
         repo_root=repo_root,
     )
     assert [d["name"] for d in descs] == ["TauCeti"]
+
+
+def test_fast_strip_comments_and_parallel_t3_audit_equivalence(tmp_path: Path, monkeypatch) -> None:
+    import random
+    from gigalean.t3_audit import _strip_comments_and_strings, audit_repo_directory
+    from scripts.gcp_t0_spot_fleet import SPOT_MACHINE_CATALOG
+
+    assert "c2-standard-60" in SPOT_MACHINE_CATALOG
+    assert SPOT_MACHINE_CATALOG["c2-standard-60"]["vcpus"] == 60
+
+    # Reference char-by-char implementation to guarantee 100% bit-for-bit equivalence.
+    def _ref_strip(text: str) -> list[str]:
+        if not text:
+            return []
+        out_lines: list[str] = []
+        cur: list[str] = []
+        n = len(text)
+        i = 0
+        block_depth = 0
+        in_str = False
+        raw_hashes = 0
+        while i < n:
+            ch = text[i]
+            if ch == "\n":
+                out_lines.append("".join(cur))
+                cur = []
+                i += 1
+                continue
+            if ch == "\r":
+                i += 1
+                continue
+            if block_depth > 0:
+                if ch == "/" and i + 1 < n and text[i + 1] == "-":
+                    block_depth += 1
+                    cur.append("  ")
+                    i += 2
+                elif ch == "-" and i + 1 < n and text[i + 1] == "/":
+                    block_depth -= 1
+                    cur.append("  ")
+                    i += 2
+                else:
+                    cur.append(" ")
+                    i += 1
+                continue
+            if raw_hashes > 0:
+                if ch == '"' and text[i + 1 : i + 1 + raw_hashes] == "#" * raw_hashes:
+                    cur.append(" " * (1 + raw_hashes))
+                    i += 1 + raw_hashes
+                    raw_hashes = 0
+                else:
+                    cur.append(" ")
+                    i += 1
+                continue
+            if in_str:
+                if ch == "\\":
+                    cur.append(" ")
+                    if i + 1 < n and text[i + 1] not in ("\n", "\r"):
+                        cur.append(" ")
+                        i += 2
+                    else:
+                        i += 1
+                elif ch == '"':
+                    in_str = False
+                    cur.append(" ")
+                    i += 1
+                else:
+                    cur.append(" ")
+                    i += 1
+                continue
+            if ch == "/" and i + 1 < n and text[i + 1] == "-":
+                block_depth = 1
+                cur.append("  ")
+                i += 2
+                continue
+            if ch == "-" and i + 1 < n and text[i + 1] == "-":
+                while i < n and text[i] not in ("\n", "\r"):
+                    i += 1
+                continue
+            if ch == "«":
+                end = text.find("»", i + 1)
+                if end != -1 and "\n" not in text[i:end]:
+                    cur.append(text[i : end + 1])
+                    i = end + 1
+                    continue
+            if ch == "'":
+                if i + 2 < n and text[i + 1] not in ("\\", "\n", "\r") and text[i + 2] == "'":
+                    cur.append(text[i : i + 3])
+                    i += 3
+                    continue
+                if i + 3 < n and text[i + 1] == "\\" and text[i + 2] not in ("\n", "\r") and text[i + 3] == "'":
+                    cur.append(text[i : i + 4])
+                    i += 4
+                    continue
+            if ch == "r" and (i == 0 or not (text[i - 1].isalnum() or text[i - 1] in ("_", "'"))):
+                j = i + 1
+                while j < n and text[j] == "#":
+                    j += 1
+                if j > i + 1 and j < n and text[j] == '"':
+                    raw_hashes = j - (i + 1)
+                    cur.append(" " * (j - i + 1))
+                    i = j + 1
+                    continue
+            if ch == '"':
+                in_str = True
+                cur.append(" ")
+                i += 1
+                continue
+            cur.append(ch)
+            i += 1
+        if cur:
+            out_lines.append("".join(cur))
+        return out_lines
+
+    cases = [
+        "",
+        "theorem t : True := trivial\n",
+        "/- outer /- inner \"sorry\" -/ still comment -/ theorem a : True := trivial -- sorry\r\n",
+        'def s := "escaped \\" quote \\\\\nnext line sorry" -- tail\r\n',
+        'def raw1 := r##"contains "# and "sorry"\nline2"## + foor#"real string sorry"\n',
+        "def ch1 := '\"' ; def ch2 := '\\\"' ; def «sorry \"/-» := 1\n",
+        "def unclosed_guil := «abc\ndef» \"str\" /- unclosed",
+        "def cr_only := 1\r-- comment\r\ntheorem ok : 1 = 1 := rfl",
+    ]
+    rng = random.Random(42)
+    tokens = ["/-", "-/", "--", '"', "\\", "'", "«", "»", "r#", 'r##"', '"##', '"#', "foor#", "\n", "\r\n", "sorry", " ", "x"]
+    for _ in range(150):
+        cases.append("".join(rng.choices(tokens, k=rng.randint(1, 60))))
+
+    for idx, sample in enumerate(cases):
+        assert _strip_comments_and_strings(sample) == _ref_strip(sample), f"mismatch on case {idx}: {sample!r}"
+
+    # Verify parallel vs serial audit_repo_directory produce bit-for-bit identical results.
+    repo = tmp_path / "mini_mega"
+    (repo / "Lib").mkdir(parents=True)
+    (repo / "lean-toolchain").write_text("leanprover/lean4:v4.36.0\n", encoding="utf-8")
+    (repo / "lakefile.toml").write_text('name = "mini"\n[[lean_lib]]\nname = "Lib"\n', encoding="utf-8")
+    for k in range(24):
+        imp = f"import Lib.M{k - 1}\n" if k > 0 else ""
+        (repo / "Lib" / f"M{k}.lean").write_text(f"{imp}theorem t{k} : True := trivial\n", encoding="utf-8")
+
+    monkeypatch.setenv("GIGALEAN_T3_PARALLEL", "0")
+    serial = audit_repo_directory(repo, full_name="org/mini_mega")
+    monkeypatch.setenv("GIGALEAN_T3_PARALLEL", "1")
+    monkeypatch.setenv("GIGALEAN_T3_PARALLEL_MIN_FILES", "4")
+    parallel = audit_repo_directory(repo, full_name="org/mini_mega")
+    assert parallel == serial
+    assert len(parallel["files"]) == 24
