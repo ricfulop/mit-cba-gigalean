@@ -56,6 +56,13 @@ _PKG_FETCH_LOCKS_GUARD = threading.Lock()
 _PKG_FETCH_LOCKS: dict[str, threading.Lock] = {}
 _POOL_WARM_LOCKS_GUARD = threading.Lock()
 _POOL_WARM_LOCKS: dict[str, threading.Lock] = {}
+_DEP_CACHE_LOCKS_GUARD = threading.Lock()
+_DEP_CACHE_LOCKS: dict[str, threading.Lock] = {}
+_DEP_CACHE_CLEANED_GUARD = threading.Lock()
+_DEP_CACHE_CLEANED: set[str] = set()
+_GCS_DEP_CACHE_CHECKED_GUARD = threading.Lock()
+_GCS_DEP_CACHE_CHECKED: set[str] = set()
+_GCS_DEP_CACHE_MERGED_GEN: dict[str, str] = {}
 # Packages that Lake may touch during offline builds (e.g. proofwidgets writes widget/package-lock.json.hash).
 _WRITABLE_POOL_PACKAGES: frozenset[str] = frozenset({"proofwidgets"})
 # Core packages provided by Mathlib base pools (excluded from incremental self-built dep build cache).
@@ -117,6 +124,15 @@ def _get_pool_warm_lock(lock_key: str) -> threading.Lock:
         return lock
 
 
+def _get_dep_cache_lock(cache_key: str) -> threading.Lock:
+    with _DEP_CACHE_LOCKS_GUARD:
+        lock = _DEP_CACHE_LOCKS.get(cache_key)
+        if lock is None:
+            lock = threading.Lock()
+            _DEP_CACHE_LOCKS[cache_key] = lock
+        return lock
+
+
 def resolve_t0_pkg_cache_dir(pools_dir: Path | None = None) -> Path:
     """Resolve persistent NVMe cache directory for prefetched non-Mathlib Lake git packages."""
     env_dir = (os.environ.get("GIGALEAN_T0_PKG_CACHE_DIR") or "").strip()
@@ -159,6 +175,26 @@ def _cp_hardlink_dir(src_dir: Path, dst_dir: Path) -> bool:
     except Exception:
         pass
     # Clean up any partial directory created by a failed/cross-device `cp -al` so copytree fallback succeeds.
+    shutil.rmtree(dst_dir, ignore_errors=True)
+    return False
+
+
+def _cp_symlink_dir(src_dir: Path, dst_dir: Path) -> bool:
+    """Fast native `cp -as` directory symlink tree on Linux (creates writable dirs + absolute read-only symlinks)."""
+    if platform.system() != "Linux" or not src_dir.is_dir() or dst_dir.exists() or dst_dir.is_symlink():
+        return False
+    src_abs = Path(src_dir).resolve()
+    dst_dir.parent.mkdir(parents=True, exist_ok=True)
+    try:
+        proc = subprocess.run(
+            ["cp", "-as", str(src_abs), str(dst_dir)],
+            capture_output=True,
+            timeout=120.0,
+        )
+        if proc.returncode == 0:
+            return True
+    except Exception:
+        pass
     shutil.rmtree(dst_dir, ignore_errors=True)
     return False
 
@@ -1252,15 +1288,18 @@ def _symlink_pkg_with_writable_git(src_pkg: Path, dst_pkg: Path) -> None:
 
 
 def _detect_patched_package_stems(project_dir: Path) -> set[str]:
-    """Return lowercased patch stems from `project_dir/patches/*.patch` (e.g. `iut-lean4341`)."""
-    patches_dir = Path(project_dir) / "patches"
-    if not patches_dir.is_dir():
+    """Return lowercased patch stems from `project_dir/[Pp]atches/*.patch` (e.g. `iut-lean4341`)."""
+    proj = Path(project_dir)
+    if not proj.is_dir():
         return set()
     stems: set[str] = set()
     try:
-        for p in patches_dir.iterdir():
-            if p.is_file() and p.suffix.lower() == ".patch":
-                stems.add(p.stem.lower())
+        for entry in proj.iterdir():
+            if not entry.is_dir() or entry.name.lower() != "patches":
+                continue
+            for p in entry.iterdir():
+                if p.is_file() and p.suffix.lower() == ".patch":
+                    stems.add(p.stem.lower())
     except OSError:
         return set()
     return stems
@@ -1750,17 +1789,27 @@ def prefetch_manifest_packages(
             continue
 
         if dst_pkg.exists() or dst_pkg.is_symlink():
-            # If a fallback Mathlib pool pre-seeded a core package (e.g. `batteries`, `aesop`)
-            # at a different commit than `lake-manifest.json` pins (such as when verifying
-            # `leanprover-community/mathlib4` itself), replace it with the exact pinned rev so
-            # offline `bwrap` never fails attempting `git fetch` against GitHub.
+            # If a fallback Mathlib/CSLib pool pre-seeded a package at a different commit than
+            # `lake-manifest.json` pins (e.g. when verifying `leanprover-community/mathlib4` itself),
+            # OR if the project carries a `[Pp]atches/<pkg>*.patch` and the seeded package contains
+            # read-only symlinks (which `git apply` rejects with `beyond a symbolic link`), replace
+            # it with a clean writable checkout from `pkg_cache` at the exact pinned rev.
             replaced_mismatch = False
             if pkg_type == "git":
                 want_rev = str(pkg.get("rev") or "").strip().lower()
                 want_url = str(pkg.get("url") or "").strip()
                 if want_url.startswith("https://") and _SAFE_GIT_REV_RE.match(want_rev):
                     have_rev = _read_git_head_rev(dst_pkg)
-                    if have_rev and have_rev != want_rev:
+                    needs_writable_patch_replace = False
+                    if _pkg_has_project_patch(name, patch_stems):
+                        if dst_pkg.is_symlink():
+                            needs_writable_patch_replace = True
+                        elif dst_pkg.is_dir():
+                            try:
+                                needs_writable_patch_replace = any(e.is_symlink() for e in dst_pkg.iterdir())
+                            except OSError:
+                                needs_writable_patch_replace = True
+                    if (have_rev and have_rev != want_rev) or needs_writable_patch_replace:
                         try:
                             if dst_pkg.is_symlink():
                                 dst_pkg.unlink()
@@ -1882,16 +1931,686 @@ def _dep_build_cache_key(
     pkg_rev: str,
     pkg_url: str,
     sub_dir: str | None = None,
+    mathlib_rev: str | None = None,
 ) -> str:
-    """Build deterministic NVMe cache directory key for a self-built pinned dependency package."""
+    """Build deterministic NVMe/GCS cache directory key for a self-built pinned dependency package.
+
+    When `mathlib_rev` is supplied, keys by `(lean_toolchain, mathlib_rev, pkg_name, pkg_rev, pkg_url, sub_dir)`
+    so identical pinned deps (e.g. `TauCeti`, `PaperLib`, `cslib-frontier`, `cslib`) are shared across all
+    repositories pinning the same toolchain and Mathlib base pool instead of fragmenting by unrelated sibling
+    entries in each root repo's `lake-manifest.json`. Falls back to `manifest_deps_hash` when `mathlib_rev` is unset.
+    """
     tc_norm = normalize_toolchain_id(lean_toolchain)
     safe_tc = re.sub(r"[^A-Za-z0-9._-]+", "_", tc_norm).strip("_")[:48] or "tc"
     safe_pkg = re.sub(r"[^A-Za-z0-9._-]+", "_", pkg_name).strip("_")[:48] or "pkg"
-    m_hash = (manifest_deps_hash or "nomani").strip()[:16]
+    eff_scope = (mathlib_rev or "").strip().lower() or (manifest_deps_hash or "nomani").strip()
+    scope_slug = re.sub(r"[^A-Za-z0-9._-]+", "_", eff_scope).strip("_")[:16] or "nomani"
     norm_url = _normalize_git_cache_url(pkg_url)
     sub_norm = (sub_dir or "").replace("\\", "/").strip("/")
-    sig = hashlib.sha256(f"{tc_norm}|{manifest_deps_hash}|{pkg_name}|{pkg_rev.lower()}|{norm_url}|{sub_norm}".encode("utf-8")).hexdigest()[:12]
-    return f"{safe_tc}__{m_hash}__{safe_pkg}__{pkg_rev[:12].lower()}__{sig}"
+    sig = hashlib.sha256(f"{tc_norm}|{eff_scope}|{pkg_name}|{pkg_rev.lower()}|{norm_url}|{sub_norm}".encode("utf-8")).hexdigest()[:12]
+    return f"{safe_tc}__{scope_slug}__{safe_pkg}__{pkg_rev[:12].lower()}__{sig}"
+
+
+def dep_cache_gcs_object_uri(
+    gcs_cache_uri: str,
+    cache_key: str,
+    *,
+    ext: str = ".tar.zst",
+    platform_tag: str | None = None,
+) -> str:
+    """Return canonical platform-scoped GCS object URI for a zero-trust self-built dep build cache."""
+    base = resolve_t0_pool_gcs_uri(gcs_cache_uri)
+    if not base:
+        raise ValueError("gcs_cache_uri is empty")
+    clean_key = cache_key.strip()
+    if not _SAFE_POOL_DIR_NAME_RE.fullmatch(clean_key) or clean_key in (".", ".."):
+        raise ValueError(f"Unsafe dep cache_key for GCS object key: {cache_key!r}")
+    plat = (platform_tag or _pool_cache_platform_tag()).strip().lower()
+    return f"{base}/dep-cache/{POOL_GCS_CACHE_SCHEMA_VERSION}/{plat}/{clean_key}{ext}"
+
+
+def _prune_incomplete_dep_cache_modules(cache_build: Path) -> int:
+    """Remove any `.olean` lacking a matching `.trace` commit marker inside a dep cache build tree."""
+    cache_lib = Path(cache_build) / "lib"
+    if not cache_lib.is_dir():
+        return 0
+    pruned = 0
+    for dirpath, _dirnames, filenames in os.walk(cache_lib):
+        fn_set = set(filenames)
+        dp = Path(dirpath)
+        for fn in filenames:
+            if fn.startswith(".tmp_"):
+                try:
+                    (dp / fn).unlink(missing_ok=True)
+                except OSError:
+                    pass
+                continue
+            if not fn.endswith(".olean"):
+                continue
+            stem = fn[:-6]
+            if f"{stem}.trace" not in fn_set:
+                for suf in _DEP_BUILD_LIB_SUFFIXES:
+                    if suf == ".trace":
+                        continue
+                    cand = dp / (stem + suf)
+                    if cand.exists() or cand.is_symlink():
+                        try:
+                            cand.unlink(missing_ok=True)
+                        except OSError:
+                            pass
+                pruned += 1
+    return pruned
+
+
+def _count_complete_dep_cache_modules(cache_build: Path) -> int:
+    """Count complete (`.trace` + `.olean`) modules inside a dep build cache directory."""
+    cache_lib = Path(cache_build) / "lib"
+    if not cache_lib.is_dir():
+        return 0
+    total = 0
+    for _dirpath, _dirnames, filenames in os.walk(cache_lib):
+        fn_set = set(filenames)
+        for fn in filenames:
+            if fn.endswith(".trace") and not fn.startswith(".tmp_"):
+                stem = fn[:-6]
+                if stem and f"{stem}.olean" in fn_set:
+                    total += 1
+    return total
+
+
+def _validate_and_clean_dep_cache_tree(staging_dir: Path) -> tuple[bool, str, int]:
+    """Validate an archive-restored zero-trust dep build cache (forbids all symlinks; requires complete modules)."""
+    root = Path(staging_dir).resolve()
+    for dirpath, dirnames, filenames in os.walk(root, followlinks=False):
+        dp = Path(dirpath)
+        for name in (*dirnames, *filenames):
+            p = dp / name
+            if p.is_symlink():
+                return False, f"symlink rejected in dep-cache archive: {p.relative_to(root)}", 0
+    build_dir = root / "build"
+    if not (build_dir / "lib").is_dir():
+        return False, "extracted dep-cache archive missing build/lib directory", 0
+    _prune_incomplete_dep_cache_modules(build_dir)
+    mod_count = _count_complete_dep_cache_modules(build_dir)
+    if mod_count <= 0:
+        return False, "extracted dep-cache archive contains 0 complete modules", 0
+    return True, "", mod_count
+
+
+def _gcs_object_generation(
+    cli_kind: str,
+    cli_bin: str,
+    obj_uri: str,
+    *,
+    env: dict[str, str],
+    timeout_s: float = 20.0,
+) -> str | None:
+    """Return remote GCS object generation string, `'0'` if absent (404), or `None` on transient error."""
+    cmd = (
+        [cli_bin, "storage", "objects", "describe", obj_uri, "--format=value(generation)"]
+        if cli_kind == "gcloud"
+        else [cli_bin, "stat", obj_uri]
+    )
+    try:
+        proc = subprocess.run(cmd, env=env, capture_output=True, text=True, timeout=timeout_s)
+    except Exception:
+        return None
+    if proc.returncode == 0:
+        if cli_kind == "gcloud":
+            gen = (proc.stdout or "").strip().splitlines()[0].strip() if (proc.stdout or "").strip() else ""
+            return gen if gen.isdigit() else None
+        for ln in (proc.stdout or "").splitlines():
+            if "generation:" in ln.lower():
+                val = ln.split(":", 1)[1].strip()
+                if val.isdigit():
+                    return val
+        return None
+    err_low = ((proc.stderr or "") + "\n" + (proc.stdout or "")).lower()
+    if (
+        "not found" in err_low
+        or "404" in err_low
+        or "no urls matched" in err_low
+        or "matched no objects" in err_low
+        or "does not exist" in err_low
+    ):
+        return "0"
+    return None
+
+
+def _gcs_read_json(
+    cli_kind: str,
+    cli_bin: str,
+    obj_uri: str,
+    *,
+    env: dict[str, str],
+    timeout_s: float = 20.0,
+) -> dict[str, Any] | None:
+    """Read a small JSON sidecar from GCS, returning `None` on miss or error."""
+    cmd = (
+        [cli_bin, "storage", "cat", obj_uri]
+        if cli_kind == "gcloud"
+        else [cli_bin, "-q", "cat", obj_uri]
+    )
+    try:
+        proc = subprocess.run(cmd, env=env, capture_output=True, text=True, timeout=timeout_s)
+    except Exception:
+        return None
+    if proc.returncode != 0 or not (proc.stdout or "").strip():
+        return None
+    try:
+        doc = json.loads(proc.stdout)
+        return doc if isinstance(doc, dict) else None
+    except Exception:
+        return None
+
+
+def _merge_dep_cache_trees(src_build: Path, dst_cache_dir: Path, *, cache_key: str) -> int:
+    """Atomically merge complete modules from `src_build` into `dst_cache_dir/build` (monotonic union)."""
+    src_lib = Path(src_build) / "lib"
+    if not src_lib.is_dir():
+        return 0
+    src_ir = Path(src_build) / "ir"
+    dst_root = Path(dst_cache_dir).resolve()
+    dst_build = dst_root / "build"
+    dst_lib = dst_build / "lib"
+    dst_ir = dst_build / "ir"
+    tmp_dir = dst_root / ".tmp"
+    lock = _get_dep_cache_lock(cache_key)
+    merged = 0
+
+    for dirpath, _dirnames, filenames in os.walk(src_lib):
+        fn_set = set(filenames)
+        cur_dir = Path(dirpath)
+        rel_dir = cur_dir.relative_to(src_lib)
+        for fn in filenames:
+            if not fn.endswith(".trace") or fn.startswith(".tmp_"):
+                continue
+            stem = fn[:-6]
+            olean_name = f"{stem}.olean"
+            if not stem or olean_name not in fn_set:
+                continue
+            dst_lib_dir = dst_lib / rel_dir
+            dst_trace = dst_lib_dir / fn
+            dst_olean = dst_lib_dir / olean_name
+            if dst_trace.is_file() and dst_olean.is_file():
+                continue
+
+            staged_pairs: list[tuple[Path, Path]] = []
+            try:
+                tmp_dir.mkdir(parents=True, exist_ok=True)
+                ok_stage = True
+                for suf in _DEP_BUILD_LIB_SUFFIXES:
+                    if suf == ".trace":
+                        continue
+                    cand = stem + suf
+                    if cand not in fn_set:
+                        continue
+                    sf = cur_dir / cand
+                    if sf.is_symlink() or not sf.is_file():
+                        continue
+                    st = _stage_cache_file(sf, tmp_dir, dst_name=cand, normalize_hash=suf.endswith(".hash"))
+                    if st is not None:
+                        staged_pairs.append((st, dst_lib_dir / cand))
+                    elif suf == ".olean":
+                        ok_stage = False
+                        break
+                if not ok_stage or not any(d.name == olean_name for _, d in staged_pairs):
+                    continue
+
+                ir_rel = _ir_rel_dir_from_lib_rel(rel_dir)
+                src_ir_dir = src_ir / ir_rel
+                if src_ir_dir.is_dir():
+                    dst_ir_dir = dst_ir / ir_rel
+                    for suf in _DEP_BUILD_IR_SUFFIXES:
+                        sf_ir = src_ir_dir / (stem + suf)
+                        if sf_ir.is_symlink() or not sf_ir.is_file():
+                            continue
+                        st_ir = _stage_cache_file(sf_ir, tmp_dir, dst_name=stem + suf, normalize_hash=suf.endswith(".hash"))
+                        if st_ir is not None:
+                            staged_pairs.append((st_ir, dst_ir_dir / (stem + suf)))
+
+                st_trace = _stage_cache_file(cur_dir / fn, tmp_dir, dst_name=fn, normalize_hash=False)
+                if st_trace is None:
+                    continue
+                staged_pairs.append((st_trace, dst_trace))
+
+                with lock:
+                    if dst_trace.is_file() and dst_olean.is_file():
+                        continue
+                    for st_p, final_p in staged_pairs:
+                        final_p.parent.mkdir(parents=True, exist_ok=True)
+                        os.replace(st_p, final_p)
+                    staged_pairs.clear()
+                    merged += 1
+            finally:
+                for st_p, _ in staged_pairs:
+                    try:
+                        st_p.unlink(missing_ok=True)
+                    except OSError:
+                        pass
+    return merged
+
+
+def restore_dep_build_cache_from_gcs(
+    cache_dir: Path,
+    *,
+    gcs_cache_uri: str,
+    merge_existing: bool = True,
+    timeout_s: float = 180.0,
+    platform_tag: str | None = None,
+) -> dict[str, Any]:
+    """Best-effort restore (or monotonic merge) of a zero-trust self-built dep build cache from GCS."""
+    t0 = time.perf_counter()
+    target = Path(cache_dir).resolve()
+    cache_key = target.name
+    env = _build_env({"CLOUDSDK_CORE_DISABLE_PROMPTS": "1"})
+    cli = _find_gcs_cli(env)
+    if cli is None:
+        return {"hit": False, "reason": "no_gcs_cli", "elapsed_sec": round(time.perf_counter() - t0, 2)}
+    cli_kind, cli_bin = cli
+
+    try:
+        base_uri = resolve_t0_pool_gcs_uri(gcs_cache_uri)
+    except ValueError as exc:
+        return {"hit": False, "reason": "invalid_uri", "error": str(exc), "elapsed_sec": round(time.perf_counter() - t0, 2)}
+    if not base_uri:
+        return {"hit": False, "reason": "disabled", "elapsed_sec": round(time.perf_counter() - t0, 2)}
+
+    zstd_bin = shutil.which("zstd", path=env.get("PATH"))
+    exts = (".tar.zst", ".tar.gz") if zstd_bin else (".tar.gz",)
+    target.parent.mkdir(parents=True, exist_ok=True)
+    nonce = f"{os.getpid()}_{threading.get_ident()}_{int(time.time() * 1000)}"
+    last_err = ""
+
+    for ext in exts:
+        try:
+            obj_uri = dep_cache_gcs_object_uri(base_uri, cache_key, ext=ext, platform_tag=platform_tag)
+        except ValueError as exc:
+            return {"hit": False, "reason": "invalid_cache_key", "error": str(exc), "elapsed_sec": round(time.perf_counter() - t0, 2)}
+
+        remote_gen = _gcs_object_generation(cli_kind, cli_bin, obj_uri, env=env)
+        if remote_gen == "0":
+            continue
+
+        tmp_archive = target.parent / f".gcs_dep_dl_{cache_key}_{nonce}{ext}"
+        staging_dir = target.parent / f".gcs_dep_stage_{cache_key}_{nonce}"
+        try:
+            dl_cmd = (
+                [cli_bin, "storage", "cp", obj_uri, str(tmp_archive)]
+                if cli_kind == "gcloud"
+                else [cli_bin, "-q", "cp", obj_uri, str(tmp_archive)]
+            )
+            dl_timeout = max(30.0, float(timeout_s) * 0.6)
+            try:
+                dl_proc = subprocess.run(dl_cmd, env=env, capture_output=True, text=True, timeout=dl_timeout)
+            except subprocess.TimeoutExpired:
+                last_err = f"GCS dep-cache download timed out after {int(dl_timeout)}s for {obj_uri}"
+                continue
+            if dl_proc.returncode != 0 or not tmp_archive.is_file() or tmp_archive.stat().st_size <= 0:
+                last_err = (dl_proc.stderr or dl_proc.stdout or "").strip()[-300:]
+                continue
+
+            archive_bytes = tmp_archive.stat().st_size
+            shutil.rmtree(staging_dir, ignore_errors=True)
+            staging_dir.mkdir(parents=True, exist_ok=True)
+            extract_timeout = max(30.0, float(timeout_s) - (time.perf_counter() - t0))
+            if ext == ".tar.zst":
+                assert zstd_bin is not None
+                try:
+                    rc1, rc2, err_msg = _run_two_stage_pipe(
+                        [zstd_bin, "-dc", "-q", str(tmp_archive)],
+                        ["tar", "--no-same-owner", "--no-same-permissions", "-xf", "-", "-C", str(staging_dir)],
+                        env=env,
+                        timeout_s=extract_timeout,
+                    )
+                except subprocess.TimeoutExpired:
+                    last_err = f"tar/zstd extraction timed out for {obj_uri}"
+                    continue
+                if rc1 != 0 or rc2 != 0:
+                    last_err = f"tar/zstd extraction failed (rc={rc1},{rc2}): {err_msg[-300:]}"
+                    continue
+            else:
+                try:
+                    ex_proc = subprocess.run(
+                        ["tar", "--no-same-owner", "--no-same-permissions", "-xzf", str(tmp_archive), "-C", str(staging_dir)],
+                        env=env,
+                        capture_output=True,
+                        text=True,
+                        timeout=extract_timeout,
+                    )
+                except subprocess.TimeoutExpired:
+                    last_err = f"tar -xzf timed out for {obj_uri}"
+                    continue
+                if ex_proc.returncode != 0:
+                    last_err = f"tar -xzf failed: {(ex_proc.stderr or ex_proc.stdout).strip()[-300:]}"
+                    continue
+
+            ok_valid, valid_err, remote_mods = _validate_and_clean_dep_cache_tree(staging_dir)
+            if not ok_valid:
+                last_err = valid_err
+                continue
+
+            lock = _get_dep_cache_lock(cache_key)
+            merged_modules = 0
+            target_build = target / "build"
+            if merge_existing and (target_build / "lib").is_dir():
+                merged_modules = _merge_dep_cache_trees(staging_dir / "build", target, cache_key=cache_key)
+            else:
+                with lock:
+                    if (target_build / "lib").is_dir() and merge_existing:
+                        pass
+                    else:
+                        target.mkdir(parents=True, exist_ok=True)
+                        if target_build.exists() or target_build.is_symlink():
+                            shutil.rmtree(target_build, ignore_errors=True)
+                        (staging_dir / "build").rename(target_build)
+                        merged_modules = remote_mods
+                if merged_modules == 0 and (staging_dir / "build" / "lib").is_dir():
+                    merged_modules = _merge_dep_cache_trees(staging_dir / "build", target, cache_key=cache_key)
+
+            with _DEP_CACHE_CLEANED_GUARD:
+                _DEP_CACHE_CLEANED.add(str(target))
+            if remote_gen and remote_gen != "0":
+                with _GCS_DEP_CACHE_CHECKED_GUARD:
+                    _GCS_DEP_CACHE_MERGED_GEN[f"{target}|{base_uri}"] = remote_gen
+
+            local_mods = _count_complete_dep_cache_modules(target_build)
+            return {
+                "hit": True,
+                "object_uri": obj_uri,
+                "archive_bytes": archive_bytes,
+                "remote_modules": remote_mods,
+                "merged_modules": merged_modules,
+                "local_modules": local_mods,
+                "remote_generation": remote_gen or "",
+                "elapsed_sec": round(time.perf_counter() - t0, 2),
+            }
+        finally:
+            tmp_archive.unlink(missing_ok=True)
+            if staging_dir.exists():
+                shutil.rmtree(staging_dir, ignore_errors=True)
+
+    return {
+        "hit": False,
+        "reason": "miss",
+        "error": last_err[:300],
+        "elapsed_sec": round(time.perf_counter() - t0, 2),
+    }
+
+
+def upload_dep_build_cache_to_gcs(
+    cache_dir: Path,
+    *,
+    gcs_cache_uri: str,
+    min_modules: int = 100,
+    min_growth_modules: int = 100,
+    timeout_s: float = 300.0,
+    platform_tag: str | None = None,
+) -> dict[str, Any]:
+    """Monotonic-union sync & CAS upload of a local self-built dep build cache to GCS.
+
+    Pull-merges any unseen remote archive generation FIRST so local becomes the union of all
+    workers' self-built `.olean`s, then packs an instant frozen hardlink snapshot and uploads
+    with `--if-generation-match=<expected_gen>` so concurrent Spot VMs never regress coverage.
+    """
+    t0 = time.perf_counter()
+    cdir = Path(cache_dir).resolve()
+    cache_key = cdir.name
+    cbuild = cdir / "build"
+    if not (cbuild / "lib").is_dir():
+        return {"ok": False, "uploaded": False, "reason": "no_local_build", "elapsed_sec": round(time.perf_counter() - t0, 2)}
+
+    env = _build_env({"CLOUDSDK_CORE_DISABLE_PROMPTS": "1", "COPYFILE_DISABLE": "1"})
+    cli = _find_gcs_cli(env)
+    if cli is None:
+        return {"ok": False, "uploaded": False, "reason": "no_gcs_cli", "elapsed_sec": round(time.perf_counter() - t0, 2)}
+    cli_kind, cli_bin = cli
+
+    try:
+        base_uri = resolve_t0_pool_gcs_uri(gcs_cache_uri)
+        if not base_uri:
+            return {"ok": False, "uploaded": False, "reason": "disabled", "elapsed_sec": round(time.perf_counter() - t0, 2)}
+        zstd_bin = shutil.which("zstd", path=env.get("PATH"))
+        ext = ".tar.zst" if zstd_bin else ".tar.gz"
+        plat = (platform_tag or _pool_cache_platform_tag()).strip().lower()
+        obj_uri = dep_cache_gcs_object_uri(base_uri, cache_key, ext=ext, platform_tag=plat)
+        meta_uri = dep_cache_gcs_object_uri(base_uri, cache_key, ext=".meta.json", platform_tag=plat)
+    except ValueError as exc:
+        return {"ok": False, "uploaded": False, "error": str(exc), "elapsed_sec": round(time.perf_counter() - t0, 2)}
+
+    # Step 1: Inspect remote generation + sidecar metadata
+    expected_gen = _gcs_object_generation(cli_kind, cli_bin, obj_uri, env=env)
+    if expected_gen is None:
+        return {"ok": False, "uploaded": False, "error": f"failed to inspect GCS generation for {obj_uri}", "elapsed_sec": round(time.perf_counter() - t0, 2)}
+
+    remote_meta = _gcs_read_json(cli_kind, cli_bin, meta_uri, env=env) if expected_gen != "0" else None
+    remote_mods = int((remote_meta or {}).get("module_count") or (remote_meta or {}).get("olean_count") or 0)
+    merged_from_remote = 0
+    gen_cache_key = f"{cdir}|{base_uri}"
+    with _GCS_DEP_CACHE_CHECKED_GUARD:
+        last_merged_gen = _GCS_DEP_CACHE_MERGED_GEN.get(gen_cache_key)
+
+    # Step 2: Pull-merge any unseen remote archive generation FIRST (monotonic union CRDT)
+    if expected_gen != "0" and expected_gen != last_merged_gen:
+        pull_res = restore_dep_build_cache_from_gcs(
+            cdir,
+            gcs_cache_uri=base_uri,
+            merge_existing=True,
+            timeout_s=min(180.0, float(timeout_s) * 0.5),
+            platform_tag=plat,
+        )
+        if pull_res.get("hit"):
+            merged_from_remote = int(pull_res.get("merged_modules") or 0)
+            remote_mods = max(remote_mods, int(pull_res.get("remote_modules") or 0))
+            if pull_res.get("remote_generation"):
+                expected_gen = str(pull_res["remote_generation"])
+
+    # Step 3: Check whether our union has enough new modules to justify uploading
+    local_mods = _count_complete_dep_cache_modules(cbuild)
+    eff_min_growth = min(500, max(int(min_growth_modules), int(remote_mods * 0.05))) if remote_mods > 0 else 0
+    if local_mods < int(min_modules) or (remote_mods > 0 and local_mods < remote_mods + eff_min_growth):
+        return {
+            "ok": True,
+            "uploaded": False,
+            "reason": "below_threshold",
+            "cache_key": cache_key,
+            "local_modules": local_mods,
+            "remote_modules": remote_mods,
+            "merged_from_remote": merged_from_remote,
+            "elapsed_sec": round(time.perf_counter() - t0, 2),
+        }
+
+    # Step 4: Create a frozen point-in-time hardlink snapshot under the per-key lock (~50ms on Linux)
+    nonce = f"{os.getpid()}_{threading.get_ident()}_{int(time.time() * 1000)}"
+    snap_dir = cdir.parent / f".gcs_dep_snap_{cache_key}_{nonce}"
+    tmp_archive = cdir.parent / f".gcs_dep_ul_{cache_key}_{nonce}{ext}"
+    tmp_meta = cdir.parent / f".gcs_dep_ul_{cache_key}_{nonce}.meta.json"
+    try:
+        lock = _get_dep_cache_lock(cache_key)
+        with lock:
+            snap_dir.mkdir(parents=True, exist_ok=True)
+            snap_build = snap_dir / "build"
+            if not _cp_hardlink_dir(cbuild, snap_build):
+                shutil.copytree(cbuild, snap_build, symlinks=False)
+        _prune_incomplete_dep_cache_modules(snap_dir / "build")
+        snap_mods = _count_complete_dep_cache_modules(snap_dir / "build")
+        if snap_mods < int(min_modules):
+            return {
+                "ok": True,
+                "uploaded": False,
+                "reason": "below_threshold_after_prune",
+                "cache_key": cache_key,
+                "local_modules": snap_mods,
+                "remote_modules": remote_mods,
+                "merged_from_remote": merged_from_remote,
+                "elapsed_sec": round(time.perf_counter() - t0, 2),
+            }
+
+        pack_timeout = max(60.0, float(timeout_s) * 0.5)
+        if ext == ".tar.zst":
+            assert zstd_bin is not None
+            rc1, rc2, err_msg = _run_two_stage_pipe(
+                ["tar", "-cf", "-", "-C", str(snap_dir), "build"],
+                [zstd_bin, "-T0", "-3", "-q", "-f", "-o", str(tmp_archive)],
+                env=env,
+                timeout_s=pack_timeout,
+            )
+            if rc1 != 0 or rc2 != 0 or not tmp_archive.is_file() or tmp_archive.stat().st_size <= 0:
+                return {
+                    "ok": False,
+                    "uploaded": False,
+                    "object_uri": obj_uri,
+                    "error": f"tar/zstd packing failed (rc={rc1},{rc2}): {err_msg[-300:]}",
+                    "elapsed_sec": round(time.perf_counter() - t0, 2),
+                }
+        else:
+            pk_proc = subprocess.run(
+                ["tar", "-czf", str(tmp_archive), "-C", str(snap_dir), "build"],
+                env=env,
+                capture_output=True,
+                text=True,
+                timeout=pack_timeout,
+            )
+            if pk_proc.returncode != 0 or not tmp_archive.is_file() or tmp_archive.stat().st_size <= 0:
+                return {
+                    "ok": False,
+                    "uploaded": False,
+                    "object_uri": obj_uri,
+                    "error": f"tar -czf failed: {(pk_proc.stderr or pk_proc.stdout).strip()[-300:]}",
+                    "elapsed_sec": round(time.perf_counter() - t0, 2),
+                }
+
+        archive_bytes = tmp_archive.stat().st_size
+        upload_timeout = max(60.0, float(timeout_s) - (time.perf_counter() - t0))
+        ul_cmd = (
+            [cli_bin, "storage", "cp", f"--if-generation-match={expected_gen}", str(tmp_archive), obj_uri]
+            if cli_kind == "gcloud"
+            else [cli_bin, "-q", "-h", f"x-goog-if-generation-match:{expected_gen}", "cp", str(tmp_archive), obj_uri]
+        )
+        ul_proc = subprocess.run(ul_cmd, env=env, capture_output=True, text=True, timeout=upload_timeout)
+        if ul_proc.returncode != 0:
+            err_txt = (ul_proc.stderr or ul_proc.stdout or "").strip()
+            if _is_gcs_precondition_failed(err_txt):
+                return {
+                    "ok": True,
+                    "uploaded": False,
+                    "raced": True,
+                    "cache_key": cache_key,
+                    "object_uri": obj_uri,
+                    "local_modules": snap_mods,
+                    "merged_from_remote": merged_from_remote,
+                    "elapsed_sec": round(time.perf_counter() - t0, 2),
+                }
+            return {
+                "ok": False,
+                "uploaded": False,
+                "object_uri": obj_uri,
+                "archive_bytes": archive_bytes,
+                "error": err_txt[-300:],
+                "elapsed_sec": round(time.perf_counter() - t0, 2),
+            }
+
+        new_gen = _gcs_object_generation(cli_kind, cli_bin, obj_uri, env=env) or ""
+        if new_gen and new_gen != "0":
+            with _GCS_DEP_CACHE_CHECKED_GUARD:
+                _GCS_DEP_CACHE_MERGED_GEN[gen_cache_key] = new_gen
+
+        try:
+            meta_doc = {
+                "schema_version": 1,
+                "cache_key": cache_key,
+                "platform": plat,
+                "archive_uri": obj_uri,
+                "archive_bytes": archive_bytes,
+                "module_count": int(snap_mods),
+                "olean_count": int(snap_mods),
+                "generation": new_gen,
+                "uploaded_at_utc": utcnow_iso(),
+            }
+            tmp_meta.write_text(json.dumps(meta_doc, indent=2) + "\n", encoding="utf-8")
+            meta_cmd = (
+                [cli_bin, "storage", "cp", str(tmp_meta), meta_uri]
+                if cli_kind == "gcloud"
+                else [cli_bin, "-q", "cp", str(tmp_meta), meta_uri]
+            )
+            subprocess.run(meta_cmd, env=env, capture_output=True, text=True, timeout=30.0)
+        except Exception:
+            pass
+
+        return {
+            "ok": True,
+            "uploaded": True,
+            "cache_key": cache_key,
+            "object_uri": obj_uri,
+            "archive_bytes": archive_bytes,
+            "local_modules": snap_mods,
+            "remote_modules": remote_mods,
+            "merged_from_remote": merged_from_remote,
+            "elapsed_sec": round(time.perf_counter() - t0, 2),
+        }
+    except subprocess.TimeoutExpired:
+        return {
+            "ok": False,
+            "uploaded": False,
+            "cache_key": cache_key,
+            "object_uri": obj_uri,
+            "error": f"dep-cache GCS sync timed out after {int(timeout_s)}s",
+            "elapsed_sec": round(time.perf_counter() - t0, 2),
+        }
+    finally:
+        tmp_archive.unlink(missing_ok=True)
+        tmp_meta.unlink(missing_ok=True)
+        if snap_dir.exists():
+            shutil.rmtree(snap_dir, ignore_errors=True)
+
+
+def sync_all_dep_build_caches_with_gcs(
+    dep_cache_dir: Path,
+    *,
+    gcs_cache_uri: str,
+    min_modules: int = 100,
+    min_growth_modules: int = 100,
+    timeout_s: float = 300.0,
+    platform_tag: str | None = None,
+) -> dict[str, Any]:
+    """Monotonically pull-merge and publish every eligible local dep build cache directory to GCS."""
+    root = Path(dep_cache_dir).resolve()
+    summary: dict[str, Any] = {
+        "scanned": 0,
+        "uploaded": 0,
+        "merged_modules": 0,
+        "raced": 0,
+        "errors": 0,
+        "details": [],
+    }
+    if not root.is_dir():
+        return summary
+    for entry in sorted(root.iterdir()):
+        if not entry.is_dir() or entry.name.startswith("."):
+            continue
+        if not (entry / "build" / "lib").is_dir():
+            continue
+        summary["scanned"] += 1
+        res = upload_dep_build_cache_to_gcs(
+            entry,
+            gcs_cache_uri=gcs_cache_uri,
+            min_modules=min_modules,
+            min_growth_modules=min_growth_modules,
+            timeout_s=timeout_s,
+            platform_tag=platform_tag,
+        )
+        summary["merged_modules"] += int(res.get("merged_from_remote") or 0)
+        if res.get("uploaded"):
+            summary["uploaded"] += 1
+            summary["details"].append(res)
+        elif res.get("raced"):
+            summary["raced"] += 1
+        elif not res.get("ok"):
+            summary["errors"] += 1
+            summary["details"].append(res)
+        elif int(res.get("merged_from_remote") or 0) > 0:
+            summary["details"].append(res)
+    return summary
 
 
 def describe_cacheable_dep_packages(
@@ -1901,6 +2620,7 @@ def describe_cacheable_dep_packages(
     manifest_deps_hash: str,
     dep_cache_dir: Path,
     skip_pkg_names: set[str] | None = None,
+    mathlib_rev: str | None = None,
 ) -> list[dict[str, Any]]:
     """Return descriptors for prefetched non-core pinned git dependencies eligible for incremental `.lake/build` caching."""
     proj_p = Path(project_dir).resolve()
@@ -1960,6 +2680,7 @@ def describe_cacheable_dep_packages(
             pkg_rev=rev,
             pkg_url=url,
             sub_dir=sub_dir,
+            mathlib_rev=mathlib_rev,
         )
         out.append(
             {
@@ -1970,6 +2691,7 @@ def describe_cacheable_dep_packages(
                 "pkg_dir": dst_pkg,
                 "src_root": src_root,
                 "lake_dir": lake_dir,
+                "cache_key": cache_key,
                 "cache_dir": cache_root / cache_key,
             }
         )
@@ -1991,13 +2713,15 @@ def seed_dep_build_cache(
     dep_cache_dir: Path,
     skip_pkg_names: set[str] | None = None,
     link_mode: str = "symlink",
+    mathlib_rev: str | None = None,
+    gcs_cache_uri: str | None = None,
 ) -> tuple[list[dict[str, Any]], dict[str, int]]:
     """Overlay previously self-built `.lake/build` artifacts for pinned non-core git dependencies.
 
     Only seeds modules whose atomic commit marker (`.trace`) and `.olean` both exist in the
-    local NVMe cache. Creates real writable build subdirectories in the ephemeral workspace and
-    symlinks immutable cached files so concurrent workers share OS page cache at zero copy cost
-    while Lake can still build newly encountered dependency modules into the same directory tree.
+    local NVMe cache (optionally lazy-restored from our zero-trust GCS bucket on first access).
+    Uses fast native `cp -as` on Linux under a per-key lock (creating writable build dirs with
+    read-only absolute symlinks in ~50ms even at 50K+ modules) with a portable Python fallback.
     """
     descriptors = describe_cacheable_dep_packages(
         project_dir,
@@ -2005,15 +2729,62 @@ def seed_dep_build_cache(
         manifest_deps_hash=manifest_deps_hash,
         dep_cache_dir=dep_cache_dir,
         skip_pkg_names=skip_pkg_names,
+        mathlib_rev=mathlib_rev,
     )
-    stats = {"packages_checked": len(descriptors), "packages_hit": 0, "seeded_modules": 0, "seeded_files": 0}
+    eff_gcs_uri: str | None = None
+    if gcs_cache_uri != "":
+        try:
+            eff_gcs_uri = resolve_t0_pool_gcs_uri(gcs_cache_uri)
+        except ValueError:
+            eff_gcs_uri = None
+
+    stats = {"packages_checked": len(descriptors), "packages_hit": 0, "seeded_modules": 0, "seeded_files": 0, "gcs_restored": 0}
     for desc in descriptors:
-        cache_build = Path(desc["cache_dir"]) / "build"
+        cache_dir = Path(desc["cache_dir"]).resolve()
+        cache_key = str(desc.get("cache_key") or cache_dir.name)
+        if eff_gcs_uri:
+            chk_key = f"{cache_dir}|{eff_gcs_uri}"
+            need_gcs_check = False
+            with _GCS_DEP_CACHE_CHECKED_GUARD:
+                if chk_key not in _GCS_DEP_CACHE_CHECKED:
+                    _GCS_DEP_CACHE_CHECKED.add(chk_key)
+                    need_gcs_check = True
+            if need_gcs_check:
+                pull_res = restore_dep_build_cache_from_gcs(
+                    cache_dir,
+                    gcs_cache_uri=eff_gcs_uri,
+                    merge_existing=True,
+                )
+                if pull_res.get("hit"):
+                    stats["gcs_restored"] += 1
+
+        cache_build = cache_dir / "build"
         cache_lib = cache_build / "lib"
         if not cache_lib.is_dir():
             continue
-        cache_ir = cache_build / "ir"
         dst_build = Path(desc["lake_dir"]) / "build"
+
+        # Fast path on Linux: single native `cp -as` under the per-key lock (~50ms at 50K+ modules).
+        if link_mode == "symlink" and platform.system() == "Linux" and not dst_build.exists() and not dst_build.is_symlink():
+            lock = _get_dep_cache_lock(cache_key)
+            with lock:
+                cdir_s = str(cache_dir)
+                need_clean = False
+                with _DEP_CACHE_CLEANED_GUARD:
+                    if cdir_s not in _DEP_CACHE_CLEANED:
+                        _DEP_CACHE_CLEANED.add(cdir_s)
+                        need_clean = True
+                if need_clean:
+                    _prune_incomplete_dep_cache_modules(cache_build)
+                fast_ok = _cp_symlink_dir(cache_build, dst_build)
+            if fast_ok:
+                pkg_mods = _count_complete_dep_cache_modules(cache_build)
+                if pkg_mods > 0:
+                    stats["packages_hit"] += 1
+                    stats["seeded_modules"] += pkg_mods
+                continue
+
+        cache_ir = cache_build / "ir"
         dst_lib_root = dst_build / "lib"
         dst_ir_root = dst_build / "ir"
         pkg_mods = 0
@@ -2075,10 +2846,16 @@ def seed_dep_build_cache(
     return descriptors, stats
 
 
-def _atomic_copy_cache_file(src: Path, dst: Path, *, normalize_hash: bool = False) -> bool:
-    """Atomically publish a freshly built artifact file into the shared NVMe dep build cache."""
-    dst.parent.mkdir(parents=True, exist_ok=True)
-    tmp = dst.parent / f".tmp_{os.getpid()}_{threading.get_ident()}_{dst.name}"
+def _stage_cache_file(
+    src: Path,
+    tmp_dir: Path,
+    *,
+    dst_name: str,
+    normalize_hash: bool = False,
+) -> Path | None:
+    """Copy a single build artifact into `tmp_dir` outside `build/` ready for atomic `os.replace`."""
+    tmp_dir.mkdir(parents=True, exist_ok=True)
+    tmp = tmp_dir / f".tmp_{os.getpid()}_{threading.get_ident()}_{time.monotonic_ns()}_{dst_name}"
     try:
         if normalize_hash:
             raw = src.read_text(encoding="utf-8", errors="ignore").strip()
@@ -2088,6 +2865,23 @@ def _atomic_copy_cache_file(src: Path, dst: Path, *, normalize_hash: bool = Fals
                 shutil.copy2(src, tmp)
         else:
             shutil.copy2(src, tmp)
+        return tmp
+    except OSError:
+        try:
+            tmp.unlink(missing_ok=True)
+        except OSError:
+            pass
+        return None
+
+
+def _atomic_copy_cache_file(src: Path, dst: Path, *, normalize_hash: bool = False, tmp_dir: Path | None = None) -> bool:
+    """Atomically publish a freshly built artifact file into the shared NVMe dep build cache."""
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    stage_root = tmp_dir if tmp_dir is not None else dst.parent
+    tmp = _stage_cache_file(src, stage_root, dst_name=dst.name, normalize_hash=normalize_hash)
+    if tmp is None:
+        return False
+    try:
         os.replace(tmp, dst)
         return True
     except OSError:
@@ -2101,9 +2895,10 @@ def _atomic_copy_cache_file(src: Path, dst: Path, *, normalize_hash: bool = Fals
 def harvest_dep_build_cache(dep_descriptors: list[dict[str, Any]]) -> dict[str, int]:
     """Atomically harvest newly kernel-compiled dependency modules into the local NVMe dep cache.
 
-    Writes `.olean`/`.ilean`/`.ir`/`.c` and `.hash` files first, then atomically publishes
-    `.trace` LAST as the lock-free commit marker so concurrent workers never observe half-written
-    modules. Skips symlinked files (already served from the cache).
+    Stages artifacts into `cache_dir/.tmp` (outside `build/`) and acquires the per-key lock only
+    for the sub-millisecond `os.replace` commit batch (publishing `.trace` LAST) so concurrent
+    `cp -as` seeders and GCS snapshot packers never observe half-written modules or `.tmp_*` files.
+    Skips symlinked files (already served from the cache).
     """
     stats = {"harvested_modules": 0, "harvested_files": 0, "skipped_existing": 0}
     for desc in dep_descriptors:
@@ -2112,9 +2907,13 @@ def harvest_dep_build_cache(dep_descriptors: list[dict[str, Any]]) -> dict[str, 
         if not src_lib.is_dir():
             continue
         src_ir = src_build / "ir"
-        cache_build = Path(desc["cache_dir"]) / "build"
+        cache_dir = Path(desc["cache_dir"]).resolve()
+        cache_key = str(desc.get("cache_key") or cache_dir.name)
+        cache_build = cache_dir / "build"
         cache_lib = cache_build / "lib"
         cache_ir = cache_build / "ir"
+        tmp_dir = cache_dir / ".tmp"
+        lock = _get_dep_cache_lock(cache_key)
 
         for dirpath, _dirnames, filenames in os.walk(src_lib):
             fn_set = set(filenames)
@@ -2136,45 +2935,68 @@ def harvest_dep_build_cache(dep_descriptors: list[dict[str, Any]]) -> dict[str, 
 
                 dst_lib_dir = cache_lib / rel_dir
                 dst_trace = dst_lib_dir / trace_name
-                if dst_trace.is_file() and (dst_lib_dir / fn).is_file():
+                dst_olean = dst_lib_dir / fn
+                if dst_trace.is_file() and dst_olean.is_file():
                     stats["skipped_existing"] += 1
                     continue
 
-                copied_ok = True
-                mod_files = 0
-                for suf in _DEP_BUILD_LIB_SUFFIXES:
-                    if suf == ".trace":
-                        continue
-                    cand_name = stem + suf
-                    if cand_name not in fn_set:
-                        continue
-                    sf = cur_dir / cand_name
-                    if sf.is_symlink() or not sf.is_file():
-                        continue
-                    if _atomic_copy_cache_file(sf, dst_lib_dir / cand_name, normalize_hash=suf.endswith(".hash")):
-                        mod_files += 1
-                    elif suf == ".olean":
-                        copied_ok = False
-                        break
-                if not copied_ok or not (dst_lib_dir / fn).is_file():
-                    continue
-
-                ir_rel = _ir_rel_dir_from_lib_rel(rel_dir)
-                src_ir_dir = src_ir / ir_rel
-                if src_ir_dir.is_dir():
-                    dst_ir_dir = cache_ir / ir_rel
-                    for suf in _DEP_BUILD_IR_SUFFIXES:
-                        sf_ir = src_ir_dir / (stem + suf)
-                        if sf_ir.is_symlink() or not sf_ir.is_file():
+                staged_pairs: list[tuple[Path, Path]] = []
+                try:
+                    copied_ok = True
+                    for suf in _DEP_BUILD_LIB_SUFFIXES:
+                        if suf == ".trace":
                             continue
-                        if _atomic_copy_cache_file(sf_ir, dst_ir_dir / (stem + suf), normalize_hash=suf.endswith(".hash")):
-                            mod_files += 1
+                        cand_name = stem + suf
+                        if cand_name not in fn_set:
+                            continue
+                        sf = cur_dir / cand_name
+                        if sf.is_symlink() or not sf.is_file():
+                            continue
+                        st = _stage_cache_file(sf, tmp_dir, dst_name=cand_name, normalize_hash=suf.endswith(".hash"))
+                        if st is not None:
+                            staged_pairs.append((st, dst_lib_dir / cand_name))
+                        elif suf == ".olean":
+                            copied_ok = False
+                            break
+                    if not copied_ok or not any(d.name == fn for _, d in staged_pairs):
+                        continue
 
-                # Publish `.trace` LAST so concurrent seeders observe an atomic complete module.
-                if _atomic_copy_cache_file(trace_p, dst_trace, normalize_hash=False):
-                    mod_files += 1
-                    stats["harvested_modules"] += 1
-                    stats["harvested_files"] += mod_files
+                    ir_rel = _ir_rel_dir_from_lib_rel(rel_dir)
+                    src_ir_dir = src_ir / ir_rel
+                    if src_ir_dir.is_dir():
+                        dst_ir_dir = cache_ir / ir_rel
+                        for suf in _DEP_BUILD_IR_SUFFIXES:
+                            sf_ir = src_ir_dir / (stem + suf)
+                            if sf_ir.is_symlink() or not sf_ir.is_file():
+                                continue
+                            st_ir = _stage_cache_file(sf_ir, tmp_dir, dst_name=stem + suf, normalize_hash=suf.endswith(".hash"))
+                            if st_ir is not None:
+                                staged_pairs.append((st_ir, dst_ir_dir / (stem + suf)))
+
+                    st_trace = _stage_cache_file(trace_p, tmp_dir, dst_name=trace_name, normalize_hash=False)
+                    if st_trace is None:
+                        continue
+                    # Publish `.trace` LAST inside the per-key lock so concurrent seeders observe an atomic complete module.
+                    staged_pairs.append((st_trace, dst_trace))
+
+                    with lock:
+                        if dst_trace.is_file() and dst_olean.is_file():
+                            stats["skipped_existing"] += 1
+                            continue
+                        mod_files = 0
+                        for st_p, final_p in staged_pairs:
+                            final_p.parent.mkdir(parents=True, exist_ok=True)
+                            os.replace(st_p, final_p)
+                            mod_files += 1
+                        staged_pairs.clear()
+                        stats["harvested_modules"] += 1
+                        stats["harvested_files"] += mod_files
+                finally:
+                    for st_p, _ in staged_pairs:
+                        try:
+                            st_p.unlink(missing_ok=True)
+                        except OSError:
+                            pass
     return stats
 
 

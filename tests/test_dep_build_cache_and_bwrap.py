@@ -456,3 +456,221 @@ def test_prefetch_copies_patched_packages_with_exact_origin_and_nested_subpkg_la
     assert dst_hc.is_dir() and not dst_hc.is_symlink()
     assert (dst_hc / ".lake").is_dir() and not (dst_hc / ".lake").is_symlink()
     assert (dst_hc / "Src").is_symlink()
+
+
+def test_v10_capital_patches_dir_replaces_symlinked_pool_pkg(tmp_path: Path) -> None:
+    import hashlib
+    from gigalean.t0_pools import _normalize_git_cache_url
+
+    proj_dir = tmp_path / "omega_codex"
+    (proj_dir / "Patches").mkdir(parents=True)
+    (proj_dir / "Patches" / "cslib-lean4341.patch").write_text("--- a/Cslib.lean\n+++ b/Cslib.lean\n", encoding="utf-8")
+
+    # Pre-seed `.lake/packages/cslib` as a symlink into a read-only pool at the EXACT same rev
+    ro_pool_cslib = tmp_path / "ro_pool_cslib"
+    cslib_rev = "22b39634cb3d" + "0" * 28
+    (ro_pool_cslib / ".git").mkdir(parents=True)
+    (ro_pool_cslib / ".git" / "HEAD").write_text(f"{cslib_rev}\n", encoding="utf-8")
+    (ro_pool_cslib / "Cslib.lean").write_text("-- pool\n", encoding="utf-8")
+    (proj_dir / ".lake" / "packages").mkdir(parents=True)
+    (proj_dir / ".lake" / "packages" / "cslib").symlink_to(ro_pool_cslib)
+
+    pkg_cache = tmp_path / "pkg-cache"
+    cslib_url = "https://github.com/leanprover/cslib.git"
+    ck = f"cslib__{cslib_rev[:16]}_{hashlib.sha256(_normalize_git_cache_url(cslib_url).encode('utf-8')).hexdigest()[:8]}"
+    c_dir = pkg_cache / ck
+    (c_dir / ".git").mkdir(parents=True)
+    (c_dir / ".git" / "HEAD").write_text(f"{cslib_rev}\n", encoding="utf-8")
+    (c_dir / "Cslib.lean").write_text("-- fresh writable\n", encoding="utf-8")
+    (c_dir / ".gigalean_ready").write_text(f"{cslib_rev}\n", encoding="utf-8")
+
+    _make_manifest(
+        proj_dir,
+        [{"name": "cslib", "type": "git", "url": cslib_url, "rev": cslib_rev, "subDir": None}],
+    )
+    res = prefetch_manifest_packages(proj_dir, proj_dir, pkg_cache_dir=pkg_cache, link_mode="symlink_src")
+    assert res["cached_git"] == 1
+    dst_cslib = proj_dir / ".lake" / "packages" / "cslib"
+    assert dst_cslib.is_dir() and not dst_cslib.is_symlink()
+    assert not (dst_cslib / "Cslib.lean").is_symlink()
+    assert (dst_cslib / "Cslib.lean").read_text(encoding="utf-8") == "-- fresh writable\n"
+
+
+def test_v10_kernel_audit_guillemets_and_old_lean_script() -> None:
+    from gigalean.t0_corpus import _parse_kernel_audit_output, _render_kernel_audit_script
+
+    parsed = _parse_kernel_audit_output(
+        "OK|«2008».Putnam2008A1|decls=3|axioms=propext,Classical.choice|unsafe=|imports=Mathlib,«2008».Common\n"
+        "ERR|«2024».Bad|duplicate decl\n"
+    )
+    assert "2008.Putnam2008A1" in parsed
+    assert parsed["2008.Putnam2008A1"]["ok"] is True
+    assert parsed["2008.Putnam2008A1"]["imports"] == ["Mathlib", "2008.Common"]
+    assert "2024.Bad" in parsed and parsed["2024.Bad"]["ok"] is False
+
+    old_script = _render_kernel_audit_script("leanprover/lean4:v4.8.0")
+    assert "getUsedConstantsAsSet" not in old_script
+    assert "cinfo.type.getUsedConstants" in old_script
+    new_script = _render_kernel_audit_script("leanprover/lean4:v4.36.0")
+    assert "cinfo.getUsedConstantsAsSet.toList" in new_script
+
+
+def test_v10_dep_cache_cross_manifest_mathlib_rev_sharing_and_isolation(tmp_path: Path) -> None:
+    dep_cache = tmp_path / "dep-cache"
+    tc = "leanprover/lean4:v4.36.0"
+    mrev_a = "fc4f59e577fe" + "0" * 28
+    mrev_b = "111111111111" + "0" * 28
+    tau_rev = "d91980bdc255" + "0" * 28
+    tau_url = "https://github.com/TauCetiProject/TauCeti"
+
+    p1 = tmp_path / "paper1"
+    (p1 / ".lake" / "packages" / "TauCeti").mkdir(parents=True)
+    _make_manifest(p1, [{"name": "TauCeti", "type": "git", "url": tau_url, "rev": tau_rev}])
+    descs1, _ = seed_dep_build_cache(
+        p1,
+        lean_toolchain=tc,
+        manifest_deps_hash="manifest_hash_paper1",
+        mathlib_rev=mrev_a,
+        dep_cache_dir=dep_cache,
+        gcs_cache_uri="",
+    )
+    lib1 = p1 / ".lake" / "packages" / "TauCeti" / ".lake" / "build" / "lib" / "lean" / "TauCeti"
+    lib1.mkdir(parents=True)
+    (lib1 / "A.olean").write_bytes(b"OLEAN_A")
+    (lib1 / "A.trace").write_text('{"depHash":"1"}', encoding="utf-8")
+    assert harvest_dep_build_cache(descs1)["harvested_modules"] == 1
+    # Ensure no `.tmp_*` files were left inside `build/`
+    assert not list((Path(descs1[0]["cache_dir"]) / "build").rglob(".tmp_*"))
+
+    # Different root manifest_deps_hash, SAME mathlib_rev -> MUST HIT!
+    p2 = tmp_path / "conjecture_repo"
+    (p2 / ".lake" / "packages" / "TauCeti").mkdir(parents=True)
+    _make_manifest(p2, [{"name": "TauCeti", "type": "git", "url": tau_url, "rev": tau_rev}])
+    _, stats2 = seed_dep_build_cache(
+        p2,
+        lean_toolchain=tc,
+        manifest_deps_hash="manifest_hash_conjecture_different",
+        mathlib_rev=mrev_a,
+        dep_cache_dir=dep_cache,
+        gcs_cache_uri="",
+    )
+    assert stats2["seeded_modules"] == 1
+
+    # Different mathlib_rev -> MUST BE ISOLATED (0 hits)!
+    p3 = tmp_path / "other_mathlib"
+    (p3 / ".lake" / "packages" / "TauCeti").mkdir(parents=True)
+    _make_manifest(p3, [{"name": "TauCeti", "type": "git", "url": tau_url, "rev": tau_rev}])
+    _, stats3 = seed_dep_build_cache(
+        p3,
+        lean_toolchain=tc,
+        manifest_deps_hash="manifest_hash_paper1",
+        mathlib_rev=mrev_b,
+        dep_cache_dir=dep_cache,
+        gcs_cache_uri="",
+    )
+    assert stats3["seeded_modules"] == 0
+
+
+def test_v10_dep_cache_gcs_monotonic_merge_and_cas(tmp_path: Path) -> None:
+    import subprocess
+    from gigalean.t0_pools import (
+        _validate_and_clean_dep_cache_tree,
+        restore_dep_build_cache_from_gcs,
+        upload_dep_build_cache_to_gcs,
+    )
+
+    # 1. Symlink rejection in archive validation
+    bad_stage = tmp_path / "bad_stage"
+    (bad_stage / "build" / "lib").mkdir(parents=True)
+    (bad_stage / "build" / "lib" / "Evil.olean").symlink_to("/etc/passwd")
+    ok_bad, err_bad, _ = _validate_and_clean_dep_cache_tree(bad_stage)
+    assert not ok_bad and "symlink rejected" in err_bad
+
+    # 2. Fake GCS object store supporting generation CAS + merge-before-upload
+    gcs_store: dict[str, tuple[str, bytes]] = {}
+    gen_counter = {"n": 100}
+
+    def _mk_cache_dir(root: Path, mods: list[str]) -> Path:
+        cdir = root / "leanprover_lean4_v4.36.0__fc4f59e577fe__TauCeti__d91980bdc255__abcdef012345"
+        lib = cdir / "build" / "lib" / "lean" / "TauCeti"
+        lib.mkdir(parents=True, exist_ok=True)
+        for m in mods:
+            (lib / f"{m}.olean").write_bytes(f"OLEAN_{m}".encode("utf-8"))
+            (lib / f"{m}.trace").write_text('{"depHash":"ok"}', encoding="utf-8")
+        return cdir
+
+    # Seed remote GCS with archive containing ModA + ModB at generation "101"
+    vm_remote = _mk_cache_dir(tmp_path / "vm_remote", ["ModA", "ModB"])
+    remote_tar = tmp_path / "remote.tar.gz"
+    subprocess.run(["tar", "-czf", str(remote_tar), "-C", str(vm_remote), "build"], check=True)
+    uri_base = "gs://test-bucket/pools"
+    obj_uri = f"{uri_base}/dep-cache/v1/linux-x86_64/{vm_remote.name}.tar.gz"
+    meta_uri = f"{uri_base}/dep-cache/v1/linux-x86_64/{vm_remote.name}.meta.json"
+    gcs_store[obj_uri] = ("101", remote_tar.read_bytes())
+    gcs_store[meta_uri] = ("102", json.dumps({"module_count": 2}).encode("utf-8"))
+
+    real_run = subprocess.run
+
+    def fake_run(cmd, **_kwargs):
+        if cmd[0] == "/fake/gcloud":
+            if cmd[1:4] == ["storage", "objects", "describe"]:
+                uri = cmd[4]
+                if uri in gcs_store:
+                    return subprocess.CompletedProcess(cmd, 0, stdout=gcs_store[uri][0] + "\n", stderr="")
+                return subprocess.CompletedProcess(cmd, 1, stdout="", stderr="404 not found")
+            if cmd[1:3] == ["storage", "cat"]:
+                uri = cmd[3]
+                if uri in gcs_store:
+                    return subprocess.CompletedProcess(cmd, 0, stdout=gcs_store[uri][1].decode("utf-8"), stderr="")
+                return subprocess.CompletedProcess(cmd, 1, stdout="", stderr="404 not found")
+            if cmd[1:3] == ["storage", "cp"]:
+                args = cmd[3:]
+                if_gen = None
+                if args[0].startswith("--if-generation-match="):
+                    if_gen = args[0].split("=", 1)[1]
+                    args = args[1:]
+                src, dst = args[0], args[1]
+                if src.startswith("gs://"):
+                    if src not in gcs_store:
+                        return subprocess.CompletedProcess(cmd, 1, stdout="", stderr="404 not found")
+                    Path(dst).write_bytes(gcs_store[src][1])
+                    return subprocess.CompletedProcess(cmd, 0, stdout="", stderr="")
+                cur_gen = gcs_store[dst][0] if dst in gcs_store else "0"
+                if if_gen is not None and if_gen != cur_gen:
+                    return subprocess.CompletedProcess(cmd, 1, stdout="", stderr="412 PreconditionFailed")
+                gen_counter["n"] += 1
+                gcs_store[dst] = (str(gen_counter["n"]), Path(src).read_bytes())
+                return subprocess.CompletedProcess(cmd, 0, stdout="", stderr="")
+        return real_run(cmd, **_kwargs)
+
+    # Local VM has ModB + ModC + ModD -> sync MUST merge ModA first, then upload union {ModA, ModB, ModC, ModD} (4 mods)!
+    vm_local = _mk_cache_dir(tmp_path / "vm_local", ["ModB", "ModC", "ModD"])
+    with (
+        patch("gigalean.t0_pools._find_gcs_cli", return_value=("gcloud", "/fake/gcloud")),
+        patch("gigalean.t0_pools.shutil.which", return_value=None),
+        patch("gigalean.t0_pools.subprocess.run", side_effect=fake_run),
+    ):
+        ul = upload_dep_build_cache_to_gcs(
+            vm_local,
+            gcs_cache_uri=uri_base,
+            min_modules=2,
+            min_growth_modules=1,
+            platform_tag="linux-x86_64",
+        )
+        assert ul["ok"] is True
+        assert ul["uploaded"] is True
+        assert ul["merged_from_remote"] == 1
+        assert ul["local_modules"] == 4
+        assert (vm_local / "build" / "lib" / "lean" / "TauCeti" / "ModA.olean").is_file()
+
+        # Fresh VM restores all 4 merged modules from GCS
+        vm_fresh = tmp_path / "vm_fresh" / vm_remote.name
+        dl = restore_dep_build_cache_from_gcs(
+            vm_fresh,
+            gcs_cache_uri=uri_base,
+            platform_tag="linux-x86_64",
+        )
+        assert dl["hit"] is True
+        assert dl["local_modules"] == 4
+        for m in ("ModA", "ModB", "ModC", "ModD"):
+            assert (vm_fresh / "build" / "lib" / "lean" / "TauCeti" / f"{m}.olean").is_file()

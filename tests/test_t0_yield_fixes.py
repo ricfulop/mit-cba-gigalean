@@ -156,7 +156,7 @@ def test_render_kernel_audit_script_gates_load_exts_by_lean_version() -> None:
 
     assert _lean4_minor_version("leanprover/lean4:v4.17.0-rc1") == 17
     assert _lean4_minor_version("leanprover/lean4:nightly-2026-11-05") == 20
-    assert T0_VERIFIER_STRATEGY_VERSION == "v9-patched-deps-fast-audit"
+    assert T0_VERIFIER_STRATEGY_VERSION == "v10-dep-cache-gcs-and-mega-fixes"
 
 
 def test_extract_lake_build_error_surfaces_stdout_erofs_over_stderr_local_changes() -> None:

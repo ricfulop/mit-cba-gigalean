@@ -59,11 +59,14 @@ from gigalean.t0_corpus import (
     verify_lake_project_t0,
 )
 from gigalean.t0_pools import (
+    dep_build_cache_enabled,
     find_ready_cslib_pool_dir,
     find_ready_pool_dir,
     prune_pools,
+    resolve_t0_dep_build_cache_dir,
     resolve_t0_pool_gcs_uri,
     resolve_t0_pools_dir,
+    sync_all_dep_build_caches_with_gcs,
     warm_cslib_pool,
     warm_mathlib_pool,
 )
@@ -1403,6 +1406,27 @@ def main(argv: list[str] | None = None) -> int:
                     "skipped": 0,
                 }
 
+            def _sync_dep_build_caches_gcs() -> None:
+                if not (pool_gcs_uri and dep_build_cache_enabled()):
+                    return
+                try:
+                    sync_res = sync_all_dep_build_caches_with_gcs(
+                        resolve_t0_dep_build_cache_dir(pools_dir),
+                        gcs_cache_uri=pool_gcs_uri,
+                    )
+                    if sync_res.get("uploaded") or sync_res.get("merged_modules"):
+                        with print_lock:
+                            print(
+                                f"[t0-dep-cache] GCS sync: scanned={sync_res.get('scanned', 0)} "
+                                f"uploaded={sync_res.get('uploaded', 0)} "
+                                f"merged_mods={sync_res.get('merged_modules', 0)} "
+                                f"raced={sync_res.get('raced', 0)}",
+                                flush=True,
+                            )
+                except Exception as dexc:
+                    with print_lock:
+                        print(f"[t0-dep-cache] WARN GCS sync failed: {dexc}", flush=True)
+
             t_all = time.monotonic()
             totals = {"verified": 0, "cached": 0, "rejected": 0, "failed": 0, "projects": 0}
             seen_attempts: set[tuple[str, str, str]] = set()
@@ -1451,10 +1475,12 @@ def main(argv: list[str] | None = None) -> int:
                                 for k in totals:
                                     totals[k] += r[k]
                     _flush_pending_project_runs(force=True)
+                    _sync_dep_build_caches_gcs()
                     if not args.drain:
                         break
             finally:
                 _flush_pending_project_runs(force=True)
+                _sync_dep_build_caches_gcs()
                 repo_cache.close()
                 try:
                     signal.signal(signal.SIGTERM, prev_sigterm)

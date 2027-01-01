@@ -70,7 +70,7 @@ T0_RECEIPTS_SCHEMA_VERSION = 1
 
 # Bump whenever a systemic verifier/pool-seeding fix ships so previously failed
 # `(repo, project_root, head_sha)` runs automatically re-enter the queue once.
-T0_VERIFIER_STRATEGY_VERSION = "v9-patched-deps-fast-audit"
+T0_VERIFIER_STRATEGY_VERSION = "v10-dep-cache-gcs-and-mega-fixes"
 DEFAULT_FAILED_RETRY_HOURS = 168.0
 DEFAULT_GIANT_PROJECT_FILE_THRESHOLD = 2000
 DEFAULT_LANE2_BUILD_CHUNK_SIZE = 128
@@ -186,7 +186,7 @@ def collectUnionAxioms (env : Environment) (roots : Array Name) : NameSet := Id.
       | some (.axiomInfo _) =>
         axioms := axioms.insert n
       | some cinfo =>
-        for u in cinfo.getUsedConstantsAsSet.toList do
+        for u in __CINFO_USED_CONSTS__ do
           if !visited.contains u then
             stack := stack.push u
   return axioms
@@ -283,7 +283,24 @@ def _render_kernel_audit_script(toolchain: str | None = None) -> str:
     minor = _lean4_minor_version(toolchain)
     # `Lean.importModules`'s `(loadExts := false)` parameter was added in Lean 4.18.
     import_opts = "{} (trustLevel := 0) (loadExts := false)" if (minor is None or minor >= 18) else "{} (trustLevel := 0)"
-    return _LEAN4_KERNEL_AUDIT_SCRIPT_TEMPLATE.replace("__IMPORT_OPTS__", import_opts)
+    # `ConstantInfo.getUsedConstantsAsSet` was introduced around Lean 4.10-4.14; older toolchains
+    # expose `Expr.getUsedConstants` directly on `type`, `value?`, inductives, and recursor rules.
+    if minor is None or minor >= 15:
+        used_consts_expr = "cinfo.getUsedConstantsAsSet.toList"
+    else:
+        used_consts_expr = (
+            "(cinfo.type.getUsedConstants ++ "
+            "(match cinfo.value? with | some v => v.getUsedConstants | none => #[]) ++ "
+            "(match cinfo with "
+            "| .inductInfo ind => ind.ctors.toArray "
+            "| .recInfo r => r.rules.foldl (fun acc rule => acc ++ rule.rhs.getUsedConstants) #[] "
+            "| _ => #[])).toList"
+        )
+    return (
+        _LEAN4_KERNEL_AUDIT_SCRIPT_TEMPLATE
+        .replace("__IMPORT_OPTS__", import_opts)
+        .replace("__CINFO_USED_CONSTS__", used_consts_expr)
+    )
 
 
 _LEAN4_KERNEL_AUDIT_SCRIPT = _render_kernel_audit_script("leanprover/lean4:v4.36.0")
@@ -502,6 +519,11 @@ def _sha256_file(path: Path) -> str:
     return h.hexdigest()
 
 
+def _strip_lean_guillemets(name: str) -> str:
+    """Normalize Lean `Name` printing (e.g. `«2008».Putnam2008A1` -> `2008.Putnam2008A1`)."""
+    return (name or "").strip().replace("\u00ab", "").replace("\u00bb", "")
+
+
 def _parse_kernel_audit_output(stdout: str) -> dict[str, dict[str, Any]]:
     """Parse `OK|<mod>|decls=...|axioms=...|unsafe=...|imports=...` and `ERR|<mod>|...` lines."""
     out: dict[str, dict[str, Any]] = {}
@@ -513,7 +535,7 @@ def _parse_kernel_audit_output(stdout: str) -> dict[str, dict[str, Any]]:
             parts = line.split("|")
             if len(parts) < 5:
                 continue
-            mod = parts[1].strip()
+            mod = _strip_lean_guillemets(parts[1])
             kv: dict[str, str] = {}
             for seg in parts[2:]:
                 if "=" in seg:
@@ -521,7 +543,11 @@ def _parse_kernel_audit_output(stdout: str) -> dict[str, dict[str, Any]]:
                     kv[k.strip()] = v.strip()
             axioms = [a.strip() for a in kv.get("axioms", "").split(",") if a.strip()]
             unsafes = [u.strip() for u in kv.get("unsafe", "").split(",") if u.strip()]
-            imports = [i.strip() for i in kv.get("imports", "").split(",") if i.strip()]
+            imports = [
+                _strip_lean_guillemets(i)
+                for i in kv.get("imports", "").split(",")
+                if _strip_lean_guillemets(i)
+            ]
             try:
                 decls = int(kv.get("decls", "0"))
             except ValueError:
@@ -537,7 +563,7 @@ def _parse_kernel_audit_output(stdout: str) -> dict[str, dict[str, Any]]:
         elif line.startswith("ERR|"):
             parts = line.split("|", 2)
             if len(parts) >= 2:
-                mod = parts[1].strip()
+                mod = _strip_lean_guillemets(parts[1])
                 out[mod] = {
                     "ok": False,
                     "decls": 0,
@@ -3051,8 +3077,8 @@ def verify_lake_project_t0(
             timeout_s=max(480.0, float(timeout_s)),
         )
 
-        # Overlay self-built local NVMe `.lake/build` artifacts for pinned non-core git dependencies
-        # (e.g. `TauCeti`, `PaperLib`, `cslib-frontier`, `OAI`) keyed by `(toolchain, manifest_deps_hash, pkg, rev)`.
+        # Overlay self-built local NVMe/GCS `.lake/build` artifacts for pinned non-core git dependencies
+        # (e.g. `TauCeti`, `PaperLib`, `cslib-frontier`, `OAI`) keyed by `(toolchain, mathlib_rev, pkg, rev)`.
         dep_descs: list[dict[str, Any]] = []
         dep_seed_stats: dict[str, int] = {"seeded_modules": 0}
         dep_harvested_cnt = 0
@@ -3065,6 +3091,7 @@ def verify_lake_project_t0(
                 dep_cache_dir=resolve_t0_dep_build_cache_dir(pools_dir),
                 skip_pkg_names=skip_dep_pkgs,
                 link_mode="symlink" if bwrap_ok else "copy",
+                mathlib_rev=effective_mrev,
             )
         t_build_start = time.perf_counter()
         bwrap_writable_root: Path | None = root_p if (root_p != proj_dir and proj_dir.is_relative_to(root_p)) else None
@@ -3229,7 +3256,12 @@ def verify_lake_project_t0(
                 # Harvest every complete `.olean` + `.trace` compiled during zero-trust pre-build.
                 dep_h_stats = harvest_dep_build_cache(dep_descs)
                 dep_harvested_cnt += int(dep_h_stats.get("harvested_modules") or 0)
-                remaining_s = max(30.0, float(timeout_s) - (time.perf_counter() - t_build_start))
+                # Never let shared dep pre-build warming starve the project's own build budget:
+                # guarantee at least min(timeout_s, 300s) for verifying the project's own targets.
+                remaining_s = max(
+                    min(float(timeout_s), 300.0),
+                    float(timeout_s) - (time.perf_counter() - t_build_start),
+                )
 
         def _filter_unknown_targets(current_mods: list[str], out_txt: str) -> list[str]:
             bad_targets = _extract_unknown_targets(out_txt)
@@ -4065,6 +4097,8 @@ def verify_lake_project_t0(
                     error_summary=err_msg,
                     receipts_written=fail_rows,
                     lane_override=lane2_name,
+                    dep_cache_hits=dep_seed_stats.get("seeded_modules", 0),
+                    dep_cache_harvested=dep_harvested_cnt,
                 )
 
             unbuilt_fail_rows: list[dict[str, Any]] = []
@@ -4188,6 +4222,8 @@ def verify_lake_project_t0(
                 error_summary=err_msg,
                 receipts_written=fail_rows,
                 lane_override=lane2_name,
+                dep_cache_hits=dep_seed_stats.get("seeded_modules", 0),
+                dep_cache_harvested=dep_harvested_cnt,
             )
 
         receipts_out, _ver_rows, verified_cnt, rejected_cnt, rcpt_b3, batch_err_sum, sig_fatal = _audit_and_sign_batch(
@@ -4262,6 +4298,8 @@ def verify_lake_project_t0(
             lane_override=lane2_name,
             header_snapshot_hits=snap_stats.get("hits", 0),
             header_snapshot_misses=snap_stats.get("misses", 0),
+            dep_cache_hits=dep_seed_stats.get("seeded_modules", 0),
+            dep_cache_harvested=dep_harvested_cnt,
         )
 
     try:
