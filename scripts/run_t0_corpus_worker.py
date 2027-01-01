@@ -1039,10 +1039,15 @@ def main(argv: list[str] | None = None) -> int:
             def _enqueue_project_run(run_rec: dict[str, Any]) -> None:
                 if not (args.api_url and args.api_key and project_runs_endpoint_supported):
                     return
+                is_heavy_run = (
+                    args.min_project_files is not None
+                    or int(run_rec.get("files_eligible") or 0) >= 1000
+                    or float(run_rec.get("elapsed_sec") or 0.0) >= 60.0
+                )
                 should_flush = False
                 with pending_runs_lock:
                     pending_project_runs.append(run_rec)
-                    should_flush = len(pending_project_runs) >= 20
+                    should_flush = is_heavy_run or len(pending_project_runs) >= 20
                 if should_flush:
                     _flush_pending_project_runs(force=True)
 
@@ -1311,10 +1316,13 @@ def main(argv: list[str] | None = None) -> int:
 
                 with print_lock:
                     snap_tag = f" snap_hits={res['header_snapshot_hits']}" if res.get("header_snapshot_hits") else ""
+                    dep_tag = ""
+                    if res.get("dep_cache_hits") or res.get("dep_cache_harvested"):
+                        dep_tag = f" dep_cache=+{res.get('dep_cache_harvested', 0)}/hit={res.get('dep_cache_hits', 0)}"
                     print(
                         f"  [{idx:3d}/{batch_len}] {repo} ({pr or '.'}) [{res.get('lane', '')}] -> {res['status']} "
                         f"ver={res['files_verified']} cached={res['files_cached_cone']} "
-                        f"rej={res['files_rejected']} pool_hit={res['pool_hit']}{snap_tag} ({res['elapsed_sec']}s)",
+                        f"rej={res['files_rejected']} pool_hit={res['pool_hit']}{snap_tag}{dep_tag} ({res['elapsed_sec']}s)",
                         flush=True,
                     )
 

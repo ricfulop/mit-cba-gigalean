@@ -70,7 +70,7 @@ T0_RECEIPTS_SCHEMA_VERSION = 1
 
 # Bump whenever a systemic verifier/pool-seeding fix ships so previously failed
 # `(repo, project_root, head_sha)` runs automatically re-enter the queue once.
-T0_VERIFIER_STRATEGY_VERSION = "v6-stream-giant-cc"
+T0_VERIFIER_STRATEGY_VERSION = "v7-dep-cache-bwrap-root"
 DEFAULT_FAILED_RETRY_HOURS = 168.0
 DEFAULT_GIANT_PROJECT_FILE_THRESHOLD = 2000
 DEFAULT_LANE2_BUILD_CHUNK_SIZE = 128
@@ -556,8 +556,17 @@ def _build_offline_bwrap_argv(
     eff_cmd: list[str],
     overlay_host_dir: Path | None = None,
     stats_host_dir: Path | None = None,
+    writable_root: Path | None = None,
 ) -> list[str]:
     """Assemble strict networkless, read-only-host `bwrap` argv (with optional read-only toolchain overlay)."""
+    bind_dir = proj_dir
+    if writable_root is not None:
+        try:
+            wr_res = Path(writable_root).resolve()
+            if Path(proj_dir).resolve().is_relative_to(wr_res):
+                bind_dir = wr_res
+        except (OSError, ValueError):
+            bind_dir = proj_dir
     cmd = [
         bwrap_bin,
         "--unshare-all",
@@ -571,8 +580,8 @@ def _build_offline_bwrap_argv(
         "--tmpfs",
         "/tmp",
         "--bind",
-        str(proj_dir),
-        str(proj_dir),
+        str(bind_dir),
+        str(bind_dir),
     ]
     if overlay_host_dir is not None:
         cmd.extend(["--ro-bind", str(overlay_host_dir), BWRAP_OVERLAY_MOUNT_PATH])
@@ -603,6 +612,7 @@ def _run_offline_bwrap_command(
     header_snapshots: dict[str, Path] | None = None,
     snapshot_stats_out: dict[str, int] | None = None,
     extra_env: dict[str, str] | None = None,
+    writable_root: Path | None = None,
 ) -> subprocess.CompletedProcess[str]:
     """Run a Lean/Lake command inside a strict networkless, read-only-host `bwrap` sandbox."""
     base_env = _build_env()
@@ -697,6 +707,7 @@ def _run_offline_bwrap_command(
                 eff_cmd=eff_cmd,
                 overlay_host_dir=overlay_host_dir,
                 stats_host_dir=stats_host_dir,
+                writable_root=writable_root,
             )
             proc = subprocess.run(
                 full_cmd,
@@ -2734,6 +2745,7 @@ def verify_lake_project_t0(
     ineligible_files = [f for f in proj_files if not f.get("t0_eligible")]
 
     uses_mathlib = _project_uses_mathlib(proj_dir, proj_meta, proj_files)
+    is_self_mathlib = full_name.strip().lower() == "leanprover-community/mathlib4"
     is_self_cslib = full_name.strip().lower() == "leanprover/cslib"
     effective_crev: str | None = None if is_self_cslib else _extract_project_cslib_rev(proj_dir, proj_meta)
     uses_cslib = (not is_self_cslib) and _project_uses_cslib(proj_dir, proj_meta, proj_files)
@@ -2756,6 +2768,8 @@ def verify_lake_project_t0(
         lane_override: str | None = None,
         header_snapshot_hits: int = 0,
         header_snapshot_misses: int = 0,
+        dep_cache_hits: int = 0,
+        dep_cache_harvested: int = 0,
     ) -> dict[str, Any]:
         elapsed_sec = round(time.perf_counter() - t_start, 3)
         eff_lane = lane_override or lane
@@ -2798,6 +2812,8 @@ def verify_lake_project_t0(
             **run_rec,
             "header_snapshot_hits": int(header_snapshot_hits),
             "header_snapshot_misses": int(header_snapshot_misses),
+            "dep_cache_hits": int(dep_cache_hits),
+            "dep_cache_harvested": int(dep_cache_harvested),
         }
 
     # Gate 1: Refuse lakefile shell-exec alerts before ever touching Lean/Lake
@@ -2875,11 +2891,17 @@ def verify_lake_project_t0(
     ) -> dict[str, Any]:
         nonlocal pool_hit, cslib_pool_hit, effective_mrev
         from .t0_pools import (
+            dep_build_cache_enabled,
             find_or_restore_gcs_pool_for_toolchain,
             find_ready_cslib_pool_dir,
             find_ready_pool_dir,
+            find_uncached_dep_imports,
+            harvest_dep_build_cache,
             list_pool_header_snapshots,
             prefetch_manifest_packages,
+            resolve_t0_dep_build_cache_dir,
+            resolve_t0_pkg_cache_dir,
+            seed_dep_build_cache,
             seed_workspace_from_cslib_pool,
             seed_workspace_from_pool,
             synthesize_mathlib_manifest,
@@ -2895,10 +2917,10 @@ def verify_lake_project_t0(
         # Seed Mathlib .olean base pool via ~33ms symlink overlay (proofwidgets cp -al writable)
         ready_dir: Path | None = None
         matched_rev: str | None = effective_mrev
-        if (uses_mathlib or uses_cslib) and pools_dir is not None:
-            if effective_mrev:
+        if (uses_mathlib or uses_cslib or is_self_mathlib) and pools_dir is not None:
+            if effective_mrev and not is_self_mathlib:
                 ready_dir = find_ready_pool_dir(t0_db_path, pools_dir, lean_toolchain=tc_norm, mathlib_rev=effective_mrev)
-            if ready_dir is None and not effective_mrev and (uses_mathlib or uses_cslib):
+            if ready_dir is None and (not effective_mrev or is_self_mathlib) and (uses_mathlib or uses_cslib or is_self_mathlib):
                 match = find_or_restore_gcs_pool_for_toolchain(
                     t0_db_path,
                     pools_dir,
@@ -2907,13 +2929,19 @@ def verify_lake_project_t0(
                 )
                 if match is not None:
                     ready_dir, matched_rev = match
-                    effective_mrev = matched_rev
+                    if not is_self_mathlib:
+                        effective_mrev = matched_rev
             if ready_dir is not None:
-                seed_workspace_from_pool(ready_dir, proj_dir, mode="symlink")
+                seed_workspace_from_pool(
+                    ready_dir,
+                    proj_dir,
+                    mode="symlink",
+                    skip_mathlib_self=is_self_mathlib,
+                )
                 pool_hit = True
-                if matched_rev and not (proj_dir / "lake-manifest.json").is_file():
+                if not is_self_mathlib and matched_rev and not (proj_dir / "lake-manifest.json").is_file():
                     synthesize_mathlib_manifest(ready_dir, proj_dir, mathlib_rev=matched_rev)
-            elif uses_mathlib and fetch_mathlib_cache and not require_sandbox:
+            elif uses_mathlib and not is_self_mathlib and fetch_mathlib_cache and not require_sandbox:
                 try:
                     subprocess.run(
                         ["lake", "exe", "cache", "get"],
@@ -2942,8 +2970,6 @@ def verify_lake_project_t0(
 
         # Safely pre-fetch any non-Mathlib pinned git deps (zero-copy read-only source symlinks with
         # writable `.git/config` + `.lake` for Lane 2 bwrap) and safe ../ paths before build timer starts.
-        from .t0_pools import resolve_t0_pkg_cache_dir
-
         prefetch_manifest_packages(
             proj_dir,
             root_p,
@@ -2951,7 +2977,24 @@ def verify_lake_project_t0(
             link_mode="symlink_src" if bwrap_ok else "hardlink",
             timeout_s=max(480.0, float(timeout_s)),
         )
+
+        # Overlay self-built local NVMe `.lake/build` artifacts for pinned non-core git dependencies
+        # (e.g. `TauCeti`, `PaperLib`, `cslib-frontier`, `OAI`) keyed by `(toolchain, manifest_deps_hash, pkg, rev)`.
+        dep_descs: list[dict[str, Any]] = []
+        dep_seed_stats: dict[str, int] = {"seeded_modules": 0}
+        dep_harvested_cnt = 0
+        if pools_dir is not None and dep_build_cache_enabled():
+            skip_dep_pkgs = {"cslib"} if cslib_pool_hit else set()
+            dep_descs, dep_seed_stats = seed_dep_build_cache(
+                proj_dir,
+                lean_toolchain=tc_norm,
+                manifest_deps_hash=manifest_hash,
+                dep_cache_dir=resolve_t0_dep_build_cache_dir(pools_dir),
+                skip_pkg_names=skip_dep_pkgs,
+                link_mode="symlink" if bwrap_ok else "copy",
+            )
         t_build_start = time.perf_counter()
+        bwrap_writable_root: Path | None = root_p if (root_p != proj_dir and proj_dir.is_relative_to(root_p)) else None
 
         # Collect target modules for uncached eligible files in bottom-up topological order
         # (`cone_depth` ascending) so leaf modules compile first in parallel and deeper chunks
@@ -3052,6 +3095,89 @@ def verify_lake_project_t0(
             if f["cone_sha256"] in already_verified and f.get("module_name")
         }
 
+        # Zero-trust incremental dependency pre-build: when the root project uses a purely
+        # declarative `lakefile.toml` (no executable `lakefile.lean`), pre-build any uncached
+        # pinned git dependency modules imported by this project BEFORE compiling a single line
+        # of untrusted root `.lean` code, and atomically harvest the resulting kernel-compiled
+        # `.olean`/`.trace` artifacts into the local NVMe dep build cache.
+        is_declarative_toml = (proj_dir / "lakefile.toml").is_file() and not (proj_dir / "lakefile.lean").is_file()
+        if dep_descs and is_declarative_toml and not (stop_event is not None and stop_event.is_set()):
+            ext_imports_seen: set[str] = set()
+            for f in uncached_eligible:
+                for im in f.get("imports") or ():
+                    im_s = str(im or "").strip()
+                    if im_s:
+                        ext_imports_seen.add(im_s)
+            missing_dep_mods = find_uncached_dep_imports(
+                dep_descs,
+                ext_imports_seen,
+                local_modules=all_proj_mod_names,
+            )
+            if missing_dep_mods:
+                pre_timeout = min(max(60.0, float(timeout_s) * 0.72), 600.0)
+                pre_targets = missing_dep_mods[:256]
+                try:
+                    pre_proc = _run_offline_bwrap_command(
+                        ["lake", "build", "--offline", *pre_targets],
+                        proj_dir=proj_dir,
+                        bwrap_ok=bwrap_ok,
+                        elan_home=elan_home,
+                        lean_num_threads=lean_num_threads,
+                        timeout_s=pre_timeout,
+                        toolchain=tc_norm,
+                        header_snapshots=active_snapshots or None,
+                        snapshot_stats_out=snap_stats if active_snapshots else None,
+                        writable_root=bwrap_writable_root,
+                    )
+                    pre_out = (pre_proc.stderr or "") + "\n" + (pre_proc.stdout or "")
+                    if pre_proc.returncode != 0 and _is_offline_flag_unsupported(pre_out):
+                        rem_pre = max(30.0, pre_timeout - (time.perf_counter() - t_build_start))
+                        _run_offline_bwrap_command(
+                            ["lake", "build", *pre_targets],
+                            proj_dir=proj_dir,
+                            bwrap_ok=bwrap_ok,
+                            elan_home=elan_home,
+                            lean_num_threads=lean_num_threads,
+                            timeout_s=rem_pre,
+                            toolchain=tc_norm,
+                            header_snapshots=active_snapshots or None,
+                            snapshot_stats_out=snap_stats if active_snapshots else None,
+                            writable_root=bwrap_writable_root,
+                        )
+                except subprocess.TimeoutExpired:
+                    pass
+                # Harvest every complete `.olean` + `.trace` compiled during zero-trust pre-build.
+                dep_h_stats = harvest_dep_build_cache(dep_descs)
+                dep_harvested_cnt += int(dep_h_stats.get("harvested_modules") or 0)
+                remaining_s = max(30.0, float(timeout_s) - (time.perf_counter() - t_build_start))
+
+        def _filter_unknown_targets(current_mods: list[str], out_txt: str) -> list[str]:
+            bad_targets = _extract_unknown_targets(out_txt)
+            if not bad_targets:
+                return []
+            next_mods = [m for m in current_mods if m not in bad_targets]
+            # If an unknown target belongs to an undeclared top-level namespace (e.g. `Tests.A`),
+            # prune that entire undeclared prefix in one round when other library modules remain.
+            declared_set = set(declared_roots)
+            bad_prefixes = {
+                b.split(".", 1)[0]
+                for b in bad_targets
+                if "." in b and b.split(".", 1)[0] not in declared_set
+            }
+            if bad_prefixes:
+                pruned = [
+                    m
+                    for m in next_mods
+                    if not any(m == bp or m.startswith(bp + ".") for bp in bad_prefixes)
+                ]
+                if pruned and not any(
+                    _locate_built_olean(proj_dir, m) is not None
+                    for m in next_mods
+                    if any(m == bp or m.startswith(bp + ".") for bp in bad_prefixes)
+                ):
+                    next_mods = pruned
+            return next_mods
+
         def _audit_and_sign_batch(
             batch_files: list[tuple[dict[str, Any], str, Path]],
             *,
@@ -3081,6 +3207,7 @@ def verify_lake_project_t0(
                             lean_num_threads=lean_num_threads,
                             timeout_s=audit_timeout,
                             toolchain=tc_norm,
+                            writable_root=bwrap_writable_root,
                         )
                         batch_parsed = _parse_kernel_audit_output(audit_proc.stdout)
                         if batch_parsed:
@@ -3325,6 +3452,7 @@ def verify_lake_project_t0(
                     toolchain=tc_norm,
                     header_snapshots=active_snapshots or None,
                     snapshot_stats_out=snap_stats if active_snapshots else None,
+                    writable_root=bwrap_writable_root,
                 )
                 combined_out = (build_proc.stderr or "") + "\n" + (build_proc.stdout or "")
                 # Older Lean 4.19..4.22 Lake does not support `--offline` ("unknown long option '--offline'");
@@ -3342,6 +3470,7 @@ def verify_lake_project_t0(
                         toolchain=tc_norm,
                         header_snapshots=active_snapshots or None,
                         snapshot_stats_out=snap_stats if active_snapshots else None,
+                        writable_root=bwrap_writable_root,
                     )
                     combined_out = (build_proc.stderr or "") + "\n" + (build_proc.stdout or "")
                 elif build_proc.returncode != 0 and _needs_reconfigure_err(combined_out):
@@ -3357,17 +3486,18 @@ def verify_lake_project_t0(
                         toolchain=tc_norm,
                         header_snapshots=active_snapshots or None,
                         snapshot_stats_out=snap_stats if active_snapshots else None,
+                        writable_root=bwrap_writable_root,
                     )
                     combined_out = (build_proc.stderr or "") + "\n" + (build_proc.stdout or "")
                 elif build_proc.returncode != 0 and target_mods and _is_unknown_target_err(combined_out):
-                    # Strip any unknown non-library targets (looping up to 3x since `lake build` stops
-                    # at the first unknown target) or fall back cleanly to default targets.
+                    # Strip any unknown non-library targets (pruning undeclared top-level prefixes
+                    # up to 12 rounds since `lake build` stops at the first unknown target) or fall
+                    # back cleanly to default targets.
                     if not any(_locate_built_olean(proj_dir, m) is not None for m in target_mods):
                         kept_mods = list(target_mods)
                         offline_args = ["--offline"] if "--offline" in eff_build_cmd else []
-                        for _strip_round in range(3):
-                            bad_targets = _extract_unknown_targets(combined_out)
-                            next_mods = [m for m in kept_mods if m not in bad_targets] if bad_targets else []
+                        for _strip_round in range(12):
+                            next_mods = _filter_unknown_targets(kept_mods, combined_out)
                             if not next_mods or len(next_mods) >= len(kept_mods):
                                 kept_mods = []
                                 break
@@ -3384,6 +3514,7 @@ def verify_lake_project_t0(
                                 toolchain=tc_norm,
                                 header_snapshots=active_snapshots or None,
                                 snapshot_stats_out=snap_stats if active_snapshots else None,
+                                writable_root=bwrap_writable_root,
                             )
                             combined_out = (build_proc.stderr or "") + "\n" + (build_proc.stdout or "")
                             if build_proc.returncode == 0 or not _is_unknown_target_err(combined_out):
@@ -3405,8 +3536,36 @@ def verify_lake_project_t0(
                                 toolchain=tc_norm,
                                 header_snapshots=active_snapshots or None,
                                 snapshot_stats_out=snap_stats if active_snapshots else None,
+                                writable_root=bwrap_writable_root,
                             )
                             combined_out = (build_proc.stderr or "") + "\n" + (build_proc.stdout or "")
+
+                # Fail-safe fallback: if a seeded dep build cache symlink hit EROFS (e.g. Lake
+                # attempted to rebuild a cached dep module in place), wipe dep builds and retry once.
+                if (
+                    dep_descs
+                    and dep_seed_stats.get("seeded_modules", 0) > 0
+                    and build_proc.returncode != 0
+                    and "read-only file system" in combined_out.lower()
+                    and not any(_locate_built_olean(proj_dir, m) is not None for m in target_mods)
+                ):
+                    for desc in dep_descs:
+                        shutil.rmtree(Path(desc["lake_dir"]) / "build", ignore_errors=True)
+                    dep_seed_stats["seeded_modules"] = 0
+                    remaining_s = max(20.0, float(timeout_s) - (time.perf_counter() - t_build_start))
+                    build_proc = _run_offline_bwrap_command(
+                        eff_build_cmd,
+                        proj_dir=proj_dir,
+                        bwrap_ok=bwrap_ok,
+                        elan_home=elan_home,
+                        lean_num_threads=lean_num_threads,
+                        timeout_s=remaining_s,
+                        toolchain=tc_norm,
+                        header_snapshots=active_snapshots or None,
+                        snapshot_stats_out=snap_stats if active_snapshots else None,
+                        writable_root=bwrap_writable_root,
+                    )
+                    combined_out = (build_proc.stderr or "") + "\n" + (build_proc.stdout or "")
 
                 # Fail-safe fallback: if header snapshots were injected and the build failed with
                 # zero .olean outputs (or a snapshot/incr-load error), retry once cleanly without snapshots.
@@ -3431,6 +3590,7 @@ def verify_lake_project_t0(
                         timeout_s=remaining_s,
                         toolchain=tc_norm,
                         header_snapshots=None,
+                        writable_root=bwrap_writable_root,
                     )
             except subprocess.TimeoutExpired:
                 build_timed_out = True
@@ -3547,6 +3707,7 @@ def verify_lake_project_t0(
                         toolchain=tc_norm,
                         header_snapshots=(active_snapshots if use_snaps_chunk else None),
                         snapshot_stats_out=(snap_stats if use_snaps_chunk else None),
+                        writable_root=bwrap_writable_root,
                     )
                     build_proc = c_proc
                     c_out = (c_proc.stderr or "") + "\n" + (c_proc.stdout or "")
@@ -3563,6 +3724,7 @@ def verify_lake_project_t0(
                             toolchain=tc_norm,
                             header_snapshots=(active_snapshots if use_snaps_chunk else None),
                             snapshot_stats_out=(snap_stats if use_snaps_chunk else None),
+                            writable_root=bwrap_writable_root,
                         )
                         build_proc = c_proc
                         c_out = (c_proc.stderr or "") + "\n" + (c_proc.stdout or "")
@@ -3578,15 +3740,15 @@ def verify_lake_project_t0(
                             toolchain=tc_norm,
                             header_snapshots=(active_snapshots if use_snaps_chunk else None),
                             snapshot_stats_out=(snap_stats if use_snaps_chunk else None),
+                            writable_root=bwrap_writable_root,
                         )
                         build_proc = c_proc
                         c_out = (c_proc.stderr or "") + "\n" + (c_proc.stdout or "")
                     elif c_proc.returncode != 0 and _is_unknown_target_err(c_out):
                         if not any(_locate_built_olean(proj_dir, m) is not None for m in pending_chunk):
                             kept_chunk = list(pending_chunk)
-                            for _strip_round in range(3):
-                                bad_targets = _extract_unknown_targets(c_out)
-                                next_chunk = [m for m in kept_chunk if m not in bad_targets] if bad_targets else []
+                            for _strip_round in range(12):
+                                next_chunk = _filter_unknown_targets(kept_chunk, c_out)
                                 if not next_chunk or len(next_chunk) >= len(kept_chunk):
                                     kept_chunk = []
                                     break
@@ -3602,6 +3764,7 @@ def verify_lake_project_t0(
                                     toolchain=tc_norm,
                                     header_snapshots=(active_snapshots if use_snaps_chunk else None),
                                     snapshot_stats_out=(snap_stats if use_snaps_chunk else None),
+                                    writable_root=bwrap_writable_root,
                                 )
                                 build_proc = c_proc
                                 c_out = (c_proc.stderr or "") + "\n" + (c_proc.stdout or "")
@@ -3624,9 +3787,36 @@ def verify_lake_project_t0(
                                     toolchain=tc_norm,
                                     header_snapshots=(active_snapshots if use_snaps_chunk else None),
                                     snapshot_stats_out=(snap_stats if use_snaps_chunk else None),
+                                    writable_root=bwrap_writable_root,
                                 )
                                 build_proc = c_proc
                                 break
+
+                    if (
+                        dep_descs
+                        and dep_seed_stats.get("seeded_modules", 0) > 0
+                        and c_proc.returncode != 0
+                        and "read-only file system" in c_out.lower()
+                        and not any(_locate_built_olean(proj_dir, m) is not None for m in pending_chunk)
+                    ):
+                        for desc in dep_descs:
+                            shutil.rmtree(Path(desc["lake_dir"]) / "build", ignore_errors=True)
+                        dep_seed_stats["seeded_modules"] = 0
+                        rem_retry = max(10.0, build_deadline - time.perf_counter())
+                        c_proc = _run_offline_bwrap_command(
+                            ["lake", "build", *(["--offline"] if use_offline_flag else []), *pending_chunk],
+                            proj_dir=proj_dir,
+                            bwrap_ok=bwrap_ok,
+                            elan_home=elan_home,
+                            lean_num_threads=lean_num_threads,
+                            timeout_s=rem_retry,
+                            toolchain=tc_norm,
+                            header_snapshots=(active_snapshots if use_snaps_chunk else None),
+                            snapshot_stats_out=(snap_stats if use_snaps_chunk else None),
+                            writable_root=bwrap_writable_root,
+                        )
+                        build_proc = c_proc
+                        c_out = (c_proc.stderr or "") + "\n" + (c_proc.stdout or "")
 
                     if (
                         use_snaps_chunk
@@ -3650,6 +3840,7 @@ def verify_lake_project_t0(
                             timeout_s=rem_retry,
                             toolchain=tc_norm,
                             header_snapshots=None,
+                            writable_root=bwrap_writable_root,
                         )
                         build_proc = c_proc
 
@@ -3807,6 +3998,8 @@ def verify_lake_project_t0(
                 lane_override=lane2_name,
                 header_snapshot_hits=snap_stats.get("hits", 0),
                 header_snapshot_misses=snap_stats.get("misses", 0),
+                dep_cache_hits=dep_seed_stats.get("seeded_modules", 0),
+                dep_cache_harvested=dep_harvested_cnt,
             )
 
         # Discover every uncached_eligible file whose .olean was freshly produced by the kernel

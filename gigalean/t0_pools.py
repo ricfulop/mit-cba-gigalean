@@ -58,6 +58,54 @@ _POOL_WARM_LOCKS_GUARD = threading.Lock()
 _POOL_WARM_LOCKS: dict[str, threading.Lock] = {}
 # Packages that Lake may touch during offline builds (e.g. proofwidgets writes widget/package-lock.json.hash).
 _WRITABLE_POOL_PACKAGES: frozenset[str] = frozenset({"proofwidgets"})
+# Core packages provided by Mathlib base pools (excluded from incremental self-built dep build cache).
+_CORE_MATHLIB_POOL_PACKAGES: frozenset[str] = frozenset(
+    {
+        "mathlib",
+        "batteries",
+        "aesop",
+        "qq",
+        "proofwidgets",
+        "importgraph",
+        "leansearchclient",
+        "plausible",
+        "cli",
+    }
+)
+# External module prefixes covered by Lean stdlib or Mathlib base pools.
+_CORE_IMPORT_PREFIXES: frozenset[str] = frozenset(
+    {
+        "Init",
+        "Std",
+        "Lean",
+        "Lake",
+        "Mathlib",
+        "Batteries",
+        "Aesop",
+        "Qq",
+        "ProofWidgets",
+        "ImportGraph",
+        "LeanSearchClient",
+        "Plausible",
+        "Cli",
+    }
+)
+_DEP_BUILD_LIB_SUFFIXES: tuple[str, ...] = (
+    ".olean",
+    ".olean.hash",
+    ".olean.private",
+    ".olean.private.hash",
+    ".olean.server",
+    ".olean.server.hash",
+    ".ilean",
+    ".ilean.hash",
+    ".ir",
+    ".ir.hash",
+    ".ir.sig",
+    ".ir.sig.hash",
+    ".trace",
+)
+_DEP_BUILD_IR_SUFFIXES: tuple[str, ...] = (".c", ".c.hash")
 
 
 def _get_pool_warm_lock(lock_key: str) -> threading.Lock:
@@ -77,6 +125,22 @@ def resolve_t0_pkg_cache_dir(pools_dir: Path | None = None) -> Path:
     if pools_dir is not None:
         return (Path(pools_dir).resolve().parent / "pkg-cache").resolve()
     return (resolve_t0_pools_dir().parent / "pkg-cache").resolve()
+
+
+def resolve_t0_dep_build_cache_dir(pools_dir: Path | None = None) -> Path:
+    """Resolve persistent NVMe cache directory for self-built pinned dependency `.lake/build` artifacts."""
+    env_dir = (os.environ.get("GIGALEAN_T0_DEP_BUILD_CACHE_DIR") or "").strip()
+    if env_dir:
+        return Path(env_dir).resolve()
+    if pools_dir is not None:
+        return (Path(pools_dir).resolve().parent / "dep-build-cache").resolve()
+    return (resolve_t0_pools_dir().parent / "dep-build-cache").resolve()
+
+
+def dep_build_cache_enabled() -> bool:
+    """Return True unless explicitly disabled via `GIGALEAN_DISABLE_DEP_BUILD_CACHE=1`."""
+    raw = (os.environ.get("GIGALEAN_DISABLE_DEP_BUILD_CACHE") or "").strip().lower()
+    return raw not in ("1", "true", "yes")
 
 
 def _cp_hardlink_dir(src_dir: Path, dst_dir: Path) -> bool:
@@ -1285,11 +1349,40 @@ def _copy_parent_path_pkg(cand: Path, dst_pkg: Path, *, proj_p: Path) -> None:
         shutil.copytree(cand_real, dst_pkg, ignore=shutil.ignore_patterns(".git", ".lake"), symlinks=True)
 
 
+def _read_git_head_rev(pkg_dir: Path) -> str:
+    """Fast sub-millisecond read of a package checkout's checked-out commit SHA (empty if unknown)."""
+    head_file = pkg_dir / ".git" / "HEAD"
+    try:
+        if head_file.is_file():
+            raw = head_file.read_text(encoding="utf-8", errors="ignore").strip()
+            if _SAFE_GIT_REV_RE.match(raw):
+                return raw.lower()
+    except OSError:
+        pass
+    if not (pkg_dir / ".git").exists():
+        return ""
+    try:
+        proc = subprocess.run(
+            ["git", "-C", str(pkg_dir), "rev-parse", "HEAD"],
+            capture_output=True,
+            text=True,
+            timeout=2.0,
+        )
+        if proc.returncode == 0:
+            rev = proc.stdout.strip().lower()
+            if _SAFE_GIT_REV_RE.match(rev):
+                return rev
+    except Exception:
+        pass
+    return ""
+
+
 def seed_workspace_from_pool(
     pool_dir: Path,
     project_dir: Path,
     *,
     mode: str = "hardlink",
+    skip_mathlib_self: bool = False,
 ) -> dict[str, int]:
     """Overlay pre-warmed Mathlib `.lake` artifacts into `project_dir`.
 
@@ -1310,12 +1403,13 @@ def seed_workspace_from_pool(
     if mode == "symlink":
         dst_pkgs = dst_proj / ".lake" / "packages"
         dst_pkgs.mkdir(parents=True, exist_ok=True)
-        mathlib_dst = dst_pkgs / "mathlib"
-        if not mathlib_dst.exists() and not mathlib_dst.is_symlink():
-            _symlink_pkg_with_writable_git(src_pool, mathlib_dst)
-            stats["symlinked"] += 1
-        else:
-            stats["skipped"] += 1
+        if not skip_mathlib_self:
+            mathlib_dst = dst_pkgs / "mathlib"
+            if not mathlib_dst.exists() and not mathlib_dst.is_symlink():
+                _symlink_pkg_with_writable_git(src_pool, mathlib_dst)
+                stats["symlinked"] += 1
+            else:
+                stats["skipped"] += 1
         src_pkgs = src_pool / ".lake" / "packages"
         if src_pkgs.is_dir():
             for entry in sorted(src_pkgs.iterdir()):
@@ -1385,20 +1479,21 @@ def seed_workspace_from_pool(
                 _overlay_tree(pkg_entry, dst_pkgs_root / pkg_entry.name)
 
     # 2. Mathlib itself as a package inside project/.lake/packages/mathlib
-    mathlib_dst = dst_pkgs_root / "mathlib"
-    _overlay_tree(src_pool / ".lake" / "build", mathlib_dst / ".lake" / "build")
-    _overlay_tree(src_pool / "Mathlib", mathlib_dst / "Mathlib")
-    for meta_fn in ("Mathlib.lean", "lakefile.lean", "lakefile.toml", "lake-manifest.json", "lean-toolchain"):
-        sf = src_pool / meta_fn
-        df = mathlib_dst / meta_fn
-        if sf.is_file() and not df.exists():
-            df.parent.mkdir(parents=True, exist_ok=True)
-            try:
-                os.link(sf, df)
-                stats["hardlinked"] += 1
-            except OSError:
-                shutil.copy2(sf, df)
-                stats["copied"] += 1
+    if not skip_mathlib_self:
+        mathlib_dst = dst_pkgs_root / "mathlib"
+        _overlay_tree(src_pool / ".lake" / "build", mathlib_dst / ".lake" / "build")
+        _overlay_tree(src_pool / "Mathlib", mathlib_dst / "Mathlib")
+        for meta_fn in ("Mathlib.lean", "lakefile.lean", "lakefile.toml", "lake-manifest.json", "lean-toolchain"):
+            sf = src_pool / meta_fn
+            df = mathlib_dst / meta_fn
+            if sf.is_file() and not df.exists():
+                df.parent.mkdir(parents=True, exist_ok=True)
+                try:
+                    os.link(sf, df)
+                    stats["hardlinked"] += 1
+                except OSError:
+                    shutil.copy2(sf, df)
+                    stats["copied"] += 1
 
     return stats
 
@@ -1616,8 +1711,28 @@ def prefetch_manifest_packages(
             continue
 
         if dst_pkg.exists() or dst_pkg.is_symlink():
-            summary["skipped"] += 1
-            continue
+            # If a fallback Mathlib pool pre-seeded a core package (e.g. `batteries`, `aesop`)
+            # at a different commit than `lake-manifest.json` pins (such as when verifying
+            # `leanprover-community/mathlib4` itself), replace it with the exact pinned rev so
+            # offline `bwrap` never fails attempting `git fetch` against GitHub.
+            replaced_mismatch = False
+            if pkg_type == "git":
+                want_rev = str(pkg.get("rev") or "").strip().lower()
+                want_url = str(pkg.get("url") or "").strip()
+                if want_url.startswith("https://") and _SAFE_GIT_REV_RE.match(want_rev):
+                    have_rev = _read_git_head_rev(dst_pkg)
+                    if have_rev and have_rev != want_rev:
+                        try:
+                            if dst_pkg.is_symlink():
+                                dst_pkg.unlink()
+                            else:
+                                shutil.rmtree(dst_pkg, ignore_errors=True)
+                            replaced_mismatch = True
+                        except OSError:
+                            replaced_mismatch = False
+            if not replaced_mismatch:
+                summary["skipped"] += 1
+                continue
 
         if pkg_type == "git":
             url = str(pkg.get("url") or "").strip()
@@ -1696,6 +1811,355 @@ def prefetch_manifest_packages(
                     pass
 
     return summary
+
+
+def _dep_build_cache_key(
+    *,
+    lean_toolchain: str,
+    manifest_deps_hash: str,
+    pkg_name: str,
+    pkg_rev: str,
+    pkg_url: str,
+    sub_dir: str | None = None,
+) -> str:
+    """Build deterministic NVMe cache directory key for a self-built pinned dependency package."""
+    tc_norm = normalize_toolchain_id(lean_toolchain)
+    safe_tc = re.sub(r"[^A-Za-z0-9._-]+", "_", tc_norm).strip("_")[:48] or "tc"
+    safe_pkg = re.sub(r"[^A-Za-z0-9._-]+", "_", pkg_name).strip("_")[:48] or "pkg"
+    m_hash = (manifest_deps_hash or "nomani").strip()[:16]
+    norm_url = _normalize_git_cache_url(pkg_url)
+    sub_norm = (sub_dir or "").replace("\\", "/").strip("/")
+    sig = hashlib.sha256(f"{tc_norm}|{manifest_deps_hash}|{pkg_name}|{pkg_rev.lower()}|{norm_url}|{sub_norm}".encode("utf-8")).hexdigest()[:12]
+    return f"{safe_tc}__{m_hash}__{safe_pkg}__{pkg_rev[:12].lower()}__{sig}"
+
+
+def describe_cacheable_dep_packages(
+    project_dir: Path,
+    *,
+    lean_toolchain: str,
+    manifest_deps_hash: str,
+    dep_cache_dir: Path,
+    skip_pkg_names: set[str] | None = None,
+) -> list[dict[str, Any]]:
+    """Return descriptors for prefetched non-core pinned git dependencies eligible for incremental `.lake/build` caching."""
+    proj_p = Path(project_dir).resolve()
+    manifest_p = proj_p / "lake-manifest.json"
+    if not manifest_p.is_file() or not (lean_toolchain or "").strip():
+        return []
+    try:
+        doc = json.loads(manifest_p.read_text(encoding="utf-8"))
+    except Exception:
+        return []
+    if not isinstance(doc, dict) or not isinstance(doc.get("packages"), list):
+        return []
+
+    packages_dir_rel = str(doc.get("packagesDir") or ".lake/packages").strip("/") or ".lake/packages"
+    if ".." in Path(packages_dir_rel).parts or packages_dir_rel.startswith("/"):
+        packages_dir_rel = ".lake/packages"
+    dst_pkgs = (proj_p / packages_dir_rel).resolve()
+    if not dst_pkgs.is_relative_to(proj_p) or not dst_pkgs.is_dir():
+        return []
+
+    cache_root = Path(dep_cache_dir).resolve()
+    skip_lower = {s.strip().lower() for s in (skip_pkg_names or set())} | set(_CORE_MATHLIB_POOL_PACKAGES)
+    out: list[dict[str, Any]] = []
+
+    for raw_item in doc.get("packages") or []:
+        if not isinstance(raw_item, dict):
+            continue
+        pkg = raw_item.get("git") if isinstance(raw_item.get("git"), dict) else raw_item
+        if not isinstance(pkg, dict):
+            continue
+        pkg_type = str(pkg.get("type") or raw_item.get("type") or ("git" if pkg.get("rev") else "path")).strip().lower()
+        if pkg_type != "git":
+            continue
+        raw_name = str(pkg.get("name") or raw_item.get("name") or "").strip()
+        name = raw_name.strip("«»").strip()
+        if not name or not _SAFE_PKG_NAME_RE.match(name) or name.lower() in skip_lower:
+            continue
+        url = str(pkg.get("url") or "").strip()
+        rev = str(pkg.get("rev") or "").strip()
+        if not url.startswith("https://") or not _SAFE_GIT_REV_RE.match(rev):
+            continue
+        dst_pkg = dst_pkgs / name
+        if not dst_pkg.is_dir() or dst_pkg.is_symlink():
+            continue
+        sub_dir = str(pkg.get("subDir") or "").strip().replace("\\", "/").strip("/") or None
+        src_root = (dst_pkg / sub_dir) if sub_dir else dst_pkg
+        if not src_root.is_dir():
+            continue
+        lake_dir = src_root / ".lake"
+        if lake_dir.is_symlink():
+            continue
+        lake_dir.mkdir(parents=True, exist_ok=True)
+        cache_key = _dep_build_cache_key(
+            lean_toolchain=lean_toolchain,
+            manifest_deps_hash=manifest_deps_hash,
+            pkg_name=name,
+            pkg_rev=rev,
+            pkg_url=url,
+            sub_dir=sub_dir,
+        )
+        out.append(
+            {
+                "name": name,
+                "rev": rev,
+                "url": url,
+                "sub_dir": sub_dir,
+                "pkg_dir": dst_pkg,
+                "src_root": src_root,
+                "lake_dir": lake_dir,
+                "cache_dir": cache_root / cache_key,
+            }
+        )
+    return out
+
+
+def _ir_rel_dir_from_lib_rel(rel_dir: Path) -> Path:
+    parts = rel_dir.parts
+    if parts and parts[0] == "lean":
+        return Path(*parts[1:]) if len(parts) > 1 else Path(".")
+    return rel_dir
+
+
+def seed_dep_build_cache(
+    project_dir: Path,
+    *,
+    lean_toolchain: str,
+    manifest_deps_hash: str,
+    dep_cache_dir: Path,
+    skip_pkg_names: set[str] | None = None,
+    link_mode: str = "symlink",
+) -> tuple[list[dict[str, Any]], dict[str, int]]:
+    """Overlay previously self-built `.lake/build` artifacts for pinned non-core git dependencies.
+
+    Only seeds modules whose atomic commit marker (`.trace`) and `.olean` both exist in the
+    local NVMe cache. Creates real writable build subdirectories in the ephemeral workspace and
+    symlinks immutable cached files so concurrent workers share OS page cache at zero copy cost
+    while Lake can still build newly encountered dependency modules into the same directory tree.
+    """
+    descriptors = describe_cacheable_dep_packages(
+        project_dir,
+        lean_toolchain=lean_toolchain,
+        manifest_deps_hash=manifest_deps_hash,
+        dep_cache_dir=dep_cache_dir,
+        skip_pkg_names=skip_pkg_names,
+    )
+    stats = {"packages_checked": len(descriptors), "packages_hit": 0, "seeded_modules": 0, "seeded_files": 0}
+    for desc in descriptors:
+        cache_build = Path(desc["cache_dir"]) / "build"
+        cache_lib = cache_build / "lib"
+        if not cache_lib.is_dir():
+            continue
+        cache_ir = cache_build / "ir"
+        dst_build = Path(desc["lake_dir"]) / "build"
+        dst_lib_root = dst_build / "lib"
+        dst_ir_root = dst_build / "ir"
+        pkg_mods = 0
+        for dirpath, _dirnames, filenames in os.walk(cache_lib):
+            fn_set = set(filenames)
+            cur_dir = Path(dirpath)
+            rel_dir = cur_dir.relative_to(cache_lib)
+            for fn in filenames:
+                if not fn.endswith(".trace") or fn.startswith(".tmp_"):
+                    continue
+                stem = fn[:-6]
+                if not stem or f"{stem}.olean" not in fn_set:
+                    continue
+                dst_lib_dir = dst_lib_root / rel_dir
+                dst_lib_dir.mkdir(parents=True, exist_ok=True)
+                linked_any = False
+                for suf in _DEP_BUILD_LIB_SUFFIXES:
+                    cand_name = stem + suf
+                    if cand_name not in fn_set:
+                        continue
+                    src_f = cur_dir / cand_name
+                    dst_f = dst_lib_dir / cand_name
+                    if dst_f.exists() or dst_f.is_symlink():
+                        continue
+                    try:
+                        if link_mode == "symlink":
+                            os.symlink(src_f, dst_f)
+                        else:
+                            shutil.copy2(src_f, dst_f)
+                        stats["seeded_files"] += 1
+                        linked_any = True
+                    except OSError:
+                        pass
+                ir_rel = _ir_rel_dir_from_lib_rel(rel_dir)
+                src_ir_dir = cache_ir / ir_rel
+                if src_ir_dir.is_dir():
+                    for suf in _DEP_BUILD_IR_SUFFIXES:
+                        src_ir_f = src_ir_dir / (stem + suf)
+                        if not src_ir_f.is_file():
+                            continue
+                        dst_ir_dir = dst_ir_root / ir_rel
+                        dst_ir_dir.mkdir(parents=True, exist_ok=True)
+                        dst_ir_f = dst_ir_dir / (stem + suf)
+                        if dst_ir_f.exists() or dst_ir_f.is_symlink():
+                            continue
+                        try:
+                            if link_mode == "symlink":
+                                os.symlink(src_ir_f, dst_ir_f)
+                            else:
+                                shutil.copy2(src_ir_f, dst_ir_f)
+                            stats["seeded_files"] += 1
+                        except OSError:
+                            pass
+                if linked_any:
+                    pkg_mods += 1
+                    stats["seeded_modules"] += 1
+        if pkg_mods > 0:
+            stats["packages_hit"] += 1
+    return descriptors, stats
+
+
+def _atomic_copy_cache_file(src: Path, dst: Path, *, normalize_hash: bool = False) -> bool:
+    """Atomically publish a freshly built artifact file into the shared NVMe dep build cache."""
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    tmp = dst.parent / f".tmp_{os.getpid()}_{threading.get_ident()}_{dst.name}"
+    try:
+        if normalize_hash:
+            raw = src.read_text(encoding="utf-8", errors="ignore").strip()
+            if _SHORT_HEX_HASH_RE.match(raw):
+                tmp.write_text(raw.zfill(16), encoding="utf-8")
+            else:
+                shutil.copy2(src, tmp)
+        else:
+            shutil.copy2(src, tmp)
+        os.replace(tmp, dst)
+        return True
+    except OSError:
+        try:
+            tmp.unlink(missing_ok=True)
+        except OSError:
+            pass
+        return False
+
+
+def harvest_dep_build_cache(dep_descriptors: list[dict[str, Any]]) -> dict[str, int]:
+    """Atomically harvest newly kernel-compiled dependency modules into the local NVMe dep cache.
+
+    Writes `.olean`/`.ilean`/`.ir`/`.c` and `.hash` files first, then atomically publishes
+    `.trace` LAST as the lock-free commit marker so concurrent workers never observe half-written
+    modules. Skips symlinked files (already served from the cache).
+    """
+    stats = {"harvested_modules": 0, "harvested_files": 0, "skipped_existing": 0}
+    for desc in dep_descriptors:
+        src_build = Path(desc["lake_dir"]) / "build"
+        src_lib = src_build / "lib"
+        if not src_lib.is_dir():
+            continue
+        src_ir = src_build / "ir"
+        cache_build = Path(desc["cache_dir"]) / "build"
+        cache_lib = cache_build / "lib"
+        cache_ir = cache_build / "ir"
+
+        for dirpath, _dirnames, filenames in os.walk(src_lib):
+            fn_set = set(filenames)
+            cur_dir = Path(dirpath)
+            rel_dir = cur_dir.relative_to(src_lib)
+            for fn in filenames:
+                if not fn.endswith(".olean"):
+                    continue
+                olean_p = cur_dir / fn
+                if olean_p.is_symlink():
+                    continue
+                stem = fn[:-6]
+                trace_name = f"{stem}.trace"
+                if trace_name not in fn_set:
+                    continue
+                trace_p = cur_dir / trace_name
+                if trace_p.is_symlink() or not trace_p.is_file():
+                    continue
+
+                dst_lib_dir = cache_lib / rel_dir
+                dst_trace = dst_lib_dir / trace_name
+                if dst_trace.is_file() and (dst_lib_dir / fn).is_file():
+                    stats["skipped_existing"] += 1
+                    continue
+
+                copied_ok = True
+                mod_files = 0
+                for suf in _DEP_BUILD_LIB_SUFFIXES:
+                    if suf == ".trace":
+                        continue
+                    cand_name = stem + suf
+                    if cand_name not in fn_set:
+                        continue
+                    sf = cur_dir / cand_name
+                    if sf.is_symlink() or not sf.is_file():
+                        continue
+                    if _atomic_copy_cache_file(sf, dst_lib_dir / cand_name, normalize_hash=suf.endswith(".hash")):
+                        mod_files += 1
+                    elif suf == ".olean":
+                        copied_ok = False
+                        break
+                if not copied_ok or not (dst_lib_dir / fn).is_file():
+                    continue
+
+                ir_rel = _ir_rel_dir_from_lib_rel(rel_dir)
+                src_ir_dir = src_ir / ir_rel
+                if src_ir_dir.is_dir():
+                    dst_ir_dir = cache_ir / ir_rel
+                    for suf in _DEP_BUILD_IR_SUFFIXES:
+                        sf_ir = src_ir_dir / (stem + suf)
+                        if sf_ir.is_symlink() or not sf_ir.is_file():
+                            continue
+                        if _atomic_copy_cache_file(sf_ir, dst_ir_dir / (stem + suf), normalize_hash=suf.endswith(".hash")):
+                            mod_files += 1
+
+                # Publish `.trace` LAST so concurrent seeders observe an atomic complete module.
+                if _atomic_copy_cache_file(trace_p, dst_trace, normalize_hash=False):
+                    mod_files += 1
+                    stats["harvested_modules"] += 1
+                    stats["harvested_files"] += mod_files
+    return stats
+
+
+def find_uncached_dep_imports(
+    dep_descriptors: list[dict[str, Any]],
+    imported_modules: list[str] | set[str],
+    *,
+    local_modules: set[str],
+) -> list[str]:
+    """Return sorted external dependency modules imported by a project that lack a cached `.olean`."""
+    if not dep_descriptors or not imported_modules:
+        return []
+    candidates: list[str] = []
+    seen: set[str] = set()
+    for raw_mod in imported_modules:
+        mod = str(raw_mod or "").strip()
+        if not mod or mod in seen or mod in local_modules:
+            continue
+        top = mod.split(".", 1)[0]
+        if top in _CORE_IMPORT_PREFIXES:
+            continue
+        seen.add(mod)
+        parts = [p for p in mod.split(".") if p]
+        if not parts:
+            continue
+        rel_lean = Path(*parts).with_suffix(".lean")
+        rel_olean = Path(*parts).with_suffix(".olean")
+        for desc in dep_descriptors:
+            src_root = Path(desc["src_root"])
+            has_src = (
+                (src_root / rel_lean).is_file()
+                or (src_root / "src" / rel_lean).is_file()
+                or (src_root / "lean" / rel_lean).is_file()
+            )
+            if not has_src:
+                continue
+            lake_dir = Path(desc["lake_dir"])
+            has_olean = (
+                (lake_dir / "build" / "lib" / "lean" / rel_olean).is_file()
+                or (lake_dir / "build" / "lib" / rel_olean).is_file()
+            )
+            if not has_olean:
+                candidates.append(mod)
+            break
+    candidates.sort()
+    return candidates
 
 
 def warm_mathlib_pool(
