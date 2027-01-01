@@ -545,6 +545,8 @@ class ProductionGigaLeanRuntime:
         self._domains_bytes = self._encode_json({"domains": self.core.env.domains()})
         self._trending_cache: tuple[float, float, dict[str, Any], frozenset[str]] | None = None
         self._ts_stats_cache: dict[bool, tuple[float, dict[str, Any]]] = {}
+        self._t0_coverage_cache: dict[tuple[str, str, str, int], tuple[float, dict[str, Any]]] = {}
+        self._t0_coverage_lock = threading.Lock()
         self.rate_limiter = TieredRateLimiter()
         self.decl_autosync = DeclAutoSyncManager(self.repo_root, self.core.loogle.db_path)
         self._mcp_info_bytes = self._encode_json(
@@ -747,6 +749,41 @@ class ProductionGigaLeanRuntime:
                 out = dict(fresh)
         out["auto_sync"] = self.decl_autosync.status()
         return out
+
+    def invalidate_t0_coverage_cache(self) -> None:
+        """Clear cached `/api/v1/t0/coverage` snapshots after new T0 receipts land."""
+        with self._t0_coverage_lock:
+            self._t0_coverage_cache.clear()
+
+    def t0_coverage_cached(self, *, top_pools: int = 20) -> dict[str, Any]:
+        """Cache `/api/v1/t0/coverage` in RAM (default 60s TTL) with single-flight locking."""
+        try:
+            ttl = max(0.0, float(os.environ.get("GIGALEAN_T0_COVERAGE_CACHE_TTL_SEC", "60")))
+        except ValueError:
+            ttl = 60.0
+        t3_p = resolve_t3_db_path(self.repo_root)
+        t0_p = resolve_t0_receipts_db_path(self.repo_root, t3_db_path=t3_p)
+        analytics_p = resolve_analytics_db_path(self.repo_root)
+        key = (str(t3_p), str(t0_p), str(analytics_p), int(top_pools))
+
+        now = time.monotonic()
+        if ttl > 0.0:
+            cached = self._t0_coverage_cache.get(key)
+            if cached is not None and (now - cached[0]) < ttl:
+                return dict(cached[1])
+
+        with self._t0_coverage_lock:
+            now = time.monotonic()
+            if ttl > 0.0:
+                cached = self._t0_coverage_cache.get(key)
+                if cached is not None and (now - cached[0]) < ttl:
+                    return dict(cached[1])
+            fresh = query_t0_coverage(t3_p, t0_p, analytics_db_path=analytics_p, top_pools=top_pools)
+            if ttl > 0.0:
+                if len(self._t0_coverage_cache) >= 16:
+                    self._t0_coverage_cache.clear()
+                self._t0_coverage_cache[key] = (time.monotonic(), fresh)
+            return dict(fresh)
 
     def search_fast(
         self,
@@ -1540,6 +1577,8 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                     }
 
                 ingest_res = await asyncio.to_thread(_ingest_batch)
+                if int(ingest_res.get("accepted") or 0) > 0:
+                    runtime.invalidate_t0_coverage_cache()
                 await _send_bytes(send, 200, runtime._encode_json(ingest_res), cache_control=b"no-store")
                 return
 
@@ -1633,6 +1672,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                     persist=bool(payload.get("persist", True)),
                 )
                 if replay_res.get("ok"):
+                    runtime.invalidate_t0_coverage_cache()
                     http_st = 200
                 elif replay_res.get("status") in {"t0_toolchain_missing", "t0_timeout"}:
                     http_st = 503
@@ -2147,12 +2187,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
 
         if path == "/api/v1/t0/coverage":
             top_pools = _clamp_int(q1("top_pools"), 20, 1, 100)
-            t3_p = resolve_t3_db_path(runtime.repo_root)
-            t0_p = resolve_t0_receipts_db_path(runtime.repo_root, t3_db_path=t3_p)
-            analytics_p = resolve_analytics_db_path(runtime.repo_root)
-            cov = await asyncio.to_thread(
-                query_t0_coverage, t3_p, t0_p, analytics_db_path=analytics_p, top_pools=top_pools
-            )
+            cov = await asyncio.to_thread(runtime.t0_coverage_cached, top_pools=top_pools)
             await _send_bytes(
                 send,
                 200,

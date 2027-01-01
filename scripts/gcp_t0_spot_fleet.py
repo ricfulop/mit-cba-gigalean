@@ -298,18 +298,33 @@ def build_spot_create_command(
     return cmd
 
 
-def _fetch_json(url: str, *, timeout_s: float = 20.0) -> dict[str, Any]:
+def _default_http_timeout_s() -> float:
+    raw = (os.environ.get("GIGALEAN_FLEET_HTTP_TIMEOUT_S") or "").strip()
+    if raw:
+        try:
+            return max(5.0, float(raw))
+        except ValueError:
+            pass
+    return 60.0
+
+
+def _fetch_json(url: str, *, timeout_s: float | None = None) -> dict[str, Any]:
+    eff_timeout = _default_http_timeout_s() if timeout_s is None else float(timeout_s)
     req = urllib.request.Request(url, headers={"User-Agent": "gigalean-gcp-spot-fleet/1.0"})
-    with urllib.request.urlopen(req, timeout=timeout_s) as resp:
+    with urllib.request.urlopen(req, timeout=eff_timeout) as resp:
         return json.loads(resp.read().decode("utf-8"))
 
 
-def _load_queue_and_coverage(args: argparse.Namespace) -> tuple[list[dict[str, Any]], dict[str, Any]]:
+def _load_queue_and_coverage(
+    args: argparse.Namespace,
+    *,
+    include_coverage: bool = True,
+) -> tuple[list[dict[str, Any]], dict[str, Any]]:
     if getattr(args, "t3_db", None) is not None or not getattr(args, "api_url", None):
         repo_root = Path(args.root).resolve()
         t3_db = resolve_t3_db_path(repo_root, explicit=getattr(args, "t3_db", None))
         t0_db = resolve_t0_receipts_db_path(repo_root, t3_db_path=t3_db, explicit=getattr(args, "t0_db", None))
-        cov = query_t0_coverage(t3_db, t0_db)
+        cov = query_t0_coverage(t3_db, t0_db) if include_coverage else {}
         queue = select_unverified_t0_work_queue(
             t3_db,
             t0_db,
@@ -319,7 +334,7 @@ def _load_queue_and_coverage(args: argparse.Namespace) -> tuple[list[dict[str, A
         return queue, cov
 
     base = str(args.api_url).rstrip("/")
-    cov = _fetch_json(f"{base}/api/v1/t0/coverage")
+    cov = _fetch_json(f"{base}/api/v1/t0/coverage") if include_coverage else {}
     params = {"limit": "1000"}
     if getattr(args, "toolchain", None):
         params["toolchain"] = str(args.toolchain)
@@ -575,7 +590,7 @@ def main(argv: list[str] | None = None) -> int:
         scale_info: dict[str, Any] | None = None
         plan: dict[str, Any] | None = None
         if args.auto_scale:
-            queue, _cov = _load_queue_and_coverage(args)
+            queue, _cov = _load_queue_and_coverage(args, include_coverage=False)
             unv_cones = sum(int(x.get("unverified_unique_cones") or x.get("unverified_files") or 0) for x in queue)
             scale_info = auto_select_fleet_size(unv_cones, max_vms=args.max_vms)
             vm_count = int(scale_info["recommended_vms"])

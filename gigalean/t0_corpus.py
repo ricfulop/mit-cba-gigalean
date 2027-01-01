@@ -1650,6 +1650,18 @@ def lookup_repos_t0_summary(t3_db_path: Path, t0_db_path: Path, *, ttl_s: float 
     return summary
 
 
+_UNIQUE_ELIGIBLE_CONES_LOCK = threading.Lock()
+_UNIQUE_ELIGIBLE_CONES_CACHE: dict[tuple[Any, ...], int] = {}
+
+
+def _stat_mtime_size(path: Path) -> tuple[int, int]:
+    try:
+        st = path.stat()
+        return int(st.st_mtime_ns), int(st.st_size)
+    except OSError:
+        return 0, 0
+
+
 def query_t0_coverage(
     t3_db_path: Path,
     t0_db_path: Path,
@@ -1784,9 +1796,43 @@ def query_t0_coverage(
             t3_axiom_files = int(agg_t3[4] or 0)
             t3_unsafe_files = int(agg_t3[5] or 0)
             t0_eligible_files = int(agg_t3[6] or 0)
-            unique_eligible_cones = int(
-                conn.execute("SELECT COUNT(DISTINCT cone_sha256) FROM file_t3_audit WHERE t0_eligible = 1").fetchone()[0] or 0
-            )
+
+            t3_meta: dict[str, str] = {}
+            try:
+                t3_meta = {str(k): str(v) for k, v in conn.execute("SELECT key, value FROM meta").fetchall()}
+            except sqlite3.Error:
+                t3_meta = {}
+
+            meta_cones = t3_meta.get("unique_eligible_cones")
+            if meta_cones is not None and meta_cones.isdigit():
+                unique_eligible_cones = int(meta_cones)
+            else:
+                db_sig = _stat_mtime_size(t3_p)
+                wal_sig = _stat_mtime_size(t3_p.with_name(f"{t3_p.name}-wal"))
+                cache_key = (
+                    str(t3_p.resolve()),
+                    t3_audited_repos,
+                    total_audited_files,
+                    t0_eligible_files,
+                    t3_meta.get("updated_at_utc", ""),
+                    db_sig,
+                    wal_sig,
+                )
+                with _UNIQUE_ELIGIBLE_CONES_LOCK:
+                    cached_cones = _UNIQUE_ELIGIBLE_CONES_CACHE.get(cache_key)
+                if cached_cones is not None:
+                    unique_eligible_cones = cached_cones
+                else:
+                    unique_eligible_cones = int(
+                        conn.execute(
+                            "SELECT COUNT(DISTINCT cone_sha256) FROM file_t3_audit WHERE t0_eligible = 1"
+                        ).fetchone()[0]
+                        or 0
+                    )
+                    with _UNIQUE_ELIGIBLE_CONES_LOCK:
+                        if len(_UNIQUE_ELIGIBLE_CONES_CACHE) >= 16:
+                            _UNIQUE_ELIGIBLE_CONES_CACHE.clear()
+                        _UNIQUE_ELIGIBLE_CONES_CACHE[cache_key] = unique_eligible_cones
 
             if has_t0:
                 t0_uri = t0_p.resolve().as_uri() + "?mode=ro"
@@ -1810,62 +1856,81 @@ def query_t0_coverage(
                     t0_verified_eligible_cones = int(jrow[2] or 0)
                     t0_verified_repos = int(jrow[3] or 0)
 
-                    # Count repositories where 100% of t0_eligible_files are T0 verified
-                    t0_fully_verified_repos = int(
-                        conn.execute(
-                            """
-                            SELECT COUNT(*)
-                            FROM (
-                                SELECT
-                                    rs.repo,
-                                    rs.t0_eligible_files,
-                                    COUNT(r.cone_sha256) AS verified_elig
-                                FROM repo_t3_state rs
-                                INNER JOIN file_t3_audit f
-                                    ON f.repo = rs.repo AND f.t0_eligible = 1
-                                LEFT JOIN t0db.t0_cone_receipts r
-                                    ON r.cone_sha256 = f.cone_sha256 AND r.status = 't0_verified'
-                                WHERE rs.t0_eligible_files > 0
-                                GROUP BY rs.repo
-                                HAVING verified_elig >= rs.t0_eligible_files
-                            )
-                            """
-                        ).fetchone()[0]
-                        or 0
+                    # Count repositories where 100% of t0_eligible_files are T0 verified.
+                    # Driving from `t0_cone_receipts` via `idx_file_t3_cone` avoids a full-corpus
+                    # LEFT JOIN scan across millions of unverified `file_t3_audit` rows.
+                    elig_by_repo = {
+                        str(r[0]): int(r[1] or 0)
+                        for r in conn.execute(
+                            "SELECT repo, t0_eligible_files FROM repo_t3_state WHERE t0_eligible_files > 0"
+                        ).fetchall()
+                    }
+                    ver_by_repo = conn.execute(
+                        """
+                        SELECT f.repo, COUNT(*)
+                        FROM file_t3_audit f
+                        INNER JOIN t0db.t0_cone_receipts r
+                            ON r.cone_sha256 = f.cone_sha256
+                           AND r.status = 't0_verified'
+                        WHERE f.t0_eligible = 1
+                        GROUP BY f.repo
+                        """
+                    ).fetchall()
+                    t0_fully_verified_repos = sum(
+                        1
+                        for repo_name, v_cnt in ver_by_repo
+                        if elig_by_repo.get(str(repo_name), 0) > 0 and int(v_cnt or 0) >= elig_by_repo[str(repo_name)]
                     )
 
-                    # Pool-level coverage + readiness
+                    # Pool-level coverage + readiness (split into fast `lake_projects` aggregate +
+                    # receipt-driven verified join to avoid multi-million-row LEFT JOIN scans).
                     ready_keys = {
                         str(r[0])
                         for r in conn.execute("SELECT pool_key FROM t0db.t0_base_pools WHERE status = 'ready'").fetchall()
                     }
-                    pool_rows = conn.execute(
+                    base_pool_rows = conn.execute(
                         """
                         SELECT
-                            COALESCE(lp.lean_toolchain, ''),
-                            COALESCE(lp.mathlib_rev, ''),
-                            COUNT(DISTINCT lp.repo || '::' || lp.project_root),
+                            COALESCE(lean_toolchain, ''),
+                            COALESCE(mathlib_rev, ''),
                             COUNT(*),
-                            COALESCE(SUM(CASE WHEN f.t0_eligible = 1 THEN 1 ELSE 0 END), 0),
-                            COALESCE(SUM(CASE WHEN r.status = 't0_verified' THEN 1 ELSE 0 END), 0)
-                        FROM file_t3_audit f
-                        INNER JOIN lake_projects lp
-                            ON lp.repo = f.repo AND lp.project_root = f.project_root
-                        LEFT JOIN t0db.t0_cone_receipts r
-                            ON r.cone_sha256 = f.cone_sha256 AND r.status = 't0_verified'
-                        WHERE COALESCE(lp.lean_toolchain, '') != ''
-                        GROUP BY COALESCE(lp.lean_toolchain, ''), COALESCE(lp.mathlib_rev, '')
-                        ORDER BY SUM(CASE WHEN f.t0_eligible = 1 THEN 1 ELSE 0 END) DESC, COUNT(*) DESC
+                            COALESCE(SUM(lean_file_count), 0),
+                            COALESCE(SUM(t0_eligible_files), 0)
+                        FROM lake_projects
+                        WHERE COALESCE(lean_toolchain, '') != ''
+                          AND lean_file_count > 0
+                        GROUP BY COALESCE(lean_toolchain, ''), COALESCE(mathlib_rev, '')
+                        ORDER BY SUM(t0_eligible_files) DESC, SUM(lean_file_count) DESC
                         LIMIT ?
                         """,
                         (max(1, min(int(top_pools), 100)),),
                     ).fetchall()
-                    for pr in pool_rows:
+                    ver_pool_map: dict[tuple[str, str], int] = {
+                        (str(r[0] or ""), str(r[1] or "")): int(r[2] or 0)
+                        for r in conn.execute(
+                            """
+                            SELECT
+                                COALESCE(lp.lean_toolchain, ''),
+                                COALESCE(lp.mathlib_rev, ''),
+                                COUNT(*)
+                            FROM t0db.t0_cone_receipts r
+                            INNER JOIN file_t3_audit f
+                                ON f.cone_sha256 = r.cone_sha256
+                            INNER JOIN lake_projects lp
+                                ON lp.repo = f.repo AND lp.project_root = f.project_root
+                            WHERE r.status = 't0_verified'
+                              AND COALESCE(lp.lean_toolchain, '') != ''
+                            GROUP BY COALESCE(lp.lean_toolchain, ''), COALESCE(lp.mathlib_rev, '')
+                            """
+                        ).fetchall()
+                    }
+                    for pr in base_pool_rows:
                         tc = str(pr[0] or "")
-                        mrev = pr[1] or None
+                        mrev_str = str(pr[1] or "")
+                        mrev = mrev_str or None
                         pk = make_pool_key(tc, mrev)
                         elig = int(pr[4] or 0)
-                        ver = int(pr[5] or 0)
+                        ver = int(ver_pool_map.get((tc, mrev_str), 0))
                         top_pools_cov.append(
                             {
                                 "pool_key": pk,

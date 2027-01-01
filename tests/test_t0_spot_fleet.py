@@ -400,3 +400,175 @@ def test_signed_receipt_dedup_and_shared_receipt_asgi_ingest(tmp_path: Path, mon
     for p in captured_payloads:
         assert list(p["shared_receipts"].keys()) == ["b" * 64]
         assert all("receipt" not in item for item in p["receipts"])
+
+
+def test_auto_scale_launch_skips_coverage_endpoint_and_uses_60s_timeout(
+    monkeypatch, capsys
+) -> None:
+    """`launch --auto-scale` must only fetch `/api/v1/t0/queue` (never `/api/v1/t0/coverage`) with >=60s timeout."""
+    seen_urls: list[str] = []
+    seen_timeouts: list[float] = []
+
+    class _FakeResp:
+        def __init__(self, doc: dict) -> None:
+            self._raw = json.dumps(doc).encode("utf-8")
+
+        def read(self) -> bytes:
+            return self._raw
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *_a):
+            return False
+
+    def _fake_urlopen(req, timeout=None):
+        url = req.full_url if hasattr(req, "full_url") else str(req)
+        seen_urls.append(url)
+        seen_timeouts.append(float(timeout or 0.0))
+        assert "/api/v1/t0/coverage" not in url, f"launch --auto-scale must not fetch /api/v1/t0/coverage: {url}"
+        return _FakeResp(
+            {
+                "count": 1,
+                "queue": [
+                    {
+                        "repo": "org/a",
+                        "project_root": "",
+                        "pool_key": "leanprover/lean4:v4.37.1|rev1",
+                        "lean_toolchain": "leanprover/lean4:v4.37.1",
+                        "mathlib_rev": "rev1",
+                        "unverified_files": 5000,
+                        "unverified_unique_cones": 5000,
+                    }
+                ],
+            }
+        )
+
+    monkeypatch.delenv("GIGALEAN_FLEET_HTTP_TIMEOUT_S", raising=False)
+    monkeypatch.setattr(spot_fleet.urllib.request, "urlopen", _fake_urlopen)
+    monkeypatch.setattr(spot_fleet, "_list_active_spot_vms", lambda *_a, **_kw: ([], None))
+
+    rc = spot_fleet.main(
+        [
+            "launch",
+            "--auto-scale",
+            "--dry-run",
+            "--max-vms",
+            "4",
+            "--project",
+            "demo-proj",
+            "--api-url",
+            "https://api.gigalean.org",
+            "--turbo-lean-gcs",
+            "gs://demo-bucket/bin/turbo-lean",
+        ]
+    )
+    assert rc == 0
+    out = json.loads(capsys.readouterr().out)
+    assert out["dry_run"] is True
+    assert out["vm_count"] == 1
+    assert len(seen_urls) == 1
+    assert "/api/v1/t0/queue?" in seen_urls[0]
+    assert seen_timeouts[0] >= 60.0
+
+
+def test_t0_coverage_ttl_cache_and_invalidation_on_receipt_push(tmp_path: Path, monkeypatch) -> None:
+    """`/api/v1/t0/coverage` serves cached responses within TTL and invalidates on `POST /api/v1/t0/receipts`."""
+    import gigalean.asgi_app as asgi_mod
+
+    t3_db = tmp_path / "gigalean_t3_audit.db"
+    t0_db = tmp_path / "gigalean_t0_receipts.db"
+    init_t3_audit_db(t3_db)
+    init_t0_receipts_db(t0_db)
+
+    rdir = tmp_path / "repo_cov"
+    rdir.mkdir()
+    (rdir / "lean-toolchain").write_text("leanprover/lean4:v4.37.1\n", encoding="utf-8")
+    (rdir / "lakefile.toml").write_text('name = "cov"\n[[lean_lib]]\nname = "Cov"\n', encoding="utf-8")
+    (rdir / "Cov.lean").write_text("theorem cov_ok : 1 = 1 := rfl\n", encoding="utf-8")
+    rep = audit_repo_directory(rdir, full_name="demo/cov", head_sha="c" * 40)
+    upsert_repo_t3_audit(t3_db, rep)
+
+    monkeypatch.setenv("GIGALEAN_T3_DB", str(t3_db))
+    monkeypatch.setenv("GIGALEAN_T0_RECEIPTS_DB", str(t0_db))
+    monkeypatch.setenv("GIGALEAN_T0_WORKER_KEYS", "cache-test-key")
+    monkeypatch.setenv("GIGALEAN_T0_VERIFY_SIGNATURES", "0")
+    monkeypatch.setenv("GIGALEAN_T0_COVERAGE_CACHE_TTL_SEC", "60")
+    monkeypatch.setenv("GIGALEAN_RATE_LIMIT_ENABLED", "0")
+
+    calls = 0
+    orig_query = asgi_mod.query_t0_coverage
+
+    def _counting_query(*a, **kw):
+        nonlocal calls
+        calls += 1
+        return orig_query(*a, **kw)
+
+    monkeypatch.setattr(asgi_mod, "query_t0_coverage", _counting_query)
+    app = create_asgi_app(REPO_ROOT)
+
+    st1, d1 = _run_asgi_get(app, "/api/v1/t0/coverage")
+    st2, d2 = _run_asgi_get(app, "/api/v1/t0/coverage")
+    assert st1 == 200 and st2 == 200
+    assert d1["t0_verified_files"] == 0
+    assert d2["t0_verified_files"] == 0
+    assert calls == 1, f"expected 1 query_t0_coverage call across 2 cached GETs, got {calls}"
+
+    # Push a valid verified receipt -> must invalidate TTL cache immediately!
+    cone_hash = rep["files"][0]["cone_sha256"]
+    src_hash = rep["files"][0]["source_sha256"]
+    payload_bytes = json.dumps(
+        {
+            "receipts": [
+                {
+                    "cone_sha256": cone_hash,
+                    "source_sha256": src_hash,
+                    "lean_toolchain": "leanprover/lean4:v4.37.1",
+                    "allowed_axioms": ["propext", "Classical.choice", "Quot.sound"],
+                    "receipt": {
+                        "receipt_blake3": "d" * 64,
+                        "ed25519_pubkey": "p" * 64,
+                        "ed25519_signature": "s" * 128,
+                        "forbidden_constructs_found": 0,
+                        "lean_toolchain": "leanprover/lean4:v4.37.1",
+                        "allowed_axioms": ["propext", "Classical.choice", "Quot.sound"],
+                        "per_file_interfaces": {"Cov.lean": "a" * 64},
+                    },
+                    "provenance": {"repo": "demo/cov", "path": "Cov.lean", "head_sha": "c" * 40},
+                }
+            ]
+        }
+    ).encode("utf-8")
+
+    sent: list[dict] = []
+
+    async def receive():
+        return {"type": "http.request", "body": payload_bytes, "more_body": False}
+
+    async def send(msg):
+        sent.append(msg)
+
+    scope = {
+        "type": "http",
+        "method": "POST",
+        "path": "/api/v1/t0/receipts",
+        "query_string": b"",
+        "headers": [
+            (b"content-type", b"application/json"),
+            (b"x-gigalean-key", b"cache-test-key"),
+        ],
+    }
+    asyncio.run(app(scope, receive, send))
+    st_post = next(m["status"] for m in sent if m["type"] == "http.response.start")
+    assert st_post == 200
+    post_body = json.loads(b"".join(m.get("body", b"") for m in sent if m["type"] == "http.response.body").decode("utf-8"))
+    assert post_body["ok"] is True
+    assert post_body["accepted"] == 1
+    assert post_body["rejected"] == 0
+
+    st3, d3 = _run_asgi_get(app, "/api/v1/t0/coverage")
+    assert st3 == 200
+    assert d3["t0_verified_files"] == 1
+    assert d3["t0_fully_verified_repos"] == 1
+    assert d3["unique_eligible_cones"] == 1
+    assert calls == 2
