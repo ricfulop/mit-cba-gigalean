@@ -304,4 +304,25 @@ def test_build_spot_create_command_wave2_metadata(tmp_path: Path) -> None:
     assert "GIGALEAN_TIMEOUT_S=28800" in meta_arg
     assert "GIGALEAN_BUILD_CHUNK_SIZE=256" in meta_arg
     assert "GIGALEAN_CONCURRENCY=1" in meta_arg
-    assert cmd.count("--local-ssd=interface=NVME") == 4
+    assert cmd.count("--local-ssd=interface=NVME") == 8
+
+
+def test_symlink_pkg_with_writable_lake_subdir(tmp_path: Path) -> None:
+    from gigalean.t0_pools import _symlink_pkg_with_writable_lake
+
+    src = tmp_path / "pkg_cache_oai"
+    (src / ".git").mkdir(parents=True)
+    (src / ".git" / "config").write_text("[core]\n", encoding="utf-8")
+    (src / "lean" / "OAI").mkdir(parents=True)
+    (src / "lean" / "OAI" / "Main.lean").write_text("theorem x : True := trivial\n", encoding="utf-8")
+    (src / "lean" / ".lake").mkdir(parents=True)
+    (src / "README.md").write_text("hi\n", encoding="utf-8")
+
+    dst = tmp_path / "proj_pkg_oai"
+    _symlink_pkg_with_writable_lake(src, dst, sub_dir="lean")
+
+    assert (dst / ".lake").is_dir() and not (dst / ".lake").is_symlink()
+    assert (dst / "lean").is_dir() and not (dst / "lean").is_symlink()
+    assert (dst / "lean" / ".lake").is_dir() and not (dst / "lean" / ".lake").is_symlink()
+    assert (dst / "lean" / "OAI").is_symlink()
+    assert (dst / "README.md").is_symlink()

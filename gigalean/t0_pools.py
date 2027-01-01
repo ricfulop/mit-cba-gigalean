@@ -1187,34 +1187,58 @@ def _symlink_pkg_with_writable_git(src_pkg: Path, dst_pkg: Path) -> None:
             os.symlink(entry, dst_e)
 
 
-def _symlink_pkg_with_writable_lake(src_pkg: Path, dst_pkg: Path) -> None:
+def _symlink_pkg_with_writable_lake(
+    src_pkg: Path,
+    dst_pkg: Path,
+    *,
+    sub_dir: str | None = None,
+) -> None:
     """Create a ~1 ms zero-copy symlinked package dir for prefetched source repos with writable `.git` and `.lake`.
 
     Used for huge prefetched git dependencies (e.g. `PaperLib` 85K files, `TauCeti` 34K files,
     `cslib-frontier` 14K files) inside Lane 2 offline `bwrap`: keeps immutable source trees as
     single top-level symlinks into `pkg_cache_dir` while giving `.git/{config,HEAD,FETCH_HEAD}`
     tiny writable copies and `.lake/` a fresh writable workspace directory.
+
+    When `sub_dir` is specified (e.g. `lake-manifest.json` `"subDir": "lean"` for `OAI` or
+    `"third_party/..."`), materializes only the path components along `sub_dir` as writable
+    directories with a fresh writable `<sub_dir>/.lake/` so Lake never hits EROFS writing into
+    the read-only `/scratch/pkg-cache` bind mount.
     """
-    dst_pkg.mkdir(parents=True, exist_ok=True)
-    for entry in sorted(src_pkg.iterdir()):
-        if entry.name in (POOL_SNAPSHOTS_DIRNAME, ".gigalean_ready", ".lake"):
-            continue
-        dst_e = dst_pkg / entry.name
-        if dst_e.exists() or dst_e.is_symlink():
-            continue
-        if entry.name == ".git" and entry.is_dir():
-            dst_e.mkdir(parents=True, exist_ok=True)
-            for g_entry in sorted(entry.iterdir()):
-                dst_g = dst_e / g_entry.name
-                if dst_g.exists() or dst_g.is_symlink():
-                    continue
-                if g_entry.name in ("config", "HEAD", "FETCH_HEAD") and g_entry.is_file():
-                    shutil.copy2(g_entry, dst_g)
-                else:
-                    os.symlink(g_entry, dst_g)
-        else:
-            os.symlink(entry, dst_e)
-    (dst_pkg / ".lake").mkdir(parents=True, exist_ok=True)
+    sub_parts: tuple[str, ...] = ()
+    if sub_dir:
+        cleaned = str(sub_dir).replace("\\", "/").strip("/")
+        raw_parts = [p for p in cleaned.split("/") if p and p not in (".", "..")]
+        if raw_parts:
+            sub_parts = tuple(raw_parts)
+
+    def _link_level(cur_src: Path, cur_dst: Path, remaining_sub: tuple[str, ...], *, is_root: bool) -> None:
+        cur_dst.mkdir(parents=True, exist_ok=True)
+        next_sub = remaining_sub[0] if remaining_sub else None
+        for entry in sorted(cur_src.iterdir()):
+            if entry.name in (POOL_SNAPSHOTS_DIRNAME, ".gigalean_ready", ".lake"):
+                continue
+            dst_e = cur_dst / entry.name
+            if dst_e.exists() or dst_e.is_symlink():
+                continue
+            if is_root and entry.name == ".git" and entry.is_dir():
+                dst_e.mkdir(parents=True, exist_ok=True)
+                for g_entry in sorted(entry.iterdir()):
+                    dst_g = dst_e / g_entry.name
+                    if dst_g.exists() or dst_g.is_symlink():
+                        continue
+                    if g_entry.name in ("config", "HEAD", "FETCH_HEAD") and g_entry.is_file():
+                        shutil.copy2(g_entry, dst_g)
+                    else:
+                        os.symlink(g_entry, dst_g)
+            elif next_sub is not None and entry.name == next_sub and entry.is_dir():
+                _link_level(entry, dst_e, remaining_sub[1:], is_root=False)
+            else:
+                os.symlink(entry, dst_e)
+        if is_root or not remaining_sub:
+            (cur_dst / ".lake").mkdir(parents=True, exist_ok=True)
+
+    _link_level(src_pkg, dst_pkg, sub_parts, is_root=True)
 
 
 def _normalize_git_cache_url(url: str) -> str:
@@ -1648,7 +1672,8 @@ def prefetch_manifest_packages(
             if link_mode == "symlink":
                 os.symlink(cached_dir, dst_pkg)
             elif link_mode == "symlink_src":
-                _symlink_pkg_with_writable_lake(cached_dir, dst_pkg)
+                sub_dir_val = str(pkg.get("subDir") or "").strip() or None
+                _symlink_pkg_with_writable_lake(cached_dir, dst_pkg, sub_dir=sub_dir_val)
             elif not _cp_hardlink_dir(cached_dir, dst_pkg):
                 shutil.rmtree(dst_pkg, ignore_errors=True)
                 shutil.copytree(cached_dir, dst_pkg, symlinks=True)
