@@ -70,7 +70,7 @@ T0_RECEIPTS_SCHEMA_VERSION = 1
 
 # Bump whenever a systemic verifier/pool-seeding fix ships so previously failed
 # `(repo, project_root, head_sha)` runs automatically re-enter the queue once.
-T0_VERIFIER_STRATEGY_VERSION = "v3-chunked-lane2"
+T0_VERIFIER_STRATEGY_VERSION = "v4-hash-norm-memo-audit"
 DEFAULT_FAILED_RETRY_HOURS = 168.0
 DEFAULT_GIANT_PROJECT_FILE_THRESHOLD = 2000
 DEFAULT_LANE2_BUILD_CHUNK_SIZE = 128
@@ -119,9 +119,12 @@ def make_cslib_pool_key(
     return f"{tc}|{mrev}|cslib:{crev}"
 
 
-# Only official upstream Lean 4 releases/RCs may be auto-installed on ephemeral Spot workers.
+# Only official upstream Lean 4 releases/RCs may be auto-installed by default on ephemeral Spot workers.
+# Date-pinned Lean FRO nightlies require explicit `allow_nightlies=True` or `GIGALEAN_ALLOW_OFFICIAL_NIGHTLIES=1`.
 _OFFICIAL_LEAN_TOOLCHAIN_RE = re.compile(r"^leanprover/lean4:v?4\.\d+\.\d+(?:-[A-Za-z0-9.]+)?$")
+_OFFICIAL_LEAN_NIGHTLY_RE = re.compile(r"^leanprover/(?:lean4|lean4-nightly):nightly-\d{4}-\d{2}-\d{2}$")
 _LEAN4_MINOR_RE = re.compile(r"^leanprover/lean4:v?4\.(\d+)\.(\d+)")
+_UNKNOWN_TARGET_RE = re.compile(r"unknown (?:target|module)\s+[`'\"]?([A-Za-z0-9_.\u0080-\uffff-]+)[`'\"]?", re.IGNORECASE)
 _HYGIENE_FAIL_FILE_RE = re.compile(r'\("([^"]+\.lean)",\s*\[')
 _TOOLCHAIN_INSTALL_LOCKS_GUARD = threading.Lock()
 _TOOLCHAIN_INSTALL_LOCKS: dict[str, threading.Lock] = {}
@@ -146,61 +149,69 @@ _LANE1_FALLBACK_MARKERS: tuple[str, ...] = (
     "Unsupported or unsafe Lean option",
 )
 
-# Portable Lean 4 kernel axiom + unsafe auditor executed strictly inside offline bwrap
-# with (trustLevel := 0) and (loadExts := false) so zero untrusted initializers run.
-# Uses `List.foldl` over `NameSet.toList` for compatibility across Lean 4.19..4.38+, and
-# maintains a mathematically sound `cleanConsts` memo (constants already proven to have
-# zero non-standard axioms in their transitive cone) so 100+ module projects audit in O(V+E).
-_LEAN4_KERNEL_AUDIT_SCRIPT = """import Lean
+# Portable Lean 4 kernel axiom + unsafe auditor executed strictly inside offline bwrap.
+# Uses O(V+E) `NameMap (Array Name)` memoization so every imported constant (whether clean or
+# non-standard) is traversed at most once across all 256 modules in a batch, and ignores
+# Lean compiler-generated codegen helpers (`*.ctorIdx._impl`, `*._cstage1`, `*._cstage2`,
+# `*._boxed`) in `unsafeDecls` while still collecting all transitive axioms for every constant.
+_LEAN4_KERNEL_AUDIT_SCRIPT_TEMPLATE = """import Lean
 open Lean
 
-def isStdAxiom (n : Name) : Bool :=
-  n == `propext || n == `Classical.choice || n == `Quot.sound
+def isCompilerAuxUnsafe (n : Name) : Bool :=
+  match n with
+  | .str p s =>
+    s == "_cstage1" || s == "_cstage2" || s == "_boxed" ||
+    (s == "_impl" && match p with | .str _ "ctorIdx" => true | _ => false)
+  | _ => false
 
-partial def collectAxiomsRec (env : Environment) (n : Name)
-    (visited : NameSet) (axioms : NameSet) : (NameSet × NameSet) :=
-  if visited.contains n then (visited, axioms)
-  else
-    let visited := visited.insert n
-    match env.find? n with
-    | none => (visited, axioms)
-    | some (.axiomInfo _) => (visited, axioms.insert n)
-    | some cinfo =>
-      cinfo.getUsedConstantsAsSet.toList.foldl
-        (fun (v, a) u => collectAxiomsRec env u v a)
-        (visited, axioms)
+partial def collectAxiomsMemo (env : Environment) (n : Name)
+    (memo : NameMap (Array Name)) (visiting : NameSet) : (NameMap (Array Name) × Array Name) :=
+  match memo.find? n with
+  | some axs => (memo, axs)
+  | none =>
+    if visiting.contains n then (memo, #[])
+    else
+      let visiting := visiting.insert n
+      match env.find? n with
+      | none => (memo.insert n #[], #[])
+      | some (.axiomInfo _) => (memo.insert n #[n], #[n])
+      | some cinfo =>
+        let (memo, axSet) := cinfo.getUsedConstantsAsSet.toList.foldl
+          (fun (m, acc) u =>
+            let (m, uAxs) := collectAxiomsMemo env u m visiting
+            let acc := uAxs.foldl (fun s a => s.insert a) acc
+            (m, acc))
+          (memo, ({} : NameSet))
+        let arr := axSet.toList.toArray
+        (memo.insert n arr, arr)
 
-def hasNonStdAxiom (axioms : NameSet) : Bool :=
-  axioms.toList.any fun a => !isStdAxiom a
-
-def auditModuleInEnv (env : Environment) (modName : Name) (cleanConsts : NameSet) : IO NameSet := do
+def auditModuleInEnv (env : Environment) (modName : Name) (memo : NameMap (Array Name)) : IO (NameMap (Array Name)) := do
   let some modIdx := env.getModuleIdx? modName | do
     IO.println s!"ERR|{modName}|module_not_found"
-    return cleanConsts
+    return memo
   let mdata := env.header.moduleData[modIdx.toNat]!
-  let mut clean := cleanConsts
+  let mut memo := memo
   let mut modAxioms : NameSet := {}
   let mut declCount : Nat := 0
   let mut unsafeDecls : Array Name := #[]
   for n in mdata.constNames do
     if let some cinfo := env.find? n then
       declCount := declCount + 1
-      if cinfo.isUnsafe then
+      if cinfo.isUnsafe && !isCompilerAuxUnsafe n then
         unsafeDecls := unsafeDecls.push n
-      let (v, a) := collectAxiomsRec env n clean {}
-      for ax in a.toList do
+      let (m, axs) := collectAxiomsMemo env n memo {}
+      memo := m
+      for ax in axs do
         modAxioms := modAxioms.insert ax
-      if !hasNonStdAxiom a then
-        clean := v
   let axStr := ",".intercalate (modAxioms.toList.map toString)
   let uStr := ",".intercalate (unsafeDecls.toList.map toString)
   let impStr := ",".intercalate (mdata.imports.toList.map fun i => toString i.module)
   IO.println s!"OK|{modName}|decls={declCount}|axioms={axStr}|unsafe={uStr}|imports={impStr}"
-  return clean
+  return memo
 
 def auditSingle (modName : Name) : IO Unit := do
   try
-    let env ← importModules #[{ module := modName }] {} (trustLevel := 0) (loadExts := false)
+    let env ← importModules #[{ module := modName }] __IMPORT_OPTS__
     let _ ← auditModuleInEnv env modName {}
   catch e =>
     IO.println s!"ERR|{modName}|{e}"
@@ -212,15 +223,91 @@ def main (args : List String) : IO UInt32 := do
     return 0
   let imports := modNames.toArray.map fun m => { module := m : Import }
   try
-    let env ← importModules imports {} (trustLevel := 0) (loadExts := false)
-    let mut clean : NameSet := {}
+    let env ← importModules imports __IMPORT_OPTS__
+    let mut memo : NameMap (Array Name) := {}
     for m in modNames do
-      clean ← auditModuleInEnv env m clean
+      memo ← auditModuleInEnv env m memo
   catch _ =>
     for m in modNames do
       auditSingle m
   return 0
 """
+
+
+def _lean4_minor_version(toolchain: str | None) -> int | None:
+    if not (toolchain or "").strip():
+        return None
+    tc_norm = normalize_toolchain_id(toolchain)
+    m = _LEAN4_MINOR_RE.match(tc_norm)
+    if m:
+        return int(m.group(1))
+    # Nightly toolchains from 2025+ have loadExts; older 2022-2024 nightlies may not.
+    nm = re.search(r"nightly-(\d{4})-\d{2}-\d{2}$", tc_norm)
+    if nm:
+        return 20 if int(nm.group(1)) >= 2025 else 10
+    return None
+
+
+def _render_kernel_audit_script(toolchain: str | None = None) -> str:
+    """Render `_gigalean_t0_audit.lean` compatible with the project's pinned Lean 4 version."""
+    minor = _lean4_minor_version(toolchain)
+    # `Lean.importModules`'s `(loadExts := false)` parameter was added in Lean 4.18.
+    import_opts = "{} (trustLevel := 0) (loadExts := false)" if (minor is None or minor >= 18) else "{} (trustLevel := 0)"
+    return _LEAN4_KERNEL_AUDIT_SCRIPT_TEMPLATE.replace("__IMPORT_OPTS__", import_opts)
+
+
+_LEAN4_KERNEL_AUDIT_SCRIPT = _render_kernel_audit_script("leanprover/lean4:v4.36.0")
+
+
+def _extract_lake_build_error(stdout: str, stderr: str, *, max_chars: int = 560) -> str:
+    """Extract actionable Lean/Lake error lines without letting local-changes warnings hide stdout errors."""
+    combined = ((stdout or "") + "\n" + (stderr or "")).splitlines()
+    filtered: list[str] = []
+    skip_next_path = False
+    for raw_ln in combined:
+        ln = raw_ln.strip()
+        if not ln:
+            continue
+        if ln.startswith("warning:") and "has local changes" in ln:
+            skip_next_path = True
+            continue
+        if skip_next_path and ("/.lake/packages/" in ln or ln.startswith(".lake/packages/")):
+            skip_next_path = False
+            continue
+        skip_next_path = False
+        filtered.append(ln)
+
+    error_snippets: list[str] = []
+    for i, ln in enumerate(filtered):
+        low = ln.lower()
+        if (
+            ln.startswith("error:")
+            or ln.startswith("✖")
+            or ": error:" in low
+            or "error(" in low
+            or "fatal:" in low
+        ):
+            if ln == "error: build failed" and error_snippets:
+                continue
+            error_snippets.append(ln)
+            if i + 1 < len(filtered) and (
+                filtered[i + 1].startswith("file:") or filtered[i + 1].startswith("fatal:")
+            ):
+                error_snippets.append(filtered[i + 1])
+
+    chosen = "\n".join(error_snippets[-8:]) if error_snippets else "\n".join(filtered[-8:])
+    if len(chosen) > max_chars:
+        chosen = chosen[-max_chars:]
+    return chosen.strip()
+
+
+def _toolchain_nightly_aliases(tc_norm: str) -> list[str]:
+    out = [tc_norm]
+    if tc_norm.startswith("leanprover/lean4:nightly-"):
+        out.append("leanprover/lean4-nightly:" + tc_norm.split(":", 1)[1])
+    elif tc_norm.startswith("leanprover/lean4-nightly:nightly-"):
+        out.append("leanprover/lean4:" + tc_norm.split(":", 1)[1])
+    return out
 
 
 def is_turbo_lean_compatible_toolchain(toolchain: str | None) -> bool:
@@ -616,12 +703,19 @@ def _run_offline_bwrap_command(
             overlay_ctx.cleanup()
 
 
-def is_official_lean_toolchain(toolchain: str | None) -> bool:
+def is_official_lean_toolchain(toolchain: str | None, *, allow_nightlies: bool | None = None) -> bool:
     """Return True iff `toolchain` normalizes to an official `leanprover/lean4:v4.x.y[-rcN]` tag."""
     if not (toolchain or "").strip():
         return False
     tc_norm = normalize_toolchain_id(toolchain)
-    return bool(_OFFICIAL_LEAN_TOOLCHAIN_RE.match(tc_norm))
+    if _OFFICIAL_LEAN_TOOLCHAIN_RE.match(tc_norm):
+        return True
+    eff_nightlies = (
+        bool(allow_nightlies)
+        if allow_nightlies is not None
+        else (os.environ.get("GIGALEAN_ALLOW_OFFICIAL_NIGHTLIES") or "").strip().lower() in ("1", "true", "yes")
+    )
+    return bool(eff_nightlies and _OFFICIAL_LEAN_NIGHTLY_RE.match(tc_norm))
 
 
 def ensure_official_toolchain_installed(
@@ -634,14 +728,17 @@ def ensure_official_toolchain_installed(
     if not is_official_lean_toolchain(tc_norm):
         return False, f"refusing to auto-install non-official toolchain '{tc_norm}'"
 
-    if tc_norm in discover_installed_toolchains():
+    aliases = _toolchain_nightly_aliases(tc_norm)
+    installed_now = set(discover_installed_toolchains())
+    if any(a in installed_now for a in aliases):
         return True, ""
 
     with _TOOLCHAIN_INSTALL_LOCKS_GUARD:
         lock = _TOOLCHAIN_INSTALL_LOCKS.setdefault(tc_norm, threading.Lock())
 
     with lock:
-        if tc_norm in discover_installed_toolchains():
+        installed_now = set(discover_installed_toolchains())
+        if any(a in installed_now for a in aliases):
             return True, ""
         try:
             proc = subprocess.run(
@@ -658,7 +755,8 @@ def ensure_official_toolchain_installed(
         if proc.returncode != 0:
             detail = (proc.stderr or proc.stdout).strip()[-300:]
             return False, f"elan toolchain install {tc_norm} failed: {detail}"
-        if tc_norm not in discover_installed_toolchains():
+        installed_after = set(discover_installed_toolchains())
+        if not any(a in installed_after for a in aliases):
             return False, f"toolchain '{tc_norm}' still absent after elan install"
         return True, ""
 
@@ -2707,7 +2805,7 @@ def verify_lake_project_t0(
             error_summary="project missing lean-toolchain",
         )
     installed_tcs = discover_installed_toolchains()
-    if tc_norm not in installed_tcs:
+    if not any(a in installed_tcs for a in _toolchain_nightly_aliases(tc_norm)):
         if auto_install_toolchains:
             inst_ok, inst_err = ensure_official_toolchain_installed(tc_norm, timeout_s=min(300.0, timeout_s))
             if not inst_ok:
@@ -2814,7 +2912,7 @@ def verify_lake_project_t0(
             proj_dir,
             root_p,
             link_mode="hardlink",
-            timeout_s=min(120.0, timeout_s),
+            timeout_s=min(240.0, timeout_s),
         )
 
         # Collect target modules for uncached eligible files in bottom-up topological order
@@ -2824,13 +2922,30 @@ def verify_lake_project_t0(
             uncached_eligible,
             key=lambda f: (int(f.get("cone_depth") or 0), str(f.get("module_name") or ""), str(f.get("path") or "")),
         )
-        target_mods: list[str] = []
+        all_target_mods: list[str] = []
         seen_mods: set[str] = set()
         for f in ordered_uncached:
             mn = str(f.get("module_name") or "").strip()
             if mn and mn not in seen_mods:
                 seen_mods.add(mn)
-                target_mods.append(mn)
+                all_target_mods.append(mn)
+
+        # Filter out non-library helper scripts (e.g. `scripts.PrintAxioms`, `Check`) when `lakefile`
+        # declared explicit `lib_roots` so one undeclared script never aborts the entire `lake build`.
+        declared_roots = [
+            str(r).strip().strip("«»").strip()
+            for r in (proj_meta.get("lib_roots") or [])
+            if str(r).strip()
+        ]
+        if declared_roots and all_target_mods:
+            root_filtered = [
+                mn
+                for mn in all_target_mods
+                if any(mn == r or mn.startswith(r + ".") for r in declared_roots)
+            ]
+            target_mods = root_filtered if root_filtered else all_target_mods
+        else:
+            target_mods = all_target_mods
 
         if build_chunk_size is not None:
             eff_chunk_size = max(1, int(build_chunk_size))
@@ -2885,6 +3000,13 @@ def verify_lake_project_t0(
             low = out_txt.lower()
             return "unknown target" in low or "unknown module" in low or "unknown package" in low
 
+        def _extract_unknown_targets(out_txt: str) -> set[str]:
+            return {m.group(1).strip() for m in _UNKNOWN_TARGET_RE.finditer(out_txt or "") if m.group(1).strip()}
+
+        def _needs_reconfigure_err(out_txt: str) -> bool:
+            low = (out_txt or "").lower()
+            return "compiled configuration is invalid" in low and "-r" in low
+
         # Execute offline `lake build --offline <mods>` inside strict bwrap --unshare-all.
         # For large/giant projects (> eff_chunk_size targets), run topological bottom-up batches
         # with reserved audit time so giant repos verify incrementally instead of hitting E2BIG/timeout.
@@ -2928,10 +3050,31 @@ def verify_lake_project_t0(
                         snapshot_stats_out=snap_stats if active_snapshots else None,
                     )
                     combined_out = (build_proc.stderr or "") + "\n" + (build_proc.stdout or "")
+                elif build_proc.returncode != 0 and _needs_reconfigure_err(combined_out):
+                    eff_build_cmd = ["lake", "build", "-R", *eff_build_cmd[2:]]
+                    remaining_s = max(20.0, timeout_s - (time.perf_counter() - t_start))
+                    build_proc = _run_offline_bwrap_command(
+                        eff_build_cmd,
+                        proj_dir=proj_dir,
+                        bwrap_ok=bwrap_ok,
+                        elan_home=elan_home,
+                        lean_num_threads=lean_num_threads,
+                        timeout_s=remaining_s,
+                        toolchain=tc_norm,
+                        header_snapshots=active_snapshots or None,
+                        snapshot_stats_out=snap_stats if active_snapshots else None,
+                    )
+                    combined_out = (build_proc.stderr or "") + "\n" + (build_proc.stdout or "")
                 elif build_proc.returncode != 0 and target_mods and _is_unknown_target_err(combined_out):
-                    # Custom lakefile targets/srcDir mismatch: build default package targets offline
+                    # Strip any unknown non-library targets (or fall back to default targets) and retry
                     if not any(_locate_built_olean(proj_dir, m) is not None for m in target_mods):
-                        eff_build_cmd = ["lake", "build", "--offline"]
+                        bad_targets = _extract_unknown_targets(combined_out)
+                        kept_mods = [m for m in target_mods if m not in bad_targets] if bad_targets else []
+                        eff_build_cmd = (
+                            ["lake", "build", "--offline", *kept_mods]
+                            if (kept_mods and len(kept_mods) < len(target_mods))
+                            else ["lake", "build", "--offline"]
+                        )
                         remaining_s = max(20.0, timeout_s - (time.perf_counter() - t_start))
                         build_proc = _run_offline_bwrap_command(
                             eff_build_cmd,
@@ -3022,22 +3165,53 @@ def verify_lake_project_t0(
                         )
                         build_proc = c_proc
                         c_out = (c_proc.stderr or "") + "\n" + (c_proc.stdout or "")
-                    elif c_proc.returncode != 0 and chunk_off == 0 and _is_unknown_target_err(c_out):
+                    elif c_proc.returncode != 0 and _needs_reconfigure_err(c_out):
+                        rem_retry = max(10.0, build_deadline - time.perf_counter())
+                        c_proc = _run_offline_bwrap_command(
+                            ["lake", "build", "-R", *(["--offline"] if use_offline_flag else []), *pending_chunk],
+                            proj_dir=proj_dir,
+                            bwrap_ok=bwrap_ok,
+                            elan_home=elan_home,
+                            lean_num_threads=lean_num_threads,
+                            timeout_s=rem_retry,
+                            toolchain=tc_norm,
+                            header_snapshots=(active_snapshots if use_snaps_chunk else None),
+                            snapshot_stats_out=(snap_stats if use_snaps_chunk else None),
+                        )
+                        build_proc = c_proc
+                        c_out = (c_proc.stderr or "") + "\n" + (c_proc.stdout or "")
+                    elif c_proc.returncode != 0 and _is_unknown_target_err(c_out):
                         if not any(_locate_built_olean(proj_dir, m) is not None for m in pending_chunk):
+                            bad_targets = _extract_unknown_targets(c_out)
+                            kept_chunk = [m for m in pending_chunk if m not in bad_targets] if bad_targets else []
                             rem_retry = max(10.0, build_deadline - time.perf_counter())
-                            c_proc = _run_offline_bwrap_command(
-                                ["lake", "build", *(["--offline"] if use_offline_flag else [])],
-                                proj_dir=proj_dir,
-                                bwrap_ok=bwrap_ok,
-                                elan_home=elan_home,
-                                lean_num_threads=lean_num_threads,
-                                timeout_s=rem_retry,
-                                toolchain=tc_norm,
-                                header_snapshots=(active_snapshots if use_snaps_chunk else None),
-                                snapshot_stats_out=(snap_stats if use_snaps_chunk else None),
-                            )
-                            build_proc = c_proc
-                            break
+                            if kept_chunk and len(kept_chunk) < len(pending_chunk):
+                                c_proc = _run_offline_bwrap_command(
+                                    ["lake", "build", *(["--offline"] if use_offline_flag else []), *kept_chunk],
+                                    proj_dir=proj_dir,
+                                    bwrap_ok=bwrap_ok,
+                                    elan_home=elan_home,
+                                    lean_num_threads=lean_num_threads,
+                                    timeout_s=rem_retry,
+                                    toolchain=tc_norm,
+                                    header_snapshots=(active_snapshots if use_snaps_chunk else None),
+                                    snapshot_stats_out=(snap_stats if use_snaps_chunk else None),
+                                )
+                                build_proc = c_proc
+                            elif chunk_off == 0:
+                                c_proc = _run_offline_bwrap_command(
+                                    ["lake", "build", *(["--offline"] if use_offline_flag else [])],
+                                    proj_dir=proj_dir,
+                                    bwrap_ok=bwrap_ok,
+                                    elan_home=elan_home,
+                                    lean_num_threads=lean_num_threads,
+                                    timeout_s=rem_retry,
+                                    toolchain=tc_norm,
+                                    header_snapshots=(active_snapshots if use_snaps_chunk else None),
+                                    snapshot_stats_out=(snap_stats if use_snaps_chunk else None),
+                                )
+                                build_proc = c_proc
+                                break
 
                     if (
                         use_snaps_chunk
@@ -3098,7 +3272,7 @@ def verify_lake_project_t0(
             else:
                 raw_err = ""
                 if build_proc is not None:
-                    raw_err = (build_proc.stderr.strip() or build_proc.stdout.strip())[-500:]
+                    raw_err = _extract_lake_build_error(build_proc.stdout, build_proc.stderr, max_chars=520)
                 err_msg = (raw_err or "lane2 lake build produced no .olean outputs")[:600]
                 if fallback_reason and len(err_msg) < 420:
                     err_msg = f"{err_msg} (after lane1 fallback: {fallback_reason[:120]})"
@@ -3142,7 +3316,7 @@ def verify_lake_project_t0(
         audit_results: dict[str, dict[str, Any]] = {}
         audit_err_summary = ""
         try:
-            audit_script.write_text(_LEAN4_KERNEL_AUDIT_SCRIPT, encoding="utf-8")
+            audit_script.write_text(_render_kernel_audit_script(tc_norm), encoding="utf-8")
             audit_batch_sz = max(1, DEFAULT_LANE2_AUDIT_CHUNK_SIZE)
             for a_off in range(0, len(built_mod_names), audit_batch_sz):
                 a_batch = built_mod_names[a_off : a_off + audit_batch_sz]

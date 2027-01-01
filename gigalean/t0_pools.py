@@ -48,6 +48,8 @@ POOL_GCS_CACHE_SCHEMA_VERSION = "v1"
 
 _SAFE_PKG_NAME_RE = re.compile(r"^[A-Za-z0-9_.-]{1,128}$")
 _SAFE_GIT_REV_RE = re.compile(r"^[0-9a-fA-F]{7,40}$")
+_SHORT_HEX_HASH_RE = re.compile(r"^[0-9a-fA-F]{1,15}$")
+_HASH_NORMALIZED_MARKER = ".gigalean_hashes_v1"
 _SAFE_GCS_URI_RE = re.compile(r"^gs://[a-z0-9][a-z0-9._-]{1,220}(/[A-Za-z0-9._/-]+)?$")
 _SAFE_POOL_DIR_NAME_RE = re.compile(r"^[A-Za-z0-9._-]{1,160}$")
 _PKG_FETCH_LOCKS_GUARD = threading.Lock()
@@ -88,9 +90,94 @@ def _cp_hardlink_dir(src_dir: Path, dst_dir: Path) -> bool:
             capture_output=True,
             timeout=120.0,
         )
-        return proc.returncode == 0
+        if proc.returncode == 0:
+            return True
     except Exception:
-        return False
+        pass
+    # Clean up any partial directory created by a failed/cross-device `cp -al` so copytree fallback succeeds.
+    shutil.rmtree(dst_dir, ignore_errors=True)
+    return False
+
+
+def normalize_pool_hash_files(pool_dir: Path, *, force: bool = False) -> dict[str, int]:
+    """Repair upstream Mathlib `lake exe cache get` `.hash` files for read-only `bwrap` mounts.
+
+    Upstream Mathlib cache occasionally writes 14-15 char `.hash` files when a 64-bit hex hash
+    happens to be all decimal digits with leading zeros (e.g. `985716560142465` instead of
+    `0985716560142465`). Lake 5.0's `Hash.ofHex?` requires exactly 16 hex chars, so during
+    `Replaying ...` inside a read-only `--ro-bind / /` bwrap sandbox Lake attempts to rewrite
+    the `.hash` file and crashes with `EROFS: read-only file system (error code: 30)`.
+    """
+    root = Path(pool_dir).resolve()
+    lake_root = root / ".lake"
+    stats = {"scanned": 0, "padded": 0, "touched": 0, "skipped_cached": 0}
+    if not lake_root.is_dir():
+        return stats
+    marker = root / _HASH_NORMALIZED_MARKER
+    if not force and marker.is_file():
+        stats["skipped_cached"] = 1
+        return stats
+
+    skip_dirs = {".git", POOL_SNAPSHOTS_DIRNAME}
+    for dirpath, dirnames, filenames in os.walk(lake_root):
+        dirnames[:] = [d for d in dirnames if d not in skip_dirs]
+        for fn in filenames:
+            if not fn.endswith(".hash"):
+                continue
+            hp = Path(dirpath) / fn
+            if hp.is_symlink():
+                continue
+            stats["scanned"] += 1
+            try:
+                st_h = hp.stat()
+            except OSError:
+                continue
+            art_p = Path(dirpath) / fn[:-5]
+            art_mtime_ns: int | None = None
+            try:
+                if art_p.exists():
+                    art_mtime_ns = art_p.stat().st_mtime_ns
+            except OSError:
+                art_mtime_ns = None
+
+            rewritten = False
+            if 0 < st_h.st_size < 20:
+                try:
+                    raw = hp.read_bytes().strip()
+                    raw_txt = raw.decode("ascii", errors="strict")
+                except Exception:
+                    raw_txt = ""
+                if _SHORT_HEX_HASH_RE.fullmatch(raw_txt):
+                    padded_bytes = raw_txt.lower().zfill(16).encode("ascii")
+                    tmp_p = hp.with_name(f".{fn}.{os.getpid()}.tmp")
+                    try:
+                        tmp_p.write_bytes(padded_bytes)
+                        os.chmod(tmp_p, st_h.st_mode & 0o777)
+                        os.replace(tmp_p, hp)
+                        stats["padded"] += 1
+                        rewritten = True
+                    except OSError:
+                        try:
+                            if tmp_p.exists():
+                                tmp_p.unlink()
+                        except OSError:
+                            pass
+
+            if art_mtime_ns is not None:
+                try:
+                    cur_mtime_ns = hp.stat().st_mtime_ns if rewritten else st_h.st_mtime_ns
+                    if cur_mtime_ns < art_mtime_ns:
+                        new_ns = art_mtime_ns + 1_000_000
+                        os.utime(hp, ns=(new_ns, new_ns))
+                        stats["touched"] += 1
+                except OSError:
+                    pass
+
+    try:
+        marker.write_text(f"scanned={stats['scanned']} padded={stats['padded']} touched={stats['touched']}\n", encoding="utf-8")
+    except OSError:
+        pass
+    return stats
 
 
 def resolve_t0_pools_dir(repo_root: Path | None = None, *, explicit: Path | str | None = None) -> Path:
@@ -1292,7 +1379,10 @@ def prefetch_manifest_packages(
         )
         if not isinstance(pkg, dict):
             continue
-        name = str(pkg.get("name") or raw_item.get("name") or "").strip()
+        raw_name = str(pkg.get("name") or raw_item.get("name") or "").strip()
+        # Lake wraps hyphenated Lean identifiers in French guillemets (`«lean-native»`, `«cslib-frontier»`)
+        # in lake-manifest.json while materializing them on disk without guillemets.
+        name = raw_name.strip("«»").strip()
         if not name or not _SAFE_PKG_NAME_RE.match(name) or name in (".", ".."):
             summary["skipped"] += 1
             continue
@@ -1313,6 +1403,7 @@ def prefetch_manifest_packages(
                 continue
             if not dst_pkg.exists() and not dst_pkg.is_symlink():
                 if not _cp_hardlink_dir(cand, dst_pkg):
+                    shutil.rmtree(dst_pkg, ignore_errors=True)
                     shutil.copytree(cand, dst_pkg, ignore=shutil.ignore_patterns(".git", ".lake"), symlinks=True)
             new_rel = f"{packages_dir_rel}/{name}"
             pkg["dir"] = new_rel
@@ -1341,6 +1432,7 @@ def prefetch_manifest_packages(
                     shutil.rmtree(cached_dir, ignore_errors=True)
                     cached_dir.mkdir(parents=True, exist_ok=True)
                     ok_fetch = True
+                    per_cmd_timeout = min(240.0, max(120.0, float(timeout_s)))
                     for cmd in (
                         ["git", "init", "--quiet"],
                         ["git", "remote", "add", "origin", url],
@@ -1354,7 +1446,7 @@ def prefetch_manifest_packages(
                                 env=git_env,
                                 capture_output=True,
                                 text=True,
-                                timeout=min(90.0, timeout_s),
+                                timeout=per_cmd_timeout,
                             )
                         except subprocess.TimeoutExpired:
                             ok_fetch = False
@@ -1376,6 +1468,7 @@ def prefetch_manifest_packages(
             if link_mode == "symlink":
                 os.symlink(cached_dir, dst_pkg)
             elif not _cp_hardlink_dir(cached_dir, dst_pkg):
+                shutil.rmtree(dst_pkg, ignore_errors=True)
                 shutil.copytree(cached_dir, dst_pkg, symlinks=True)
 
     if manifest_mutated:
@@ -1453,6 +1546,7 @@ def _warm_mathlib_pool_locked(
 
     existing = find_ready_pool_dir(t0_db_path, pools_dir, lean_toolchain=tc_norm, mathlib_rev=mrev)
     if existing is not None:
+        normalize_pool_hash_files(existing)
         snap_info: dict[str, Any] = {}
         if warm_header_snapshots:
             try:
@@ -1505,6 +1599,7 @@ def _warm_mathlib_pool_locked(
             timeout_s=min(600.0, timeout_s),
         )
         if gcs_res.get("hit"):
+            normalize_pool_hash_files(target_dir, force=True)
             if run_seed_oleans:
                 binary = find_turbo_lean_binary()
                 if binary:
@@ -1644,6 +1739,9 @@ def _warm_mathlib_pool_locked(
     oleans, sz = _measure_dir_oleans(target_dir)
     if oleans == 0:
         return _fail("lake exe cache get completed but produced 0 .olean artifacts")
+
+    # 3b. Repair any 14-15 char `.hash` files from upstream `lake exe cache get` before read-only bwrap / GCS upload.
+    normalize_pool_hash_files(target_dir, force=True)
 
     # 4. Best-effort pre-warming of Lean 4.35+ shared header snapshots (`import Mathlib`, `import Mathlib.Tactic`)
     snap_info: dict[str, Any] = {}
@@ -2057,6 +2155,8 @@ def _warm_cslib_pool_locked(
     oleans, sz = _measure_dir_oleans(target_dir / ".lake" / "build")
     if oleans == 0:
         return _fail("lake build Cslib completed but produced 0 .olean artifacts")
+
+    normalize_pool_hash_files(target_dir, force=True)
 
     # 7. Optionally extract kernel-elaborated CSLib types into `compiled_types.db` (best-effort).
     ct_info = _maybe_index_compiled_types(target_dir, crev)

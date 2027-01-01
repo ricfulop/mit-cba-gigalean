@@ -202,14 +202,20 @@ def resolve_toolchain_dir(elan_home: str | None, toolchain: str) -> Path | None:
     tc_root = Path(eff_elan) / "toolchains"
     if not tc_root.is_dir():
         return None
-    direct = tc_root / tc_norm.replace("/", "--").replace(":", "---")
-    if direct.is_dir() and (direct / "bin").is_dir():
-        return direct
+    cand_tcs = [tc_norm]
+    if tc_norm.startswith("leanprover/lean4:nightly-"):
+        cand_tcs.append("leanprover/lean4-nightly:" + tc_norm.split(":", 1)[1])
+    elif tc_norm.startswith("leanprover/lean4-nightly:nightly-"):
+        cand_tcs.append("leanprover/lean4:" + tc_norm.split(":", 1)[1])
+    for cand_tc in cand_tcs:
+        direct = tc_root / cand_tc.replace("/", "--").replace(":", "---")
+        if direct.is_dir() and (direct / "bin").is_dir():
+            return direct
     for entry in tc_root.iterdir():
         if not entry.is_dir() or not (entry / "bin").is_dir():
             continue
         cand_id = normalize_toolchain_id(entry.name.replace("---", ":").replace("--", "/"))
-        if cand_id == tc_norm:
+        if cand_id in cand_tcs:
             return entry
     return None
 
