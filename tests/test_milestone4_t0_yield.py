@@ -269,7 +269,12 @@ def test_symlink_pool_seeding_and_manifest_synthesis(tmp_path: Path) -> None:
     stats = seed_workspace_from_pool(pdir, proj, mode="symlink")
     assert stats["symlinked"] >= 2
     mathlib_dir = proj / ".lake" / "packages" / "mathlib"
-    assert (mathlib_dir / ".lake").is_symlink()
+    assert (mathlib_dir / ".lake").is_dir() and not (mathlib_dir / ".lake").is_symlink()
+    assert (mathlib_dir / ".lake" / "build").is_symlink()
+    # Writable `.lake/config` shim lets Lean 4.27+ Lake cache compiled package configs without EROFS
+    ws_lake_cfg = mathlib_dir / ".lake" / "config" / "mathlib"
+    ws_lake_cfg.write_bytes(b"compiled-lake-cfg")
+    assert not (pdir / ".lake" / "config" / "mathlib").exists()
     assert (proj / ".lake" / "packages" / "batteries" / "Batteries.olean").is_symlink()
     # Writable `.git/config` copy lets Lake rewrite remote URL without mutating the read-only pool
     ws_git_cfg = mathlib_dir / ".git" / "config"

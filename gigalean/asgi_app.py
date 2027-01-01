@@ -68,6 +68,7 @@ from .t0_corpus import (
     query_file_t0,
     query_t0_coverage,
     record_cone_receipts,
+    record_project_runs_batch,
     resolve_t0_receipts_db_path,
     select_unverified_t0_work_queue,
     validate_receipt_soundness,
@@ -1174,7 +1175,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
             norm_path = path.rstrip("/")
             if norm_path == "/api/v1/t0/replay":
                 body_limit = T0_REPLAY_MAX_POST_BYTES
-            elif norm_path in {"/api/v1/t0/receipts", "/api/v1/vbm/register", "/api/v1/vbm/blocks"}:
+            elif norm_path in {"/api/v1/t0/receipts", "/api/v1/t0/project-runs", "/api/v1/vbm/register", "/api/v1/vbm/blocks"}:
                 body_limit = T0_MAX_POST_BYTES
             else:
                 body_limit = MAX_POST_BYTES
@@ -1580,6 +1581,56 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 if int(ingest_res.get("accepted") or 0) > 0:
                     runtime.invalidate_t0_coverage_cache()
                 await _send_bytes(send, 200, runtime._encode_json(ingest_res), cache_control=b"no-store")
+                return
+
+            if norm_path == "/api/v1/t0/project-runs":
+                worker_keys = {
+                    k.strip()
+                    for k in (
+                        os.environ.get("GIGALEAN_T0_WORKER_KEYS", "")
+                        + ","
+                        + os.environ.get("GIGALEAN_API_KEYS", "")
+                    ).split(",")
+                    if k.strip()
+                }
+                presented_key = (header_api_key or req_bearer).strip()
+                if not worker_keys or not presented_key or presented_key not in worker_keys:
+                    await _send_bytes(
+                        send,
+                        401,
+                        runtime._encode_json(
+                            {
+                                "ok": False,
+                                "error": "Unauthorized: valid worker X-GigaLean-Key or Bearer token required for T0 project-run submission.",
+                            }
+                        ),
+                    )
+                    return
+                if not isinstance(payload, dict) or not isinstance(payload.get("runs"), list):
+                    await _send_bytes(
+                        send,
+                        400,
+                        runtime._encode_json({"ok": False, "error": "Expected JSON object with 'runs' list."}),
+                    )
+                    return
+                raw_runs = payload.get("runs") or []
+                if len(raw_runs) > 500:
+                    await _send_bytes(
+                        send,
+                        400,
+                        runtime._encode_json({"ok": False, "error": f"Batch size {len(raw_runs)} exceeds maximum of 500 project runs."}),
+                    )
+                    return
+
+                def _record_runs() -> dict[str, Any]:
+                    t3_p = resolve_t3_db_path(runtime.repo_root)
+                    t0_p = resolve_t0_receipts_db_path(runtime.repo_root, t3_db_path=t3_p)
+                    return record_project_runs_batch(t0_p, raw_runs)
+
+                run_stats = await asyncio.to_thread(_record_runs)
+                if int(run_stats.get("accepted") or 0) > 0:
+                    runtime.invalidate_t0_coverage_cache()
+                await _send_bytes(send, 200, runtime._encode_json({"ok": True, **run_stats}), cache_control=b"no-store")
                 return
 
             if norm_path == "/api/v1/t0/replay":
@@ -2274,6 +2325,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
             priority_lane_q: int | None = None
             if raw_pl is not None and str(raw_pl).strip() != "":
                 priority_lane_q = _clamp_int(raw_pl, 0, 0, 3)
+            skip_failed_q = (q1("include_failed", "false") or "false").lower() not in ("1", "true", "yes")
             t3_p = resolve_t3_db_path(runtime.repo_root)
             t0_p = resolve_t0_receipts_db_path(runtime.repo_root, t3_db_path=t3_p)
             analytics_p = resolve_analytics_db_path(runtime.repo_root)
@@ -2291,6 +2343,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 analytics_db_path=analytics_p,
                 repos_json_path=repos_json_p,
                 priority_lane=priority_lane_q,
+                skip_failed_same_sha=skip_failed_q,
             )
             await _send_bytes(
                 send,

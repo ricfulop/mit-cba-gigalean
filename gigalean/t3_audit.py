@@ -592,8 +592,16 @@ def discover_tree_lake_metadata(
     }
 
 
-def discover_lake_projects(repo_dir: Path) -> tuple[list[dict[str, Any]], set[str]]:
-    """Discover all Lake project roots in a local repository checkout.
+def discover_lake_projects(
+    repo_dir: Path,
+    *,
+    project_root: str | None = None,
+) -> tuple[list[dict[str, Any]], set[str]]:
+    """Discover Lake project roots in a local repository checkout.
+
+    When ``project_root`` is provided as a non-empty relative path (e.g. ``receipts/foo/project``),
+    only walks that subtree (while still inspecting ancestor directories for inherited
+    ``lean-toolchain`` and ``lake-manifest.json`` files), avoiding O(monorepo) walks.
 
     Returns ``(projects, lakefile_lean_rel_paths)`` where each project dict includes:
     ``project_root``, ``lakefile_path``, ``lakefile_kind``, ``package_name``, ``src_dir``,
@@ -602,38 +610,67 @@ def discover_lake_projects(repo_dir: Path) -> tuple[list[dict[str, Any]], set[st
     and ``lakefile_alert``.
     """
     root_p = Path(repo_dir).resolve()
+    scope_pr = _norm_rel_dir(project_root) if project_root else ""
     lakefiles_by_dir: dict[str, dict[str, Path]] = defaultdict(dict)
     toolchains_by_dir: dict[str, tuple[str, str]] = {}
     manifests_by_dir: dict[str, tuple[str, dict[str, Any]]] = {}
     lakefile_lean_paths: set[str] = set()
 
-    for dirpath, dirnames, filenames in os.walk(root_p):
-        dirnames[:] = [d for d in dirnames if d not in _IGNORED_DIR_PARTS]
-        rel_dir = _norm_rel_dir(Path(dirpath).relative_to(root_p).as_posix())
-        for fn in filenames:
-            if fn not in ("lakefile.toml", "lakefile.lean", "lean-toolchain", "lake-manifest.json"):
+    if scope_pr:
+        for anc in _ancestor_dirs(scope_pr):
+            if anc == scope_pr:
                 continue
-            full_p = Path(dirpath) / fn
-            if not full_p.is_file() or full_p.is_symlink():
+            anc_dir = (root_p / anc) if anc else root_p
+            if not anc_dir.is_dir():
                 continue
-            rel_p = f"{rel_dir}/{fn}" if rel_dir else fn
-            if fn in ("lakefile.toml", "lakefile.lean"):
-                lakefiles_by_dir[rel_dir][fn] = full_p
-                if fn == "lakefile.lean":
-                    lakefile_lean_paths.add(rel_p)
-            elif fn == "lean-toolchain":
-                try:
-                    tc = normalize_toolchain_text(full_p.read_text(encoding="utf-8", errors="replace"))
-                except OSError:
-                    tc = None
-                if tc:
-                    toolchains_by_dir[rel_dir] = (rel_p, tc)
-            elif fn == "lake-manifest.json":
-                try:
-                    parsed_m = parse_lake_manifest(full_p.read_text(encoding="utf-8", errors="replace"))
-                except OSError:
-                    parsed_m = {"deps": [], "mathlib_rev": None, "batteries_rev": None, "cslib_rev": None, "manifest_deps_hash": ""}
-                manifests_by_dir[rel_dir] = (rel_p, parsed_m)
+            for fn in ("lean-toolchain", "lake-manifest.json"):
+                full_p = anc_dir / fn
+                if not full_p.is_file() or full_p.is_symlink():
+                    continue
+                rel_p = f"{anc}/{fn}" if anc else fn
+                if fn == "lean-toolchain":
+                    try:
+                        tc = normalize_toolchain_text(full_p.read_text(encoding="utf-8", errors="replace"))
+                    except OSError:
+                        tc = None
+                    if tc:
+                        toolchains_by_dir[anc] = (rel_p, tc)
+                elif fn == "lake-manifest.json":
+                    try:
+                        parsed_m = parse_lake_manifest(full_p.read_text(encoding="utf-8", errors="replace"))
+                    except OSError:
+                        parsed_m = {"deps": [], "mathlib_rev": None, "batteries_rev": None, "cslib_rev": None, "manifest_deps_hash": ""}
+                    manifests_by_dir[anc] = (rel_p, parsed_m)
+
+    walk_root = (root_p / scope_pr) if scope_pr else root_p
+    if walk_root.is_dir():
+        for dirpath, dirnames, filenames in os.walk(walk_root):
+            dirnames[:] = [d for d in dirnames if d not in _IGNORED_DIR_PARTS]
+            rel_dir = _norm_rel_dir(Path(dirpath).relative_to(root_p).as_posix())
+            for fn in filenames:
+                if fn not in ("lakefile.toml", "lakefile.lean", "lean-toolchain", "lake-manifest.json"):
+                    continue
+                full_p = Path(dirpath) / fn
+                if not full_p.is_file() or full_p.is_symlink():
+                    continue
+                rel_p = f"{rel_dir}/{fn}" if rel_dir else fn
+                if fn in ("lakefile.toml", "lakefile.lean"):
+                    lakefiles_by_dir[rel_dir][fn] = full_p
+                    if fn == "lakefile.lean":
+                        lakefile_lean_paths.add(rel_p)
+                elif fn == "lean-toolchain":
+                    try:
+                        tc = normalize_toolchain_text(full_p.read_text(encoding="utf-8", errors="replace"))
+                    except OSError:
+                        tc = None
+                    if tc:
+                        toolchains_by_dir[rel_dir] = (rel_p, tc)
+                elif fn == "lake-manifest.json":
+                    try:
+                        parsed_m = parse_lake_manifest(full_p.read_text(encoding="utf-8", errors="replace"))
+                    except OSError:
+                        parsed_m = {"deps": [], "mathlib_rev": None, "batteries_rev": None, "cslib_rev": None, "manifest_deps_hash": ""}
+                    manifests_by_dir[rel_dir] = (rel_p, parsed_m)
 
     projects: list[dict[str, Any]] = []
     for proj_dir in sorted(lakefiles_by_dir.keys(), key=lambda d: (0 if not d else d.count("/") + 1, d)):
@@ -999,29 +1036,56 @@ def audit_repo_directory(
     full_name: str,
     head_sha: str | None = None,
     lean_files: list[Path] | None = None,
+    project_root: str | None = None,
 ) -> dict[str, Any]:
-    """Run full-repository nested Lake discovery + transitive T3 import-graph audit on a local checkout.
+    """Run nested Lake discovery + transitive T3 import-graph audit on a local checkout.
+
+    When ``project_root`` is provided (e.g. ``""`` for the root Lake project or
+    ``"receipts/foo/project"`` for a monorepo subproject), scopes discovery, file walking,
+    and SCC hashing strictly to that single project while producing bit-for-bit identical
+    per-file ``cone_sha256`` and project metadata as a full-repository audit.
 
     Complexity is strictly O(V + E) time and O(V + E) memory, safe for 100k+ file repositories.
     """
     raw_root_p = Path(repo_dir)
     root_p = raw_root_p.resolve()
     is_core = full_name.lower() in _CORE_COMPILER_LOWER
+    target_pr = _norm_rel_dir(project_root) if project_root is not None else None
 
-    projects, lakefile_lean_paths = discover_lake_projects(root_p)
-    projects_by_root: dict[str, dict[str, Any]] = {p["project_root"]: p for p in projects}
+    all_projects, lakefile_lean_paths = discover_lake_projects(
+        root_p,
+        project_root=target_pr if target_pr else None,
+    )
+    projects_by_root: dict[str, dict[str, Any]] = {p["project_root"]: p for p in all_projects}
     project_roots_set = set(projects_by_root.keys())
+    projects = (
+        [p for p in all_projects if p["project_root"] == target_pr]
+        if target_pr is not None
+        else all_projects
+    )
 
     if lean_files is None:
         discovered_files: list[Path] = []
-        for dirpath, dirnames, filenames in os.walk(root_p):
-            dirnames[:] = [d for d in dirnames if d not in _IGNORED_DIR_PARTS]
-            for fn in filenames:
-                if not fn.endswith(".lean"):
-                    continue
-                fp = Path(dirpath) / fn
-                if fp.is_file() and not fp.is_symlink():
-                    discovered_files.append(fp)
+        walk_root = (root_p / target_pr) if target_pr else root_p
+        if walk_root.is_dir():
+            for dirpath, dirnames, filenames in os.walk(walk_root):
+                rel_dir = _norm_rel_dir(Path(dirpath).relative_to(root_p).as_posix())
+                pruned: list[str] = []
+                for d in dirnames:
+                    if d in _IGNORED_DIR_PARTS:
+                        continue
+                    if target_pr is not None:
+                        child_rel = f"{rel_dir}/{d}" if rel_dir else d
+                        if child_rel in project_roots_set and child_rel != target_pr:
+                            continue
+                    pruned.append(d)
+                dirnames[:] = pruned
+                for fn in filenames:
+                    if not fn.endswith(".lean"):
+                        continue
+                    fp = Path(dirpath) / fn
+                    if fp.is_file() and not fp.is_symlink():
+                        discovered_files.append(fp)
         discovered_files.sort()
     else:
         discovered_files = list(lean_files)
@@ -1047,11 +1111,13 @@ def audit_repo_directory(
         rel = _norm_rel_path(rel_p.as_posix())
         if _is_ignored_path(rel) or rel in lakefile_lean_paths or rel.endswith("/lakefile.lean") or rel == "lakefile.lean":
             continue
+        proj_root = assign_file_to_project(rel, project_roots_set)
+        if target_pr is not None and proj_root != target_pr:
+            continue
         try:
             src = fp.read_text(encoding="utf-8", errors="ignore")
         except OSError:
             continue
-        proj_root = assign_file_to_project(rel, project_roots_set)
         proj = projects_by_root.get(proj_root) if proj_root is not None else None
         mod_name, aliases = derive_module_name(rel, proj)
         info = analyze_lean_file(rel, src, is_core_compiler=is_core)

@@ -20,10 +20,14 @@ from __future__ import annotations
 
 import argparse
 from concurrent.futures import ThreadPoolExecutor, as_completed
+import hashlib
 import json
 import os
 from pathlib import Path
+import re
+import shutil
 import signal
+import socket
 import subprocess
 import sys
 import tempfile
@@ -40,14 +44,16 @@ if _REPO_ROOT_STR in sys.path:
     sys.path.remove(_REPO_ROOT_STR)
 sys.path.insert(0, _REPO_ROOT_STR)
 
-from gigalean.common import read_json
+from gigalean.common import read_json, utcnow_iso
 from gigalean.t0_corpus import (
+    T0_VERIFIER_STRATEGY_VERSION,
     ensure_official_toolchain_installed,
     init_t0_receipts_db,
     make_cslib_pool_key,
     make_pool_key,
     query_cone_receipt,
     query_t0_coverage,
+    record_project_run,
     resolve_t0_receipts_db_path,
     select_unverified_t0_work_queue,
     verify_lake_project_t0,
@@ -85,6 +91,169 @@ def _detect_git_head(local_dir: Path) -> str | None:
     return None
 
 
+_REL_PARENT_DEP_RE = re.compile(r'["\'](\.\./[^"\'\r\n]+)["\']')
+_MUTABLE_LAKE_FILES: frozenset[str] = frozenset(
+    {"lake-manifest.json", "lean-toolchain", "lakefile.toml", "lakefile.lean"}
+)
+_MATERIALIZE_SKIP_DIRS: frozenset[str] = frozenset({".git", ".lake", "build", ".gitmodules"})
+
+
+def _norm_project_root(project_root: str | None) -> str:
+    raw = str(project_root or "").replace("\\", "/").strip("/")
+    if raw in ("", "."):
+        return ""
+    return raw
+
+
+def _detect_relative_parent_deps(repo_dir: Path, project_root: str) -> list[str]:
+    """Find safe in-repo sibling directories referenced via `../...` from `project_root`."""
+    pr = _norm_project_root(project_root)
+    if not pr:
+        return []
+    root_real = repo_dir.resolve()
+    proj_dir = (root_real / pr).resolve()
+    if not proj_dir.is_dir():
+        return []
+
+    raw_refs: list[str] = []
+    manifest_p = proj_dir / "lake-manifest.json"
+    if manifest_p.is_file():
+        try:
+            doc = json.loads(manifest_p.read_text(encoding="utf-8", errors="replace"))
+            for pkg in doc.get("packages") or []:
+                if isinstance(pkg, dict) and str(pkg.get("type") or "").lower() == "path":
+                    dval = str(pkg.get("dir") or "").strip()
+                    if dval.startswith(".."):
+                        raw_refs.append(dval)
+        except Exception:
+            pass
+
+    for lf_name in ("lakefile.toml", "lakefile.lean"):
+        lf_p = proj_dir / lf_name
+        if lf_p.is_file():
+            try:
+                txt = lf_p.read_text(encoding="utf-8", errors="replace")
+                for m in _REL_PARENT_DEP_RE.finditer(txt):
+                    raw_refs.append(m.group(1).strip())
+            except OSError:
+                pass
+
+    resolved: list[str] = []
+    seen: set[str] = set()
+    for ref in raw_refs:
+        cleaned = ref.replace("\\", "/").rstrip("/")
+        if not cleaned:
+            continue
+        try:
+            cand = (proj_dir / cleaned).resolve()
+            rel = cand.relative_to(root_real).as_posix().strip("/")
+        except ValueError:
+            # Blocks escapes outside repository root
+            continue
+        if not rel or rel == "." or rel == pr or rel.startswith(pr + "/"):
+            continue
+        if rel not in seen:
+            seen.add(rel)
+            resolved.append(rel)
+    return resolved
+
+
+def _copy_or_hardlink_tree(
+    src_dir: Path,
+    dst_dir: Path,
+    *,
+    skip_dirs: frozenset[str] = _MATERIALIZE_SKIP_DIRS,
+) -> None:
+    """Materialize `src_dir` into `dst_dir` skipping `.git`/`.lake`, copying mutable Lake metadata."""
+    src_root = src_dir.resolve()
+    dst_root = dst_dir
+    dst_root.mkdir(parents=True, exist_ok=True)
+    for dirpath, dirnames, filenames in os.walk(src_root):
+        dirnames[:] = [d for d in dirnames if d not in skip_dirs]
+        rel = Path(dirpath).relative_to(src_root)
+        out_dir = dst_root / rel
+        out_dir.mkdir(parents=True, exist_ok=True)
+        for fn in filenames:
+            sf = Path(dirpath) / fn
+            df = out_dir / fn
+            if df.exists() or df.is_symlink():
+                continue
+            if sf.is_symlink():
+                try:
+                    os.symlink(os.readlink(sf), df)
+                except OSError:
+                    pass
+                continue
+            if fn in _MUTABLE_LAKE_FILES:
+                shutil.copy2(sf, df)
+                continue
+            try:
+                os.link(sf, df)
+            except OSError:
+                shutil.copy2(sf, df)
+
+
+def materialize_project_workdir(
+    cache_repo_dir: Path,
+    dest_dir: Path,
+    project_root: str,
+    *,
+    extra_rel_dirs: list[str] | None = None,
+) -> None:
+    """Copy/hardlink only the files required for `project_root` into an isolated temp directory."""
+    pr = _norm_project_root(project_root)
+    src_root = cache_repo_dir.resolve()
+    dst_root = dest_dir.resolve()
+    dst_root.mkdir(parents=True, exist_ok=True)
+
+    if not pr:
+        _copy_or_hardlink_tree(src_root, dst_root)
+        return
+
+    # Copy inherited `lean-toolchain` and `lake-manifest.json` from ancestor directories.
+    parts = pr.split("/")
+    anc_dirs = [""] + ["/".join(parts[:i]) for i in range(1, len(parts))]
+    for anc in anc_dirs:
+        s_anc = (src_root / anc) if anc else src_root
+        d_anc = (dst_root / anc) if anc else dst_root
+        for fn in ("lean-toolchain", "lake-manifest.json"):
+            sf = s_anc / fn
+            if sf.is_file() and not sf.is_symlink():
+                d_anc.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(sf, d_anc / fn)
+
+    # Materialize target project subtree itself (skipping `.git` & repo-committed `.lake`).
+    src_proj = src_root / pr
+    if src_proj.is_dir():
+        _copy_or_hardlink_tree(src_proj, dst_root / pr)
+
+    # Materialize any in-repo sibling directories referenced via `../...` path deps.
+    for rel_dep in extra_rel_dirs or []:
+        dep_norm = _norm_project_root(rel_dep)
+        if not dep_norm:
+            continue
+        s_dep = src_root / dep_norm
+        if s_dep.is_dir():
+            _copy_or_hardlink_tree(s_dep, dst_root / dep_norm)
+
+
+def _run_git(cmd: list[str], *, cwd: Path, timeout_s: float) -> tuple[bool, str]:
+    try:
+        proc = subprocess.run(
+            cmd,
+            cwd=str(cwd),
+            capture_output=True,
+            text=True,
+            timeout=timeout_s,
+            env={**os.environ, "GIT_TERMINAL_PROMPT": "0"},
+        )
+    except subprocess.TimeoutExpired:
+        return False, f"git {cmd[1] if len(cmd) > 1 else ''} timed out ({int(timeout_s)}s)"
+    if proc.returncode != 0:
+        return False, (proc.stderr or proc.stdout).strip()[-400:]
+    return True, ""
+
+
 def _clone_full_project_at_sha(
     full_name: str,
     head_sha: str,
@@ -101,20 +270,251 @@ def _clone_full_project_at_sha(
         ["git", "checkout", "--quiet", "--detach", "FETCH_HEAD"],
     )
     for cmd in cmds:
-        try:
-            proc = subprocess.run(
-                cmd,
-                cwd=str(dest_dir),
-                capture_output=True,
-                text=True,
-                timeout=timeout_s,
-                env={**os.environ, "GIT_TERMINAL_PROMPT": "0"},
-            )
-        except subprocess.TimeoutExpired:
-            return f"git {cmd[1]} timed out ({int(timeout_s)}s)"
-        if proc.returncode != 0:
-            return (proc.stderr or proc.stdout).strip()[-400:]
+        ok, err = _run_git(cmd, cwd=dest_dir, timeout_s=timeout_s)
+        if not ok:
+            return err
     return None
+
+
+def _clone_sparse_project_at_sha(
+    full_name: str,
+    head_sha: str,
+    dest_dir: Path,
+    project_root: str,
+    *,
+    git_url: str | None = None,
+    timeout_s: float = 300.0,
+) -> tuple[str | None, str]:
+    """Shallow partial-clone (`--filter=blob:none` + cone sparse-checkout) for monorepo subprojects.
+
+    Returns `(error_or_None, checkout_mode)` where `checkout_mode` is `"sparse"` or `"full"`.
+    Falls back cleanly if the Git server does not support partial clone filters.
+    """
+    pr = _norm_project_root(project_root)
+    if not pr:
+        return _clone_full_project_at_sha(full_name, head_sha, dest_dir, git_url=git_url, timeout_s=timeout_s), "full"
+
+    remote = git_url or f"https://github.com/{full_name}.git"
+    rev = head_sha.strip() or "HEAD"
+
+    ok, err = _run_git(["git", "init", "--quiet"], cwd=dest_dir, timeout_s=timeout_s)
+    if not ok:
+        return err, "sparse"
+    ok, err = _run_git(["git", "remote", "add", "origin", remote], cwd=dest_dir, timeout_s=timeout_s)
+    if not ok:
+        return err, "sparse"
+    ok, err = _run_git(["git", "sparse-checkout", "init", "--cone"], cwd=dest_dir, timeout_s=timeout_s)
+    if not ok:
+        # Older git without sparse-checkout cone: fall back to full shallow clone
+        shutil.rmtree(dest_dir / ".git", ignore_errors=True)
+        return _clone_full_project_at_sha(full_name, head_sha, dest_dir, git_url=git_url, timeout_s=timeout_s), "full"
+    ok, err = _run_git(["git", "sparse-checkout", "set", pr], cwd=dest_dir, timeout_s=timeout_s)
+    if not ok:
+        shutil.rmtree(dest_dir / ".git", ignore_errors=True)
+        return _clone_full_project_at_sha(full_name, head_sha, dest_dir, git_url=git_url, timeout_s=timeout_s), "full"
+
+    # Try partial-clone blobless fetch first; transparently retry without `--filter` if unsupported
+    ok, err = _run_git(
+        ["git", "fetch", "--depth=1", "--no-tags", "--filter=blob:none", "origin", rev],
+        cwd=dest_dir,
+        timeout_s=timeout_s,
+    )
+    if not ok:
+        ok, err = _run_git(
+            ["git", "fetch", "--depth=1", "--no-tags", "origin", rev],
+            cwd=dest_dir,
+            timeout_s=timeout_s,
+        )
+        if not ok:
+            return err, "sparse"
+
+    ok, err = _run_git(["git", "checkout", "--quiet", "--detach", "FETCH_HEAD"], cwd=dest_dir, timeout_s=timeout_s)
+    if not ok:
+        return err, "sparse"
+    return None, "sparse"
+
+
+class RepoCheckoutCache:
+    """Thread-safe LRU cache of `(repo, head_sha)` checkouts with incremental sparse-checkout.
+
+    Eliminates redundant full clones on multi-subproject monorepos:
+      - First subproject in `(repo, head_sha)` initializes a single shallow sparse checkout
+        (fetching only blobs under `project_root` plus ancestor metadata).
+      - Sibling subprojects reuse the same `.git` object store via `git sparse-checkout add`.
+      - Relative `../` local path dependencies declared in `lakefile` / `lake-manifest.json`
+        are automatically expanded into the sparse checkout before materializing each thread's
+        tiny isolated workdir.
+    """
+
+    def __init__(
+        self,
+        cache_dir: Path,
+        *,
+        max_repos: int = 16,
+        enable_sparse: bool = True,
+    ) -> None:
+        self.cache_dir = Path(cache_dir).resolve()
+        self.cache_dir.mkdir(parents=True, exist_ok=True)
+        self.max_repos = max(1, int(max_repos))
+        self.enable_sparse = bool(enable_sparse)
+        self._guard = threading.Lock()
+        self._entries: dict[tuple[str, str], dict[str, Any]] = {}
+        self.stats: dict[str, int] = {"clones": 0, "cache_hits": 0, "sparse_adds": 0}
+
+    def _entry_dir(self, full_name: str, head_sha: str) -> Path:
+        slug = re.sub(r"[^A-Za-z0-9._-]+", "_", full_name).strip("_")[:60] or "repo"
+        digest = hashlib.sha256(f"{full_name}|{head_sha}".encode("utf-8")).hexdigest()[:16]
+        return self.cache_dir / f"{slug}__{digest}"
+
+    def _evict_if_needed_locked(self, protect_key: tuple[str, str]) -> None:
+        while len(self._entries) > self.max_repos:
+            candidates = [
+                (meta["last_used"], key)
+                for key, meta in self._entries.items()
+                if key != protect_key and meta["active_readers"] == 0 and not meta["lock"].locked()
+            ]
+            if not candidates:
+                break
+            candidates.sort(key=lambda t: t[0])
+            _, victim_key = candidates[0]
+            victim = self._entries.pop(victim_key, None)
+            if victim is not None:
+                shutil.rmtree(victim["dir"], ignore_errors=True)
+
+    def prepare_workdir(
+        self,
+        full_name: str,
+        head_sha: str,
+        project_root: str,
+        dest_dir: Path,
+        *,
+        git_url: str | None = None,
+        timeout_s: float = 300.0,
+    ) -> str | None:
+        """Ensure `(full_name, head_sha, project_root)` is cached and materialize into `dest_dir`."""
+        pr = _norm_project_root(project_root)
+        key = (full_name.strip(), head_sha.strip())
+
+        with self._guard:
+            entry = self._entries.get(key)
+            if entry is None:
+                entry = {
+                    "dir": self._entry_dir(key[0], key[1]),
+                    "lock": threading.Lock(),
+                    "ready": False,
+                    "mode": "full",
+                    "roots": set(),
+                    "active_readers": 0,
+                    "last_used": time.monotonic(),
+                }
+                self._entries[key] = entry
+                self._evict_if_needed_locked(key)
+            entry["active_readers"] += 1
+            entry["last_used"] = time.monotonic()
+
+        try:
+            with entry["lock"]:
+                repo_dir: Path = entry["dir"]
+                if not entry["ready"] or not (repo_dir / ".git").is_dir():
+                    shutil.rmtree(repo_dir, ignore_errors=True)
+                    repo_dir.mkdir(parents=True, exist_ok=True)
+                    if self.enable_sparse and pr:
+                        err, mode = _clone_sparse_project_at_sha(
+                            full_name,
+                            head_sha,
+                            repo_dir,
+                            pr,
+                            git_url=git_url,
+                            timeout_s=timeout_s,
+                        )
+                    else:
+                        err = _clone_full_project_at_sha(
+                            full_name,
+                            head_sha,
+                            repo_dir,
+                            git_url=git_url,
+                            timeout_s=timeout_s,
+                        )
+                        mode = "full"
+                    if err is not None:
+                        shutil.rmtree(repo_dir, ignore_errors=True)
+                        entry["ready"] = False
+                        return err
+                    entry["ready"] = True
+                    entry["mode"] = mode
+                    entry["roots"] = {pr} if (mode == "sparse" and pr) else set()
+                    with self._guard:
+                        self.stats["clones"] += 1
+                else:
+                    with self._guard:
+                        self.stats["cache_hits"] += 1
+                    if entry["mode"] == "sparse":
+                        if not pr:
+                            ok, err = _run_git(["git", "sparse-checkout", "disable"], cwd=repo_dir, timeout_s=timeout_s)
+                            if not ok:
+                                return err
+                            entry["mode"] = "full"
+                        elif pr not in entry["roots"]:
+                            ok, err = _run_git(
+                                ["git", "sparse-checkout", "add", pr],
+                                cwd=repo_dir,
+                                timeout_s=timeout_s,
+                            )
+                            if not ok:
+                                return err
+                            entry["roots"].add(pr)
+                            with self._guard:
+                                self.stats["sparse_adds"] += 1
+
+                # Expand sparse checkout for any relative `../` local path dependencies (up to depth 2).
+                extra_deps: list[str] = []
+                if pr:
+                    seen_deps: set[str] = set()
+                    frontier = [pr]
+                    for _depth in range(2):
+                        next_frontier: list[str] = []
+                        for cur_dir in frontier:
+                            for rel_dep in _detect_relative_parent_deps(repo_dir, cur_dir):
+                                if rel_dep in seen_deps:
+                                    continue
+                                seen_deps.add(rel_dep)
+                                extra_deps.append(rel_dep)
+                                next_frontier.append(rel_dep)
+                                if entry["mode"] == "sparse" and rel_dep not in entry["roots"]:
+                                    ok, _err = _run_git(
+                                        ["git", "sparse-checkout", "add", rel_dep],
+                                        cwd=repo_dir,
+                                        timeout_s=timeout_s,
+                                    )
+                                    if ok:
+                                        entry["roots"].add(rel_dep)
+                                        with self._guard:
+                                            self.stats["sparse_adds"] += 1
+                        if not next_frontier:
+                            break
+                        frontier = next_frontier
+
+                # Materialize into the caller's isolated temp dir while holding the per-repo lock
+                # so concurrent `git sparse-checkout add` calls never race with directory traversal.
+                materialize_project_workdir(
+                    repo_dir,
+                    dest_dir,
+                    pr,
+                    extra_rel_dirs=extra_deps,
+                )
+                return None
+        finally:
+            with self._guard:
+                entry["active_readers"] = max(0, entry["active_readers"] - 1)
+                entry["last_used"] = time.monotonic()
+
+    def close(self) -> None:
+        with self._guard:
+            entries = list(self._entries.values())
+            self._entries.clear()
+        for entry in entries:
+            shutil.rmtree(entry["dir"], ignore_errors=True)
+        shutil.rmtree(self.cache_dir, ignore_errors=True)
 
 
 def _fetch_remote_queue(
@@ -220,6 +620,68 @@ def _push_receipts_remote(
     }
 
 
+def _push_project_runs_remote(
+    api_url: str,
+    *,
+    api_key: str,
+    runs: list[dict[str, Any]],
+    chunk_size: int = 100,
+    max_retries: int = 3,
+) -> dict[str, Any]:
+    """Push per-(repo, project_root, head_sha) run outcomes so failed SHAs enter cooldown."""
+    if not runs:
+        return {"ok": True, "accepted": 0, "rejected": 0, "chunks": 0}
+    url = f"{api_url.rstrip('/')}/api/v1/t0/project-runs"
+    eff_chunk = max(1, min(int(chunk_size), 500))
+    total_accepted = 0
+    total_rejected = 0
+    chunks_sent = 0
+
+    for start in range(0, len(runs), eff_chunk):
+        batch = runs[start : start + eff_chunk]
+        body = json.dumps({"runs": batch}, separators=(",", ":")).encode("utf-8")
+        attempt = 0
+        while True:
+            attempt += 1
+            req = urllib.request.Request(
+                url,
+                data=body,
+                method="POST",
+                headers={
+                    "Content-Type": "application/json",
+                    "X-GigaLean-Key": api_key,
+                    "User-Agent": "gigalean-t0-corpus-worker/1.0",
+                },
+            )
+            try:
+                with urllib.request.urlopen(req, timeout=60) as resp:
+                    last_resp = json.loads(resp.read().decode("utf-8"))
+                break
+            except urllib.error.HTTPError as exc:
+                if exc.code in (404, 405):
+                    # Backwards-compatible with older API servers without /api/v1/t0/project-runs
+                    return {"ok": False, "unsupported": True, "accepted": total_accepted, "rejected": total_rejected}
+                if exc.code in (429, 500, 502, 503, 504) and attempt < max_retries:
+                    time.sleep(min(15.0, 1.5 * (2 ** (attempt - 1))))
+                    continue
+                raise
+            except (urllib.error.URLError, TimeoutError):
+                if attempt < max_retries:
+                    time.sleep(min(15.0, 1.5 * (2 ** (attempt - 1))))
+                    continue
+                raise
+        chunks_sent += 1
+        total_accepted += int(last_resp.get("accepted") or 0)
+        total_rejected += int(last_resp.get("rejected") or 0)
+
+    return {
+        "ok": total_rejected == 0,
+        "accepted": total_accepted,
+        "rejected": total_rejected,
+        "chunks": chunks_sent,
+    }
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
         description="GigaLean Milestone 2: Pre-warmed Mathlib pools & batch content-addressed T0 kernel verifier."
@@ -260,6 +722,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--timeout-s", type=float, default=300.0, help="Per-project T0 timeout in seconds.")
     parser.add_argument("--no-mathlib-cache", action="store_true", help="Disable `lake exe cache get` fallback on pool miss.")
     parser.add_argument("--no-header-snapshots", action="store_true", help="Disable Lean 4.35+ shared header snapshots during pool warming and Lane 2 builds.")
+    parser.add_argument("--no-sparse-checkout", action="store_true", help="Disable partial-clone sparse checkout in the shared per-VM repo cache.")
     parser.add_argument("--compiled-types-db", type=Path, default=None, help="Optional compiled_types.db path to populate with elaborated CSLib .olean types when warming CSLib pools.")
     parser.add_argument("--dry-run", action="store_true", help="List selected queue / pools without executing Lean.")
     parser.add_argument("--nice", type=int, default=10, help="POSIX niceness for background worker runs.")
@@ -479,6 +942,59 @@ def main(argv: list[str] | None = None) -> int:
             pool_locks: dict[str, threading.Lock] = {}
             failed_pools: set[str] = set()
             print_lock = threading.Lock()
+            worker_label = f"{socket.gethostname()}:{os.getpid()}"
+
+            try:
+                repo_cache_max = max(1, int(os.environ.get("GIGALEAN_T0_REPO_CACHE_MAX", "16")))
+            except ValueError:
+                repo_cache_max = 16
+            repo_cache = RepoCheckoutCache(
+                state_dir / f"repo-cache-{os.getpid()}",
+                max_repos=repo_cache_max,
+                enable_sparse=not args.no_sparse_checkout,
+            )
+
+            try:
+                circuit_breaker_limit = max(0, int(os.environ.get("GIGALEAN_T0_MONOREPO_CIRCUIT_BREAKER", "8")))
+            except ValueError:
+                circuit_breaker_limit = 8
+            breaker_lock = threading.Lock()
+            repo_streaks: dict[tuple[str, str], dict[str, Any]] = {}
+
+            pending_runs_lock = threading.Lock()
+            pending_project_runs: list[dict[str, Any]] = []
+            project_runs_endpoint_supported = True
+
+            def _flush_pending_project_runs(*, force: bool = False) -> None:
+                nonlocal project_runs_endpoint_supported
+                if not (args.api_url and args.api_key and project_runs_endpoint_supported):
+                    return
+                with pending_runs_lock:
+                    if not pending_project_runs or (not force and len(pending_project_runs) < 20):
+                        return
+                    batch = list(pending_project_runs)
+                    pending_project_runs.clear()
+                try:
+                    res_push = _push_project_runs_remote(
+                        args.api_url,
+                        api_key=args.api_key,
+                        runs=batch,
+                    )
+                    if res_push.get("unsupported"):
+                        project_runs_endpoint_supported = False
+                except Exception as pexc:
+                    with print_lock:
+                        print(f"    -> WARN remote project-runs push failed: {pexc}", flush=True)
+
+            def _enqueue_project_run(run_rec: dict[str, Any]) -> None:
+                if not (args.api_url and args.api_key and project_runs_endpoint_supported):
+                    return
+                should_flush = False
+                with pending_runs_lock:
+                    pending_project_runs.append(run_rec)
+                    should_flush = len(pending_project_runs) >= 20
+                if should_flush:
+                    _flush_pending_project_runs(force=True)
 
             def _maybe_warm_pool(tc: str, mrev: str | None) -> None:
                 if not args.auto_warm_pools or not mrev or not tc:
@@ -586,6 +1102,34 @@ def main(argv: list[str] | None = None) -> int:
                 tc = str(item.get("lean_toolchain") or "")
                 mrev = item.get("mathlib_rev") or None
                 crev = item.get("cslib_rev") or None
+                rkey = (repo, sha)
+
+                # Per-monorepo circuit breaker: if N consecutive subprojects of the same `(repo, sha)`
+                # hit systemic build/clone errors with zero verified files, skip remaining siblings in
+                # this wave so one broken monorepo never starves healthy repos.
+                if pr and circuit_breaker_limit > 0:
+                    tripped_now = False
+                    skip_broken = False
+                    with breaker_lock:
+                        st = repo_streaks.get(rkey)
+                        if (
+                            st is not None
+                            and st["verified_projects"] == 0
+                            and st["consecutive_sys_fail"] >= circuit_breaker_limit
+                        ):
+                            skip_broken = True
+                            if not st["logged_trip"]:
+                                st["logged_trip"] = True
+                                tripped_now = True
+                    if skip_broken:
+                        if tripped_now:
+                            with print_lock:
+                                print(
+                                    f"[t0-worker] Circuit breaker tripped for {repo}@{sha[:8]} "
+                                    f"after {circuit_breaker_limit} consecutive build/clone failures; skipping remaining siblings.",
+                                    flush=True,
+                                )
+                        return {"projects": 0, "verified": 0, "cached": 0, "rejected": 0, "failed": 0, "skipped": 1}
 
                 _maybe_warm_pool(tc, mrev)
                 if crev and repo.lower() != "leanprover/cslib":
@@ -593,11 +1137,14 @@ def main(argv: list[str] | None = None) -> int:
                 if stop_event.is_set():
                     return {"projects": 0, "verified": 0, "cached": 0, "rejected": 0, "failed": 0, "skipped": 1}
 
+                t_proj_start = time.monotonic()
+                started_iso = utcnow_iso()
                 with tempfile.TemporaryDirectory(prefix="gigalean_t0_proj_") as td:
                     td_p = Path(td)
-                    err = _clone_full_project_at_sha(
+                    err = repo_cache.prepare_workdir(
                         repo,
                         sha,
+                        pr,
                         td_p,
                         git_url=git_urls.get(repo),
                         timeout_s=min(300.0, args.timeout_s),
@@ -605,8 +1152,36 @@ def main(argv: list[str] | None = None) -> int:
                     if err is not None:
                         with print_lock:
                             print(f"  [{idx:3d}/{batch_len}] {repo} ({pr or '.'}) -> CLONE ERR: {err[:140]}", flush=True)
+                        with breaker_lock:
+                            st = repo_streaks.setdefault(
+                                rkey,
+                                {"consecutive_sys_fail": 0, "verified_projects": 0, "logged_trip": False},
+                            )
+                            st["consecutive_sys_fail"] += 1
+                        clone_run = {
+                            "repo": repo,
+                            "project_root": pr,
+                            "head_sha": sha,
+                            "lean_toolchain": tc,
+                            "mathlib_rev": mrev,
+                            "lane": str(item.get("lane") or "lane1_lake"),
+                            "status": "t0_clone_error",
+                            "files_eligible": int(item.get("unverified_files") or 0),
+                            "files_verified": 0,
+                            "files_failed": int(item.get("unverified_files") or 0),
+                            "pool_key": make_pool_key(tc, mrev),
+                            "pool_hit": False,
+                            "elapsed_sec": round(time.monotonic() - t_proj_start, 3),
+                            "worker_id": worker_label,
+                            "error_summary": err[:800],
+                            "verifier_version": T0_VERIFIER_STRATEGY_VERSION,
+                            "started_at_utc": started_iso,
+                            "finished_at_utc": utcnow_iso(),
+                        }
+                        record_project_run(t0_db, clone_run)
+                        _enqueue_project_run(clone_run)
                         return {"projects": 1, "verified": 0, "cached": 0, "rejected": 0, "failed": int(item.get("unverified_files") or 0), "skipped": 0}
-                    rep = audit_repo_directory(td_p, full_name=repo, head_sha=sha)
+                    rep = audit_repo_directory(td_p, full_name=repo, head_sha=sha, project_root=pr)
                     res = verify_lake_project_t0(
                         td_p,
                         full_name=repo,
@@ -633,6 +1208,46 @@ def main(argv: list[str] | None = None) -> int:
                         f"rej={res['files_rejected']} pool_hit={res['pool_hit']}{snap_tag} ({res['elapsed_sec']}s)",
                         flush=True,
                     )
+
+                with breaker_lock:
+                    st = repo_streaks.setdefault(
+                        rkey,
+                        {"consecutive_sys_fail": 0, "verified_projects": 0, "logged_trip": False},
+                    )
+                    if int(res.get("files_verified") or 0) > 0:
+                        st["verified_projects"] += 1
+                        st["consecutive_sys_fail"] = 0
+                    elif (
+                        str(res.get("status") or "") in ("t0_build_error", "t0_toolchain_missing")
+                        and int(res.get("files_rejected") or 0) == 0
+                    ):
+                        st["consecutive_sys_fail"] += 1
+
+                _enqueue_project_run(
+                    {
+                        "repo": repo,
+                        "project_root": pr,
+                        "head_sha": sha,
+                        "lean_toolchain": tc,
+                        "mathlib_rev": mrev,
+                        "lane": str(res.get("lane") or item.get("lane") or "lane1_lake"),
+                        "status": str(res.get("status") or "t0_build_error"),
+                        "files_eligible": int(res.get("files_eligible") or 0),
+                        "files_cached_cone": int(res.get("files_cached_cone") or 0),
+                        "files_verified": int(res.get("files_verified") or 0),
+                        "files_rejected": int(res.get("files_rejected") or 0),
+                        "files_failed": int(res.get("files_failed") or 0),
+                        "pool_key": str(res.get("pool_key") or make_pool_key(tc, mrev)),
+                        "pool_hit": bool(res.get("pool_hit")),
+                        "elapsed_sec": float(res.get("elapsed_sec") or 0.0),
+                        "worker_id": worker_label,
+                        "receipt_blake3": str(res.get("receipt_blake3") or ""),
+                        "error_summary": str(res.get("error_summary") or "")[:800],
+                        "verifier_version": T0_VERIFIER_STRATEGY_VERSION,
+                        "started_at_utc": started_iso,
+                        "finished_at_utc": utcnow_iso(),
+                    }
+                )
 
                 if args.api_url and args.api_key and res.get("files_verified", 0) > 0:
                     verified_payloads: list[dict[str, Any]] = []
@@ -718,9 +1333,12 @@ def main(argv: list[str] | None = None) -> int:
                                 r = fut.result()
                                 for k in totals:
                                     totals[k] += r[k]
+                    _flush_pending_project_runs(force=True)
                     if not args.drain:
                         break
             finally:
+                _flush_pending_project_runs(force=True)
+                repo_cache.close()
                 try:
                     signal.signal(signal.SIGTERM, prev_sigterm)
                     signal.signal(signal.SIGINT, prev_sigint)
@@ -730,7 +1348,8 @@ def main(argv: list[str] | None = None) -> int:
             print(
                 f"[t0-worker] Done in {round(time.monotonic() - t_all, 1)}s: "
                 f"projects={totals['projects']} verified={totals['verified']} "
-                f"cached={totals['cached']} rejected={totals['rejected']} failed={totals['failed']}",
+                f"cached={totals['cached']} rejected={totals['rejected']} failed={totals['failed']} "
+                f"repo_cache={repo_cache.stats}",
                 flush=True,
             )
 

@@ -18,7 +18,7 @@ with real `turbo-lean` + `bwrap` kernel verification:
 
 from __future__ import annotations
 
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 import hashlib
 import json
 import math
@@ -68,6 +68,11 @@ from .t3_audit import audit_repo_directory, parse_lake_manifest, resolve_t3_db_p
 
 T0_RECEIPTS_SCHEMA_VERSION = 1
 
+# Bump whenever a systemic verifier/pool-seeding fix ships so previously failed
+# `(repo, project_root, head_sha)` runs automatically re-enter the queue once.
+T0_VERIFIER_STRATEGY_VERSION = "v2-rw-lake-shims"
+DEFAULT_FAILED_RETRY_HOURS = 168.0
+
 STANDARD_LEAN_AXIOMS: frozenset[str] = frozenset({"propext", "Classical.choice", "Quot.sound"})
 
 VALID_T0_STATUSES: frozenset[str] = frozenset(
@@ -77,6 +82,17 @@ VALID_T0_STATUSES: frozenset[str] = frozenset(
         "t0_build_error",
         "t0_timeout",
         "t0_toolchain_missing",
+        "t0_clone_error",
+    }
+)
+
+TERMINAL_FAILED_T0_STATUSES: frozenset[str] = frozenset(
+    {
+        "t0_rejected",
+        "t0_build_error",
+        "t0_timeout",
+        "t0_toolchain_missing",
+        "t0_clone_error",
     }
 )
 
@@ -687,19 +703,36 @@ def assign_queue_shards(
         if pool_weight > target_per_shard * 1.35 and len(entries) > 1:
             k_split = min(n, max(2, math.ceil(pool_weight / target_per_shard)))
             target_shards = sorted(range(n), key=lambda s: (shard_loads[s], s))[:k_split]
-            sorted_entries = sorted(
-                entries,
-                key=lambda pair: (
-                    -_item_weight(pair[1]),
-                    str(pair[1].get("repo") or ""),
-                    str(pair[1].get("project_root") or ""),
-                    pair[0],
-                ),
-            )
-            for orig_idx, item in sorted_entries:
-                best_s = min(target_shards, key=lambda s: (shard_loads[s], s))
-                shard_buckets[best_s].append((orig_idx, item))
-                shard_loads[best_s] += _item_weight(item)
+            # Keep sibling subprojects of the same `(repo, head_sha)` monorepo together on
+            # one shard so each Spot VM clones & audits the monorepo once via its local cache.
+            # Only split a single mega-monorepo across shards if it alone exceeds 1.35x target.
+            repo_groups: dict[tuple[str, str], list[tuple[int, dict[str, Any]]]] = {}
+            for pair in entries:
+                rkey = (str(pair[1].get("repo") or ""), str(pair[1].get("head_sha") or ""))
+                repo_groups.setdefault(rkey, []).append(pair)
+            repo_bundles = [
+                (sum(_item_weight(it) for _, it in grp), rkey, grp)
+                for rkey, grp in repo_groups.items()
+            ]
+            repo_bundles.sort(key=lambda t: (-t[0], t[1]))
+            for repo_weight, _rkey, grp in repo_bundles:
+                if repo_weight > target_per_shard * 1.35 and len(grp) > 1:
+                    sorted_grp = sorted(
+                        grp,
+                        key=lambda pair: (
+                            -_item_weight(pair[1]),
+                            str(pair[1].get("project_root") or ""),
+                            pair[0],
+                        ),
+                    )
+                    for orig_idx, item in sorted_grp:
+                        best_s = min(target_shards, key=lambda s: (shard_loads[s], s))
+                        shard_buckets[best_s].append((orig_idx, item))
+                        shard_loads[best_s] += _item_weight(item)
+                else:
+                    best_s = min(target_shards, key=lambda s: (shard_loads[s], s))
+                    shard_buckets[best_s].extend(grp)
+                    shard_loads[best_s] += repo_weight
         else:
             best_s = min(range(n), key=lambda s: (shard_loads[s], s))
             shard_buckets[best_s].extend(entries)
@@ -813,6 +846,7 @@ def init_t0_receipts_db(db_path: Path) -> Path:
                 worker_id TEXT NOT NULL DEFAULT '',
                 receipt_blake3 TEXT NOT NULL DEFAULT '',
                 error_summary TEXT NOT NULL DEFAULT '',
+                verifier_version TEXT NOT NULL DEFAULT '',
                 started_at_utc TEXT NOT NULL,
                 finished_at_utc TEXT NOT NULL,
                 PRIMARY KEY (repo, project_root, head_sha)
@@ -856,6 +890,9 @@ def init_t0_receipts_db(db_path: Path) -> Path:
             conn.execute("ALTER TABLE t0_base_pools ADD COLUMN pool_kind TEXT NOT NULL DEFAULT 'mathlib'")
         if "cslib_rev" not in pool_cols:
             conn.execute("ALTER TABLE t0_base_pools ADD COLUMN cslib_rev TEXT")
+        run_cols = {str(r[1]) for r in conn.execute("PRAGMA table_info(t0_project_runs)").fetchall()}
+        if "verifier_version" not in run_cols:
+            conn.execute("ALTER TABLE t0_project_runs ADD COLUMN verifier_version TEXT NOT NULL DEFAULT ''")
         conn.execute(
             "CREATE INDEX IF NOT EXISTS idx_t0_pools_cslib ON t0_base_pools(status, pool_kind, lean_toolchain, cslib_rev)"
         )
@@ -1084,48 +1121,83 @@ def record_cone_receipts(db_path: Path, records: Iterable[dict[str, Any]], *, al
     return {"inserted": inserted, "updated": updated, "preserved_verified": preserved}
 
 
-def record_project_run(db_path: Path, run: dict[str, Any]) -> None:
-    """Persist per-(repo, project_root, head_sha) execution telemetry."""
+def record_project_runs_batch(db_path: Path, runs: Iterable[dict[str, Any]]) -> dict[str, int]:
+    """Persist a batch of per-(repo, project_root, head_sha) execution telemetry rows.
+
+    Preserves monotonic verification state: an existing `t0_verified` run for the exact same
+    `(repo, project_root, head_sha)` is never downgraded to a failure status.
+    """
+    items = [r for r in runs if isinstance(r, dict)]
+    if not items:
+        return {"accepted": 0, "rejected": 0, "preserved_verified": 0}
     db_path = init_t0_receipts_db(db_path)
     now = utcnow_iso()
+    accepted = 0
+    rejected = 0
+    preserved = 0
     conn = _connect_rw(db_path)
     try:
-        conn.execute(
-            """
-            INSERT OR REPLACE INTO t0_project_runs (
-                repo, project_root, head_sha, lean_toolchain, mathlib_rev, lane, status,
-                files_eligible, files_cached_cone, files_verified, files_rejected, files_failed,
-                pool_key, pool_hit, elapsed_sec, worker_id, receipt_blake3, error_summary,
-                started_at_utc, finished_at_utc
-            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-            """,
-            (
-                str(run.get("repo") or ""),
-                str(run.get("project_root") or ""),
-                str(run.get("head_sha") or ""),
-                str(run.get("lean_toolchain") or ""),
-                run.get("mathlib_rev") or None,
-                str(run.get("lane") or "lane1_lake"),
-                str(run.get("status") or "t0_build_error"),
-                int(run.get("files_eligible") or 0),
-                int(run.get("files_cached_cone") or 0),
-                int(run.get("files_verified") or 0),
-                int(run.get("files_rejected") or 0),
-                int(run.get("files_failed") or 0),
-                str(run.get("pool_key") or ""),
-                1 if run.get("pool_hit") else 0,
-                float(run.get("elapsed_sec") or 0.0),
-                str(run.get("worker_id") or ""),
-                str(run.get("receipt_blake3") or ""),
-                str(run.get("error_summary") or "")[:800],
-                str(run.get("started_at_utc") or now),
-                str(run.get("finished_at_utc") or now),
-            ),
-        )
-        conn.execute("INSERT OR REPLACE INTO meta (key, value) VALUES ('updated_at_utc', ?)", (now,))
-        conn.commit()
+        for run in items:
+            repo = str(run.get("repo") or "").strip()
+            pr = str(run.get("project_root") or "").strip().replace("\\", "/").strip("/")
+            sha = str(run.get("head_sha") or "").strip()
+            status = str(run.get("status") or "t0_build_error").strip()
+            if not repo or status not in VALID_T0_STATUSES:
+                rejected += 1
+                continue
+            existing = conn.execute(
+                "SELECT status, files_verified FROM t0_project_runs WHERE repo = ? AND project_root = ? AND head_sha = ?",
+                (repo, pr, sha),
+            ).fetchone()
+            new_ver = int(run.get("files_verified") or 0)
+            if existing is not None and str(existing[0]) == "t0_verified" and status != "t0_verified" and new_ver == 0:
+                preserved += 1
+                continue
+            conn.execute(
+                """
+                INSERT OR REPLACE INTO t0_project_runs (
+                    repo, project_root, head_sha, lean_toolchain, mathlib_rev, lane, status,
+                    files_eligible, files_cached_cone, files_verified, files_rejected, files_failed,
+                    pool_key, pool_hit, elapsed_sec, worker_id, receipt_blake3, error_summary,
+                    verifier_version, started_at_utc, finished_at_utc
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                """,
+                (
+                    repo,
+                    pr,
+                    sha,
+                    str(run.get("lean_toolchain") or ""),
+                    run.get("mathlib_rev") or None,
+                    str(run.get("lane") or "lane1_lake"),
+                    status,
+                    int(run.get("files_eligible") or 0),
+                    int(run.get("files_cached_cone") or 0),
+                    new_ver,
+                    int(run.get("files_rejected") or 0),
+                    int(run.get("files_failed") or 0),
+                    str(run.get("pool_key") or ""),
+                    1 if run.get("pool_hit") else 0,
+                    float(run.get("elapsed_sec") or 0.0),
+                    str(run.get("worker_id") or "")[:120],
+                    str(run.get("receipt_blake3") or "")[:128],
+                    str(run.get("error_summary") or "")[:800],
+                    str(run.get("verifier_version") or T0_VERIFIER_STRATEGY_VERSION)[:64],
+                    str(run.get("started_at_utc") or now),
+                    str(run.get("finished_at_utc") or now),
+                ),
+            )
+            accepted += 1
+        if accepted:
+            conn.execute("INSERT OR REPLACE INTO meta (key, value) VALUES ('updated_at_utc', ?)", (now,))
+            conn.commit()
     finally:
         conn.close()
+    return {"accepted": accepted, "rejected": rejected, "preserved_verified": preserved}
+
+
+def record_project_run(db_path: Path, run: dict[str, Any]) -> None:
+    """Persist per-(repo, project_root, head_sha) execution telemetry."""
+    record_project_runs_batch(db_path, [run])
 
 
 def upsert_base_pool(db_path: Path, pool: dict[str, Any]) -> None:
@@ -2080,6 +2152,8 @@ def select_unverified_t0_work_queue(
     analytics_db_path: Path | None = None,
     repos_json_path: Path | None = None,
     priority_lane: int | None = None,
+    skip_failed_same_sha: bool = True,
+    failed_retry_hours: float | None = None,
 ) -> list[dict[str, Any]]:
     """Select Lake projects with remaining unverified `t0_eligible` cones using the 4-lane priority scheduler.
 
@@ -2115,6 +2189,18 @@ def select_unverified_t0_work_queue(
     try:
         has_t0 = t0_p.is_file()
         ready_keys: set[str] = set()
+        recent_failed_shas: set[tuple[str, str, str]] = set()
+        if failed_retry_hours is not None:
+            eff_retry_hours = max(0.0, float(failed_retry_hours))
+        else:
+            try:
+                eff_retry_hours = max(
+                    0.0,
+                    float(os.environ.get("GIGALEAN_T0_FAILED_RETRY_HOURS", str(DEFAULT_FAILED_RETRY_HOURS))),
+                )
+            except ValueError:
+                eff_retry_hours = DEFAULT_FAILED_RETRY_HOURS
+
         if has_t0:
             conn.execute("ATTACH DATABASE ? AS t0db", (t0_p.resolve().as_uri() + "?mode=ro",))
             try:
@@ -2124,6 +2210,36 @@ def select_unverified_t0_work_queue(
                 }
             except sqlite3.Error:
                 ready_keys = set()
+            if skip_failed_same_sha and eff_retry_hours > 0.0:
+                try:
+                    run_cols = {
+                        str(c[1]) for c in conn.execute("PRAGMA t0db.table_info(t0_project_runs)").fetchall()
+                    }
+                    cutoff_iso = (
+                        datetime.now(timezone.utc) - timedelta(hours=eff_retry_hours)
+                    ).strftime("%Y-%m-%dT%H:%M:%SZ")
+                    fail_statuses = sorted(TERMINAL_FAILED_T0_STATUSES)
+                    placeholders = ",".join("?" for _ in fail_statuses)
+                    if "verifier_version" in run_cols:
+                        f_rows = conn.execute(
+                            f"""
+                            SELECT repo, project_root, head_sha
+                            FROM t0db.t0_project_runs
+                            WHERE status IN ({placeholders})
+                              AND files_verified = 0
+                              AND head_sha != ''
+                              AND verifier_version = ?
+                              AND finished_at_utc >= ?
+                            """,
+                            (*fail_statuses, T0_VERIFIER_STRATEGY_VERSION, cutoff_iso),
+                        ).fetchall()
+                    else:
+                        f_rows = []
+                    recent_failed_shas = {
+                        (str(fr[0]), str(fr[1] or ""), str(fr[2] or "")) for fr in f_rows
+                    }
+                except sqlite3.Error:
+                    recent_failed_shas = set()
 
         # Map exact hot (repo, path) hits to their exact (repo, project_root) in file_t3_audit
         hot_project_hits: dict[tuple[str, str], int] = {}
@@ -2226,6 +2342,9 @@ def select_unverified_t0_work_queue(
                 continue
             repo_name = str(r[0])
             proj_root = str(r[1] or "")
+            head_sha_val = str(r[8] or "")
+            if recent_failed_shas and head_sha_val and (repo_name, proj_root, head_sha_val) in recent_failed_shas:
+                continue
             mrev = r[4] or None
             crev = (str(r[6]).strip() or None) if r[6] else None
             pk = make_pool_key(tc, mrev)
@@ -2367,7 +2486,12 @@ def verify_lake_project_t0(
     pr_norm = project_root.replace("\\", "/").strip("/")
     proj_dir = (root_p / pr_norm).resolve() if pr_norm else root_p
 
-    report = audit_report or audit_repo_directory(root_p, full_name=full_name, head_sha=head_sha)
+    report = audit_report or audit_repo_directory(
+        root_p,
+        full_name=full_name,
+        head_sha=head_sha,
+        project_root=pr_norm,
+    )
     eff_sha = str(head_sha or report.get("head_sha") or "")
 
     proj_meta = next((p for p in report.get("projects", []) if str(p.get("project_root") or "") == pr_norm), None)

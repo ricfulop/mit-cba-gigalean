@@ -473,12 +473,16 @@ def list_pool_header_snapshots(
 
 
 def _symlink_pkg_with_writable_git(src_pkg: Path, dst_pkg: Path) -> None:
-    """Create a ~1 ms zero-copy symlinked package dir with writable `.git/config` & `.git/HEAD`.
+    """Create a ~1 ms zero-copy symlinked package dir with writable `.git` & `.lake/config` shims.
 
-    Inside read-only `bwrap --ro-bind / /`, Lake runs `git remote set-url origin ...` whenever a
-    community repo's `lake-manifest.json` spells a git URL differently (e.g. with/without `.git`).
-    Keeping `.lake` and sources as top-level symlinks while giving `.git/config` a 200-byte writable
-    copy inside the ephemeral workspace prevents `Read-only file system` failures at zero disk cost.
+    Inside read-only `bwrap --ro-bind / /`:
+      - Lake runs `git remote set-url origin ...` whenever a community repo's `lake-manifest.json`
+        spells a git URL differently (e.g. with/without `.git`), requiring writable `.git/config`.
+      - Lean 4.27+ Lake writes compiled package config caches under `.lake/config/<pkg>` and
+        `.lake/*.trace` inside dependency packages (e.g. `.lake/packages/mathlib/.lake/config/mathlib`).
+    Keeping `.lake/build`, `.lake/packages`, and source directories as top-level symlinks while
+    giving `.git/config` and `.lake/config` tiny writable copies inside the ephemeral workspace
+    prevents `Read-only file system (error code: 30)` failures at near-zero disk cost.
     """
     dst_pkg.mkdir(parents=True, exist_ok=True)
     for entry in sorted(src_pkg.iterdir()):
@@ -497,6 +501,25 @@ def _symlink_pkg_with_writable_git(src_pkg: Path, dst_pkg: Path) -> None:
                     shutil.copy2(g_entry, dst_g)
                 else:
                     os.symlink(g_entry, dst_g)
+        elif entry.name == ".lake" and entry.is_dir():
+            dst_e.mkdir(parents=True, exist_ok=True)
+            for l_entry in sorted(entry.iterdir()):
+                dst_l = dst_e / l_entry.name
+                if dst_l.exists() or dst_l.is_symlink():
+                    continue
+                if l_entry.name == "config" and l_entry.is_dir():
+                    shutil.copytree(l_entry, dst_l, symlinks=True)
+                elif l_entry.is_file():
+                    try:
+                        if l_entry.stat().st_size <= 4 * 1024 * 1024:
+                            shutil.copy2(l_entry, dst_l)
+                        else:
+                            os.symlink(l_entry, dst_l)
+                    except OSError:
+                        os.symlink(l_entry, dst_l)
+                else:
+                    os.symlink(l_entry, dst_l)
+            (dst_e / "config").mkdir(parents=True, exist_ok=True)
         else:
             os.symlink(entry, dst_e)
 
