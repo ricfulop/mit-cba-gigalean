@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/glenzli/math-library
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d438330fccd91dcb8f2feb79f8b0378d6a41171c`
+- **Pinned Commit (`main`):** `72b233dbcd76231d439d1a6498b7d852c5c0bcbe`
 - **Formal Proof Files:** `4,967` (out of `26,366` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/glenzli__math-library.jsonl.gz` (75.4 KB)
-- **Upstream Git Size:** `137.97 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2027-01-02T05:56:52Z`
+- **Upstream Git Size:** `138.27 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2027-01-02T06:58:33Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -62,21 +62,21 @@ python3 scripts/gigalean.py fetch glenzli/math-library --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`formalization/MathLibrary/AbstractAlgebra/AlternatingFiveBurnsideIdempotent.lean`](https://github.com/glenzli/math-library/blob/d438330fccd91dcb8f2feb79f8b0378d6a41171c/formalization/MathLibrary/AbstractAlgebra/AlternatingFiveBurnsideIdempotent.lean)
-- `algebra`: [`formalization/MathLibrary/AbstractAlgebra/BurnsideIdempotents.lean`](https://github.com/glenzli/math-library/blob/d438330fccd91dcb8f2feb79f8b0378d6a41171c/formalization/MathLibrary/AbstractAlgebra/BurnsideIdempotents.lean)
-- `algebra`: [`formalization/MathLibrary/AbstractAlgebra/BurnsideMarkCriterion.lean`](https://github.com/glenzli/math-library/blob/d438330fccd91dcb8f2feb79f8b0378d6a41171c/formalization/MathLibrary/AbstractAlgebra/BurnsideMarkCriterion.lean)
-- `algebraic-geometry`: [`formalization/MathLibrary/ClassicalNumberTheory/TwoSquareDivisorInversion100.lean`](https://github.com/glenzli/math-library/blob/d438330fccd91dcb8f2feb79f8b0378d6a41171c/formalization/MathLibrary/ClassicalNumberTheory/TwoSquareDivisorInversion100.lean)
-- `algebraic-geometry`: [`formalization/MathLibrary/CommutativeAlgebra/ConicNormalization.lean`](https://github.com/glenzli/math-library/blob/d438330fccd91dcb8f2feb79f8b0378d6a41171c/formalization/MathLibrary/CommutativeAlgebra/ConicNormalization.lean)
-- `algebraic-geometry`: [`formalization/MathLibrary/CommutativeAlgebra/IntegralFibers.lean`](https://github.com/glenzli/math-library/blob/d438330fccd91dcb8f2feb79f8b0378d6a41171c/formalization/MathLibrary/CommutativeAlgebra/IntegralFibers.lean)
-- `analysis`: [`formalization/MathLibrary/Analysis/AbelLimits.lean`](https://github.com/glenzli/math-library/blob/d438330fccd91dcb8f2feb79f8b0378d6a41171c/formalization/MathLibrary/Analysis/AbelLimits.lean)
-- `analysis`: [`formalization/MathLibrary/Analysis/AbelSeriesExamples.lean`](https://github.com/glenzli/math-library/blob/d438330fccd91dcb8f2feb79f8b0378d6a41171c/formalization/MathLibrary/Analysis/AbelSeriesExamples.lean)
-- `analysis`: [`formalization/MathLibrary/Analysis/Area/BiLipschitzDerivativeInverse.lean`](https://github.com/glenzli/math-library/blob/d438330fccd91dcb8f2feb79f8b0378d6a41171c/formalization/MathLibrary/Analysis/Area/BiLipschitzDerivativeInverse.lean)
-- `category-theory`: [`formalization/MathLibrary/AbstractAlgebra/ElementaryAbelianMarks.lean`](https://github.com/glenzli/math-library/blob/d438330fccd91dcb8f2feb79f8b0378d6a41171c/formalization/MathLibrary/AbstractAlgebra/ElementaryAbelianMarks.lean)
-- `category-theory`: [`formalization/MathLibrary/CategoryTheory/CompositeFibers.lean`](https://github.com/glenzli/math-library/blob/d438330fccd91dcb8f2feb79f8b0378d6a41171c/formalization/MathLibrary/CategoryTheory/CompositeFibers.lean)
-- `category-theory`: [`formalization/MathLibrary/CategoryTheory/CyclicColoringOrbits.lean`](https://github.com/glenzli/math-library/blob/d438330fccd91dcb8f2feb79f8b0378d6a41171c/formalization/MathLibrary/CategoryTheory/CyclicColoringOrbits.lean)
-- `combinatorics`: [`formalization/MathLibrary/AnalyticCombinatorics/BicyclicFiveCore.lean`](https://github.com/glenzli/math-library/blob/d438330fccd91dcb8f2feb79f8b0378d6a41171c/formalization/MathLibrary/AnalyticCombinatorics/BicyclicFiveCore.lean)
-- `combinatorics`: [`formalization/MathLibrary/AnalyticCombinatorics/BicyclicFiveCount.lean`](https://github.com/glenzli/math-library/blob/d438330fccd91dcb8f2feb79f8b0378d6a41171c/formalization/MathLibrary/AnalyticCombinatorics/BicyclicFiveCount.lean)
-- `combinatorics`: [`formalization/MathLibrary/AnalyticCombinatorics/BinomialBoundarySaddle.lean`](https://github.com/glenzli/math-library/blob/d438330fccd91dcb8f2feb79f8b0378d6a41171c/formalization/MathLibrary/AnalyticCombinatorics/BinomialBoundarySaddle.lean)
-- `computer-science-verification`: [`formalization/MathLibrary/MathematicalComputerScience/SubsetAutomata.lean`](https://github.com/glenzli/math-library/blob/d438330fccd91dcb8f2feb79f8b0378d6a41171c/formalization/MathLibrary/MathematicalComputerScience/SubsetAutomata.lean)
-- `computer-science-verification`: [`formalization/MathLibrary/MathematicalComputerScience/SuffixAutomata.lean`](https://github.com/glenzli/math-library/blob/d438330fccd91dcb8f2feb79f8b0378d6a41171c/formalization/MathLibrary/MathematicalComputerScience/SuffixAutomata.lean)
-- `computer-science-verification`: [`formalization/MathLibrary/MathematicalComputerScience/SynchronizingCompression.lean`](https://github.com/glenzli/math-library/blob/d438330fccd91dcb8f2feb79f8b0378d6a41171c/formalization/MathLibrary/MathematicalComputerScience/SynchronizingCompression.lean)
+- `algebra`: [`formalization/MathLibrary/AbstractAlgebra/AlternatingFiveBurnsideIdempotent.lean`](https://github.com/glenzli/math-library/blob/72b233dbcd76231d439d1a6498b7d852c5c0bcbe/formalization/MathLibrary/AbstractAlgebra/AlternatingFiveBurnsideIdempotent.lean)
+- `algebra`: [`formalization/MathLibrary/AbstractAlgebra/BurnsideIdempotents.lean`](https://github.com/glenzli/math-library/blob/72b233dbcd76231d439d1a6498b7d852c5c0bcbe/formalization/MathLibrary/AbstractAlgebra/BurnsideIdempotents.lean)
+- `algebra`: [`formalization/MathLibrary/AbstractAlgebra/BurnsideMarkCriterion.lean`](https://github.com/glenzli/math-library/blob/72b233dbcd76231d439d1a6498b7d852c5c0bcbe/formalization/MathLibrary/AbstractAlgebra/BurnsideMarkCriterion.lean)
+- `algebraic-geometry`: [`formalization/MathLibrary/ClassicalNumberTheory/TwoSquareDivisorInversion100.lean`](https://github.com/glenzli/math-library/blob/72b233dbcd76231d439d1a6498b7d852c5c0bcbe/formalization/MathLibrary/ClassicalNumberTheory/TwoSquareDivisorInversion100.lean)
+- `algebraic-geometry`: [`formalization/MathLibrary/CommutativeAlgebra/ConicNormalization.lean`](https://github.com/glenzli/math-library/blob/72b233dbcd76231d439d1a6498b7d852c5c0bcbe/formalization/MathLibrary/CommutativeAlgebra/ConicNormalization.lean)
+- `algebraic-geometry`: [`formalization/MathLibrary/CommutativeAlgebra/IntegralFibers.lean`](https://github.com/glenzli/math-library/blob/72b233dbcd76231d439d1a6498b7d852c5c0bcbe/formalization/MathLibrary/CommutativeAlgebra/IntegralFibers.lean)
+- `analysis`: [`formalization/MathLibrary/Analysis/AbelLimits.lean`](https://github.com/glenzli/math-library/blob/72b233dbcd76231d439d1a6498b7d852c5c0bcbe/formalization/MathLibrary/Analysis/AbelLimits.lean)
+- `analysis`: [`formalization/MathLibrary/Analysis/AbelSeriesExamples.lean`](https://github.com/glenzli/math-library/blob/72b233dbcd76231d439d1a6498b7d852c5c0bcbe/formalization/MathLibrary/Analysis/AbelSeriesExamples.lean)
+- `analysis`: [`formalization/MathLibrary/Analysis/Area/BiLipschitzDerivativeInverse.lean`](https://github.com/glenzli/math-library/blob/72b233dbcd76231d439d1a6498b7d852c5c0bcbe/formalization/MathLibrary/Analysis/Area/BiLipschitzDerivativeInverse.lean)
+- `category-theory`: [`formalization/MathLibrary/AbstractAlgebra/ElementaryAbelianMarks.lean`](https://github.com/glenzli/math-library/blob/72b233dbcd76231d439d1a6498b7d852c5c0bcbe/formalization/MathLibrary/AbstractAlgebra/ElementaryAbelianMarks.lean)
+- `category-theory`: [`formalization/MathLibrary/CategoryTheory/CompositeFibers.lean`](https://github.com/glenzli/math-library/blob/72b233dbcd76231d439d1a6498b7d852c5c0bcbe/formalization/MathLibrary/CategoryTheory/CompositeFibers.lean)
+- `category-theory`: [`formalization/MathLibrary/CategoryTheory/CyclicColoringOrbits.lean`](https://github.com/glenzli/math-library/blob/72b233dbcd76231d439d1a6498b7d852c5c0bcbe/formalization/MathLibrary/CategoryTheory/CyclicColoringOrbits.lean)
+- `combinatorics`: [`formalization/MathLibrary/AnalyticCombinatorics/BicyclicFiveCore.lean`](https://github.com/glenzli/math-library/blob/72b233dbcd76231d439d1a6498b7d852c5c0bcbe/formalization/MathLibrary/AnalyticCombinatorics/BicyclicFiveCore.lean)
+- `combinatorics`: [`formalization/MathLibrary/AnalyticCombinatorics/BicyclicFiveCount.lean`](https://github.com/glenzli/math-library/blob/72b233dbcd76231d439d1a6498b7d852c5c0bcbe/formalization/MathLibrary/AnalyticCombinatorics/BicyclicFiveCount.lean)
+- `combinatorics`: [`formalization/MathLibrary/AnalyticCombinatorics/BinomialBoundarySaddle.lean`](https://github.com/glenzli/math-library/blob/72b233dbcd76231d439d1a6498b7d852c5c0bcbe/formalization/MathLibrary/AnalyticCombinatorics/BinomialBoundarySaddle.lean)
+- `computer-science-verification`: [`formalization/MathLibrary/MathematicalComputerScience/SubsetAutomata.lean`](https://github.com/glenzli/math-library/blob/72b233dbcd76231d439d1a6498b7d852c5c0bcbe/formalization/MathLibrary/MathematicalComputerScience/SubsetAutomata.lean)
+- `computer-science-verification`: [`formalization/MathLibrary/MathematicalComputerScience/SuffixAutomata.lean`](https://github.com/glenzli/math-library/blob/72b233dbcd76231d439d1a6498b7d852c5c0bcbe/formalization/MathLibrary/MathematicalComputerScience/SuffixAutomata.lean)
+- `computer-science-verification`: [`formalization/MathLibrary/MathematicalComputerScience/SynchronizingCompression.lean`](https://github.com/glenzli/math-library/blob/72b233dbcd76231d439d1a6498b7d852c5c0bcbe/formalization/MathLibrary/MathematicalComputerScience/SynchronizingCompression.lean)
