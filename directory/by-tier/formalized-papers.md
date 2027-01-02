@@ -2,7 +2,7 @@
 
 Standalone machine-checked research papers grouped by period and monograph.
 
-- **Repositories:** `231` | **Total Formal Files:** `667,540`
+- **Repositories:** `231` | **Total Formal Files:** `667,543`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
@@ -43,7 +43,7 @@ Standalone machine-checked research papers grouped by period and monograph.
 | [`dlear1989/EASLean`](../by-repo/dlear1989__EASLean.md) | `lean4` | `community` | 951 | `tensors-ml-gpu` | `8e9037943a` |
 | [`google-deepmind/formal-papers-2012`](../by-repo/google-deepmind__formal-papers-2012.md) | `lean4` | `community` | 833 | `formalized-papers-general` | `9e6b996403` |
 | [`DirectedPolymerLEAN/Full-Path-Overlap-Lean`](../by-repo/DirectedPolymerLEAN__Full-Path-Overlap-Lean.md) | `lean4` | `community` | 822 | `probability-statistics` | `7cbccb2454` |
-| [`kutomanovhennadii/transformer-semantic-structure`](../by-repo/kutomanovhennadii__transformer-semantic-structure.md) | `lean4` | `community` | 818 | `theoretical-physics-quantum-gravity` | `0f1b549e73` |
+| [`kutomanovhennadii/transformer-semantic-structure`](../by-repo/kutomanovhennadii__transformer-semantic-structure.md) | `lean4` | `community` | 821 | `theoretical-physics-quantum-gravity` | `6f66bdd94a` |
 | [`GiacomOrtali/convexorthogonal`](../by-repo/GiacomOrtali__convexorthogonal.md) | `lean4` | `community` | 783 | `optimization-numerical` | `f1343b6186` |
 | [`Craciun-Alexandru/CL-proofs`](../by-repo/Craciun-Alexandru__CL-proofs.md) | `lean4` | `community` | 768 | `tactics-meta-infrastructure` | `ef160e0c53` |
 | [`hongxiangharry/mertens-lean-rh`](../by-repo/hongxiangharry__mertens-lean-rh.md) | `lean4` | `community` | 730 | `number-theory` | `71e0416635` |
@@ -117,7 +117,7 @@ Standalone machine-checked research papers grouped by period and monograph.
 | [`0thernes/erdos142-torus-reducibility-v3`](../by-repo/0thernes__erdos142-torus-reducibility-v3.md) | `lean4` | `curated` | 69 | `formalized-papers-general` | `d9b41003fc` |
 | [`andreibrash/lev-conjecture`](../by-repo/andreibrash__lev-conjecture.md) | `lean4` | `community` | 68 | `algebra` | `f72ffeaad2` |
 | [`jaeohwoo/turan-poisson-insertion`](../by-repo/jaeohwoo__turan-poisson-insertion.md) | `lean4` | `community` | 67 | `tactics-meta-infrastructure` | `cf7a5a61bd` |
-| [`amacgregor/lean-payroll-ca`](../by-repo/amacgregor__lean-payroll-ca.md) | `lean4` | `community` | 66 | `hardware-circuits-zk` | `41d3b09023` |
+| [`amacgregor/lean-payroll-ca`](../by-repo/amacgregor__lean-payroll-ca.md) | `lean4` | `community` | 66 | `hardware-circuits-zk` | `d3756dbce2` |
 | [`jjtripodo-lgtm/erdos-670-r5`](../by-repo/jjtripodo-lgtm__erdos-670-r5.md) | `lean4` | `curated` | 65 | `tactics-meta-infrastructure` | `694d1f8407` |
 | [`carlok/escaping-set-measure`](../by-repo/carlok__escaping-set-measure.md) | `lean4` | `curated` | 64 | `tactics-meta-infrastructure` | `a7ebb526a2` |
 | [`Apsiape/hyperbolic-group-not-sofic`](../by-repo/Apsiape__hyperbolic-group-not-sofic.md) | `lean4` | `curated` | 62 | `tactics-meta-infrastructure` | `5424507e4b` |
