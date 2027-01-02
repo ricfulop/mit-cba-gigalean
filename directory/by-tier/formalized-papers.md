@@ -2,7 +2,7 @@
 
 Standalone machine-checked research papers grouped by period and monograph.
 
-- **Repositories:** `230` | **Total Formal Files:** `667,456`
+- **Repositories:** `230` | **Total Formal Files:** `667,457`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
@@ -98,8 +98,8 @@ Standalone machine-checked research papers grouped by period and monograph.
 | [`buildoak/gaussian-moat-cuda`](../by-repo/buildoak__gaussian-moat-cuda.md) | `lean4` | `community` | 101 | `number-theory` | `c2e402c5b9` |
 | [`jjtripodo-lgtm/sparse-binary-determinant-bounds-lean`](../by-repo/jjtripodo-lgtm__sparse-binary-determinant-bounds-lean.md) | `lean4` | `curated` | 101 | `linear-representation` | `a78f0750a2` |
 | [`Mordecai2001/weakly-modular-guarantees-lean`](../by-repo/Mordecai2001__weakly-modular-guarantees-lean.md) | `lean4` | `community` | 99 | `number-theory` | `88cc9bef7f` |
+| [`OperatorPhoenix/lean4-standalone-proofs`](../by-repo/OperatorPhoenix__lean4-standalone-proofs.md) | `lean4` | `curated` | 96 | `tensors-ml-gpu` | `f32d4df004` |
 | [`LinKunJun/KleinSwap`](../by-repo/LinKunJun__KleinSwap.md) | `lean4` | `community` | 95 | `combinatorics` | `55b3721faa` |
-| [`OperatorPhoenix/lean4-standalone-proofs`](../by-repo/OperatorPhoenix__lean4-standalone-proofs.md) | `lean4` | `curated` | 95 | `tensors-ml-gpu` | `3944cb26d6` |
 | [`PUITAR/ulam-lsh-distortion`](../by-repo/PUITAR__ulam-lsh-distortion.md) | `lean4` | `community` | 93 | `tactics-meta-infrastructure` | `374d206403` |
 | [`Apsiape/domain-nonembedding`](../by-repo/Apsiape__domain-nonembedding.md) | `lean4` | `curated` | 92 | `tactics-meta-infrastructure` | `ce1b3932d5` |
 | [`jjtripodo-lgtm/proof-complexity-companions`](../by-repo/jjtripodo-lgtm__proof-complexity-companions.md) | `lean4` | `curated` | 92 | `tactics-meta-infrastructure` | `54a92c39f3` |
