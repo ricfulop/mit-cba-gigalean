@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `bd9d5e3782d1eb01f2f92f1a889809f6e52dbf36`
 - **Formal Proof Files:** `1,256` (out of `7,184` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bfxh__trit.jsonl.gz` (10.6 KB)
-- **Upstream Git Size:** `51.16 MB` | **Stars:** `7` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `51.45 MB` | **Stars:** `7` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `4.37.1` | **Last Pushed:** `2027-01-02T05:42:20Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

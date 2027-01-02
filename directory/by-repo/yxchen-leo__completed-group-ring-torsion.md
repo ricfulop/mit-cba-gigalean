@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `0d310924d50f7fb525c5aa76ee4b0e25dfd87400`
 - **Formal Proof Files:** `344` (out of `399` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yxchen-leo__completed-group-ring-torsion.jsonl.gz` (3.5 KB)
-- **Upstream Git Size:** `1.93 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.99 MB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T05:33:44Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Torsion in algebraic tensor products of completed group rings.
 

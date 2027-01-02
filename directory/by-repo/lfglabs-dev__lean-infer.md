@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8adc566c02630cafeb3207854cd6908182c123e4`
 - **Formal Proof Files:** `118` (out of `323` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lfglabs-dev__lean-infer.jsonl.gz` (1.6 KB)
-- **Upstream Git Size:** `3.24 MB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T05:54:01Z`
+- **Upstream Git Size:** `3.33 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T06:16:18Z`
 - **Notes:** Formally verified bare-metal LLM inference compiler and runtime in Lean 4 (Hexagon CDSP HMX/HVX, ARM64, Metal, CUDA).
 
 ## Agent Commands

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `272` (out of `1,427` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rickyjreyes__math.jsonl.gz` (3.5 KB)
 - **Upstream Git Size:** `68.64 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `2027-01-02T06:00:22Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `2027-01-02T06:26:01Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

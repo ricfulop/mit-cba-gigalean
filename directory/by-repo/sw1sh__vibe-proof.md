@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `11` (out of `25` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sw1sh__vibe-proof.jsonl.gz` (359 B)
 - **Upstream Git Size:** `4.92 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2027-01-02T01:17:51Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2027-01-02T06:17:50Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

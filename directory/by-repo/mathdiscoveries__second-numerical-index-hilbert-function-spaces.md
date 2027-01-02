@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/second-numerical-index-hilbert-function-spaces
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e6dfff5db6b95092b9d0b352cc0076d447000be5`
+- **Pinned Commit (`main`):** `4c60cb3e85ee9e4dfc7e91674e6501bcfaf97328`
 - **Formal Proof Files:** `17` (out of `40` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__second-numerical-index-hilbert-function-spaces.jsonl.gz` (445 B)
 - **Upstream Git Size:** `714.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch mathdiscoveries/second-numerical-index-hilbert
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`Challenge.lean`](https://github.com/mathdiscoveries/second-numerical-index-hilbert-function-spaces/blob/e6dfff5db6b95092b9d0b352cc0076d447000be5/Challenge.lean)
-- `analysis`: [`SecondNumericalIndexHilbertFunctionSpaces.lean`](https://github.com/mathdiscoveries/second-numerical-index-hilbert-function-spaces/blob/e6dfff5db6b95092b9d0b352cc0076d447000be5/SecondNumericalIndexHilbertFunctionSpaces.lean)
-- `analysis`: [`SecondNumericalIndexHilbertFunctionSpaces/Basic.lean`](https://github.com/mathdiscoveries/second-numerical-index-hilbert-function-spaces/blob/e6dfff5db6b95092b9d0b352cc0076d447000be5/SecondNumericalIndexHilbertFunctionSpaces/Basic.lean)
-- `combinatorics`: [`SecondNumericalIndexHilbertFunctionSpaces/PlanarCore.lean`](https://github.com/mathdiscoveries/second-numerical-index-hilbert-function-spaces/blob/e6dfff5db6b95092b9d0b352cc0076d447000be5/SecondNumericalIndexHilbertFunctionSpaces/PlanarCore.lean)
+- `analysis`: [`Challenge.lean`](https://github.com/mathdiscoveries/second-numerical-index-hilbert-function-spaces/blob/4c60cb3e85ee9e4dfc7e91674e6501bcfaf97328/Challenge.lean)
+- `analysis`: [`SecondNumericalIndexHilbertFunctionSpaces.lean`](https://github.com/mathdiscoveries/second-numerical-index-hilbert-function-spaces/blob/4c60cb3e85ee9e4dfc7e91674e6501bcfaf97328/SecondNumericalIndexHilbertFunctionSpaces.lean)
+- `analysis`: [`SecondNumericalIndexHilbertFunctionSpaces/Basic.lean`](https://github.com/mathdiscoveries/second-numerical-index-hilbert-function-spaces/blob/4c60cb3e85ee9e4dfc7e91674e6501bcfaf97328/SecondNumericalIndexHilbertFunctionSpaces/Basic.lean)
+- `combinatorics`: [`SecondNumericalIndexHilbertFunctionSpaces/PlanarCore.lean`](https://github.com/mathdiscoveries/second-numerical-index-hilbert-function-spaces/blob/4c60cb3e85ee9e4dfc7e91674e6501bcfaf97328/SecondNumericalIndexHilbertFunctionSpaces/PlanarCore.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `7beec2a82f47f9f22b67455fec60848bf4aa395c`
 - **Formal Proof Files:** `37` (out of `54` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/math-optimization-problems__c108a-granville-lumley-constant.jsonl.gz` (685 B)
-- **Upstream Git Size:** `90.0 KB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `751.0 KB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T05:30:26Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A Lower Bound for the Granville-Lumley Constant C_108a.
 

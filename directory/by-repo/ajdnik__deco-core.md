@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ajdnik/deco-core
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4c48160306325cc6e7bcf78eeb947cf1885aee1d`
+- **Pinned Commit (`main`):** `d981bc9c3eee8602d3938cff83c2e1eb973823b0`
 - **Formal Proof Files:** `81` (out of `277` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ajdnik__deco-core.jsonl.gz` (1.0 KB)
 - **Upstream Git Size:** `2.74 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T02:23:00Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T06:43:05Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,9 +29,9 @@ python3 scripts/gigalean.py fetch ajdnik/deco-core --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`verification/extracted/Audit.lean`](https://github.com/ajdnik/deco-core/blob/4c48160306325cc6e7bcf78eeb947cf1885aee1d/verification/extracted/Audit.lean)
-- `computer-science-verification`: [`verification/extracted/DecoModel.lean`](https://github.com/ajdnik/deco-core/blob/4c48160306325cc6e7bcf78eeb947cf1885aee1d/verification/extracted/DecoModel.lean)
-- `computer-science-verification`: [`verification/extracted/DecoModel/Assumptions/FunsExternal.lean`](https://github.com/ajdnik/deco-core/blob/4c48160306325cc6e7bcf78eeb947cf1885aee1d/verification/extracted/DecoModel/Assumptions/FunsExternal.lean)
-- `tactics-meta-infrastructure`: [`verification/lean/Audit.lean`](https://github.com/ajdnik/deco-core/blob/4c48160306325cc6e7bcf78eeb947cf1885aee1d/verification/lean/Audit.lean)
-- `tactics-meta-infrastructure`: [`verification/lean/DecoSpec.lean`](https://github.com/ajdnik/deco-core/blob/4c48160306325cc6e7bcf78eeb947cf1885aee1d/verification/lean/DecoSpec.lean)
-- `tactics-meta-infrastructure`: [`verification/lean/DecoSpec/Basic.lean`](https://github.com/ajdnik/deco-core/blob/4c48160306325cc6e7bcf78eeb947cf1885aee1d/verification/lean/DecoSpec/Basic.lean)
+- `computer-science-verification`: [`verification/extracted/Audit.lean`](https://github.com/ajdnik/deco-core/blob/d981bc9c3eee8602d3938cff83c2e1eb973823b0/verification/extracted/Audit.lean)
+- `computer-science-verification`: [`verification/extracted/DecoModel.lean`](https://github.com/ajdnik/deco-core/blob/d981bc9c3eee8602d3938cff83c2e1eb973823b0/verification/extracted/DecoModel.lean)
+- `computer-science-verification`: [`verification/extracted/DecoModel/Assumptions/FunsExternal.lean`](https://github.com/ajdnik/deco-core/blob/d981bc9c3eee8602d3938cff83c2e1eb973823b0/verification/extracted/DecoModel/Assumptions/FunsExternal.lean)
+- `tactics-meta-infrastructure`: [`verification/lean/Audit.lean`](https://github.com/ajdnik/deco-core/blob/d981bc9c3eee8602d3938cff83c2e1eb973823b0/verification/lean/Audit.lean)
+- `tactics-meta-infrastructure`: [`verification/lean/DecoSpec.lean`](https://github.com/ajdnik/deco-core/blob/d981bc9c3eee8602d3938cff83c2e1eb973823b0/verification/lean/DecoSpec.lean)
+- `tactics-meta-infrastructure`: [`verification/lean/DecoSpec/Basic.lean`](https://github.com/ajdnik/deco-core/blob/d981bc9c3eee8602d3938cff83c2e1eb973823b0/verification/lean/DecoSpec/Basic.lean)

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3924fc3e69e13f55a22138be1233a22cbf3bb451`
 - **Formal Proof Files:** `3,632` (out of `9,273` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ssenge__LAIF.jsonl.gz` (40.7 KB)
-- **Upstream Git Size:** `72.81 MB` | **Stars:** `5` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc1` | **Last Pushed:** `2027-01-02T05:47:26Z`
+- **Upstream Git Size:** `71.38 MB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc1` | **Last Pushed:** `2027-01-02T06:17:23Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

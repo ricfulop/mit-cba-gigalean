@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `22c366eba8d923f61be7967a2bf1438e19897907`
 - **Formal Proof Files:** `78` (out of `89` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/QuanyuTang__polya-cylinders-formalization-Palomar.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `978.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `978.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-27T19:27:13Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

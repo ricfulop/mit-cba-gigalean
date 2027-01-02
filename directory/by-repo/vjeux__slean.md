@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/vjeux/slean
 - **Tier:** [`ai-provers`](../by-tier/ai-provers.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `0ebdb8100824aa4040b6e22a4643a285cdaa177f`
+- **Pinned Commit (`main`):** `585fd802f60dc8b159e3933a8ddb40764350440f`
 - **Formal Proof Files:** `5,926` (out of `13,059` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/vjeux__slean.jsonl.gz` (70.2 KB)
-- **Upstream Git Size:** `265.33 MB` | **Stars:** `203` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T05:45:18Z`
+- **Upstream Git Size:** `266.02 MB` | **Stars:** `203` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T06:53:48Z`
 - **Notes:** Fast, experimental Lean 4-compatible implementation and test suite in Rust.
 
 ## Agent Commands
@@ -32,6 +32,6 @@ python3 scripts/gigalean.py fetch vjeux/slean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`engines/slean-cli/tests/checks/coinductive_like.lean`](https://github.com/vjeux/slean/blob/0ebdb8100824aa4040b6e22a4643a285cdaa177f/engines/slean-cli/tests/checks/coinductive_like.lean)
-- `tactics-meta-infrastructure`: [`engines/slean-cli/tests/checks/coinductive_like_trap.lean`](https://github.com/vjeux/slean/blob/0ebdb8100824aa4040b6e22a4643a285cdaa177f/engines/slean-cli/tests/checks/coinductive_like_trap.lean)
-- `tactics-meta-infrastructure`: [`engines/slean-cli/tests/checks/effect_bv_decide.lean`](https://github.com/vjeux/slean/blob/0ebdb8100824aa4040b6e22a4643a285cdaa177f/engines/slean-cli/tests/checks/effect_bv_decide.lean)
+- `tactics-meta-infrastructure`: [`engines/slean-cli/tests/checks/coinductive_like.lean`](https://github.com/vjeux/slean/blob/585fd802f60dc8b159e3933a8ddb40764350440f/engines/slean-cli/tests/checks/coinductive_like.lean)
+- `tactics-meta-infrastructure`: [`engines/slean-cli/tests/checks/coinductive_like_trap.lean`](https://github.com/vjeux/slean/blob/585fd802f60dc8b159e3933a8ddb40764350440f/engines/slean-cli/tests/checks/coinductive_like_trap.lean)
+- `tactics-meta-infrastructure`: [`engines/slean-cli/tests/checks/effect_bv_decide.lean`](https://github.com/vjeux/slean/blob/585fd802f60dc8b159e3933a8ddb40764350440f/engines/slean-cli/tests/checks/effect_bv_decide.lean)

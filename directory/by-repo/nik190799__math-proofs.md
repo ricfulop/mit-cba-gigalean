@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `4caa081707f9a8515c1eb08d70317367dd952a2c`
 - **Formal Proof Files:** `18` (out of `2,651` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nik190799__math-proofs.jsonl.gz` (365 B)
-- **Upstream Git Size:** `284.24 MB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `288.27 MB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T05:33:46Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

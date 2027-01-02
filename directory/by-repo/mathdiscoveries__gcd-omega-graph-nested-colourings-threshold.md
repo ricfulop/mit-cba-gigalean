@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/gcd-omega-graph-nested-colourings-threshold
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ce108f8ae6b19edc0f2aa23b0dcd3c5bfab3fbfb`
+- **Pinned Commit (`main`):** `73bc8ce9a59ea3d9201579d12ad1f072f292d5ce`
 - **Formal Proof Files:** `11` (out of `42` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__gcd-omega-graph-nested-colourings-threshold.jsonl.gz` (325 B)
 - **Upstream Git Size:** `232.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/gcd-omega-graph-nested-colouri
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/gcd-omega-graph-nested-colourings-threshold/blob/ce108f8ae6b19edc0f2aa23b0dcd3c5bfab3fbfb/Challenge.lean)
-- `combinatorics`: [`GcdOmegaGraphNestedColouringsThreshold.lean`](https://github.com/mathdiscoveries/gcd-omega-graph-nested-colourings-threshold/blob/ce108f8ae6b19edc0f2aa23b0dcd3c5bfab3fbfb/GcdOmegaGraphNestedColouringsThreshold.lean)
-- `combinatorics`: [`GcdOmegaGraphNestedColouringsThreshold/Basic.lean`](https://github.com/mathdiscoveries/gcd-omega-graph-nested-colourings-threshold/blob/ce108f8ae6b19edc0f2aa23b0dcd3c5bfab3fbfb/GcdOmegaGraphNestedColouringsThreshold/Basic.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/gcd-omega-graph-nested-colourings-threshold/blob/73bc8ce9a59ea3d9201579d12ad1f072f292d5ce/Challenge.lean)
+- `combinatorics`: [`GcdOmegaGraphNestedColouringsThreshold.lean`](https://github.com/mathdiscoveries/gcd-omega-graph-nested-colourings-threshold/blob/73bc8ce9a59ea3d9201579d12ad1f072f292d5ce/GcdOmegaGraphNestedColouringsThreshold.lean)
+- `combinatorics`: [`GcdOmegaGraphNestedColouringsThreshold/Basic.lean`](https://github.com/mathdiscoveries/gcd-omega-graph-nested-colourings-threshold/blob/73bc8ce9a59ea3d9201579d12ad1f072f292d5ce/GcdOmegaGraphNestedColouringsThreshold/Basic.lean)

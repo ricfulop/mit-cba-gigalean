@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e99857bdf4a33047cafb0a6cb5ceef66e0d463a3`
 - **Formal Proof Files:** `56` (out of `863` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Svyable__LibLib.jsonl.gz` (907 B)
-- **Upstream Git Size:** `29.84 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T05:54:35Z`
+- **Upstream Git Size:** `29.85 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T06:10:54Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

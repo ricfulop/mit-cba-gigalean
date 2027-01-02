@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `77` (out of `1,936` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/birbprophet__proofseam.jsonl.gz` (1.1 KB)
 - **Upstream Git Size:** `13.78 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T05:50:27Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T06:48:47Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

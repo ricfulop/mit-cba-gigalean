@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `78da1b886770ab400f17c226692d5352a060c221`
 - **Formal Proof Files:** `27` (out of `3,406` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sidra-lang__sidra.sdr.jsonl.gz` (495 B)
-- **Upstream Git Size:** `132.72 MB` | **Stars:** `7` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T05:52:07Z`
+- **Upstream Git Size:** `132.84 MB` | **Stars:** `7` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T06:39:41Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
