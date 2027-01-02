@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c297c088e8320499bb190bab2a4c01022982ca4e`
 - **Formal Proof Files:** `52` (out of `60` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/G-course__char-p-NAhodge-formalization.jsonl.gz` (898 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `187.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0-rc1` | **Last Pushed:** `2026-09-24T08:23:36Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
