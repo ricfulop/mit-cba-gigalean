@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b877486e614f0ddb03ceb5b270344dbe448eba20`
 - **Formal Proof Files:** `79` (out of `96` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SteveWmoc__lean-ordinal-analysis.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `214.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-19T23:21:23Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
