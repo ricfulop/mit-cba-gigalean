@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `4` (out of `19` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ValentinStrach__inverting-distances.jsonl.gz` (215 B)
 - **Upstream Git Size:** `29.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T19:47:28Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T08:26:17Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Reversing the order of distances between points of the plane.
 
 ## Agent Commands

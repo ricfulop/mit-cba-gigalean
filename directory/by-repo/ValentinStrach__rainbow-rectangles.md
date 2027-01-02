@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `4` (out of `19` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ValentinStrach__rainbow-rectangles.jsonl.gz` (213 B)
 - **Upstream Git Size:** `30.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T21:32:18Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T08:26:26Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Rainbow rectangles in arrays without repetition.
 
 ## Agent Commands

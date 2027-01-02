@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3f14347037826ff8b1960d60310afbe37094e229`
 - **Formal Proof Files:** `11` (out of `213` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/phystools__ChronoLogic.jsonl.gz` (347 B)
-- **Upstream Git Size:** `18.18 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `18.56 MB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T07:37:59Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

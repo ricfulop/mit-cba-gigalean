@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9de0978d6ab75dfac60e85664d1b7d0a50ad248f`
 - **Formal Proof Files:** `7` (out of `36` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Droptops__sharper-block-permutation-codes.jsonl.gz` (313 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `754.0 KB` | **Stars:** `0` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-30T07:44:33Z`
 - **Notes:** Auto-discovered from arXiv:2612.47844 — Sharper Block-Preserving Permutation Codes: A Lean-Checked Strengthening of the GLN Separation Lemma
 
 ## Agent Commands

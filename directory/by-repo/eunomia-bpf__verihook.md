@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0036e75a6c693ac6513b6113fba8c0b68977ba81`
 - **Formal Proof Files:** `43` (out of `182` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/eunomia-bpf__verihook.jsonl.gz` (685 B)
-- **Upstream Git Size:** `1.77 MB` | **Stars:** `16` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T07:35:50Z`
+- **Upstream Git Size:** `1.86 MB` | **Stars:** `16` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T08:57:57Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7971cc7fa43b34a5c9039664b6b0897afc231e63`
 - **Formal Proof Files:** `323` (out of `712` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sugish__gross-lattice-crossings.jsonl.gz` (3.5 KB)
-- **Upstream Git Size:** `19.55 MB` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T07:50:53Z`
+- **Upstream Git Size:** `19.81 MB` | **Stars:** `0` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T08:50:47Z`
 - **Notes:** Auto-discovered via Lean Zulip (#AI authored projects).
 
 ## Agent Commands

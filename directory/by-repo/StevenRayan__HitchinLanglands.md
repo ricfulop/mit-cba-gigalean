@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `69b78c84eb5b83ebbd4101cab78f46025e298673`
 - **Formal Proof Files:** `6` (out of `91` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/StevenRayan__HitchinLanglands.jsonl.gz` (253 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.60 MB` | **Stars:** `0` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2026-12-31T17:42:40Z`
 - **Notes:** Auto-discovered from arXiv:2612.51055 — A proof of the Gaitsgory--Raskin characteristic cycle identity in geometric Langlands for central quotients of $\mathrm{
 
 ## Agent Commands

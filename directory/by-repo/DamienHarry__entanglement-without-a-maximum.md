@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `1e27d79c4eee4206e5d546510b99b8e891518626`
 - **Formal Proof Files:** `4` (out of `17` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DamienHarry__entanglement-without-a-maximum.jsonl.gz` (219 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `756.0 KB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T07:24:37Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

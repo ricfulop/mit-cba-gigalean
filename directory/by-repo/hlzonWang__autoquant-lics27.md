@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e6b0c554e14c4353dec93b272bbae9cb1c89ff17`
 - **Formal Proof Files:** `12` (out of `23` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hlzonWang__autoquant-lics27.jsonl.gz` (367 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `891.0 KB` | **Stars:** `0` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-01T17:51:03Z`
 - **Notes:** Auto-discovered from arXiv:2612.50723 — The Exact Complexity of Generalized Quantifiers in Word-, Tree-, and $ω$-Automatic Structures
 
 ## Agent Commands

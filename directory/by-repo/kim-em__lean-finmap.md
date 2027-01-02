@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `9` (out of `18` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kim-em__lean-finmap.jsonl.gz` (287 B)
 - **Upstream Git Size:** `71.0 KB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:nightly-2025-08-19` | **Last Pushed:** `2026-12-16T01:40:37Z`
+- **Lean Toolchain:** `leanprover/lean4:nightly-2025-08-19` | **Last Pushed:** `2026-12-16T01:41:09Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

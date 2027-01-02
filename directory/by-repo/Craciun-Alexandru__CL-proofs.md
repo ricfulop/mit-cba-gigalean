@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ef160e0c53d820c660413475b7fcfaad1e0318b2`
 - **Formal Proof Files:** `768` (out of `841` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Craciun-Alexandru__CL-proofs.jsonl.gz` (8.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.71 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-31T14:23:59Z`
 - **Notes:** Auto-discovered from arXiv:2612.50600 — Beyond Homogeneity: A Classification of Conservation Laws in Neural Networks
 
 ## Agent Commands

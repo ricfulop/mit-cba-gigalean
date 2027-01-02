@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/boryspaulewicz/odkrywanie_metod_teoretycznych_psychologii
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `2ba47a40f0f8e77864dda9e11b594f9c44eb76a2`
+- **Pinned Commit (`main`):** `ff12b326f14202dd1ab9843dd8864ee48f139d99`
 - **Formal Proof Files:** `16` (out of `20` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/boryspaulewicz__odkrywanie_metod_teoretycznych_psychologii.jsonl.gz` (477 B)
 - **Upstream Git Size:** `19.88 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-01T20:57:17Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T08:39:15Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch boryspaulewicz/odkrywanie_metod_teoretycznych_
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`alternatywa_negacja_falsz_skrot.lean`](https://github.com/boryspaulewicz/odkrywanie_metod_teoretycznych_psychologii/blob/2ba47a40f0f8e77864dda9e11b594f9c44eb76a2/alternatywa_negacja_falsz_skrot.lean)
-- `formalized-papers-general`: [`implikacja_jako_typ_funkcji_skrot.lean`](https://github.com/boryspaulewicz/odkrywanie_metod_teoretycznych_psychologii/blob/2ba47a40f0f8e77864dda9e11b594f9c44eb76a2/implikacja_jako_typ_funkcji_skrot.lean)
-- `formalized-papers-general`: [`implikacja_koniunkcja_i_prawda_skrot.lean`](https://github.com/boryspaulewicz/odkrywanie_metod_teoretycznych_psychologii/blob/2ba47a40f0f8e77864dda9e11b594f9c44eb76a2/implikacja_koniunkcja_i_prawda_skrot.lean)
+- `formalized-papers-general`: [`alternatywa_negacja_falsz_skrot.lean`](https://github.com/boryspaulewicz/odkrywanie_metod_teoretycznych_psychologii/blob/ff12b326f14202dd1ab9843dd8864ee48f139d99/alternatywa_negacja_falsz_skrot.lean)
+- `formalized-papers-general`: [`implikacja_jako_typ_funkcji_skrot.lean`](https://github.com/boryspaulewicz/odkrywanie_metod_teoretycznych_psychologii/blob/ff12b326f14202dd1ab9843dd8864ee48f139d99/implikacja_jako_typ_funkcji_skrot.lean)
+- `formalized-papers-general`: [`implikacja_koniunkcja_i_prawda_skrot.lean`](https://github.com/boryspaulewicz/odkrywanie_metod_teoretycznych_psychologii/blob/ff12b326f14202dd1ab9843dd8864ee48f139d99/implikacja_koniunkcja_i_prawda_skrot.lean)

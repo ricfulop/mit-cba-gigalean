@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0d02745a4bd486db8805b40ce0f1578bfa3f5212`
 - **Formal Proof Files:** `147` (out of `173` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jbaggett__bounded-compositions-lean.jsonl.gz` (2.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.17 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-12-31T18:06:23Z`
 - **Notes:** Auto-discovered from arXiv:2612.51064 — Hamilton paths with prescribed ends and Hamilton cycles in bounded-composition graphs
 
 ## Agent Commands

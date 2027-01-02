@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `33d3c801ef11f06ecb75876e68aeefe156807572`
 - **Formal Proof Files:** `20` (out of `81` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/darshi1337__leaventex.jsonl.gz` (394 B)
-- **Upstream Git Size:** `375.0 KB` | **Stars:** `10` | **License:** `MIT`
+- **Upstream Git Size:** `375.0 KB` | **Stars:** `11` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T15:45:45Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

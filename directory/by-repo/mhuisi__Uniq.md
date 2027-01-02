@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `9` (out of `69` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mhuisi__Uniq.jsonl.gz` (246 B)
 - **Upstream Git Size:** `3.06 MB` | **Stars:** `11` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:nightly-2023-01-14` | **Last Pushed:** `2023-05-08T16:00:14Z`
+- **Lean Toolchain:** `leanprover/lean4:nightly-2023-01-14` | **Last Pushed:** `2026-01-09T11:54:02Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

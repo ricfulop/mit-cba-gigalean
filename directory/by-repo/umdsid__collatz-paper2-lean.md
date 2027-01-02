@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2d1bb50017a331e64c478c3d6dfd132460be172c`
 - **Formal Proof Files:** `10` (out of `67` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/umdsid__collatz-paper2-lean.jsonl.gz` (318 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `404.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-29T08:56:23Z`
 - **Notes:** Auto-discovered from arXiv:2612.47507 — Collatz survivor histories as a random walk with a wall
 
 ## Agent Commands

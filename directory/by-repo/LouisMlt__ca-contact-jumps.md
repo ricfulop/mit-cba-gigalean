@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `96cf304a50cc5241661df1377e6aaccd63e0fd2e`
 - **Formal Proof Files:** `26` (out of `61` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LouisMlt__ca-contact-jumps.jsonl.gz` (523 B)
-- **Upstream Git Size:** `887.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T08:00:04Z`
+- **Upstream Git Size:** `1.04 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T08:10:53Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Unbounded Prime-Factor Jumps in Fixed-Level Colossally Abundant Contact Sets.
 
 ## Agent Commands

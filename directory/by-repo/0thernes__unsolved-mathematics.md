@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `2ca435eeb776f560f73dbc1fb3e9165682fbf2be`
 - **Formal Proof Files:** `15` (out of `1,576` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/0thernes__unsolved-mathematics.jsonl.gz` (379 B)
-- **Upstream Git Size:** `27.22 MB` | **Stars:** `3` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `28.01 MB` | **Stars:** `3` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T07:44:45Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

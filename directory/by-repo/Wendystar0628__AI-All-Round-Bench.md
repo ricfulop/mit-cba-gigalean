@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Wendystar0628/AI-All-Round-Bench
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a4d2866765789d934e0d08da33e359a0d2e337da`
+- **Pinned Commit (`main`):** `28d2ed8df7ab421e417fa9ae261e1009b81fccfa`
 - **Formal Proof Files:** `238` (out of `19,093` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Wendystar0628__AI-All-Round-Bench.jsonl.gz` (2.8 KB)
-- **Upstream Git Size:** `2.01 GB` | **Stars:** `958` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-01T14:22:39Z`
+- **Upstream Git Size:** `2.01 GB` | **Stars:** `959` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T09:08:23Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch Wendystar0628/AI-All-Round-Bench --dest .cache
 
 ## Sample Module Links (Pinned SHA)
 
-- `tensors-ml-gpu`: [`archives/decathlon-if/unlimited/Claude/Haiku5.5/形式化证明题/submission/Problem1.lean`](https://github.com/Wendystar0628/AI-All-Round-Bench/blob/a4d2866765789d934e0d08da33e359a0d2e337da/archives/decathlon-if/unlimited/Claude/Haiku5.5/形式化证明题/submission/Problem1.lean)
-- `tensors-ml-gpu`: [`archives/decathlon-if/unlimited/Claude/Haiku5.5/形式化证明题/submission/Problem2.lean`](https://github.com/Wendystar0628/AI-All-Round-Bench/blob/a4d2866765789d934e0d08da33e359a0d2e337da/archives/decathlon-if/unlimited/Claude/Haiku5.5/形式化证明题/submission/Problem2.lean)
-- `tensors-ml-gpu`: [`archives/decathlon-if/unlimited/Claude/Haiku5.5/形式化证明题/submission/Problem6.lean`](https://github.com/Wendystar0628/AI-All-Round-Bench/blob/a4d2866765789d934e0d08da33e359a0d2e337da/archives/decathlon-if/unlimited/Claude/Haiku5.5/形式化证明题/submission/Problem6.lean)
+- `tensors-ml-gpu`: [`archives/decathlon-if/unlimited/Claude/Haiku5.5/形式化证明题/submission/Problem1.lean`](https://github.com/Wendystar0628/AI-All-Round-Bench/blob/28d2ed8df7ab421e417fa9ae261e1009b81fccfa/archives/decathlon-if/unlimited/Claude/Haiku5.5/形式化证明题/submission/Problem1.lean)
+- `tensors-ml-gpu`: [`archives/decathlon-if/unlimited/Claude/Haiku5.5/形式化证明题/submission/Problem2.lean`](https://github.com/Wendystar0628/AI-All-Round-Bench/blob/28d2ed8df7ab421e417fa9ae261e1009b81fccfa/archives/decathlon-if/unlimited/Claude/Haiku5.5/形式化证明题/submission/Problem2.lean)
+- `tensors-ml-gpu`: [`archives/decathlon-if/unlimited/Claude/Haiku5.5/形式化证明题/submission/Problem6.lean`](https://github.com/Wendystar0628/AI-All-Round-Bench/blob/28d2ed8df7ab421e417fa9ae261e1009b81fccfa/archives/decathlon-if/unlimited/Claude/Haiku5.5/形式化证明题/submission/Problem6.lean)

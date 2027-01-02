@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d8c556554e086c0f2e1591978e07794826604b98`
 - **Formal Proof Files:** `4` (out of `10` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/antonlipin96__compactness-resolvability.jsonl.gz` (273 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.03 MB` | **Stars:** `0` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-29T07:57:50Z`
 - **Notes:** Auto-discovered from arXiv:2612.46217 — Resolvability of feebly compact and countably compact spaces
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ebceb6f38cd4acf1f695f5b8d9ac1fd79203704a`
 - **Formal Proof Files:** `408` (out of `724` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nmoinvaz__multidouble.jsonl.gz` (3.3 KB)
-- **Upstream Git Size:** `15.60 MB` | **Stars:** `2` | **License:** `BSD-3-Clause`
+- **Upstream Git Size:** `15.61 MB` | **Stars:** `2` | **License:** `BSD-3-Clause`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-02T06:59:19Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `77ca3ff8cce0cdcc19eb8e1fd4e4c338078e8b2a`
 - **Formal Proof Files:** `59` (out of `325` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/theironchef__cads-last-stand.jsonl.gz` (537 B)
-- **Upstream Git Size:** `55.08 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `55.75 MB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T06:58:46Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

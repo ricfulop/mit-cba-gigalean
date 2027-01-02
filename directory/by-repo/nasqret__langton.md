@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/nasqret/langton
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `244b6bae62d8e437f8414eb22a9196be3b07cfa3`
+- **Pinned Commit (`main`):** `848d5711e3659d96bc938606a6fa51969f30e671`
 - **Formal Proof Files:** `123` (out of `534` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nasqret__langton.jsonl.gz` (1.5 KB)
 - **Upstream Git Size:** `132.12 MB` | **Stars:** `3` | **License:** `0BSD`
@@ -31,6 +31,6 @@ python3 scripts/gigalean.py fetch nasqret/langton --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`ask-lean/AntQuestions.lean`](https://github.com/nasqret/langton/blob/244b6bae62d8e437f8414eb22a9196be3b07cfa3/ask-lean/AntQuestions.lean)
-- `tactics-meta-infrastructure`: [`ask-lean/AntQuestions/Remainder/Comparison.lean`](https://github.com/nasqret/langton/blob/244b6bae62d8e437f8414eb22a9196be3b07cfa3/ask-lean/AntQuestions/Remainder/Comparison.lean)
-- `tactics-meta-infrastructure`: [`ask-lean/AntQuestions/Remainder/Enter.lean`](https://github.com/nasqret/langton/blob/244b6bae62d8e437f8414eb22a9196be3b07cfa3/ask-lean/AntQuestions/Remainder/Enter.lean)
+- `tactics-meta-infrastructure`: [`ask-lean/AntQuestions.lean`](https://github.com/nasqret/langton/blob/848d5711e3659d96bc938606a6fa51969f30e671/ask-lean/AntQuestions.lean)
+- `tactics-meta-infrastructure`: [`ask-lean/AntQuestions/Remainder/Comparison.lean`](https://github.com/nasqret/langton/blob/848d5711e3659d96bc938606a6fa51969f30e671/ask-lean/AntQuestions/Remainder/Comparison.lean)
+- `tactics-meta-infrastructure`: [`ask-lean/AntQuestions/Remainder/Enter.lean`](https://github.com/nasqret/langton/blob/848d5711e3659d96bc938606a6fa51969f30e671/ask-lean/AntQuestions/Remainder/Enter.lean)

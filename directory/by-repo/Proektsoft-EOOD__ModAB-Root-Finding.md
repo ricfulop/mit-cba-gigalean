@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/Proektsoft-EOOD/ModAB-Root-Finding
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `96c454dda3f364a223b91490208f5b28613cf2ff`
+- **Pinned Commit (`main`):** `a00d378578c1d993c679bbc541dcce9d3df90ded`
 - **Formal Proof Files:** `30` (out of `331` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Proektsoft-EOOD__ModAB-Root-Finding.jsonl.gz` (573 B)
 - **Upstream Git Size:** `27.95 MB` | **Stars:** `5` | **License:** `Unknown`
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch Proektsoft-EOOD/ModAB-Root-Finding --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`MDPI-Algorithms-Data-2/ModAB.Switching.Lean/Audit.lean`](https://github.com/Proektsoft-EOOD/ModAB-Root-Finding/blob/96c454dda3f364a223b91490208f5b28613cf2ff/MDPI-Algorithms-Data-2/ModAB.Switching.Lean/Audit.lean)
-- `formalized-papers-general`: [`MDPI-Algorithms-Data-2/ModAB.Switching.Lean/ExportInventory.lean`](https://github.com/Proektsoft-EOOD/ModAB-Root-Finding/blob/96c454dda3f364a223b91490208f5b28613cf2ff/MDPI-Algorithms-Data-2/ModAB.Switching.Lean/ExportInventory.lean)
-- `formalized-papers-general`: [`MDPI-Algorithms-Data-2/ModAB.Switching.Lean/ModAB.lean`](https://github.com/Proektsoft-EOOD/ModAB-Root-Finding/blob/96c454dda3f364a223b91490208f5b28613cf2ff/MDPI-Algorithms-Data-2/ModAB.Switching.Lean/ModAB.lean)
+- `formalized-papers-general`: [`MDPI-Algorithms-Data-2/ModAB.Switching.Lean/Audit.lean`](https://github.com/Proektsoft-EOOD/ModAB-Root-Finding/blob/a00d378578c1d993c679bbc541dcce9d3df90ded/MDPI-Algorithms-Data-2/ModAB.Switching.Lean/Audit.lean)
+- `formalized-papers-general`: [`MDPI-Algorithms-Data-2/ModAB.Switching.Lean/ExportInventory.lean`](https://github.com/Proektsoft-EOOD/ModAB-Root-Finding/blob/a00d378578c1d993c679bbc541dcce9d3df90ded/MDPI-Algorithms-Data-2/ModAB.Switching.Lean/ExportInventory.lean)
+- `formalized-papers-general`: [`MDPI-Algorithms-Data-2/ModAB.Switching.Lean/ModAB.lean`](https://github.com/Proektsoft-EOOD/ModAB-Root-Finding/blob/a00d378578c1d993c679bbc541dcce9d3df90ded/MDPI-Algorithms-Data-2/ModAB.Switching.Lean/ModAB.lean)

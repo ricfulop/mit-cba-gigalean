@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `3` (out of `21` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ValentinStrach__hexagon-half-size-covers.jsonl.gz` (204 B)
 - **Upstream Git Size:** `24.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T08:37:37Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T08:26:22Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Covering a slice of the cube by half-size copies.
 
 ## Agent Commands

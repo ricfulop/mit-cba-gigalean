@@ -2,8 +2,8 @@
 
 - **Upstream URL:** https://github.com/david-engelmann/paperproof
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `05390e031b5709d02150a83e093f7533d2d69dae`
-- **Formal Proof Files:** `2` (out of `249` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `c8fccd1a1cce1702e473683a7062128c2916d107`
+- **Formal Proof Files:** `2` (out of `252` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david-engelmann__paperproof.jsonl.gz` (185 B)
 - **Upstream Git Size:** `2.14 MB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T16:19:33Z`
@@ -27,5 +27,5 @@ python3 scripts/gigalean.py fetch david-engelmann/paperproof --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`examples/anneal/scalar/Proof.lean`](https://github.com/david-engelmann/paperproof/blob/05390e031b5709d02150a83e093f7533d2d69dae/examples/anneal/scalar/Proof.lean)
-- `formalized-papers-general`: [`examples/anneal/scalar/Spec.lean`](https://github.com/david-engelmann/paperproof/blob/05390e031b5709d02150a83e093f7533d2d69dae/examples/anneal/scalar/Spec.lean)
+- `formalized-papers-general`: [`examples/anneal/scalar/Proof.lean`](https://github.com/david-engelmann/paperproof/blob/c8fccd1a1cce1702e473683a7062128c2916d107/examples/anneal/scalar/Proof.lean)
+- `formalized-papers-general`: [`examples/anneal/scalar/Spec.lean`](https://github.com/david-engelmann/paperproof/blob/c8fccd1a1cce1702e473683a7062128c2916d107/examples/anneal/scalar/Spec.lean)
