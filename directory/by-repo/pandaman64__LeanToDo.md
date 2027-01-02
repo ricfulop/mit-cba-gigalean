@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `10` (out of `24` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pandaman64__LeanToDo.jsonl.gz` (258 B)
 - **Upstream Git Size:** `37.0 KB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.27.0` | **Last Pushed:** `2026-08-19T10:53:32Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.27.0` | **Last Pushed:** `2026-08-19T10:54:04Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

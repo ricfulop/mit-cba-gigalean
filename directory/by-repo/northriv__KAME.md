@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `29f8b17dfbf487f242b0fe87ecca88ba6c3ceaf6`
 - **Formal Proof Files:** `62` (out of `1,161` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/northriv__KAME.jsonl.gz` (721 B)
-- **Upstream Git Size:** `106.74 MB` | **Stars:** `8` | **License:** `GPL-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-29T14:00:35Z`
+- **Upstream Git Size:** `106.80 MB` | **Stars:** `8` | **License:** `GPL-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T10:05:53Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

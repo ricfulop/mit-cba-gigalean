@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `9` (out of `21` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jeswr__RDF.lean.jsonl.gz` (244 B)
 - **Upstream Git Size:** `69.0 KB` | **Stars:** `10` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.6.0-rc1` | **Last Pushed:** `2024-12-17T23:30:36Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.6.0-rc1` | **Last Pushed:** `2026-11-13T13:01:39Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `496a7cc69e5d2c5c113e08ca184b706e1dd7d76f`
 - **Formal Proof Files:** `16` (out of `28` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/daizisheng__erdos-786.jsonl.gz` (337 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `823.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-09-28T08:11:52Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

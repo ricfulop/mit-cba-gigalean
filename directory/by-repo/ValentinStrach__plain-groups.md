@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `5e4a23232961f619ff9283a2292992718b357bab`
 - **Formal Proof Files:** `6` (out of `21` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ValentinStrach__plain-groups.jsonl.gz` (237 B)
-- **Upstream Git Size:** `36.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `38.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T08:26:19Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Groups G *_{C2} S3 with short confluent rewriting systems.
 

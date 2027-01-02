@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ViruSkin/kilang
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `5465f765b158013d996f8fa66519d241fdda6d60`
+- **Pinned Commit (`main`):** `d9b8eb15665c43bf74f62f0f34cbb9a9c3e53641`
 - **Formal Proof Files:** `114` (out of `247` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ViruSkin__kilang.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `6.47 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T08:29:16Z`
+- **Upstream Git Size:** `6.95 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T10:52:44Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch ViruSkin/kilang --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`proof/Ki.lean`](https://github.com/ViruSkin/kilang/blob/5465f765b158013d996f8fa66519d241fdda6d60/proof/Ki.lean)
-- `computer-science-verification`: [`proof/Ki/Check.lean`](https://github.com/ViruSkin/kilang/blob/5465f765b158013d996f8fa66519d241fdda6d60/proof/Ki/Check.lean)
-- `computer-science-verification`: [`proof/Ki/Code/Arm.lean`](https://github.com/ViruSkin/kilang/blob/5465f765b158013d996f8fa66519d241fdda6d60/proof/Ki/Code/Arm.lean)
+- `computer-science-verification`: [`proof/Ki.lean`](https://github.com/ViruSkin/kilang/blob/d9b8eb15665c43bf74f62f0f34cbb9a9c3e53641/proof/Ki.lean)
+- `computer-science-verification`: [`proof/Ki/Check.lean`](https://github.com/ViruSkin/kilang/blob/d9b8eb15665c43bf74f62f0f34cbb9a9c3e53641/proof/Ki/Check.lean)
+- `computer-science-verification`: [`proof/Ki/Code/Arm.lean`](https://github.com/ViruSkin/kilang/blob/d9b8eb15665c43bf74f62f0f34cbb9a9c3e53641/proof/Ki/Code/Arm.lean)

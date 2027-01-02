@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5bbadfadfc9b5d8d51e342593dd14e40a131db3a`
 - **Formal Proof Files:** `5` (out of `40` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kazah-png__aegis-vmm.jsonl.gz` (209 B)
-- **Upstream Git Size:** `107.0 KB` | **Stars:** `3` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T06:21:29Z`
+- **Upstream Git Size:** `120.0 KB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T08:15:02Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

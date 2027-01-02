@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `11` (out of `18` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/weiran-sun__pde.jsonl.gz` (331 B)
 - **Upstream Git Size:** `731.0 KB` | **Stars:** `13` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-08-20T05:02:20Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-12-08T23:28:17Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

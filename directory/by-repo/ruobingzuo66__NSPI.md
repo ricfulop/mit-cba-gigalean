@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5a329ba72d460ab62515cd96094aad2154facdc3`
 - **Formal Proof Files:** `156` (out of `186` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ruobingzuo66__NSPI.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.13.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.59 MB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.13.0` | **Last Pushed:** `2026-08-06T14:04:58Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f4df7e94a654143c8e6aa5797983af7c86600afa`
 - **Formal Proof Files:** `12` (out of `19` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/heartpunk__lean-otel.jsonl.gz` (288 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.27.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `121.0 KB` | **Stars:** `2` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.27.0` | **Last Pushed:** `2026-04-02T23:22:35Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

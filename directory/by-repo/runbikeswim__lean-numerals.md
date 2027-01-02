@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e2d7dc8636f40b4ad79062507e110f76c6dbfd8d`
 - **Formal Proof Files:** `19` (out of `30` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/runbikeswim__lean-numerals.jsonl.gz` (363 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:stable` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.06 MB` | **Stars:** `2` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:stable` | **Last Pushed:** `2026-12-29T14:48:45Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

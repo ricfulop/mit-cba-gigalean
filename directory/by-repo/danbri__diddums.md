@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ae252de11dbbe055a3e7a13b7b5c4bc1d6dba510`
 - **Formal Proof Files:** `1,051` (out of `1,210` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/danbri__diddums.jsonl.gz` (7.9 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `3.27 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-10-20T13:07:53Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

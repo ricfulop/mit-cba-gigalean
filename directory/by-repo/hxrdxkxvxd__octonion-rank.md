@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `816a01e16acb5849ba5ad9858e80cbb5a39b967d`
 - **Formal Proof Files:** `13` (out of `31` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hxrdxkxvxd__octonion-rank.jsonl.gz` (302 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.82 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-08-19T14:02:57Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

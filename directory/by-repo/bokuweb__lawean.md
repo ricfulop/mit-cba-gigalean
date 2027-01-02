@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `99fc0a2633102c5997b9c980504421c2b931ea21`
 - **Formal Proof Files:** `59` (out of `499` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bokuweb__lawean.jsonl.gz` (835 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.15.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.12 GB` | **Stars:** `2` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.15.0` | **Last Pushed:** `2026-10-04T07:14:32Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

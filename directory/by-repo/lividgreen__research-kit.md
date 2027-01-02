@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lividgreen/research-kit
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `cb3e1a97cf64a42d9a6994c20ee55864f971084c`
-- **Formal Proof Files:** `1` (out of `128` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `3b85cf3a4f3d2545e3d6ebfd357012993ddd855c`
+- **Formal Proof Files:** `1` (out of `133` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lividgreen__research-kit.jsonl.gz` (185 B)
 - **Upstream Git Size:** `4.65 MB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-01T23:02:49Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T11:35:09Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,4 +27,4 @@ python3 scripts/gigalean.py fetch lividgreen/research-kit --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`plugins/formal/skills/land/scripts/DeclManifest.lean`](https://github.com/lividgreen/research-kit/blob/cb3e1a97cf64a42d9a6994c20ee55864f971084c/plugins/formal/skills/land/scripts/DeclManifest.lean)
+- `formalized-papers-general`: [`plugins/formal/skills/land/scripts/DeclManifest.lean`](https://github.com/lividgreen/research-kit/blob/3b85cf3a4f3d2545e3d6ebfd357012993ddd855c/plugins/formal/skills/land/scripts/DeclManifest.lean)

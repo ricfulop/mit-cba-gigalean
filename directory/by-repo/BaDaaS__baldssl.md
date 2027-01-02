@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4c06635c9fe598a32f61f95aebc8578706eef69f`
 - **Formal Proof Files:** `1` (out of `584` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BaDaaS__baldssl.jsonl.gz` (150 B)
-- **Upstream Git Size:** `4.20 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T20:30:51Z`
+- **Upstream Git Size:** `4.04 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T09:44:34Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `10` (out of `18` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hargup__lean-http-client.jsonl.gz` (265 B)
 - **Upstream Git Size:** `30.0 KB` | **Stars:** `6` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.25.2` | **Last Pushed:** `2026-09-22T21:46:41Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.25.2` | **Last Pushed:** `2026-11-06T23:19:39Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

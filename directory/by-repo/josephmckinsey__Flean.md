@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `9` (out of `19` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/josephmckinsey__Flean.jsonl.gz` (248 B)
 - **Upstream Git Size:** `362.0 KB` | **Stars:** `9` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `2026-04-07T17:35:22Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `2026-07-25T08:48:14Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

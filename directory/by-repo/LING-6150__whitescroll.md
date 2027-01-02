@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `aaf700726493826495cfe5f89a5a241520c5ab63`
 - **Formal Proof Files:** `20` (out of `231` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LING-6150__whitescroll.jsonl.gz` (373 B)
-- **Upstream Git Size:** `46.12 MB` | **Stars:** `47` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `46.12 MB` | **Stars:** `50` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T05:27:07Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

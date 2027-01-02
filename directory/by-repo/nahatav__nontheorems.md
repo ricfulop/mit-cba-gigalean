@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/nahatav/nontheorems
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `31f32a39770e840663a2fa91b5e9e4acd311b3d4`
+- **Pinned Commit (`main`):** `0fe487e23ffd05181b4b1da6bfeefa43f432b9ba`
 - **Formal Proof Files:** `2` (out of `677` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nahatav__nontheorems.jsonl.gz` (189 B)
-- **Upstream Git Size:** `15.90 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `2027-01-02T03:21:04Z`
+- **Upstream Git Size:** `15.91 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `2027-01-02T11:06:03Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,5 +27,5 @@ python3 scripts/gigalean.py fetch nahatav/nontheorems --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`verify/lean/Nontheorems/GraphPoset.lean`](https://github.com/nahatav/nontheorems/blob/31f32a39770e840663a2fa91b5e9e4acd311b3d4/verify/lean/Nontheorems/GraphPoset.lean)
-- `tactics-meta-infrastructure`: [`verify/lean/Nontheorems/Wowii425e.lean`](https://github.com/nahatav/nontheorems/blob/31f32a39770e840663a2fa91b5e9e4acd311b3d4/verify/lean/Nontheorems/Wowii425e.lean)
+- `tactics-meta-infrastructure`: [`verify/lean/Nontheorems/GraphPoset.lean`](https://github.com/nahatav/nontheorems/blob/0fe487e23ffd05181b4b1da6bfeefa43f432b9ba/verify/lean/Nontheorems/GraphPoset.lean)
+- `tactics-meta-infrastructure`: [`verify/lean/Nontheorems/Wowii425e.lean`](https://github.com/nahatav/nontheorems/blob/0fe487e23ffd05181b4b1da6bfeefa43f432b9ba/verify/lean/Nontheorems/Wowii425e.lean)

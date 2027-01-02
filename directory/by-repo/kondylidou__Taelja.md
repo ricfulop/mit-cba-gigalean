@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f8ae76e50b703120a56e88c5257811fadc8424f0`
 - **Formal Proof Files:** `220` (out of `989` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kondylidou__Taelja.jsonl.gz` (2.5 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `65.83 MB` | **Stars:** `2` | **License:** `GPL-3.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-12-26T10:43:16Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

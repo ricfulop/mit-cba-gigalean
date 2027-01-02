@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `fe586d15ede6f1401f12a94a49566a8a35776ac1`
 - **Formal Proof Files:** `43` (out of `2,102` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tympan-dev__tympan.jsonl.gz` (577 B)
-- **Upstream Git Size:** `115.41 MB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T08:53:23Z`
+- **Upstream Git Size:** `115.49 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T10:54:22Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

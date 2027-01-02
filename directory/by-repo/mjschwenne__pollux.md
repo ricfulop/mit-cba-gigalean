@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `73c4a5e378389151890885cc5d0e09b87d7da672`
 - **Formal Proof Files:** `33` (out of `994` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mjschwenne__pollux.jsonl.gz` (525 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `9.01 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-11-20T22:38:21Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

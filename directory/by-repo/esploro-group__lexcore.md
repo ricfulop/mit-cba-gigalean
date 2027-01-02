@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `85` (out of `346` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/esploro-group__lexcore.jsonl.gz` (1.1 KB)
 - **Upstream Git Size:** `7.05 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T02:05:42Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T10:38:32Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

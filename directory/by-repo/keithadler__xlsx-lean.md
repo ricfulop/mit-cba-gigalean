@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4de38c9dfce12b59435988b372c3229f9b632c03`
 - **Formal Proof Files:** `22` (out of `70` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/keithadler__xlsx-lean.jsonl.gz` (386 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `23.04 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-11-20T14:50:27Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

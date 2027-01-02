@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c9548582db8ebc23c985cafacbc8ee2325087d7a`
 - **Formal Proof Files:** `17` (out of `32` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alok__freerange-lean.jsonl.gz` (337 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `93.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-07-21T16:53:36Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

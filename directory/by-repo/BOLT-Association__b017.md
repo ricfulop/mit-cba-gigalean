@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `785268b63b0358c929d93dc73c2378df224edf06`
 - **Formal Proof Files:** `129` (out of `285` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BOLT-Association__b017.jsonl.gz` (1.6 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `5.63 MB` | **Stars:** `2` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-11-20T23:56:07Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

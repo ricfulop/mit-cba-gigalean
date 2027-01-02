@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `bd801955e8e8384700a91594a3c42b8cc356ea8c`
 - **Formal Proof Files:** `319` (out of `6,054` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ARA-Labs__Lara.jsonl.gz` (3.3 KB)
-- **Upstream Git Size:** `93.65 MB` | **Stars:** `12` | **License:** `MIT`
+- **Upstream Git Size:** `93.65 MB` | **Stars:** `13` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-11-23T15:31:26Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 

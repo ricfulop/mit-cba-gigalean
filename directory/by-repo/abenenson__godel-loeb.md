@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `10` (out of `23` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/abenenson__godel-loeb.jsonl.gz` (278 B)
 - **Upstream Git Size:** `34.0 KB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-11-23T21:28:25Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-12-16T15:36:39Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

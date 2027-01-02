@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `013a000aba90f175f15736ea69c4237865318339`
 - **Formal Proof Files:** `20` (out of `38` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/reinerp__luffs.jsonl.gz` (378 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `8.83 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `2026-08-19T00:59:32Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

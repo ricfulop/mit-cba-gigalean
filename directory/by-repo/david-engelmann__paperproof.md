@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c8fccd1a1cce1702e473683a7062128c2916d107`
 - **Formal Proof Files:** `2` (out of `252` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david-engelmann__paperproof.jsonl.gz` (185 B)
-- **Upstream Git Size:** `2.14 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T16:19:33Z`
+- **Upstream Git Size:** `2.17 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T09:42:29Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
