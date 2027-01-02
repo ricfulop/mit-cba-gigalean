@@ -1,13 +1,13 @@
 {
   "domain_count": 28,
-  "total_formal_files": 14293523,
+  "total_formal_files": 14432212,
   "domains": [
     {
       "slug": "tactics-meta-infrastructure",
       "label": "Tactics, Meta-Programming & Core Infrastructure",
       "description": "Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build tooling.",
-      "formal_files": 4168413,
-      "repo_count": 2365,
+      "formal_files": 4186820,
+      "repo_count": 2461,
       "top_repos": [
         {
           "repo": "pj-mathematician/square-packing-proofs",
@@ -23,7 +23,7 @@
         },
         {
           "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
-          "count": 211812
+          "count": 212787
         },
         {
           "repo": "mizar/openai-math",
@@ -55,7 +55,7 @@
         },
         {
           "repo": "DRMacIver/topology-by-example",
-          "count": 41486
+          "count": 41491
         },
         {
           "repo": "Edward388/totality-chain",
@@ -71,15 +71,15 @@
         },
         {
           "repo": "litlfred/qou",
-          "count": 33416
+          "count": 33569
+        },
+        {
+          "repo": "rainwangphy/aftd-platform",
+          "count": 32497
         },
         {
           "repo": "VladimirReshetnikov/RH",
           "count": 32436
-        },
-        {
-          "repo": "rainwangphy/aftd-platform",
-          "count": 32014
         },
         {
           "repo": "alizeisnotalice/four-corner-favard-lean",
@@ -93,11 +93,11 @@
       "top_subareas": [
         {
           "subarea": "lean",
-          "count": 1099443
+          "count": 1105759
         },
         {
           "subarea": "paper:lean",
-          "count": 358560
+          "count": 360330
         },
         {
           "subarea": "fm",
@@ -125,7 +125,7 @@
         },
         {
           "subarea": "Lean",
-          "count": 79988
+          "count": 80221
         },
         {
           "subarea": "s190",
@@ -137,11 +137,11 @@
         },
         {
           "subarea": "data",
-          "count": 46564
+          "count": 46808
         },
         {
           "subarea": "folio",
-          "count": 33410
+          "count": 33563
         },
         {
           "subarea": "invariants-and-universality",
@@ -177,91 +177,91 @@
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Tactic/MultisetGrindAttrs.lean",
           "module": "library.CSLibExt.Tactic.MultisetGrindAttrs",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/MathlibExt/Basic/Real/Sign.lean",
           "module": "library.MathlibExt.Basic.Real.Sign",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/MathlibExt/Data/BitEncoding.lean",
           "module": "library.MathlibExt.Data.BitEncoding",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/MathlibExt/Data/BitVec/BinaryPolynomialArithmetic.lean",
           "module": "library.MathlibExt.Data.BitVec.BinaryPolynomialArithmetic",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/MathlibExt/Data/BitVec/BoolList.lean",
           "module": "library.MathlibExt.Data.BitVec.BoolList",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/MathlibExt/Data/Bool/Count.lean",
           "module": "library.MathlibExt.Data.Bool.Count",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/MathlibExt/Data/Fin/CyclicCoordinates.lean",
           "module": "library.MathlibExt.Data.Fin.CyclicCoordinates",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/MathlibExt/Data/Fin/CyclicTupleCoordinates.lean",
           "module": "library.MathlibExt.Data.Fin.CyclicTupleCoordinates",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/MathlibExt/Data/Fin/SuccAbove.lean",
           "module": "library.MathlibExt.Data.Fin.SuccAbove",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/MathlibExt/Data/Fin/Tuple/StableSort.lean",
           "module": "library.MathlibExt.Data.Fin.Tuple.StableSort",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/MathlibExt/Data/Finset/ExistsUniqueOfSum.lean",
           "module": "library.MathlibExt.Data.Finset.ExistsUniqueOfSum",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/MathlibExt/Data/Finset/InterListCardBound.lean",
           "module": "library.MathlibExt.Data.Finset.InterListCardBound",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/MathlibExt/Data/Finset/LaminarSeparator.lean",
           "module": "library.MathlibExt.Data.Finset.LaminarSeparator",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/MathlibExt/Data/Finset/MomentBounds.lean",
           "module": "library.MathlibExt.Data.Finset.MomentBounds",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/MathlibExt/Data/Finset/PeriodicCount.lean",
           "module": "library.MathlibExt.Data.Finset.PeriodicCount",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         }
       ]
     },
@@ -269,8 +269,8 @@
       "slug": "formalized-papers-general",
       "label": "Formalized Research Papers (General / Multi-Domain)",
       "description": "Standalone paper modules classified by period/arXiv/journal identifier lacking narrower token cues.",
-      "formal_files": 2324617,
-      "repo_count": 2829,
+      "formal_files": 2377261,
+      "repo_count": 3036,
       "top_repos": [
         {
           "repo": "AxiomMath/LeanEval-solutions",
@@ -290,7 +290,7 @@
         },
         {
           "repo": "LeanPool/lean-pool",
-          "count": 65289
+          "count": 65314
         },
         {
           "repo": "willdguo/levine_hat_problem",
@@ -334,11 +334,11 @@
         },
         {
           "repo": "lcww1/turmite-lean-interop",
-          "count": 29270
+          "count": 29273
         },
         {
-          "repo": "DrMurphyIsIn/Arda",
-          "count": 28831
+          "repo": "facebookresearch/atlas-lean",
+          "count": 29140
         },
         {
           "repo": "DrMurphyIsIn/Arda",
@@ -349,12 +349,8 @@
           "count": 28739
         },
         {
-          "repo": "facebookresearch/atlas-lean",
-          "count": 28073
-        },
-        {
-          "repo": "peter941221/Connes-Weil-RH-Lean",
-          "count": 28041
+          "repo": "bigsnarfdude/researchRalph",
+          "count": 28182
         }
       ],
       "top_subareas": [
@@ -364,7 +360,7 @@
         },
         {
           "subarea": "research",
-          "count": 69502
+          "count": 70006
         },
         {
           "subarea": "lean formalization",
@@ -384,15 +380,15 @@
         },
         {
           "subarea": "formalization",
-          "count": 36403
+          "count": 36413
         },
         {
           "subarea": "tests",
-          "count": 36202
+          "count": 36221
         },
         {
           "subarea": "library",
-          "count": 30510
+          "count": 31577
         },
         {
           "subarea": "projects",
@@ -407,8 +403,12 @@
           "count": 28831
         },
         {
+          "subarea": "domains",
+          "count": 28504
+        },
+        {
           "subarea": "runs",
-          "count": 28142
+          "count": 28370
         },
         {
           "subarea": "ConnesWeilRH",
@@ -424,19 +424,15 @@
         },
         {
           "subarea": "proofs",
-          "count": 23527
+          "count": 23849
         },
         {
           "subarea": "formal",
-          "count": 21658
+          "count": 21640
         },
         {
           "subarea": "Proof",
-          "count": 19961
-        },
-        {
-          "subarea": "NOTT",
-          "count": 19884
+          "count": 20093
         }
       ],
       "sample_modules": [
@@ -444,91 +440,91 @@
           "repo": "facebookresearch/atlas-lean",
           "path": "autoform/tests/fixtures/cabannes-thesis-project/src/CabannesThesis.lean",
           "module": "autoform.tests.fixtures.cabannes-thesis-project.src.CabannesThesis",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "autoform/tests/fixtures/cabannes-thesis-project/src/CabannesThesis/Basic.lean",
           "module": "autoform.tests.fixtures.cabannes-thesis-project.src.CabannesThesis.Basic",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/AutomatedReasoning/AbstractReductionSystem.lean",
           "module": "library.CSLibExt.AutomatedReasoning.AbstractReductionSystem",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/AutomatedReasoning/BitBlasting.lean",
           "module": "library.CSLibExt.AutomatedReasoning.BitBlasting",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/AutomatedReasoning/BlockedClauses.lean",
           "module": "library.CSLibExt.AutomatedReasoning.BlockedClauses",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/AutomatedReasoning/CNF/Restriction.lean",
           "module": "library.CSLibExt.AutomatedReasoning.CNF.Restriction",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/AutomatedReasoning/CNF/Semantics.lean",
           "module": "library.CSLibExt.AutomatedReasoning.CNF.Semantics",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/AutomatedReasoning/Certificates/BlockedRat.lean",
           "module": "library.CSLibExt.AutomatedReasoning.Certificates.BlockedRat",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/AutomatedReasoning/Certificates/LRAT.lean",
           "module": "library.CSLibExt.AutomatedReasoning.Certificates.LRAT",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/AutomatedReasoning/Certificates/RatSoundness.lean",
           "module": "library.CSLibExt.AutomatedReasoning.Certificates.RatSoundness",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/AutomatedReasoning/Certificates/RupRat.lean",
           "module": "library.CSLibExt.AutomatedReasoning.Certificates.RupRat",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/AutomatedReasoning/Certificates/RupResolution.lean",
           "module": "library.CSLibExt.AutomatedReasoning.Certificates.RupResolution",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/AutomatedReasoning/Certificates/RupSoundness.lean",
           "module": "library.CSLibExt.AutomatedReasoning.Certificates.RupSoundness",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/AutomatedReasoning/CommutingWords.lean",
           "module": "library.CSLibExt.AutomatedReasoning.CommutingWords",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/AutomatedReasoning/Confluence.lean",
           "module": "library.CSLibExt.AutomatedReasoning.Confluence",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         }
       ]
     },
@@ -536,8 +532,8 @@
       "slug": "number-theory",
       "label": "Number Theory",
       "description": "Analytic and algebraic number theory, primes, zeta functions, and Diophantine geometry.",
-      "formal_files": 1298789,
-      "repo_count": 2590,
+      "formal_files": 1306828,
+      "repo_count": 2678,
       "top_repos": [
         {
           "repo": "eth-sri/leanlean-october",
@@ -561,7 +557,7 @@
         },
         {
           "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
-          "count": 47083
+          "count": 47106
         },
         {
           "repo": "humanfia/math",
@@ -581,7 +577,7 @@
         },
         {
           "repo": "levkropp/peanlib",
-          "count": 25437
+          "count": 25449
         },
         {
           "repo": "latticedefect/rh-lean",
@@ -627,7 +623,7 @@
         },
         {
           "subarea": "formal",
-          "count": 71135
+          "count": 71144
         },
         {
           "subarea": "OAI",
@@ -663,7 +659,7 @@
         },
         {
           "subarea": "survey",
-          "count": 24345
+          "count": 24357
         },
         {
           "subarea": "vendor",
@@ -682,12 +678,12 @@
           "count": 19007
         },
         {
-          "subarea": "GRWTSK",
-          "count": 17578
+          "subarea": "library",
+          "count": 17580
         },
         {
-          "subarea": "library",
-          "count": 17047
+          "subarea": "GRWTSK",
+          "count": 17578
         },
         {
           "subarea": "Edition",
@@ -695,11 +691,11 @@
         },
         {
           "subarea": "research",
-          "count": 13816
+          "count": 13821
         },
         {
-          "subarea": "Zelinsky",
-          "count": 13500
+          "subarea": "NumberTheory",
+          "count": 13721
         }
       ],
       "sample_modules": [
@@ -707,91 +703,91 @@
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/AutomatedReasoning/CongruenceClosureUnionFind.lean",
           "module": "library.CSLibExt.AutomatedReasoning.CongruenceClosureUnionFind",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/AutomatedReasoning/StringConstraints/SemenovArithmetic.lean",
           "module": "library.CSLibExt.AutomatedReasoning.StringConstraints.SemenovArithmetic",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Bioinformatics/Phylogenetics/SiblingPartition.lean",
           "module": "library.CSLibExt.Bioinformatics.Phylogenetics.SiblingPartition",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Bioinformatics/RNA/PartitionFunction.lean",
           "module": "library.CSLibExt.Bioinformatics.RNA.PartitionFunction",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Coding/FourKeyQuadraticChartPartners.lean",
           "module": "library.CSLibExt.Coding.FourKeyQuadraticChartPartners",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Crypto/Framework/GenericGroup/PrimePowerAgreement.lean",
           "module": "library.CSLibExt.Crypto.Framework.GenericGroup.PrimePowerAgreement",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Crypto/Identification/QuadraticResiduosity.lean",
           "module": "library.CSLibExt.Crypto.Identification.QuadraticResiduosity",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Crypto/MultivariateQuadratic.lean",
           "module": "library.CSLibExt.Crypto.MultivariateQuadratic",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Crypto/PPML/ArithmeticRightShift.lean",
           "module": "library.CSLibExt.Crypto.PPML.ArithmeticRightShift",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Crypto/Protocols/Garbling/ArithmeticGadgets.lean",
           "module": "library.CSLibExt.Crypto.Protocols.Garbling.ArithmeticGadgets",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Crypto/PublicKey/EllipticCurveDoubleAdd.lean",
           "module": "library.CSLibExt.Crypto.PublicKey.EllipticCurveDoubleAdd",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Crypto/PublicKey/EllipticCurveValidation.lean",
           "module": "library.CSLibExt.Crypto.PublicKey.EllipticCurveValidation",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Crypto/PublicKey/RSA/FermatFactoringClosePrimes.lean",
           "module": "library.CSLibExt.Crypto.PublicKey.RSA.FermatFactoringClosePrimes",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Foundations/Nominal/ImaginaryPartitionBound.lean",
           "module": "library.CSLibExt.Foundations.Nominal.ImaginaryPartitionBound",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Foundations/Nominal/ModularClosureSplits.lean",
           "module": "library.CSLibExt.Foundations.Nominal.ModularClosureSplits",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         }
       ]
     },
@@ -799,8 +795,8 @@
       "slug": "algebra",
       "label": "Algebra, Rings, Groups & Fields",
       "description": "Abstract algebra, groups, rings, fields, order theory, and equational theories.",
-      "formal_files": 882729,
-      "repo_count": 2484,
+      "formal_files": 907506,
+      "repo_count": 2562,
       "top_repos": [
         {
           "repo": "AxiomMath/CFSG",
@@ -812,7 +808,7 @@
         },
         {
           "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
-          "count": 49344
+          "count": 49358
         },
         {
           "repo": "dpwoodru/general-courtade-kumar-lean",
@@ -835,6 +831,10 @@
           "count": 17576
         },
         {
+          "repo": "bigsnarfdude/researchRalph",
+          "count": 15908
+        },
+        {
           "repo": "humanfia/math",
           "count": 15478
         },
@@ -848,11 +848,15 @@
         },
         {
           "repo": "amlalabs/fictionet-sdk",
-          "count": 12379
+          "count": 12382
         },
         {
           "repo": "cadamcat/hilbert16-uniform-bound-lean4",
           "count": 12291
+        },
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "count": 10571
         },
         {
           "repo": "CBirkbeck/resolutionOfSingularities",
@@ -863,24 +867,16 @@
           "count": 10258
         },
         {
-          "repo": "facebookresearch/atlas-lean",
-          "count": 9748
-        },
-        {
           "repo": "anthropics/fermats-last-theorem",
           "count": 9625
         },
         {
           "repo": "AnabLab/section-conjecture",
-          "count": 8918
+          "count": 8922
         },
         {
           "repo": "AxiomMath/Stacks",
           "count": 8086
-        },
-        {
-          "repo": "pmaronow/fluctuations-palomar",
-          "count": 7879
         }
       ],
       "top_subareas": [
@@ -890,11 +886,11 @@
         },
         {
           "subarea": "Algebra",
-          "count": 29505
+          "count": 32783
         },
         {
           "subarea": "library",
-          "count": 28670
+          "count": 29493
         },
         {
           "subarea": "Theory",
@@ -913,8 +909,12 @@
           "count": 15927
         },
         {
+          "subarea": "domains",
+          "count": 15908
+        },
+        {
           "subarea": "vendor",
-          "count": 15329
+          "count": 15333
         },
         {
           "subarea": "Hilbert16",
@@ -922,15 +922,15 @@
         },
         {
           "subarea": "RingTheory",
-          "count": 13664
+          "count": 15238
         },
         {
           "subarea": "crates",
-          "count": 12389
+          "count": 12432
         },
         {
           "subarea": "formal",
-          "count": 11661
+          "count": 11660
         },
         {
           "subarea": "ArtinConjecture",
@@ -959,10 +959,6 @@
         {
           "subarea": "paper:fermats-last-theorem",
           "count": 9516
-        },
-        {
-          "subarea": "SectionConjecture",
-          "count": 8914
         }
       ],
       "sample_modules": [
@@ -970,91 +966,91 @@
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/AutomatedReasoning/WordEquationAlgorithms/UnimodularFreeMonoid.lean",
           "module": "library.CSLibExt.AutomatedReasoning.WordEquationAlgorithms.UnimodularFreeMonoid",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Bioinformatics/InteractionNetworks/DenseModuleEnumeration.lean",
           "module": "library.CSLibExt.Bioinformatics.InteractionNetworks.DenseModuleEnumeration",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Coding/GridPolynomialRecognition.lean",
           "module": "library.CSLibExt.Coding.GridPolynomialRecognition",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Coding/GroupTesting.lean",
           "module": "library.CSLibExt.Coding.GroupTesting",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Coding/OverlapPolynomialRecovery.lean",
           "module": "library.CSLibExt.Coding.OverlapPolynomialRecovery",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Coding/PolynomialLineRetrieval.lean",
           "module": "library.CSLibExt.Coding.PolynomialLineRetrieval",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Coding/RFilterIdealDecoder.lean",
           "module": "library.CSLibExt.Coding.RFilterIdealDecoder",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Coding/ReducedPolynomialDistance.lean",
           "module": "library.CSLibExt.Coding.ReducedPolynomialDistance",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/ComputerScience/CenteredBinomialPolynomialNoise.lean",
           "module": "library.CSLibExt.ComputerScience.CenteredBinomialPolynomialNoise",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Databases/BagRelationalAlgebra.lean",
           "module": "library.CSLibExt.Databases.BagRelationalAlgebra",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Databases/DownwardAlgebra.lean",
           "module": "library.CSLibExt.Databases.DownwardAlgebra",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
+        },
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "path": "library/CSLibExt/Databases/GroupByAttributes.lean",
+          "module": "library.CSLibExt.Databases.GroupByAttributes",
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Databases/RelationalAlgebra.lean",
           "module": "library.CSLibExt.Databases.RelationalAlgebra",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Databases/RelationalAlgebraConstants.lean",
           "module": "library.CSLibExt.Databases.RelationalAlgebraConstants",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Databases/RelationalAlgebraDivision.lean",
           "module": "library.CSLibExt.Databases.RelationalAlgebraDivision",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
-        },
-        {
-          "repo": "facebookresearch/atlas-lean",
-          "path": "library/CSLibExt/Databases/RelationalAlgebraSelections.lean",
-          "module": "library.CSLibExt.Databases.RelationalAlgebraSelections",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         }
       ]
     },
@@ -1062,8 +1058,8 @@
       "slug": "combinatorics",
       "label": "Combinatorics & Graph Theory",
       "description": "Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids.",
-      "formal_files": 832799,
-      "repo_count": 2793,
+      "formal_files": 839287,
+      "repo_count": 2867,
       "top_repos": [
         {
           "repo": "lefttosolve2/open-math-agents",
@@ -1079,7 +1075,7 @@
         },
         {
           "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
-          "count": 28872
+          "count": 28891
         },
         {
           "repo": "plby/lean-proofs",
@@ -1119,7 +1115,7 @@
         },
         {
           "repo": "the-omega-institute/trureturing",
-          "count": 11841
+          "count": 11846
         },
         {
           "repo": "sxlxc/dch",
@@ -1127,7 +1123,7 @@
         },
         {
           "repo": "facebookresearch/atlas-lean",
-          "count": 11478
+          "count": 11688
         },
         {
           "repo": "LeanPool/lean-pool",
@@ -1157,7 +1153,7 @@
         },
         {
           "subarea": "proofs",
-          "count": 51871
+          "count": 51883
         },
         {
           "subarea": "reductions",
@@ -1169,7 +1165,7 @@
         },
         {
           "subarea": "library",
-          "count": 23383
+          "count": 23593
         },
         {
           "subarea": "Erdos64",
@@ -1180,24 +1176,24 @@
           "count": 20087
         },
         {
-          "subarea": "paper:openai-math",
-          "count": 14831
+          "subarea": "Combinatorics",
+          "count": 14875
         },
         {
-          "subarea": "Combinatorics",
-          "count": 14499
+          "subarea": "paper:openai-math",
+          "count": 14831
         },
         {
           "subarea": "Oberwolfach",
           "count": 13426
         },
         {
-          "subarea": "DCH",
-          "count": 11752
+          "subarea": "problems",
+          "count": 13271
         },
         {
-          "subarea": "problems",
-          "count": 11547
+          "subarea": "DCH",
+          "count": 11752
         },
         {
           "subarea": "_ports",
@@ -1205,7 +1201,7 @@
         },
         {
           "subarea": "D5",
-          "count": 10064
+          "count": 10069
         },
         {
           "subarea": "results",
@@ -1216,12 +1212,12 @@
           "count": 9609
         },
         {
-          "subarea": "preprints",
-          "count": 8569
+          "subarea": "formal",
+          "count": 8695
         },
         {
-          "subarea": "formal",
-          "count": 8332
+          "subarea": "preprints",
+          "count": 8569
         },
         {
           "subarea": "Development",
@@ -1233,91 +1229,91 @@
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Bioinformatics/Alignment/MaximallySpanningSeeds.lean",
           "module": "library.CSLibExt.Bioinformatics.Alignment.MaximallySpanningSeeds",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Bioinformatics/Alignment/ScoreSignificance/TwoSequenceLattice.lean",
           "module": "library.CSLibExt.Bioinformatics.Alignment.ScoreSignificance.TwoSequenceLattice",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Bioinformatics/Assembly/FMIndexStringGraph.lean",
           "module": "library.CSLibExt.Bioinformatics.Assembly.FMIndexStringGraph",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Bioinformatics/Assembly/ForkedReadGraph.lean",
           "module": "library.CSLibExt.Bioinformatics.Assembly.ForkedReadGraph",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Bioinformatics/Assembly/StringGraphConstruction.lean",
           "module": "library.CSLibExt.Bioinformatics.Assembly.StringGraphConstruction",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Bioinformatics/Phylogenetics/PairEdgeIncidence.lean",
           "module": "library.CSLibExt.Bioinformatics.Phylogenetics.PairEdgeIncidence",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Coding/CodedGraphAmplification.lean",
           "module": "library.CSLibExt.Coding.CodedGraphAmplification",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Coding/PlanarSurfaceCode.lean",
           "module": "library.CSLibExt.Coding.PlanarSurfaceCode",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Combinatorics/BinaryChvatalSankoff.lean",
           "module": "library.CSLibExt.Combinatorics.BinaryChvatalSankoff",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Combinatorics/BinaryChvatalSankoffDancikLowerBoundWanted.lean",
           "module": "library.CSLibExt.Combinatorics.BinaryChvatalSankoffDancikLowerBoundWanted",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Combinatorics/BinaryChvatalSankoffDancikPatersonUpperBound.lean",
           "module": "library.CSLibExt.Combinatorics.BinaryChvatalSankoffDancikPatersonUpperBound",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
+        },
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "path": "library/CSLibExt/Combinatorics/BinaryChvatalSankoffHeinemanLowerBound/Generate.lean",
+          "module": "library.CSLibExt.Combinatorics.BinaryChvatalSankoffHeinemanLowerBound.Generate",
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
+        },
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "path": "library/CSLibExt/Combinatorics/BinaryChvatalSankoffHeinemanLowerBound/States.lean",
+          "module": "library.CSLibExt.Combinatorics.BinaryChvatalSankoffHeinemanLowerBound.States",
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
+        },
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "path": "library/CSLibExt/Combinatorics/BinaryChvatalSankoffHeinemanLowerBoundWanted.lean",
+          "module": "library.CSLibExt.Combinatorics.BinaryChvatalSankoffHeinemanLowerBoundWanted",
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Combinatorics/BinaryChvatalSankoffLuekerUpperBound.lean",
           "module": "library.CSLibExt.Combinatorics.BinaryChvatalSankoffLuekerUpperBound",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
-        },
-        {
-          "repo": "facebookresearch/atlas-lean",
-          "path": "library/CSLibExt/Combinatorics/MinimumDegree/Compression.lean",
-          "module": "library.CSLibExt.Combinatorics.MinimumDegree.Compression",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
-        },
-        {
-          "repo": "facebookresearch/atlas-lean",
-          "path": "library/CSLibExt/Combinatorics/MinimumDegree/Round.lean",
-          "module": "library.CSLibExt.Combinatorics.MinimumDegree.Round",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
-        },
-        {
-          "repo": "facebookresearch/atlas-lean",
-          "path": "library/CSLibExt/Combinatorics/NonPlaneTree.lean",
-          "module": "library.CSLibExt.Combinatorics.NonPlaneTree",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         }
       ]
     },
@@ -1325,8 +1321,8 @@
       "slug": "theoretical-physics-quantum-gravity",
       "label": "Theoretical Physics & Quantum Gravity",
       "description": "Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, and entanglement.",
-      "formal_files": 521365,
-      "repo_count": 1395,
+      "formal_files": 522797,
+      "repo_count": 1429,
       "top_repos": [
         {
           "repo": "formal-math-library/quantum-topology",
@@ -1338,7 +1334,7 @@
         },
         {
           "repo": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
-          "count": 22798
+          "count": 23293
         },
         {
           "repo": "ealdent/quantum-clock-networks",
@@ -1362,7 +1358,7 @@
         },
         {
           "repo": "the-omega-institute/trureturing",
-          "count": 7936
+          "count": 7940
         },
         {
           "repo": "MettaMazza/SFT-v4-LEAN-VERIFIED",
@@ -1378,7 +1374,7 @@
         },
         {
           "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
-          "count": 6724
+          "count": 6736
         },
         {
           "repo": "michael-haufschild-gib/hgt",
@@ -1412,11 +1408,11 @@
       "top_subareas": [
         {
           "subarea": "library",
-          "count": 205436
+          "count": 205506
         },
         {
           "subarea": "n1",
-          "count": 22783
+          "count": 23278
         },
         {
           "subarea": "Theorem",
@@ -1444,7 +1440,7 @@
         },
         {
           "subarea": "model",
-          "count": 8879
+          "count": 8880
         },
         {
           "subarea": "experiments",
@@ -1452,7 +1448,7 @@
         },
         {
           "subarea": "research",
-          "count": 7900
+          "count": 7903
         },
         {
           "subarea": "QuantumFormalizations",
@@ -1468,11 +1464,11 @@
         },
         {
           "subarea": "D5",
-          "count": 5981
+          "count": 5985
         },
         {
           "subarea": "sylva_formalization",
-          "count": 4046
+          "count": 4093
         },
         {
           "subarea": "CausalSmith",
@@ -1588,8 +1584,8 @@
       "slug": "analysis",
       "label": "Analysis & PDEs",
       "description": "Real, complex, functional, harmonic, and PDE analysis.",
-      "formal_files": 517203,
-      "repo_count": 2000,
+      "formal_files": 520320,
+      "repo_count": 2049,
       "top_repos": [
         {
           "repo": "humanfia/math",
@@ -1597,7 +1593,7 @@
         },
         {
           "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
-          "count": 37613
+          "count": 37658
         },
         {
           "repo": "LehengChen/PoincareConjecture",
@@ -1675,7 +1671,7 @@
       "top_subareas": [
         {
           "subarea": "Analysis",
-          "count": 38483
+          "count": 40208
         },
         {
           "subarea": "lean-eval",
@@ -1714,12 +1710,12 @@
           "count": 11167
         },
         {
-          "subarea": "formal-papers",
-          "count": 9704
+          "subarea": "library",
+          "count": 9926
         },
         {
-          "subarea": "library",
-          "count": 9648
+          "subarea": "formal-papers",
+          "count": 9704
         },
         {
           "subarea": "SpectralRegularisation",
@@ -1759,91 +1755,91 @@
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Analysis/RandomReshuffling.lean",
           "module": "library.CSLibExt.Analysis.RandomReshuffling",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/ComputerScience/LayerwiseSpectralNorm.lean",
           "module": "library.CSLibExt.ComputerScience.LayerwiseSpectralNorm",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/ComputerScience/PrimalDualSetCoverLP.lean",
           "module": "library.CSLibExt.ComputerScience.PrimalDualSetCoverLP",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Logics/Modal/Hilbert.lean",
           "module": "library.CSLibExt.Logics.Modal.Hilbert",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Logics/Propositional/HilbertCalculus.lean",
           "module": "library.CSLibExt.Logics.Propositional.HilbertCalculus",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/MachineLearning/IndividualFairnessLP.lean",
           "module": "library.CSLibExt.MachineLearning.IndividualFairnessLP",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Privacy/DiscreteLaplace.lean",
           "module": "library.CSLibExt.Privacy.DiscreteLaplace",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/TheoryOfComputation/HilbertTenthOverRingHilbertTenthDecidableAlgebraicCongr.lean",
           "module": "library.CSLibExt.TheoryOfComputation.HilbertTenthOverRingHilbertTenthDecidableAlgebraicCongr",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/TheoryOfComputation/HilbertTenthOverRingHilbertTenthDecidableCongr.lean",
           "module": "library.CSLibExt.TheoryOfComputation.HilbertTenthOverRingHilbertTenthDecidableCongr",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/Domains/Analysis/OptimalVelocity.lean",
           "module": "library.Domains.Analysis.OptimalVelocity",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/Domains/Biology/CancerGenomics/DetectionDelay/HeatPotential.lean",
           "module": "library.Domains.Biology.CancerGenomics.DetectionDelay.HeatPotential",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/Domains/Biology/CancerGenomics/DetectionDelay/HeatSeries.lean",
           "module": "library.Domains.Biology.CancerGenomics.DetectionDelay.HeatSeries",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/Domains/Biology/CancerGenomics/DetectionDelay/HeatWindow.lean",
           "module": "library.Domains.Biology.CancerGenomics.DetectionDelay.HeatWindow",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/Domains/Biology/CancerGenomics/DetectionDelay/LocalHeat.lean",
           "module": "library.Domains.Biology.CancerGenomics.DetectionDelay.LocalHeat",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/Domains/Biology/CancerGenomics/DrugSanctuaryBranchingFourier.lean",
           "module": "library.Domains.Biology.CancerGenomics.DrugSanctuaryBranchingFourier",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         }
       ]
     },
@@ -1851,8 +1847,8 @@
       "slug": "computer-science-verification",
       "label": "Computer Science, Complexity & Verification",
       "description": "Automata, algorithms, complexity, compilers, cryptography, concurrency, and formal verification.",
-      "formal_files": 497366,
-      "repo_count": 1939,
+      "formal_files": 500731,
+      "repo_count": 2019,
       "top_repos": [
         {
           "repo": "VladimirReshetnikov/ProveIt",
@@ -1864,11 +1860,11 @@
         },
         {
           "repo": "cslib-community/cslib-frontier",
-          "count": 31415
+          "count": 31609
         },
         {
           "repo": "facebookresearch/atlas-lean",
-          "count": 15174
+          "count": 15541
         },
         {
           "repo": "anthropics/crypto-notes",
@@ -1883,20 +1879,20 @@
           "count": 10803
         },
         {
-          "repo": "kevinheavey/bald",
-          "count": 9144
-        },
-        {
           "repo": "google-deepmind/code-verification",
           "count": 9105
         },
         {
+          "repo": "kevinheavey/bald",
+          "count": 8987
+        },
+        {
           "repo": "flamingoponderado/flapjack",
-          "count": 7526
+          "count": 7538
         },
         {
           "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
-          "count": 7385
+          "count": 7395
         },
         {
           "repo": "argumentcomputer/ix",
@@ -1904,7 +1900,7 @@
         },
         {
           "repo": "amlalabs/fictionet-sdk",
-          "count": 5915
+          "count": 5906
         },
         {
           "repo": "MettaMazza/SFT-v4-LEAN-VERIFIED",
@@ -1938,7 +1934,7 @@
       "top_subareas": [
         {
           "subarea": "Computability",
-          "count": 105085
+          "count": 105162
         },
         {
           "subarea": "Silmaril",
@@ -1946,15 +1942,15 @@
         },
         {
           "subarea": "verification",
-          "count": 24076
+          "count": 23924
         },
         {
           "subarea": "library",
-          "count": 15486
+          "count": 15853
         },
         {
           "subarea": "notes",
-          "count": 13445
+          "count": 13457
         },
         {
           "subarea": "IntegerMultBounds",
@@ -1962,31 +1958,31 @@
         },
         {
           "subarea": "formal",
-          "count": 9220
+          "count": 9173
         },
         {
           "subarea": "proofs",
-          "count": 8996
+          "count": 9146
         },
         {
           "subarea": "Flapjack",
-          "count": 7514
+          "count": 7526
         },
         {
           "subarea": "crates",
-          "count": 5977
+          "count": 5971
         },
         {
           "subarea": "model",
           "count": 5937
         },
         {
-          "subarea": "paper:openai-math",
-          "count": 5246
+          "subarea": "Crypto",
+          "count": 5338
         },
         {
-          "subarea": "Crypto",
-          "count": 5209
+          "subarea": "paper:openai-math",
+          "count": 5246
         },
         {
           "subarea": "FormLang",
@@ -1994,7 +1990,7 @@
         },
         {
           "subarea": "tests",
-          "count": 4818
+          "count": 4819
         },
         {
           "subarea": "turing-machines",
@@ -2002,7 +1998,7 @@
         },
         {
           "subarea": "Foundations",
-          "count": 4535
+          "count": 4542
         },
         {
           "subarea": "packages",
@@ -2010,7 +2006,7 @@
         },
         {
           "subarea": "research",
-          "count": 3921
+          "count": 3922
         },
         {
           "subarea": "Perennial",
@@ -2114,8 +2110,8 @@
       "slug": "algebraic-geometry",
       "label": "Algebraic Geometry & Commutative Algebra",
       "description": "Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomology.",
-      "formal_files": 417525,
-      "repo_count": 710,
+      "formal_files": 418510,
+      "repo_count": 733,
       "top_repos": [
         {
           "repo": "humanfia/math",
@@ -2139,7 +2135,7 @@
         },
         {
           "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
-          "count": 12732
+          "count": 12739
         },
         {
           "repo": "AxelHu/math-research",
@@ -2186,12 +2182,12 @@
           "count": 5077
         },
         {
-          "repo": "alizeisnotalice/Lean-Formalizations",
-          "count": 4685
+          "repo": "facebookresearch/atlas-lean",
+          "count": 4781
         },
         {
-          "repo": "facebookresearch/atlas-lean",
-          "count": 4384
+          "repo": "alizeisnotalice/Lean-Formalizations",
+          "count": 4685
         },
         {
           "repo": "anthropics/fermats-last-theorem",
@@ -2213,7 +2209,7 @@
         },
         {
           "subarea": "library",
-          "count": 21098
+          "count": 21495
         },
         {
           "subarea": "Desingularization",
@@ -2225,7 +2221,7 @@
         },
         {
           "subarea": "AlgebraicGeometry",
-          "count": 11006
+          "count": 11244
         },
         {
           "subarea": "formalization",
@@ -2285,91 +2281,91 @@
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Bioinformatics/Indexing/SearchSchemes.lean",
           "module": "library.CSLibExt.Bioinformatics.Indexing.SearchSchemes",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Bioinformatics/SearchSchemesPigeonhole.lean",
           "module": "library.CSLibExt.Bioinformatics.SearchSchemesPigeonhole",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Coding/ToricCode.lean",
           "module": "library.CSLibExt.Coding.ToricCode",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/ComputerScience/BitwiseEncryptionPubCPASecureBitwiseSchemeDirect.lean",
           "module": "library.CSLibExt.ComputerScience.BitwiseEncryptionPubCPASecureBitwiseSchemeDirect",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Logics/FirstOrder/NonAbelianVarietyElementaryTheoryKourovka4Problem63.lean",
           "module": "library.CSLibExt.Logics.FirstOrder.NonAbelianVarietyElementaryTheoryKourovka4Problem63",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Logics/FirstOrder/NonAbelianVarietyElementaryTheoryKourovka4Problem63/Patterns.lean",
           "module": "library.CSLibExt.Logics.FirstOrder.NonAbelianVarietyElementaryTheoryKourovka4Problem63.Patterns",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Logics/FirstOrder/NonAbelianVarietyElementaryTheoryKourovka4Problem63/Prenex.lean",
           "module": "library.CSLibExt.Logics.FirstOrder.NonAbelianVarietyElementaryTheoryKourovka4Problem63.Prenex",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Logics/FirstOrder/NonAbelianVarietyElementaryTheoryKourovka4Problem63/Registers.lean",
           "module": "library.CSLibExt.Logics.FirstOrder.NonAbelianVarietyElementaryTheoryKourovka4Problem63.Registers",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Logics/FirstOrder/NonAbelianVarietyElementaryTheoryKourovka4Problem63/Support.lean",
           "module": "library.CSLibExt.Logics.FirstOrder.NonAbelianVarietyElementaryTheoryKourovka4Problem63.Support",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Logics/FirstOrder/NonAbelianVarietyElementaryTheoryKourovka4Problem63/Templates.lean",
           "module": "library.CSLibExt.Logics.FirstOrder.NonAbelianVarietyElementaryTheoryKourovka4Problem63.Templates",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/Domains/Biology/Biophysics/ToricDynamicalSystems.lean",
           "module": "library.Domains.Biology.Biophysics.ToricDynamicalSystems",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/Domains/Biology/Biophysics/ToricDynamicalSystemsModuliIdealEqToricIdeal.lean",
           "module": "library.Domains.Biology.Biophysics.ToricDynamicalSystemsModuliIdealEqToricIdeal",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/Domains/Biology/CancerGenomics/ChemotacticAdjoint/Scheme.lean",
           "module": "library.Domains.Biology.CancerGenomics.ChemotacticAdjoint.Scheme",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/Domains/Biology/ComputationalBiology/ForwardSchemeDensity.lean",
           "module": "library.Domains.Biology.ComputationalBiology.ForwardSchemeDensity",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/Domains/Biology/ComputationalBiology/UniversalHittingSetSchemes.lean",
           "module": "library.Domains.Biology.ComputationalBiology.UniversalHittingSetSchemes",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         }
       ]
     },
@@ -2377,8 +2373,8 @@
       "slug": "geometry-topology",
       "label": "Geometry & Topology",
       "description": "Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebraic topology.",
-      "formal_files": 379185,
-      "repo_count": 1544,
+      "formal_files": 382841,
+      "repo_count": 1591,
       "top_repos": [
         {
           "repo": "formal-math-library/quantum-topology",
@@ -2386,7 +2382,7 @@
         },
         {
           "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
-          "count": 29510
+          "count": 29521
         },
         {
           "repo": "frenzymath/PoincareConjecture",
@@ -2417,16 +2413,16 @@
           "count": 5225
         },
         {
+          "repo": "facebookresearch/atlas-lean",
+          "count": 5122
+        },
+        {
           "repo": "manolesc/ExoticFourSphere",
           "count": 4985
         },
         {
           "repo": "shuxuezhuyi/lean-low-dimensional-topology",
           "count": 4951
-        },
-        {
-          "repo": "facebookresearch/atlas-lean",
-          "count": 4856
         },
         {
           "repo": "LeanPool/lean-pool",
@@ -2442,7 +2438,7 @@
         },
         {
           "repo": "FormalCommons/symplectic-geometry",
-          "count": 4065
+          "count": 4082
         },
         {
           "repo": "Florian-Fr/Lean",
@@ -2464,7 +2460,7 @@
       "top_subareas": [
         {
           "subarea": "library",
-          "count": 57736
+          "count": 58002
         },
         {
           "subarea": "PoincareLib",
@@ -2476,7 +2472,7 @@
         },
         {
           "subarea": "Geometry",
-          "count": 17540
+          "count": 17828
         },
         {
           "subarea": "paper:TauCeti",
@@ -2484,11 +2480,11 @@
         },
         {
           "subarea": "formalization",
-          "count": 12918
+          "count": 12921
         },
         {
           "subarea": "Topology",
-          "count": 10593
+          "count": 12174
         },
         {
           "subarea": "lean-eval",
@@ -2524,11 +2520,11 @@
         },
         {
           "subarea": "AlgebraicTopology",
-          "count": 4184
+          "count": 4457
         },
         {
           "subarea": "SymplecticGeometry",
-          "count": 4068
+          "count": 4085
         },
         {
           "subarea": "formal-papers",
@@ -2548,91 +2544,91 @@
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/AutomatedReasoning/WordEquationAlgorithms/FreeMonoidCompactness.lean",
           "module": "library.CSLibExt.AutomatedReasoning.WordEquationAlgorithms.FreeMonoidCompactness",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Coding/AffineFlatLocalDecoder.lean",
           "module": "library.CSLibExt.Coding.AffineFlatLocalDecoder",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Coding/AffineListPruningGuarantee.lean",
           "module": "library.CSLibExt.Coding.AffineListPruningGuarantee",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Coding/LogicalSymplecticPairs.lean",
           "module": "library.CSLibExt.Coding.LogicalSymplecticPairs",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Coding/MinimumSupportAffineFlats.lean",
           "module": "library.CSLibExt.Coding.MinimumSupportAffineFlats",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/ComputerScience/MonogenicAffineIntVASSReachability.lean",
           "module": "library.CSLibExt.ComputerScience.MonogenicAffineIntVASSReachability",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Geometry/InverseAckermannInverseAckermannIsLittleOLevel.lean",
           "module": "library.CSLibExt.Geometry.InverseAckermannInverseAckermannIsLittleOLevel",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Geometry/InverseAckermannInverseAckermannLevelSuccIsLittleO.lean",
           "module": "library.CSLibExt.Geometry.InverseAckermannInverseAckermannLevelSuccIsLittleO",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Logics/FirstOrder/MetricExistsForall.lean",
           "module": "library.CSLibExt.Logics.FirstOrder.MetricExistsForall",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/MachineLearning/PACLearning/FundamentalTheorem.lean",
           "module": "library.CSLibExt.MachineLearning.PACLearning.FundamentalTheorem",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/MachineLearning/PairwiseMetricRepresenter.lean",
           "module": "library.CSLibExt.MachineLearning.PairwiseMetricRepresenter",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/Domains/Biology/CancerGenomics/DarcyPermeabilityLimit/TimeCompactness.lean",
           "module": "library.Domains.Biology.CancerGenomics.DarcyPermeabilityLimit.TimeCompactness",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/Domains/Biology/CancerGenomics/FisherKPPWeakEvolution/Compactness.lean",
           "module": "library.Domains.Biology.CancerGenomics.FisherKPPWeakEvolution.Compactness",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/Domains/Biology/CancerGenomics/LactateDamageCompactness.lean",
           "module": "library.Domains.Biology.CancerGenomics.LactateDamageCompactness",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/Domains/Biology/CancerGenomics/NutrientEnergyEvolution/Compactness.lean",
           "module": "library.Domains.Biology.CancerGenomics.NutrientEnergyEvolution.Compactness",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         }
       ]
     },
@@ -2640,12 +2636,12 @@
       "slug": "langlands-automorphic",
       "label": "Langlands Program & Automorphic Forms",
       "description": "Langlands reciprocity and functoriality, automorphic forms and representations, Shimura varieties, p-adic modular forms, Galois representations, and anabelian geometry.",
-      "formal_files": 346802,
-      "repo_count": 120,
+      "formal_files": 347120,
+      "repo_count": 129,
       "top_repos": [
         {
           "repo": "math-yiluo/Langlands-lib",
-          "count": 139091
+          "count": 139193
         },
         {
           "repo": "constantterm/gln",
@@ -2720,14 +2716,14 @@
           "count": 113
         },
         {
-          "repo": "error-wtf/beweise",
-          "count": 100
+          "repo": "tomdif/RamanujanLean",
+          "count": 111
         }
       ],
       "top_subareas": [
         {
           "subarea": "Langlands",
-          "count": 104258
+          "count": 104360
         },
         {
           "subarea": "AnabelianGeometry",
@@ -2747,7 +2743,7 @@
         },
         {
           "subarea": "library",
-          "count": 17111
+          "count": 17113
         },
         {
           "subarea": "AutomorphicForms",
@@ -2811,91 +2807,91 @@
           "repo": "facebookresearch/atlas-lean",
           "path": "library/MathlibExt/KTheory/CStar/K00/Functoriality.lean",
           "module": "library.MathlibExt.KTheory.CStar.K00.Functoriality",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/MathlibExt/KTheory/CStar/Projection/Functoriality.lean",
           "module": "library.MathlibExt.KTheory.CStar.Projection.Functoriality",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/tests/MathlibExtTest/AlgebraicGeometry/DerivedPullbackFunctorialityDerivationMapLocalizedComp.lean",
           "module": "library.tests.MathlibExtTest.AlgebraicGeometry.DerivedPullbackFunctorialityDerivationMapLocalizedComp",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/tests/MathlibExtTest/AlgebraicGeometry/DerivedPullbackFunctorialityDerivationMapLocalizedId.lean",
           "module": "library.tests.MathlibExtTest.AlgebraicGeometry.DerivedPullbackFunctorialityDerivationMapLocalizedId",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/tests/MathlibExtTest/AlgebraicGeometry/DerivedPullbackFunctorialityDerivationMapOfLocalized.lean",
           "module": "library.tests.MathlibExtTest.AlgebraicGeometry.DerivedPullbackFunctorialityDerivationMapOfLocalized",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/tests/MathlibExtTest/AlgebraicGeometry/DerivedPullbackFunctorialityGlobalClosedPullbackLocalizedComp.lean",
           "module": "library.tests.MathlibExtTest.AlgebraicGeometry.DerivedPullbackFunctorialityGlobalClosedPullbackLocalizedComp",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/tests/MathlibExtTest/AlgebraicGeometry/DerivedPullbackFunctorialityNcPullbackCompHomotopic.lean",
           "module": "library.tests.MathlibExtTest.AlgebraicGeometry.DerivedPullbackFunctorialityNcPullbackCompHomotopic",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/tests/MathlibExtTest/AlgebraicGeometry/DerivedPullbackFunctorialityNcPullbackIdHomotopic.lean",
           "module": "library.tests.MathlibExtTest.AlgebraicGeometry.DerivedPullbackFunctorialityNcPullbackIdHomotopic",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/tests/MathlibExtTest/AlgebraicGeometry/EtaleCohomologyFunctoriality.lean",
           "module": "library.tests.MathlibExtTest.AlgebraicGeometry.EtaleCohomologyFunctoriality",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/tests/MathlibExtTest/AlgebraicGeometry/ProEtaleCohomologyFunctoriality.lean",
           "module": "library.tests.MathlibExtTest.AlgebraicGeometry.ProEtaleCohomologyFunctoriality",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/tests/MathlibExtTest/NumberTheory/AutomorphicForm/ArchFlowChart.lean",
           "module": "library.tests.MathlibExtTest.NumberTheory.AutomorphicForm.ArchFlowChart",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/tests/MathlibExtTest/NumberTheory/AutomorphicForm/BruhatEisenstein.lean",
           "module": "library.tests.MathlibExtTest.NumberTheory.AutomorphicForm.BruhatEisenstein",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/tests/MathlibExtTest/NumberTheory/AutomorphicForm/FnTwist.lean",
           "module": "library.tests.MathlibExtTest.NumberTheory.AutomorphicForm.FnTwist",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/tests/MathlibExtTest/NumberTheory/AutomorphicForm/HeckeEigensystem.lean",
           "module": "library.tests.MathlibExtTest.NumberTheory.AutomorphicForm.HeckeEigensystem",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/tests/MathlibExtTest/NumberTheory/AutomorphicForm/InducedSection.lean",
           "module": "library.tests.MathlibExtTest.NumberTheory.AutomorphicForm.InducedSection",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         }
       ]
     },
@@ -2903,8 +2899,8 @@
       "slug": "tensors-ml-gpu",
       "label": "Tensors, GPU Kernels & Verified ML",
       "description": "GPU/PTX kernel verification, verified neural networks, autograd, tensor compilers, and tensor networks.",
-      "formal_files": 334886,
-      "repo_count": 1788,
+      "formal_files": 337641,
+      "repo_count": 1827,
       "top_repos": [
         {
           "repo": "latticedefect/rh-lean",
@@ -2956,7 +2952,7 @@
         },
         {
           "repo": "LionSR/TNLean",
-          "count": 4512
+          "count": 4543
         },
         {
           "repo": "pmaronow/sk-4-5-palomar",
@@ -3030,19 +3026,19 @@
         },
         {
           "subarea": "tests",
-          "count": 7733
+          "count": 7753
         },
         {
           "subarea": "global",
           "count": 6289
         },
         {
-          "subarea": "Book",
-          "count": 6245
+          "subarea": "formal",
+          "count": 6252
         },
         {
-          "subarea": "formal",
-          "count": 6243
+          "subarea": "Book",
+          "count": 6245
         },
         {
           "subarea": "Vendor",
@@ -3054,7 +3050,7 @@
         },
         {
           "subarea": "TNLean",
-          "count": 4511
+          "count": 4542
         },
         {
           "subarea": "Solutions",
@@ -3062,7 +3058,7 @@
         },
         {
           "subarea": "proofs",
-          "count": 3788
+          "count": 3816
         },
         {
           "subarea": "discussions",
@@ -3074,91 +3070,91 @@
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Coding/AdditiveFoldedKernel.lean",
           "module": "library.CSLibExt.Coding.AdditiveFoldedKernel",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Compiler/SSA/Interference.lean",
           "module": "library.CSLibExt.Compiler.SSA.Interference",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/MachineLearning/Bandit/KernelUCB.lean",
           "module": "library.CSLibExt.MachineLearning.Bandit.KernelUCB",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/MachineLearning/Bayesian/KernelDensityAcquisition.lean",
           "module": "library.CSLibExt.MachineLearning.Bayesian.KernelDensityAcquisition",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/MachineLearning/NeuralNetworkControlSystems.lean",
           "module": "library.CSLibExt.MachineLearning.NeuralNetworkControlSystems",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/MachineLearning/NeuralNetworks/BarronApproximation.lean",
           "module": "library.CSLibExt.MachineLearning.NeuralNetworks.BarronApproximation",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/MachineLearning/NeuralNetworks/BarronInverseApproximation.lean",
           "module": "library.CSLibExt.MachineLearning.NeuralNetworks.BarronInverseApproximation",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/MachineLearning/NeuralNetworks/BarronSpace.lean",
           "module": "library.CSLibExt.MachineLearning.NeuralNetworks.BarronSpace",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/MachineLearning/NeuralNetworks/DirectedAggregateCombine.lean",
           "module": "library.CSLibExt.MachineLearning.NeuralNetworks.DirectedAggregateCombine",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/MachineLearning/NeuralNetworks/DiscriminatorySigmoidal.lean",
           "module": "library.CSLibExt.MachineLearning.NeuralNetworks.DiscriminatorySigmoidal",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/MachineLearning/NeuralNetworks/FourierBarronClass.lean",
           "module": "library.CSLibExt.MachineLearning.NeuralNetworks.FourierBarronClass",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassing.lean",
           "module": "library.CSLibExt.MachineLearning.NeuralNetworks.GraphMessagePassing",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingAggregationLimits.lean",
           "module": "library.CSLibExt.MachineLearning.NeuralNetworks.GraphMessagePassingAggregationLimits",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingGIN.lean",
           "module": "library.CSLibExt.MachineLearning.NeuralNetworks.GraphMessagePassingGIN",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingWL.lean",
           "module": "library.CSLibExt.MachineLearning.NeuralNetworks.GraphMessagePassingWL",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         }
       ]
     },
@@ -3166,8 +3162,8 @@
       "slug": "linear-representation",
       "label": "Linear Algebra & Representation Theory",
       "description": "Matrices, spectral theory, Lie/group representations, and quantum groups.",
-      "formal_files": 314739,
-      "repo_count": 1772,
+      "formal_files": 316197,
+      "repo_count": 1820,
       "top_repos": [
         {
           "repo": "primaryhosting/brockian-mathematics",
@@ -3175,7 +3171,7 @@
         },
         {
           "repo": "HuanHuanHuanFFF/lean-math-lab",
-          "count": 28375
+          "count": 28393
         },
         {
           "repo": "formal-math-library/quantum-topology",
@@ -3183,11 +3179,7 @@
         },
         {
           "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
-          "count": 16482
-        },
-        {
-          "repo": "Oxelra-AI/Qiushi-Engine-Matmul-Research",
-          "count": 13428
+          "count": 16494
         },
         {
           "repo": "Oxelra-AI/Qiushi-Engine-Matmul-Research",
@@ -3261,11 +3253,11 @@
         },
         {
           "subarea": "research",
-          "count": 28786
+          "count": 28804
         },
         {
           "subarea": "library",
-          "count": 19351
+          "count": 19431
         },
         {
           "subarea": "formalization",
@@ -3281,7 +3273,7 @@
         },
         {
           "subarea": "LinearAlgebra",
-          "count": 9313
+          "count": 10172
         },
         {
           "subarea": "paper:TauCeti",
@@ -3289,7 +3281,7 @@
         },
         {
           "subarea": "RepresentationTheory",
-          "count": 6863
+          "count": 6941
         },
         {
           "subarea": "CatLib",
@@ -3333,7 +3325,7 @@
         },
         {
           "subarea": "vendor",
-          "count": 2693
+          "count": 2699
         }
       ],
       "sample_modules": [
@@ -3341,91 +3333,91 @@
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Bioinformatics/Assembly/KmerTextRepresentation.lean",
           "module": "library.CSLibExt.Bioinformatics.Assembly.KmerTextRepresentation",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Bioinformatics/Assembly/PangenomeRepresentation.lean",
           "module": "library.CSLibExt.Bioinformatics.Assembly.PangenomeRepresentation",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Bioinformatics/Sketching/TensorEmbedding.lean",
           "module": "library.CSLibExt.Bioinformatics.Sketching.TensorEmbedding",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Bioinformatics/Sketching/TensorEmbeddingLimit.lean",
           "module": "library.CSLibExt.Bioinformatics.Sketching.TensorEmbeddingLimit",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Bioinformatics/Sketching/TensorEmbeddingPairs.lean",
           "module": "library.CSLibExt.Bioinformatics.Sketching.TensorEmbeddingPairs",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Coding/CliffordConjugation.lean",
           "module": "library.CSLibExt.Coding.CliffordConjugation",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Coding/CliffordGroup.lean",
           "module": "library.CSLibExt.Coding.CliffordGroup",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Coding/FeedbackLieVolumes.lean",
           "module": "library.CSLibExt.Coding.FeedbackLieVolumes",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Coding/FoldedFrobeniusQuotient.lean",
           "module": "library.CSLibExt.Coding.FoldedFrobeniusQuotient",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Coding/ListRecoveryTestMatrix.lean",
           "module": "library.CSLibExt.Coding.ListRecoveryTestMatrix",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Coding/PolarSubsetMatrix.lean",
           "module": "library.CSLibExt.Coding.PolarSubsetMatrix",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Coding/TensorCode.lean",
           "module": "library.CSLibExt.Coding.TensorCode",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Coding/TensorReliabilityDecoder.lean",
           "module": "library.CSLibExt.Coding.TensorReliabilityDecoder",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Coding/TensorTestability.lean",
           "module": "library.CSLibExt.Coding.TensorTestability",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
-          "path": "library/CSLibExt/ComputerScience/MeanFieldRepresentation.lean",
-          "module": "library.CSLibExt.ComputerScience.MeanFieldRepresentation",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "path": "library/CSLibExt/Coding/TensorTestabilityEquivalence.lean",
+          "module": "library.CSLibExt.Coding.TensorTestabilityEquivalence",
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         }
       ]
     },
@@ -3433,12 +3425,12 @@
       "slug": "probability-statistics",
       "label": "Probability & Statistics",
       "description": "Stochastic processes, martingales, Markov diffusions, concentration, and statistical theory.",
-      "formal_files": 297442,
-      "repo_count": 1643,
+      "formal_files": 299759,
+      "repo_count": 1685,
       "top_repos": [
         {
           "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
-          "count": 24615
+          "count": 24670
         },
         {
           "repo": "leobon12/lean-formalizations",
@@ -3458,7 +3450,7 @@
         },
         {
           "repo": "facebookresearch/atlas-lean",
-          "count": 8938
+          "count": 9180
         },
         {
           "repo": "AndrewVSutherland/alpoge-anon-claude",
@@ -3466,7 +3458,7 @@
         },
         {
           "repo": "LeanPool/lean-pool",
-          "count": 6724
+          "count": 6732
         },
         {
           "repo": "TauCetiProject/TauCeti",
@@ -3520,7 +3512,7 @@
       "top_subareas": [
         {
           "subarea": "proof",
-          "count": 16644
+          "count": 16678
         },
         {
           "subarea": "paper:openai-math",
@@ -3532,11 +3524,11 @@
         },
         {
           "subarea": "Probability",
-          "count": 10047
+          "count": 10297
         },
         {
           "subarea": "library",
-          "count": 9918
+          "count": 10160
         },
         {
           "subarea": "projects",
@@ -3556,7 +3548,7 @@
         },
         {
           "subarea": "vendor",
-          "count": 4344
+          "count": 4345
         },
         {
           "subarea": "SubdiffusiveProcess",
@@ -3604,91 +3596,91 @@
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Bioinformatics/Alignment/ScoreSignificance/MarkovChainImbedding.lean",
           "module": "library.CSLibExt.Bioinformatics.Alignment.ScoreSignificance.MarkovChainImbedding",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Bioinformatics/Motifs/PatternCount/MarkovSource.lean",
           "module": "library.CSLibExt.Bioinformatics.Motifs.PatternCount.MarkovSource",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Bioinformatics/Phylogenetics/TopologicalEmpiricalBayes.lean",
           "module": "library.CSLibExt.Bioinformatics.Phylogenetics.TopologicalEmpiricalBayes",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Bioinformatics/StatisticalGenetics/PoissonClassEM.lean",
           "module": "library.CSLibExt.Bioinformatics.StatisticalGenetics.PoissonClassEM",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Biology/ComputationalBiology/ContinuousTimeMarkovTree.lean",
           "module": "library.CSLibExt.Biology.ComputationalBiology.ContinuousTimeMarkovTree",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Biology/ComputationalBiology/GeneralMarkovFlattening.lean",
           "module": "library.CSLibExt.Biology.ComputationalBiology.GeneralMarkovFlattening",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Biology/ComputationalBiology/ThreeLeafMarkov.lean",
           "module": "library.CSLibExt.Biology.ComputationalBiology.ThreeLeafMarkov",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Coding/LargeAlphabetRandomDistance.lean",
           "module": "library.CSLibExt.Coding.LargeAlphabetRandomDistance",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Coding/RandomBinaryGeneratorDistance.lean",
           "module": "library.CSLibExt.Coding.RandomBinaryGeneratorDistance",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Coding/RandomCheckChannelCoding.lean",
           "module": "library.CSLibExt.Coding.RandomCheckChannelCoding",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Coding/RandomErasureRank.lean",
           "module": "library.CSLibExt.Coding.RandomErasureRank",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Coding/RandomLinearListWitness.lean",
           "module": "library.CSLibExt.Coding.RandomLinearListWitness",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Coding/RandomNestedDistanceProfile.lean",
           "module": "library.CSLibExt.Coding.RandomNestedDistanceProfile",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Coding/RandomParityWeightSpectrum.lean",
           "module": "library.CSLibExt.Coding.RandomParityWeightSpectrum",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/ComputerScience/CircularRegression.lean",
           "module": "library.CSLibExt.ComputerScience.CircularRegression",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         }
       ]
     },
@@ -3696,8 +3688,8 @@
       "slug": "optimization-numerical",
       "label": "Optimization & Numerical Analysis",
       "description": "Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scientific computing.",
-      "formal_files": 244752,
-      "repo_count": 1579,
+      "formal_files": 245044,
+      "repo_count": 1616,
       "top_repos": [
         {
           "repo": "MColbrook/Pompeiu_Schiffer",
@@ -3705,7 +3697,7 @@
         },
         {
           "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
-          "count": 10323
+          "count": 10336
         },
         {
           "repo": "humanfia/math",
@@ -3787,7 +3779,7 @@
         },
         {
           "subarea": "library",
-          "count": 4060
+          "count": 4122
         },
         {
           "subarea": "ConvexUnfolding",
@@ -3855,7 +3847,7 @@
         },
         {
           "subarea": "Experiments",
-          "count": 1625
+          "count": 1626
         },
         {
           "subarea": "Development",
@@ -3939,19 +3931,19 @@
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Bioinformatics/Phylogenetics/DirectOptimization.lean",
           "module": "library.CSLibExt.Bioinformatics.Phylogenetics.DirectOptimization",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Coding/BivariateInterpolation.lean",
           "module": "library.CSLibExt.Coding.BivariateInterpolation",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Coding/FoldedSlidingInterpolation.lean",
           "module": "library.CSLibExt.Coding.FoldedSlidingInterpolation",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         }
       ]
     },
@@ -3959,8 +3951,8 @@
       "slug": "open-conjectures",
       "label": "Open Mathematical Conjectures",
       "description": "Open conjecture statements across Erdos problems, OEIS, and benchmark challenge suites.",
-      "formal_files": 213594,
-      "repo_count": 300,
+      "formal_files": 213598,
+      "repo_count": 301,
       "top_repos": [
         {
           "repo": "lefttosolve2/open-math-agents",
@@ -4090,7 +4082,7 @@
         },
         {
           "subarea": "Root",
-          "count": 1045
+          "count": 1048
         },
         {
           "subarea": "ProofGen",
@@ -4222,8 +4214,8 @@
       "slug": "category-theory",
       "label": "Category Theory & Homological Algebra",
       "description": "Categories, functors, monads, topoi, infinity-categories, and noncommutative geometry.",
-      "formal_files": 116928,
-      "repo_count": 606,
+      "formal_files": 119437,
+      "repo_count": 623,
       "top_repos": [
         {
           "repo": "formal-math-library/quantum-topology",
@@ -4259,7 +4251,7 @@
         },
         {
           "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
-          "count": 3548
+          "count": 3552
         },
         {
           "repo": "randogelist/attack-on-stokes",
@@ -4271,7 +4263,7 @@
         },
         {
           "repo": "facebookresearch/atlas-lean",
-          "count": 2197
+          "count": 2326
         },
         {
           "repo": "GrigoryEvko/FX",
@@ -4309,11 +4301,11 @@
       "top_subareas": [
         {
           "subarea": "library",
-          "count": 17734
+          "count": 17863
         },
         {
           "subarea": "CategoryTheory",
-          "count": 11371
+          "count": 13603
         },
         {
           "subarea": "CatLib",
@@ -4337,7 +4329,7 @@
         },
         {
           "subarea": "tests",
-          "count": 4261
+          "count": 4262
         },
         {
           "subarea": "WeilConjectures",
@@ -4393,91 +4385,91 @@
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Bioinformatics/Assembly/AbelianFactorComplexity.lean",
           "module": "library.CSLibExt.Bioinformatics.Assembly.AbelianFactorComplexity",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Foundations/Control/Monad/Free/Handlers.lean",
           "module": "library.CSLibExt.Foundations.Control.Monad.Free.Handlers",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/TheoryOfComputation/AbelianSandpile.lean",
           "module": "library.CSLibExt.TheoryOfComputation.AbelianSandpile",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/MathlibExt/CategoryTheory/Abelian/AcyclicResolutionBilinearCupSign.lean",
           "module": "library.MathlibExt.CategoryTheory.Abelian.AcyclicResolutionBilinearCupSign",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
+        },
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "path": "library/MathlibExt/CategoryTheory/Abelian/AcyclicResolutionCharacteristicTwo.lean",
+          "module": "library.MathlibExt.CategoryTheory.Abelian.AcyclicResolutionCharacteristicTwo",
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/MathlibExt/CategoryTheory/Abelian/AcyclicResolutionCupSign.lean",
           "module": "library.MathlibExt.CategoryTheory.Abelian.AcyclicResolutionCupSign",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/MathlibExt/CategoryTheory/Abelian/AcyclicResolutionLinearCupSign.lean",
           "module": "library.MathlibExt.CategoryTheory.Abelian.AcyclicResolutionLinearCupSign",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/MathlibExt/CategoryTheory/Abelian/AcyclicResolutionNormalizationSign.lean",
           "module": "library.MathlibExt.CategoryTheory.Abelian.AcyclicResolutionNormalizationSign",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/MathlibExt/CategoryTheory/Abelian/ArtinReesEquivalence.lean",
           "module": "library.MathlibExt.CategoryTheory.Abelian.ArtinReesEquivalence",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/MathlibExt/CategoryTheory/Abelian/ArtinReesExtensionCategory.lean",
           "module": "library.MathlibExt.CategoryTheory.Abelian.ArtinReesExtensionCategory",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/MathlibExt/CategoryTheory/Abelian/ArtinReesExtensions.lean",
           "module": "library.MathlibExt.CategoryTheory.Abelian.ArtinReesExtensions",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/MathlibExt/CategoryTheory/Abelian/CoaugmentationCycles.lean",
           "module": "library.MathlibExt.CategoryTheory.Abelian.CoaugmentationCycles",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/MathlibExt/CategoryTheory/Abelian/CokernelComparisonOfEpi.lean",
           "module": "library.MathlibExt.CategoryTheory.Abelian.CokernelComparisonOfEpi",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/MathlibExt/CategoryTheory/Abelian/ComonadCoalgebra.lean",
           "module": "library.MathlibExt.CategoryTheory.Abelian.ComonadCoalgebra",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/MathlibExt/CategoryTheory/Abelian/ComonadCoalgebraRelativeExactness.lean",
           "module": "library.MathlibExt.CategoryTheory.Abelian.ComonadCoalgebraRelativeExactness",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
-        },
-        {
-          "repo": "facebookresearch/atlas-lean",
-          "path": "library/MathlibExt/CategoryTheory/Abelian/DeltaFunctor/Basic.lean",
-          "module": "library.MathlibExt.CategoryTheory.Abelian.DeltaFunctor.Basic",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         }
       ]
     },
@@ -4485,8 +4477,8 @@
       "slug": "logic-foundations",
       "label": "Logic, Set Theory & Model Theory",
       "description": "Mathematical logic, proof theory, computability theory, ZFC sets, and model theory.",
-      "formal_files": 116818,
-      "repo_count": 813,
+      "formal_files": 117709,
+      "repo_count": 839,
       "top_repos": [
         {
           "repo": "endomorphosis/ipfs_datasets_py",
@@ -4526,7 +4518,7 @@
         },
         {
           "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
-          "count": 1839
+          "count": 1847
         },
         {
           "repo": "VladimirReshetnikov/ProveIt",
@@ -4550,7 +4542,7 @@
         },
         {
           "repo": "facebookresearch/atlas-lean",
-          "count": 926
+          "count": 957
         },
         {
           "repo": "Mira-Cult/math",
@@ -4599,16 +4591,16 @@
           "count": 2228
         },
         {
+          "subarea": "SetTheory",
+          "count": 1938
+        },
+        {
           "subarea": "MathGenome",
           "count": 1854
         },
         {
-          "subarea": "SetTheory",
-          "count": 1792
-        },
-        {
           "subarea": "Logic",
-          "count": 1602
+          "count": 1751
         },
         {
           "subarea": "Forcing",
@@ -4616,7 +4608,7 @@
         },
         {
           "subarea": "library",
-          "count": 994
+          "count": 1025
         },
         {
           "subarea": "OpenTuring",
@@ -4631,12 +4623,12 @@
           "count": 955
         },
         {
-          "subarea": "notes",
-          "count": 913
+          "subarea": "ModelTheory",
+          "count": 954
         },
         {
-          "subarea": "ModelTheory",
-          "count": 888
+          "subarea": "notes",
+          "count": 913
         },
         {
           "subarea": "MeyerGeneralProblem",
@@ -4656,91 +4648,91 @@
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/AutomatedReasoning/DifferenceLogic.lean",
           "module": "library.CSLibExt.AutomatedReasoning.DifferenceLogic",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
+        },
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "path": "library/CSLibExt/Logic/ArithmeticProofSystemsExistsPolyPcProofSizeLe.lean",
+          "module": "library.CSLibExt.Logic.ArithmeticProofSystemsExistsPolyPcProofSizeLe",
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Logic/ArithmeticProofSystemsPfProvesIffPolyEq.lean",
           "module": "library.CSLibExt.Logic.ArithmeticProofSystemsPfProvesIffPolyEq",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Logic/AssociativeNormalModalLogicAk2IsLeast.lean",
           "module": "library.CSLibExt.Logic.AssociativeNormalModalLogicAk2IsLeast",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Logic/AssociativeNormalModalLogicEffectiveEquivalence.lean",
           "module": "library.CSLibExt.Logic.AssociativeNormalModalLogicEffectiveEquivalence",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Logic/AssociativeNormalModalLogicIsAssociativeNormalIff.lean",
           "module": "library.CSLibExt.Logic.AssociativeNormalModalLogicIsAssociativeNormalIff",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Logic/AssociativeNormalModalLogicLogicDecidableIff.lean",
           "module": "library.CSLibExt.Logic.AssociativeNormalModalLogicLogicDecidableIff",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Logic/AssociativeNormalModalLogicPowersetUnionFrameIsAssociative.lean",
           "module": "library.CSLibExt.Logic.AssociativeNormalModalLogicPowersetUnionFrameIsAssociative",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Logic/BDDRelationalProduct.lean",
           "module": "library.CSLibExt.Logic.BDDRelationalProduct",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Logic/CTLStarModelChecking.lean",
           "module": "library.CSLibExt.Logic.CTLStarModelChecking",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Logic/ClockRegions.lean",
           "module": "library.CSLibExt.Logic.ClockRegions",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Logic/DPLLFuelSuffices.lean",
           "module": "library.CSLibExt.Logic.DPLLFuelSuffices",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Logic/DefiniteStableModel.lean",
           "module": "library.CSLibExt.Logic.DefiniteStableModel",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Logic/HakenPigeonhole.lean",
           "module": "library.CSLibExt.Logic.HakenPigeonhole",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
-          "path": "library/CSLibExt/Logic/LasserreHierarchyExistsMixedDerivationOfSosValueLt.lean",
-          "module": "library.CSLibExt.Logic.LasserreHierarchyExistsMixedDerivationOfSosValueLt",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
-        },
-        {
-          "repo": "facebookresearch/atlas-lean",
-          "path": "library/CSLibExt/Logic/PolynomialTermination.lean",
-          "module": "library.CSLibExt.Logic.PolynomialTermination",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "path": "library/CSLibExt/Logic/Heap/TwoSelectors.lean",
+          "module": "library.CSLibExt.Logic.Heap.TwoSelectors",
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         }
       ]
     },
@@ -4748,8 +4740,8 @@
       "slug": "measure-dynamics",
       "label": "Measure Theory & Dynamical Systems",
       "description": "Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integration.",
-      "formal_files": 107685,
-      "repo_count": 1263,
+      "formal_files": 111154,
+      "repo_count": 1288,
       "top_repos": [
         {
           "repo": "gexahedron/unit-vector-flows-lean",
@@ -4757,7 +4749,7 @@
         },
         {
           "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
-          "count": 8376
+          "count": 8378
         },
         {
           "repo": "scottnarmstrong/KAM-dev",
@@ -4804,12 +4796,16 @@
           "count": 1613
         },
         {
+          "repo": "facebookresearch/atlas-lean",
+          "count": 1440
+        },
+        {
           "repo": "formal-math-library/quantum-topology",
           "count": 1396
         },
         {
-          "repo": "facebookresearch/atlas-lean",
-          "count": 1385
+          "repo": "a-tiny-project/reppl",
+          "count": 1373
         },
         {
           "repo": "alizeisnotalice/Lean-Formalizations",
@@ -4820,16 +4816,12 @@
           "count": 1179
         },
         {
+          "repo": "rjuneman/GPFilament",
+          "count": 1179
+        },
+        {
           "repo": "Anchen-AI4Math/prove2me_workspace",
           "count": 1063
-        },
-        {
-          "repo": "mlc-ai/tx-verify",
-          "count": 995
-        },
-        {
-          "repo": "ealdent/quantum-clock-networks",
-          "count": 976
         }
       ],
       "top_subareas": [
@@ -4843,7 +4835,7 @@
         },
         {
           "subarea": "MeasureTheory",
-          "count": 5836
+          "count": 6452
         },
         {
           "subarea": "MinCostFlow",
@@ -4859,7 +4851,7 @@
         },
         {
           "subarea": "library",
-          "count": 2790
+          "count": 2845
         },
         {
           "subarea": "Arithmetic",
@@ -4871,7 +4863,7 @@
         },
         {
           "subarea": "Dynamics",
-          "count": 2441
+          "count": 2514
         },
         {
           "subarea": "paper:TauCeti",
@@ -4894,6 +4886,10 @@
           "count": 1363
         },
         {
+          "subarea": "RePPL",
+          "count": 1335
+        },
+        {
           "subarea": "Tengoku",
           "count": 1331
         },
@@ -4902,16 +4898,12 @@
           "count": 1208
         },
         {
+          "subarea": "GPFilament",
+          "count": 1175
+        },
+        {
           "subarea": "paper:parabolic-hausdorff-dimension-of-caloric-measure",
           "count": 1147
-        },
-        {
-          "subarea": "P06-hypoelliptic-aleksandrov",
-          "count": 1106
-        },
-        {
-          "subarea": "missions",
-          "count": 1063
         }
       ],
       "sample_modules": [
@@ -4919,91 +4911,91 @@
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Bioinformatics/TranscriptExpression/OffsetFlow.lean",
           "module": "library.CSLibExt.Bioinformatics.TranscriptExpression.OffsetFlow",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Logics/DL/EvolutionFlow.lean",
           "module": "library.CSLibExt.Logics.DL.EvolutionFlow",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Logics/Testing/ControlFlowCoverage.lean",
           "module": "library.CSLibExt.Logics.Testing.ControlFlowCoverage",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/MachineLearning/IndividualFairnessFlowCertificate.lean",
           "module": "library.CSLibExt.MachineLearning.IndividualFairnessFlowCertificate",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Planning/MotionPlanning/SamplingPlanners/MeasurableList.lean",
           "module": "library.CSLibExt.Planning.MotionPlanning.SamplingPlanners.MeasurableList",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Planning/MotionPlanning/SamplingPlanners/MeasurableRoadmap.lean",
           "module": "library.CSLibExt.Planning.MotionPlanning.SamplingPlanners.MeasurableRoadmap",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Planning/MotionPlanning/SamplingPlanners/MeasurableStar.lean",
           "module": "library.CSLibExt.Planning.MotionPlanning.SamplingPlanners.MeasurableStar",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Planning/MotionPlanning/SamplingPlanners/MeasurableStarTable.lean",
           "module": "library.CSLibExt.Planning.MotionPlanning.SamplingPlanners.MeasurableStarTable",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Planning/MotionPlanning/SamplingPlanners/MeasurableTree.lean",
           "module": "library.CSLibExt.Planning.MotionPlanning.SamplingPlanners.MeasurableTree",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Privacy/MeasureDifferentialPrivacy.lean",
           "module": "library.CSLibExt.Privacy.MeasureDifferentialPrivacy",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Privacy/MeasureRenyiDifferentialPrivacy.lean",
           "module": "library.CSLibExt.Privacy.MeasureRenyiDifferentialPrivacy",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Scheduling/RealTime/MeasurableJobSchedules.lean",
           "module": "library.CSLibExt.Scheduling.RealTime.MeasurableJobSchedules",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Scheduling/RealTime/MeasurableJobSchedules/SporadicWindow.lean",
           "module": "library.CSLibExt.Scheduling.RealTime.MeasurableJobSchedules.SporadicWindow",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/TheoryOfComputation/MeasureOnceQFA.lean",
           "module": "library.CSLibExt.TheoryOfComputation.MeasureOnceQFA",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/Domains/Biology/Biophysics/DynamicalComplexBalance.lean",
           "module": "library.Domains.Biology.Biophysics.DynamicalComplexBalance",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         }
       ]
     },
@@ -5242,8 +5234,8 @@
       "slug": "hardware-circuits-zk",
       "label": "Hardware, Circuit Design & ZK Systems",
       "description": "Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STARK, and zkVM verification.",
-      "formal_files": 93266,
-      "repo_count": 894,
+      "formal_files": 93984,
+      "repo_count": 928,
       "top_repos": [
         {
           "repo": "latticedefect/rh-lean",
@@ -5307,7 +5299,7 @@
         },
         {
           "repo": "ethereum/EthLib",
-          "count": 1277
+          "count": 1279
         },
         {
           "repo": "Verified-zkEVM/ArkLib",
@@ -5333,7 +5325,7 @@
         },
         {
           "subarea": "formal",
-          "count": 8773
+          "count": 8780
         },
         {
           "subarea": "LeanCompCert",
@@ -5353,7 +5345,7 @@
         },
         {
           "subarea": "tests",
-          "count": 2570
+          "count": 2591
         },
         {
           "subarea": "readable",
@@ -5381,7 +5373,7 @@
         },
         {
           "subarea": "Proofs",
-          "count": 1322
+          "count": 1352
         },
         {
           "subarea": "paper:LeanPool/EllipticCurveModularity",
@@ -5389,11 +5381,11 @@
         },
         {
           "subarea": "EthLib",
-          "count": 1232
+          "count": 1234
         },
         {
           "subarea": "Tests",
-          "count": 1220
+          "count": 1223
         },
         {
           "subarea": "paper-vii",
@@ -5485,19 +5477,282 @@
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/ComputerScience/OutcomeIndistinguishabilityCircuits.lean",
           "module": "library.CSLibExt.ComputerScience.OutcomeIndistinguishabilityCircuits",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
+        },
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "path": "library/CSLibExt/ComputerScience/PipelineTiming.lean",
+          "module": "library.CSLibExt.ComputerScience.PipelineTiming",
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Crypto/PPML/CircuitPrivacy.lean",
           "module": "library.CSLibExt.Crypto.PPML.CircuitPrivacy",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
+        }
+      ]
+    },
+    {
+      "slug": "information-game-theory",
+      "label": "Information Theory & Game Theory",
+      "description": "Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer duality.",
+      "formal_files": 65388,
+      "repo_count": 1308,
+      "top_repos": [
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "count": 6306
+        },
+        {
+          "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
+          "count": 3997
+        },
+        {
+          "repo": "crowdsharp/slices",
+          "count": 3155
+        },
+        {
+          "repo": "AxiomMath/CFSG",
+          "count": 2318
+        },
+        {
+          "repo": "supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies",
+          "count": 2203
+        },
+        {
+          "repo": "h-lu/three-dimensional-stlc-finite-jets",
+          "count": 1842
+        },
+        {
+          "repo": "veryshyjelly/lean4game",
+          "count": 1318
+        },
+        {
+          "repo": "hiloopai/silmaril-lean",
+          "count": 1080
+        },
+        {
+          "repo": "LeanEconomics/LeanMicroeconomics",
+          "count": 1052
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "count": 987
+        },
+        {
+          "repo": "Corrram/leanify",
+          "count": 951
+        },
+        {
+          "repo": "elazarg/GameTheory",
+          "count": 845
+        },
+        {
+          "repo": "deletfsi/c94-online-bin-packing",
+          "count": 842
+        },
+        {
+          "repo": "humanfia/math",
+          "count": 819
+        },
+        {
+          "repo": "anadim/information-theory",
+          "count": 791
+        },
+        {
+          "repo": "tomato414941/truth-mines",
+          "count": 741
+        },
+        {
+          "repo": "mathdiscoveries/run-game-on-the-integers",
+          "count": 730
+        },
+        {
+          "repo": "AxelHu/math-research",
+          "count": 672
+        },
+        {
+          "repo": "LeanPool/lean-pool",
+          "count": 624
+        },
+        {
+          "repo": "tokengr1nder/LevineHatGame",
+          "count": 617
+        }
+      ],
+      "top_subareas": [
+        {
+          "subarea": "library",
+          "count": 6903
+        },
+        {
+          "subarea": "formal",
+          "count": 3284
+        },
+        {
+          "subarea": "Game",
+          "count": 2636
+        },
+        {
+          "subarea": "CFSG",
+          "count": 2329
+        },
+        {
+          "subarea": "formalization",
+          "count": 2161
+        },
+        {
+          "subarea": "InformationTheory",
+          "count": 1745
+        },
+        {
+          "subarea": "ha",
+          "count": 1418
+        },
+        {
+          "subarea": "games",
+          "count": 1309
+        },
+        {
+          "subarea": "paper:openai-math",
+          "count": 1205
+        },
+        {
+          "subarea": "GameTheory",
+          "count": 1163
+        },
+        {
+          "subarea": "tests",
+          "count": 1138
+        },
+        {
+          "subarea": "Silmaril",
+          "count": 993
+        },
+        {
+          "subarea": "formal-papers",
+          "count": 987
+        },
+        {
+          "subarea": "Root",
+          "count": 957
+        },
+        {
+          "subarea": "TruthMines",
+          "count": 741
+        },
+        {
+          "subarea": "RunGameZ",
+          "count": 729
+        },
+        {
+          "subarea": "deletion-channel",
+          "count": 626
+        },
+        {
+          "subarea": "Hat720",
+          "count": 589
+        },
+        {
+          "subarea": "proofs",
+          "count": 549
+        },
+        {
+          "subarea": "vendor",
+          "count": 533
+        }
+      ],
+      "sample_modules": [
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "path": "library/CSLibExt/Bioinformatics/Motifs/ChaosGameBalls.lean",
+          "module": "library.CSLibExt.Bioinformatics.Motifs.ChaosGameBalls",
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
-          "path": "library/CSLibExt/Crypto/Protocols/Garbling/ConventionalCircuit.lean",
-          "module": "library.CSLibExt.Crypto.Protocols.Garbling.ConventionalCircuit",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "path": "library/CSLibExt/Bioinformatics/Motifs/ChaosGameRepresentation.lean",
+          "module": "library.CSLibExt.Bioinformatics.Motifs.ChaosGameRepresentation",
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
+        },
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "path": "library/CSLibExt/Bioinformatics/Motifs/ProteinChaosGame.lean",
+          "module": "library.CSLibExt.Bioinformatics.Motifs.ProteinChaosGame",
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
+        },
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "path": "library/CSLibExt/Coding/BinaryReedMullerParameters.lean",
+          "module": "library.CSLibExt.Coding.BinaryReedMullerParameters",
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
+        },
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "path": "library/CSLibExt/Coding/BinaryReedSolomonImage.lean",
+          "module": "library.CSLibExt.Coding.BinaryReedSolomonImage",
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
+        },
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "path": "library/CSLibExt/Coding/CyclicReedSolomon.lean",
+          "module": "library.CSLibExt.Coding.CyclicReedSolomon",
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
+        },
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "path": "library/CSLibExt/Coding/FixedVariableReedMullerRate.lean",
+          "module": "library.CSLibExt.Coding.FixedVariableReedMullerRate",
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
+        },
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "path": "library/CSLibExt/Coding/FoldedReedSolomon.lean",
+          "module": "library.CSLibExt.Coding.FoldedReedSolomon",
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
+        },
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "path": "library/CSLibExt/Coding/FullLengthReedSolomonDual.lean",
+          "module": "library.CSLibExt.Coding.FullLengthReedSolomonDual",
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
+        },
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "path": "library/CSLibExt/Coding/GeneralizedReedSolomon.lean",
+          "module": "library.CSLibExt.Coding.GeneralizedReedSolomon",
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
+        },
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "path": "library/CSLibExt/Coding/GenericReedSolomon.lean",
+          "module": "library.CSLibExt.Coding.GenericReedSolomon",
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
+        },
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "path": "library/CSLibExt/Coding/HammingSyndromeBitCost.lean",
+          "module": "library.CSLibExt.Coding.HammingSyndromeBitCost",
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
+        },
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "path": "library/CSLibExt/Coding/HighRateReedSolomonLists.lean",
+          "module": "library.CSLibExt.Coding.HighRateReedSolomonLists",
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
+        },
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "path": "library/CSLibExt/Coding/LinearErasureChannelRate.lean",
+          "module": "library.CSLibExt.Coding.LinearErasureChannelRate",
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
+        },
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "path": "library/CSLibExt/Coding/ProjectiveHammingCode.lean",
+          "module": "library.CSLibExt.Coding.ProjectiveHammingCode",
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         }
       ]
     },
@@ -5505,8 +5760,8 @@
       "slug": "quantum-computation-info",
       "label": "Quantum Computing, Information & Error Correction",
       "description": "Quantum circuits, quantum information theory, quantum error correction, and quantum algorithms.",
-      "formal_files": 64820,
-      "repo_count": 403,
+      "formal_files": 65198,
+      "repo_count": 410,
       "top_repos": [
         {
           "repo": "quantum-atlas-ai/qatlib",
@@ -5608,7 +5863,7 @@
         },
         {
           "subarea": "FormalRV",
-          "count": 3092
+          "count": 3377
         },
         {
           "subarea": "_ports",
@@ -5656,7 +5911,7 @@
         },
         {
           "subarea": "Root",
-          "count": 545
+          "count": 550
         },
         {
           "subarea": "CFSG",
@@ -5664,7 +5919,7 @@
         },
         {
           "subarea": "library",
-          "count": 415
+          "count": 417
         },
         {
           "subarea": "QuantumLib",
@@ -5676,354 +5931,91 @@
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Coding/PauliGroup.lean",
           "module": "library.CSLibExt.Coding.PauliGroup",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Coding/ShorCode.lean",
           "module": "library.CSLibExt.Coding.ShorCode",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Coding/ShorCodeDistance.lean",
           "module": "library.CSLibExt.Coding.ShorCodeDistance",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/Coding/StabilizerCode.lean",
           "module": "library.CSLibExt.Coding.StabilizerCode",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/CSLibExt/TheoryOfComputation/StabilizerGroup.lean",
           "module": "library.CSLibExt.TheoryOfComputation.StabilizerGroup",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/PhyslibExt/QuantumInfo/AbsolutelyMaximallyEntangled.lean",
           "module": "library.PhyslibExt.QuantumInfo.AbsolutelyMaximallyEntangled",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/PhyslibExt/QuantumInfo/AccessibleFidelity.lean",
           "module": "library.PhyslibExt.QuantumInfo.AccessibleFidelity",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/PhyslibExt/QuantumInfo/AntidegradableChoiExtension.lean",
           "module": "library.PhyslibExt.QuantumInfo.AntidegradableChoiExtension",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/PhyslibExt/QuantumInfo/AntisymmetricQutritEntropy.lean",
           "module": "library.PhyslibExt.QuantumInfo.AntisymmetricQutritEntropy",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/PhyslibExt/QuantumInfo/AverageGateFidelity.lean",
           "module": "library.PhyslibExt.QuantumInfo.AverageGateFidelity",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/PhyslibExt/QuantumInfo/BellConcentration.lean",
           "module": "library.PhyslibExt.QuantumInfo.BellConcentration",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/PhyslibExt/QuantumInfo/BilocalEntanglementSwapping.lean",
           "module": "library.PhyslibExt.QuantumInfo.BilocalEntanglementSwapping",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/PhyslibExt/QuantumInfo/BinaryAccessibleFidelity.lean",
           "module": "library.PhyslibExt.QuantumInfo.BinaryAccessibleFidelity",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/PhyslibExt/QuantumInfo/ChainedBellBound.lean",
           "module": "library.PhyslibExt.QuantumInfo.ChainedBellBound",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "library/PhyslibExt/QuantumInfo/ChannelRepresentations.lean",
           "module": "library.PhyslibExt.QuantumInfo.ChannelRepresentations",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
-        }
-      ]
-    },
-    {
-      "slug": "information-game-theory",
-      "label": "Information Theory & Game Theory",
-      "description": "Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer duality.",
-      "formal_files": 64718,
-      "repo_count": 1270,
-      "top_repos": [
-        {
-          "repo": "facebookresearch/atlas-lean",
-          "count": 6240
-        },
-        {
-          "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
-          "count": 3991
-        },
-        {
-          "repo": "crowdsharp/slices",
-          "count": 3155
-        },
-        {
-          "repo": "AxiomMath/CFSG",
-          "count": 2318
-        },
-        {
-          "repo": "supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies",
-          "count": 2203
-        },
-        {
-          "repo": "h-lu/three-dimensional-stlc-finite-jets",
-          "count": 1842
-        },
-        {
-          "repo": "veryshyjelly/lean4game",
-          "count": 1318
-        },
-        {
-          "repo": "hiloopai/silmaril-lean",
-          "count": 1080
-        },
-        {
-          "repo": "LeanEconomics/LeanMicroeconomics",
-          "count": 1052
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "count": 987
-        },
-        {
-          "repo": "Corrram/leanify",
-          "count": 951
-        },
-        {
-          "repo": "elazarg/GameTheory",
-          "count": 845
-        },
-        {
-          "repo": "deletfsi/c94-online-bin-packing",
-          "count": 842
-        },
-        {
-          "repo": "humanfia/math",
-          "count": 819
-        },
-        {
-          "repo": "anadim/information-theory",
-          "count": 791
-        },
-        {
-          "repo": "tomato414941/truth-mines",
-          "count": 741
-        },
-        {
-          "repo": "mathdiscoveries/run-game-on-the-integers",
-          "count": 730
-        },
-        {
-          "repo": "AxelHu/math-research",
-          "count": 672
-        },
-        {
-          "repo": "LeanPool/lean-pool",
-          "count": 623
-        },
-        {
-          "repo": "tokengr1nder/LevineHatGame",
-          "count": 617
-        }
-      ],
-      "top_subareas": [
-        {
-          "subarea": "library",
-          "count": 6837
-        },
-        {
-          "subarea": "formal",
-          "count": 3284
-        },
-        {
-          "subarea": "Game",
-          "count": 2382
-        },
-        {
-          "subarea": "CFSG",
-          "count": 2329
-        },
-        {
-          "subarea": "formalization",
-          "count": 2160
-        },
-        {
-          "subarea": "InformationTheory",
-          "count": 1733
-        },
-        {
-          "subarea": "ha",
-          "count": 1418
-        },
-        {
-          "subarea": "games",
-          "count": 1309
-        },
-        {
-          "subarea": "paper:openai-math",
-          "count": 1205
-        },
-        {
-          "subarea": "GameTheory",
-          "count": 1163
-        },
-        {
-          "subarea": "tests",
-          "count": 1138
-        },
-        {
-          "subarea": "Silmaril",
-          "count": 993
-        },
-        {
-          "subarea": "formal-papers",
-          "count": 987
-        },
-        {
-          "subarea": "Root",
-          "count": 929
-        },
-        {
-          "subarea": "TruthMines",
-          "count": 741
-        },
-        {
-          "subarea": "RunGameZ",
-          "count": 729
-        },
-        {
-          "subarea": "deletion-channel",
-          "count": 626
-        },
-        {
-          "subarea": "Hat720",
-          "count": 589
-        },
-        {
-          "subarea": "proofs",
-          "count": 543
-        },
-        {
-          "subarea": "vendor",
-          "count": 533
-        }
-      ],
-      "sample_modules": [
-        {
-          "repo": "facebookresearch/atlas-lean",
-          "path": "library/CSLibExt/Bioinformatics/Motifs/ChaosGameBalls.lean",
-          "module": "library.CSLibExt.Bioinformatics.Motifs.ChaosGameBalls",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
-        },
-        {
-          "repo": "facebookresearch/atlas-lean",
-          "path": "library/CSLibExt/Bioinformatics/Motifs/ChaosGameRepresentation.lean",
-          "module": "library.CSLibExt.Bioinformatics.Motifs.ChaosGameRepresentation",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
-        },
-        {
-          "repo": "facebookresearch/atlas-lean",
-          "path": "library/CSLibExt/Bioinformatics/Motifs/ProteinChaosGame.lean",
-          "module": "library.CSLibExt.Bioinformatics.Motifs.ProteinChaosGame",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
-        },
-        {
-          "repo": "facebookresearch/atlas-lean",
-          "path": "library/CSLibExt/Coding/BinaryReedMullerParameters.lean",
-          "module": "library.CSLibExt.Coding.BinaryReedMullerParameters",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
-        },
-        {
-          "repo": "facebookresearch/atlas-lean",
-          "path": "library/CSLibExt/Coding/BinaryReedSolomonImage.lean",
-          "module": "library.CSLibExt.Coding.BinaryReedSolomonImage",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
-        },
-        {
-          "repo": "facebookresearch/atlas-lean",
-          "path": "library/CSLibExt/Coding/CyclicReedSolomon.lean",
-          "module": "library.CSLibExt.Coding.CyclicReedSolomon",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
-        },
-        {
-          "repo": "facebookresearch/atlas-lean",
-          "path": "library/CSLibExt/Coding/FixedVariableReedMullerRate.lean",
-          "module": "library.CSLibExt.Coding.FixedVariableReedMullerRate",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
-        },
-        {
-          "repo": "facebookresearch/atlas-lean",
-          "path": "library/CSLibExt/Coding/FoldedReedSolomon.lean",
-          "module": "library.CSLibExt.Coding.FoldedReedSolomon",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
-        },
-        {
-          "repo": "facebookresearch/atlas-lean",
-          "path": "library/CSLibExt/Coding/FullLengthReedSolomonDual.lean",
-          "module": "library.CSLibExt.Coding.FullLengthReedSolomonDual",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
-        },
-        {
-          "repo": "facebookresearch/atlas-lean",
-          "path": "library/CSLibExt/Coding/GeneralizedReedSolomon.lean",
-          "module": "library.CSLibExt.Coding.GeneralizedReedSolomon",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
-        },
-        {
-          "repo": "facebookresearch/atlas-lean",
-          "path": "library/CSLibExt/Coding/GenericReedSolomon.lean",
-          "module": "library.CSLibExt.Coding.GenericReedSolomon",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
-        },
-        {
-          "repo": "facebookresearch/atlas-lean",
-          "path": "library/CSLibExt/Coding/HammingSyndromeBitCost.lean",
-          "module": "library.CSLibExt.Coding.HammingSyndromeBitCost",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
-        },
-        {
-          "repo": "facebookresearch/atlas-lean",
-          "path": "library/CSLibExt/Coding/HighRateReedSolomonLists.lean",
-          "module": "library.CSLibExt.Coding.HighRateReedSolomonLists",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
-        },
-        {
-          "repo": "facebookresearch/atlas-lean",
-          "path": "library/CSLibExt/Coding/LinearErasureChannelRate.lean",
-          "module": "library.CSLibExt.Coding.LinearErasureChannelRate",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
-        },
-        {
-          "repo": "facebookresearch/atlas-lean",
-          "path": "library/CSLibExt/Coding/ProjectiveHammingCode.lean",
-          "module": "library.CSLibExt.Coding.ProjectiveHammingCode",
-          "head_sha": "97ec02d03393309886ba140f7e76d8f2a7438b6f"
+          "head_sha": "0033e0c834e3ee317535b2ce2e17d9a4b384af64"
         }
       ]
     },
