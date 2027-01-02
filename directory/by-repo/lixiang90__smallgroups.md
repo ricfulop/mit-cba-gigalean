@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ac10670581519957a3e3a7c8e1eae0ec44406954`
 - **Formal Proof Files:** `867` (out of `889` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lixiang90__smallgroups.jsonl.gz` (7.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.83 MB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `2026-09-14T17:56:48Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

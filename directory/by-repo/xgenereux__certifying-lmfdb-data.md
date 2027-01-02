@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1db645848ee80c91632952485f290c9a62508a32`
 - **Formal Proof Files:** `175` (out of `188` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/xgenereux__certifying-lmfdb-data.jsonl.gz` (2.4 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `6.41 MB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `2026-07-10T14:25:01Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

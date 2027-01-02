@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2f92a179f796b36a89ccdf858a83f96a0e7ac7d0`
 - **Formal Proof Files:** `76` (out of `87` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/urikol__QuantumOptimization.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `386.0 KB` | **Stars:** `8` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-06-29T23:34:27Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

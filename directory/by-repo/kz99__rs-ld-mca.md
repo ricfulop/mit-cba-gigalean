@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9699ee7a6143f6efe1d8cfed84998a4f8c79c40f`
 - **Formal Proof Files:** `54` (out of `64` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kz99__rs-ld-mca.jsonl.gz` (969 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `716.0 KB` | **Stars:** `7` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-09-04T17:56:38Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `30bfca8fd408cd14397e5baac0a69bbcc2e036c8`
 - **Formal Proof Files:** `214` (out of `223` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/zhouxiangxin1998__GapEntropy.jsonl.gz` (2.5 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `994.0 KB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-09-12T14:19:39Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

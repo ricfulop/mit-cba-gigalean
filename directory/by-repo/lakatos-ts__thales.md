@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3eb5e3c416f32280c3dafd9ed6fdb0eb26d9aa32`
 - **Formal Proof Files:** `248` (out of `589` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lakatos-ts__thales.jsonl.gz` (2.8 KB)
-- **Upstream Git Size:** `4.91 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T06:56:57Z`
+- **Upstream Git Size:** `5.06 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T07:15:16Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

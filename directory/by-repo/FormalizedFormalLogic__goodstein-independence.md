@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `cc0bfad5a26d1fb134834352859e4be9cebfac68`
 - **Formal Proof Files:** `187` (out of `547` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/FormalizedFormalLogic__goodstein-independence.jsonl.gz` (2.5 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `5.15 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-24T21:34:24Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

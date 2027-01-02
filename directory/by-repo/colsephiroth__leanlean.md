@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/colsephiroth/leanlean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a69315c11368c403445ddc248130470ed0e4b403`
-- **Formal Proof Files:** `461` (out of `866` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/colsephiroth__leanlean.jsonl.gz` (4.3 KB)
-- **Upstream Git Size:** `23.80 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-02T06:52:27Z`
+- **Pinned Commit (`main`):** `cf27af7e4c7e3bcd76d5914c90bd039ff21a56bb`
+- **Formal Proof Files:** `449` (out of `836` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/colsephiroth__leanlean.jsonl.gz` (4.2 KB)
+- **Upstream Git Size:** `23.33 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-02T07:51:18Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch colsephiroth/leanlean --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 403 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 391 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 46 |
 | [`information-game-theory`](../by-domain/information-game-theory.md) | 6 |
 | [`algebra`](../by-domain/algebra.md) | 3 |
@@ -31,7 +31,6 @@ python3 scripts/gigalean.py fetch colsephiroth/leanlean --dest .cache/checkouts
 | `formalized-papers-general` | `Tests` | 262 |
 | `formalized-papers-general` | `LeanLean` | 107 |
 | `computer-science-verification` | `LeanLean` | 44 |
-| `formalized-papers-general` | `explorer` | 12 |
 | `formalized-papers-general` | `scripts` | 11 |
 | `information-game-theory` | `Tests` | 6 |
 | `formalized-papers-general` | `Root` | 5 |
@@ -45,18 +44,18 @@ python3 scripts/gigalean.py fetch colsephiroth/leanlean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Tests/Algebra.lean`](https://github.com/colsephiroth/leanlean/blob/a69315c11368c403445ddc248130470ed0e4b403/Tests/Algebra.lean)
-- `algebra`: [`Tests/Arm/Algebra.lean`](https://github.com/colsephiroth/leanlean/blob/a69315c11368c403445ddc248130470ed0e4b403/Tests/Arm/Algebra.lean)
-- `algebra`: [`Tests/X86/Algebra.lean`](https://github.com/colsephiroth/leanlean/blob/a69315c11368c403445ddc248130470ed0e4b403/Tests/X86/Algebra.lean)
-- `computer-science-verification`: [`LeanLean/Compiler.lean`](https://github.com/colsephiroth/leanlean/blob/a69315c11368c403445ddc248130470ed0e4b403/LeanLean/Compiler.lean)
-- `computer-science-verification`: [`LeanLean/Compiler/Arm/Code.lean`](https://github.com/colsephiroth/leanlean/blob/a69315c11368c403445ddc248130470ed0e4b403/LeanLean/Compiler/Arm/Code.lean)
-- `computer-science-verification`: [`LeanLean/Compiler/Arm/Functions.lean`](https://github.com/colsephiroth/leanlean/blob/a69315c11368c403445ddc248130470ed0e4b403/LeanLean/Compiler/Arm/Functions.lean)
-- `formalized-papers-general`: [`App/Main.lean`](https://github.com/colsephiroth/leanlean/blob/a69315c11368c403445ddc248130470ed0e4b403/App/Main.lean)
-- `formalized-papers-general`: [`Checks.lean`](https://github.com/colsephiroth/leanlean/blob/a69315c11368c403445ddc248130470ed0e4b403/Checks.lean)
-- `formalized-papers-general`: [`ConLeche.lean`](https://github.com/colsephiroth/leanlean/blob/a69315c11368c403445ddc248130470ed0e4b403/ConLeche.lean)
-- `hardware-circuits-zk`: [`LeanLean/Compiler/C.lean`](https://github.com/colsephiroth/leanlean/blob/a69315c11368c403445ddc248130470ed0e4b403/LeanLean/Compiler/C.lean)
-- `hardware-circuits-zk`: [`LeanLean/Machine/Hardware.lean`](https://github.com/colsephiroth/leanlean/blob/a69315c11368c403445ddc248130470ed0e4b403/LeanLean/Machine/Hardware.lean)
-- `information-game-theory`: [`Tests/Arm/Mutual.lean`](https://github.com/colsephiroth/leanlean/blob/a69315c11368c403445ddc248130470ed0e4b403/Tests/Arm/Mutual.lean)
-- `information-game-theory`: [`Tests/Arm/MutualMore.lean`](https://github.com/colsephiroth/leanlean/blob/a69315c11368c403445ddc248130470ed0e4b403/Tests/Arm/MutualMore.lean)
-- `information-game-theory`: [`Tests/Mutual.lean`](https://github.com/colsephiroth/leanlean/blob/a69315c11368c403445ddc248130470ed0e4b403/Tests/Mutual.lean)
-- `probability-statistics`: [`Tests/Random.lean`](https://github.com/colsephiroth/leanlean/blob/a69315c11368c403445ddc248130470ed0e4b403/Tests/Random.lean)
+- `algebra`: [`Tests/Algebra.lean`](https://github.com/colsephiroth/leanlean/blob/cf27af7e4c7e3bcd76d5914c90bd039ff21a56bb/Tests/Algebra.lean)
+- `algebra`: [`Tests/Arm/Algebra.lean`](https://github.com/colsephiroth/leanlean/blob/cf27af7e4c7e3bcd76d5914c90bd039ff21a56bb/Tests/Arm/Algebra.lean)
+- `algebra`: [`Tests/X86/Algebra.lean`](https://github.com/colsephiroth/leanlean/blob/cf27af7e4c7e3bcd76d5914c90bd039ff21a56bb/Tests/X86/Algebra.lean)
+- `computer-science-verification`: [`LeanLean/Compiler.lean`](https://github.com/colsephiroth/leanlean/blob/cf27af7e4c7e3bcd76d5914c90bd039ff21a56bb/LeanLean/Compiler.lean)
+- `computer-science-verification`: [`LeanLean/Compiler/Arm/Code.lean`](https://github.com/colsephiroth/leanlean/blob/cf27af7e4c7e3bcd76d5914c90bd039ff21a56bb/LeanLean/Compiler/Arm/Code.lean)
+- `computer-science-verification`: [`LeanLean/Compiler/Arm/Functions.lean`](https://github.com/colsephiroth/leanlean/blob/cf27af7e4c7e3bcd76d5914c90bd039ff21a56bb/LeanLean/Compiler/Arm/Functions.lean)
+- `formalized-papers-general`: [`App/Main.lean`](https://github.com/colsephiroth/leanlean/blob/cf27af7e4c7e3bcd76d5914c90bd039ff21a56bb/App/Main.lean)
+- `formalized-papers-general`: [`Checks.lean`](https://github.com/colsephiroth/leanlean/blob/cf27af7e4c7e3bcd76d5914c90bd039ff21a56bb/Checks.lean)
+- `formalized-papers-general`: [`ConLeche.lean`](https://github.com/colsephiroth/leanlean/blob/cf27af7e4c7e3bcd76d5914c90bd039ff21a56bb/ConLeche.lean)
+- `hardware-circuits-zk`: [`LeanLean/Compiler/C.lean`](https://github.com/colsephiroth/leanlean/blob/cf27af7e4c7e3bcd76d5914c90bd039ff21a56bb/LeanLean/Compiler/C.lean)
+- `hardware-circuits-zk`: [`LeanLean/Machine/Hardware.lean`](https://github.com/colsephiroth/leanlean/blob/cf27af7e4c7e3bcd76d5914c90bd039ff21a56bb/LeanLean/Machine/Hardware.lean)
+- `information-game-theory`: [`Tests/Arm/Mutual.lean`](https://github.com/colsephiroth/leanlean/blob/cf27af7e4c7e3bcd76d5914c90bd039ff21a56bb/Tests/Arm/Mutual.lean)
+- `information-game-theory`: [`Tests/Arm/MutualMore.lean`](https://github.com/colsephiroth/leanlean/blob/cf27af7e4c7e3bcd76d5914c90bd039ff21a56bb/Tests/Arm/MutualMore.lean)
+- `information-game-theory`: [`Tests/Mutual.lean`](https://github.com/colsephiroth/leanlean/blob/cf27af7e4c7e3bcd76d5914c90bd039ff21a56bb/Tests/Mutual.lean)
+- `probability-statistics`: [`Tests/Random.lean`](https://github.com/colsephiroth/leanlean/blob/cf27af7e4c7e3bcd76d5914c90bd039ff21a56bb/Tests/Random.lean)

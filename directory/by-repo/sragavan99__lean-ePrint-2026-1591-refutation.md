@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6de8c1dbffec10b4b44b2cae3aeadeb1cf0cfc83`
 - **Formal Proof Files:** `83` (out of `88` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sragavan99__lean-ePrint-2026-1591-refutation.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `174.0 KB` | **Stars:** `7` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-08-13T19:50:07Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

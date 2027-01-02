@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Justus42/matmul-rank-n2m
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1b40159cfdfad9308a8846a4c681a8365b2fa6b7`
-- **Formal Proof Files:** `663` (out of `12,778` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `8f764110248da1bc1ddf65024f876147b0f54dbe`
+- **Formal Proof Files:** `663` (out of `13,155` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Justus42__matmul-rank-n2m.jsonl.gz` (7.8 KB)
 - **Upstream Git Size:** `65.18 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T23:46:01Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T07:56:12Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Two lower bounds for the tensor rank of 3x2xm matrix multiplication over every field: Yang's bound plus one for m >= 12,.
 
 ## Agent Commands
@@ -34,11 +34,11 @@ python3 scripts/gigalean.py fetch Justus42/matmul-rank-n2m --dest .cache/checkou
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`erkundung/steigung-bauplan/paket-a/SlopePolynomial.lean`](https://github.com/Justus42/matmul-rank-n2m/blob/1b40159cfdfad9308a8846a4c681a8365b2fa6b7/erkundung/steigung-bauplan/paket-a/SlopePolynomial.lean)
-- `geometry-topology`: [`erkundung/char2-allgemein/chatgpt-methodenpilot-zertifikat/Affine.lean`](https://github.com/Justus42/matmul-rank-n2m/blob/1b40159cfdfad9308a8846a4c681a8365b2fa6b7/erkundung/char2-allgemein/chatgpt-methodenpilot-zertifikat/Affine.lean)
-- `linear-representation`: [`erkundung/char2-allgemein/chatgpt-methodenpilot-zertifikat/Check.lean`](https://github.com/Justus42/matmul-rank-n2m/blob/1b40159cfdfad9308a8846a4c681a8365b2fa6b7/erkundung/char2-allgemein/chatgpt-methodenpilot-zertifikat/Check.lean)
-- `linear-representation`: [`erkundung/char2-allgemein/chatgpt-methodenpilot-zertifikat/Meta.lean`](https://github.com/Justus42/matmul-rank-n2m/blob/1b40159cfdfad9308a8846a4c681a8365b2fa6b7/erkundung/char2-allgemein/chatgpt-methodenpilot-zertifikat/Meta.lean)
-- `linear-representation`: [`erkundung/char2-allgemein/chatgpt-methodenpilot-zertifikat/Quotient.lean`](https://github.com/Justus42/matmul-rank-n2m/blob/1b40159cfdfad9308a8846a4c681a8365b2fa6b7/erkundung/char2-allgemein/chatgpt-methodenpilot-zertifikat/Quotient.lean)
-- `tactics-meta-infrastructure`: [`erkundung/char2-allgemein/lean/paket-a10/A10Dict.lean`](https://github.com/Justus42/matmul-rank-n2m/blob/1b40159cfdfad9308a8846a4c681a8365b2fa6b7/erkundung/char2-allgemein/lean/paket-a10/A10Dict.lean)
-- `tactics-meta-infrastructure`: [`erkundung/char2-allgemein/lean/paket-a10/A10Fano.lean`](https://github.com/Justus42/matmul-rank-n2m/blob/1b40159cfdfad9308a8846a4c681a8365b2fa6b7/erkundung/char2-allgemein/lean/paket-a10/A10Fano.lean)
-- `tactics-meta-infrastructure`: [`erkundung/char2-allgemein/lean/paket-a10/A10Lower.lean`](https://github.com/Justus42/matmul-rank-n2m/blob/1b40159cfdfad9308a8846a4c681a8365b2fa6b7/erkundung/char2-allgemein/lean/paket-a10/A10Lower.lean)
+- `algebra`: [`erkundung/steigung-bauplan/paket-a/SlopePolynomial.lean`](https://github.com/Justus42/matmul-rank-n2m/blob/8f764110248da1bc1ddf65024f876147b0f54dbe/erkundung/steigung-bauplan/paket-a/SlopePolynomial.lean)
+- `geometry-topology`: [`erkundung/char2-allgemein/chatgpt-methodenpilot-zertifikat/Affine.lean`](https://github.com/Justus42/matmul-rank-n2m/blob/8f764110248da1bc1ddf65024f876147b0f54dbe/erkundung/char2-allgemein/chatgpt-methodenpilot-zertifikat/Affine.lean)
+- `linear-representation`: [`erkundung/char2-allgemein/chatgpt-methodenpilot-zertifikat/Check.lean`](https://github.com/Justus42/matmul-rank-n2m/blob/8f764110248da1bc1ddf65024f876147b0f54dbe/erkundung/char2-allgemein/chatgpt-methodenpilot-zertifikat/Check.lean)
+- `linear-representation`: [`erkundung/char2-allgemein/chatgpt-methodenpilot-zertifikat/Meta.lean`](https://github.com/Justus42/matmul-rank-n2m/blob/8f764110248da1bc1ddf65024f876147b0f54dbe/erkundung/char2-allgemein/chatgpt-methodenpilot-zertifikat/Meta.lean)
+- `linear-representation`: [`erkundung/char2-allgemein/chatgpt-methodenpilot-zertifikat/Quotient.lean`](https://github.com/Justus42/matmul-rank-n2m/blob/8f764110248da1bc1ddf65024f876147b0f54dbe/erkundung/char2-allgemein/chatgpt-methodenpilot-zertifikat/Quotient.lean)
+- `tactics-meta-infrastructure`: [`erkundung/char2-allgemein/lean/paket-a10/A10Dict.lean`](https://github.com/Justus42/matmul-rank-n2m/blob/8f764110248da1bc1ddf65024f876147b0f54dbe/erkundung/char2-allgemein/lean/paket-a10/A10Dict.lean)
+- `tactics-meta-infrastructure`: [`erkundung/char2-allgemein/lean/paket-a10/A10Fano.lean`](https://github.com/Justus42/matmul-rank-n2m/blob/8f764110248da1bc1ddf65024f876147b0f54dbe/erkundung/char2-allgemein/lean/paket-a10/A10Fano.lean)
+- `tactics-meta-infrastructure`: [`erkundung/char2-allgemein/lean/paket-a10/A10Lower.lean`](https://github.com/Justus42/matmul-rank-n2m/blob/8f764110248da1bc1ddf65024f876147b0f54dbe/erkundung/char2-allgemein/lean/paket-a10/A10Lower.lean)

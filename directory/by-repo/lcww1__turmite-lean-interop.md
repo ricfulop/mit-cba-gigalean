@@ -2,8 +2,8 @@
 
 - **Upstream URL:** https://github.com/lcww1/turmite-lean-interop
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `0b89618baef0f549eae9f5a1b48bb716b05d509e`
-- **Formal Proof Files:** `29,273` (out of `30,223` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `fc6f977391d543a0fe47ea35d0d5e7995546f833`
+- **Formal Proof Files:** `29,273` (out of `30,225` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lcww1__turmite-lean-interop__part01.jsonl.gz`, `index/repos/lcww1__turmite-lean-interop__part02.jsonl.gz` (239.2 KB)
 - **Upstream Git Size:** `1.44 GB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-01T23:25:14Z`
@@ -43,14 +43,14 @@ python3 scripts/gigalean.py fetch lcww1/turmite-lean-interop --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`studies/atlas-cohort/Bridge172/Field.lean`](https://github.com/lcww1/turmite-lean-interop/blob/0b89618baef0f549eae9f5a1b48bb716b05d509e/studies/atlas-cohort/Bridge172/Field.lean)
-- `combinatorics`: [`studies/diagonal-highways/proofs/Upstream/TurmiteLean/AlternatingGraph.lean`](https://github.com/lcww1/turmite-lean-interop/blob/0b89618baef0f549eae9f5a1b48bb716b05d509e/studies/diagonal-highways/proofs/Upstream/TurmiteLean/AlternatingGraph.lean)
-- `combinatorics`: [`studies/diagonal-highways/proofs/Upstream/TurmiteLean/Lattice.lean`](https://github.com/lcww1/turmite-lean-interop/blob/0b89618baef0f549eae9f5a1b48bb716b05d509e/studies/diagonal-highways/proofs/Upstream/TurmiteLean/Lattice.lean)
-- `combinatorics`: [`studies/diagonal-highways/proofs/Upstream/TurmiteLean/Matching.lean`](https://github.com/lcww1/turmite-lean-interop/blob/0b89618baef0f549eae9f5a1b48bb716b05d509e/studies/diagonal-highways/proofs/Upstream/TurmiteLean/Matching.lean)
-- `formalized-papers-general`: [`Challenge.lean`](https://github.com/lcww1/turmite-lean-interop/blob/0b89618baef0f549eae9f5a1b48bb716b05d509e/Challenge.lean)
-- `formalized-papers-general`: [`Solution.lean`](https://github.com/lcww1/turmite-lean-interop/blob/0b89618baef0f549eae9f5a1b48bb716b05d509e/Solution.lean)
-- `formalized-papers-general`: [`Tests.lean`](https://github.com/lcww1/turmite-lean-interop/blob/0b89618baef0f549eae9f5a1b48bb716b05d509e/Tests.lean)
-- `geometry-topology`: [`studies/atlas-cohort/SingleRight/Affine.lean`](https://github.com/lcww1/turmite-lean-interop/blob/0b89618baef0f549eae9f5a1b48bb716b05d509e/studies/atlas-cohort/SingleRight/Affine.lean)
-- `information-game-theory`: [`studies/atlas-cohort/PilotSixteen/Capacity.lean`](https://github.com/lcww1/turmite-lean-interop/blob/0b89618baef0f549eae9f5a1b48bb716b05d509e/studies/atlas-cohort/PilotSixteen/Capacity.lean)
-- `logic-foundations`: [`studies/atlas-cohort/GainFour/Logic.lean`](https://github.com/lcww1/turmite-lean-interop/blob/0b89618baef0f549eae9f5a1b48bb716b05d509e/studies/atlas-cohort/GainFour/Logic.lean)
-- `number-theory`: [`studies/atlas-cohort/Loss1662/Partition.lean`](https://github.com/lcww1/turmite-lean-interop/blob/0b89618baef0f549eae9f5a1b48bb716b05d509e/studies/atlas-cohort/Loss1662/Partition.lean)
+- `algebra`: [`studies/atlas-cohort/Bridge172/Field.lean`](https://github.com/lcww1/turmite-lean-interop/blob/fc6f977391d543a0fe47ea35d0d5e7995546f833/studies/atlas-cohort/Bridge172/Field.lean)
+- `combinatorics`: [`studies/diagonal-highways/proofs/Upstream/TurmiteLean/AlternatingGraph.lean`](https://github.com/lcww1/turmite-lean-interop/blob/fc6f977391d543a0fe47ea35d0d5e7995546f833/studies/diagonal-highways/proofs/Upstream/TurmiteLean/AlternatingGraph.lean)
+- `combinatorics`: [`studies/diagonal-highways/proofs/Upstream/TurmiteLean/Lattice.lean`](https://github.com/lcww1/turmite-lean-interop/blob/fc6f977391d543a0fe47ea35d0d5e7995546f833/studies/diagonal-highways/proofs/Upstream/TurmiteLean/Lattice.lean)
+- `combinatorics`: [`studies/diagonal-highways/proofs/Upstream/TurmiteLean/Matching.lean`](https://github.com/lcww1/turmite-lean-interop/blob/fc6f977391d543a0fe47ea35d0d5e7995546f833/studies/diagonal-highways/proofs/Upstream/TurmiteLean/Matching.lean)
+- `formalized-papers-general`: [`Challenge.lean`](https://github.com/lcww1/turmite-lean-interop/blob/fc6f977391d543a0fe47ea35d0d5e7995546f833/Challenge.lean)
+- `formalized-papers-general`: [`Solution.lean`](https://github.com/lcww1/turmite-lean-interop/blob/fc6f977391d543a0fe47ea35d0d5e7995546f833/Solution.lean)
+- `formalized-papers-general`: [`Tests.lean`](https://github.com/lcww1/turmite-lean-interop/blob/fc6f977391d543a0fe47ea35d0d5e7995546f833/Tests.lean)
+- `geometry-topology`: [`studies/atlas-cohort/SingleRight/Affine.lean`](https://github.com/lcww1/turmite-lean-interop/blob/fc6f977391d543a0fe47ea35d0d5e7995546f833/studies/atlas-cohort/SingleRight/Affine.lean)
+- `information-game-theory`: [`studies/atlas-cohort/PilotSixteen/Capacity.lean`](https://github.com/lcww1/turmite-lean-interop/blob/fc6f977391d543a0fe47ea35d0d5e7995546f833/studies/atlas-cohort/PilotSixteen/Capacity.lean)
+- `logic-foundations`: [`studies/atlas-cohort/GainFour/Logic.lean`](https://github.com/lcww1/turmite-lean-interop/blob/fc6f977391d543a0fe47ea35d0d5e7995546f833/studies/atlas-cohort/GainFour/Logic.lean)
+- `number-theory`: [`studies/atlas-cohort/Loss1662/Partition.lean`](https://github.com/lcww1/turmite-lean-interop/blob/fc6f977391d543a0fe47ea35d0d5e7995546f833/studies/atlas-cohort/Loss1662/Partition.lean)

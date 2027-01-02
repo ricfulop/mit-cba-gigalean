@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `44a92a158bff7e95cbc2ac11c5717c18cb83d535`
 - **Formal Proof Files:** `131` (out of `161` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Mira-acc__cvp.jsonl.gz` (2.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `607.0 KB` | **Stars:** `8` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-08-10T23:04:53Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b862f1b93d646ecdfbc571851fef569e242837c3`
 - **Formal Proof Files:** `63` (out of `81` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/huanglibo389__bandelt-dress-quartet-lean.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.82 MB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-10-11T12:52:54Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

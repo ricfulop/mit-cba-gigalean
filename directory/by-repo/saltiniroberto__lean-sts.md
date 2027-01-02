@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9437bcfa9bb7cdc13dfa72d2ae78edc1486bf216`
 - **Formal Proof Files:** `81` (out of `93` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/saltiniroberto__lean-sts.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.66 MB` | **Stars:** `6` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `2026-12-31T00:42:39Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

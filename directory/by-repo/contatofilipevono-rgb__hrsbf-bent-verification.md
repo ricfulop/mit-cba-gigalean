@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `316` (out of `3,198` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/contatofilipevono-rgb__hrsbf-bent-verification.jsonl.gz` (3.4 KB)
 - **Upstream Git Size:** `430.25 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2027-01-02T05:29:49Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2027-01-02T07:04:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

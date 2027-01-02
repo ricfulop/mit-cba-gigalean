@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `839ab7a96de452249d745ef6a04592c27e0d5d31`
 - **Formal Proof Files:** `1,266` (out of `1,730` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Vvauted__Complexity.jsonl.gz` (13.9 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `6.56 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0-rc1` | **Last Pushed:** `2026-12-22T08:23:38Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

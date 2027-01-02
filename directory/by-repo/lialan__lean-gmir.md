@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `63bec6b98482a3d092a05cbed44a766f4b863753`
 - **Formal Proof Files:** `358` (out of `1,277` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lialan__lean-gmir.jsonl.gz` (3.6 KB)
-- **Upstream Git Size:** `26.83 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-02T06:43:51Z`
+- **Upstream Git Size:** `27.07 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-02T07:24:17Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

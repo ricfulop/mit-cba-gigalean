@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2f8714d6ba960a3de67720019b54513f5bc1a2e3`
 - **Formal Proof Files:** `96` (out of `136` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/powdr-labs__evm-semantics.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.89 MB` | **Stars:** `8` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-09-03T17:04:50Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

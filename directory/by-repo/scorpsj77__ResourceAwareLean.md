@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ea083bfca7ae0499b8c525bbe68c0b65223db2a6`
 - **Formal Proof Files:** `65` (out of `90` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/scorpsj77__ResourceAwareLean.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `520.0 KB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `2026-08-14T22:53:17Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

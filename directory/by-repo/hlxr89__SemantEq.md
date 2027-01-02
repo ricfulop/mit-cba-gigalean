@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3194756489eb3fd9986dd51ec86620e54424a00b`
 - **Formal Proof Files:** `15,219` (out of `15,270` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hlxr89__SemantEq.jsonl.gz` (140.6 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `5.88 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `2026-11-18T21:01:22Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

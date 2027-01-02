@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c0375edb867067925f2dd72925805cfb0b5a3e39`
 - **Formal Proof Files:** `136` (out of `186` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jkfarland-bot__FailingModel.jsonl.gz` (1.8 KB)
-- **Upstream Git Size:** `931.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `932.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T06:21:27Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Eventual binary and ternary Goldbach independence over open induction.
 

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `682517952b8fb92d488543baec7fb6dbbd6e0598`
 - **Formal Proof Files:** `42` (out of `108` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Varifold-Lab__LeanMFG.jsonl.gz` (884 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `906.0 KB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-09-28T01:21:32Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

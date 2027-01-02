@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `bdde4bfe524990aa85f2079536e32da60cd61953`
 - **Formal Proof Files:** `64` (out of `288` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yuxuanfuego__formal-refutations.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `5.08 MB` | **Stars:** `12` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `5.15 MB` | **Stars:** `12` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T06:00:19Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

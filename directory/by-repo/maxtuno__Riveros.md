@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `266f62fe89938b8540f0ad727b0b7b89935790d2`
 - **Formal Proof Files:** `57` (out of `74` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/maxtuno__Riveros.jsonl.gz` (831 B)
-- **Upstream Git Size:** `861.0 KB` | **Stars:** `4` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `861.0 KB` | **Stars:** `5` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-30T06:37:36Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `763b577eef11365ee360e266d3215a2a195141ff`
 - **Formal Proof Files:** `115` (out of `137` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gexahedron__faithful-unit-distance-lean.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.43 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-27T05:01:41Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Graph Puzzles V.5 — Faithful unit-distance drawings of subcubic graphs of girth at least five.
 
 ## Agent Commands

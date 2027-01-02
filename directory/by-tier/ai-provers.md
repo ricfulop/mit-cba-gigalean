@@ -2,13 +2,13 @@
 
 Neural theorem provers, Lean REPL environments, corpora extractors, and cross-prover translators.
 
-- **Repositories:** `31` | **Total Formal Files:** `25,477`
+- **Repositories:** `31` | **Total Formal Files:** `25,479`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
 | [`Beneficial-AI-Foundation/vericoding`](../by-repo/Beneficial-AI-Foundation__vericoding.md) | `lean4` | `curated` | 8,686 | `tactics-meta-infrastructure` | `b265a3b2bc` |
 | [`Uncharted-Intelligence/leaner`](../by-repo/Uncharted-Intelligence__leaner.md) | `lean4` | `curated` | 7,441 | `tactics-meta-infrastructure` | `3245d0257a` |
-| [`vjeux/slean`](../by-repo/vjeux__slean.md) | `lean4` | `curated` | 5,926 | `tactics-meta-infrastructure` | `585fd802f6` |
+| [`vjeux/slean`](../by-repo/vjeux__slean.md) | `lean4` | `curated` | 5,928 | `tactics-meta-infrastructure` | `8bdabdec6f` |
 | [`lfglabs-dev/ethereum-verification-benchmark`](../by-repo/lfglabs-dev__ethereum-verification-benchmark.md) | `lean4` | `curated` | 837 | `ai-provers-benchmarks` | `0acdcb32bc` |
 | [`ByteDance-Seed/Seed-Prover`](../by-repo/ByteDance-Seed__Seed-Prover.md) | `lean4` | `curated` | 553 | `ai-provers-benchmarks` | `38c59cebaf` |
 | [`lfglabs-dev/rust-formal-verification-benchmark`](../by-repo/lfglabs-dev__rust-formal-verification-benchmark.md) | `lean4` | `curated` | 460 | `ai-provers-benchmarks` | `97add2989d` |

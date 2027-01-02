@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/FormalizedFormalLogic/AlphaCentauri
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `7a3fc905269283d1a199553c0b7cdfc1788a6d1a`
+- **Pinned Commit (`main`):** `e5ce74c6cdb233cb1255a62594dfdc64c7aa4c62`
 - **Formal Proof Files:** `391` (out of `420` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/FormalizedFormalLogic__AlphaCentauri.jsonl.gz` (5.6 KB)
-- **Upstream Git Size:** `6.23 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T06:59:50Z`
+- **Upstream Git Size:** `5.94 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T07:02:40Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -39,17 +39,17 @@ python3 scripts/gigalean.py fetch FormalizedFormalLogic/AlphaCentauri --dest .ca
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`AlphaCentauri/ToMathlib/Algebra/Order/Ring/Orderability.lean`](https://github.com/FormalizedFormalLogic/AlphaCentauri/blob/7a3fc905269283d1a199553c0b7cdfc1788a6d1a/AlphaCentauri/ToMathlib/Algebra/Order/Ring/Orderability.lean)
-- `algebra`: [`AlphaCentauri/ToMathlib/Algebra/Order/Ring/RingOfDifferences.lean`](https://github.com/FormalizedFormalLogic/AlphaCentauri/blob/7a3fc905269283d1a199553c0b7cdfc1788a6d1a/AlphaCentauri/ToMathlib/Algebra/Order/Ring/RingOfDifferences.lean)
-- `algebra`: [`AlphaCentauri/ToMathlib/Algebra/Polynomial/LeadingCoeffOrder.lean`](https://github.com/FormalizedFormalLogic/AlphaCentauri/blob/7a3fc905269283d1a199553c0b7cdfc1788a6d1a/AlphaCentauri/ToMathlib/Algebra/Polynomial/LeadingCoeffOrder.lean)
-- `combinatorics`: [`AlphaCentauri/ToMathlib/Combinatorics/Ramsey.lean`](https://github.com/FormalizedFormalLogic/AlphaCentauri/blob/7a3fc905269283d1a199553c0b7cdfc1788a6d1a/AlphaCentauri/ToMathlib/Combinatorics/Ramsey.lean)
-- `computer-science-verification`: [`AlphaCentauri/InterpretabilityLogic/Verbrugge/Bisimulation.lean`](https://github.com/FormalizedFormalLogic/AlphaCentauri/blob/7a3fc905269283d1a199553c0b7cdfc1788a6d1a/AlphaCentauri/InterpretabilityLogic/Verbrugge/Bisimulation.lean)
-- `computer-science-verification`: [`AlphaCentauri/ToMathlib/Computability/Ackermann.lean`](https://github.com/FormalizedFormalLogic/AlphaCentauri/blob/7a3fc905269283d1a199553c0b7cdfc1788a6d1a/AlphaCentauri/ToMathlib/Computability/Ackermann.lean)
-- `computer-science-verification`: [`AlphaCentauri/ToMathlib/Computability/ElementaryClosure.lean`](https://github.com/FormalizedFormalLogic/AlphaCentauri/blob/7a3fc905269283d1a199553c0b7cdfc1788a6d1a/AlphaCentauri/ToMathlib/Computability/ElementaryClosure.lean)
-- `logic-foundations`: [`AlphaCentauri/FirstOrder/Incompleteness/Binumeration.lean`](https://github.com/FormalizedFormalLogic/AlphaCentauri/blob/7a3fc905269283d1a199553c0b7cdfc1788a6d1a/AlphaCentauri/FirstOrder/Incompleteness/Binumeration.lean)
-- `logic-foundations`: [`AlphaCentauri/FirstOrder/Incompleteness/BoundedAxiomatizability.lean`](https://github.com/FormalizedFormalLogic/AlphaCentauri/blob/7a3fc905269283d1a199553c0b7cdfc1788a6d1a/AlphaCentauri/FirstOrder/Incompleteness/BoundedAxiomatizability.lean)
-- `logic-foundations`: [`AlphaCentauri/FirstOrder/Incompleteness/CompleteExtension.lean`](https://github.com/FormalizedFormalLogic/AlphaCentauri/blob/7a3fc905269283d1a199553c0b7cdfc1788a6d1a/AlphaCentauri/FirstOrder/Incompleteness/CompleteExtension.lean)
-- `number-theory`: [`AlphaCentauri.lean`](https://github.com/FormalizedFormalLogic/AlphaCentauri/blob/7a3fc905269283d1a199553c0b7cdfc1788a6d1a/AlphaCentauri.lean)
-- `number-theory`: [`AlphaCentauri/FirstOrder/Arithmetic/Basic/Hierarchy.lean`](https://github.com/FormalizedFormalLogic/AlphaCentauri/blob/7a3fc905269283d1a199553c0b7cdfc1788a6d1a/AlphaCentauri/FirstOrder/Arithmetic/Basic/Hierarchy.lean)
-- `number-theory`: [`AlphaCentauri/FirstOrder/Arithmetic/Basic/Misc.lean`](https://github.com/FormalizedFormalLogic/AlphaCentauri/blob/7a3fc905269283d1a199553c0b7cdfc1788a6d1a/AlphaCentauri/FirstOrder/Arithmetic/Basic/Misc.lean)
-- `tactics-meta-infrastructure`: [`AlphaCentauri/ToMathlib/Data/Vector/Basic.lean`](https://github.com/FormalizedFormalLogic/AlphaCentauri/blob/7a3fc905269283d1a199553c0b7cdfc1788a6d1a/AlphaCentauri/ToMathlib/Data/Vector/Basic.lean)
+- `algebra`: [`AlphaCentauri/ToMathlib/Algebra/Order/Ring/Orderability.lean`](https://github.com/FormalizedFormalLogic/AlphaCentauri/blob/e5ce74c6cdb233cb1255a62594dfdc64c7aa4c62/AlphaCentauri/ToMathlib/Algebra/Order/Ring/Orderability.lean)
+- `algebra`: [`AlphaCentauri/ToMathlib/Algebra/Order/Ring/RingOfDifferences.lean`](https://github.com/FormalizedFormalLogic/AlphaCentauri/blob/e5ce74c6cdb233cb1255a62594dfdc64c7aa4c62/AlphaCentauri/ToMathlib/Algebra/Order/Ring/RingOfDifferences.lean)
+- `algebra`: [`AlphaCentauri/ToMathlib/Algebra/Polynomial/LeadingCoeffOrder.lean`](https://github.com/FormalizedFormalLogic/AlphaCentauri/blob/e5ce74c6cdb233cb1255a62594dfdc64c7aa4c62/AlphaCentauri/ToMathlib/Algebra/Polynomial/LeadingCoeffOrder.lean)
+- `combinatorics`: [`AlphaCentauri/ToMathlib/Combinatorics/Ramsey.lean`](https://github.com/FormalizedFormalLogic/AlphaCentauri/blob/e5ce74c6cdb233cb1255a62594dfdc64c7aa4c62/AlphaCentauri/ToMathlib/Combinatorics/Ramsey.lean)
+- `computer-science-verification`: [`AlphaCentauri/InterpretabilityLogic/Verbrugge/Bisimulation.lean`](https://github.com/FormalizedFormalLogic/AlphaCentauri/blob/e5ce74c6cdb233cb1255a62594dfdc64c7aa4c62/AlphaCentauri/InterpretabilityLogic/Verbrugge/Bisimulation.lean)
+- `computer-science-verification`: [`AlphaCentauri/ToMathlib/Computability/Ackermann.lean`](https://github.com/FormalizedFormalLogic/AlphaCentauri/blob/e5ce74c6cdb233cb1255a62594dfdc64c7aa4c62/AlphaCentauri/ToMathlib/Computability/Ackermann.lean)
+- `computer-science-verification`: [`AlphaCentauri/ToMathlib/Computability/ElementaryClosure.lean`](https://github.com/FormalizedFormalLogic/AlphaCentauri/blob/e5ce74c6cdb233cb1255a62594dfdc64c7aa4c62/AlphaCentauri/ToMathlib/Computability/ElementaryClosure.lean)
+- `logic-foundations`: [`AlphaCentauri/FirstOrder/Incompleteness/Binumeration.lean`](https://github.com/FormalizedFormalLogic/AlphaCentauri/blob/e5ce74c6cdb233cb1255a62594dfdc64c7aa4c62/AlphaCentauri/FirstOrder/Incompleteness/Binumeration.lean)
+- `logic-foundations`: [`AlphaCentauri/FirstOrder/Incompleteness/BoundedAxiomatizability.lean`](https://github.com/FormalizedFormalLogic/AlphaCentauri/blob/e5ce74c6cdb233cb1255a62594dfdc64c7aa4c62/AlphaCentauri/FirstOrder/Incompleteness/BoundedAxiomatizability.lean)
+- `logic-foundations`: [`AlphaCentauri/FirstOrder/Incompleteness/CompleteExtension.lean`](https://github.com/FormalizedFormalLogic/AlphaCentauri/blob/e5ce74c6cdb233cb1255a62594dfdc64c7aa4c62/AlphaCentauri/FirstOrder/Incompleteness/CompleteExtension.lean)
+- `number-theory`: [`AlphaCentauri.lean`](https://github.com/FormalizedFormalLogic/AlphaCentauri/blob/e5ce74c6cdb233cb1255a62594dfdc64c7aa4c62/AlphaCentauri.lean)
+- `number-theory`: [`AlphaCentauri/FirstOrder/Arithmetic/Basic/Hierarchy.lean`](https://github.com/FormalizedFormalLogic/AlphaCentauri/blob/e5ce74c6cdb233cb1255a62594dfdc64c7aa4c62/AlphaCentauri/FirstOrder/Arithmetic/Basic/Hierarchy.lean)
+- `number-theory`: [`AlphaCentauri/FirstOrder/Arithmetic/Basic/Misc.lean`](https://github.com/FormalizedFormalLogic/AlphaCentauri/blob/e5ce74c6cdb233cb1255a62594dfdc64c7aa4c62/AlphaCentauri/FirstOrder/Arithmetic/Basic/Misc.lean)
+- `tactics-meta-infrastructure`: [`AlphaCentauri/ToMathlib/Data/Vector/Basic.lean`](https://github.com/FormalizedFormalLogic/AlphaCentauri/blob/e5ce74c6cdb233cb1255a62594dfdc64c7aa4c62/AlphaCentauri/ToMathlib/Data/Vector/Basic.lean)

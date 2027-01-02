@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `895afd47c70004d2724e3d1729c61829a5c1e273`
 - **Formal Proof Files:** `91` (out of `295` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BrennanRPope__reality-check.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `3.27 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `3.29 MB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T06:56:14Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
@@ -22,8 +22,8 @@ python3 scripts/gigalean.py fetch BrennanRPope/reality-check --dest .cache/check
 | [`analysis`](../by-domain/analysis.md) | 6 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 6 |
 | [`algebra`](../by-domain/algebra.md) | 2 |
-| [`linear-representation`](../by-domain/linear-representation.md) | 2 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 1 |
+| [`linear-representation`](../by-domain/linear-representation.md) | 1 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 1 |
 
 ## Top Subareas

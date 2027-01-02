@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `dfc7ae2171e83ebaeaa1268160b6aa5246eb9d26`
 - **Formal Proof Files:** `6,129` (out of `6,374` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gersh__leancompcert.jsonl.gz` (45.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `25.58 MB` | **Stars:** `6` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.1` | **Last Pushed:** `2026-09-01T20:11:07Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

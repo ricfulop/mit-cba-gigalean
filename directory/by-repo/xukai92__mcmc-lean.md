@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3b97645ff5ae1c42dab56e9c96eefb1b63cb9ed5`
 - **Formal Proof Files:** `240` (out of `484` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/xukai92__mcmc-lean.jsonl.gz` (3.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `8.76 MB` | **Stars:** `5` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.1` | **Last Pushed:** `2026-09-29T21:25:31Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

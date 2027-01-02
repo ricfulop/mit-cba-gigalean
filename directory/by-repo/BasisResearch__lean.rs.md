@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ecce553fe8abc4d258538109284cfaf80d1cf1c8`
 - **Formal Proof Files:** `116` (out of `196` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BasisResearch__lean.rs.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.00 MB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-08-17T16:25:43Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
