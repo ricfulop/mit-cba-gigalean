@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `1,569` (out of `1,763` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fderuiter__quasiperfect.jsonl.gz` (12.9 KB)
 - **Upstream Git Size:** `58.43 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2027-01-02T06:25:27Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2027-01-02T08:09:23Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

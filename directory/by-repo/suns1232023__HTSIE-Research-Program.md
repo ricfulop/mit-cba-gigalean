@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `58bbe3811c8274cfa37b6e6c2bee5e0efe2c3e3a`
 - **Formal Proof Files:** `42` (out of `85` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/suns1232023__HTSIE-Research-Program.jsonl.gz` (849 B)
-- **Upstream Git Size:** `18.80 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `18.81 MB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.14.0` | **Last Pushed:** `2027-01-02T07:29:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

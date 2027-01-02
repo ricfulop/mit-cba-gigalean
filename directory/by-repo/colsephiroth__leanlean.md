@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `cf27af7e4c7e3bcd76d5914c90bd039ff21a56bb`
 - **Formal Proof Files:** `449` (out of `836` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/colsephiroth__leanlean.jsonl.gz` (4.2 KB)
-- **Upstream Git Size:** `23.33 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-02T07:51:18Z`
+- **Upstream Git Size:** `21.98 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-02T09:01:53Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

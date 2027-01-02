@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b30ebe3f70ef2232f3c41c61538de1dbd08aaadb`
 - **Formal Proof Files:** `192` (out of `1,596` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/michaelreaton__Diesis.jsonl.gz` (2.4 KB)
-- **Upstream Git Size:** `146.09 MB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T07:52:23Z`
+- **Upstream Git Size:** `147.58 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T09:03:53Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `addca633a9aa6f99d98d1d9e315cca9bc260ef75`
 - **Formal Proof Files:** `22` (out of `134` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LX8__tupa-epistemic-verifier.jsonl.gz` (760 B)
-- **Upstream Git Size:** `6.19 MB` | **Stars:** `4` | **License:** `AGPL-3.0`
+- **Upstream Git Size:** `6.14 MB` | **Stars:** `4` | **License:** `AGPL-3.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-02T07:36:15Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

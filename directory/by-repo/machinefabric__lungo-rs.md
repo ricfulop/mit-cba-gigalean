@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `6e70d797a5c1f94920ea26e695f9eea6e5526086`
 - **Formal Proof Files:** `126` (out of `512` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/machinefabric__lungo-rs.jsonl.gz` (2.0 KB)
-- **Upstream Git Size:** `2.97 MB` | **Stars:** `18` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `2.99 MB` | **Stars:** `18` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T07:02:43Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

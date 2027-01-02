@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `280` (out of `1,175` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/faenuccio__lean_json_verif.jsonl.gz` (3.3 KB)
 - **Upstream Git Size:** `54.38 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-01T21:37:29Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-02T08:45:43Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

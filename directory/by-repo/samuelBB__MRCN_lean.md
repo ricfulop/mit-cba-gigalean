@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `004e30c67c79de6dc9908d7e639c3a1cf8d110f7`
 - **Formal Proof Files:** `579` (out of `600` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/samuelBB__MRCN_lean.jsonl.gz` (5.4 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.33 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-12-30T04:51:18Z`
 - **Notes:** Auto-discovered from arXiv:2612.47140 — Maximum Rectilinear and Pseudolinear Crossing Numbers: Complexity, Separation, and Coordinate Bounds
 
 ## Agent Commands

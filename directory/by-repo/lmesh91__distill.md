@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `396` (out of `865` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lmesh91__distill.jsonl.gz` (4.7 KB)
 - **Upstream Git Size:** `16.17 MB` | **Stars:** `6` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T07:32:31Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T08:13:22Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

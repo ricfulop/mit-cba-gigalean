@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1ce64744f8dbf69a6d832cf4e68ddfe0fdeef4d9`
 - **Formal Proof Files:** `144` (out of `511` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lobpcg__math.jsonl.gz` (2.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `19.67 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-31T19:58:20Z`
 - **Notes:** Auto-discovered from arXiv:2612.49607 — Two-Sided Bounds on Minimal Lifted Backward Errors and Bright-Dark Geometry of Lanczos Ghost Clusters
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2b1dcd1ebe7886bdc300fa573ddfd91a514b62a9`
 - **Formal Proof Files:** `502` (out of `611` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/janhubicka__lean-boring-milliken.jsonl.gz` (5.6 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `8.26 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-12-29T23:08:11Z`
 - **Notes:** Auto-discovered from arXiv:2612.47519 — Milliken's theorem for trees with boring extensions
 
 ## Agent Commands

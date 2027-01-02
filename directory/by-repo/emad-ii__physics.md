@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3a9cdd6fac3e6f452b379d45dff3c637615ae901`
 - **Formal Proof Files:** `242` (out of `250` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/emad-ii__physics.jsonl.gz` (2.9 KB)
-- **Upstream Git Size:** `3.83 MB` | **Stars:** `124` | **License:** `MIT`
+- **Upstream Git Size:** `3.84 MB` | **Stars:** `124` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T07:19:43Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

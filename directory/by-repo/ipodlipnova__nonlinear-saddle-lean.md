@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0209468e777a04988ad634502cf69ba19162431d`
 - **Formal Proof Files:** `312` (out of `321` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ipodlipnova__nonlinear-saddle-lean.jsonl.gz` (3.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `586.0 KB` | **Stars:** `0` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-31T15:47:33Z`
 - **Notes:** Auto-discovered from arXiv:2612.50851 — Optimal Oracle Complexity of Saddle-Point Problems with Nonlinear Coupling
 
 ## Agent Commands

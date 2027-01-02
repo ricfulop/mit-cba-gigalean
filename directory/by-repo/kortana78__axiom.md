@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ad1c68127b1c2ea787d835038fcc70810c474b2f`
 - **Formal Proof Files:** `56` (out of `468` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kortana78__axiom.jsonl.gz` (1004 B)
-- **Upstream Git Size:** `1.18 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `1.23 MB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2027-01-02T07:38:41Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
