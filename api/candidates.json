@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2027-01-02T13:23:39Z",
+  "checked_at_utc": "2027-01-02T15:24:45Z",
   "lookback_days": 14,
-  "candidate_count": 82,
+  "candidate_count": 92,
   "candidates": [
     {
       "full_name": "yang-mills-group/YM",
@@ -66,21 +66,21 @@
       "discovery_source": "reservoir_index",
       "content_screen": {
         "full_name": "agenticsnz/unsorry",
-        "head_sha": "a9a5333e0705bf518e1bcc56024871bb77bccfa2",
+        "head_sha": "62f19f51bc1cc7b6280cbfb262cdde0465e3f51d",
         "status": "review_overlap",
         "default_branch": "main",
         "stars": 54,
         "pushed_at": "2027-01-02T08:31:00Z",
-        "formal_files": 11334,
-        "distinct_files": 10553,
-        "source_files": 10553,
+        "formal_files": 11335,
+        "distinct_files": 10554,
+        "source_files": 10554,
         "overlaps": "eureka-aii/eureka",
         "reference_sha": "dd28768083f264b0ff5114ecdf420323be1bc14d",
         "estimated_jaccard": 0.969697,
         "estimated_containment": 1.0,
         "relation": "near_duplicate"
       },
-      "head_sha": "a9a5333e0705bf518e1bcc56024871bb77bccfa2"
+      "head_sha": "62f19f51bc1cc7b6280cbfb262cdde0465e3f51d"
     },
     {
       "full_name": "AxiomMath/PrimeGapsLib",
@@ -200,6 +200,33 @@
         "relation": "near_duplicate"
       },
       "head_sha": "77f33c76d9acd8169c3033f65edb323342866af5"
+    },
+    {
+      "full_name": "momota1029/yuami",
+      "html_url": "https://github.com/momota1029/yuami",
+      "default_branch": "main",
+      "stars": 7,
+      "pushed_at": "2027-01-02T13:56:04Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "momota1029/yuami",
+        "head_sha": "b0a45377ea4be2f3258e37adb3cce27129af511a",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 7,
+        "pushed_at": "2027-01-02T13:56:04Z",
+        "formal_files": 3918,
+        "distinct_files": 3918,
+        "source_files": 3918,
+        "overlaps": "momota1029/yulang",
+        "reference_sha": "24329be3dabdf21f3e03af9cc9e291ccab15b5ce",
+        "estimated_jaccard": 1.0,
+        "estimated_containment": 1.0,
+        "relation": "near_duplicate"
+      },
+      "head_sha": "b0a45377ea4be2f3258e37adb3cce27129af511a"
     },
     {
       "full_name": "leanprover/hex-graph-iso",
@@ -379,6 +406,33 @@
       "head_sha": "4b4fb6a58726d40342f03cf479e0e0c49a771e44"
     },
     {
+      "full_name": "rainwangphy/aftd",
+      "html_url": "https://github.com/rainwangphy/aftd",
+      "default_branch": "master",
+      "stars": 2,
+      "pushed_at": "2027-01-02T12:01:39Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "rainwangphy/aftd",
+        "head_sha": "4876df71e12093c6b99c9961d00780c0bd6d83fc",
+        "status": "review_overlap",
+        "default_branch": "master",
+        "stars": 2,
+        "pushed_at": "2027-01-02T12:01:39Z",
+        "formal_files": 32494,
+        "distinct_files": 32494,
+        "source_files": 32494,
+        "overlaps": "rainwangphy/aftd-platform",
+        "reference_sha": "825ed81aa02236706a78e44090c37e86f6aca8c7",
+        "estimated_jaccard": 0.999495,
+        "estimated_containment": 1.0,
+        "relation": "near_duplicate"
+      },
+      "head_sha": "4876df71e12093c6b99c9961d00780c0bd6d83fc"
+    },
+    {
       "full_name": "BishopWolf/physics",
       "html_url": "https://github.com/BishopWolf/physics",
       "stars": 1,
@@ -537,23 +591,7 @@
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "Layr-Labs/ecdsafail-lean",
-        "head_sha": "0eb3ce1d055c15eea541a391f406fa951501ddbf",
-        "status": "review_overlap",
-        "default_branch": "master",
-        "stars": 1,
-        "pushed_at": "2027-01-02T01:14:06Z",
-        "formal_files": 1588,
-        "distinct_files": 1588,
-        "source_files": 1588,
-        "overlaps": "VerifiedQC/ECDSAAdd",
-        "reference_sha": "bea18783e4274c82631606edcaac969477907715",
-        "estimated_jaccard": 0.969697,
-        "estimated_containment": 1.0,
-        "relation": "near_duplicate"
-      },
-      "head_sha": "0eb3ce1d055c15eea541a391f406fa951501ddbf"
+      "head_sha": "2aaf3d6b6079a22b272a7e262eba8a31a14d31a4"
     },
     {
       "full_name": "alb-i/mathlib4g",
@@ -575,12 +613,40 @@
         "distinct_files": 9451,
         "source_files": 521,
         "overlaps": "leanprover-community/mathlib4",
-        "reference_sha": "23ccdf81d8da81d31c63a72a92624908a0ec7213",
-        "estimated_jaccard": 0.998395,
-        "estimated_containment": 1.0,
+        "reference_sha": "5114430d31361098c595a776c4ee455de8373e09",
+        "estimated_jaccard": 0.990431,
+        "estimated_containment": 0.99679,
         "relation": "near_duplicate"
       },
       "head_sha": "b5d0621b1cea556f9f0f69b6d5113b8b398644a1"
+    },
+    {
+      "full_name": "virtualsecureplatform/Parameter-Selection",
+      "html_url": "https://github.com/virtualsecureplatform/Parameter-Selection",
+      "default_branch": "master",
+      "stars": 1,
+      "pushed_at": "2027-01-02T12:05:06Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "virtualsecureplatform/Parameter-Selection",
+        "head_sha": "105208ac4e33fcf9cfde856c4e50336da16c572e",
+        "status": "review_overlap",
+        "default_branch": "master",
+        "stars": 1,
+        "pushed_at": "2027-01-02T12:05:06Z",
+        "formal_files": 2197,
+        "distinct_files": 2197,
+        "source_files": 2197,
+        "overlaps": "virtualsecureplatform/FormalProof4FHE",
+        "subset_of": "virtualsecureplatform/FormalProof4FHE",
+        "reference_sha": "a2cc7f493b3b1ba1d4ff3902e424c36e8ed6d668",
+        "estimated_jaccard": 0.128676,
+        "estimated_containment": 0.992908,
+        "relation": "subset_mirror"
+      },
+      "head_sha": "105208ac4e33fcf9cfde856c4e50336da16c572e"
     },
     {
       "full_name": "p-gourseaud/perfect-number",
@@ -668,6 +734,62 @@
         "contains_count": 1
       },
       "head_sha": "32da86930cbf3a5e74e6a601023aecf6b3f7a252"
+    },
+    {
+      "full_name": "CaptainSude/Stoneham-sum-normal",
+      "html_url": "https://github.com/CaptainSude/Stoneham-sum-normal",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": null,
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "CaptainSude/Stoneham-sum-normal",
+        "head_sha": "f4d3d1f01d00c57425c684409849053e58e42261",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 0,
+        "pushed_at": null,
+        "formal_files": 50,
+        "distinct_files": 50,
+        "source_files": 50,
+        "overlaps": "CaptainSude/xi-family",
+        "subset_of": "CaptainSude/xi-family",
+        "reference_sha": "f0f991216abd7fd5af9157f43281faca9671938a",
+        "estimated_jaccard": 0.545455,
+        "estimated_containment": 0.947368,
+        "relation": "subset_mirror"
+      },
+      "head_sha": "f4d3d1f01d00c57425c684409849053e58e42261"
+    },
+    {
+      "full_name": "CaptainSude/stoneham-prime-support",
+      "html_url": "https://github.com/CaptainSude/stoneham-prime-support",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": null,
+      "description": "",
+      "suggested_domain": "number-theory",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "CaptainSude/stoneham-prime-support",
+        "head_sha": "5919ad4ebec42e22f707f97b0471d03b8995f70b",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 0,
+        "pushed_at": null,
+        "formal_files": 75,
+        "distinct_files": 75,
+        "source_files": 75,
+        "overlaps": "CaptainSude/xi-family",
+        "subset_of": "CaptainSude/xi-family",
+        "reference_sha": "f0f991216abd7fd5af9157f43281faca9671938a",
+        "estimated_jaccard": 0.695652,
+        "estimated_containment": 0.90566,
+        "relation": "subset_mirror"
+      },
+      "head_sha": "5919ad4ebec42e22f707f97b0471d03b8995f70b"
     },
     {
       "full_name": "ChironTheCentaur/rh-lab-anisotropic-calderon-log-stability-3d",
@@ -1263,6 +1385,37 @@
       "head_sha": "33bec25295378a860948f7755db268f8b9197cca"
     },
     {
+      "full_name": "briangmilnes/ScottLean4",
+      "html_url": "https://github.com/briangmilnes/ScottLean4",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": null,
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "briangmilnes/ScottLean4",
+        "head_sha": "b85e7f9f18e00c954f59909f0ecd366bdd0b1b7f",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 0,
+        "pushed_at": null,
+        "formal_files": 8413,
+        "distinct_files": 8413,
+        "source_files": 146,
+        "overlaps": "Theophilus1030/NeoMathlib",
+        "reference_sha": "a49fe074238f9c6b38e0c4b25c3fb93c80f605ee",
+        "estimated_jaccard": 0.35272,
+        "estimated_containment": 1.0,
+        "relation": "superset_aggregator",
+        "contains_repos": [
+          "Theophilus1030/NeoMathlib"
+        ],
+        "contains_count": 1
+      },
+      "head_sha": "b85e7f9f18e00c954f59909f0ecd366bdd0b1b7f"
+    },
+    {
       "full_name": "caiusdfolkerts/palomar-submissions",
       "html_url": "https://github.com/caiusdfolkerts/palomar-submissions",
       "default_branch": "main",
@@ -1288,6 +1441,61 @@
         "relation": "near_duplicate"
       },
       "head_sha": "e5fff71aeb082afe922ef20a7ce5e5d9b9f00bd7"
+    },
+    {
+      "full_name": "catskillsresearch/flt-compression",
+      "html_url": "https://github.com/catskillsresearch/flt-compression",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": null,
+      "description": "",
+      "suggested_domain": "computer-science-verification",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "catskillsresearch/flt-compression",
+        "head_sha": "bfeebb7610e2cd5dfd1ce07deead06e75e6e7f25",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 0,
+        "pushed_at": null,
+        "formal_files": 60476,
+        "distinct_files": 60476,
+        "source_files": 60476,
+        "overlaps": "anthropics/fermats-last-theorem",
+        "reference_sha": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+        "estimated_jaccard": 1.0,
+        "estimated_containment": 1.0,
+        "relation": "near_duplicate"
+      },
+      "head_sha": "bfeebb7610e2cd5dfd1ce07deead06e75e6e7f25"
+    },
+    {
+      "full_name": "chy4pro/erdos-708-explicit-upper-bounds",
+      "html_url": "https://github.com/chy4pro/erdos-708-explicit-upper-bounds",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": null,
+      "description": "",
+      "suggested_domain": "combinatorics",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "chy4pro/erdos-708-explicit-upper-bounds",
+        "head_sha": "dc150fd723184cc4e6f367aac6e7a8c9c7890f34",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 0,
+        "pushed_at": null,
+        "formal_files": 214,
+        "distinct_files": 214,
+        "source_files": 214,
+        "overlaps": "chy4pro/automath",
+        "subset_of": "chy4pro/automath",
+        "reference_sha": "5542184180d014b68637851941109dd5e584e920",
+        "estimated_jaccard": 0.58209,
+        "estimated_containment": 0.928571,
+        "relation": "subset_mirror"
+      },
+      "head_sha": "dc150fd723184cc4e6f367aac6e7a8c9c7890f34"
     },
     {
       "full_name": "corun1024/4ct_kernel_arena_benchmark",
@@ -1318,6 +1526,33 @@
       "head_sha": "acddf96e877a72d32ace184d4865d9f05d3478ba"
     },
     {
+      "full_name": "davidturturean/gq2-lean-turturean",
+      "html_url": "https://github.com/davidturturean/gq2-lean-turturean",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": null,
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "davidturturean/gq2-lean-turturean",
+        "head_sha": "e868b9e3b97b2e4891860155b00ac2aa78b25868",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 0,
+        "pushed_at": null,
+        "formal_files": 770,
+        "distinct_files": 770,
+        "source_files": 770,
+        "overlaps": "davidturturean/gq2-lean-turturean-complete",
+        "reference_sha": "429b2848abb9587be7390e753d5b4f0feace2a9b",
+        "estimated_jaccard": 0.953125,
+        "estimated_containment": 1.0,
+        "relation": "near_duplicate"
+      },
+      "head_sha": "e868b9e3b97b2e4891860155b00ac2aa78b25868"
+    },
+    {
       "full_name": "dawncx0825/jsp-000146-lean",
       "html_url": "https://github.com/dawncx0825/jsp-000146-lean",
       "default_branch": "main",
@@ -1343,6 +1578,119 @@
         "relation": "near_duplicate"
       },
       "head_sha": "1d8dfeb93fc4b2135e1076cdbef748bf826623bb"
+    },
+    {
+      "full_name": "deepai-org/lean_hw",
+      "html_url": "https://github.com/deepai-org/lean_hw",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": null,
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "deepai-org/lean_hw",
+        "head_sha": "e13e667a2b7bc08c394b45f060af52644c70e80d",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 0,
+        "pushed_at": null,
+        "formal_files": 472,
+        "distinct_files": 472,
+        "source_files": 472,
+        "overlaps": "baragona/loom",
+        "reference_sha": "ea1770339296375988b42121db599b4cb36184d7",
+        "estimated_jaccard": 0.953846,
+        "estimated_containment": 0.984127,
+        "relation": "near_duplicate"
+      },
+      "head_sha": "e13e667a2b7bc08c394b45f060af52644c70e80d"
+    },
+    {
+      "full_name": "elmismisimoxhunca/YangMills3D-Truth-Teller",
+      "html_url": "https://github.com/elmismisimoxhunca/YangMills3D-Truth-Teller",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": null,
+      "description": "",
+      "suggested_domain": "theoretical-physics-quantum-gravity",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "elmismisimoxhunca/YangMills3D-Truth-Teller",
+        "head_sha": "a9e80c5ca5d3a6fdf3a188683472cf6b541c5e70",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 0,
+        "pushed_at": null,
+        "formal_files": 116,
+        "distinct_files": 116,
+        "source_files": 116,
+        "overlaps": "elmismisimoxhunca/YangMillsCathedral",
+        "subset_of": "elmismisimoxhunca/YangMillsCathedral",
+        "reference_sha": "1aaf4d5d86b8224b47ee6041b088f56adb5ae180",
+        "estimated_jaccard": 0.121212,
+        "estimated_containment": 0.888889,
+        "relation": "subset_mirror"
+      },
+      "head_sha": "a9e80c5ca5d3a6fdf3a188683472cf6b541c5e70"
+    },
+    {
+      "full_name": "emap-fm/FAA",
+      "html_url": "https://github.com/emap-fm/FAA",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": null,
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "emap-fm/FAA",
+        "head_sha": "9d48a99285488c91bcf5112f41a417660a0d3a38",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 0,
+        "pushed_at": null,
+        "formal_files": 68,
+        "distinct_files": 68,
+        "source_files": 68,
+        "overlaps": "sorrachai/FAA2025",
+        "reference_sha": "4b51be32d9122003635045c599a4c49e56d44099",
+        "estimated_jaccard": 0.895522,
+        "estimated_containment": 0.952381,
+        "relation": "near_duplicate"
+      },
+      "head_sha": "9d48a99285488c91bcf5112f41a417660a0d3a38"
+    },
+    {
+      "full_name": "enuminous/Monolithic-102-Zoo-Lean4",
+      "html_url": "https://github.com/enuminous/Monolithic-102-Zoo-Lean4",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": null,
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "enuminous/Monolithic-102-Zoo-Lean4",
+        "head_sha": "74bf4fb6455b582a1e6a3b10ef2f08a1c33b754e",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 0,
+        "pushed_at": null,
+        "formal_files": 130,
+        "distinct_files": 130,
+        "source_files": 130,
+        "overlaps": "enuminous/Monlithic_EFMW_102_Lean4",
+        "reference_sha": "dd7ce0628ece1169c7a42675b3ad051ee4ba7744",
+        "estimated_jaccard": 0.78125,
+        "estimated_containment": 1.0,
+        "relation": "superset_aggregator",
+        "contains_repos": [
+          "enuminous/Monlithic_EFMW_102_Lean4"
+        ],
+        "contains_count": 1
+      },
+      "head_sha": "74bf4fb6455b582a1e6a3b10ef2f08a1c33b754e"
     },
     {
       "full_name": "evnsnclr/buchi-palomar",
@@ -1626,7 +1974,7 @@
       "discovery_source": "active_lean",
       "content_screen": {
         "full_name": "n-yamaguchi-0729/Stacks",
-        "head_sha": "58615706f64d85159f3774fbce47834cc9573291",
+        "head_sha": "b259b441e8e0c2f7ec1363973e3b39b65d09733e",
         "status": "review_overlap",
         "default_branch": "main",
         "stars": 0,
@@ -1640,7 +1988,7 @@
         "estimated_containment": 1.0,
         "relation": "near_duplicate"
       },
-      "head_sha": "58615706f64d85159f3774fbce47834cc9573291"
+      "head_sha": "b259b441e8e0c2f7ec1363973e3b39b65d09733e"
     },
     {
       "full_name": "runtimeverification/rust-to-lean",
@@ -1973,89 +2321,6 @@
       "head_sha": "da446a3765f9750a958671ba4df4a0f2499ae8a2"
     },
     {
-      "full_name": "yihuang/lean-tla",
-      "html_url": "https://github.com/yihuang/lean-tla",
-      "default_branch": "main",
-      "stars": 0,
-      "pushed_at": null,
-      "description": "",
-      "suggested_domain": "formalized-papers-general",
-      "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "yihuang/lean-tla",
-        "head_sha": "99d8be4103c065ed7bc3b8d1a6e3b3f6f488cbdc",
-        "status": "review_overlap",
-        "default_branch": "main",
-        "stars": 0,
-        "pushed_at": null,
-        "formal_files": 323,
-        "distinct_files": 322,
-        "source_files": 84,
-        "overlaps": "rupakm/leslie",
-        "reference_sha": "58e58b2502b2a570e4ce4fdb6b40748c3cb30e5d",
-        "estimated_jaccard": 0.484375,
-        "estimated_containment": 1.0,
-        "relation": "superset_aggregator",
-        "contains_repos": [
-          "rupakm/leslie"
-        ],
-        "contains_count": 1
-      },
-      "head_sha": "99d8be4103c065ed7bc3b8d1a6e3b3f6f488cbdc"
-    },
-    {
-      "full_name": "znhjsnb/palomar-proofs-8",
-      "html_url": "https://github.com/znhjsnb/palomar-proofs-8",
-      "default_branch": "main",
-      "stars": 0,
-      "pushed_at": null,
-      "description": "",
-      "suggested_domain": "formalized-papers-general",
-      "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "znhjsnb/palomar-proofs-8",
-        "head_sha": "9b5bec868169a654a1ffe16fe3d689097106b608",
-        "status": "review_overlap",
-        "default_branch": "main",
-        "stars": 0,
-        "pushed_at": null,
-        "formal_files": 145,
-        "distinct_files": 126,
-        "source_files": 126,
-        "overlaps": "znhjsnb/palomar-proofs",
-        "reference_sha": "62b2eeac1984d8b767ee9cb8f4094c5ae02513b5",
-        "estimated_jaccard": 0.984375,
-        "estimated_containment": 1.0,
-        "relation": "near_duplicate"
-      },
-      "head_sha": "9b5bec868169a654a1ffe16fe3d689097106b608"
-    },
-    {
-      "full_name": "mizar/lean-fmt",
-      "html_url": "https://github.com/mizar/lean-fmt",
-      "default_branch": "main",
-      "stars": 0,
-      "pushed_at": "2026-12-21T10:29:18Z",
-      "description": "",
-      "suggested_domain": "formalized-papers-general",
-      "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "mizar/lean-fmt",
-        "head_sha": "8f37c1e4f9a808dd9d37e8d950bc6974aa3911f8",
-        "status": "review_overlap",
-        "default_branch": "main",
-        "stars": 0,
-        "pushed_at": "2026-12-21T10:29:18Z",
-        "formal_files": 208,
-        "distinct_files": 208,
-        "source_files": 196,
-        "overlaps": "jcreinhold/lean-fmt",
-        "reference_sha": "aa3317a6ccbbf1a5ba45100b18f2e6e396fa0cf3",
-        "estimated_jaccard": 0.953125
-      },
-      "head_sha": "8f37c1e4f9a808dd9d37e8d950bc6974aa3911f8"
-    },
-    {
       "full_name": "theblobinc/Witness-State-Theory",
       "html_url": "https://github.com/theblobinc/Witness-State-Theory",
       "default_branch": "main",
@@ -2064,7 +2329,7 @@
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
-      "head_sha": "4a77902db0e406abc026cd30b24c014a198772ae"
+      "head_sha": "c9c0c9d3c2a5b06c8680a768ef12c43524bb237d"
     }
   ]
 }
