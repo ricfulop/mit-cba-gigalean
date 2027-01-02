@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2027-01-02T07:44:26Z",
+  "checked_at_utc": "2027-01-02T08:54:45Z",
   "lookback_days": 14,
-  "candidate_count": 69,
+  "candidate_count": 74,
   "candidates": [
     {
       "full_name": "yang-mills-group/YM",
@@ -66,21 +66,21 @@
       "discovery_source": "reservoir_index",
       "content_screen": {
         "full_name": "agenticsnz/unsorry",
-        "head_sha": "e39b37df53d61663e757e9d06f71c8b1fbf92184",
+        "head_sha": "a9a5333e0705bf518e1bcc56024871bb77bccfa2",
         "status": "review_overlap",
         "default_branch": "main",
         "stars": 54,
         "pushed_at": "2027-01-01T20:00:46Z",
-        "formal_files": 11331,
-        "distinct_files": 10550,
-        "source_files": 10550,
+        "formal_files": 11334,
+        "distinct_files": 10553,
+        "source_files": 10553,
         "overlaps": "eureka-aii/eureka",
         "reference_sha": "dd28768083f264b0ff5114ecdf420323be1bc14d",
         "estimated_jaccard": 0.969697,
         "estimated_containment": 1.0,
         "relation": "near_duplicate"
       },
-      "head_sha": "e39b37df53d61663e757e9d06f71c8b1fbf92184"
+      "head_sha": "a9a5333e0705bf518e1bcc56024871bb77bccfa2"
     },
     {
       "full_name": "AxiomMath/PrimeGapsLib",
@@ -202,53 +202,31 @@
       "head_sha": "77f33c76d9acd8169c3033f65edb323342866af5"
     },
     {
-      "full_name": "momota1029/yuami",
-      "html_url": "https://github.com/momota1029/yuami",
-      "default_branch": "main",
-      "stars": 7,
-      "pushed_at": "2027-01-02T05:46:57Z",
-      "description": "",
-      "suggested_domain": "formalized-papers-general",
-      "discovery_source": "active_lean",
-      "head_sha": "be7dcd930c160e7705e64424cd116173a7e0ebd1"
-    },
-    {
       "full_name": "latticedefect/unified-field-lean",
       "html_url": "https://github.com/latticedefect/unified-field-lean",
       "stars": 7,
       "default_branch": "main",
-      "pushed_at": "2027-01-02T07:36:22Z",
+      "pushed_at": "2027-01-02T08:39:11Z",
       "description": "Toward one theory of number theory and physics in kernel-checked Lean 4: RH and GRH (ported proofs, standard axioms), quantum gravity near a singularity, and the Yang–Mills mass gap",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "2b497faaf58d4ef12ac80ea1e1932b1ce4ae9289"
-    },
-    {
-      "full_name": "hilbert6/hilbert6",
-      "html_url": "https://github.com/hilbert6/hilbert6",
-      "default_branch": "main",
-      "stars": 5,
-      "pushed_at": "2027-01-02T06:48:36Z",
-      "description": "",
-      "suggested_domain": "formalized-papers-general",
-      "discovery_source": "active_lean",
       "content_screen": {
-        "full_name": "hilbert6/hilbert6",
-        "head_sha": "8a3396e2fcebfd6677b6207e26b6f53908452030",
+        "full_name": "latticedefect/unified-field-lean",
+        "head_sha": "411a168856b8b9af95156e6d49a8a0d8d2bd85ca",
         "status": "review_overlap",
         "default_branch": "main",
-        "stars": 5,
-        "pushed_at": "2027-01-02T06:48:36Z",
-        "formal_files": 213,
-        "distinct_files": 213,
-        "source_files": 213,
-        "overlaps": "physicslib/physicslib4",
-        "reference_sha": "fdf3577ed2453064600f69196f7cf72b56b3941f",
-        "estimated_jaccard": 0.984375,
-        "estimated_containment": 1.0,
+        "stars": 7,
+        "pushed_at": "2027-01-02T07:42:15Z",
+        "formal_files": 138584,
+        "distinct_files": 123288,
+        "source_files": 104682,
+        "overlaps": "latticedefect/rh-lean",
+        "reference_sha": "5e358c18138ed2c778f2a6f75176c69c367fd74a",
+        "estimated_jaccard": 0.999744,
+        "estimated_containment": 0.999872,
         "relation": "near_duplicate"
       },
-      "head_sha": "8a3396e2fcebfd6677b6207e26b6f53908452030"
+      "head_sha": "411a168856b8b9af95156e6d49a8a0d8d2bd85ca"
     },
     {
       "full_name": "leanprover/hex-graph-iso",
@@ -277,17 +255,6 @@
         "relation": "subset_mirror"
       },
       "head_sha": "dbd9e4b758345280fdbc46486f4f8c0e815afad9"
-    },
-    {
-      "full_name": "eigenergy/quantum-power-flow-limits",
-      "html_url": "https://github.com/eigenergy/quantum-power-flow-limits",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-22T21:14:00Z",
-      "description": "",
-      "suggested_domain": "theoretical-physics-quantum-gravity",
-      "discovery_source": "github_search",
-      "head_sha": "4ce8c083e94523ff124e7d5e992acc2f375dcd64"
     },
     {
       "full_name": "suquark/understanding-rh",
@@ -431,7 +398,7 @@
         "source_files": 8485,
         "overlaps": "leanprover/lean4",
         "subset_of": "leanprover/lean4",
-        "reference_sha": "b0a109a97213947ddbff1a49fe18e8f1b3e1a0f2",
+        "reference_sha": "e7db8b76599b351b679d600fad446b052ace6c2a",
         "estimated_jaccard": 0.721417,
         "estimated_containment": 0.856597,
         "relation": "subset_mirror"
@@ -773,6 +740,65 @@
       "head_sha": "d34549c177cab2dc83a0a08989f8caa1ef395eda"
     },
     {
+      "full_name": "Dengnifer/MIPStarRE-QPBT-bak",
+      "html_url": "https://github.com/Dengnifer/MIPStarRE-QPBT-bak",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": null,
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "Dengnifer/MIPStarRE-QPBT-bak",
+        "head_sha": "216ac44e200270b336fd30a1065887ae60698d91",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 0,
+        "pushed_at": null,
+        "formal_files": 755,
+        "distinct_files": 755,
+        "source_files": 755,
+        "overlaps": "LionSR/MIPStarRE",
+        "reference_sha": "65d8ac80c08f3f87361bac45b1e9f4ea2871b7bf",
+        "estimated_jaccard": 0.382353,
+        "estimated_containment": 0.866667,
+        "relation": "superset_aggregator",
+        "contains_repos": [
+          "LionSR/MIPStarRE"
+        ],
+        "contains_count": 1
+      },
+      "head_sha": "216ac44e200270b336fd30a1065887ae60698d91"
+    },
+    {
+      "full_name": "Haruhiyuki/superpermutations-preimage-chain-lower-bounds",
+      "html_url": "https://github.com/Haruhiyuki/superpermutations-preimage-chain-lower-bounds",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": null,
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "Haruhiyuki/superpermutations-preimage-chain-lower-bounds",
+        "head_sha": "8474c74a15fa59b8ce55bcf6bceaaa23b9a3dca8",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 0,
+        "pushed_at": null,
+        "formal_files": 79,
+        "distinct_files": 79,
+        "source_files": 79,
+        "overlaps": "jhalfar/superpermutation-almanac-lean",
+        "subset_of": "jhalfar/superpermutation-almanac-lean",
+        "reference_sha": "bbced84acb02637ae1cca7e4653c165fa23a80b8",
+        "estimated_jaccard": 0.109375,
+        "estimated_containment": 1.0,
+        "relation": "subset_mirror"
+      },
+      "head_sha": "8474c74a15fa59b8ce55bcf6bceaaa23b9a3dca8"
+    },
+    {
       "full_name": "Phyrion1343/1Y-Well-Ordering-Lean",
       "html_url": "https://github.com/Phyrion1343/1Y-Well-Ordering-Lean",
       "default_branch": "main",
@@ -1108,6 +1134,34 @@
       "head_sha": "e5fff71aeb082afe922ef20a7ce5e5d9b9f00bd7"
     },
     {
+      "full_name": "corun1024/4ct_kernel_arena_benchmark",
+      "html_url": "https://github.com/corun1024/4ct_kernel_arena_benchmark",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": null,
+      "description": "",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "corun1024/4ct_kernel_arena_benchmark",
+        "head_sha": "acddf96e877a72d32ace184d4865d9f05d3478ba",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 0,
+        "pushed_at": null,
+        "formal_files": 53,
+        "distinct_files": 53,
+        "source_files": 53,
+        "overlaps": "corun1024/4ct",
+        "subset_of": "corun1024/4ct",
+        "reference_sha": "3db71e0a786a1f19be04c5266fe3d06fed216885",
+        "estimated_jaccard": 0.092308,
+        "estimated_containment": 0.857143,
+        "relation": "subset_mirror"
+      },
+      "head_sha": "acddf96e877a72d32ace184d4865d9f05d3478ba"
+    },
+    {
       "full_name": "dawncx0825/jsp-000146-lean",
       "html_url": "https://github.com/dawncx0825/jsp-000146-lean",
       "default_branch": "main",
@@ -1216,6 +1270,33 @@
       "head_sha": "08f06794dd88b786ae560b5db1116f50322c4629"
     },
     {
+      "full_name": "grenewode/LeanServer",
+      "html_url": "https://github.com/grenewode/LeanServer",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": null,
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "grenewode/LeanServer",
+        "head_sha": "9dfee1c7bc10d6ef50b1adf7cc947fc3b96a08ad",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 0,
+        "pushed_at": null,
+        "formal_files": 108,
+        "distinct_files": 108,
+        "source_files": 108,
+        "overlaps": "AfonsoBitoque/LeanServer",
+        "reference_sha": "24b916aaa6ae4a20732536494904d0699fac7ec7",
+        "estimated_jaccard": 0.953846,
+        "estimated_containment": 0.984127,
+        "relation": "near_duplicate"
+      },
+      "head_sha": "9dfee1c7bc10d6ef50b1adf7cc947fc3b96a08ad"
+    },
+    {
       "full_name": "johnrudge/mass_moments",
       "html_url": "https://github.com/johnrudge/mass_moments",
       "default_branch": "main",
@@ -1268,6 +1349,34 @@
         "relation": "near_duplicate"
       },
       "head_sha": "e78c82a592812d0846bcea18b4701cffccd52a4c"
+    },
+    {
+      "full_name": "mattrobball/hironaka",
+      "html_url": "https://github.com/mattrobball/hironaka",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": null,
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "mattrobball/hironaka",
+        "head_sha": "22767d723d29a8dfd7a43d3dafdaa732a17d75e9",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 0,
+        "pushed_at": null,
+        "formal_files": 1737,
+        "distinct_files": 1737,
+        "source_files": 1737,
+        "overlaps": "resolutionorg/hironaka",
+        "subset_of": "resolutionorg/hironaka",
+        "reference_sha": "044d89c9455859446fc5e986667319f910e15f4b",
+        "estimated_jaccard": 0.736111,
+        "estimated_containment": 0.868852,
+        "relation": "subset_mirror"
+      },
+      "head_sha": "22767d723d29a8dfd7a43d3dafdaa732a17d75e9"
     },
     {
       "full_name": "max-otc/crx-erdos-137",
@@ -1376,6 +1485,34 @@
         "relation": "near_duplicate"
       },
       "head_sha": "50bb92ab3b7782518f2669f19c836e66524c7e88"
+    },
+    {
+      "full_name": "runtimeverification/rust-to-lean",
+      "html_url": "https://github.com/runtimeverification/rust-to-lean",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": null,
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "runtimeverification/rust-to-lean",
+        "head_sha": "da1836e62a1266fcf67dfc6b6240658e955e370d",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 0,
+        "pushed_at": null,
+        "formal_files": 71,
+        "distinct_files": 67,
+        "source_files": 67,
+        "overlaps": "Verified-zkEVM/rust-lean",
+        "subset_of": "Verified-zkEVM/rust-lean",
+        "reference_sha": "49a83d2a231c24f8a26a694ca2badaa36fb3914d",
+        "estimated_jaccard": 0.78125,
+        "estimated_containment": 1.0,
+        "relation": "subset_mirror"
+      },
+      "head_sha": "da1836e62a1266fcf67dfc6b6240658e955e370d"
     },
     {
       "full_name": "saasom/browkin-brzezinski-n4",
@@ -1567,6 +1704,34 @@
       "head_sha": "c6d06e4b743b0fd749d9f983d638c9e78c305331"
     },
     {
+      "full_name": "taeyool/lean-flag-algebras-release",
+      "html_url": "https://github.com/taeyool/lean-flag-algebras-release",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": null,
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "taeyool/lean-flag-algebras-release",
+        "head_sha": "439d3e64e02ff044a5e8b2b01937f8d7f36c84b6",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 0,
+        "pushed_at": null,
+        "formal_files": 199,
+        "distinct_files": 199,
+        "source_files": 199,
+        "overlaps": "taeyool/lean-flag-algebras",
+        "subset_of": "taeyool/lean-flag-algebras",
+        "reference_sha": "f082aeb3a823f2bf2b9e5ee0acbd1e2a48d6b1ba",
+        "estimated_jaccard": 0.523077,
+        "estimated_containment": 0.971429,
+        "relation": "subset_mirror"
+      },
+      "head_sha": "439d3e64e02ff044a5e8b2b01937f8d7f36c84b6"
+    },
+    {
       "full_name": "takkyu2/mott-winding-lean",
       "html_url": "https://github.com/takkyu2/mott-winding-lean",
       "default_branch": "main",
@@ -1743,7 +1908,7 @@
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
-      "head_sha": "8125e0c0f560c980a891ebeaea9e7876780f3082"
+      "head_sha": "3fa428e1a32fc5e041fb7fd0b7322d3e788f01e3"
     }
   ]
 }
