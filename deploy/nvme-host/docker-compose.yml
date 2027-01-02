@@ -17,6 +17,7 @@ services:
       WEB_CONCURRENCY: "4"
       GIGALEAN_DECL_CACHE_MAX: "32768"
       GIGALEAN_DECLS_DB: "/data/gigalean_decls.db"
+      GIGALEAN_COMPILED_TYPES_DB: "/data/compiled_types.db"
       GIGALEAN_T3_DB: "/data/gigalean_t3_audit.db"
       GIGALEAN_T0_RECEIPTS_DB: "/data/gigalean_t0_receipts.db"
       GIGALEAN_T0_VERIFY_SIGNATURES: "1"

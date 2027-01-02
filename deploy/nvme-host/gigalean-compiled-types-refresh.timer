@@ -1,0 +1,10 @@
+[Unit]
+Description=Refresh GigaLean Elaborated-Type Index daily from pre-warmed .olean pools
+
+[Timer]
+OnCalendar=*-*-* 04:30:00 UTC
+Persistent=true
+RandomizedDelaySec=600
+
+[Install]
+WantedBy=timers.target

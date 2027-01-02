@@ -15,7 +15,8 @@ Environment=GIGALEAN_T3_DB=/mnt/gigalean-data/gigalean_t3_audit.db
 Environment=GIGALEAN_T0_RECEIPTS_DB=/mnt/gigalean-data/gigalean_t0_receipts.db
 Environment=GIGALEAN_T0_POOLS_DIR=/mnt/gigalean-data/t0-pools
 Environment=GIGALEAN_T0_STATE_DIR=/mnt/gigalean-data/t0-verifier
+Environment=GIGALEAN_COMPILED_TYPES_DB=/mnt/gigalean-data/compiled_types.db
 Environment=PATH=/mnt/gigalean-data/bin:/mnt/gigalean-data/elan/bin:/usr/local/bin:/usr/bin:/bin
-ExecStart=/usr/bin/python3 /opt/gigalean/scripts/run_t0_corpus_worker.py --run-queue --max-projects 25 --installed-only --require-sandbox --max-memory-mb 4096 --timeout-s 300 --nice 15
+ExecStart=/usr/bin/python3 /opt/gigalean/scripts/run_t0_corpus_worker.py --run-queue --max-projects 25 --installed-only --require-sandbox --max-memory-mb 4096 --timeout-s 300 --nice 15 --compiled-types-db /mnt/gigalean-data/compiled_types.db
 Nice=15
 MemoryMax=8G

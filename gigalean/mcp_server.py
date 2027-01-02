@@ -18,6 +18,11 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import parse_qs, urlparse
 
+from .analytics import (
+    count_served_declarations_from_hits,
+    record_declarations_served,
+    resolve_analytics_db_path,
+)
 from .clm_bridge import CLMVerifiedStore, DEFAULT_LEAN_TOOLCHAIN
 from .decl_identity import read_error, read_status
 from .leaderboard import GigaLeanLeaderboard
@@ -722,7 +727,93 @@ class GigaLeanMCPCore:
                 return True, handle
         return False, None
 
+    def _record_mcp_decl_serve(self, name: str, out: Any) -> None:
+        """Record served declarations for MCP declaration-retrieval tool calls (best-effort, non-throwing)."""
+        if not isinstance(out, dict):
+            return
+        if out.get("ok") is False:
+            return
+        endpoint: str | None = None
+        total = local_n = elab_n = up_n = 0
+        if name in ("gigalean_type_search", "gigalean_loogle"):
+            endpoint = "typesearch"
+            total, local_n, elab_n, up_n = count_served_declarations_from_hits(out.get("hits"))
+        elif name in ("gigalean_type_search_batch", "gigalean_loogle_batch"):
+            endpoint = "typesearch_batch"
+            total, local_n, elab_n, up_n = count_served_declarations_from_hits(out.get("merged_hits"))
+        elif name == "gigalean_hybrid_search":
+            endpoint = "hybrid_search"
+            total, local_n, elab_n, up_n = count_served_declarations_from_hits(out.get("declarations"))
+        elif name == "gigalean_subgoal_retrieve":
+            endpoint = "subgoal_retrieve"
+            total, local_n, elab_n, up_n = count_served_declarations_from_hits(out.get("merged_hits"))
+        elif name == "gigalean_get_decl":
+            if out.get("ok") is True and out.get("name"):
+                endpoint = "get_decl"
+                total = 1
+                if out.get("elaborated_type"):
+                    elab_n = 1
+                else:
+                    local_n = 1
+        elif name == "gigalean_read_decls":
+            decls = out.get("declarations")
+            if isinstance(decls, list) and decls:
+                endpoint = "read_decls"
+                total, local_n, elab_n, up_n = count_served_declarations_from_hits(decls)
+        elif name == "gigalean_get_decls_batch":
+            if out.get("ok") is True:
+                endpoint = "decls_batch"
+                results = out.get("results")
+                if isinstance(results, list):
+                    found_decls = [
+                        r.get("declaration")
+                        for r in results
+                        if isinstance(r, dict) and r.get("found") and isinstance(r.get("declaration"), dict)
+                    ]
+                    total, local_n, elab_n, up_n = count_served_declarations_from_hits(found_decls)
+                    if total == 0:
+                        total = int(out.get("found") or 0)
+                        local_n = total
+                else:
+                    total = int(out.get("found") or 0)
+                    local_n = total
+
+        if endpoint and total > 0:
+            try:
+                record_declarations_served(
+                    resolve_analytics_db_path(self.repo_root),
+                    endpoint=endpoint,
+                    channel="mcp",
+                    declarations_served=total,
+                    local_decls=local_n,
+                    elaborated_decls=elab_n,
+                    upstream_decls=up_n,
+                )
+            except Exception:
+                pass
+
     def call_tool(
+        self,
+        name: str,
+        args: dict[str, Any] | None = None,
+        *,
+        api_key: str = "",
+        auth_token: str = "",
+        timing_out: dict[str, float] | None = None,
+        _record_serves: bool = True,
+    ) -> Any:
+        out = self._dispatch_tool(
+            name,
+            args,
+            api_key=api_key,
+            auth_token=auth_token,
+            timing_out=timing_out,
+        )
+        if _record_serves:
+            self._record_mcp_decl_serve(name, out)
+        return out
+
+    def _dispatch_tool(
         self,
         name: str,
         args: dict[str, Any] | None = None,
@@ -1343,7 +1434,7 @@ def read_request(
             args["after_id"] = int(args["after_id"])
         except ValueError:
             return 400, read_error("invalid_cursor")
-    out = core.call_tool(READ_ROUTES[path], args, timing_out=timing_out)
+    out = core.call_tool(READ_ROUTES[path], args, timing_out=timing_out, _record_serves=False)
     return read_status(out), out
 
 

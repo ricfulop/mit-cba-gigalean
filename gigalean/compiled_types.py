@@ -17,6 +17,7 @@ Closes the elaboration gap beyond external Mathlib Loogle:
 
 from __future__ import annotations
 
+import concurrent.futures
 import contextlib
 import json
 import os
@@ -374,6 +375,446 @@ def discover_lake_olean_modules(
     return search_paths, modules, toolchain, commit_sha
 
 
+WELL_KNOWN_LAKE_PACKAGE_REPOS: dict[str, str] = {
+    "mathlib": "leanprover-community/mathlib4",
+    "batteries": "leanprover-community/batteries",
+    "aesop": "leanprover-community/aesop",
+    "qq": "leanprover-community/quote4",
+    "proofwidgets": "leanprover-community/ProofWidgets4",
+    "importgraph": "leanprover-community/import-graph",
+    "plausible": "leanprover-community/plausible",
+    "leansearchclient": "leanprover-community/LeanSearchClient",
+    "cslib": "leanprover/cslib",
+}
+
+WELL_KNOWN_LAKE_PACKAGE_PREFIXES: dict[str, str] = {
+    "mathlib": "Mathlib",
+    "batteries": "Batteries",
+    "aesop": "Aesop",
+    "qq": "Qq",
+    "proofwidgets": "ProofWidgets",
+    "importgraph": "ImportGraph",
+    "plausible": "Plausible",
+    "leansearchclient": "LeanSearchClient",
+    "cslib": "Cslib",
+}
+
+DEFAULT_MATHLIB_POOL_PACKAGES: tuple[str, ...] = (
+    "mathlib",
+    "batteries",
+    "aesop",
+    "qq",
+    "importgraph",
+    "proofwidgets",
+    "plausible",
+)
+
+
+def _toolchain_to_elan_dir_name(toolchain: str) -> str:
+    return (toolchain or "").strip().replace("/", "--").replace(":", "---")
+
+
+def _elan_dir_name_to_toolchain(name: str) -> str:
+    return (name or "").strip().replace("---", ":").replace("--", "/")
+
+
+def list_installed_lean_toolchains() -> list[tuple[str, Path, Path]]:
+    """Return installed elan toolchains as `(toolchain_id, lean_bin, sysroot)` sorted newest first."""
+    elan_roots: list[Path] = []
+    if os.environ.get("ELAN_HOME"):
+        elan_roots.append(Path(os.environ["ELAN_HOME"]).expanduser())
+    elan_roots.extend([Path("/mnt/gigalean-data/elan"), Path.home() / ".elan"])
+
+    seen: set[str] = set()
+    out: list[tuple[str, Path, Path]] = []
+    for root in elan_roots:
+        tc_dir = root / "toolchains"
+        if not tc_dir.is_dir():
+            continue
+        for entry in sorted(tc_dir.iterdir(), reverse=True):
+            lean_exe = entry / "bin" / "lean"
+            if lean_exe.is_file() and os.access(lean_exe, os.X_OK):
+                tc = _elan_dir_name_to_toolchain(entry.name)
+                if tc not in seen:
+                    seen.add(tc)
+                    out.append((tc, lean_exe.resolve(), entry.resolve()))
+    return out
+
+
+def _parse_toolchain_sort_key(toolchain: str) -> tuple[int, tuple[int, ...], int, str]:
+    """Rank stable semver Lean toolchains highest (stable > rc > nightly)."""
+    s = (toolchain or "").strip()
+    low = s.lower()
+    is_nightly = "nightly" in low
+    m = re.search(r"v?(\d+)\.(\d+)(?:\.(\d+))?(?:-rc(\d+))?", low)
+    if not m:
+        return (0, (0, 0, 0), 0, s)
+    ver = (int(m.group(1)), int(m.group(2)), int(m.group(3) or 0))
+    rc_num = int(m.group(4)) if m.group(4) is not None else 9999
+    stability = 0 if is_nightly else (1 if m.group(4) is not None else 2)
+    return (stability, ver, rc_num, s)
+
+
+def discover_sysroot_olean_modules(
+    sysroot: Path | str,
+    *,
+    module_prefixes: Iterable[str] = ("Init", "Std", "Lean"),
+) -> tuple[list[Path], list[str]]:
+    """Discover compiled Lean 4 core `.olean` modules under `<sysroot>/lib/lean`."""
+    sr = Path(sysroot).resolve()
+    lib_dir = sr / "lib" / "lean"
+    if not lib_dir.is_dir():
+        return [], []
+    prefixes = tuple(p.strip().strip(".") for p in module_prefixes if str(p).strip())
+    modules: list[str] = []
+    for olean in sorted(lib_dir.rglob("*.olean")):
+        rel = olean.relative_to(lib_dir).with_suffix("")
+        mod = ".".join(rel.parts)
+        if not mod:
+            continue
+        if prefixes and not any(mod == pf or mod.startswith(pf + ".") for pf in prefixes):
+            continue
+        modules.append(mod)
+    return [lib_dir], modules
+
+
+def _extract_modules_batched(
+    modules: list[str],
+    *,
+    repo: str,
+    commit_sha: str,
+    toolchain: str,
+    search_paths: list[Path | str] | None,
+    include_deps: bool = False,
+    include_internal: bool = False,
+    max_decls: int = 0,
+    batch_size: int = 32,
+    workers: int = 1,
+    lean_bin: Path | str | None = None,
+    sysroot: Path | str | None = None,
+    timeout_sec: float = 300.0,
+) -> tuple[list[dict[str, Any]], list[str]]:
+    """Extract `.olean` records across `modules` in chunks, optionally using parallel subprocess workers."""
+    if not modules:
+        return [], []
+    step = max(1, int(batch_size))
+    chunks = [modules[off : off + step] for off in range(0, len(modules), step)]
+    eff_workers = max(1, min(int(workers or 1), len(chunks)))
+    errors: list[str] = []
+
+    if max_decls > 0 or eff_workers == 1:
+        records: list[dict[str, Any]] = []
+        remaining_cap = int(max_decls) if max_decls > 0 else 0
+        for chunk in chunks:
+            chunk_max = remaining_cap if max_decls > 0 else 0
+            try:
+                extracted = extract_olean_records(
+                    chunk,
+                    repo=repo,
+                    commit_sha=commit_sha,
+                    toolchain=toolchain,
+                    search_paths=search_paths,
+                    include_deps=include_deps,
+                    include_internal=include_internal,
+                    max_decls=chunk_max,
+                    lean_bin=lean_bin,
+                    sysroot=sysroot,
+                    timeout_sec=timeout_sec,
+                )
+            except Exception as exc:
+                errors.append(str(exc)[:300])
+                continue
+            records.extend(extracted)
+            if max_decls > 0:
+                remaining_cap = max(0, remaining_cap - len(extracted))
+                if remaining_cap == 0:
+                    break
+        return records, errors
+
+    def _run_chunk(chunk: list[str]) -> tuple[list[dict[str, Any]], str | None]:
+        try:
+            recs = extract_olean_records(
+                chunk,
+                repo=repo,
+                commit_sha=commit_sha,
+                toolchain=toolchain,
+                search_paths=search_paths,
+                include_deps=include_deps,
+                include_internal=include_internal,
+                max_decls=0,
+                lean_bin=lean_bin,
+                sysroot=sysroot,
+                timeout_sec=timeout_sec,
+            )
+            return recs, None
+        except Exception as exc:
+            return [], str(exc)[:300]
+
+    records = []
+    with concurrent.futures.ThreadPoolExecutor(max_workers=eff_workers) as ex:
+        for recs, err in ex.map(_run_chunk, chunks):
+            if err:
+                errors.append(err)
+            if recs:
+                records.extend(recs)
+    return records, errors
+
+
+def _write_compiled_records(
+    output_db: Path | str,
+    records: Iterable[Mapping[str, Any]],
+    *,
+    append: bool = True,
+    atomic: bool = True,
+) -> dict[str, Any]:
+    out_path = Path(output_db).resolve()
+    if not append:
+        return build_compiled_types_db(out_path, records)
+    if atomic:
+        return upsert_compiled_records_atomic(out_path, records)
+    return upsert_compiled_records(out_path, records)
+
+
+def index_lean_core_compiled_types(
+    output_db: Path | str,
+    *,
+    repo: str = "leanprover/lean4",
+    toolchain: str = "",
+    module_prefixes: Iterable[str] = ("Init", "Std", "Lean"),
+    modules: list[str] | None = None,
+    append: bool = True,
+    atomic: bool = True,
+    include_internal: bool = False,
+    max_decls: int = 0,
+    batch_size: int = 48,
+    workers: int = 1,
+    lean_bin: Path | str | None = None,
+    sysroot: Path | str | None = None,
+    timeout_sec: float = 300.0,
+) -> dict[str, Any]:
+    """Extract kernel-elaborated types from a Lean 4 sysroot (`Init`/`Std`/`Lean`) into `compiled_types.db`."""
+    if lean_bin is not None:
+        lbin = Path(lean_bin).expanduser().resolve()
+        sroot = Path(sysroot).expanduser().resolve() if sysroot else lbin.parent.parent
+    else:
+        lbin_opt, sroot_opt = find_lean_binary_and_sysroot(toolchain or None)
+        if lbin_opt is None or sroot_opt is None:
+            return {"ok": False, "error": f"No Lean 4 binary/sysroot found for toolchain={toolchain!r}"}
+        lbin = lbin_opt
+        sroot = Path(sysroot).expanduser().resolve() if sysroot else sroot_opt
+
+    eff_tc = (toolchain or _elan_dir_name_to_toolchain(sroot.name)).strip()
+    sp, discovered = discover_sysroot_olean_modules(sroot, module_prefixes=module_prefixes)
+    target_mods = [str(m).strip() for m in modules if str(m).strip()] if modules else discovered
+    if not target_mods:
+        return {"ok": False, "error": f"No core .olean modules found under {sroot}", "sysroot": str(sroot)}
+
+    records, errors = _extract_modules_batched(
+        target_mods,
+        repo=repo,
+        commit_sha="",
+        toolchain=eff_tc,
+        search_paths=sp,
+        include_deps=False,
+        include_internal=include_internal,
+        max_decls=max_decls,
+        batch_size=batch_size,
+        workers=workers,
+        lean_bin=lbin,
+        sysroot=sroot,
+        timeout_sec=timeout_sec,
+    )
+    if not records:
+        return {
+            "ok": False,
+            "error": f"Extracted 0 core declarations from {len(target_mods)} module(s)",
+            "sysroot": str(sroot),
+            "batch_errors": errors[:5],
+        }
+    meta = _write_compiled_records(output_db, records, append=append, atomic=atomic)
+    return {
+        "ok": True,
+        "output": str(Path(output_db).resolve()),
+        "repo": repo,
+        "toolchain": eff_tc,
+        "modules_extracted": len(target_mods),
+        "extracted_decls": len(records),
+        "batch_errors": errors[:5],
+        **meta,
+    }
+
+
+def index_lake_pool_compiled_types(
+    pool_dir: Path | str,
+    output_db: Path | str,
+    *,
+    packages: Iterable[str] | None = None,
+    repo: str = "",
+    commit_sha: str = "",
+    toolchain: str = "",
+    modules: list[str] | None = None,
+    module_prefix: str = "",
+    append: bool = True,
+    atomic: bool = True,
+    include_deps: bool = False,
+    include_internal: bool = False,
+    max_decls: int = 0,
+    batch_size: int = 32,
+    workers: int = 1,
+    lean_bin: Path | str | None = None,
+    sysroot: Path | str | None = None,
+    timeout_sec: float = 300.0,
+) -> dict[str, Any]:
+    """Extract elaborated kernel types from ANY built Lake project or Mathlib/CSLib `.olean` pool.
+
+    When `packages` is specified (e.g. `("mathlib", "batteries", "aesop", "qq")`), iterates over
+    each present package under `<pool_dir>/.lake/packages/<pkg>` (or the pool root itself if it
+    matches `module_prefix`), tags each package with its canonical GitHub repo and `lake-manifest.json`
+    commit SHA, and writes all extracted records in one atomic pass.
+    """
+    pool_root = Path(pool_dir).resolve()
+    if not pool_root.is_dir():
+        return {"ok": False, "error": f"Lake pool directory not found: {pool_root}", "pool_dir": str(pool_root)}
+
+    pkg_list = [str(p).strip() for p in (packages or []) if str(p).strip()]
+    all_records: list[dict[str, Any]] = []
+    package_reports: list[dict[str, Any]] = []
+    all_errors: list[str] = []
+    eff_tc_final = (toolchain or "").strip()
+    remaining_cap = int(max_decls) if max_decls > 0 else 0
+
+    if not pkg_list:
+        # Single-target extraction (root project or explicit module_prefix)
+        sp, discovered_mods, detected_tc, detected_sha = discover_lake_olean_modules(
+            pool_root,
+            package_name=None,
+            module_prefix=module_prefix or None,
+        )
+        target_mods = [str(m).strip() for m in modules if str(m).strip()] if modules else discovered_mods
+        eff_tc = (toolchain or detected_tc).strip()
+        if not eff_tc:
+            _, detected_sr = find_lean_binary_and_sysroot()
+            if detected_sr is not None:
+                eff_tc = _elan_dir_name_to_toolchain(detected_sr.name)
+        eff_tc_final = eff_tc
+        eff_sha = (commit_sha or detected_sha).strip()
+        if not target_mods:
+            return {
+                "ok": False,
+                "error": f"No compiled .olean modules found under {pool_root}",
+                "pool_dir": str(pool_root),
+            }
+        recs, errs = _extract_modules_batched(
+            target_mods,
+            repo=repo,
+            commit_sha=eff_sha,
+            toolchain=eff_tc,
+            search_paths=sp,
+            include_deps=include_deps,
+            include_internal=include_internal,
+            max_decls=remaining_cap,
+            batch_size=batch_size,
+            workers=workers,
+            lean_bin=lean_bin,
+            sysroot=sysroot,
+            timeout_sec=timeout_sec,
+        )
+        all_records.extend(recs)
+        all_errors.extend(errs)
+        package_reports.append(
+            {
+                "package": "root",
+                "repo": repo,
+                "commit_sha": eff_sha,
+                "modules_extracted": len(target_mods),
+                "extracted_decls": len(recs),
+                "errors": len(errs),
+            }
+        )
+    else:
+        for pkg_name in pkg_list:
+            if max_decls > 0 and remaining_cap == 0:
+                break
+            pkg_key = pkg_name.lower()
+            pkg_prefix = module_prefix or WELL_KNOWN_LAKE_PACKAGE_PREFIXES.get(pkg_key, "")
+            pkg_repo = repo if (repo and len(pkg_list) == 1) else WELL_KNOWN_LAKE_PACKAGE_REPOS.get(pkg_key, repo or pkg_name)
+            sp, discovered_mods, detected_tc, detected_sha = discover_lake_olean_modules(
+                pool_root,
+                package_name=pkg_name,
+                module_prefix=pkg_prefix or None,
+            )
+            if not discovered_mods and pkg_prefix:
+                # Standalone pool where the package itself is at pool_root
+                sp, discovered_mods, detected_tc, detected_sha = discover_lake_olean_modules(
+                    pool_root,
+                    package_name=None,
+                    module_prefix=pkg_prefix,
+                )
+            target_mods = [str(m).strip() for m in modules if str(m).strip()] if (modules and len(pkg_list) == 1) else discovered_mods
+            if not target_mods:
+                continue
+            eff_tc = (toolchain or detected_tc).strip()
+            if not eff_tc:
+                _, detected_sr = find_lean_binary_and_sysroot()
+                if detected_sr is not None:
+                    eff_tc = _elan_dir_name_to_toolchain(detected_sr.name)
+            if not eff_tc_final:
+                eff_tc_final = eff_tc
+            eff_sha = (commit_sha if (commit_sha and len(pkg_list) == 1) else detected_sha).strip()
+            recs, errs = _extract_modules_batched(
+                target_mods,
+                repo=pkg_repo,
+                commit_sha=eff_sha,
+                toolchain=eff_tc,
+                search_paths=sp,
+                include_deps=include_deps,
+                include_internal=include_internal,
+                max_decls=remaining_cap,
+                batch_size=batch_size,
+                workers=workers,
+                lean_bin=lean_bin,
+                sysroot=sysroot,
+                timeout_sec=timeout_sec,
+            )
+            all_records.extend(recs)
+            all_errors.extend(errs)
+            if max_decls > 0:
+                remaining_cap = max(0, remaining_cap - len(recs))
+            package_reports.append(
+                {
+                    "package": pkg_name,
+                    "repo": pkg_repo,
+                    "commit_sha": eff_sha,
+                    "modules_extracted": len(target_mods),
+                    "extracted_decls": len(recs),
+                    "errors": len(errs),
+                }
+            )
+
+    if not all_records:
+        err_detail = f": {all_errors[0]}" if all_errors else ""
+        return {
+            "ok": False,
+            "error": f"Extracted 0 declarations from Lake pool {pool_root}{err_detail}",
+            "pool_dir": str(pool_root),
+            "packages": package_reports,
+            "batch_errors": all_errors[:5],
+        }
+
+    meta = _write_compiled_records(output_db, all_records, append=append, atomic=atomic)
+    return {
+        "ok": True,
+        "output": str(Path(output_db).resolve()),
+        "pool_dir": str(pool_root),
+        "toolchain": eff_tc_final,
+        "extracted_decls": len(all_records),
+        "modules_extracted": sum(int(p.get("modules_extracted") or 0) for p in package_reports),
+        "packages": package_reports,
+        "batch_errors": all_errors[:5],
+        **meta,
+    }
+
+
 def index_cslib_pool_compiled_types(
     pool_dir: Path | str,
     output_db: Path | str,
@@ -384,97 +825,43 @@ def index_cslib_pool_compiled_types(
     modules: list[str] | None = None,
     module_prefix: str = "Cslib",
     append: bool = True,
+    atomic: bool = True,
     include_deps: bool = False,
     include_internal: bool = False,
     max_decls: int = 0,
     batch_size: int = 32,
+    workers: int = 1,
     lean_bin: Path | str | None = None,
     sysroot: Path | str | None = None,
     timeout_sec: float = 300.0,
 ) -> dict[str, Any]:
     """Extract elaborated kernel types from a built CSLib `.olean` pool (or cslib-using Lake project) into `compiled_types.db`."""
-    pool_root = Path(pool_dir).resolve()
-    if not pool_root.is_dir():
-        return {"ok": False, "error": f"CSLib pool directory not found: {pool_root}", "pool_dir": str(pool_root)}
-
-    # Auto-detect standalone leanprover/cslib pool vs downstream project with `.lake/packages/cslib`.
-    sp, discovered_mods, detected_tc, detected_sha = discover_lake_olean_modules(
-        pool_root,
-        package_name=None,
+    res = index_lake_pool_compiled_types(
+        pool_dir,
+        output_db,
+        packages=("cslib",),
+        repo=repo,
+        commit_sha=commit_sha,
+        toolchain=toolchain,
+        modules=modules,
         module_prefix=module_prefix,
+        append=append,
+        atomic=atomic,
+        include_deps=include_deps,
+        include_internal=include_internal,
+        max_decls=max_decls,
+        batch_size=batch_size,
+        workers=workers,
+        lean_bin=lean_bin,
+        sysroot=sysroot,
+        timeout_sec=timeout_sec,
     )
-    if not discovered_mods:
-        sp, discovered_mods, detected_tc, detected_sha = discover_lake_olean_modules(
-            pool_root,
-            package_name="cslib",
-            module_prefix=module_prefix,
-        )
-
-    target_mods = [str(m).strip() for m in modules if str(m).strip()] if modules else discovered_mods
-    if not target_mods:
-        return {
-            "ok": False,
-            "error": f"No compiled `{module_prefix}` .olean modules found under {pool_root}",
-            "pool_dir": str(pool_root),
-        }
-
-    eff_tc = (toolchain or detected_tc).strip()
-    eff_sha = (commit_sha or detected_sha).strip()
-    if not eff_tc:
-        _, detected_sr = find_lean_binary_and_sysroot()
-        if detected_sr is not None:
-            eff_tc = detected_sr.name.replace("---", ":").replace("--", "/")
-
-    records: list[dict[str, Any]] = []
-    step = max(1, int(batch_size))
-    remaining_cap = int(max_decls) if max_decls > 0 else 0
-    for off in range(0, len(target_mods), step):
-        chunk = target_mods[off : off + step]
-        chunk_max = remaining_cap if max_decls > 0 else 0
-        extracted = extract_olean_records(
-            chunk,
-            repo=repo,
-            commit_sha=eff_sha,
-            toolchain=eff_tc,
-            search_paths=sp,
-            include_deps=include_deps,
-            include_internal=include_internal,
-            max_decls=chunk_max,
-            lean_bin=lean_bin,
-            sysroot=sysroot,
-            timeout_sec=timeout_sec,
-        )
-        records.extend(extracted)
-        if max_decls > 0:
-            remaining_cap = max(0, remaining_cap - len(extracted))
-            if remaining_cap == 0:
-                break
-
-    if not records:
-        return {
-            "ok": False,
-            "error": f"Extracted 0 declarations from {len(target_mods)} CSLib module(s) in {pool_root}",
-            "pool_dir": str(pool_root),
-            "modules_scanned": len(target_mods),
-        }
-
-    out_path = Path(output_db).resolve()
-    with _compiled_db_write_lock(out_path):
-        if append and out_path.is_file():
-            meta = upsert_compiled_records(out_path, records)
-        else:
-            meta = build_compiled_types_db(out_path, records)
-    return {
-        "ok": True,
-        "output": str(out_path),
-        "pool_dir": str(pool_root),
-        "repo": repo,
-        "commit_sha": eff_sha,
-        "toolchain": eff_tc,
-        "modules_extracted": len(target_mods),
-        "extracted_decls": len(records),
-        **meta,
-    }
+    if res.get("ok"):
+        res.setdefault("repo", repo)
+        pkgs = res.get("packages") or []
+        if pkgs and isinstance(pkgs[0], dict):
+            res.setdefault("commit_sha", pkgs[0].get("commit_sha") or commit_sha)
+    return res
 
 
 def index_ready_cslib_pools(
@@ -594,6 +981,384 @@ def index_ready_cslib_pools(
         "output": str(out_p),
         "pools_found": len(results),
         "pools_indexed": len(succeeded),
+        "total_extracted_decls": sum(int(r.get("extracted_decls") or 0) for r in succeeded),
+        "results": results,
+    }
+
+
+def index_ready_t0_pools(
+    t0_db_path: Path | str,
+    pools_dir: Path | str,
+    output_db: Path | str,
+    *,
+    include_core: bool = True,
+    include_mathlib: bool = True,
+    include_cslib: bool = True,
+    max_mathlib_pools: int = 1,
+    max_cslib_pools: int = 1,
+    toolchain_filter: str = "",
+    packages: Iterable[str] | None = None,
+    append: bool = True,
+    atomic: bool = True,
+    workers: int = 4,
+    batch_size: int = 32,
+    max_decls: int = 0,
+    lean_bin: Path | str | None = None,
+    sysroot: Path | str | None = None,
+    timeout_sec: float = 300.0,
+) -> dict[str, Any]:
+    """Sweep local Lean core + ready Mathlib & CSLib T0 pools into `compiled_types.db`."""
+    from .t0_corpus import list_base_pools
+
+    out_p = Path(output_db).resolve()
+    t0_p = Path(t0_db_path)
+    p_root = Path(pools_dir).resolve()
+    results: list[dict[str, Any]] = []
+    first = True
+    eff_packages = tuple(packages) if packages else DEFAULT_MATHLIB_POOL_PACKAGES
+
+    def _next_append() -> bool:
+        return bool(append) or not first
+
+    # 1. Lean core (`Init`, `Std`, `Lean`)
+    if include_core:
+        core_res = index_lean_core_compiled_types(
+            out_p,
+            toolchain=toolchain_filter,
+            append=_next_append(),
+            atomic=atomic,
+            workers=workers,
+            batch_size=max(batch_size, 48),
+            max_decls=max_decls,
+            lean_bin=lean_bin,
+            sysroot=sysroot,
+            timeout_sec=timeout_sec,
+        )
+        results.append({"kind": "lean_core", **core_res})
+        if core_res.get("ok"):
+            first = False
+
+    # Collect ready local pools from SQLite + filesystem fallback
+    mathlib_pools: list[tuple[tuple[Any, ...], Path, str]] = []
+    cslib_pools: list[tuple[tuple[Any, ...], Path, str]] = []
+    seen_dirs: set[Path] = set()
+
+    if t0_p.is_file():
+        for pool in list_base_pools(t0_p):
+            raw_dir = str(pool.get("pool_dir") or "").strip()
+            if raw_dir:
+                try:
+                    seen_dirs.add(Path(raw_dir).resolve())
+                except OSError:
+                    pass
+            if str(pool.get("status") or "") != "ready" or not raw_dir:
+                continue
+            pdir = Path(raw_dir).resolve()
+            if not pdir.is_dir():
+                continue
+            tc = str(pool.get("lean_toolchain") or "").strip()
+            if toolchain_filter and not lean_version_matches(tc, toolchain_filter):
+                continue
+            is_cslib = str(pool.get("pool_kind") or "") == "cslib" or bool(pool.get("cslib_rev"))
+            sort_k = (
+                _parse_toolchain_sort_key(tc),
+                int(pool.get("olean_count") or 0),
+                str(pool.get("warmed_at_utc") or ""),
+            )
+            if is_cslib:
+                cslib_pools.append((sort_k, pdir, tc))
+            else:
+                mathlib_pools.append((sort_k, pdir, tc))
+
+    if p_root.is_dir():
+        for entry in sorted(p_root.iterdir()):
+            if not entry.is_dir() or entry.name.startswith(".tmp_"):
+                continue
+            rp = entry.resolve()
+            if rp in seen_dirs or not (rp / ".lake" / "build").is_dir():
+                continue
+            seen_dirs.add(rp)
+            tc = ""
+            tc_file = rp / "lean-toolchain"
+            if tc_file.is_file():
+                tc = tc_file.read_text(encoding="utf-8", errors="replace").strip()
+            if toolchain_filter and not lean_version_matches(tc, toolchain_filter):
+                continue
+            sort_k = (_parse_toolchain_sort_key(tc), 0, str(rp.stat().st_mtime if rp.exists() else 0.0))
+            if "__cslib_" in entry.name:
+                cslib_pools.append((sort_k, rp, tc))
+            else:
+                mathlib_pools.append((sort_k, rp, tc))
+
+    mathlib_pools.sort(key=lambda x: x[0], reverse=True)
+    cslib_pools.sort(key=lambda x: x[0], reverse=True)
+
+    # 2. Mathlib + companion packages (Batteries, Aesop, Qq, ImportGraph, ProofWidgets, Plausible)
+    if include_mathlib and max_mathlib_pools > 0:
+        for _, pdir, tc in mathlib_pools[: max(1, int(max_mathlib_pools))]:
+            res = index_lake_pool_compiled_types(
+                pdir,
+                out_p,
+                packages=eff_packages,
+                toolchain=tc,
+                append=_next_append(),
+                atomic=atomic,
+                workers=workers,
+                batch_size=batch_size,
+                max_decls=max_decls,
+                lean_bin=lean_bin,
+                sysroot=sysroot,
+                timeout_sec=timeout_sec,
+            )
+            results.append({"kind": "mathlib_pool", **res})
+            if res.get("ok"):
+                first = False
+
+    # 3. CSLib pools
+    if include_cslib and max_cslib_pools > 0:
+        for _, pdir, tc in cslib_pools[: max(1, int(max_cslib_pools))]:
+            res = index_cslib_pool_compiled_types(
+                pdir,
+                out_p,
+                toolchain=tc,
+                append=_next_append(),
+                atomic=atomic,
+                workers=workers,
+                batch_size=batch_size,
+                max_decls=max_decls,
+                lean_bin=lean_bin,
+                sysroot=sysroot,
+                timeout_sec=timeout_sec,
+            )
+            results.append({"kind": "cslib_pool", **res})
+            if res.get("ok"):
+                first = False
+
+    succeeded = [r for r in results if r.get("ok")]
+    return {
+        "ok": bool(succeeded),
+        "output": str(out_p),
+        "stages_run": len(results),
+        "stages_succeeded": len(succeeded),
+        "total_extracted_decls": sum(int(r.get("extracted_decls") or 0) for r in succeeded),
+        "results": results,
+    }
+
+
+def index_gcs_t0_pools(
+    gcs_uri: str,
+    output_db: Path | str,
+    *,
+    platform_tag: str | None = None,
+    toolchain_filter: str = "",
+    include_core: bool = True,
+    include_mathlib: bool = True,
+    include_cslib: bool = True,
+    max_mathlib_pools: int = 1,
+    max_cslib_pools: int = 1,
+    packages: Iterable[str] | None = None,
+    work_dir: Path | str | None = None,
+    append: bool = True,
+    atomic: bool = True,
+    workers: int = 4,
+    batch_size: int = 32,
+    max_decls: int = 0,
+    lean_bin: Path | str | None = None,
+    sysroot: Path | str | None = None,
+    timeout_sec: float = 300.0,
+) -> dict[str, Any]:
+    """Restore top pre-warmed Mathlib & CSLib `.olean` pool(s) from GCS into a scratch dir and build `compiled_types.db`.
+
+    Automatically prefers GCS pools whose `lean_toolchain` matches an installed elan toolchain
+    so `Lean.importModules` succeeds cleanly without `.olean` ABI mismatches, and always deletes
+    unpacked scratch pools after extraction.
+    """
+    from .t0_pools import (
+        _build_env,
+        _find_gcs_cli,
+        _list_gcs_pool_meta_uris,
+        resolve_t0_pool_gcs_uri,
+        restore_mathlib_pool_from_gcs,
+    )
+
+    eff_gcs = resolve_t0_pool_gcs_uri(gcs_uri)
+    if not eff_gcs:
+        return {"ok": False, "error": f"Invalid or empty GCS URI: {gcs_uri!r}"}
+
+    out_p = Path(output_db).resolve()
+    eff_packages = tuple(packages) if packages else DEFAULT_MATHLIB_POOL_PACKAGES
+    installed_tcs = list_installed_lean_toolchains()
+    installed_tc_map: dict[str, tuple[Path, Path]] = {tc: (lb, sr) for tc, lb, sr in installed_tcs}
+
+    meta_uris = _list_gcs_pool_meta_uris(eff_gcs, platform_tag=platform_tag, ttl_s=0.0)
+    env = _build_env({"CLOUDSDK_CORE_DISABLE_PROMPTS": "1"})
+    cli = _find_gcs_cli(env)
+    if cli is None:
+        return {"ok": False, "error": "Neither gcloud nor gsutil found on PATH."}
+    cli_kind, cli_bin = cli
+
+    def _read_meta(uri: str) -> dict[str, Any] | None:
+        cmd = [cli_bin, "storage", "cat", uri] if cli_kind == "gcloud" else [cli_bin, "cat", uri]
+        try:
+            proc = subprocess.run(cmd, env=env, capture_output=True, text=True, timeout=20.0)
+            if proc.returncode == 0 and proc.stdout.strip():
+                doc = json.loads(proc.stdout)
+                if isinstance(doc, dict):
+                    doc["_meta_uri"] = uri
+                    return doc
+        except Exception:
+            return None
+        return None
+
+    # Pre-filter candidate meta URIs by filename before fetching JSON to keep GCS reads fast
+    mathlib_meta_uris: list[tuple[tuple[Any, ...], str]] = []
+    cslib_meta_uris: list[tuple[tuple[Any, ...], str]] = []
+    for uri in meta_uris:
+        fname = uri.rsplit("/", 1)[-1]
+        stem = fname[:-len(".meta.json")]
+        tc_part = stem.split("__", 1)[0]
+        tc_guess = tc_part.replace("leanprover_lean4_", "leanprover/lean4:")
+        if toolchain_filter and not lean_version_matches(tc_guess, toolchain_filter):
+            continue
+        has_local_tc = 1 if (tc_guess in installed_tc_map or any(lean_version_matches(k, tc_guess) for k in installed_tc_map)) else 0
+        key = (has_local_tc, _parse_toolchain_sort_key(tc_guess), stem)
+        if "__cslib_" in stem:
+            cslib_meta_uris.append((key, uri))
+        else:
+            mathlib_meta_uris.append((key, uri))
+
+    mathlib_meta_uris.sort(key=lambda x: x[0], reverse=True)
+    cslib_meta_uris.sort(key=lambda x: x[0], reverse=True)
+
+    # Fetch top candidate metadata JSONs to rank by olean_count + uploaded_at_utc within top toolchains
+    def _select_top_metas(candidates: list[tuple[tuple[Any, ...], str]], limit: int) -> list[dict[str, Any]]:
+        if limit <= 0 or not candidates:
+            return []
+        metas: list[dict[str, Any]] = []
+        for _, uri in candidates[: max(12, limit * 6)]:
+            m = _read_meta(uri)
+            if m and m.get("pool_dir_name"):
+                metas.append(m)
+        def _rank(m: dict[str, Any]) -> tuple[Any, ...]:
+            tc = str(m.get("lean_toolchain") or "")
+            local_match = 1 if (tc in installed_tc_map or any(lean_version_matches(k, tc) for k in installed_tc_map)) else 0
+            return (
+                local_match,
+                _parse_toolchain_sort_key(tc),
+                int(m.get("olean_count") or 0),
+                str(m.get("uploaded_at_utc") or ""),
+            )
+        metas.sort(key=_rank, reverse=True)
+        return metas[:limit]
+
+    selected_mathlib = _select_top_metas(mathlib_meta_uris, max_mathlib_pools if include_mathlib else 0)
+    selected_cslib = _select_top_metas(cslib_meta_uris, max_cslib_pools if include_cslib else 0)
+
+    results: list[dict[str, Any]] = []
+    first = True
+
+    def _next_append() -> bool:
+        return bool(append) or not first
+
+    # Determine primary toolchain for Lean core extraction
+    core_tc = toolchain_filter
+    if not core_tc and selected_mathlib:
+        core_tc = str(selected_mathlib[0].get("lean_toolchain") or "")
+    if not core_tc and installed_tcs:
+        core_tc = installed_tcs[0][0]
+
+    if include_core:
+        core_res = index_lean_core_compiled_types(
+            out_p,
+            toolchain=core_tc,
+            append=_next_append(),
+            atomic=atomic,
+            workers=workers,
+            batch_size=max(batch_size, 48),
+            max_decls=max_decls,
+            lean_bin=lean_bin,
+            sysroot=sysroot,
+            timeout_sec=timeout_sec,
+        )
+        results.append({"kind": "lean_core", **core_res})
+        if core_res.get("ok"):
+            first = False
+
+    scratch_root = Path(work_dir).resolve() if work_dir else Path(tempfile.mkdtemp(prefix="gigalean_compiled_gcs_"))
+    owns_scratch = work_dir is None
+    scratch_root.mkdir(parents=True, exist_ok=True)
+    try:
+        for kind_tag, meta_list in (("mathlib_pool", selected_mathlib), ("cslib_pool", selected_cslib)):
+            for m in meta_list:
+                dir_name = str(m.get("pool_dir_name") or "").strip()
+                tc = str(m.get("lean_toolchain") or "").strip()
+                if not dir_name:
+                    continue
+                target_pool = scratch_root / dir_name
+                try:
+                    restored = restore_mathlib_pool_from_gcs(
+                        target_pool,
+                        gcs_cache_uri=eff_gcs,
+                        platform_tag=platform_tag,
+                        timeout_s=max(300.0, timeout_sec),
+                    )
+                    if not restored.get("hit"):
+                        results.append(
+                            {
+                                "kind": kind_tag,
+                                "ok": False,
+                                "pool_dir_name": dir_name,
+                                "toolchain": tc,
+                                "error": restored.get("error") or restored.get("reason") or "restore failed",
+                            }
+                        )
+                        continue
+                    if kind_tag == "cslib_pool":
+                        res = index_cslib_pool_compiled_types(
+                            target_pool,
+                            out_p,
+                            commit_sha=str(m.get("cslib_rev") or ""),
+                            toolchain=tc,
+                            append=_next_append(),
+                            atomic=atomic,
+                            workers=workers,
+                            batch_size=batch_size,
+                            max_decls=max_decls,
+                            lean_bin=lean_bin,
+                            sysroot=sysroot,
+                            timeout_sec=timeout_sec,
+                        )
+                    else:
+                        res = index_lake_pool_compiled_types(
+                            target_pool,
+                            out_p,
+                            packages=eff_packages,
+                            toolchain=tc,
+                            append=_next_append(),
+                            atomic=atomic,
+                            workers=workers,
+                            batch_size=batch_size,
+                            max_decls=max_decls,
+                            lean_bin=lean_bin,
+                            sysroot=sysroot,
+                            timeout_sec=timeout_sec,
+                        )
+                    results.append({"kind": kind_tag, "pool_dir_name": dir_name, **res})
+                    if res.get("ok"):
+                        first = False
+                finally:
+                    shutil.rmtree(target_pool, ignore_errors=True)
+    finally:
+        if owns_scratch:
+            shutil.rmtree(scratch_root, ignore_errors=True)
+
+    succeeded = [r for r in results if r.get("ok")]
+    return {
+        "ok": bool(succeeded),
+        "output": str(out_p),
+        "gcs_uri": eff_gcs,
+        "stages_run": len(results),
+        "stages_succeeded": len(succeeded),
         "total_extracted_decls": sum(int(r.get("extracted_decls") or 0) for r in succeeded),
         "results": results,
     }
@@ -844,6 +1609,49 @@ def upsert_compiled_records(db_path: Path | str, records: Iterable[Mapping[str, 
                 return meta
         finally:
             conn.close()
+
+
+def upsert_compiled_records_atomic(
+    output_db: Path | str,
+    records: Iterable[Mapping[str, Any]],
+    *,
+    optimize: bool = True,
+) -> dict[str, Any]:
+    """Copy-on-write atomic upsert into `compiled_types.db` via sibling temp file + `os.replace`.
+
+    Safe while live API readers hold open SQLite connections on the previous inode;
+    `SnapshotManager` detects the inode change and reloads seamlessly.
+    """
+    target = Path(output_db).resolve()
+    target.parent.mkdir(parents=True, exist_ok=True)
+    with _compiled_db_write_lock(target):
+        fd, tmp_name = tempfile.mkstemp(dir=str(target.parent), prefix=f".{target.name}.", suffix=".tmp")
+        os.close(fd)
+        tmp_db = Path(tmp_name)
+        try:
+            if target.is_file() and target.stat().st_size > 0:
+                shutil.copy2(target, tmp_db)
+                try:
+                    os.chmod(tmp_db, 0o644)
+                except OSError:
+                    pass
+            meta = upsert_compiled_records(tmp_db, records)
+            if optimize:
+                conn = sqlite3.connect(str(tmp_db), timeout=30.0)
+                try:
+                    conn.execute("INSERT INTO compiled_fts(compiled_fts) VALUES ('optimize');")
+                    conn.execute("ANALYZE;")
+                    conn.commit()
+                finally:
+                    conn.close()
+            os.replace(tmp_db, target)
+            return meta
+        finally:
+            if tmp_db.exists():
+                try:
+                    tmp_db.unlink()
+                except OSError:
+                    pass
 
 
 def build_compiled_types_db(output_db: Path | str, records: Iterable[Mapping[str, Any]]) -> dict[str, Any]:

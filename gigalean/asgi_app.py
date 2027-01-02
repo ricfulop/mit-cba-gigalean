@@ -53,7 +53,11 @@ from .submissions import (
     save_submission,
 )
 from .analytics import (
+    count_served_declarations_from_hits,
+    flush_declaration_serves,
     query_analytics_summary,
+    query_declarations_served_stats,
+    record_declarations_served,
     record_search_hits,
     record_site_event,
     resolve_analytics_db_path,
@@ -758,7 +762,7 @@ class ProductionGigaLeanRuntime:
         return json.dumps(obj, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
 
     def typesearch_stats_cached(self, *, include_repos: bool = False) -> dict[str, Any]:
-        """Cache `/api/v1/typesearch/stats` in RAM for 30s while keeping `auto_sync` live."""
+        """Cache `/api/v1/typesearch/stats` index metadata in RAM for 30s while keeping telemetry live."""
         ttl = 30.0
         now = time.monotonic()
         cached = self._ts_stats_cache.get(include_repos)
@@ -772,7 +776,55 @@ class ProductionGigaLeanRuntime:
                 self._ts_stats_cache[include_repos] = (now, fresh)
                 out = dict(fresh)
         out["auto_sync"] = self.decl_autosync.status()
+        try:
+            serve_stats = query_declarations_served_stats(resolve_analytics_db_path(self.repo_root))
+            out.update(serve_stats)
+        except Exception:
+            out.setdefault("declarations_served", 0)
+            out.setdefault("declarations_served_24h", 0)
+            out.setdefault("declarations_served_7d", 0)
+            out.setdefault("declarations_served_30d", 0)
+            out.setdefault("local_declarations_served", 0)
+            out.setdefault("elaborated_declarations_served", 0)
+            out.setdefault("upstream_declarations_served", 0)
+            out.setdefault("decl_serve_requests", 0)
+            out.setdefault("decl_serve_requests_24h", 0)
+            out.setdefault("decl_serves_by_channel", {"rest": 0, "mcp": 0})
+            out.setdefault("decl_serves_by_endpoint", [])
         return out
+
+    def record_rest_decl_serve(
+        self,
+        endpoint: str,
+        *,
+        hits: list[Any] | None = None,
+        declarations_served: int | None = None,
+        local_decls: int | None = None,
+        elaborated_decls: int = 0,
+        upstream_decls: int = 0,
+    ) -> None:
+        """Best-effort, zero-latency recording of declarations served on REST routes."""
+        try:
+            if hits is not None:
+                total, loc_n, elab_n, up_n = count_served_declarations_from_hits(hits)
+            else:
+                total = max(0, int(declarations_served or 0))
+                elab_n = max(0, int(elaborated_decls or 0))
+                up_n = max(0, int(upstream_decls or 0))
+                loc_n = max(0, int(local_decls)) if local_decls is not None else max(0, total - elab_n - up_n)
+            if total <= 0:
+                return
+            record_declarations_served(
+                resolve_analytics_db_path(self.repo_root),
+                endpoint=endpoint,
+                channel="rest",
+                declarations_served=total,
+                local_decls=loc_n,
+                elaborated_decls=elab_n,
+                upstream_decls=up_n,
+            )
+        except Exception:
+            pass
 
     def _t0_coverage_swr_sec(self) -> float:
         try:
@@ -1319,6 +1371,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                     runtime.decl_autosync.start()
                     await send({"type": "lifespan.startup.complete"})
                 elif msg["type"] == "lifespan.shutdown":
+                    flush_declaration_serves()
                     runtime.decl_autosync.stop()
                     runtime.close()
                     await send({"type": "lifespan.shutdown.complete"})
@@ -1564,6 +1617,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                     await _send_bytes(send, 400, runtime._encode_json({"ok": False, "error": str(exc)}))
                     return
                 req_timing["db_ms"] = float(res.get("db_ms") or 0.0)
+                runtime.record_rest_decl_serve("typesearch", hits=res.get("hits"))
                 await _send_bytes(send, 200, runtime._encode_json(res), cache_control=b"no-store")
                 return
 
@@ -1625,6 +1679,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                     await _send_bytes(send, 400, runtime._encode_json({"ok": False, "error": str(exc)}))
                     return
                 req_timing["db_ms"] = float(res.get("db_ms") or 0.0)
+                runtime.record_rest_decl_serve("typesearch_batch", hits=res.get("merged_hits"))
                 await _send_bytes(send, 200, runtime._encode_json(res), cache_control=b"no-store")
                 return
 
@@ -1678,6 +1733,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                     await _send_bytes(send, 400, runtime._encode_json({"ok": False, "error": str(exc)}))
                     return
                 req_timing["db_ms"] = float(res.get("db_ms") or 0.0)
+                runtime.record_rest_decl_serve("hybrid_search", hits=res.get("declarations"))
                 await _send_bytes(send, 200, runtime._encode_json(res), cache_control=b"no-store")
                 return
 
@@ -1735,6 +1791,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                     await _send_bytes(send, 400, runtime._encode_json({"ok": False, "error": str(exc)}))
                     return
                 req_timing["db_ms"] = float(res.get("db_ms") or 0.0)
+                runtime.record_rest_decl_serve("subgoal_retrieve", hits=res.get("merged_hits"))
                 await _send_bytes(send, 200, runtime._encode_json(res), cache_control=b"no-store")
                 return
 
@@ -1777,6 +1834,15 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                     await _send_bytes(send, 400, runtime._encode_json({"ok": False, "error": str(exc)}))
                     return
                 req_timing["db_ms"] = float(res.get("db_ms") or 0.0)
+                found_decls = [
+                    r.get("declaration")
+                    for r in (res.get("results") or [])
+                    if isinstance(r, dict) and r.get("found") and isinstance(r.get("declaration"), dict)
+                ]
+                if found_decls:
+                    runtime.record_rest_decl_serve("decls_batch", hits=found_decls)
+                elif int(res.get("found") or 0) > 0:
+                    runtime.record_rest_decl_serve("decls_batch", declarations_served=int(res.get("found") or 0))
                 await _send_bytes(send, 200, runtime._encode_json(res), cache_control=b"no-store")
                 return
 
@@ -3153,6 +3219,8 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 await _send_bytes(send, 400, runtime._encode_json({"ok": False, "error": str(exc)}), head_only=head_only)
                 return
             req_timing["db_ms"] = float(res.get("db_ms") or 0.0)
+            if not head_only:
+                runtime.record_rest_decl_serve("hybrid_search", hits=res.get("declarations"))
             await _send_bytes(send, 200, runtime._encode_json(res), cache_control=b"no-store", head_only=head_only)
             return
 
@@ -3219,6 +3287,20 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
 
         if path in READ_ROUTES:
             status, out = await asyncio.to_thread(runtime.read_cached, path, qs, timing_out=req_timing)
+            if status == 200 and not head_only and isinstance(out, dict):
+                if path == "/api/v1/decl" and out.get("ok") is True and out.get("name"):
+                    if out.get("elaborated_type"):
+                        runtime.record_rest_decl_serve(
+                            "get_decl", declarations_served=1, local_decls=0, elaborated_decls=1
+                        )
+                    else:
+                        runtime.record_rest_decl_serve(
+                            "get_decl", declarations_served=1, local_decls=1, elaborated_decls=0
+                        )
+                elif path == "/api/v1/decls":
+                    decls_list = out.get("declarations")
+                    if isinstance(decls_list, list) and decls_list:
+                        runtime.record_rest_decl_serve("read_decls", hits=decls_list)
             await _send_bytes(send, status, runtime._encode_json(out), head_only=head_only)
             return
 
@@ -3407,6 +3489,8 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
             except ValueError as exc:
                 await _send_bytes(send, 400, runtime._encode_json({"ok": False, "error": str(exc)}), head_only=head_only)
                 return
+            if not head_only:
+                runtime.record_rest_decl_serve("typesearch", hits=res.get("hits"))
             await _send_bytes(
                 send,
                 200,

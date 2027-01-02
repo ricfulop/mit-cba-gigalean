@@ -17,6 +17,7 @@ Design:
 from __future__ import annotations
 
 import argparse
+import atexit
 from datetime import datetime, timedelta, timezone
 import glob
 import hashlib
@@ -26,7 +27,9 @@ from pathlib import Path
 import re
 import secrets
 import sqlite3
-from typing import Any
+import threading
+import time
+from typing import Any, Iterable
 from urllib.parse import parse_qs, urlsplit
 
 _MONITOR_UA_TOKENS = (
@@ -169,11 +172,37 @@ def _init_schema(conn: sqlite3.Connection) -> None:
             PRIMARY KEY (repo, path)
         );
 
+        CREATE TABLE IF NOT EXISTS daily_decl_serves (
+            day TEXT NOT NULL,
+            channel TEXT NOT NULL,
+            endpoint TEXT NOT NULL,
+            request_count INTEGER NOT NULL DEFAULT 0,
+            declarations_served INTEGER NOT NULL DEFAULT 0,
+            local_decls INTEGER NOT NULL DEFAULT 0,
+            elaborated_decls INTEGER NOT NULL DEFAULT 0,
+            upstream_decls INTEGER NOT NULL DEFAULT 0,
+            PRIMARY KEY (day, channel, endpoint)
+        );
+
+        CREATE TABLE IF NOT EXISTS hourly_decl_serves (
+            hour_utc TEXT NOT NULL,
+            channel TEXT NOT NULL,
+            endpoint TEXT NOT NULL,
+            request_count INTEGER NOT NULL DEFAULT 0,
+            declarations_served INTEGER NOT NULL DEFAULT 0,
+            local_decls INTEGER NOT NULL DEFAULT 0,
+            elaborated_decls INTEGER NOT NULL DEFAULT 0,
+            upstream_decls INTEGER NOT NULL DEFAULT 0,
+            PRIMARY KEY (hour_utc, channel, endpoint)
+        );
+
         CREATE INDEX IF NOT EXISTS idx_daily_endpoints_day ON daily_endpoints(day);
         CREATE INDEX IF NOT EXISTS idx_daily_clients_day ON daily_clients(day);
         CREATE INDEX IF NOT EXISTS idx_daily_pageviews_day ON daily_pageviews(day);
         CREATE INDEX IF NOT EXISTS idx_daily_uniques_day_scope ON daily_uniques(day, scope);
         CREATE INDEX IF NOT EXISTS idx_hot_file_hits_count ON hot_file_hits(hit_count DESC);
+        CREATE INDEX IF NOT EXISTS idx_daily_decl_serves_day ON daily_decl_serves(day);
+        CREATE INDEX IF NOT EXISTS idx_hourly_decl_serves_hour ON hourly_decl_serves(hour_utc);
         """
     )
 
@@ -577,7 +606,10 @@ def query_analytics_summary(
         start_day = "1970-01-01"
     end_day = today.isoformat()
 
-    if not db_path.is_file():
+    decl_stats = query_declarations_served_stats(db_path)
+    pending_daily, _pending_hourly = _snapshot_pending_decl_serves(db_path)
+
+    if not db_path.is_file() and not pending_daily:
         return {
             "retention": "permanent (SQLite daily rollup; raw Caddy logs 365d)",
             "window": {
@@ -599,6 +631,13 @@ def query_analytics_summary(
                 "site_pageviews": 0,
                 "api_unique_client_days": 0,
                 "site_unique_visitor_days": 0,
+                "declarations_served": 0,
+                "declarations_served_all_time": 0,
+                "declarations_served_24h": 0,
+                "local_declarations_served": 0,
+                "elaborated_declarations_served": 0,
+                "upstream_declarations_served": 0,
+                "decl_serve_requests": 0,
             },
             "daily": [],
             "top_endpoints": [],
@@ -606,168 +645,275 @@ def query_analytics_summary(
             "top_countries": [],
             "top_pages": [],
             "top_referrers": [],
+            "declarations_by_channel": {"rest": 0, "mcp": 0},
+            "declarations_by_endpoint": [],
         }
 
-    conn = _connect(db_path)
-    try:
-        bounds = conn.execute(
-            """
-            SELECT MIN(day) AS earliest, MAX(day) AS latest FROM (
-                SELECT day FROM daily_api
-                UNION ALL
-                SELECT day FROM daily_pageviews
-            )
-            """
-        ).fetchone()
-        earliest = bounds["earliest"] if bounds else None
-        latest = bounds["latest"] if bounds else None
+    earliest: str | None = None
+    latest: str | None = None
+    api_rows: dict[str, dict[str, Any]] = {}
+    pv_rows: dict[str, int] = {}
+    uniq_map: dict[tuple[str, str], int] = {}
+    decl_daily_map: dict[str, list[int]] = {}  # day -> [reqs, decls, local, elab, upstream]
+    decl_ep_map: dict[tuple[str, str], list[int]] = {}  # (channel, endpoint) -> [reqs, decls, elab]
+    decl_chan_map: dict[str, int] = {"rest": 0, "mcp": 0}
+    top_endpoints: list[dict[str, Any]] = []
+    top_clients: list[dict[str, Any]] = []
+    top_countries: list[dict[str, Any]] = []
+    top_pages: list[dict[str, Any]] = []
+    top_referrers: list[dict[str, Any]] = []
+    db_size_bytes = 0
 
-        api_rows = {
-            r["day"]: dict(r)
-            for r in conn.execute(
-                "SELECT * FROM daily_api WHERE day >= ? ORDER BY day ASC",
-                (start_day,),
-            ).fetchall()
-        }
-        pv_rows = {
-            r["day"]: int(r["cnt"])
-            for r in conn.execute(
-                "SELECT day, SUM(count) AS cnt FROM daily_pageviews WHERE day >= ? AND event_type = 'pageview' GROUP BY day",
-                (start_day,),
-            ).fetchall()
-        }
-        uniq_map: dict[tuple[str, str], int] = {
-            (r["day"], r["scope"]): int(r["cnt"])
-            for r in conn.execute(
-                "SELECT day, scope, COUNT(*) AS cnt FROM daily_uniques WHERE day >= ? GROUP BY day, scope",
-                (start_day,),
-            ).fetchall()
-        }
+    if db_path.is_file():
+        conn = _connect(db_path)
+        try:
+            bounds = conn.execute(
+                """
+                SELECT MIN(day) AS earliest, MAX(day) AS latest FROM (
+                    SELECT day FROM daily_api
+                    UNION ALL
+                    SELECT day FROM daily_pageviews
+                    UNION ALL
+                    SELECT day FROM daily_decl_serves
+                )
+                """
+            ).fetchone()
+            earliest = bounds["earliest"] if bounds else None
+            latest = bounds["latest"] if bounds else None
 
-        all_days = sorted(set(api_rows.keys()) | set(pv_rows.keys()))
-        api_scope = "api_all" if include_monitors else "api_human"
-
-        daily: list[dict[str, Any]] = []
-        tot_api = tot_human = tot_mon = tot_err = tot_mcp = tot_inst = tot_pv = 0
-        tot_api_u = tot_site_u = tot_inst_u = 0
-
-        for day in all_days:
-            ar = api_rows.get(day) or {}
-            t_req = int(ar.get("total_requests") or 0)
-            h_req = int(ar.get("human_requests") or 0)
-            m_req = int(ar.get("monitor_requests") or 0)
-            errs = int(ar.get("status_4xx") or 0) + int(ar.get("status_5xx") or 0)
-            mcp = int(ar.get("mcp_requests") or 0)
-            inst = int(ar.get("install_pings") or 0)
-            dur_sum = float(ar.get("duration_ms_sum") or 0.0)
-            avg_ms = round(dur_sum / t_req, 2) if t_req > 0 else 0.0
-            pvs = pv_rows.get(day, 0)
-            api_u = uniq_map.get((day, api_scope), 0)
-            site_u = uniq_map.get((day, "site"), 0)
-            inst_u = uniq_map.get((day, "install"), 0)
-
-            tot_api += t_req
-            tot_human += h_req
-            tot_mon += m_req
-            tot_err += errs
-            tot_mcp += mcp
-            tot_inst += inst
-            tot_pv += pvs
-            tot_api_u += api_u
-            tot_site_u += site_u
-            tot_inst_u += inst_u
-
-            daily.append(
-                {
-                    "day": day,
-                    "api_requests": t_req,
-                    "api_human_requests": h_req,
-                    "api_monitor_requests": m_req,
-                    "api_unique_clients": api_u,
-                    "mcp_requests": mcp,
-                    "install_pings": inst,
-                    "unique_installs": inst_u,
-                    "site_pageviews": pvs,
-                    "site_unique_visitors": site_u,
-                    "errors": errs,
-                    "avg_latency_ms": avg_ms,
-                }
-            )
-
-        mon_filter = "" if include_monitors else "AND is_monitor = 0"
-        top_endpoints = [
-            dict(r)
-            for r in conn.execute(
-                f"""
-                SELECT method, endpoint, SUM(count) AS requests, SUM(errors) AS errors
-                FROM daily_endpoints
-                WHERE day >= ? {mon_filter}
-                GROUP BY method, endpoint
-                ORDER BY requests DESC
-                LIMIT 20
-                """,
-                (start_day,),
-            ).fetchall()
-        ]
-        top_clients = [
-            dict(r)
-            for r in conn.execute(
-                f"""
-                SELECT ua_family, SUM(count) AS requests
-                FROM daily_clients
-                WHERE day >= ? {mon_filter}
-                GROUP BY ua_family
-                ORDER BY requests DESC
-                LIMIT 20
-                """,
-                (start_day,),
-            ).fetchall()
-        ]
-        top_countries = [
-            dict(r)
-            for r in conn.execute(
-                f"""
-                SELECT country, SUM(count) AS requests
-                FROM daily_clients
-                WHERE day >= ? {mon_filter}
-                GROUP BY country
-                ORDER BY requests DESC
-                LIMIT 20
-                """,
-                (start_day,),
-            ).fetchall()
-        ]
-        top_pages = [
-            dict(r)
+            api_rows = {
+                r["day"]: dict(r)
+                for r in conn.execute(
+                    "SELECT * FROM daily_api WHERE day >= ? ORDER BY day ASC",
+                    (start_day,),
+                ).fetchall()
+            }
+            pv_rows = {
+                r["day"]: int(r["cnt"])
+                for r in conn.execute(
+                    "SELECT day, SUM(count) AS cnt FROM daily_pageviews WHERE day >= ? AND event_type = 'pageview' GROUP BY day",
+                    (start_day,),
+                ).fetchall()
+            }
+            uniq_map = {
+                (r["day"], r["scope"]): int(r["cnt"])
+                for r in conn.execute(
+                    "SELECT day, scope, COUNT(*) AS cnt FROM daily_uniques WHERE day >= ? GROUP BY day, scope",
+                    (start_day,),
+                ).fetchall()
+            }
             for r in conn.execute(
                 """
-                SELECT path, SUM(count) AS pageviews
-                FROM daily_pageviews
-                WHERE day >= ? AND event_type = 'pageview'
-                GROUP BY path
-                ORDER BY pageviews DESC
-                LIMIT 20
+                SELECT day, channel, endpoint,
+                       SUM(request_count) AS reqs,
+                       SUM(declarations_served) AS decls,
+                       SUM(local_decls) AS local_n,
+                       SUM(elaborated_decls) AS elab_n,
+                       SUM(upstream_decls) AS up_n
+                FROM daily_decl_serves
+                WHERE day >= ?
+                GROUP BY day, channel, endpoint
                 """,
                 (start_day,),
-            ).fetchall()
-        ]
-        top_referrers = [
-            dict(r)
-            for r in conn.execute(
-                """
-                SELECT referrer_host, SUM(count) AS pageviews
-                FROM daily_pageviews
-                WHERE day >= ? AND event_type = 'pageview'
-                GROUP BY referrer_host
-                ORDER BY pageviews DESC
-                LIMIT 20
-                """,
-                (start_day,),
-            ).fetchall()
-        ]
-        db_size_bytes = db_path.stat().st_size if db_path.is_file() else 0
-    finally:
-        conn.close()
+            ).fetchall():
+                d_s = str(r["day"])
+                ch_s = str(r["channel"])
+                ep_s = str(r["endpoint"])
+                vals = [
+                    int(r["reqs"] or 0),
+                    int(r["decls"] or 0),
+                    int(r["local_n"] or 0),
+                    int(r["elab_n"] or 0),
+                    int(r["up_n"] or 0),
+                ]
+                cur_d = decl_daily_map.get(d_s)
+                if cur_d is None:
+                    decl_daily_map[d_s] = list(vals)
+                else:
+                    for i in range(5):
+                        cur_d[i] += vals[i]
+                ep_k = (ch_s, ep_s)
+                cur_e = decl_ep_map.get(ep_k)
+                if cur_e is None:
+                    decl_ep_map[ep_k] = [vals[0], vals[1], vals[3]]
+                else:
+                    cur_e[0] += vals[0]
+                    cur_e[1] += vals[1]
+                    cur_e[2] += vals[3]
+                decl_chan_map[ch_s] = decl_chan_map.get(ch_s, 0) + vals[1]
+
+            mon_filter = "" if include_monitors else "AND is_monitor = 0"
+            top_endpoints = [
+                dict(r)
+                for r in conn.execute(
+                    f"""
+                    SELECT method, endpoint, SUM(count) AS requests, SUM(errors) AS errors
+                    FROM daily_endpoints
+                    WHERE day >= ? {mon_filter}
+                    GROUP BY method, endpoint
+                    ORDER BY requests DESC
+                    LIMIT 20
+                    """,
+                    (start_day,),
+                ).fetchall()
+            ]
+            top_clients = [
+                dict(r)
+                for r in conn.execute(
+                    f"""
+                    SELECT ua_family, SUM(count) AS requests
+                    FROM daily_clients
+                    WHERE day >= ? {mon_filter}
+                    GROUP BY ua_family
+                    ORDER BY requests DESC
+                    LIMIT 20
+                    """,
+                    (start_day,),
+                ).fetchall()
+            ]
+            top_countries = [
+                dict(r)
+                for r in conn.execute(
+                    f"""
+                    SELECT country, SUM(count) AS requests
+                    FROM daily_clients
+                    WHERE day >= ? {mon_filter}
+                    GROUP BY country
+                    ORDER BY requests DESC
+                    LIMIT 20
+                    """,
+                    (start_day,),
+                ).fetchall()
+            ]
+            top_pages = [
+                dict(r)
+                for r in conn.execute(
+                    """
+                    SELECT path, SUM(count) AS pageviews
+                    FROM daily_pageviews
+                    WHERE day >= ? AND event_type = 'pageview'
+                    GROUP BY path
+                    ORDER BY pageviews DESC
+                    LIMIT 20
+                    """,
+                    (start_day,),
+                ).fetchall()
+            ]
+            top_referrers = [
+                dict(r)
+                for r in conn.execute(
+                    """
+                    SELECT referrer_host, SUM(count) AS pageviews
+                    FROM daily_pageviews
+                    WHERE day >= ? AND event_type = 'pageview'
+                    GROUP BY referrer_host
+                    ORDER BY pageviews DESC
+                    LIMIT 20
+                    """,
+                    (start_day,),
+                ).fetchall()
+            ]
+            db_size_bytes = db_path.stat().st_size if db_path.is_file() else 0
+        finally:
+            conn.close()
+
+    # Overlay any unflushed in-memory declaration-serve deltas for live visibility.
+    for (d_s, ch_s, ep_s), vals in pending_daily.items():
+        if earliest is None or d_s < earliest:
+            earliest = d_s
+        if latest is None or d_s > latest:
+            latest = d_s
+        if d_s < start_day:
+            continue
+        cur_d = decl_daily_map.get(d_s)
+        if cur_d is None:
+            decl_daily_map[d_s] = list(vals)
+        else:
+            for i in range(5):
+                cur_d[i] += vals[i]
+        ep_k = (ch_s, ep_s)
+        cur_e = decl_ep_map.get(ep_k)
+        if cur_e is None:
+            decl_ep_map[ep_k] = [vals[0], vals[1], vals[3]]
+        else:
+            cur_e[0] += vals[0]
+            cur_e[1] += vals[1]
+            cur_e[2] += vals[3]
+        decl_chan_map[ch_s] = decl_chan_map.get(ch_s, 0) + vals[1]
+
+    all_days = sorted(set(api_rows.keys()) | set(pv_rows.keys()) | set(decl_daily_map.keys()))
+    api_scope = "api_all" if include_monitors else "api_human"
+
+    daily: list[dict[str, Any]] = []
+    tot_api = tot_human = tot_mon = tot_err = tot_mcp = tot_inst = tot_pv = 0
+    tot_api_u = tot_site_u = tot_inst_u = 0
+    tot_decls_served = tot_decls_local = tot_decls_elab = tot_decls_up = tot_decl_reqs = 0
+
+    for day in all_days:
+        ar = api_rows.get(day) or {}
+        t_req = int(ar.get("total_requests") or 0)
+        h_req = int(ar.get("human_requests") or 0)
+        m_req = int(ar.get("monitor_requests") or 0)
+        errs = int(ar.get("status_4xx") or 0) + int(ar.get("status_5xx") or 0)
+        mcp = int(ar.get("mcp_requests") or 0)
+        inst = int(ar.get("install_pings") or 0)
+        dur_sum = float(ar.get("duration_ms_sum") or 0.0)
+        avg_ms = round(dur_sum / t_req, 2) if t_req > 0 else 0.0
+        pvs = pv_rows.get(day, 0)
+        api_u = uniq_map.get((day, api_scope), 0)
+        site_u = uniq_map.get((day, "site"), 0)
+        inst_u = uniq_map.get((day, "install"), 0)
+        dr = decl_daily_map.get(day) or [0, 0, 0, 0, 0]
+
+        tot_api += t_req
+        tot_human += h_req
+        tot_mon += m_req
+        tot_err += errs
+        tot_mcp += mcp
+        tot_inst += inst
+        tot_pv += pvs
+        tot_api_u += api_u
+        tot_site_u += site_u
+        tot_inst_u += inst_u
+        tot_decl_reqs += dr[0]
+        tot_decls_served += dr[1]
+        tot_decls_local += dr[2]
+        tot_decls_elab += dr[3]
+        tot_decls_up += dr[4]
+
+        daily.append(
+            {
+                "day": day,
+                "api_requests": t_req,
+                "api_human_requests": h_req,
+                "api_monitor_requests": m_req,
+                "api_unique_clients": api_u,
+                "mcp_requests": mcp,
+                "install_pings": inst,
+                "unique_installs": inst_u,
+                "site_pageviews": pvs,
+                "site_unique_visitors": site_u,
+                "errors": errs,
+                "avg_latency_ms": avg_ms,
+                "declarations_served": dr[1],
+                "elaborated_declarations_served": dr[3],
+                "decl_serve_requests": dr[0],
+            }
+        )
+
+    declarations_by_endpoint = [
+        {
+            "channel": ch_s,
+            "endpoint": ep_s,
+            "requests": vals[0],
+            "declarations_served": vals[1],
+            "elaborated_declarations_served": vals[2],
+        }
+        for (ch_s, ep_s), vals in sorted(
+            decl_ep_map.items(),
+            key=lambda kv: (-kv[1][1], -kv[1][0], kv[0][0], kv[0][1]),
+        )[:20]
+    ]
 
     return {
         "retention": "permanent (SQLite daily rollup; raw Caddy logs 365d)",
@@ -791,6 +937,13 @@ def query_analytics_summary(
             "site_pageviews": tot_pv,
             "api_unique_client_days": tot_api_u,
             "site_unique_visitor_days": tot_site_u,
+            "declarations_served": tot_decls_served,
+            "declarations_served_all_time": int(decl_stats.get("declarations_served") or 0),
+            "declarations_served_24h": int(decl_stats.get("declarations_served_24h") or 0),
+            "local_declarations_served": tot_decls_local,
+            "elaborated_declarations_served": tot_decls_elab,
+            "upstream_declarations_served": tot_decls_up,
+            "decl_serve_requests": tot_decl_reqs,
         },
         "daily": daily,
         "top_endpoints": top_endpoints,
@@ -798,6 +951,450 @@ def query_analytics_summary(
         "top_countries": top_countries,
         "top_pages": top_pages,
         "top_referrers": top_referrers,
+        "declarations_by_channel": decl_chan_map,
+        "declarations_by_endpoint": declarations_by_endpoint,
+    }
+
+
+_DECL_SERVE_LOCK = threading.Lock()
+_DECL_SERVE_BUF: dict[str, dict[str, Any]] = {}
+_DECL_SERVE_MAX_KEYS = 8192
+
+
+def _sanitize_serve_label(raw: str, default: str, max_len: int = 48) -> str:
+    cleaned = re.sub(r"[^a-z0-9_.-]", "", (raw or "").strip().lower())[:max_len]
+    return cleaned or default
+
+
+def _ensure_decl_serves_tables(conn: sqlite3.Connection) -> None:
+    conn.executescript(
+        """
+        CREATE TABLE IF NOT EXISTS daily_decl_serves (
+            day TEXT NOT NULL,
+            channel TEXT NOT NULL,
+            endpoint TEXT NOT NULL,
+            request_count INTEGER NOT NULL DEFAULT 0,
+            declarations_served INTEGER NOT NULL DEFAULT 0,
+            local_decls INTEGER NOT NULL DEFAULT 0,
+            elaborated_decls INTEGER NOT NULL DEFAULT 0,
+            upstream_decls INTEGER NOT NULL DEFAULT 0,
+            PRIMARY KEY (day, channel, endpoint)
+        );
+        CREATE TABLE IF NOT EXISTS hourly_decl_serves (
+            hour_utc TEXT NOT NULL,
+            channel TEXT NOT NULL,
+            endpoint TEXT NOT NULL,
+            request_count INTEGER NOT NULL DEFAULT 0,
+            declarations_served INTEGER NOT NULL DEFAULT 0,
+            local_decls INTEGER NOT NULL DEFAULT 0,
+            elaborated_decls INTEGER NOT NULL DEFAULT 0,
+            upstream_decls INTEGER NOT NULL DEFAULT 0,
+            PRIMARY KEY (hour_utc, channel, endpoint)
+        );
+        CREATE INDEX IF NOT EXISTS idx_daily_decl_serves_day ON daily_decl_serves(day);
+        CREATE INDEX IF NOT EXISTS idx_hourly_decl_serves_hour ON hourly_decl_serves(hour_utc);
+        """
+    )
+
+
+def count_served_declarations_from_hits(hits: Iterable[Any] | None) -> tuple[int, int, int, int]:
+    """Return ``(total, local_decls, elaborated_decls, upstream_decls)`` for a list of declaration hits."""
+    total = 0
+    local_n = 0
+    elab_n = 0
+    up_n = 0
+    if not hits:
+        return 0, 0, 0, 0
+    for h in hits:
+        if not isinstance(h, dict):
+            continue
+        total += 1
+        src = str(h.get("source") or "").strip().lower()
+        tmm = str(h.get("type_match_mode") or "").strip().lower()
+        if src == "loogle_olean":
+            up_n += 1
+        elif src == "gigalean_compiled_olean" or tmm == "elaborated_olean" or bool(h.get("elaborated_type")):
+            elab_n += 1
+        else:
+            local_n += 1
+    return total, local_n, elab_n, up_n
+
+
+def _merge_decl_bucket(
+    target: dict[tuple[str, str, str], list[int]],
+    key: tuple[str, str, str],
+    vals: list[int] | tuple[int, int, int, int, int],
+) -> None:
+    cur = target.get(key)
+    if cur is None:
+        if len(target) >= _DECL_SERVE_MAX_KEYS:
+            return
+        target[key] = [int(vals[0]), int(vals[1]), int(vals[2]), int(vals[3]), int(vals[4])]
+    else:
+        for i in range(5):
+            cur[i] += int(vals[i])
+
+
+def _snapshot_pending_decl_serves(
+    db_path: Path | None,
+) -> tuple[
+    dict[tuple[str, str, str], tuple[int, int, int, int, int]],
+    dict[tuple[str, str, str], tuple[int, int, int, int, int]],
+]:
+    if db_path is None:
+        return {}, {}
+    db_key = str(Path(db_path).resolve())
+    with _DECL_SERVE_LOCK:
+        entry = _DECL_SERVE_BUF.get(db_key)
+        if not entry:
+            return {}, {}
+        daily_copy = {k: (v[0], v[1], v[2], v[3], v[4]) for k, v in entry["daily"].items()}
+        hourly_copy = {k: (v[0], v[1], v[2], v[3], v[4]) for k, v in entry["hourly"].items()}
+        return daily_copy, hourly_copy
+
+
+def flush_declaration_serves(db_path: Path | None = None) -> int:
+    """Flush buffered declaration-serve increments to SQLite in a single WAL batch transaction."""
+    target_key = str(Path(db_path).resolve()) if db_path is not None else None
+    extracted: list[
+        tuple[
+            str,
+            Path,
+            dict[tuple[str, str, str], list[int]],
+            dict[tuple[str, str, str], list[int]],
+        ]
+    ] = []
+    now_mono = time.monotonic()
+
+    with _DECL_SERVE_LOCK:
+        keys = [target_key] if target_key is not None else list(_DECL_SERVE_BUF.keys())
+        for k in keys:
+            entry = _DECL_SERVE_BUF.get(k)
+            if not entry:
+                continue
+            d_map = entry["daily"]
+            h_map = entry["hourly"]
+            if not d_map and not h_map:
+                entry["last_flush_mono"] = now_mono
+                continue
+            extracted.append((k, entry["path"], d_map, h_map))
+            entry["daily"] = {}
+            entry["hourly"] = {}
+            entry["ops"] = 0
+            entry["decls"] = 0
+            entry["last_flush_mono"] = now_mono
+
+    if not extracted:
+        return 0
+
+    cutoff_72h = (datetime.now(timezone.utc) - timedelta(hours=72)).strftime("%Y-%m-%dT%H")
+    flushed_decls = 0
+
+    for db_key, path_obj, d_map, h_map in extracted:
+        try:
+            path_obj.parent.mkdir(parents=True, exist_ok=True)
+            conn = sqlite3.connect(str(path_obj), timeout=3.0)
+            try:
+                conn.execute("PRAGMA journal_mode=WAL")
+                conn.execute("PRAGMA synchronous=NORMAL")
+                conn.execute("PRAGMA busy_timeout=2000")
+                _ensure_decl_serves_tables(conn)
+                with conn:
+                    if d_map:
+                        conn.executemany(
+                            """
+                            INSERT INTO daily_decl_serves (
+                                day, channel, endpoint,
+                                request_count, declarations_served,
+                                local_decls, elaborated_decls, upstream_decls
+                            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+                            ON CONFLICT(day, channel, endpoint) DO UPDATE SET
+                                request_count = request_count + excluded.request_count,
+                                declarations_served = declarations_served + excluded.declarations_served,
+                                local_decls = local_decls + excluded.local_decls,
+                                elaborated_decls = elaborated_decls + excluded.elaborated_decls,
+                                upstream_decls = upstream_decls + excluded.upstream_decls
+                            """,
+                            [(d, ch, ep, *vals) for (d, ch, ep), vals in d_map.items()],
+                        )
+                    if h_map:
+                        conn.executemany(
+                            """
+                            INSERT INTO hourly_decl_serves (
+                                hour_utc, channel, endpoint,
+                                request_count, declarations_served,
+                                local_decls, elaborated_decls, upstream_decls
+                            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+                            ON CONFLICT(hour_utc, channel, endpoint) DO UPDATE SET
+                                request_count = request_count + excluded.request_count,
+                                declarations_served = declarations_served + excluded.declarations_served,
+                                local_decls = local_decls + excluded.local_decls,
+                                elaborated_decls = elaborated_decls + excluded.elaborated_decls,
+                                upstream_decls = upstream_decls + excluded.upstream_decls
+                            """,
+                            [(hr, ch, ep, *vals) for (hr, ch, ep), vals in h_map.items()],
+                        )
+                        conn.execute(
+                            "DELETE FROM hourly_decl_serves WHERE hour_utc < ?",
+                            (cutoff_72h,),
+                        )
+                flushed_decls += sum(v[1] for v in d_map.values())
+            finally:
+                conn.close()
+        except (sqlite3.Error, OSError):
+            # Re-merge unsaved counts back into memory so transient lock contention drops zero counts.
+            with _DECL_SERVE_LOCK:
+                entry = _DECL_SERVE_BUF.setdefault(
+                    db_key,
+                    {
+                        "path": path_obj,
+                        "daily": {},
+                        "hourly": {},
+                        "ops": 0,
+                        "decls": 0,
+                        "last_flush_mono": time.monotonic(),
+                    },
+                )
+                for dk, dv in d_map.items():
+                    _merge_decl_bucket(entry["daily"], dk, dv)
+                    entry["decls"] += dv[1]
+                    entry["ops"] += 1
+                for hk, hv in h_map.items():
+                    _merge_decl_bucket(entry["hourly"], hk, hv)
+
+    return flushed_decls
+
+
+atexit.register(flush_declaration_serves)
+
+
+def record_declarations_served(
+    db_path: Path,
+    *,
+    endpoint: str,
+    declarations_served: int,
+    channel: str = "rest",
+    request_count: int = 1,
+    local_decls: int | None = None,
+    elaborated_decls: int = 0,
+    upstream_decls: int = 0,
+    timestamp_utc: datetime | None = None,
+    flush: bool = False,
+) -> int:
+    """Buffer and periodically flush served-declaration counters into ``analytics.db``.
+
+    Designed for zero hot-path latency on multi-worker ASGI servers: increments accumulate in a
+    process-local lock-guarded dict and flush in a single WAL batch transaction every few seconds
+    (controlled by ``GIGALEAN_DECL_SERVE_FLUSH_SEC``, default 5s) or on threshold / shutdown.
+    """
+    flag = (os.environ.get("GIGALEAN_RECORD_DECL_SERVES", "1") or "1").strip().lower()
+    if flag in {"0", "false", "no", "off"}:
+        return 0
+
+    total = max(0, int(declarations_served or 0))
+    reqs = max(0, int(request_count or 0))
+    if total <= 0:
+        return 0
+
+    elab_n = max(0, int(elaborated_decls or 0))
+    up_n = max(0, int(upstream_decls or 0))
+    if local_decls is None:
+        local_n = max(0, total - elab_n - up_n)
+    else:
+        local_n = max(0, int(local_decls))
+
+    dt = timestamp_utc or datetime.now(timezone.utc)
+    day = dt.strftime("%Y-%m-%d")
+    hour_utc = dt.strftime("%Y-%m-%dT%H")
+    ch = _sanitize_serve_label(channel, "rest", max_len=24)
+    ep = _sanitize_serve_label(endpoint, "unknown", max_len=48)
+    delta = (reqs, total, local_n, elab_n, up_n)
+
+    try:
+        flush_interval = max(0.0, float(os.environ.get("GIGALEAN_DECL_SERVE_FLUSH_SEC", "5.0") or "5.0"))
+    except ValueError:
+        flush_interval = 5.0
+    try:
+        flush_ops = max(1, int(os.environ.get("GIGALEAN_DECL_SERVE_FLUSH_OPS", "50") or "50"))
+    except ValueError:
+        flush_ops = 50
+    try:
+        flush_decls = max(1, int(os.environ.get("GIGALEAN_DECL_SERVE_FLUSH_DECLS", "500") or "500"))
+    except ValueError:
+        flush_decls = 500
+
+    path_obj = Path(db_path).resolve()
+    db_key = str(path_obj)
+    now_mono = time.monotonic()
+    should_flush = bool(flush or flush_interval <= 0.0)
+
+    with _DECL_SERVE_LOCK:
+        entry = _DECL_SERVE_BUF.get(db_key)
+        if entry is None:
+            entry = {
+                "path": path_obj,
+                "daily": {},
+                "hourly": {},
+                "ops": 0,
+                "decls": 0,
+                "last_flush_mono": now_mono,
+            }
+            _DECL_SERVE_BUF[db_key] = entry
+        _merge_decl_bucket(entry["daily"], (day, ch, ep), delta)
+        _merge_decl_bucket(entry["hourly"], (hour_utc, ch, ep), delta)
+        entry["ops"] += 1
+        entry["decls"] += total
+        if (
+            entry["ops"] >= flush_ops
+            or entry["decls"] >= flush_decls
+            or (now_mono - float(entry["last_flush_mono"])) >= flush_interval
+        ):
+            should_flush = True
+
+    if should_flush:
+        flush_declaration_serves(path_obj)
+
+    return total
+
+
+def query_declarations_served_stats(db_path: Path | None) -> dict[str, Any]:
+    """Return all-time, 24h, 7d, 30d, channel, and endpoint ``declarations_served`` counters.
+
+    Overlays current-process unflushed deltas onto the read-only SQLite aggregates so callers
+    observe freshly served declarations immediately with zero forced write I/O.
+    """
+    now = datetime.now(timezone.utc)
+    today = now.date()
+    start_7d = (today - timedelta(days=6)).isoformat()
+    start_30d = (today - timedelta(days=29)).isoformat()
+    cutoff_24h = (now - timedelta(hours=23)).strftime("%Y-%m-%dT%H")
+
+    total_reqs = 0
+    total_decls = 0
+    total_local = 0
+    total_elab = 0
+    total_up = 0
+    decls_7d = 0
+    decls_30d = 0
+    decls_24h = 0
+    reqs_24h = 0
+    by_channel: dict[str, int] = {"rest": 0, "mcp": 0}
+    by_endpoint_map: dict[tuple[str, str], list[int]] = {}  # (channel, endpoint) -> [reqs, decls, elab]
+
+    if db_path is not None:
+        db_p = Path(db_path)
+        if db_p.is_file():
+            conn: sqlite3.Connection | None = None
+            try:
+                conn = sqlite3.connect(db_p.resolve().as_uri() + "?mode=ro", uri=True, timeout=3.0)
+                conn.execute("PRAGMA query_only=ON")
+                conn.execute("PRAGMA busy_timeout=3000")
+                for row in conn.execute(
+                    """
+                    SELECT day, channel, endpoint,
+                           request_count, declarations_served,
+                           local_decls, elaborated_decls, upstream_decls
+                    FROM daily_decl_serves
+                    """
+                ).fetchall():
+                    d_s = str(row[0] or "")
+                    ch_s = str(row[1] or "rest")
+                    ep_s = str(row[2] or "unknown")
+                    reqs = int(row[3] or 0)
+                    decls = int(row[4] or 0)
+                    loc = int(row[5] or 0)
+                    elab = int(row[6] or 0)
+                    up = int(row[7] or 0)
+
+                    total_reqs += reqs
+                    total_decls += decls
+                    total_local += loc
+                    total_elab += elab
+                    total_up += up
+                    if d_s >= start_7d:
+                        decls_7d += decls
+                    if d_s >= start_30d:
+                        decls_30d += decls
+                    by_channel[ch_s] = by_channel.get(ch_s, 0) + decls
+                    ep_k = (ch_s, ep_s)
+                    cur_e = by_endpoint_map.get(ep_k)
+                    if cur_e is None:
+                        by_endpoint_map[ep_k] = [reqs, decls, elab]
+                    else:
+                        cur_e[0] += reqs
+                        cur_e[1] += decls
+                        cur_e[2] += elab
+
+                h_row = conn.execute(
+                    """
+                    SELECT COALESCE(SUM(request_count), 0), COALESCE(SUM(declarations_served), 0)
+                    FROM hourly_decl_serves
+                    WHERE hour_utc >= ?
+                    """,
+                    (cutoff_24h,),
+                ).fetchone()
+                if h_row:
+                    reqs_24h += int(h_row[0] or 0)
+                    decls_24h += int(h_row[1] or 0)
+            except sqlite3.Error:
+                pass
+            finally:
+                if conn is not None:
+                    conn.close()
+
+        # Overlay current-process unflushed deltas
+        pending_daily, pending_hourly = _snapshot_pending_decl_serves(db_p)
+        for (d_s, ch_s, ep_s), (reqs, decls, loc, elab, up) in pending_daily.items():
+            total_reqs += reqs
+            total_decls += decls
+            total_local += loc
+            total_elab += elab
+            total_up += up
+            if d_s >= start_7d:
+                decls_7d += decls
+            if d_s >= start_30d:
+                decls_30d += decls
+            by_channel[ch_s] = by_channel.get(ch_s, 0) + decls
+            ep_k = (ch_s, ep_s)
+            cur_e = by_endpoint_map.get(ep_k)
+            if cur_e is None:
+                by_endpoint_map[ep_k] = [reqs, decls, elab]
+            else:
+                cur_e[0] += reqs
+                cur_e[1] += decls
+                cur_e[2] += elab
+
+        for (hr_s, _ch_s, _ep_s), (reqs, decls, _loc, _elab, _up) in pending_hourly.items():
+            if hr_s >= cutoff_24h:
+                reqs_24h += reqs
+                decls_24h += decls
+
+    by_endpoint = [
+        {
+            "channel": ch_s,
+            "endpoint": ep_s,
+            "requests": vals[0],
+            "declarations_served": vals[1],
+            "elaborated_declarations_served": vals[2],
+        }
+        for (ch_s, ep_s), vals in sorted(
+            by_endpoint_map.items(),
+            key=lambda kv: (-kv[1][1], -kv[1][0], kv[0][0], kv[0][1]),
+        )[:20]
+    ]
+
+    return {
+        "declarations_served": total_decls,
+        "declarations_served_24h": decls_24h,
+        "declarations_served_7d": decls_7d,
+        "declarations_served_30d": decls_30d,
+        "local_declarations_served": total_local,
+        "elaborated_declarations_served": total_elab,
+        "upstream_declarations_served": total_up,
+        "decl_serve_requests": total_reqs,
+        "decl_serve_requests_24h": reqs_24h,
+        "decl_serves_by_channel": by_channel,
+        "decl_serves_by_endpoint": by_endpoint,
     }
 
 

@@ -173,6 +173,16 @@ def _can_open_immutable(db_path: Path) -> bool:
     return True
 
 
+def _can_open_compiled_immutable(db_path: Path) -> bool:
+    """Return True when a compiled-types sidecar is read-only and safe for `immutable=1`."""
+    if not _can_open_immutable(db_path):
+        return False
+    try:
+        return (db_path.stat().st_mode & 0o222) == 0
+    except OSError:
+        return False
+
+
 def open_readonly_sqlite(
     db_path: Path,
     *,
@@ -326,6 +336,9 @@ class SnapshotHandle:
         repo_count: int,
         compiled_decl_count: int = 0,
         compiled_repo_count: int = 0,
+        compiled_built_at_utc: str | None = None,
+        compiled_repos: list[str] | None = None,
+        compiled_toolchains: list[str] | None = None,
         has_decls_index: bool,
         has_is_private: bool,
         decls_immutable: bool,
@@ -351,6 +364,9 @@ class SnapshotHandle:
         self.repo_count = repo_count
         self.compiled_decl_count = compiled_decl_count
         self.compiled_repo_count = compiled_repo_count
+        self.compiled_built_at_utc = compiled_built_at_utc
+        self.compiled_repos: list[str] = list(compiled_repos or [])
+        self.compiled_toolchains: list[str] = list(compiled_toolchains or [])
         self.has_decls_index = has_decls_index
         self.has_is_private = has_is_private
         self.has_sorry_free_col = has_sorry_free_col
@@ -398,7 +414,7 @@ class SnapshotHandle:
             ReadOnlySQLitePool(
                 compiled_types_db_path,
                 max_size=min(16, pool_size),
-                immutable=_can_open_immutable(compiled_types_db_path),
+                immutable=_can_open_compiled_immutable(compiled_types_db_path),
                 cache_kib=16384,
             )
             if compiled_types_db_path and compiled_types_db_path.is_file()
@@ -548,6 +564,7 @@ class SnapshotManager:
         # 1. Check explicit GIGALEAN_SNAPSHOT_DIR or `<data_dir>/snapshots/current`
         env_snap = os.environ.get("GIGALEAN_SNAPSHOT_DIR", "").strip()
         snap_dir: Path | None = None
+        data_root: Path | None = None
         if env_snap:
             p = Path(env_snap)
             if p.is_dir():
@@ -557,9 +574,12 @@ class SnapshotManager:
             base_dir = self._explicit_decls_db.parent
             if base_dir.parent.name == "snapshots":
                 base_dir = base_dir.parent.parent
+            data_root = base_dir
             cand = base_dir / "snapshots" / "current"
             if cand.is_dir():
                 snap_dir = cand.resolve()
+        if data_root is None and snap_dir is not None and snap_dir.parent.name == "snapshots":
+            data_root = snap_dir.parent.parent
 
         if snap_dir is not None:
             mpath = snap_dir / "snapshot.json"
@@ -604,14 +624,25 @@ class SnapshotManager:
             env_compiled = os.environ.get("GIGALEAN_COMPILED_TYPES_DB", "").strip()
             if env_compiled and Path(env_compiled).is_file():
                 compiled_db = Path(env_compiled).resolve()
-            elif decls_db is not None:
-                for cand_name in (
-                    "compiled_types.db",
-                    "gigalean_compiled_types.db",
-                ):
-                    cand = decls_db.parent / cand_name
-                    if cand.is_file():
-                        compiled_db = cand.resolve()
+            else:
+                search_dirs: list[Path] = []
+                if decls_db is not None:
+                    search_dirs.append(decls_db.parent)
+                if data_root is not None and data_root not in search_dirs:
+                    search_dirs.append(data_root)
+                cache_dir = self.repo_root / ".cache"
+                if cache_dir not in search_dirs:
+                    search_dirs.append(cache_dir)
+                for sdir in search_dirs:
+                    for cand_name in (
+                        "compiled_types.db",
+                        "gigalean_compiled_types.db",
+                    ):
+                        cand = sdir / cand_name
+                        if cand.is_file():
+                            compiled_db = cand.resolve()
+                            break
+                    if compiled_db is not None:
                         break
 
         files_db = self._explicit_files_db
@@ -778,13 +809,40 @@ class SnapshotManager:
 
         compiled_decl_count = 0
         compiled_repo_count = 0
+        compiled_built_at_utc: str | None = None
+        compiled_repos: list[str] = []
+        compiled_toolchains: list[str] = []
         if compiled_db and compiled_db.is_file():
             try:
-                cconn = open_readonly_sqlite(compiled_db, mmap_bytes=0, cache_kib=1024)
+                cconn = open_readonly_sqlite(
+                    compiled_db,
+                    immutable=_can_open_compiled_immutable(compiled_db),
+                    mmap_bytes=0,
+                    cache_kib=1024,
+                )
                 try:
                     cmeta = dict(cconn.execute("SELECT key, value FROM meta").fetchall())
                     compiled_decl_count = int(cmeta.get("decl_count") or 0)
                     compiled_repo_count = int(cmeta.get("repo_count") or 0)
+                    compiled_built_at_utc = str(cmeta.get("built_at_utc") or "").strip() or None
+                    try:
+                        parsed_repos = json.loads(cmeta.get("repos_json") or "[]")
+                        if isinstance(parsed_repos, list):
+                            compiled_repos = [str(r) for r in parsed_repos if str(r).strip()]
+                    except (ValueError, TypeError):
+                        compiled_repos = []
+                    try:
+                        parsed_tcs = json.loads(cmeta.get("toolchains_json") or "[]")
+                        if isinstance(parsed_tcs, list):
+                            compiled_toolchains = [str(t) for t in parsed_tcs if str(t).strip()]
+                    except (ValueError, TypeError):
+                        compiled_toolchains = []
+                    if compiled_decl_count == 0:
+                        compiled_decl_count = int(cconn.execute("SELECT COUNT(*) FROM compiled_decls").fetchone()[0])
+                    if compiled_repo_count == 0 and compiled_decl_count > 0:
+                        compiled_repo_count = int(
+                            cconn.execute("SELECT COUNT(DISTINCT repo) FROM compiled_decls WHERE repo != ''").fetchone()[0]
+                        )
                 finally:
                     cconn.close()
             except sqlite3.Error:
@@ -806,6 +864,9 @@ class SnapshotManager:
             repo_count=repo_count or len(repo_commits),
             compiled_decl_count=compiled_decl_count,
             compiled_repo_count=compiled_repo_count,
+            compiled_built_at_utc=compiled_built_at_utc,
+            compiled_repos=compiled_repos,
+            compiled_toolchains=compiled_toolchains,
             has_decls_index=has_decls_index,
             has_is_private=has_is_private,
             has_sorry_free_col=has_sorry_free_col,

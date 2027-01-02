@@ -38,14 +38,20 @@ if sys.path[:1] != [str(REPO_ROOT)]:
     sys.path.insert(0, str(REPO_ROOT))
 
 from gigalean.compiled_types import (  # noqa: E402
+    DEFAULT_MATHLIB_POOL_PACKAGES,
     build_compiled_types_db,
     discover_lake_olean_modules,
     extract_olean_records,
     find_lean_binary_and_sysroot,
     index_cslib_pool_compiled_types,
+    index_gcs_t0_pools,
+    index_lake_pool_compiled_types,
+    index_lean_core_compiled_types,
     index_ready_cslib_pools,
+    index_ready_t0_pools,
     iter_jsonl_records,
     upsert_compiled_records,
+    upsert_compiled_records_atomic,
 )
 
 
@@ -68,9 +74,21 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--package", default="", help="Optional dependency package inside --lake-dir/.lake/packages/<name> (e.g. cslib)")
     parser.add_argument("--module-prefix", default="", help="Optional module prefix filter when scanning --lake-dir (e.g. Cslib)")
     parser.add_argument("--cslib-pool", default="", help="Built CSLib .olean pool or cslib-using Lake dir to index as leanprover/cslib")
+    parser.add_argument("--mathlib-pool", default="", help="Built Mathlib .olean pool directory to index Mathlib + companion packages")
+    parser.add_argument("--packages", default="", help="Comma-separated Lake packages to extract from --mathlib-pool / pool sweeps (default: mathlib,batteries,aesop,qq,importgraph,proofwidgets,plausible)")
+    parser.add_argument("--lean-core", action="store_true", help="Extract Lean 4 core Init/Std/Lean elaborated types from sysroot")
     parser.add_argument("--from-t0-cslib-pools", action="store_true", help="Sweep all ready CSLib .olean pools from T0 pools dir / receipts DB")
-    parser.add_argument("--t0-db", default="", help="Path to t0_receipts.db (used with --from-t0-cslib-pools)")
-    parser.add_argument("--pools-dir", default="", help="Path to T0 base pools directory (used with --from-t0-cslib-pools)")
+    parser.add_argument("--from-t0-pools", action="store_true", help="Sweep Lean core + ready Mathlib & CSLib .olean pools from local T0 pools dir / receipts DB")
+    parser.add_argument("--from-gcs-pools", default="", help="GCS pool bucket URI (e.g. gs://yoloneer-gigalean-t0-pools) to restore top pre-warmed pools and build compiled_types.db")
+    parser.add_argument("--platform", default="", help="Optional GCS pool platform tag (e.g. linux-x86_64)")
+    parser.add_argument("--work-dir", default="", help="Optional scratch directory for --from-gcs-pools pool extraction")
+    parser.add_argument("--no-lean-core", action="store_true", help="Skip Lean core sysroot extraction during --from-t0-pools / --from-gcs-pools")
+    parser.add_argument("--no-mathlib", action="store_true", help="Skip Mathlib pool extraction during --from-t0-pools / --from-gcs-pools")
+    parser.add_argument("--no-cslib", action="store_true", help="Skip CSLib pool extraction during --from-t0-pools / --from-gcs-pools")
+    parser.add_argument("--max-mathlib-pools", type=int, default=1, help="Max Mathlib pools to extract during pool sweeps (default 1)")
+    parser.add_argument("--max-cslib-pools", type=int, default=1, help="Max CSLib pools to extract during pool sweeps (default 1)")
+    parser.add_argument("--t0-db", default="", help="Path to t0_receipts.db (used with --from-t0-pools / --from-t0-cslib-pools)")
+    parser.add_argument("--pools-dir", default="", help="Path to T0 base pools directory (used with --from-t0-pools / --from-t0-cslib-pools)")
     parser.add_argument("--search-path", action="append", default=[], help="Additional .olean search path (repeatable)")
     parser.add_argument("--from-jsonl", action="append", default=[], help="Pre-extracted JSONL file(s) to ingest")
     parser.add_argument("--repo", default="", help="Repository owner/name tag (e.g. leanprover/lean4)")
@@ -81,10 +99,105 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--include-deps", action="store_true", help="Also extract transitive imported modules")
     parser.add_argument("--max-decls", type=int, default=0, help="Optional cap on extracted declarations per run")
     parser.add_argument("--batch-size", type=int, default=32, help="Modules per lean invocation (default 32)")
+    parser.add_argument("--workers", type=int, default=4, help="Parallel extractor worker processes for pool/core sweeps (default 4)")
+    parser.add_argument("--no-atomic", action="store_true", help="Mutate existing DB in-place on --append instead of atomic copy-on-write os.replace")
     args = parser.parse_args(argv)
 
     lean_bin_opt = Path(args.lean_bin).resolve() if args.lean_bin else None
     sysroot_opt = Path(args.sysroot).resolve() if args.sysroot else None
+    atomic_swap = not bool(args.no_atomic)
+    pkg_list = [p.strip() for p in (args.packages or "").split(",") if p.strip()] or None
+
+    if args.from_gcs_pools:
+        res = index_gcs_t0_pools(
+            args.from_gcs_pools,
+            Path(args.output),
+            platform_tag=args.platform or None,
+            toolchain_filter=args.toolchain,
+            include_core=not args.no_lean_core,
+            include_mathlib=not args.no_mathlib,
+            include_cslib=not args.no_cslib,
+            max_mathlib_pools=args.max_mathlib_pools,
+            max_cslib_pools=args.max_cslib_pools,
+            packages=pkg_list or DEFAULT_MATHLIB_POOL_PACKAGES,
+            work_dir=args.work_dir or None,
+            append=args.append,
+            atomic=atomic_swap,
+            workers=args.workers,
+            batch_size=args.batch_size,
+            max_decls=args.max_decls,
+            lean_bin=lean_bin_opt,
+            sysroot=sysroot_opt,
+        )
+        print(json.dumps(res, indent=2))
+        return 0 if res.get("ok") else 1
+
+    if args.from_t0_pools:
+        from gigalean.t0_corpus import resolve_t0_receipts_db_path
+        from gigalean.t0_pools import resolve_t0_pools_dir
+
+        t0_p = Path(args.t0_db).resolve() if args.t0_db else resolve_t0_receipts_db_path(REPO_ROOT)
+        pools_p = Path(args.pools_dir).resolve() if args.pools_dir else resolve_t0_pools_dir(REPO_ROOT)
+        res = index_ready_t0_pools(
+            t0_p,
+            pools_p,
+            Path(args.output),
+            include_core=not args.no_lean_core,
+            include_mathlib=not args.no_mathlib,
+            include_cslib=not args.no_cslib,
+            max_mathlib_pools=args.max_mathlib_pools,
+            max_cslib_pools=args.max_cslib_pools,
+            toolchain_filter=args.toolchain,
+            packages=pkg_list or DEFAULT_MATHLIB_POOL_PACKAGES,
+            append=args.append,
+            atomic=atomic_swap,
+            workers=args.workers,
+            batch_size=args.batch_size,
+            max_decls=args.max_decls,
+            lean_bin=lean_bin_opt,
+            sysroot=sysroot_opt,
+        )
+        print(json.dumps(res, indent=2))
+        return 0 if res.get("ok") else 1
+
+    if args.lean_core:
+        res = index_lean_core_compiled_types(
+            Path(args.output),
+            repo=args.repo or "leanprover/lean4",
+            toolchain=args.toolchain,
+            modules=list(args.module) or None,
+            append=args.append,
+            atomic=atomic_swap,
+            workers=args.workers,
+            batch_size=args.batch_size,
+            max_decls=args.max_decls,
+            lean_bin=lean_bin_opt,
+            sysroot=sysroot_opt,
+        )
+        print(json.dumps(res, indent=2))
+        return 0 if res.get("ok") else 1
+
+    if args.mathlib_pool:
+        res = index_lake_pool_compiled_types(
+            Path(args.mathlib_pool),
+            Path(args.output),
+            packages=pkg_list or DEFAULT_MATHLIB_POOL_PACKAGES,
+            repo=args.repo,
+            commit_sha=args.commit,
+            toolchain=args.toolchain,
+            modules=list(args.module) or None,
+            module_prefix=args.module_prefix,
+            append=args.append,
+            atomic=atomic_swap,
+            include_deps=args.include_deps,
+            max_decls=args.max_decls,
+            batch_size=args.batch_size,
+            workers=args.workers,
+            lean_bin=lean_bin_opt,
+            sysroot=sysroot_opt,
+        )
+        print(json.dumps(res, indent=2))
+        return 0 if res.get("ok") else 1
 
     if args.cslib_pool:
         res = index_cslib_pool_compiled_types(
@@ -96,9 +209,11 @@ def main(argv: list[str] | None = None) -> int:
             modules=list(args.module) or None,
             module_prefix=args.module_prefix or "Cslib",
             append=args.append,
+            atomic=atomic_swap,
             include_deps=args.include_deps,
             max_decls=args.max_decls,
             batch_size=args.batch_size,
+            workers=args.workers,
             lean_bin=lean_bin_opt,
             sysroot=sysroot_opt,
         )
@@ -179,7 +294,7 @@ def main(argv: list[str] | None = None) -> int:
 
     out_path = Path(args.output).resolve()
     if args.append:
-        meta = upsert_compiled_records(out_path, records)
+        meta = upsert_compiled_records_atomic(out_path, records) if atomic_swap else upsert_compiled_records(out_path, records)
     else:
         meta = build_compiled_types_db(out_path, records)
     print(json.dumps({"ok": True, "output": str(out_path), **meta}, indent=2))
