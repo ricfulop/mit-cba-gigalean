@@ -74,7 +74,7 @@ T0_RECEIPTS_SCHEMA_VERSION = 1
 
 # Bump whenever a systemic verifier/pool-seeding fix ships so previously failed
 # `(repo, project_root, head_sha)` runs automatically re-enter the queue once.
-T0_VERIFIER_STRATEGY_VERSION = "v11-rofs-direct-lean-toml-manifest"
+T0_VERIFIER_STRATEGY_VERSION = "v12-direct-units-dots-batch-rofs-submodules"
 DEFAULT_FAILED_RETRY_HOURS = 168.0
 DEFAULT_GIANT_PROJECT_FILE_THRESHOLD = 2000
 DEFAULT_LANE2_BUILD_CHUNK_SIZE = 128
@@ -489,6 +489,88 @@ def _project_uses_cslib(proj_dir: Path, proj_meta: dict[str, Any], files: list[d
         except OSError:
             pass
     return False
+
+
+def _resolve_in_repo_path_mathlib_rev(proj_dir: Path, repo_root: Path) -> str | None:
+    """Resolve 1-hop `mathlib_rev` from an in-repo sibling path dep or shared `packagesDir` owner.
+
+    Handles monorepos (e.g. `anthropics/crypto-notes/notes/000126/lean`) whose `packagesDir` or
+    `type == "path"` dependency points to a sibling note (e.g. `../../000017-...`) that pins the
+    shared `mathlib_rev` in its `lake-manifest.json`.
+    """
+    from .t0_pools import resolve_project_packages_dir
+
+    proj_p = Path(proj_dir).resolve()
+    repo_p = Path(repo_root).resolve()
+    candidate_dirs: list[Path] = []
+    seen_dirs: set[Path] = {proj_p}
+
+    def _add_cand(p: Path) -> None:
+        try:
+            res = p.resolve()
+        except OSError:
+            return
+        if res not in seen_dirs and res.is_dir() and res.is_relative_to(repo_p):
+            seen_dirs.add(res)
+            candidate_dirs.append(res)
+
+    # 1. Shared parent `packagesDir` owner (e.g. `../../000017-.../.lake/packages` -> `../../000017-...`)
+    try:
+        pkgs_p = resolve_project_packages_dir(proj_p, repo_root=repo_p)
+        if pkgs_p.name == "packages" and pkgs_p.parent.name == ".lake":
+            _add_cand(pkgs_p.parent.parent)
+    except Exception:
+        pass
+
+    # 2. 1-hop `type == "path"` deps in `lake-manifest.json`
+    m_path = proj_p / "lake-manifest.json"
+    if m_path.is_file():
+        try:
+            mdoc = json.loads(m_path.read_text(encoding="utf-8"))
+        except Exception:
+            mdoc = None
+        if isinstance(mdoc, dict) and isinstance(mdoc.get("packages"), list):
+            for item in mdoc.get("packages") or []:
+                if not isinstance(item, dict):
+                    continue
+                pkg = item.get("path") if isinstance(item.get("path"), dict) else item
+                if not isinstance(pkg, dict):
+                    continue
+                pt = str(pkg.get("type") or item.get("type") or "").strip().lower()
+                raw_d = str(pkg.get("dir") or "").strip()
+                if pt == "path" and raw_d:
+                    _add_cand(proj_p / raw_d)
+
+    # 3. 1-hop `[[require]]` `path = "..."` entries in `lakefile.toml`
+    toml_p = proj_p / "lakefile.toml"
+    if toml_p.is_file():
+        try:
+            tdoc = tomllib.loads(toml_p.read_text(encoding="utf-8", errors="replace"))
+        except Exception:
+            tdoc = None
+        if isinstance(tdoc, dict):
+            reqs = tdoc.get("require")
+            if isinstance(reqs, dict):
+                reqs = [reqs]
+            if isinstance(reqs, list):
+                for req in reqs:
+                    if isinstance(req, dict):
+                        rp = str(req.get("path") or "").strip()
+                        if rp:
+                            _add_cand(proj_p / rp)
+
+    for cdir in candidate_dirs:
+        cm = cdir / "lake-manifest.json"
+        if not cm.is_file():
+            continue
+        try:
+            parsed = parse_lake_manifest(cm.read_text(encoding="utf-8", errors="replace"))
+            mrev = str(parsed.get("mathlib_rev") or "").strip()
+            if mrev:
+                return mrev
+        except OSError:
+            continue
+    return None
 
 
 def _project_uses_mathlib(proj_dir: Path, proj_meta: dict[str, Any], files: list[dict[str, Any]]) -> bool:
@@ -4703,6 +4785,11 @@ def verify_lake_project_t0(
     effective_crev: str | None = None if is_self_cslib else _extract_project_cslib_rev(proj_dir, proj_meta)
     uses_cslib = (not is_self_cslib) and _project_uses_cslib(proj_dir, proj_meta, proj_files)
     effective_mrev: str | None = mrev
+    if not effective_mrev and not is_self_mathlib:
+        inherited_mrev = _resolve_in_repo_path_mathlib_rev(proj_dir, root_p)
+        if inherited_mrev:
+            effective_mrev = inherited_mrev
+            uses_mathlib = True
     pkey = make_pool_key(tc_norm, effective_mrev)
     lane = "lane2_cslib" if uses_cslib else ("lane2_mathlib" if uses_mathlib else "lane1_lake")
 
@@ -7130,11 +7217,12 @@ def verify_lake_project_t0(
 
         # Lane 1 (`turbo-lean ci-verify`): safely pre-fetch non-Mathlib pinned manifest packages
         # and safe in-repo ../ sibling paths before entering offline bwrap.
-        from .t0_pools import prefetch_manifest_packages
+        from .t0_pools import prefetch_manifest_packages, resolve_t0_pkg_cache_dir
 
         prefetch_manifest_packages(
             proj_dir,
             root_p,
+            pkg_cache_dir=resolve_t0_pkg_cache_dir(pools_dir),
             link_mode="hardlink",
             timeout_s=min(120.0, timeout_s),
         )
