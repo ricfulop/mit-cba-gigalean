@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `22f4abad8e4d4884ff57b74f8707f2e1482b23c9`
 - **Formal Proof Files:** `1` (out of `85` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/beautyofhelin__percolator-watch.jsonl.gz` (164 B)
-- **Upstream Git Size:** `7.06 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T06:37:33Z`
+- **Upstream Git Size:** `7.41 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T07:07:10Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

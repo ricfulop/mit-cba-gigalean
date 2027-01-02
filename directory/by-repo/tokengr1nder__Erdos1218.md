@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/tokengr1nder/Erdos1218
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e7e6933694cef66385c7befafb20b86648aadca8`
+- **Pinned Commit (`main`):** `ff9e009aad735ac2d501f5f24bcc73c38cf14235`
 - **Formal Proof Files:** `2` (out of `18` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tokengr1nder__Erdos1218.jsonl.gz` (165 B)
 - **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
@@ -27,5 +27,5 @@ python3 scripts/gigalean.py fetch tokengr1nder/Erdos1218 --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `number-theory`: [`Challenge.lean`](https://github.com/tokengr1nder/Erdos1218/blob/e7e6933694cef66385c7befafb20b86648aadca8/Challenge.lean)
-- `number-theory`: [`Erdos1218Proof.lean`](https://github.com/tokengr1nder/Erdos1218/blob/e7e6933694cef66385c7befafb20b86648aadca8/Erdos1218Proof.lean)
+- `number-theory`: [`Challenge.lean`](https://github.com/tokengr1nder/Erdos1218/blob/ff9e009aad735ac2d501f5f24bcc73c38cf14235/Challenge.lean)
+- `number-theory`: [`Erdos1218Proof.lean`](https://github.com/tokengr1nder/Erdos1218/blob/ff9e009aad735ac2d501f5f24bcc73c38cf14235/Erdos1218Proof.lean)
