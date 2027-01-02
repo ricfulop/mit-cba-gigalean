@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/AHMADALIPARR/sovereign-finance
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `03b49174e9193ef97ee673d3d73f7d5107d7110b`
+- **Pinned Commit (`main`):** `a58f8caecbbcf3b8b844d9302bacf7feb1401e6a`
 - **Formal Proof Files:** `74` (out of `1,530` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AHMADALIPARR__sovereign-finance.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `10.46 MB` | **Stars:** `1` | **License:** `AGPL-3.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2027-01-02T01:13:51Z`
+- **Upstream Git Size:** `10.86 MB` | **Stars:** `1` | **License:** `AGPL-3.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2027-01-02T04:20:22Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -46,19 +46,19 @@ python3 scripts/gigalean.py fetch AHMADALIPARR/sovereign-finance --dest .cache/c
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`hkdsl/ParrFolioAlgebra.lean`](https://github.com/AHMADALIPARR/sovereign-finance/blob/03b49174e9193ef97ee673d3d73f7d5107d7110b/hkdsl/ParrFolioAlgebra.lean)
-- `algebra`: [`hkdsl/ParrFolioAlgebraModel.lean`](https://github.com/AHMADALIPARR/sovereign-finance/blob/03b49174e9193ef97ee673d3d73f7d5107d7110b/hkdsl/ParrFolioAlgebraModel.lean)
-- `computer-science-verification`: [`qc-debt-compiler/generated/AlgCRing.lean`](https://github.com/AHMADALIPARR/sovereign-finance/blob/03b49174e9193ef97ee673d3d73f7d5107d7110b/qc-debt-compiler/generated/AlgCRing.lean)
-- `computer-science-verification`: [`qc-debt-compiler/generated/QCCircuitUnitary.lean`](https://github.com/AHMADALIPARR/sovereign-finance/blob/03b49174e9193ef97ee673d3d73f7d5107d7110b/qc-debt-compiler/generated/QCCircuitUnitary.lean)
-- `computer-science-verification`: [`qc-debt-compiler/generated/QCDebtBatch001.lean`](https://github.com/AHMADALIPARR/sovereign-finance/blob/03b49174e9193ef97ee673d3d73f7d5107d7110b/qc-debt-compiler/generated/QCDebtBatch001.lean)
-- `hardware-circuits-zk`: [`treasury/zk/upstream-lean/BridgeCorrectness.lean`](https://github.com/AHMADALIPARR/sovereign-finance/blob/03b49174e9193ef97ee673d3d73f7d5107d7110b/treasury/zk/upstream-lean/BridgeCorrectness.lean)
-- `hardware-circuits-zk`: [`treasury/zk/upstream-lean/WorkflowStream.lean`](https://github.com/AHMADALIPARR/sovereign-finance/blob/03b49174e9193ef97ee673d3d73f7d5107d7110b/treasury/zk/upstream-lean/WorkflowStream.lean)
-- `number-theory`: [`hkdsl/PrimeSeal32Cert.lean`](https://github.com/AHMADALIPARR/sovereign-finance/blob/03b49174e9193ef97ee673d3d73f7d5107d7110b/hkdsl/PrimeSeal32Cert.lean)
-- `number-theory`: [`hkdsl/RiemannHypothesisDebt.lean`](https://github.com/AHMADALIPARR/sovereign-finance/blob/03b49174e9193ef97ee673d3d73f7d5107d7110b/hkdsl/RiemannHypothesisDebt.lean)
-- `probability-statistics`: [`audit/MythosDebtRecovery.lean`](https://github.com/AHMADALIPARR/sovereign-finance/blob/03b49174e9193ef97ee673d3d73f7d5107d7110b/audit/MythosDebtRecovery.lean)
-- `probability-statistics`: [`audit/ProofDebtAudit.lean`](https://github.com/AHMADALIPARR/sovereign-finance/blob/03b49174e9193ef97ee673d3d73f7d5107d7110b/audit/ProofDebtAudit.lean)
-- `probability-statistics`: [`hkdsl/BooleE7GKN.lean`](https://github.com/AHMADALIPARR/sovereign-finance/blob/03b49174e9193ef97ee673d3d73f7d5107d7110b/hkdsl/BooleE7GKN.lean)
-- `tactics-meta-infrastructure`: [`lean/BlackScholes.lean`](https://github.com/AHMADALIPARR/sovereign-finance/blob/03b49174e9193ef97ee673d3d73f7d5107d7110b/lean/BlackScholes.lean)
-- `tactics-meta-infrastructure`: [`lean/ConvexPortfolio.lean`](https://github.com/AHMADALIPARR/sovereign-finance/blob/03b49174e9193ef97ee673d3d73f7d5107d7110b/lean/ConvexPortfolio.lean)
-- `tactics-meta-infrastructure`: [`lean/DDProofs.lean`](https://github.com/AHMADALIPARR/sovereign-finance/blob/03b49174e9193ef97ee673d3d73f7d5107d7110b/lean/DDProofs.lean)
-- `theoretical-physics-quantum-gravity`: [`hkdsl/QuantumCircuitDebt.lean`](https://github.com/AHMADALIPARR/sovereign-finance/blob/03b49174e9193ef97ee673d3d73f7d5107d7110b/hkdsl/QuantumCircuitDebt.lean)
+- `algebra`: [`hkdsl/ParrFolioAlgebra.lean`](https://github.com/AHMADALIPARR/sovereign-finance/blob/a58f8caecbbcf3b8b844d9302bacf7feb1401e6a/hkdsl/ParrFolioAlgebra.lean)
+- `algebra`: [`hkdsl/ParrFolioAlgebraModel.lean`](https://github.com/AHMADALIPARR/sovereign-finance/blob/a58f8caecbbcf3b8b844d9302bacf7feb1401e6a/hkdsl/ParrFolioAlgebraModel.lean)
+- `computer-science-verification`: [`qc-debt-compiler/generated/AlgCRing.lean`](https://github.com/AHMADALIPARR/sovereign-finance/blob/a58f8caecbbcf3b8b844d9302bacf7feb1401e6a/qc-debt-compiler/generated/AlgCRing.lean)
+- `computer-science-verification`: [`qc-debt-compiler/generated/QCCircuitUnitary.lean`](https://github.com/AHMADALIPARR/sovereign-finance/blob/a58f8caecbbcf3b8b844d9302bacf7feb1401e6a/qc-debt-compiler/generated/QCCircuitUnitary.lean)
+- `computer-science-verification`: [`qc-debt-compiler/generated/QCDebtBatch001.lean`](https://github.com/AHMADALIPARR/sovereign-finance/blob/a58f8caecbbcf3b8b844d9302bacf7feb1401e6a/qc-debt-compiler/generated/QCDebtBatch001.lean)
+- `hardware-circuits-zk`: [`treasury/zk/upstream-lean/BridgeCorrectness.lean`](https://github.com/AHMADALIPARR/sovereign-finance/blob/a58f8caecbbcf3b8b844d9302bacf7feb1401e6a/treasury/zk/upstream-lean/BridgeCorrectness.lean)
+- `hardware-circuits-zk`: [`treasury/zk/upstream-lean/WorkflowStream.lean`](https://github.com/AHMADALIPARR/sovereign-finance/blob/a58f8caecbbcf3b8b844d9302bacf7feb1401e6a/treasury/zk/upstream-lean/WorkflowStream.lean)
+- `number-theory`: [`hkdsl/PrimeSeal32Cert.lean`](https://github.com/AHMADALIPARR/sovereign-finance/blob/a58f8caecbbcf3b8b844d9302bacf7feb1401e6a/hkdsl/PrimeSeal32Cert.lean)
+- `number-theory`: [`hkdsl/RiemannHypothesisDebt.lean`](https://github.com/AHMADALIPARR/sovereign-finance/blob/a58f8caecbbcf3b8b844d9302bacf7feb1401e6a/hkdsl/RiemannHypothesisDebt.lean)
+- `probability-statistics`: [`audit/MythosDebtRecovery.lean`](https://github.com/AHMADALIPARR/sovereign-finance/blob/a58f8caecbbcf3b8b844d9302bacf7feb1401e6a/audit/MythosDebtRecovery.lean)
+- `probability-statistics`: [`audit/ProofDebtAudit.lean`](https://github.com/AHMADALIPARR/sovereign-finance/blob/a58f8caecbbcf3b8b844d9302bacf7feb1401e6a/audit/ProofDebtAudit.lean)
+- `probability-statistics`: [`hkdsl/BooleE7GKN.lean`](https://github.com/AHMADALIPARR/sovereign-finance/blob/a58f8caecbbcf3b8b844d9302bacf7feb1401e6a/hkdsl/BooleE7GKN.lean)
+- `tactics-meta-infrastructure`: [`lean/BlackScholes.lean`](https://github.com/AHMADALIPARR/sovereign-finance/blob/a58f8caecbbcf3b8b844d9302bacf7feb1401e6a/lean/BlackScholes.lean)
+- `tactics-meta-infrastructure`: [`lean/ConvexPortfolio.lean`](https://github.com/AHMADALIPARR/sovereign-finance/blob/a58f8caecbbcf3b8b844d9302bacf7feb1401e6a/lean/ConvexPortfolio.lean)
+- `tactics-meta-infrastructure`: [`lean/DDProofs.lean`](https://github.com/AHMADALIPARR/sovereign-finance/blob/a58f8caecbbcf3b8b844d9302bacf7feb1401e6a/lean/DDProofs.lean)
+- `theoretical-physics-quantum-gravity`: [`hkdsl/QuantumCircuitDebt.lean`](https://github.com/AHMADALIPARR/sovereign-finance/blob/a58f8caecbbcf3b8b844d9302bacf7feb1401e6a/hkdsl/QuantumCircuitDebt.lean)

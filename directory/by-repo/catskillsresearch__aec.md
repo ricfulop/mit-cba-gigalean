@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `80cf75bbe58992e0012009eb32d23811a774b71a`
 - **Formal Proof Files:** `519` (out of `898` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/catskillsresearch__aec.jsonl.gz` (6.3 KB)
-- **Upstream Git Size:** `115.58 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `128.67 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `2027-01-02T00:44:48Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Eventual categoricity for abstract elementary classes in Lean 4.
 

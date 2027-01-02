@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `13bff350c942e5f464216c6cbe6e69c0527fa1f6`
 - **Formal Proof Files:** `3,159` (out of `11,469` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hypatiaa__FVLT.jsonl.gz` (39.7 KB)
-- **Upstream Git Size:** `139.16 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-01T21:34:14Z`
+- **Upstream Git Size:** `139.40 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T04:36:41Z`
 - **Notes:** FVLT (Robin Miller, Apache-2.0): arithmetic Fourier analysis, Mobius shell matching, Fock/Virasoro Lean 4 formalizations (~2,003 .lean files), deterministic Lean-to-English reader, and 34-tool FVLT Fourier MCP toolkit.
 
 ## Agent Commands

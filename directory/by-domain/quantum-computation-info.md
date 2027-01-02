@@ -2,8 +2,8 @@
 
 Quantum circuits, quantum information theory, quantum error correction, and quantum algorithms.
 
-- **Total Formal Files:** `64,573`
-- **Contributing Repositories:** `375`
+- **Total Formal Files:** `64,675`
+- **Contributing Repositories:** `384`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain quantum-computation-info`
 
 ## Contributing Repositories
@@ -13,7 +13,7 @@ Quantum circuits, quantum information theory, quantum error correction, and quan
 | [`QudeLeap/Lean-QuantumAlg`](../by-repo/QudeLeap__Lean-QuantumAlg.md) | 9,026 | 9,026 | `0ba5afae` |
 | [`LionSR/FTQCLean`](../by-repo/LionSR__FTQCLean.md) | 5,690 | 8,460 | `a0dbc0d3` |
 | [`LionSR/QICLean`](../by-repo/LionSR__QICLean.md) | 3,490 | 3,490 | `807eddf2` |
-| [`yezhuoyang/FormalRV`](../by-repo/yezhuoyang__FormalRV.md) | 3,134 | 4,797 | `b050f491` |
+| [`yezhuoyang/FormalRV`](../by-repo/yezhuoyang__FormalRV.md) | 3,134 | 4,797 | `9e3ef2a0` |
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 1,921 | 337,495 | `aabc7405` |
 | [`VerifiedQC/ForShor`](../by-repo/VerifiedQC__ForShor.md) | 1,789 | 2,071 | `247c2a7d` |
 | [`AmiyaRabbit123/bloch-constant-458`](../by-repo/AmiyaRabbit123__bloch-constant-458.md) | 1,598 | 1,602 | `00f1e918` |

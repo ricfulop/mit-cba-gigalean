@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `0a1e5e2768809a8a5a006a3ad747d6d9ab039a47`
 - **Formal Proof Files:** `2,897` (out of `40,855` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ethereum__EthLib.jsonl.gz` (31.5 KB)
-- **Upstream Git Size:** `313.25 MB` | **Stars:** `153` | **License:** `CC0-1.0`
+- **Upstream Git Size:** `314.12 MB` | **Stars:** `153` | **License:** `CC0-1.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-02T01:03:28Z`
 - **Notes:** Formally verified Ethereum protocol primitives written in Lean 4.
 

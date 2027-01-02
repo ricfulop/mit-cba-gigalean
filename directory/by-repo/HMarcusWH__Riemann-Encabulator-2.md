@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `516c0ddca8cbd3c64a26b61930420b1e7869f54f`
 - **Formal Proof Files:** `126` (out of `4,409` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/HMarcusWH__Riemann-Encabulator-2.jsonl.gz` (2.0 KB)
-- **Upstream Git Size:** `28.10 MB` | **Stars:** `22` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `28.12 MB` | **Stars:** `22` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T01:05:26Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

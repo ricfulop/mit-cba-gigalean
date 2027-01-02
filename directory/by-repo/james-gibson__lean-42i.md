@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f9b63f1851a98f0f6b16df2d51dfd4a5492ad3b1`
 - **Formal Proof Files:** `96` (out of `142` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/james-gibson__lean-42i.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `1.20 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T23:59:31Z`
+- **Upstream Git Size:** `1.32 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T04:55:55Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

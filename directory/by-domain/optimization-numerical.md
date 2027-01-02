@@ -2,8 +2,8 @@
 
 Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scientific computing.
 
-- **Total Formal Files:** `121,829`
-- **Contributing Repositories:** `1447`
+- **Total Formal Files:** `128,201`
+- **Contributing Repositories:** `1499`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain optimization-numerical`
 
 ## Contributing Repositories
@@ -17,18 +17,18 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | [`eunomia-bpf/bpf-benchmark`](../by-repo/eunomia-bpf__bpf-benchmark.md) | 3,695 | 4,160 | `afe91f58` |
 | [`crowdsharp/slices`](../by-repo/crowdsharp__slices.md) | 3,356 | 95,637 | `9a9dc14e` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 3,175 | 43,617 | `8391c739` |
+| [`mattrobball/cubic-fourfold`](../by-repo/mattrobball__cubic-fourfold.md) | 3,170 | 38,567 | `64b0d096` |
 | [`MColbrook/NLA-formal-verification-20-problems`](../by-repo/MColbrook__NLA-formal-verification-20-problems.md) | 3,058 | 4,498 | `d46c1b54` |
 | [`DakeBU/Auto-Bandit-RL-Proof-In-Sleep`](../by-repo/DakeBU__Auto-Bandit-RL-Proof-In-Sleep.md) | 2,660 | 3,184 | `1d3e7832` |
+| [`optpku/ReasLib`](../by-repo/optpku__ReasLib.md) | 2,464 | 14,955 | `7d0275b6` |
 | [`MColbrook/forsythe-restarted-cg`](../by-repo/MColbrook__forsythe-restarted-cg.md) | 2,359 | 3,008 | `ad74ad80` |
 | [`formal-math-library/quantum-topology`](../by-repo/formal-math-library__quantum-topology.md) | 2,252 | 356,344 | `cc485809` |
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 2,127 | 38,418 | `35194a3e` |
 | [`alvnukov/idt-lang`](../by-repo/alvnukov__idt-lang.md) | 2,093 | 2,456 | `2f4ae39d` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,805 | 138,695 | `8f925f38` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,792 | 175,187 | `7cbf7a0c` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,788 | 125,647 | `174604de` |
 | [`exaspec/leanexe`](../by-repo/exaspec__leanexe.md) | 1,761 | 6,678 | `618aaadc` |
 | [`lean-dojo/FloatLib`](../by-repo/lean-dojo__FloatLib.md) | 1,732 | 2,380 | `fdbbf094` |
-| [`latticedefect/rh-lean`](../by-repo/latticedefect__rh-lean.md) | 1,598 | 138,424 | `d73f1510` |
-| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 1,267 | 116,469 | `97ec02d0` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -39,7 +39,9 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | `P11-ccv-palomar` | 3,864 |
 | `kprog` | 3,695 |
 | `formal-papers` | 3,175 |
+| `HodgeAtoms` | 3,170 |
 | `openai` | 2,656 |
+| `ReasLib` | 2,464 |
 | `projects` | 2,256 |
 | `resolutionOfSingularities` | 2,127 |
 | `Optimization` | 1,881 |
@@ -51,8 +53,6 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | `Experiments` | 1,625 |
 | `Development` | 1,536 |
 | `FloatLib` | 1,535 |
-| `BanditRLProof` | 1,532 |
-| `NLA` | 1,475 |
 
 ## Sample Indexed Modules
 

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/miolini/tlean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `31eebad4b8a91f7206659acd5edab93cfe4c9923`
+- **Pinned Commit (`main`):** `c3bc312590d8103703e76b01e43a1f155d3e2890`
 - **Formal Proof Files:** `850` (out of `1,115` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/miolini__tlean.jsonl.gz` (8.1 KB)
-- **Upstream Git Size:** `8.28 MB` | **Stars:** `47` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2027-01-01T23:23:09Z`
+- **Upstream Git Size:** `9.77 MB` | **Stars:** `47` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2027-01-02T05:39:54Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -41,21 +41,21 @@ python3 scripts/gigalean.py fetch miolini/tlean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`tests/imports/applied_field.lean`](https://github.com/miolini/tlean/blob/31eebad4b8a91f7206659acd5edab93cfe4c9923/tests/imports/applied_field.lean)
-- `algebra`: [`tests/imports/applied_field_bad.lean`](https://github.com/miolini/tlean/blob/31eebad4b8a91f7206659acd5edab93cfe4c9923/tests/imports/applied_field_bad.lean)
-- `algebra`: [`tests/imports/ext_group.lean`](https://github.com/miolini/tlean/blob/31eebad4b8a91f7206659acd5edab93cfe4c9923/tests/imports/ext_group.lean)
-- `analysis`: [`tests/imports/modeq_operator.lean`](https://github.com/miolini/tlean/blob/31eebad4b8a91f7206659acd5edab93cfe4c9923/tests/imports/modeq_operator.lean)
-- `analysis`: [`tests/imports/modeq_operator_bad.lean`](https://github.com/miolini/tlean/blob/31eebad4b8a91f7206659acd5edab93cfe4c9923/tests/imports/modeq_operator_bad.lean)
-- `computer-science-verification`: [`tests/imports/lambda_domain.lean`](https://github.com/miolini/tlean/blob/31eebad4b8a91f7206659acd5edab93cfe4c9923/tests/imports/lambda_domain.lean)
-- `computer-science-verification`: [`tests/imports/lambda_domain_bad.lean`](https://github.com/miolini/tlean/blob/31eebad4b8a91f7206659acd5edab93cfe4c9923/tests/imports/lambda_domain_bad.lean)
-- `information-game-theory`: [`tests/imports/cast_arrow.lean`](https://github.com/miolini/tlean/blob/31eebad4b8a91f7206659acd5edab93cfe4c9923/tests/imports/cast_arrow.lean)
-- `number-theory`: [`tests/imports/modular_unit.lean`](https://github.com/miolini/tlean/blob/31eebad4b8a91f7206659acd5edab93cfe4c9923/tests/imports/modular_unit.lean)
-- `number-theory`: [`tests/imports/modular_unit_bad.lean`](https://github.com/miolini/tlean/blob/31eebad4b8a91f7206659acd5edab93cfe4c9923/tests/imports/modular_unit_bad.lean)
-- `number-theory`: [`tests/negative/bad_riemann_proof.lean`](https://github.com/miolini/tlean/blob/31eebad4b8a91f7206659acd5edab93cfe4c9923/tests/negative/bad_riemann_proof.lean)
-- `tactics-meta-infrastructure`: [`specs/lean/Titanium.lean`](https://github.com/miolini/tlean/blob/31eebad4b8a91f7206659acd5edab93cfe4c9923/specs/lean/Titanium.lean)
-- `tactics-meta-infrastructure`: [`specs/lean/Titanium/Audit.lean`](https://github.com/miolini/tlean/blob/31eebad4b8a91f7206659acd5edab93cfe4c9923/specs/lean/Titanium/Audit.lean)
-- `tactics-meta-infrastructure`: [`specs/lean/Titanium/Codegen/ExportLower.lean`](https://github.com/miolini/tlean/blob/31eebad4b8a91f7206659acd5edab93cfe4c9923/specs/lean/Titanium/Codegen/ExportLower.lean)
-- `tensors-ml-gpu`: [`tests/imports/ImportLib.lean`](https://github.com/miolini/tlean/blob/31eebad4b8a91f7206659acd5edab93cfe4c9923/tests/imports/ImportLib.lean)
-- `tensors-ml-gpu`: [`tests/imports/abs_power.lean`](https://github.com/miolini/tlean/blob/31eebad4b8a91f7206659acd5edab93cfe4c9923/tests/imports/abs_power.lean)
-- `tensors-ml-gpu`: [`tests/imports/abs_power_bad.lean`](https://github.com/miolini/tlean/blob/31eebad4b8a91f7206659acd5edab93cfe4c9923/tests/imports/abs_power_bad.lean)
-- `theoretical-physics-quantum-gravity`: [`tests/positive/binder_diamond_inst.lean`](https://github.com/miolini/tlean/blob/31eebad4b8a91f7206659acd5edab93cfe4c9923/tests/positive/binder_diamond_inst.lean)
+- `algebra`: [`tests/imports/applied_field.lean`](https://github.com/miolini/tlean/blob/c3bc312590d8103703e76b01e43a1f155d3e2890/tests/imports/applied_field.lean)
+- `algebra`: [`tests/imports/applied_field_bad.lean`](https://github.com/miolini/tlean/blob/c3bc312590d8103703e76b01e43a1f155d3e2890/tests/imports/applied_field_bad.lean)
+- `algebra`: [`tests/imports/ext_group.lean`](https://github.com/miolini/tlean/blob/c3bc312590d8103703e76b01e43a1f155d3e2890/tests/imports/ext_group.lean)
+- `analysis`: [`tests/imports/modeq_operator.lean`](https://github.com/miolini/tlean/blob/c3bc312590d8103703e76b01e43a1f155d3e2890/tests/imports/modeq_operator.lean)
+- `analysis`: [`tests/imports/modeq_operator_bad.lean`](https://github.com/miolini/tlean/blob/c3bc312590d8103703e76b01e43a1f155d3e2890/tests/imports/modeq_operator_bad.lean)
+- `computer-science-verification`: [`tests/imports/lambda_domain.lean`](https://github.com/miolini/tlean/blob/c3bc312590d8103703e76b01e43a1f155d3e2890/tests/imports/lambda_domain.lean)
+- `computer-science-verification`: [`tests/imports/lambda_domain_bad.lean`](https://github.com/miolini/tlean/blob/c3bc312590d8103703e76b01e43a1f155d3e2890/tests/imports/lambda_domain_bad.lean)
+- `information-game-theory`: [`tests/imports/cast_arrow.lean`](https://github.com/miolini/tlean/blob/c3bc312590d8103703e76b01e43a1f155d3e2890/tests/imports/cast_arrow.lean)
+- `number-theory`: [`tests/imports/modular_unit.lean`](https://github.com/miolini/tlean/blob/c3bc312590d8103703e76b01e43a1f155d3e2890/tests/imports/modular_unit.lean)
+- `number-theory`: [`tests/imports/modular_unit_bad.lean`](https://github.com/miolini/tlean/blob/c3bc312590d8103703e76b01e43a1f155d3e2890/tests/imports/modular_unit_bad.lean)
+- `number-theory`: [`tests/negative/bad_riemann_proof.lean`](https://github.com/miolini/tlean/blob/c3bc312590d8103703e76b01e43a1f155d3e2890/tests/negative/bad_riemann_proof.lean)
+- `tactics-meta-infrastructure`: [`specs/lean/Titanium.lean`](https://github.com/miolini/tlean/blob/c3bc312590d8103703e76b01e43a1f155d3e2890/specs/lean/Titanium.lean)
+- `tactics-meta-infrastructure`: [`specs/lean/Titanium/Audit.lean`](https://github.com/miolini/tlean/blob/c3bc312590d8103703e76b01e43a1f155d3e2890/specs/lean/Titanium/Audit.lean)
+- `tactics-meta-infrastructure`: [`specs/lean/Titanium/Codegen/ExportLower.lean`](https://github.com/miolini/tlean/blob/c3bc312590d8103703e76b01e43a1f155d3e2890/specs/lean/Titanium/Codegen/ExportLower.lean)
+- `tensors-ml-gpu`: [`tests/imports/ImportLib.lean`](https://github.com/miolini/tlean/blob/c3bc312590d8103703e76b01e43a1f155d3e2890/tests/imports/ImportLib.lean)
+- `tensors-ml-gpu`: [`tests/imports/abs_power.lean`](https://github.com/miolini/tlean/blob/c3bc312590d8103703e76b01e43a1f155d3e2890/tests/imports/abs_power.lean)
+- `tensors-ml-gpu`: [`tests/imports/abs_power_bad.lean`](https://github.com/miolini/tlean/blob/c3bc312590d8103703e76b01e43a1f155d3e2890/tests/imports/abs_power_bad.lean)
+- `theoretical-physics-quantum-gravity`: [`tests/positive/binder_diamond_inst.lean`](https://github.com/miolini/tlean/blob/c3bc312590d8103703e76b01e43a1f155d3e2890/tests/positive/binder_diamond_inst.lean)

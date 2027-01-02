@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `dc1d3820af6e443c09bd1177ec3e409cf0640d5c`
 - **Formal Proof Files:** `218` (out of `238` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/or4nge19__SpinGlass.jsonl.gz` (3.2 KB)
-- **Upstream Git Size:** `3.14 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2027-01-02T00:51:54Z`
+- **Upstream Git Size:** `3.65 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2027-01-02T05:53:39Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

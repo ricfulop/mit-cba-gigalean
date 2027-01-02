@@ -2,8 +2,8 @@
 
 Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer duality.
 
-- **Total Formal Files:** `62,080`
-- **Contributing Repositories:** `1162`
+- **Total Formal Files:** `63,451`
+- **Contributing Repositories:** `1207`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain information-game-theory`
 
 ## Contributing Repositories
@@ -24,34 +24,34 @@ Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer 
 | [`deletfsi/c94-online-bin-packing`](../by-repo/deletfsi__c94-online-bin-packing.md) | 842 | 842 | `9f1db7bd` |
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 819 | 337,495 | `aabc7405` |
 | [`anadim/information-theory`](../by-repo/anadim__information-theory.md) | 791 | 847 | `afdd40a1` |
-| [`tomato414941/truth-mines`](../by-repo/tomato414941__truth-mines.md) | 741 | 24,445 | `6a257152` |
+| [`tomato414941/truth-mines`](../by-repo/tomato414941__truth-mines.md) | 741 | 24,510 | `6ed849ae` |
 | [`mathdiscoveries/run-game-on-the-integers`](../by-repo/mathdiscoveries__run-game-on-the-integers.md) | 730 | 735 | `41272dc3` |
-| [`AxelHu/math-research`](../by-repo/AxelHu__math-research.md) | 672 | 14,287 | `03cdba07` |
+| [`AxelHu/math-research`](../by-repo/AxelHu__math-research.md) | 672 | 14,287 | `de090d0e` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 623 | 138,695 | `8f925f38` |
 | [`tokengr1nder/LevineHatGame`](../by-repo/tokengr1nder__LevineHatGame.md) | 617 | 628 | `5e672526` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 591 | 125,647 | `174604de` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
 | `library` | 6,836 |
-| `formal` | 3,280 |
+| `formal` | 3,282 |
 | `CFSG` | 2,329 |
 | `formalization` | 2,141 |
 | `Game` | 1,939 |
-| `InformationTheory` | 1,724 |
+| `InformationTheory` | 1,733 |
 | `ha` | 1,418 |
 | `games` | 1,309 |
 | `paper:openai-math` | 1,205 |
 | `GameTheory` | 1,161 |
-| `tests` | 1,137 |
+| `tests` | 1,138 |
 | `Silmaril` | 993 |
 | `formal-papers` | 987 |
-| `Root` | 912 |
+| `Root` | 922 |
 | `TruthMines` | 741 |
 | `RunGameZ` | 729 |
 | `deletion-channel` | 626 |
 | `Hat720` | 589 |
-| `proofs` | 539 |
+| `proofs` | 542 |
 | `vendor` | 530 |
 
 ## Sample Indexed Modules

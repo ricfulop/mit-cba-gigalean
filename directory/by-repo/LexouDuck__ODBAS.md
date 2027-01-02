@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `28125d443effdf2a8068ed18a9a65f171eef5b17`
 - **Formal Proof Files:** `10,026` (out of `10,173` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LexouDuck__ODBAS.jsonl.gz` (76.6 KB)
-- **Upstream Git Size:** `5.24 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `5.78 MB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T01:07:35Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

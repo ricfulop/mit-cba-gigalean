@@ -2,8 +2,8 @@
 
 - **Upstream URL:** https://github.com/awkronos/navier
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `2f6c2fae0a4c0398b14ec6204ecce4a0e086b671`
-- **Formal Proof Files:** `1,177` (out of `1,437` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `af3054627c9c73950b0a0872939c411fba16c7bb`
+- **Formal Proof Files:** `1,177` (out of `1,438` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/awkronos__navier.jsonl.gz` (14.5 KB)
 - **Upstream Git Size:** `17.83 MB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `2027-01-01T20:58:15Z`
@@ -41,21 +41,21 @@ python3 scripts/gigalean.py fetch awkronos/navier --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`Main.lean`](https://github.com/awkronos/navier/blob/2f6c2fae0a4c0398b14ec6204ecce4a0e086b671/Main.lean)
-- `analysis`: [`Navier.lean`](https://github.com/awkronos/navier/blob/2f6c2fae0a4c0398b14ec6204ecce4a0e086b671/Navier.lean)
-- `analysis`: [`Navier/APIPin.lean`](https://github.com/awkronos/navier/blob/2f6c2fae0a4c0398b14ec6204ecce4a0e086b671/Navier/APIPin.lean)
-- `combinatorics`: [`Navier/Construction/GraphCalculus.lean`](https://github.com/awkronos/navier/blob/2f6c2fae0a4c0398b14ec6204ecce4a0e086b671/Navier/Construction/GraphCalculus.lean)
-- `combinatorics`: [`Navier/Construction/MatchingConeBounds.lean`](https://github.com/awkronos/navier/blob/2f6c2fae0a4c0398b14ec6204ecce4a0e086b671/Navier/Construction/MatchingConeBounds.lean)
-- `combinatorics`: [`Navier/Construction/MatchingDebtBounds.lean`](https://github.com/awkronos/navier/blob/2f6c2fae0a4c0398b14ec6204ecce4a0e086b671/Navier/Construction/MatchingDebtBounds.lean)
-- `number-theory`: [`Navier/Construction/DiophantineGraph.lean`](https://github.com/awkronos/navier/blob/2f6c2fae0a4c0398b14ec6204ecce4a0e086b671/Navier/Construction/DiophantineGraph.lean)
-- `number-theory`: [`Navier/Construction/SquaredPartition.lean`](https://github.com/awkronos/navier/blob/2f6c2fae0a4c0398b14ec6204ecce4a0e086b671/Navier/Construction/SquaredPartition.lean)
-- `number-theory`: [`Navier/TranscendentPrimeMultiplex.lean`](https://github.com/awkronos/navier/blob/2f6c2fae0a4c0398b14ec6204ecce4a0e086b671/Navier/TranscendentPrimeMultiplex.lean)
-- `optimization-numerical`: [`Navier/Construction/EvenSmoothDescent.lean`](https://github.com/awkronos/navier/blob/2f6c2fae0a4c0398b14ec6204ecce4a0e086b671/Navier/Construction/EvenSmoothDescent.lean)
-- `optimization-numerical`: [`Navier/Construction/ParametricEvenDescent.lean`](https://github.com/awkronos/navier/blob/2f6c2fae0a4c0398b14ec6204ecce4a0e086b671/Navier/Construction/ParametricEvenDescent.lean)
-- `optimization-numerical`: [`Navier/Construction/R3/WeightedInterpolation.lean`](https://github.com/awkronos/navier/blob/2f6c2fae0a4c0398b14ec6204ecce4a0e086b671/Navier/Construction/R3/WeightedInterpolation.lean)
-- `probability-statistics`: [`Navier/Construction/ActualGaussianCoverage.lean`](https://github.com/awkronos/navier/blob/2f6c2fae0a4c0398b14ec6204ecce4a0e086b671/Navier/Construction/ActualGaussianCoverage.lean)
-- `probability-statistics`: [`Navier/Construction/ActualParticularGaussian.lean`](https://github.com/awkronos/navier/blob/2f6c2fae0a4c0398b14ec6204ecce4a0e086b671/Navier/Construction/ActualParticularGaussian.lean)
-- `probability-statistics`: [`Navier/Construction/ActualPrimaryCovariance.lean`](https://github.com/awkronos/navier/blob/2f6c2fae0a4c0398b14ec6204ecce4a0e086b671/Navier/Construction/ActualPrimaryCovariance.lean)
-- `tensors-ml-gpu`: [`Navier/Construction/FlatKernelBounds.lean`](https://github.com/awkronos/navier/blob/2f6c2fae0a4c0398b14ec6204ecce4a0e086b671/Navier/Construction/FlatKernelBounds.lean)
-- `tensors-ml-gpu`: [`Navier/Construction/ParametricKernelBounds.lean`](https://github.com/awkronos/navier/blob/2f6c2fae0a4c0398b14ec6204ecce4a0e086b671/Navier/Construction/ParametricKernelBounds.lean)
-- `tensors-ml-gpu`: [`Navier/Construction/R3/PairedKernelBound.lean`](https://github.com/awkronos/navier/blob/2f6c2fae0a4c0398b14ec6204ecce4a0e086b671/Navier/Construction/R3/PairedKernelBound.lean)
+- `analysis`: [`Main.lean`](https://github.com/awkronos/navier/blob/af3054627c9c73950b0a0872939c411fba16c7bb/Main.lean)
+- `analysis`: [`Navier.lean`](https://github.com/awkronos/navier/blob/af3054627c9c73950b0a0872939c411fba16c7bb/Navier.lean)
+- `analysis`: [`Navier/APIPin.lean`](https://github.com/awkronos/navier/blob/af3054627c9c73950b0a0872939c411fba16c7bb/Navier/APIPin.lean)
+- `combinatorics`: [`Navier/Construction/GraphCalculus.lean`](https://github.com/awkronos/navier/blob/af3054627c9c73950b0a0872939c411fba16c7bb/Navier/Construction/GraphCalculus.lean)
+- `combinatorics`: [`Navier/Construction/MatchingConeBounds.lean`](https://github.com/awkronos/navier/blob/af3054627c9c73950b0a0872939c411fba16c7bb/Navier/Construction/MatchingConeBounds.lean)
+- `combinatorics`: [`Navier/Construction/MatchingDebtBounds.lean`](https://github.com/awkronos/navier/blob/af3054627c9c73950b0a0872939c411fba16c7bb/Navier/Construction/MatchingDebtBounds.lean)
+- `number-theory`: [`Navier/Construction/DiophantineGraph.lean`](https://github.com/awkronos/navier/blob/af3054627c9c73950b0a0872939c411fba16c7bb/Navier/Construction/DiophantineGraph.lean)
+- `number-theory`: [`Navier/Construction/SquaredPartition.lean`](https://github.com/awkronos/navier/blob/af3054627c9c73950b0a0872939c411fba16c7bb/Navier/Construction/SquaredPartition.lean)
+- `number-theory`: [`Navier/TranscendentPrimeMultiplex.lean`](https://github.com/awkronos/navier/blob/af3054627c9c73950b0a0872939c411fba16c7bb/Navier/TranscendentPrimeMultiplex.lean)
+- `optimization-numerical`: [`Navier/Construction/EvenSmoothDescent.lean`](https://github.com/awkronos/navier/blob/af3054627c9c73950b0a0872939c411fba16c7bb/Navier/Construction/EvenSmoothDescent.lean)
+- `optimization-numerical`: [`Navier/Construction/ParametricEvenDescent.lean`](https://github.com/awkronos/navier/blob/af3054627c9c73950b0a0872939c411fba16c7bb/Navier/Construction/ParametricEvenDescent.lean)
+- `optimization-numerical`: [`Navier/Construction/R3/WeightedInterpolation.lean`](https://github.com/awkronos/navier/blob/af3054627c9c73950b0a0872939c411fba16c7bb/Navier/Construction/R3/WeightedInterpolation.lean)
+- `probability-statistics`: [`Navier/Construction/ActualGaussianCoverage.lean`](https://github.com/awkronos/navier/blob/af3054627c9c73950b0a0872939c411fba16c7bb/Navier/Construction/ActualGaussianCoverage.lean)
+- `probability-statistics`: [`Navier/Construction/ActualParticularGaussian.lean`](https://github.com/awkronos/navier/blob/af3054627c9c73950b0a0872939c411fba16c7bb/Navier/Construction/ActualParticularGaussian.lean)
+- `probability-statistics`: [`Navier/Construction/ActualPrimaryCovariance.lean`](https://github.com/awkronos/navier/blob/af3054627c9c73950b0a0872939c411fba16c7bb/Navier/Construction/ActualPrimaryCovariance.lean)
+- `tensors-ml-gpu`: [`Navier/Construction/FlatKernelBounds.lean`](https://github.com/awkronos/navier/blob/af3054627c9c73950b0a0872939c411fba16c7bb/Navier/Construction/FlatKernelBounds.lean)
+- `tensors-ml-gpu`: [`Navier/Construction/ParametricKernelBounds.lean`](https://github.com/awkronos/navier/blob/af3054627c9c73950b0a0872939c411fba16c7bb/Navier/Construction/ParametricKernelBounds.lean)
+- `tensors-ml-gpu`: [`Navier/Construction/R3/PairedKernelBound.lean`](https://github.com/awkronos/navier/blob/af3054627c9c73950b0a0872939c411fba16c7bb/Navier/Construction/R3/PairedKernelBound.lean)

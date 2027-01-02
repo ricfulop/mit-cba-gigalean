@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/wwwourstudio/QuantumTrussSpacetime
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1d7092c602541783109d8189d8e1c3db9f5b0f40`
-- **Formal Proof Files:** `98` (out of `121` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/wwwourstudio__QuantumTrussSpacetime.jsonl.gz` (1.8 KB)
-- **Upstream Git Size:** `2.24 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2027-01-01T21:27:16Z`
+- **Pinned Commit (`main`):** `142ff0481293028d8cf203938b32255a0d2d46cd`
+- **Formal Proof Files:** `114` (out of `140` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/wwwourstudio__QuantumTrussSpacetime.jsonl.gz` (2.0 KB)
+- **Upstream Git Size:** `2.28 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2027-01-02T05:55:10Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch wwwourstudio/QuantumTrussSpacetime --dest .cac
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 80 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 96 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 8 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 4 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 2 |
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch wwwourstudio/QuantumTrussSpacetime --dest .cac
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `theoretical-physics-quantum-gravity` | `QTSLib` | 78 |
+| `theoretical-physics-quantum-gravity` | `QTSLib` | 94 |
 | `computer-science-verification` | `QTSLib` | 8 |
 | `geometry-topology` | `QTSLib` | 4 |
 | `combinatorics` | `QTSLib` | 2 |
@@ -43,18 +43,18 @@ python3 scripts/gigalean.py fetch wwwourstudio/QuantumTrussSpacetime --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`QTSLib/QTS/Space/FieldEnergy.lean`](https://github.com/wwwourstudio/QuantumTrussSpacetime/blob/1d7092c602541783109d8189d8e1c3db9f5b0f40/QTSLib/QTS/Space/FieldEnergy.lean)
-- `combinatorics`: [`QTSLib/QTS/Space/LatticeLimits.lean`](https://github.com/wwwourstudio/QuantumTrussSpacetime/blob/1d7092c602541783109d8189d8e1c3db9f5b0f40/QTSLib/QTS/Space/LatticeLimits.lean)
-- `combinatorics`: [`QTSLib/QTS/Waves/LatticeWaves.lean`](https://github.com/wwwourstudio/QuantumTrussSpacetime/blob/1d7092c602541783109d8189d8e1c3db9f5b0f40/QTSLib/QTS/Waves/LatticeWaves.lean)
-- `computer-science-verification`: [`QTSLib/QTS/Algorithms/ArrowOfTime.lean`](https://github.com/wwwourstudio/QuantumTrussSpacetime/blob/1d7092c602541783109d8189d8e1c3db9f5b0f40/QTSLib/QTS/Algorithms/ArrowOfTime.lean)
-- `computer-science-verification`: [`QTSLib/QTS/Algorithms/CausalityChecker.lean`](https://github.com/wwwourstudio/QuantumTrussSpacetime/blob/1d7092c602541783109d8189d8e1c3db9f5b0f40/QTSLib/QTS/Algorithms/CausalityChecker.lean)
-- `computer-science-verification`: [`QTSLib/QTS/Algorithms/OnePrinciple.lean`](https://github.com/wwwourstudio/QuantumTrussSpacetime/blob/1d7092c602541783109d8189d8e1c3db9f5b0f40/QTSLib/QTS/Algorithms/OnePrinciple.lean)
-- `geometry-topology`: [`QTSLib/QTS/Geometry/ReggeDynamics.lean`](https://github.com/wwwourstudio/QuantumTrussSpacetime/blob/1d7092c602541783109d8189d8e1c3db9f5b0f40/QTSLib/QTS/Geometry/ReggeDynamics.lean)
-- `geometry-topology`: [`QTSLib/QTS/Geometry/ReggeGeometry.lean`](https://github.com/wwwourstudio/QuantumTrussSpacetime/blob/1d7092c602541783109d8189d8e1c3db9f5b0f40/QTSLib/QTS/Geometry/ReggeGeometry.lean)
-- `geometry-topology`: [`QTSLib/QTS/Geometry/Schlafli2D.lean`](https://github.com/wwwourstudio/QuantumTrussSpacetime/blob/1d7092c602541783109d8189d8e1c3db9f5b0f40/QTSLib/QTS/Geometry/Schlafli2D.lean)
-- `linear-representation`: [`QTSLib/QTS/Origins/LengthsToTensor.lean`](https://github.com/wwwourstudio/QuantumTrussSpacetime/blob/1d7092c602541783109d8189d8e1c3db9f5b0f40/QTSLib/QTS/Origins/LengthsToTensor.lean)
-- `probability-statistics`: [`QTSLib/QTS/Calibration/PlanckCalibration.lean`](https://github.com/wwwourstudio/QuantumTrussSpacetime/blob/1d7092c602541783109d8189d8e1c3db9f5b0f40/QTSLib/QTS/Calibration/PlanckCalibration.lean)
-- `tactics-meta-infrastructure`: [`.github/lean/check_axioms.lean`](https://github.com/wwwourstudio/QuantumTrussSpacetime/blob/1d7092c602541783109d8189d8e1c3db9f5b0f40/.github/lean/check_axioms.lean)
-- `theoretical-physics-quantum-gravity`: [`QTS.lean`](https://github.com/wwwourstudio/QuantumTrussSpacetime/blob/1d7092c602541783109d8189d8e1c3db9f5b0f40/QTS.lean)
-- `theoretical-physics-quantum-gravity`: [`QTSLib/QTS.lean`](https://github.com/wwwourstudio/QuantumTrussSpacetime/blob/1d7092c602541783109d8189d8e1c3db9f5b0f40/QTSLib/QTS.lean)
-- `theoretical-physics-quantum-gravity`: [`QTSLib/QTS/Assumptions/Assumptions.lean`](https://github.com/wwwourstudio/QuantumTrussSpacetime/blob/1d7092c602541783109d8189d8e1c3db9f5b0f40/QTSLib/QTS/Assumptions/Assumptions.lean)
+- `algebra`: [`QTSLib/QTS/Space/FieldEnergy.lean`](https://github.com/wwwourstudio/QuantumTrussSpacetime/blob/142ff0481293028d8cf203938b32255a0d2d46cd/QTSLib/QTS/Space/FieldEnergy.lean)
+- `combinatorics`: [`QTSLib/QTS/Space/LatticeLimits.lean`](https://github.com/wwwourstudio/QuantumTrussSpacetime/blob/142ff0481293028d8cf203938b32255a0d2d46cd/QTSLib/QTS/Space/LatticeLimits.lean)
+- `combinatorics`: [`QTSLib/QTS/Waves/LatticeWaves.lean`](https://github.com/wwwourstudio/QuantumTrussSpacetime/blob/142ff0481293028d8cf203938b32255a0d2d46cd/QTSLib/QTS/Waves/LatticeWaves.lean)
+- `computer-science-verification`: [`QTSLib/QTS/Algorithms/ArrowOfTime.lean`](https://github.com/wwwourstudio/QuantumTrussSpacetime/blob/142ff0481293028d8cf203938b32255a0d2d46cd/QTSLib/QTS/Algorithms/ArrowOfTime.lean)
+- `computer-science-verification`: [`QTSLib/QTS/Algorithms/CausalityChecker.lean`](https://github.com/wwwourstudio/QuantumTrussSpacetime/blob/142ff0481293028d8cf203938b32255a0d2d46cd/QTSLib/QTS/Algorithms/CausalityChecker.lean)
+- `computer-science-verification`: [`QTSLib/QTS/Algorithms/OnePrinciple.lean`](https://github.com/wwwourstudio/QuantumTrussSpacetime/blob/142ff0481293028d8cf203938b32255a0d2d46cd/QTSLib/QTS/Algorithms/OnePrinciple.lean)
+- `geometry-topology`: [`QTSLib/QTS/Geometry/ReggeDynamics.lean`](https://github.com/wwwourstudio/QuantumTrussSpacetime/blob/142ff0481293028d8cf203938b32255a0d2d46cd/QTSLib/QTS/Geometry/ReggeDynamics.lean)
+- `geometry-topology`: [`QTSLib/QTS/Geometry/ReggeGeometry.lean`](https://github.com/wwwourstudio/QuantumTrussSpacetime/blob/142ff0481293028d8cf203938b32255a0d2d46cd/QTSLib/QTS/Geometry/ReggeGeometry.lean)
+- `geometry-topology`: [`QTSLib/QTS/Geometry/Schlafli2D.lean`](https://github.com/wwwourstudio/QuantumTrussSpacetime/blob/142ff0481293028d8cf203938b32255a0d2d46cd/QTSLib/QTS/Geometry/Schlafli2D.lean)
+- `linear-representation`: [`QTSLib/QTS/Origins/LengthsToTensor.lean`](https://github.com/wwwourstudio/QuantumTrussSpacetime/blob/142ff0481293028d8cf203938b32255a0d2d46cd/QTSLib/QTS/Origins/LengthsToTensor.lean)
+- `probability-statistics`: [`QTSLib/QTS/Calibration/PlanckCalibration.lean`](https://github.com/wwwourstudio/QuantumTrussSpacetime/blob/142ff0481293028d8cf203938b32255a0d2d46cd/QTSLib/QTS/Calibration/PlanckCalibration.lean)
+- `tactics-meta-infrastructure`: [`.github/lean/check_axioms.lean`](https://github.com/wwwourstudio/QuantumTrussSpacetime/blob/142ff0481293028d8cf203938b32255a0d2d46cd/.github/lean/check_axioms.lean)
+- `theoretical-physics-quantum-gravity`: [`QTS.lean`](https://github.com/wwwourstudio/QuantumTrussSpacetime/blob/142ff0481293028d8cf203938b32255a0d2d46cd/QTS.lean)
+- `theoretical-physics-quantum-gravity`: [`QTSLib/QTS.lean`](https://github.com/wwwourstudio/QuantumTrussSpacetime/blob/142ff0481293028d8cf203938b32255a0d2d46cd/QTSLib/QTS.lean)
+- `theoretical-physics-quantum-gravity`: [`QTSLib/QTS/Assumptions/Assumptions.lean`](https://github.com/wwwourstudio/QuantumTrussSpacetime/blob/142ff0481293028d8cf203938b32255a0d2d46cd/QTSLib/QTS/Assumptions/Assumptions.lean)

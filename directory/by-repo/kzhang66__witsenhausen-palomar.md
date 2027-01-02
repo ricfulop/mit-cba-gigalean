@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/kzhang66/witsenhausen-palomar
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `349d8f2b4b7963a51d3d86be6270fee4ca50854b`
+- **Pinned Commit (`main`):** `760651abffc88462e0660fd7d3203b00eaaf5a1f`
 - **Formal Proof Files:** `6,608` (out of `6,638` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kzhang66__witsenhausen-palomar.jsonl.gz` (57.6 KB)
 - **Upstream Git Size:** `107.56 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-31T01:43:49Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T04:55:51Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A constructive solution to Witsenhausen's counterexample.
 
 ## Agent Commands
@@ -58,21 +58,21 @@ python3 scripts/gigalean.py fetch kzhang66/witsenhausen-palomar --dest .cache/ch
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Wits/Polynomial.lean`](https://github.com/kzhang66/witsenhausen-palomar/blob/349d8f2b4b7963a51d3d86be6270fee4ca50854b/Wits/Polynomial.lean)
-- `algebra`: [`Wits/PolynomialMesh.lean`](https://github.com/kzhang66/witsenhausen-palomar/blob/349d8f2b4b7963a51d3d86be6270fee4ca50854b/Wits/PolynomialMesh.lean)
-- `algebra`: [`Wits/PolynomialReceiver.lean`](https://github.com/kzhang66/witsenhausen-palomar/blob/349d8f2b4b7963a51d3d86be6270fee4ca50854b/Wits/PolynomialReceiver.lean)
-- `algebraic-geometry`: [`Wits/JointScheme.lean`](https://github.com/kzhang66/witsenhausen-palomar/blob/349d8f2b4b7963a51d3d86be6270fee4ca50854b/Wits/JointScheme.lean)
-- `analysis`: [`Wits/AnalyticCutoff.lean`](https://github.com/kzhang66/witsenhausen-palomar/blob/349d8f2b4b7963a51d3d86be6270fee4ca50854b/Wits/AnalyticCutoff.lean)
-- `analysis`: [`Wits/AnalyticRisk.lean`](https://github.com/kzhang66/witsenhausen-palomar/blob/349d8f2b4b7963a51d3d86be6270fee4ca50854b/Wits/AnalyticRisk.lean)
-- `analysis`: [`Wits/V11Cauchy.lean`](https://github.com/kzhang66/witsenhausen-palomar/blob/349d8f2b4b7963a51d3d86be6270fee4ca50854b/Wits/V11Cauchy.lean)
-- `combinatorics`: [`Wits/V11LatticeConstants.lean`](https://github.com/kzhang66/witsenhausen-palomar/blob/349d8f2b4b7963a51d3d86be6270fee4ca50854b/Wits/V11LatticeConstants.lean)
-- `combinatorics`: [`Wits/V11LatticeTest.lean`](https://github.com/kzhang66/witsenhausen-palomar/blob/349d8f2b4b7963a51d3d86be6270fee4ca50854b/Wits/V11LatticeTest.lean)
-- `combinatorics`: [`Wits/V13MeshLattice.lean`](https://github.com/kzhang66/witsenhausen-palomar/blob/349d8f2b4b7963a51d3d86be6270fee4ca50854b/Wits/V13MeshLattice.lean)
-- `geometry-topology`: [`Wits/ActionMetric.lean`](https://github.com/kzhang66/witsenhausen-palomar/blob/349d8f2b4b7963a51d3d86be6270fee4ca50854b/Wits/ActionMetric.lean)
-- `geometry-topology`: [`Wits/AffineRigidity.lean`](https://github.com/kzhang66/witsenhausen-palomar/blob/349d8f2b4b7963a51d3d86be6270fee4ca50854b/Wits/AffineRigidity.lean)
-- `geometry-topology`: [`Wits/CentralCurvature.lean`](https://github.com/kzhang66/witsenhausen-palomar/blob/349d8f2b4b7963a51d3d86be6270fee4ca50854b/Wits/CentralCurvature.lean)
-- `information-game-theory`: [`Wits/Channel.lean`](https://github.com/kzhang66/witsenhausen-palomar/blob/349d8f2b4b7963a51d3d86be6270fee4ca50854b/Wits/Channel.lean)
-- `information-game-theory`: [`Wits/V11SwapEntropy.lean`](https://github.com/kzhang66/witsenhausen-palomar/blob/349d8f2b4b7963a51d3d86be6270fee4ca50854b/Wits/V11SwapEntropy.lean)
-- `information-game-theory`: [`Wits/V13StageChannel.lean`](https://github.com/kzhang66/witsenhausen-palomar/blob/349d8f2b4b7963a51d3d86be6270fee4ca50854b/Wits/V13StageChannel.lean)
-- `linear-representation`: [`Wits/CurveGram.lean`](https://github.com/kzhang66/witsenhausen-palomar/blob/349d8f2b4b7963a51d3d86be6270fee4ca50854b/Wits/CurveGram.lean)
-- `linear-representation`: [`Wits/V13C2Gram.lean`](https://github.com/kzhang66/witsenhausen-palomar/blob/349d8f2b4b7963a51d3d86be6270fee4ca50854b/Wits/V13C2Gram.lean)
+- `algebra`: [`Wits/Polynomial.lean`](https://github.com/kzhang66/witsenhausen-palomar/blob/760651abffc88462e0660fd7d3203b00eaaf5a1f/Wits/Polynomial.lean)
+- `algebra`: [`Wits/PolynomialMesh.lean`](https://github.com/kzhang66/witsenhausen-palomar/blob/760651abffc88462e0660fd7d3203b00eaaf5a1f/Wits/PolynomialMesh.lean)
+- `algebra`: [`Wits/PolynomialReceiver.lean`](https://github.com/kzhang66/witsenhausen-palomar/blob/760651abffc88462e0660fd7d3203b00eaaf5a1f/Wits/PolynomialReceiver.lean)
+- `algebraic-geometry`: [`Wits/JointScheme.lean`](https://github.com/kzhang66/witsenhausen-palomar/blob/760651abffc88462e0660fd7d3203b00eaaf5a1f/Wits/JointScheme.lean)
+- `analysis`: [`Wits/AnalyticCutoff.lean`](https://github.com/kzhang66/witsenhausen-palomar/blob/760651abffc88462e0660fd7d3203b00eaaf5a1f/Wits/AnalyticCutoff.lean)
+- `analysis`: [`Wits/AnalyticRisk.lean`](https://github.com/kzhang66/witsenhausen-palomar/blob/760651abffc88462e0660fd7d3203b00eaaf5a1f/Wits/AnalyticRisk.lean)
+- `analysis`: [`Wits/V11Cauchy.lean`](https://github.com/kzhang66/witsenhausen-palomar/blob/760651abffc88462e0660fd7d3203b00eaaf5a1f/Wits/V11Cauchy.lean)
+- `combinatorics`: [`Wits/V11LatticeConstants.lean`](https://github.com/kzhang66/witsenhausen-palomar/blob/760651abffc88462e0660fd7d3203b00eaaf5a1f/Wits/V11LatticeConstants.lean)
+- `combinatorics`: [`Wits/V11LatticeTest.lean`](https://github.com/kzhang66/witsenhausen-palomar/blob/760651abffc88462e0660fd7d3203b00eaaf5a1f/Wits/V11LatticeTest.lean)
+- `combinatorics`: [`Wits/V13MeshLattice.lean`](https://github.com/kzhang66/witsenhausen-palomar/blob/760651abffc88462e0660fd7d3203b00eaaf5a1f/Wits/V13MeshLattice.lean)
+- `geometry-topology`: [`Wits/ActionMetric.lean`](https://github.com/kzhang66/witsenhausen-palomar/blob/760651abffc88462e0660fd7d3203b00eaaf5a1f/Wits/ActionMetric.lean)
+- `geometry-topology`: [`Wits/AffineRigidity.lean`](https://github.com/kzhang66/witsenhausen-palomar/blob/760651abffc88462e0660fd7d3203b00eaaf5a1f/Wits/AffineRigidity.lean)
+- `geometry-topology`: [`Wits/CentralCurvature.lean`](https://github.com/kzhang66/witsenhausen-palomar/blob/760651abffc88462e0660fd7d3203b00eaaf5a1f/Wits/CentralCurvature.lean)
+- `information-game-theory`: [`Wits/Channel.lean`](https://github.com/kzhang66/witsenhausen-palomar/blob/760651abffc88462e0660fd7d3203b00eaaf5a1f/Wits/Channel.lean)
+- `information-game-theory`: [`Wits/V11SwapEntropy.lean`](https://github.com/kzhang66/witsenhausen-palomar/blob/760651abffc88462e0660fd7d3203b00eaaf5a1f/Wits/V11SwapEntropy.lean)
+- `information-game-theory`: [`Wits/V13StageChannel.lean`](https://github.com/kzhang66/witsenhausen-palomar/blob/760651abffc88462e0660fd7d3203b00eaaf5a1f/Wits/V13StageChannel.lean)
+- `linear-representation`: [`Wits/CurveGram.lean`](https://github.com/kzhang66/witsenhausen-palomar/blob/760651abffc88462e0660fd7d3203b00eaaf5a1f/Wits/CurveGram.lean)
+- `linear-representation`: [`Wits/V13C2Gram.lean`](https://github.com/kzhang66/witsenhausen-palomar/blob/760651abffc88462e0660fd7d3203b00eaaf5a1f/Wits/V13C2Gram.lean)

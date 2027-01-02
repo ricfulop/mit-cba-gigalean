@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/sigilante/lean-ski
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `840b9ab0ea80d4a2fe3756c51b3b49dcbdfb0dfb`
-- **Formal Proof Files:** `2,126` (out of `2,396` total files; `truncated: false`)
+- **Pinned Commit (`master`):** `c3bae4c822f00183cb3732163a317d970b439ac3`
+- **Formal Proof Files:** `2,128` (out of `2,398` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sigilante__lean-ski.jsonl.gz` (16.9 KB)
-- **Upstream Git Size:** `66.40 MB` | **Stars:** `8` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2027-01-02T00:58:23Z`
+- **Upstream Git Size:** `67.51 MB` | **Stars:** `8` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2027-01-02T05:13:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch sigilante/lean-ski --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 1,782 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 1,784 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 325 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 3 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 3 |
@@ -36,7 +36,7 @@ python3 scripts/gigalean.py fetch sigilante/lean-ski --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `Ski` | 1,724 |
+| `formalized-papers-general` | `Ski` | 1,726 |
 | `hardware-circuits-zk` | `Ski` | 316 |
 | `formalized-papers-general` | `coverage` | 45 |
 | `formalized-papers-general` | `bench` | 11 |
@@ -59,21 +59,21 @@ python3 scripts/gigalean.py fetch sigilante/lean-ski --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Ski/SimGroup.lean`](https://github.com/sigilante/lean-ski/blob/840b9ab0ea80d4a2fe3756c51b3b49dcbdfb0dfb/Ski/SimGroup.lean)
-- `algebraic-geometry`: [`Ski/NcfpScheme.lean`](https://github.com/sigilante/lean-ski/blob/840b9ab0ea80d4a2fe3756c51b3b49dcbdfb0dfb/Ski/NcfpScheme.lean)
-- `analysis`: [`Ski/LazyHolder.lean`](https://github.com/sigilante/lean-ski/blob/840b9ab0ea80d4a2fe3756c51b3b49dcbdfb0dfb/Ski/LazyHolder.lean)
-- `combinatorics`: [`Ski/Graph.lean`](https://github.com/sigilante/lean-ski/blob/840b9ab0ea80d4a2fe3756c51b3b49dcbdfb0dfb/Ski/Graph.lean)
-- `combinatorics`: [`Ski/GraphMem.lean`](https://github.com/sigilante/lean-ski/blob/840b9ab0ea80d4a2fe3756c51b3b49dcbdfb0dfb/Ski/GraphMem.lean)
-- `combinatorics`: [`bench/GraphCost.lean`](https://github.com/sigilante/lean-ski/blob/840b9ab0ea80d4a2fe3756c51b3b49dcbdfb0dfb/bench/GraphCost.lean)
-- `computer-science-verification`: [`Ski/Lambda.lean`](https://github.com/sigilante/lean-ski/blob/840b9ab0ea80d4a2fe3756c51b3b49dcbdfb0dfb/Ski/Lambda.lean)
-- `computer-science-verification`: [`Ski/UnitProtocol.lean`](https://github.com/sigilante/lean-ski/blob/840b9ab0ea80d4a2fe3756c51b3b49dcbdfb0dfb/Ski/UnitProtocol.lean)
-- `formalized-papers-general`: [`Main.lean`](https://github.com/sigilante/lean-ski/blob/840b9ab0ea80d4a2fe3756c51b3b49dcbdfb0dfb/Main.lean)
-- `formalized-papers-general`: [`Ski.lean`](https://github.com/sigilante/lean-ski/blob/840b9ab0ea80d4a2fe3756c51b3b49dcbdfb0dfb/Ski.lean)
-- `formalized-papers-general`: [`Ski/A2Parts.lean`](https://github.com/sigilante/lean-ski/blob/840b9ab0ea80d4a2fe3756c51b3b49dcbdfb0dfb/Ski/A2Parts.lean)
-- `hardware-circuits-zk`: [`Ski/Air.lean`](https://github.com/sigilante/lean-ski/blob/840b9ab0ea80d4a2fe3756c51b3b49dcbdfb0dfb/Ski/Air.lean)
-- `hardware-circuits-zk`: [`Ski/AirCheck.lean`](https://github.com/sigilante/lean-ski/blob/840b9ab0ea80d4a2fe3756c51b3b49dcbdfb0dfb/Ski/AirCheck.lean)
-- `hardware-circuits-zk`: [`Ski/AirCheckOpen.lean`](https://github.com/sigilante/lean-ski/blob/840b9ab0ea80d4a2fe3756c51b3b49dcbdfb0dfb/Ski/AirCheckOpen.lean)
-- `information-game-theory`: [`Ski/Entropy.lean`](https://github.com/sigilante/lean-ski/blob/840b9ab0ea80d4a2fe3756c51b3b49dcbdfb0dfb/Ski/Entropy.lean)
-- `information-game-theory`: [`bench/Entropy.lean`](https://github.com/sigilante/lean-ski/blob/840b9ab0ea80d4a2fe3756c51b3b49dcbdfb0dfb/bench/Entropy.lean)
-- `linear-representation`: [`Ski/OrbitJordan.lean`](https://github.com/sigilante/lean-ski/blob/840b9ab0ea80d4a2fe3756c51b3b49dcbdfb0dfb/Ski/OrbitJordan.lean)
-- `logic-foundations`: [`Ski/TypedLogic.lean`](https://github.com/sigilante/lean-ski/blob/840b9ab0ea80d4a2fe3756c51b3b49dcbdfb0dfb/Ski/TypedLogic.lean)
+- `algebra`: [`Ski/SimGroup.lean`](https://github.com/sigilante/lean-ski/blob/c3bae4c822f00183cb3732163a317d970b439ac3/Ski/SimGroup.lean)
+- `algebraic-geometry`: [`Ski/NcfpScheme.lean`](https://github.com/sigilante/lean-ski/blob/c3bae4c822f00183cb3732163a317d970b439ac3/Ski/NcfpScheme.lean)
+- `analysis`: [`Ski/LazyHolder.lean`](https://github.com/sigilante/lean-ski/blob/c3bae4c822f00183cb3732163a317d970b439ac3/Ski/LazyHolder.lean)
+- `combinatorics`: [`Ski/Graph.lean`](https://github.com/sigilante/lean-ski/blob/c3bae4c822f00183cb3732163a317d970b439ac3/Ski/Graph.lean)
+- `combinatorics`: [`Ski/GraphMem.lean`](https://github.com/sigilante/lean-ski/blob/c3bae4c822f00183cb3732163a317d970b439ac3/Ski/GraphMem.lean)
+- `combinatorics`: [`bench/GraphCost.lean`](https://github.com/sigilante/lean-ski/blob/c3bae4c822f00183cb3732163a317d970b439ac3/bench/GraphCost.lean)
+- `computer-science-verification`: [`Ski/Lambda.lean`](https://github.com/sigilante/lean-ski/blob/c3bae4c822f00183cb3732163a317d970b439ac3/Ski/Lambda.lean)
+- `computer-science-verification`: [`Ski/UnitProtocol.lean`](https://github.com/sigilante/lean-ski/blob/c3bae4c822f00183cb3732163a317d970b439ac3/Ski/UnitProtocol.lean)
+- `formalized-papers-general`: [`Main.lean`](https://github.com/sigilante/lean-ski/blob/c3bae4c822f00183cb3732163a317d970b439ac3/Main.lean)
+- `formalized-papers-general`: [`Ski.lean`](https://github.com/sigilante/lean-ski/blob/c3bae4c822f00183cb3732163a317d970b439ac3/Ski.lean)
+- `formalized-papers-general`: [`Ski/A2Parts.lean`](https://github.com/sigilante/lean-ski/blob/c3bae4c822f00183cb3732163a317d970b439ac3/Ski/A2Parts.lean)
+- `hardware-circuits-zk`: [`Ski/Air.lean`](https://github.com/sigilante/lean-ski/blob/c3bae4c822f00183cb3732163a317d970b439ac3/Ski/Air.lean)
+- `hardware-circuits-zk`: [`Ski/AirCheck.lean`](https://github.com/sigilante/lean-ski/blob/c3bae4c822f00183cb3732163a317d970b439ac3/Ski/AirCheck.lean)
+- `hardware-circuits-zk`: [`Ski/AirCheckOpen.lean`](https://github.com/sigilante/lean-ski/blob/c3bae4c822f00183cb3732163a317d970b439ac3/Ski/AirCheckOpen.lean)
+- `information-game-theory`: [`Ski/Entropy.lean`](https://github.com/sigilante/lean-ski/blob/c3bae4c822f00183cb3732163a317d970b439ac3/Ski/Entropy.lean)
+- `information-game-theory`: [`bench/Entropy.lean`](https://github.com/sigilante/lean-ski/blob/c3bae4c822f00183cb3732163a317d970b439ac3/bench/Entropy.lean)
+- `linear-representation`: [`Ski/OrbitJordan.lean`](https://github.com/sigilante/lean-ski/blob/c3bae4c822f00183cb3732163a317d970b439ac3/Ski/OrbitJordan.lean)
+- `logic-foundations`: [`Ski/TypedLogic.lean`](https://github.com/sigilante/lean-ski/blob/c3bae4c822f00183cb3732163a317d970b439ac3/Ski/TypedLogic.lean)

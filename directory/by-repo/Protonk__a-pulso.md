@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Protonk/a-pulso
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `cbea3bc42cc222861e8041472c44f011174001ac`
-- **Formal Proof Files:** `1,158` (out of `1,522` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/Protonk__a-pulso.jsonl.gz` (10.5 KB)
-- **Upstream Git Size:** `33.38 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-01T20:53:55Z`
+- **Pinned Commit (`main`):** `d57bae86adaea776dce8af7f55d2fa9aff70993c`
+- **Formal Proof Files:** `1,173` (out of `1,554` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/Protonk__a-pulso.jsonl.gz` (10.6 KB)
+- **Upstream Git Size:** `33.57 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-02T05:45:39Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch Protonk/a-pulso --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`analysis`](../by-domain/analysis.md) | 1,087 |
+| [`analysis`](../by-domain/analysis.md) | 1,102 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 43 |
 | [`algebra`](../by-domain/algebra.md) | 5 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 5 |
@@ -33,7 +33,7 @@ python3 scripts/gigalean.py fetch Protonk/a-pulso --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `analysis` | `APulso` | 1,078 |
+| `analysis` | `APulso` | 1,093 |
 | `formalized-papers-general` | `examples` | 43 |
 | `analysis` | `paper` | 7 |
 | `combinatorics` | `APulso` | 5 |
@@ -50,21 +50,21 @@ python3 scripts/gigalean.py fetch Protonk/a-pulso --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`APulso/FiniteField.lean`](https://github.com/Protonk/a-pulso/blob/cbea3bc42cc222861e8041472c44f011174001ac/APulso/FiniteField.lean)
-- `algebra`: [`APulso/FiniteFieldCont.lean`](https://github.com/Protonk/a-pulso/blob/cbea3bc42cc222861e8041472c44f011174001ac/APulso/FiniteFieldCont.lean)
-- `algebra`: [`APulso/SquarePolynomial.lean`](https://github.com/Protonk/a-pulso/blob/cbea3bc42cc222861e8041472c44f011174001ac/APulso/SquarePolynomial.lean)
-- `analysis`: [`APulso.lean`](https://github.com/Protonk/a-pulso/blob/cbea3bc42cc222861e8041472c44f011174001ac/APulso.lean)
-- `analysis`: [`APulso/AbsentProduct.lean`](https://github.com/Protonk/a-pulso/blob/cbea3bc42cc222861e8041472c44f011174001ac/APulso/AbsentProduct.lean)
-- `analysis`: [`APulso/Accuracy.lean`](https://github.com/Protonk/a-pulso/blob/cbea3bc42cc222861e8041472c44f011174001ac/APulso/Accuracy.lean)
-- `combinatorics`: [`APulso/BrocotLattice.lean`](https://github.com/Protonk/a-pulso/blob/cbea3bc42cc222861e8041472c44f011174001ac/APulso/BrocotLattice.lean)
-- `combinatorics`: [`APulso/DrawdownLattice.lean`](https://github.com/Protonk/a-pulso/blob/cbea3bc42cc222861e8041472c44f011174001ac/APulso/DrawdownLattice.lean)
-- `combinatorics`: [`APulso/PlanarCoast.lean`](https://github.com/Protonk/a-pulso/blob/cbea3bc42cc222861e8041472c44f011174001ac/APulso/PlanarCoast.lean)
-- `computer-science-verification`: [`APulso/Distributed.lean`](https://github.com/Protonk/a-pulso/blob/cbea3bc42cc222861e8041472c44f011174001ac/APulso/Distributed.lean)
-- `formalized-papers-general`: [`examples/EmitWater.lean`](https://github.com/Protonk/a-pulso/blob/cbea3bc42cc222861e8041472c44f011174001ac/examples/EmitWater.lean)
-- `formalized-papers-general`: [`examples/Freeboard.lean`](https://github.com/Protonk/a-pulso/blob/cbea3bc42cc222861e8041472c44f011174001ac/examples/Freeboard.lean)
-- `formalized-papers-general`: [`examples/RestoreShear.lean`](https://github.com/Protonk/a-pulso/blob/cbea3bc42cc222861e8041472c44f011174001ac/examples/RestoreShear.lean)
-- `linear-representation`: [`APulso/ClusterMatrix.lean`](https://github.com/Protonk/a-pulso/blob/cbea3bc42cc222861e8041472c44f011174001ac/APulso/ClusterMatrix.lean)
-- `linear-representation`: [`APulso/DateMatrix.lean`](https://github.com/Protonk/a-pulso/blob/cbea3bc42cc222861e8041472c44f011174001ac/APulso/DateMatrix.lean)
-- `linear-representation`: [`APulso/SquareMatrix.lean`](https://github.com/Protonk/a-pulso/blob/cbea3bc42cc222861e8041472c44f011174001ac/APulso/SquareMatrix.lean)
-- `measure-dynamics`: [`APulso/CutFlow.lean`](https://github.com/Protonk/a-pulso/blob/cbea3bc42cc222861e8041472c44f011174001ac/APulso/CutFlow.lean)
-- `measure-dynamics`: [`APulso/CutMatchedMeasure.lean`](https://github.com/Protonk/a-pulso/blob/cbea3bc42cc222861e8041472c44f011174001ac/APulso/CutMatchedMeasure.lean)
+- `algebra`: [`APulso/FiniteField.lean`](https://github.com/Protonk/a-pulso/blob/d57bae86adaea776dce8af7f55d2fa9aff70993c/APulso/FiniteField.lean)
+- `algebra`: [`APulso/FiniteFieldCont.lean`](https://github.com/Protonk/a-pulso/blob/d57bae86adaea776dce8af7f55d2fa9aff70993c/APulso/FiniteFieldCont.lean)
+- `algebra`: [`APulso/SquarePolynomial.lean`](https://github.com/Protonk/a-pulso/blob/d57bae86adaea776dce8af7f55d2fa9aff70993c/APulso/SquarePolynomial.lean)
+- `analysis`: [`APulso.lean`](https://github.com/Protonk/a-pulso/blob/d57bae86adaea776dce8af7f55d2fa9aff70993c/APulso.lean)
+- `analysis`: [`APulso/AbsentProduct.lean`](https://github.com/Protonk/a-pulso/blob/d57bae86adaea776dce8af7f55d2fa9aff70993c/APulso/AbsentProduct.lean)
+- `analysis`: [`APulso/Accuracy.lean`](https://github.com/Protonk/a-pulso/blob/d57bae86adaea776dce8af7f55d2fa9aff70993c/APulso/Accuracy.lean)
+- `combinatorics`: [`APulso/BrocotLattice.lean`](https://github.com/Protonk/a-pulso/blob/d57bae86adaea776dce8af7f55d2fa9aff70993c/APulso/BrocotLattice.lean)
+- `combinatorics`: [`APulso/DrawdownLattice.lean`](https://github.com/Protonk/a-pulso/blob/d57bae86adaea776dce8af7f55d2fa9aff70993c/APulso/DrawdownLattice.lean)
+- `combinatorics`: [`APulso/PlanarCoast.lean`](https://github.com/Protonk/a-pulso/blob/d57bae86adaea776dce8af7f55d2fa9aff70993c/APulso/PlanarCoast.lean)
+- `computer-science-verification`: [`APulso/Distributed.lean`](https://github.com/Protonk/a-pulso/blob/d57bae86adaea776dce8af7f55d2fa9aff70993c/APulso/Distributed.lean)
+- `formalized-papers-general`: [`examples/EmitWater.lean`](https://github.com/Protonk/a-pulso/blob/d57bae86adaea776dce8af7f55d2fa9aff70993c/examples/EmitWater.lean)
+- `formalized-papers-general`: [`examples/Freeboard.lean`](https://github.com/Protonk/a-pulso/blob/d57bae86adaea776dce8af7f55d2fa9aff70993c/examples/Freeboard.lean)
+- `formalized-papers-general`: [`examples/RestoreShear.lean`](https://github.com/Protonk/a-pulso/blob/d57bae86adaea776dce8af7f55d2fa9aff70993c/examples/RestoreShear.lean)
+- `linear-representation`: [`APulso/ClusterMatrix.lean`](https://github.com/Protonk/a-pulso/blob/d57bae86adaea776dce8af7f55d2fa9aff70993c/APulso/ClusterMatrix.lean)
+- `linear-representation`: [`APulso/DateMatrix.lean`](https://github.com/Protonk/a-pulso/blob/d57bae86adaea776dce8af7f55d2fa9aff70993c/APulso/DateMatrix.lean)
+- `linear-representation`: [`APulso/SquareMatrix.lean`](https://github.com/Protonk/a-pulso/blob/d57bae86adaea776dce8af7f55d2fa9aff70993c/APulso/SquareMatrix.lean)
+- `measure-dynamics`: [`APulso/CutFlow.lean`](https://github.com/Protonk/a-pulso/blob/d57bae86adaea776dce8af7f55d2fa9aff70993c/APulso/CutFlow.lean)
+- `measure-dynamics`: [`APulso/CutMatchedMeasure.lean`](https://github.com/Protonk/a-pulso/blob/d57bae86adaea776dce8af7f55d2fa9aff70993c/APulso/CutMatchedMeasure.lean)
