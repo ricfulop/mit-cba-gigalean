@@ -21,6 +21,7 @@ import subprocess
 import tempfile
 import threading
 import time
+import tomllib
 from typing import Any
 
 from .common import utcnow_iso
@@ -48,6 +49,21 @@ POOL_GCS_CACHE_SCHEMA_VERSION = "v1"
 
 _SAFE_PKG_NAME_RE = re.compile(r"^[A-Za-z0-9_.-]{1,128}$")
 _SAFE_GIT_REV_RE = re.compile(r"^[0-9a-fA-F]{7,40}$")
+_SAFE_GIT_TAG_RE = re.compile(r"^v?\d+\.\d+\.\d+(?:[-+.][A-Za-z0-9._-]+)?$")
+_PLAIN_LAKE_IDENT_RE = re.compile(r"^[A-Za-z_][A-Za-z0-9_]*$")
+_CORE_MATHLIB_POOL_PKG_NAMES = frozenset(
+    {
+        "mathlib",
+        "batteries",
+        "aesop",
+        "qq",
+        "importgraph",
+        "proofwidgets",
+        "plausible",
+        "leansearchclient",
+        "cli",
+    }
+)
 _SHORT_HEX_HASH_RE = re.compile(r"^[0-9a-fA-F]{1,15}$")
 _HASH_NORMALIZED_MARKER = ".gigalean_hashes_v1"
 _SAFE_GCS_URI_RE = re.compile(r"^gs://[a-z0-9][a-z0-9._-]{1,220}(/[A-Za-z0-9._/-]+)?$")
@@ -2082,6 +2098,159 @@ def seed_workspace_from_cslib_pool(
     return stats
 
 
+def _format_lake_manifest_name(raw_name: str) -> str:
+    """Format a Lake package name for `lake-manifest.json` (wrapping hyphenated names in `«...»`)."""
+    clean = (raw_name or "").strip().strip("«»").strip()
+    if not clean:
+        return ""
+    return clean if _PLAIN_LAKE_IDENT_RE.fullmatch(clean) else f"«{clean}»"
+
+
+def _detect_pkg_config_file(pkg_root: Path) -> str:
+    """Detect whether a Lake package directory uses `lakefile.toml` or `lakefile.lean`."""
+    toml_p = Path(pkg_root) / "lakefile.toml"
+    lean_p = Path(pkg_root) / "lakefile.lean"
+    if toml_p.is_file() and not lean_p.is_file():
+        return "lakefile.toml"
+    if lean_p.is_file():
+        return "lakefile.lean"
+    return "lakefile.toml" if toml_p.is_file() else "lakefile.lean"
+
+
+def _resolve_git_tag_rev(
+    url: str,
+    tag: str,
+    *,
+    git_env: dict[str, str],
+    timeout_s: float = 20.0,
+) -> str:
+    """Resolve an immutable SemVer/release git tag to its exact 40-hex commit SHA via `git ls-remote`."""
+    if not url.startswith("https://") or not _SAFE_GIT_TAG_RE.fullmatch(tag):
+        return ""
+    try:
+        proc = subprocess.run(
+            ["git", "ls-remote", "--tags", url, f"refs/tags/{tag}^{{}}", f"refs/tags/{tag}"],
+            env=git_env,
+            capture_output=True,
+            text=True,
+            timeout=timeout_s,
+        )
+    except Exception:
+        return ""
+    if proc.returncode != 0:
+        return ""
+    peeled = ""
+    direct = ""
+    for line in (proc.stdout or "").splitlines():
+        parts = line.strip().split()
+        if len(parts) < 2:
+            continue
+        sha, ref = parts[0].strip().lower(), parts[1].strip()
+        if not _SAFE_GIT_REV_RE.fullmatch(sha) or len(sha) != 40:
+            continue
+        if ref == f"refs/tags/{tag}^{{}}":
+            peeled = sha
+        elif ref == f"refs/tags/{tag}":
+            direct = sha
+    return peeled or direct
+
+
+def _extract_toml_require_entries(toml_path: Path) -> list[dict[str, Any]]:
+    """Statically parse pinned `[[require]]` entries from a declarative `lakefile.toml` (zero code execution)."""
+    if not toml_path.is_file():
+        return []
+    try:
+        doc = tomllib.loads(toml_path.read_text(encoding="utf-8", errors="replace"))
+    except Exception:
+        return []
+    if not isinstance(doc, dict):
+        return []
+    reqs = doc.get("require")
+    if isinstance(reqs, dict):
+        reqs = [reqs]
+    if not isinstance(reqs, list):
+        return []
+    out: list[dict[str, Any]] = []
+    for req in reqs:
+        if not isinstance(req, dict):
+            continue
+        raw_name = str(req.get("name") or "").strip()
+        name = raw_name.strip("«»").strip()
+        if not name or not _SAFE_PKG_NAME_RE.match(name) or name in (".", ".."):
+            continue
+        git_url = str(req.get("git") or "").strip()
+        raw_rev = str(req.get("rev") or "").strip()
+        raw_path = str(req.get("path") or "").strip()
+        sub_dir = str(req.get("subDir") or "").strip() or None
+        if git_url and git_url.startswith("https://") and (
+            _SAFE_GIT_REV_RE.fullmatch(raw_rev) or _SAFE_GIT_TAG_RE.fullmatch(raw_rev)
+        ):
+            out.append(
+                {
+                    "type": "git",
+                    "name": _format_lake_manifest_name(name),
+                    "url": git_url,
+                    "rev": raw_rev,
+                    "inputRev": raw_rev,
+                    "subDir": sub_dir,
+                    "scope": str(req.get("scope") or "").strip(),
+                    "_source": "toml",
+                }
+            )
+        elif raw_path:
+            out.append(
+                {
+                    "type": "path",
+                    "name": _format_lake_manifest_name(name),
+                    "dir": raw_path,
+                    "scope": str(req.get("scope") or "").strip(),
+                    "_source": "toml",
+                }
+            )
+    return out
+
+
+def _read_nested_package_deps(pkg_root: Path) -> list[dict[str, Any]]:
+    """Read transitive dependencies from a prefetched package's `lake-manifest.json` and declarative `lakefile.toml`."""
+    entries: list[dict[str, Any]] = []
+    seen_local: set[str] = set()
+    m_path = Path(pkg_root) / "lake-manifest.json"
+    if m_path.is_file():
+        try:
+            mdoc = json.loads(m_path.read_text(encoding="utf-8"))
+        except Exception:
+            mdoc = None
+        if isinstance(mdoc, dict) and isinstance(mdoc.get("packages"), list):
+            for raw_item in mdoc.get("packages") or []:
+                if not isinstance(raw_item, dict):
+                    continue
+                pkg = raw_item.get("git") if isinstance(raw_item.get("git"), dict) else (
+                    raw_item.get("path") if isinstance(raw_item.get("path"), dict) else raw_item
+                )
+                if not isinstance(pkg, dict):
+                    continue
+                raw_name = str(pkg.get("name") or raw_item.get("name") or "").strip()
+                clean = raw_name.strip("«»").strip()
+                if not clean or not _SAFE_PKG_NAME_RE.match(clean) or clean in (".", ".."):
+                    continue
+                low = clean.lower()
+                if low in seen_local:
+                    continue
+                seen_local.add(low)
+                item_copy = dict(pkg)
+                item_copy.setdefault("type", str(raw_item.get("type") or ("git" if pkg.get("rev") else "path")))
+                item_copy["name"] = _format_lake_manifest_name(clean)
+                item_copy["_source"] = "transitive_manifest"
+                entries.append(item_copy)
+    for toml_req in _extract_toml_require_entries(Path(pkg_root) / "lakefile.toml"):
+        clean = str(toml_req.get("name") or "").strip("«»").strip()
+        low = clean.lower()
+        if clean and low not in seen_local:
+            seen_local.add(low)
+            entries.append(toml_req)
+    return entries
+
+
 def prefetch_manifest_packages(
     project_dir: Path,
     repo_dir: Path,
@@ -2091,42 +2260,78 @@ def prefetch_manifest_packages(
     timeout_s: float = 120.0,
     max_packages: int = 128,
     keep_parent_paths_in_place: bool = False,
+    max_transitive_depth: int = 2,
 ) -> dict[str, Any]:
     """Safely pre-fetch pinned `lake-manifest.json` packages before entering offline `bwrap`.
 
     Never executes `lakefile.lean` or arbitrary Lake code on the host:
-      - `type == "git"` with HTTPS URL and hex `rev`: shallow-fetched at exact pinned `rev`
-        into a shared content-keyed `pkg_cache_dir`, then linked into `.lake/packages/<name>`.
+      - `type == "git"` with HTTPS URL and pinned hex `rev` (or immutable SemVer tag in declarative
+        `lakefile.toml`): shallow-fetched at exact pinned commit SHA into a shared content-keyed
+        `pkg_cache_dir`, then linked into `.lake/packages/<name>`.
       - `type == "path"` with relative `dir` (e.g. `../core` in monorepos): validated to stay
         strictly inside `repo_dir`, materialized into `.lake/packages/<name>`, and rewritten
         in workspace-local `lake-manifest.json` (and `lakefile.toml` when simple `path = "..."`)
         to eliminate `..` traversal errors.
+      - Declarative `lakefile.toml` missing-manifest completion (pure stdlib `tomllib`): if a
+        pinned HTTPS git or safe in-repo path `[[require]]` is missing from (or lacks)
+        `lake-manifest.json`, fetches/validates it and adds the canonical entry to workspace-local
+        `lake-manifest.json`.
+      - Bounded recursive transitive manifest prefetching (`depth <= max_transitive_depth`):
+        inspects prefetched non-core git packages and in-repo path packages for transitive
+        `lake-manifest.json` / declarative `lakefile.toml` dependencies (e.g. `OAI/lean` -> `iut`,
+        `folio/quantum-observable-universe/lean` -> `«schoenflies-lean»`), prefetching and
+        registering missing transitive entries into workspace-local `lake-manifest.json`.
     """
+    from collections import deque
+
     proj_p = Path(project_dir).resolve()
     repo_p = Path(repo_dir).resolve()
     manifest_p = proj_p / "lake-manifest.json"
-    summary: dict[str, Any] = {"fetched_git": 0, "cached_git": 0, "materialized_path": 0, "skipped": 0, "errors": []}
-    if not manifest_p.is_file():
-        return summary
-
-    try:
-        doc = json.loads(manifest_p.read_text(encoding="utf-8"))
-    except Exception as exc:
-        summary["errors"].append(f"invalid lake-manifest.json: {exc}")
-        return summary
-    if not isinstance(doc, dict) or not isinstance(doc.get("packages"), list):
-        return summary
+    summary: dict[str, Any] = {
+        "fetched_git": 0,
+        "cached_git": 0,
+        "materialized_path": 0,
+        "synthesized_from_toml": 0,
+        "transitive_added": 0,
+        "skipped": 0,
+        "errors": [],
+    }
 
     dst_pkgs = resolve_project_packages_dir(proj_p, repo_root=repo_p)
     pkgs_inside_proj = dst_pkgs.is_relative_to(proj_p)
     packages_dir_rel = os.path.relpath(dst_pkgs, proj_p).replace("\\", "/")
-    dst_pkgs.mkdir(parents=True, exist_ok=True)
 
+    doc: dict[str, Any] | None = None
+    if manifest_p.is_file():
+        try:
+            loaded = json.loads(manifest_p.read_text(encoding="utf-8"))
+        except Exception as exc:
+            summary["errors"].append(f"invalid lake-manifest.json: {exc}")
+            return summary
+        if not isinstance(loaded, dict) or not isinstance(loaded.get("packages"), list):
+            return summary
+        doc = loaded
+    else:
+        root_toml_reqs = _extract_toml_require_entries(proj_p / "lakefile.toml")
+        if not root_toml_reqs:
+            return summary
+        doc = {
+            "version": "1.1.0",
+            "packagesDir": packages_dir_rel,
+            "packages": [],
+        }
+
+    dst_pkgs.mkdir(parents=True, exist_ok=True)
     cache_root = Path(pkg_cache_dir).resolve() if pkg_cache_dir is not None else resolve_t0_pkg_cache_dir()
     patch_stems = _detect_patched_package_stems(proj_p)
     manifest_mutated = False
     path_rewrites: list[tuple[str, str]] = []
     git_env = {**os.environ, "GIT_TERMINAL_PROMPT": "0"}
+
+    # Queue items: (raw_item, pkg_dict, depth, parent_root, is_from_root_manifest, parent_is_git)
+    work_q: deque[tuple[dict[str, Any], dict[str, Any], int, Path, bool, bool]] = deque()
+    manifest_pkg_names: set[str] = set()
+    enqueued_names: set[str] = set()
 
     for raw_item in list(doc.get("packages") or [])[:max_packages]:
         if not isinstance(raw_item, dict):
@@ -2137,12 +2342,46 @@ def prefetch_manifest_packages(
         if not isinstance(pkg, dict):
             continue
         raw_name = str(pkg.get("name") or raw_item.get("name") or "").strip()
+        clean_name = raw_name.strip("«»").strip()
+        if clean_name:
+            low = clean_name.lower()
+            manifest_pkg_names.add(low)
+            enqueued_names.add(low)
+        work_q.append((raw_item, pkg, 0, proj_p, True, False))
+
+    # Append any pinned declarative `lakefile.toml` `[[require]]` entries missing from `lake-manifest.json`.
+    for toml_entry in _extract_toml_require_entries(proj_p / "lakefile.toml"):
+        clean_name = str(toml_entry.get("name") or "").strip("«»").strip()
+        low = clean_name.lower()
+        if clean_name and low not in enqueued_names:
+            enqueued_names.add(low)
+            work_q.append((toml_entry, toml_entry, 0, proj_p, False, False))
+
+    def _enqueue_transitive(pkg_root: Path, *, next_depth: int, parent_is_git: bool) -> None:
+        if next_depth > max_transitive_depth or not pkg_root.is_dir():
+            return
+        patch_stems.update(_detect_patched_package_stems(pkg_root))
+        for dep in _read_nested_package_deps(pkg_root):
+            c_name = str(dep.get("name") or "").strip("«»").strip()
+            low_n = c_name.lower()
+            if not c_name or low_n in enqueued_names:
+                continue
+            enqueued_names.add(low_n)
+            work_q.append((dep, dep, next_depth, pkg_root, False, parent_is_git))
+
+    processed_count = 0
+    while work_q and processed_count < max_packages:
+        raw_item, pkg, depth, parent_root, is_in_manifest, parent_is_git = work_q.popleft()
+        processed_count += 1
+
+        raw_name = str(pkg.get("name") or raw_item.get("name") or "").strip()
         # Lake wraps hyphenated Lean identifiers in French guillemets (`«lean-native»`, `«cslib-frontier»`)
         # in lake-manifest.json while materializing them on disk without guillemets.
         name = raw_name.strip("«»").strip()
         if not name or not _SAFE_PKG_NAME_RE.match(name) or name in (".", ".."):
             summary["skipped"] += 1
             continue
+        low_name = name.lower()
         dst_pkg = dst_pkgs / name
         pkg_type = str(pkg.get("type") or raw_item.get("type") or ("git" if pkg.get("rev") else "path")).strip().lower()
 
@@ -2151,13 +2390,49 @@ def prefetch_manifest_packages(
             if not raw_dir:
                 summary["skipped"] += 1
                 continue
-            cand = (proj_p / raw_dir).resolve()
+            cand = (parent_root / raw_dir).resolve()
+            if parent_is_git:
+                # For nested path subpackages inside a prefetched git repo (e.g. `Hammer/HammerCore`),
+                # keep them scoped inside `parent_root` and scan their own transitive deps only.
+                if cand.is_dir() and cand.is_relative_to(parent_root.resolve()):
+                    _enqueue_transitive(cand, next_depth=depth + 1, parent_is_git=True)
+                summary["skipped"] += 1
+                continue
             if not cand.is_dir() or not cand.is_relative_to(repo_p):
                 summary["skipped"] += 1
                 continue
             # Fail-closed: clean any repo-committed build artifacts in sibling/nested path deps.
             shutil.rmtree(cand / ".lake" / "build", ignore_errors=True)
             shutil.rmtree(cand / "build", ignore_errors=True)
+            _enqueue_transitive(cand, next_depth=depth + 1, parent_is_git=False)
+
+            rel_from_proj = os.path.relpath(cand, proj_p).replace("\\", "/")
+            if not is_in_manifest and low_name not in manifest_pkg_names:
+                new_dir_val = rel_from_proj
+                if ".." in Path(rel_from_proj).parts and not keep_parent_paths_in_place and pkgs_inside_proj:
+                    if not dst_pkg.exists() and not dst_pkg.is_symlink():
+                        _copy_parent_path_pkg(cand, dst_pkg, proj_p=proj_p)
+                    new_dir_val = f"{packages_dir_rel}/{name}"
+                    summary["materialized_path"] += 1
+                doc["packages"].append(
+                    {
+                        "type": "path",
+                        "scope": str(pkg.get("scope") or "").strip(),
+                        "name": _format_lake_manifest_name(name),
+                        "manifestFile": "lake-manifest.json",
+                        "inherited": depth > 0,
+                        "dir": new_dir_val,
+                        "configFile": _detect_pkg_config_file(cand),
+                    }
+                )
+                manifest_pkg_names.add(low_name)
+                manifest_mutated = True
+                if depth == 0:
+                    summary["synthesized_from_toml"] += 1
+                else:
+                    summary["transitive_added"] += 1
+                continue
+
             if ".." not in Path(raw_dir).parts:
                 summary["skipped"] += 1
                 continue
@@ -2176,6 +2451,28 @@ def prefetch_manifest_packages(
             summary["materialized_path"] += 1
             continue
 
+        if pkg_type != "git":
+            summary["skipped"] += 1
+            continue
+
+        url = str(pkg.get("url") or "").strip()
+        raw_rev = str(pkg.get("rev") or "").strip()
+        input_rev = str(pkg.get("inputRev") or raw_rev).strip()
+        sub_dir_val = str(pkg.get("subDir") or "").strip() or None
+        if not url.startswith("https://"):
+            summary["skipped"] += 1
+            continue
+        if _SAFE_GIT_REV_RE.fullmatch(raw_rev):
+            rev = raw_rev.lower()
+        elif _SAFE_GIT_TAG_RE.fullmatch(raw_rev):
+            rev = _resolve_git_tag_rev(url, raw_rev, git_env=git_env)
+            if not rev:
+                summary["skipped"] += 1
+                continue
+        else:
+            summary["skipped"] += 1
+            continue
+
         if dst_pkg.exists() or dst_pkg.is_symlink():
             # If a fallback Mathlib/CSLib pool pre-seeded a package at a different commit than
             # `lake-manifest.json` pins (e.g. when verifying `leanprover-community/mathlib4` itself),
@@ -2183,113 +2480,163 @@ def prefetch_manifest_packages(
             # read-only symlinks (which `git apply` rejects with `beyond a symbolic link`), replace
             # it with a clean writable checkout from `pkg_cache` at the exact pinned rev.
             replaced_mismatch = False
-            if pkg_type == "git":
-                want_rev = str(pkg.get("rev") or "").strip().lower()
-                want_url = str(pkg.get("url") or "").strip()
-                if want_url.startswith("https://") and _SAFE_GIT_REV_RE.match(want_rev):
-                    have_rev = _read_git_head_rev(dst_pkg)
-                    needs_writable_patch_replace = False
-                    if _pkg_has_project_patch(name, patch_stems):
-                        if dst_pkg.is_symlink():
-                            needs_writable_patch_replace = True
-                        elif dst_pkg.is_dir():
-                            try:
-                                needs_writable_patch_replace = any(e.is_symlink() for e in dst_pkg.iterdir())
-                            except OSError:
-                                needs_writable_patch_replace = True
-                    if (have_rev and have_rev != want_rev) or needs_writable_patch_replace:
-                        try:
-                            if dst_pkg.is_symlink():
-                                dst_pkg.unlink()
-                            else:
-                                shutil.rmtree(dst_pkg, ignore_errors=True)
-                            replaced_mismatch = True
-                        except OSError:
-                            replaced_mismatch = False
-            if not replaced_mismatch:
-                summary["skipped"] += 1
-                continue
-
-        if pkg_type == "git":
-            url = str(pkg.get("url") or "").strip()
-            rev = str(pkg.get("rev") or "").strip()
-            if not url.startswith("https://") or not _SAFE_GIT_REV_RE.match(rev):
-                summary["skipped"] += 1
-                continue
-            norm_url = _normalize_git_cache_url(url)
-            cache_key = f"{name}__{rev[:16]}_{hashlib.sha256(norm_url.encode('utf-8')).hexdigest()[:8]}"
-            cached_dir = cache_root / cache_key
-            with _PKG_FETCH_LOCKS_GUARD:
-                lock = _PKG_FETCH_LOCKS.setdefault(cache_key, threading.Lock())
-            with lock:
-                ready_marker = cached_dir / ".gigalean_ready"
-                if not ready_marker.is_file():
-                    shutil.rmtree(cached_dir, ignore_errors=True)
-                    cached_dir.mkdir(parents=True, exist_ok=True)
-                    ok_fetch = True
-                    per_cmd_timeout = max(480.0, float(timeout_s))
-                    for cmd in (
-                        ["git", "init", "--quiet"],
-                        ["git", "remote", "add", "origin", url],
-                        ["git", "fetch", "--depth=1", "--no-tags", "origin", rev],
-                        ["git", "checkout", "--quiet", "--detach", "FETCH_HEAD"],
-                    ):
-                        try:
-                            p = subprocess.run(
-                                cmd,
-                                cwd=str(cached_dir),
-                                env=git_env,
-                                capture_output=True,
-                                text=True,
-                                timeout=per_cmd_timeout,
-                            )
-                        except subprocess.TimeoutExpired:
-                            ok_fetch = False
-                            summary["errors"].append(f"prefetch {name} timed out")
-                            break
-                        if p.returncode != 0:
-                            ok_fetch = False
-                            summary["errors"].append(f"prefetch {name} failed: {(p.stderr or p.stdout).strip()[-160:]}")
-                            break
-                    if ok_fetch:
-                        ready_marker.write_text(f"{rev}\n", encoding="utf-8")
-                        summary["fetched_git"] += 1
-                    else:
-                        shutil.rmtree(cached_dir, ignore_errors=True)
-                        continue
-                else:
-                    summary["cached_git"] += 1
-
-            needs_writable_copy = link_mode == "copy" or _pkg_has_project_patch(name, patch_stems)
-            if needs_writable_copy:
-                # Projects with `patches/<pkg>*.patch` (e.g. `openai/math` running `git apply` in
-                # `lakefile.lean`) require real writable directories (git rejects patching across
-                # symlinks) and exact `origin` URLs without ever mutating shared `pkg_cache_dir`.
-                shutil.copytree(
-                    cached_dir,
-                    dst_pkg,
-                    ignore=shutil.ignore_patterns(".gigalean_ready", POOL_SNAPSHOTS_DIRNAME),
-                    symlinks=True,
-                )
-                if (dst_pkg / ".git").exists():
+            have_rev = _read_git_head_rev(dst_pkg)
+            needs_writable_patch_replace = False
+            if _pkg_has_project_patch(name, patch_stems):
+                if dst_pkg.is_symlink():
+                    needs_writable_patch_replace = True
+                elif dst_pkg.is_dir():
                     try:
-                        subprocess.run(
-                            ["git", "-C", str(dst_pkg), "remote", "set-url", "origin", url],
+                        needs_writable_patch_replace = any(e.is_symlink() for e in dst_pkg.iterdir())
+                    except OSError:
+                        needs_writable_patch_replace = True
+            rev_mismatch = bool(have_rev and (have_rev != rev if len(rev) == 40 else not have_rev.startswith(rev)))
+            if rev_mismatch or needs_writable_patch_replace:
+                try:
+                    if dst_pkg.is_symlink():
+                        dst_pkg.unlink()
+                    else:
+                        shutil.rmtree(dst_pkg, ignore_errors=True)
+                    replaced_mismatch = True
+                except OSError:
+                    replaced_mismatch = False
+            if not replaced_mismatch:
+                existing_root = dst_pkg
+                if sub_dir_val:
+                    sub_c = (dst_pkg / sub_dir_val).resolve()
+                    if sub_c.is_dir():
+                        existing_root = sub_c
+                if not is_in_manifest and low_name not in manifest_pkg_names:
+                    doc["packages"].append(
+                        {
+                            "url": url,
+                            "type": "git",
+                            "subDir": sub_dir_val,
+                            "scope": str(pkg.get("scope") or "").strip(),
+                            "rev": have_rev or rev,
+                            "name": _format_lake_manifest_name(name),
+                            "manifestFile": "lake-manifest.json",
+                            "inputRev": input_rev or rev,
+                            "inherited": depth > 0,
+                            "configFile": _detect_pkg_config_file(existing_root),
+                        }
+                    )
+                    manifest_pkg_names.add(low_name)
+                    manifest_mutated = True
+                    if depth == 0:
+                        summary["synthesized_from_toml"] += 1
+                    else:
+                        summary["transitive_added"] += 1
+                if low_name not in _CORE_MATHLIB_POOL_PKG_NAMES:
+                    _enqueue_transitive(existing_root, next_depth=depth + 1, parent_is_git=True)
+                summary["skipped"] += 1
+                continue
+
+        norm_url = _normalize_git_cache_url(url)
+        cache_key = f"{name}__{rev[:16]}_{hashlib.sha256(norm_url.encode('utf-8')).hexdigest()[:8]}"
+        cached_dir = cache_root / cache_key
+        with _PKG_FETCH_LOCKS_GUARD:
+            lock = _PKG_FETCH_LOCKS.setdefault(cache_key, threading.Lock())
+        with lock:
+            ready_marker = cached_dir / ".gigalean_ready"
+            if not ready_marker.is_file():
+                shutil.rmtree(cached_dir, ignore_errors=True)
+                cached_dir.mkdir(parents=True, exist_ok=True)
+                ok_fetch = True
+                per_cmd_timeout = max(480.0, float(timeout_s))
+                for cmd in (
+                    ["git", "init", "--quiet"],
+                    ["git", "remote", "add", "origin", url],
+                    ["git", "fetch", "--depth=1", "--no-tags", "origin", rev],
+                    ["git", "checkout", "--quiet", "--detach", "FETCH_HEAD"],
+                ):
+                    try:
+                        p = subprocess.run(
+                            cmd,
+                            cwd=str(cached_dir),
                             env=git_env,
                             capture_output=True,
                             text=True,
-                            timeout=10.0,
+                            timeout=per_cmd_timeout,
                         )
-                    except Exception:
-                        pass
-            elif link_mode == "symlink":
-                os.symlink(cached_dir, dst_pkg)
-            elif link_mode == "symlink_src":
-                sub_dir_val = str(pkg.get("subDir") or "").strip() or None
-                _symlink_pkg_with_writable_lake(cached_dir, dst_pkg, sub_dir=sub_dir_val)
-            elif not _cp_hardlink_dir(cached_dir, dst_pkg):
-                shutil.rmtree(dst_pkg, ignore_errors=True)
-                shutil.copytree(cached_dir, dst_pkg, symlinks=True)
+                    except subprocess.TimeoutExpired:
+                        ok_fetch = False
+                        summary["errors"].append(f"prefetch {name} timed out")
+                        break
+                    if p.returncode != 0:
+                        ok_fetch = False
+                        summary["errors"].append(f"prefetch {name} failed: {(p.stderr or p.stdout).strip()[-160:]}")
+                        break
+                if ok_fetch:
+                    ready_marker.write_text(f"{rev}\n", encoding="utf-8")
+                    summary["fetched_git"] += 1
+                else:
+                    shutil.rmtree(cached_dir, ignore_errors=True)
+                    continue
+            else:
+                summary["cached_git"] += 1
+
+        needs_writable_copy = link_mode == "copy" or _pkg_has_project_patch(name, patch_stems)
+        if needs_writable_copy:
+            # Projects with `patches/<pkg>*.patch` (e.g. `openai/math` running `git apply` in
+            # `lakefile.lean`) require real writable directories (git rejects patching across
+            # symlinks) and exact `origin` URLs without ever mutating shared `pkg_cache_dir`.
+            shutil.copytree(
+                cached_dir,
+                dst_pkg,
+                ignore=shutil.ignore_patterns(".gigalean_ready", POOL_SNAPSHOTS_DIRNAME),
+                symlinks=True,
+            )
+            if (dst_pkg / ".git").exists():
+                try:
+                    subprocess.run(
+                        ["git", "-C", str(dst_pkg), "remote", "set-url", "origin", url],
+                        env=git_env,
+                        capture_output=True,
+                        text=True,
+                        timeout=10.0,
+                    )
+                except Exception:
+                    pass
+        elif link_mode == "symlink":
+            os.symlink(cached_dir, dst_pkg)
+        elif link_mode == "symlink_src":
+            _symlink_pkg_with_writable_lake(cached_dir, dst_pkg, sub_dir=sub_dir_val)
+        elif not _cp_hardlink_dir(cached_dir, dst_pkg):
+            shutil.rmtree(dst_pkg, ignore_errors=True)
+            shutil.copytree(cached_dir, dst_pkg, symlinks=True)
+
+        pkg_sub_root = cached_dir
+        if sub_dir_val:
+            cand_sub = (cached_dir / sub_dir_val).resolve()
+            if cand_sub.is_dir() and cand_sub.is_relative_to(cached_dir.resolve()):
+                pkg_sub_root = cand_sub
+
+        if not is_in_manifest and low_name not in manifest_pkg_names:
+            resolved_rev = _read_git_head_rev(cached_dir) or rev
+            doc["packages"].append(
+                {
+                    "url": url,
+                    "type": "git",
+                    "subDir": sub_dir_val,
+                    "scope": str(pkg.get("scope") or "").strip(),
+                    "rev": resolved_rev,
+                    "name": _format_lake_manifest_name(name),
+                    "manifestFile": "lake-manifest.json",
+                    "inputRev": input_rev or resolved_rev,
+                    "inherited": depth > 0,
+                    "configFile": _detect_pkg_config_file(pkg_sub_root),
+                }
+            )
+            manifest_pkg_names.add(low_name)
+            manifest_mutated = True
+            if depth == 0:
+                summary["synthesized_from_toml"] += 1
+            else:
+                summary["transitive_added"] += 1
+
+        if low_name not in _CORE_MATHLIB_POOL_PKG_NAMES:
+            _enqueue_transitive(pkg_sub_root, next_depth=depth + 1, parent_is_git=True)
 
     if manifest_mutated:
         manifest_p.write_text(json.dumps(doc, indent=2) + "\n", encoding="utf-8")
