@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5d0b87f0d912efeb1b1ee719e728ddc3116174d2`
 - **Formal Proof Files:** `460` (out of `471` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mattrobball__HodgeConjecture.jsonl.gz` (6.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `14.75 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-31T18:48:37Z`
 - **Notes:** Transitive Lake/submodule dependency discovered via mattrobball/cubic-fourfold.
 
 ## Agent Commands

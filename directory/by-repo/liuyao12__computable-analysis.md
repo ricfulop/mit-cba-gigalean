@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `85c18ce8dae8b8d4a7ab184edb98fcc333c9ad38`
 - **Formal Proof Files:** `3,292` (out of `3,951` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/liuyao12__computable-analysis.jsonl.gz` (40.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:4.33.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `255.06 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:4.33.0-rc2` | **Last Pushed:** `2026-12-14T10:26:59Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

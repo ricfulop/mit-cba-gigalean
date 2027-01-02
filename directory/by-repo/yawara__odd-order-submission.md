@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `fbed7cefbcc6341ce609ee87db0d10abe3249b2d`
 - **Formal Proof Files:** `599` (out of `636` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yawara__odd-order-submission.jsonl.gz` (8.5 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `5.50 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `2026-07-16T13:15:19Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

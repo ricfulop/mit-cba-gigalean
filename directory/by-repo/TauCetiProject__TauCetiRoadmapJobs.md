@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/TauCetiProject/TauCetiRoadmapJobs
 - **Tier:** [`core-foundation`](../by-tier/core-foundation.md) | **Trust:** `verified_core` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c32909afcf7c0d9a237001ebd7d380ff3fc81fcd`
-- **Formal Proof Files:** `495` (out of `48,329` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `ebc93b5728c9d212626dd8a90420921bdd6092ce`
+- **Formal Proof Files:** `495` (out of `48,401` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TauCetiProject__TauCetiRoadmapJobs.jsonl.gz` (9.4 KB)
-- **Upstream Git Size:** `481.08 MB` | **Stars:** `2` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T09:05:31Z`
+- **Upstream Git Size:** `481.69 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T12:04:44Z`
 - **Notes:** Job decomposition and tracking formalizations for TauCetiRoadmap.
 
 ## Agent Commands
@@ -61,21 +61,21 @@ python3 scripts/gigalean.py fetch TauCetiProject/TauCetiRoadmapJobs --dest .cach
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`packages/AdditivePolynomialsAndWoundUnipotentGroups/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/c32909afcf7c0d9a237001ebd7d380ff3fc81fcd/packages/AdditivePolynomialsAndWoundUnipotentGroups/Suggested.lean)
-- `algebra`: [`packages/ClassicalGroupsPartII/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/c32909afcf7c0d9a237001ebd7d380ff3fc81fcd/packages/ClassicalGroupsPartII/Suggested.lean)
-- `algebra`: [`packages/CoarseGeometryOfGroupsDictionary/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/c32909afcf7c0d9a237001ebd7d380ff3fc81fcd/packages/CoarseGeometryOfGroupsDictionary/Suggested.lean)
-- `algebraic-geometry`: [`packages/AbelianSchemesAndArithmeticModuliPartII/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/c32909afcf7c0d9a237001ebd7d380ff3fc81fcd/packages/AbelianSchemesAndArithmeticModuliPartII/Suggested.lean)
-- `algebraic-geometry`: [`packages/CstConjectureForDaggerVarieties/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/c32909afcf7c0d9a237001ebd7d380ff3fc81fcd/packages/CstConjectureForDaggerVarieties/Suggested.lean)
-- `algebraic-geometry`: [`packages/DivisorClassesOnSurfacesOverFiniteFields/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/c32909afcf7c0d9a237001ebd7d380ff3fc81fcd/packages/DivisorClassesOnSurfacesOverFiniteFields/Suggested.lean)
-- `analysis`: [`packages/ActivationOfProjectedProductsPartII/additions/fourier-motzkin-elimination.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/c32909afcf7c0d9a237001ebd7d380ff3fc81fcd/packages/ActivationOfProjectedProductsPartII/additions/fourier-motzkin-elimination.lean)
-- `analysis`: [`packages/AnalyticNumberTheoryPartIII/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/c32909afcf7c0d9a237001ebd7d380ff3fc81fcd/packages/AnalyticNumberTheoryPartIII/Suggested.lean)
-- `analysis`: [`packages/AnalyticStacks/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/c32909afcf7c0d9a237001ebd7d380ff3fc81fcd/packages/AnalyticStacks/Suggested.lean)
-- `category-theory`: [`packages/AbelianDualityAndLifting/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/c32909afcf7c0d9a237001ebd7d380ff3fc81fcd/packages/AbelianDualityAndLifting/Suggested.lean)
-- `category-theory`: [`packages/AbelianDualityAndLifting/additions/isomorphism-locus-open-closed.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/c32909afcf7c0d9a237001ebd7d380ff3fc81fcd/packages/AbelianDualityAndLifting/additions/isomorphism-locus-open-closed.lean)
-- `category-theory`: [`packages/AbelianDualityAndLiftingPartII/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/c32909afcf7c0d9a237001ebd7d380ff3fc81fcd/packages/AbelianDualityAndLiftingPartII/Suggested.lean)
-- `combinatorics`: [`packages/ControlledPermutationNetworks/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/c32909afcf7c0d9a237001ebd7d380ff3fc81fcd/packages/ControlledPermutationNetworks/Suggested.lean)
-- `combinatorics`: [`packages/EdgeSeparatorsOfMinorSparseGraphs/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/c32909afcf7c0d9a237001ebd7d380ff3fc81fcd/packages/EdgeSeparatorsOfMinorSparseGraphs/Suggested.lean)
-- `combinatorics`: [`packages/EdgeSeparatorsOfMinorSparseGraphs/additions/deleting-and-contracting-an-edge-of-a-map.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/c32909afcf7c0d9a237001ebd7d380ff3fc81fcd/packages/EdgeSeparatorsOfMinorSparseGraphs/additions/deleting-and-contracting-an-edge-of-a-map.lean)
-- `formalized-papers-general`: [`packages/ActivationOfProjectedProducts/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/c32909afcf7c0d9a237001ebd7d380ff3fc81fcd/packages/ActivationOfProjectedProducts/Suggested.lean)
-- `formalized-papers-general`: [`packages/ActivationOfProjectedProductsPartII/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/c32909afcf7c0d9a237001ebd7d380ff3fc81fcd/packages/ActivationOfProjectedProductsPartII/Suggested.lean)
-- `formalized-papers-general`: [`packages/ActivationOfProjectedProductsPartIII/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/c32909afcf7c0d9a237001ebd7d380ff3fc81fcd/packages/ActivationOfProjectedProductsPartIII/Suggested.lean)
+- `algebra`: [`packages/AdditivePolynomialsAndWoundUnipotentGroups/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/ebc93b5728c9d212626dd8a90420921bdd6092ce/packages/AdditivePolynomialsAndWoundUnipotentGroups/Suggested.lean)
+- `algebra`: [`packages/ClassicalGroupsPartII/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/ebc93b5728c9d212626dd8a90420921bdd6092ce/packages/ClassicalGroupsPartII/Suggested.lean)
+- `algebra`: [`packages/CoarseGeometryOfGroupsDictionary/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/ebc93b5728c9d212626dd8a90420921bdd6092ce/packages/CoarseGeometryOfGroupsDictionary/Suggested.lean)
+- `algebraic-geometry`: [`packages/AbelianSchemesAndArithmeticModuliPartII/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/ebc93b5728c9d212626dd8a90420921bdd6092ce/packages/AbelianSchemesAndArithmeticModuliPartII/Suggested.lean)
+- `algebraic-geometry`: [`packages/CstConjectureForDaggerVarieties/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/ebc93b5728c9d212626dd8a90420921bdd6092ce/packages/CstConjectureForDaggerVarieties/Suggested.lean)
+- `algebraic-geometry`: [`packages/DivisorClassesOnSurfacesOverFiniteFields/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/ebc93b5728c9d212626dd8a90420921bdd6092ce/packages/DivisorClassesOnSurfacesOverFiniteFields/Suggested.lean)
+- `analysis`: [`packages/ActivationOfProjectedProductsPartII/additions/fourier-motzkin-elimination.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/ebc93b5728c9d212626dd8a90420921bdd6092ce/packages/ActivationOfProjectedProductsPartII/additions/fourier-motzkin-elimination.lean)
+- `analysis`: [`packages/AnalyticNumberTheoryPartIII/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/ebc93b5728c9d212626dd8a90420921bdd6092ce/packages/AnalyticNumberTheoryPartIII/Suggested.lean)
+- `analysis`: [`packages/AnalyticStacks/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/ebc93b5728c9d212626dd8a90420921bdd6092ce/packages/AnalyticStacks/Suggested.lean)
+- `category-theory`: [`packages/AbelianDualityAndLifting/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/ebc93b5728c9d212626dd8a90420921bdd6092ce/packages/AbelianDualityAndLifting/Suggested.lean)
+- `category-theory`: [`packages/AbelianDualityAndLifting/additions/isomorphism-locus-open-closed.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/ebc93b5728c9d212626dd8a90420921bdd6092ce/packages/AbelianDualityAndLifting/additions/isomorphism-locus-open-closed.lean)
+- `category-theory`: [`packages/AbelianDualityAndLiftingPartII/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/ebc93b5728c9d212626dd8a90420921bdd6092ce/packages/AbelianDualityAndLiftingPartII/Suggested.lean)
+- `combinatorics`: [`packages/ControlledPermutationNetworks/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/ebc93b5728c9d212626dd8a90420921bdd6092ce/packages/ControlledPermutationNetworks/Suggested.lean)
+- `combinatorics`: [`packages/EdgeSeparatorsOfMinorSparseGraphs/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/ebc93b5728c9d212626dd8a90420921bdd6092ce/packages/EdgeSeparatorsOfMinorSparseGraphs/Suggested.lean)
+- `combinatorics`: [`packages/EdgeSeparatorsOfMinorSparseGraphs/additions/deleting-and-contracting-an-edge-of-a-map.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/ebc93b5728c9d212626dd8a90420921bdd6092ce/packages/EdgeSeparatorsOfMinorSparseGraphs/additions/deleting-and-contracting-an-edge-of-a-map.lean)
+- `formalized-papers-general`: [`packages/ActivationOfProjectedProducts/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/ebc93b5728c9d212626dd8a90420921bdd6092ce/packages/ActivationOfProjectedProducts/Suggested.lean)
+- `formalized-papers-general`: [`packages/ActivationOfProjectedProductsPartII/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/ebc93b5728c9d212626dd8a90420921bdd6092ce/packages/ActivationOfProjectedProductsPartII/Suggested.lean)
+- `formalized-papers-general`: [`packages/ActivationOfProjectedProductsPartIII/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/ebc93b5728c9d212626dd8a90420921bdd6092ce/packages/ActivationOfProjectedProductsPartIII/Suggested.lean)

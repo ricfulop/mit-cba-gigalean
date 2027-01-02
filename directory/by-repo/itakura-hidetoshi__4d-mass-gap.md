@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `615babfd57858abebabb6e2bfc53f8b94cb59ac2`
 - **Formal Proof Files:** `5,981` (out of `6,822` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/itakura-hidetoshi__4d-mass-gap.jsonl.gz` (84.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `67.33 MB` | **Stars:** `2` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `2027-01-02T12:06:26Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

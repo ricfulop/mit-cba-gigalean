@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6f4606c1b9d51a158c8768613a65816b1f0a6eb0`
 - **Formal Proof Files:** `166` (out of `232` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/epfl-lara__AutoformalizedProjects.jsonl.gz` (2.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.30 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `2026-09-08T11:20:15Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

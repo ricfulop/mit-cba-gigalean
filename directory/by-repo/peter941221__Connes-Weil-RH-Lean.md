@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9fc6f05c654fa430d18e4f81b832bdb5b350950d`
 - **Formal Proof Files:** `28,733` (out of `35,867` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/peter941221__Connes-Weil-RH-Lean__part01.jsonl.gz`, `index/repos/peter941221__Connes-Weil-RH-Lean__part02.jsonl.gz` (204.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `405.07 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-12-11T09:47:41Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `cf391a09a02d3a0aa6dfc33313bd75178c3eab50`
 - **Formal Proof Files:** `865` (out of `3,108` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/arterialist__proofs.jsonl.gz` (12.9 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `15.72 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-17T06:34:34Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `0b846520ded0706d23af87e1c942dfe16d78a1b0`
 - **Formal Proof Files:** `3,183` (out of `6,592` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/a16z__binary-jolt.jsonl.gz` (36.8 KB)
-- **Upstream Git Size:** `93.95 MB` | **Stars:** `6` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `84.05 MB` | **Stars:** `6` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T09:01:53Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6de39fba063fb15784ae4de198ac8f9f28e74913`
 - **Formal Proof Files:** `335` (out of `650` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LeanEconomics__InternationalEconomics.jsonl.gz` (5.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `5.30 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-26T03:42:52Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

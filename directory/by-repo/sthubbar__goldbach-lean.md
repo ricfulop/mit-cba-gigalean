@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/sthubbar/goldbach-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e054e89053eda5caf58587d092f632c322d4b67d`
+- **Pinned Commit (`main`):** `a77fce12013b9dffb85d4a1ddf832ec9aa16ca2c`
 - **Formal Proof Files:** `6,940` (out of `7,365` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sthubbar__goldbach-lean.jsonl.gz` (95.4 KB)
 - **Upstream Git Size:** `12.32 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2027-01-01T12:26:23Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2027-01-02T11:25:24Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — CONDITIONAL on RH: Goldbach numbers in intervals of length 2.19 log^2 x.
 
 ## Agent Commands
@@ -56,21 +56,21 @@ python3 scripts/gigalean.py fetch sthubbar/goldbach-lean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`entries/alsetri2025/LeanLab/PNTPort/StrongPNT/Mathlib/Algebra/Notation/Support.lean`](https://github.com/sthubbar/goldbach-lean/blob/e054e89053eda5caf58587d092f632c322d4b67d/entries/alsetri2025/LeanLab/PNTPort/StrongPNT/Mathlib/Algebra/Notation/Support.lean)
-- `algebra`: [`entries/alsetrishao2024/LeanLab/PNTPort/StrongPNT/Mathlib/Algebra/Notation/Support.lean`](https://github.com/sthubbar/goldbach-lean/blob/e054e89053eda5caf58587d092f632c322d4b67d/entries/alsetrishao2024/LeanLab/PNTPort/StrongPNT/Mathlib/Algebra/Notation/Support.lean)
-- `algebra`: [`entries/bhms2019/LeanLab/PNTPort/StrongPNT/Mathlib/Algebra/Notation/Support.lean`](https://github.com/sthubbar/goldbach-lean/blob/e054e89053eda5caf58587d092f632c322d4b67d/entries/bhms2019/LeanLab/PNTPort/StrongPNT/Mathlib/Algebra/Notation/Support.lean)
-- `algebraic-geometry`: [`entries/bhowmikgrimmelt2026/LeanLab/HeathBrown1985/DivisorEps.lean`](https://github.com/sthubbar/goldbach-lean/blob/e054e89053eda5caf58587d092f632c322d4b67d/entries/bhowmikgrimmelt2026/LeanLab/HeathBrown1985/DivisorEps.lean)
-- `algebraic-geometry`: [`entries/bombierivinogradov1965/LeanLab/HeathBrown1985/DivisorEps.lean`](https://github.com/sthubbar/goldbach-lean/blob/e054e89053eda5caf58587d092f632c322d4b67d/entries/bombierivinogradov1965/LeanLab/HeathBrown1985/DivisorEps.lean)
-- `algebraic-geometry`: [`entries/brudernperelli1998thm1/LeanLab/HeathBrown1985/DivisorEps.lean`](https://github.com/sthubbar/goldbach-lean/blob/e054e89053eda5caf58587d092f632c322d4b67d/entries/brudernperelli1998thm1/LeanLab/HeathBrown1985/DivisorEps.lean)
-- `analysis`: [`entries/alsetri2025/LeanLab/HardyLittlewood1923/APPow.lean`](https://github.com/sthubbar/goldbach-lean/blob/e054e89053eda5caf58587d092f632c322d4b67d/entries/alsetri2025/LeanLab/HardyLittlewood1923/APPow.lean)
-- `analysis`: [`entries/alsetri2025/LeanLab/HardyLittlewood1923/APSums.lean`](https://github.com/sthubbar/goldbach-lean/blob/e054e89053eda5caf58587d092f632c322d4b67d/entries/alsetri2025/LeanLab/HardyLittlewood1923/APSums.lean)
-- `analysis`: [`entries/alsetri2025/LeanLab/PNTPort/StrongPNT/Fourier.lean`](https://github.com/sthubbar/goldbach-lean/blob/e054e89053eda5caf58587d092f632c322d4b67d/entries/alsetri2025/LeanLab/PNTPort/StrongPNT/Fourier.lean)
-- `combinatorics`: [`entries/brudernperelli1998thm2/LeanLab/ExceptionalSet/ErdosTuranProof.lean`](https://github.com/sthubbar/goldbach-lean/blob/e054e89053eda5caf58587d092f632c322d4b67d/entries/brudernperelli1998thm2/LeanLab/ExceptionalSet/ErdosTuranProof.lean)
-- `combinatorics`: [`entries/romanov1934/LeanLab/Romanov/Erdos.lean`](https://github.com/sthubbar/goldbach-lean/blob/e054e89053eda5caf58587d092f632c322d4b67d/entries/romanov1934/LeanLab/Romanov/Erdos.lean)
-- `combinatorics`: [`entries/romanov1934/LeanLab/Romanov/ErdosDensity.lean`](https://github.com/sthubbar/goldbach-lean/blob/e054e89053eda5caf58587d092f632c322d4b67d/entries/romanov1934/LeanLab/Romanov/ErdosDensity.lean)
-- `computer-science-verification`: [`entries/platttrudgian2014/LeanLab/PlattTrudgian2014/Lambda.lean`](https://github.com/sthubbar/goldbach-lean/blob/e054e89053eda5caf58587d092f632c322d4b67d/entries/platttrudgian2014/LeanLab/PlattTrudgian2014/Lambda.lean)
-- `computer-science-verification`: [`entries/platttrudgian2014/LeanLab/PlattTrudgian2014/LambdaBlocks.lean`](https://github.com/sthubbar/goldbach-lean/blob/e054e89053eda5caf58587d092f632c322d4b67d/entries/platttrudgian2014/LeanLab/PlattTrudgian2014/LambdaBlocks.lean)
-- `computer-science-verification`: [`entries/platttrudgian2014/LeanLab/PlattTrudgian2014/LambdaBounds.lean`](https://github.com/sthubbar/goldbach-lean/blob/e054e89053eda5caf58587d092f632c322d4b67d/entries/platttrudgian2014/LeanLab/PlattTrudgian2014/LambdaBounds.lean)
-- `langlands-automorphic`: [`entries/alsetri2025/LeanLab/PNTSieve/Selberg.lean`](https://github.com/sthubbar/goldbach-lean/blob/e054e89053eda5caf58587d092f632c322d4b67d/entries/alsetri2025/LeanLab/PNTSieve/Selberg.lean)
-- `langlands-automorphic`: [`entries/alsetri2025/LeanLab/PNTSieve/SelbergBounds.lean`](https://github.com/sthubbar/goldbach-lean/blob/e054e89053eda5caf58587d092f632c322d4b67d/entries/alsetri2025/LeanLab/PNTSieve/SelbergBounds.lean)
-- `langlands-automorphic`: [`entries/alsetrishao2024/LeanLab/PNTSieve/Selberg.lean`](https://github.com/sthubbar/goldbach-lean/blob/e054e89053eda5caf58587d092f632c322d4b67d/entries/alsetrishao2024/LeanLab/PNTSieve/Selberg.lean)
+- `algebra`: [`entries/alsetri2025/LeanLab/PNTPort/StrongPNT/Mathlib/Algebra/Notation/Support.lean`](https://github.com/sthubbar/goldbach-lean/blob/a77fce12013b9dffb85d4a1ddf832ec9aa16ca2c/entries/alsetri2025/LeanLab/PNTPort/StrongPNT/Mathlib/Algebra/Notation/Support.lean)
+- `algebra`: [`entries/alsetrishao2024/LeanLab/PNTPort/StrongPNT/Mathlib/Algebra/Notation/Support.lean`](https://github.com/sthubbar/goldbach-lean/blob/a77fce12013b9dffb85d4a1ddf832ec9aa16ca2c/entries/alsetrishao2024/LeanLab/PNTPort/StrongPNT/Mathlib/Algebra/Notation/Support.lean)
+- `algebra`: [`entries/bhms2019/LeanLab/PNTPort/StrongPNT/Mathlib/Algebra/Notation/Support.lean`](https://github.com/sthubbar/goldbach-lean/blob/a77fce12013b9dffb85d4a1ddf832ec9aa16ca2c/entries/bhms2019/LeanLab/PNTPort/StrongPNT/Mathlib/Algebra/Notation/Support.lean)
+- `algebraic-geometry`: [`entries/bhowmikgrimmelt2026/LeanLab/HeathBrown1985/DivisorEps.lean`](https://github.com/sthubbar/goldbach-lean/blob/a77fce12013b9dffb85d4a1ddf832ec9aa16ca2c/entries/bhowmikgrimmelt2026/LeanLab/HeathBrown1985/DivisorEps.lean)
+- `algebraic-geometry`: [`entries/bombierivinogradov1965/LeanLab/HeathBrown1985/DivisorEps.lean`](https://github.com/sthubbar/goldbach-lean/blob/a77fce12013b9dffb85d4a1ddf832ec9aa16ca2c/entries/bombierivinogradov1965/LeanLab/HeathBrown1985/DivisorEps.lean)
+- `algebraic-geometry`: [`entries/brudernperelli1998thm1/LeanLab/HeathBrown1985/DivisorEps.lean`](https://github.com/sthubbar/goldbach-lean/blob/a77fce12013b9dffb85d4a1ddf832ec9aa16ca2c/entries/brudernperelli1998thm1/LeanLab/HeathBrown1985/DivisorEps.lean)
+- `analysis`: [`entries/alsetri2025/LeanLab/HardyLittlewood1923/APPow.lean`](https://github.com/sthubbar/goldbach-lean/blob/a77fce12013b9dffb85d4a1ddf832ec9aa16ca2c/entries/alsetri2025/LeanLab/HardyLittlewood1923/APPow.lean)
+- `analysis`: [`entries/alsetri2025/LeanLab/HardyLittlewood1923/APSums.lean`](https://github.com/sthubbar/goldbach-lean/blob/a77fce12013b9dffb85d4a1ddf832ec9aa16ca2c/entries/alsetri2025/LeanLab/HardyLittlewood1923/APSums.lean)
+- `analysis`: [`entries/alsetri2025/LeanLab/PNTPort/StrongPNT/Fourier.lean`](https://github.com/sthubbar/goldbach-lean/blob/a77fce12013b9dffb85d4a1ddf832ec9aa16ca2c/entries/alsetri2025/LeanLab/PNTPort/StrongPNT/Fourier.lean)
+- `combinatorics`: [`entries/brudernperelli1998thm2/LeanLab/ExceptionalSet/ErdosTuranProof.lean`](https://github.com/sthubbar/goldbach-lean/blob/a77fce12013b9dffb85d4a1ddf832ec9aa16ca2c/entries/brudernperelli1998thm2/LeanLab/ExceptionalSet/ErdosTuranProof.lean)
+- `combinatorics`: [`entries/romanov1934/LeanLab/Romanov/Erdos.lean`](https://github.com/sthubbar/goldbach-lean/blob/a77fce12013b9dffb85d4a1ddf832ec9aa16ca2c/entries/romanov1934/LeanLab/Romanov/Erdos.lean)
+- `combinatorics`: [`entries/romanov1934/LeanLab/Romanov/ErdosDensity.lean`](https://github.com/sthubbar/goldbach-lean/blob/a77fce12013b9dffb85d4a1ddf832ec9aa16ca2c/entries/romanov1934/LeanLab/Romanov/ErdosDensity.lean)
+- `computer-science-verification`: [`entries/platttrudgian2014/LeanLab/PlattTrudgian2014/Lambda.lean`](https://github.com/sthubbar/goldbach-lean/blob/a77fce12013b9dffb85d4a1ddf832ec9aa16ca2c/entries/platttrudgian2014/LeanLab/PlattTrudgian2014/Lambda.lean)
+- `computer-science-verification`: [`entries/platttrudgian2014/LeanLab/PlattTrudgian2014/LambdaBlocks.lean`](https://github.com/sthubbar/goldbach-lean/blob/a77fce12013b9dffb85d4a1ddf832ec9aa16ca2c/entries/platttrudgian2014/LeanLab/PlattTrudgian2014/LambdaBlocks.lean)
+- `computer-science-verification`: [`entries/platttrudgian2014/LeanLab/PlattTrudgian2014/LambdaBounds.lean`](https://github.com/sthubbar/goldbach-lean/blob/a77fce12013b9dffb85d4a1ddf832ec9aa16ca2c/entries/platttrudgian2014/LeanLab/PlattTrudgian2014/LambdaBounds.lean)
+- `langlands-automorphic`: [`entries/alsetri2025/LeanLab/PNTSieve/Selberg.lean`](https://github.com/sthubbar/goldbach-lean/blob/a77fce12013b9dffb85d4a1ddf832ec9aa16ca2c/entries/alsetri2025/LeanLab/PNTSieve/Selberg.lean)
+- `langlands-automorphic`: [`entries/alsetri2025/LeanLab/PNTSieve/SelbergBounds.lean`](https://github.com/sthubbar/goldbach-lean/blob/a77fce12013b9dffb85d4a1ddf832ec9aa16ca2c/entries/alsetri2025/LeanLab/PNTSieve/SelbergBounds.lean)
+- `langlands-automorphic`: [`entries/alsetrishao2024/LeanLab/PNTSieve/Selberg.lean`](https://github.com/sthubbar/goldbach-lean/blob/a77fce12013b9dffb85d4a1ddf832ec9aa16ca2c/entries/alsetrishao2024/LeanLab/PNTSieve/Selberg.lean)

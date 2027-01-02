@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `41cecc2fa925319a5c756baa22d835fa443c0648`
 - **Formal Proof Files:** `10,518` (out of `10,562` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nitromannitol__Lattice-Probability.jsonl.gz` (124.6 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `57.59 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-23T11:09:30Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

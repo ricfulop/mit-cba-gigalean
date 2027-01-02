@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `764d2790be7914946aae4bd956c27bc151ac8235`
 - **Formal Proof Files:** `1,319` (out of `5,307` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sebthedoc__the-price-of-being-right.jsonl.gz` (19.1 KB)
-- **Upstream Git Size:** `260.63 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `265.69 MB` | **Stars:** `5` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T08:30:07Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

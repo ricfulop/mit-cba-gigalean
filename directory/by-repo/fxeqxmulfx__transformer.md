@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/fxeqxmulfx/transformer
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1232231b7c5498a49e565290cdf8d8686e3dc916`
+- **Pinned Commit (`main`):** `d465cdfca28f6ab8acccae37554e3e6e3c22a172`
 - **Formal Proof Files:** `9,409` (out of `17,329` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fxeqxmulfx__transformer.jsonl.gz` (111.4 KB)
-- **Upstream Git Size:** `441.55 MB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T08:59:53Z`
+- **Upstream Git Size:** `443.95 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T10:17:13Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -64,21 +64,21 @@ python3 scripts/gigalean.py fetch fxeqxmulfx/transformer --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`scripts/FlatPolynomialAxioms.lean`](https://github.com/fxeqxmulfx/transformer/blob/1232231b7c5498a49e565290cdf8d8686e3dc916/scripts/FlatPolynomialAxioms.lean)
-- `algebra`: [`scripts/MeanFieldClusteringAxioms.lean`](https://github.com/fxeqxmulfx/transformer/blob/1232231b7c5498a49e565290cdf8d8686e3dc916/scripts/MeanFieldClusteringAxioms.lean)
-- `algebra`: [`scripts/MeanFieldWidthAxioms.lean`](https://github.com/fxeqxmulfx/transformer/blob/1232231b7c5498a49e565290cdf8d8686e3dc916/scripts/MeanFieldWidthAxioms.lean)
-- `analysis`: [`experiments/rotate90_analytic/tools/SamplerWordStart.lean`](https://github.com/fxeqxmulfx/transformer/blob/1232231b7c5498a49e565290cdf8d8686e3dc916/experiments/rotate90_analytic/tools/SamplerWordStart.lean)
-- `analysis`: [`scripts/AnalyticPreparationAxioms.lean`](https://github.com/fxeqxmulfx/transformer/blob/1232231b7c5498a49e565290cdf8d8686e3dc916/scripts/AnalyticPreparationAxioms.lean)
-- `analysis`: [`scripts/RecurrentHilbertAxioms.lean`](https://github.com/fxeqxmulfx/transformer/blob/1232231b7c5498a49e565290cdf8d8686e3dc916/scripts/RecurrentHilbertAxioms.lean)
-- `category-theory`: [`src/Transformer/Landscape/PhaseModel/Abelian.lean`](https://github.com/fxeqxmulfx/transformer/blob/1232231b7c5498a49e565290cdf8d8686e3dc916/src/Transformer/Landscape/PhaseModel/Abelian.lean)
-- `category-theory`: [`src/Transformer/Landscape/PhaseModel/Abelian/Basic.lean`](https://github.com/fxeqxmulfx/transformer/blob/1232231b7c5498a49e565290cdf8d8686e3dc916/src/Transformer/Landscape/PhaseModel/Abelian/Basic.lean)
-- `category-theory`: [`src/Transformer/Landscape/PhaseModel/Abelian/Basin.lean`](https://github.com/fxeqxmulfx/transformer/blob/1232231b7c5498a49e565290cdf8d8686e3dc916/src/Transformer/Landscape/PhaseModel/Abelian/Basin.lean)
-- `combinatorics`: [`src/Transformer/ALM/FloatLattice.lean`](https://github.com/fxeqxmulfx/transformer/blob/1232231b7c5498a49e565290cdf8d8686e3dc916/src/Transformer/ALM/FloatLattice.lean)
-- `combinatorics`: [`src/Transformer/ALM/Lattice.lean`](https://github.com/fxeqxmulfx/transformer/blob/1232231b7c5498a49e565290cdf8d8686e3dc916/src/Transformer/ALM/Lattice.lean)
-- `combinatorics`: [`src/Transformer/ALM/PlanarHead.lean`](https://github.com/fxeqxmulfx/transformer/blob/1232231b7c5498a49e565290cdf8d8686e3dc916/src/Transformer/ALM/PlanarHead.lean)
-- `computer-science-verification`: [`scripts/GrokProtocolAxioms.lean`](https://github.com/fxeqxmulfx/transformer/blob/1232231b7c5498a49e565290cdf8d8686e3dc916/scripts/GrokProtocolAxioms.lean)
-- `computer-science-verification`: [`src/Transformer/AdaFisher/SectionA_Distributed.lean`](https://github.com/fxeqxmulfx/transformer/blob/1232231b7c5498a49e565290cdf8d8686e3dc916/src/Transformer/AdaFisher/SectionA_Distributed.lean)
-- `computer-science-verification`: [`src/Transformer/CapriFourBit/HashWords.lean`](https://github.com/fxeqxmulfx/transformer/blob/1232231b7c5498a49e565290cdf8d8686e3dc916/src/Transformer/CapriFourBit/HashWords.lean)
-- `formalized-papers-general`: [`experiments/archive/synthetic_trainers/baselines/adamw_sparsemax_final_certificate_20261003/snapshot-SparsemaxCertificateAudit.lean`](https://github.com/fxeqxmulfx/transformer/blob/1232231b7c5498a49e565290cdf8d8686e3dc916/experiments/archive/synthetic_trainers/baselines/adamw_sparsemax_final_certificate_20261003/snapshot-SparsemaxCertificateAudit.lean)
-- `formalized-papers-general`: [`experiments/archive/synthetic_trainers/protocols/adamw_stability_20261002/SparsemaxCertificateAudit.lean`](https://github.com/fxeqxmulfx/transformer/blob/1232231b7c5498a49e565290cdf8d8686e3dc916/experiments/archive/synthetic_trainers/protocols/adamw_stability_20261002/SparsemaxCertificateAudit.lean)
-- `formalized-papers-general`: [`experiments/archive/synthetic_trainers/protocols/adamw_stability_20261002/sparsemax-preparation/lean-audit.lean`](https://github.com/fxeqxmulfx/transformer/blob/1232231b7c5498a49e565290cdf8d8686e3dc916/experiments/archive/synthetic_trainers/protocols/adamw_stability_20261002/sparsemax-preparation/lean-audit.lean)
+- `algebra`: [`scripts/FlatPolynomialAxioms.lean`](https://github.com/fxeqxmulfx/transformer/blob/d465cdfca28f6ab8acccae37554e3e6e3c22a172/scripts/FlatPolynomialAxioms.lean)
+- `algebra`: [`scripts/MeanFieldClusteringAxioms.lean`](https://github.com/fxeqxmulfx/transformer/blob/d465cdfca28f6ab8acccae37554e3e6e3c22a172/scripts/MeanFieldClusteringAxioms.lean)
+- `algebra`: [`scripts/MeanFieldWidthAxioms.lean`](https://github.com/fxeqxmulfx/transformer/blob/d465cdfca28f6ab8acccae37554e3e6e3c22a172/scripts/MeanFieldWidthAxioms.lean)
+- `analysis`: [`experiments/rotate90_analytic/tools/SamplerWordStart.lean`](https://github.com/fxeqxmulfx/transformer/blob/d465cdfca28f6ab8acccae37554e3e6e3c22a172/experiments/rotate90_analytic/tools/SamplerWordStart.lean)
+- `analysis`: [`scripts/AnalyticPreparationAxioms.lean`](https://github.com/fxeqxmulfx/transformer/blob/d465cdfca28f6ab8acccae37554e3e6e3c22a172/scripts/AnalyticPreparationAxioms.lean)
+- `analysis`: [`scripts/RecurrentHilbertAxioms.lean`](https://github.com/fxeqxmulfx/transformer/blob/d465cdfca28f6ab8acccae37554e3e6e3c22a172/scripts/RecurrentHilbertAxioms.lean)
+- `category-theory`: [`src/Transformer/Landscape/PhaseModel/Abelian.lean`](https://github.com/fxeqxmulfx/transformer/blob/d465cdfca28f6ab8acccae37554e3e6e3c22a172/src/Transformer/Landscape/PhaseModel/Abelian.lean)
+- `category-theory`: [`src/Transformer/Landscape/PhaseModel/Abelian/Basic.lean`](https://github.com/fxeqxmulfx/transformer/blob/d465cdfca28f6ab8acccae37554e3e6e3c22a172/src/Transformer/Landscape/PhaseModel/Abelian/Basic.lean)
+- `category-theory`: [`src/Transformer/Landscape/PhaseModel/Abelian/Basin.lean`](https://github.com/fxeqxmulfx/transformer/blob/d465cdfca28f6ab8acccae37554e3e6e3c22a172/src/Transformer/Landscape/PhaseModel/Abelian/Basin.lean)
+- `combinatorics`: [`src/Transformer/ALM/FloatLattice.lean`](https://github.com/fxeqxmulfx/transformer/blob/d465cdfca28f6ab8acccae37554e3e6e3c22a172/src/Transformer/ALM/FloatLattice.lean)
+- `combinatorics`: [`src/Transformer/ALM/Lattice.lean`](https://github.com/fxeqxmulfx/transformer/blob/d465cdfca28f6ab8acccae37554e3e6e3c22a172/src/Transformer/ALM/Lattice.lean)
+- `combinatorics`: [`src/Transformer/ALM/PlanarHead.lean`](https://github.com/fxeqxmulfx/transformer/blob/d465cdfca28f6ab8acccae37554e3e6e3c22a172/src/Transformer/ALM/PlanarHead.lean)
+- `computer-science-verification`: [`scripts/GrokProtocolAxioms.lean`](https://github.com/fxeqxmulfx/transformer/blob/d465cdfca28f6ab8acccae37554e3e6e3c22a172/scripts/GrokProtocolAxioms.lean)
+- `computer-science-verification`: [`src/Transformer/AdaFisher/SectionA_Distributed.lean`](https://github.com/fxeqxmulfx/transformer/blob/d465cdfca28f6ab8acccae37554e3e6e3c22a172/src/Transformer/AdaFisher/SectionA_Distributed.lean)
+- `computer-science-verification`: [`src/Transformer/CapriFourBit/HashWords.lean`](https://github.com/fxeqxmulfx/transformer/blob/d465cdfca28f6ab8acccae37554e3e6e3c22a172/src/Transformer/CapriFourBit/HashWords.lean)
+- `formalized-papers-general`: [`experiments/archive/synthetic_trainers/baselines/adamw_sparsemax_final_certificate_20261003/snapshot-SparsemaxCertificateAudit.lean`](https://github.com/fxeqxmulfx/transformer/blob/d465cdfca28f6ab8acccae37554e3e6e3c22a172/experiments/archive/synthetic_trainers/baselines/adamw_sparsemax_final_certificate_20261003/snapshot-SparsemaxCertificateAudit.lean)
+- `formalized-papers-general`: [`experiments/archive/synthetic_trainers/protocols/adamw_stability_20261002/SparsemaxCertificateAudit.lean`](https://github.com/fxeqxmulfx/transformer/blob/d465cdfca28f6ab8acccae37554e3e6e3c22a172/experiments/archive/synthetic_trainers/protocols/adamw_stability_20261002/SparsemaxCertificateAudit.lean)
+- `formalized-papers-general`: [`experiments/archive/synthetic_trainers/protocols/adamw_stability_20261002/sparsemax-preparation/lean-audit.lean`](https://github.com/fxeqxmulfx/transformer/blob/d465cdfca28f6ab8acccae37554e3e6e3c22a172/experiments/archive/synthetic_trainers/protocols/adamw_stability_20261002/sparsemax-preparation/lean-audit.lean)

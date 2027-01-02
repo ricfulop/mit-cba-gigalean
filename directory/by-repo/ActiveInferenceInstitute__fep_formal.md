@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `593` (out of `3,281` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ActiveInferenceInstitute__fep_formal.jsonl.gz` (8.5 KB)
 - **Upstream Git Size:** `50.59 MB` | **Stars:** `6` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T05:57:06Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T11:08:41Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

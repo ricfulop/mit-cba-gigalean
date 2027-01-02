@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c4c43db347098cefd11b967979adfee0a8a1f181`
 - **Formal Proof Files:** `332` (out of `526` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/FormalChem__FormalChem.jsonl.gz` (6.3 KB)
-- **Upstream Git Size:** `27.58 MB` | **Stars:** `21` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `28.14 MB` | **Stars:** `22` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T09:00:30Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

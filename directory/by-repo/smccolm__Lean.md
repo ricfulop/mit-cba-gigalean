@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d69c98c959685be5e63b4c87941e94f4d951819a`
 - **Formal Proof Files:** `31,018` (out of `60,387` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/smccolm__Lean__part01.jsonl.gz`, `index/repos/smccolm__Lean__part02.jsonl.gz` (393.9 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `350.86 MB` | **Stars:** `2` | **License:** `MIT-0`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `2027-01-01T15:31:23Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

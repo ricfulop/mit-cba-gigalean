@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/BrennanRPope/root-composition
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `006c7b3295b0496897eb130b521380db160fda07`
-- **Formal Proof Files:** `879` (out of `10,270` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `c295236dd784a716be17c833b33ecc5ff7f9e60d`
+- **Formal Proof Files:** `881` (out of `10,274` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BrennanRPope__root-composition.jsonl.gz` (15.0 KB)
-- **Upstream Git Size:** `693.26 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2027-01-02T09:01:00Z`
+- **Upstream Git Size:** `699.26 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2027-01-02T10:48:47Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -21,7 +21,7 @@ python3 scripts/gigalean.py fetch BrennanRPope/root-composition --dest .cache/ch
 | [`algebra`](../by-domain/algebra.md) | 422 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 270 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 101 |
-| [`number-theory`](../by-domain/number-theory.md) | 41 |
+| [`number-theory`](../by-domain/number-theory.md) | 43 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 8 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 7 |
 | [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 5 |
@@ -42,7 +42,7 @@ python3 scripts/gigalean.py fetch BrennanRPope/root-composition --dest .cache/ch
 | `theoretical-physics-quantum-gravity` | `lean-causal-composition` | 232 |
 | `tactics-meta-infrastructure` | `topics` | 79 |
 | `algebra` | `lean-library-mathlib` | 45 |
-| `number-theory` | `lean-library` | 29 |
+| `number-theory` | `lean-library` | 31 |
 | `theoretical-physics-quantum-gravity` | `topics` | 25 |
 | `tactics-meta-infrastructure` | `lean-library-mathlib` | 12 |
 | `tactics-meta-infrastructure` | `junk-fix` | 7 |
@@ -61,21 +61,21 @@ python3 scripts/gigalean.py fetch BrennanRPope/root-composition --dest .cache/ch
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`lean-library-mathlib/FusedAlgebra.lean`](https://github.com/BrennanRPope/root-composition/blob/006c7b3295b0496897eb130b521380db160fda07/lean-library-mathlib/FusedAlgebra.lean)
-- `algebra`: [`lean-library-mathlib/FusedAlgebra/Basic.lean`](https://github.com/BrennanRPope/root-composition/blob/006c7b3295b0496897eb130b521380db160fda07/lean-library-mathlib/FusedAlgebra/Basic.lean)
-- `algebra`: [`lean-library-mathlib/FusedAlgebra/Cube.lean`](https://github.com/BrennanRPope/root-composition/blob/006c7b3295b0496897eb130b521380db160fda07/lean-library-mathlib/FusedAlgebra/Cube.lean)
-- `algebraic-geometry`: [`lean-library-mathlib/FusedAlgebra/Topics/Toric/ProjectivePlane.lean`](https://github.com/BrennanRPope/root-composition/blob/006c7b3295b0496897eb130b521380db160fda07/lean-library-mathlib/FusedAlgebra/Topics/Toric/ProjectivePlane.lean)
-- `algebraic-geometry`: [`lean-library-mathlib/FusedAlgebra/Topics/Toric/ToricCharts.lean`](https://github.com/BrennanRPope/root-composition/blob/006c7b3295b0496897eb130b521380db160fda07/lean-library-mathlib/FusedAlgebra/Topics/Toric/ToricCharts.lean)
-- `algebraic-geometry`: [`lean-library/FusedAlgebra/Topics/Toric/Lean_2_1_1__PointCounts.lean`](https://github.com/BrennanRPope/root-composition/blob/006c7b3295b0496897eb130b521380db160fda07/lean-library/FusedAlgebra/Topics/Toric/Lean_2_1_1__PointCounts.lean)
-- `analysis`: [`lean-library-mathlib/FusedAlgebra/Topics/NavierStokes.lean`](https://github.com/BrennanRPope/root-composition/blob/006c7b3295b0496897eb130b521380db160fda07/lean-library-mathlib/FusedAlgebra/Topics/NavierStokes.lean)
-- `analysis`: [`lean-library/FusedAlgebra/Topics/Lean_6_2_2__NavierStokes.lean`](https://github.com/BrennanRPope/root-composition/blob/006c7b3295b0496897eb130b521380db160fda07/lean-library/FusedAlgebra/Topics/Lean_6_2_2__NavierStokes.lean)
-- `analysis`: [`lean-library/FusedAlgebra/Topics/Lean_7_2_11__FourierBridge.lean`](https://github.com/BrennanRPope/root-composition/blob/006c7b3295b0496897eb130b521380db160fda07/lean-library/FusedAlgebra/Topics/Lean_7_2_11__FourierBridge.lean)
-- `category-theory`: [`lean-library/FusedAlgebra/Topics/Lean_7_1_5__CategoryTheory.lean`](https://github.com/BrennanRPope/root-composition/blob/006c7b3295b0496897eb130b521380db160fda07/lean-library/FusedAlgebra/Topics/Lean_7_1_5__CategoryTheory.lean)
-- `combinatorics`: [`lean-library/FusedAlgebra/Foundations/Lean_9_2_5_4_41__StirlingStep.lean`](https://github.com/BrennanRPope/root-composition/blob/006c7b3295b0496897eb130b521380db160fda07/lean-library/FusedAlgebra/Foundations/Lean_9_2_5_4_41__StirlingStep.lean)
-- `combinatorics`: [`lean-library/FusedAlgebra/Foundations/Lean_9_2_5_4_42__StirlingRemainder.lean`](https://github.com/BrennanRPope/root-composition/blob/006c7b3295b0496897eb130b521380db160fda07/lean-library/FusedAlgebra/Foundations/Lean_9_2_5_4_42__StirlingRemainder.lean)
-- `combinatorics`: [`lean-library/FusedAlgebra/Foundations/Lean_9_2_5_4_43__StirlingConstant.lean`](https://github.com/BrennanRPope/root-composition/blob/006c7b3295b0496897eb130b521380db160fda07/lean-library/FusedAlgebra/Foundations/Lean_9_2_5_4_43__StirlingConstant.lean)
-- `computer-science-verification`: [`lean-library-mathlib/FusedAlgebra/Topics/Consensus.lean`](https://github.com/BrennanRPope/root-composition/blob/006c7b3295b0496897eb130b521380db160fda07/lean-library-mathlib/FusedAlgebra/Topics/Consensus.lean)
-- `computer-science-verification`: [`lean-library/FusedAlgebra/Topics/Lean_8_4_5__Consensus.lean`](https://github.com/BrennanRPope/root-composition/blob/006c7b3295b0496897eb130b521380db160fda07/lean-library/FusedAlgebra/Topics/Lean_8_4_5__Consensus.lean)
-- `computer-science-verification`: [`topics/8__applied/8_4_5__consensus/lean/Lean_8_4_5__ConsensusFused.lean`](https://github.com/BrennanRPope/root-composition/blob/006c7b3295b0496897eb130b521380db160fda07/topics/8__applied/8_4_5__consensus/lean/Lean_8_4_5__ConsensusFused.lean)
-- `geometry-topology`: [`lean-library/FusedAlgebra/Topics/Lean_7_3_2__KnotTheory.lean`](https://github.com/BrennanRPope/root-composition/blob/006c7b3295b0496897eb130b521380db160fda07/lean-library/FusedAlgebra/Topics/Lean_7_3_2__KnotTheory.lean)
-- `information-game-theory`: [`lean-library-mathlib/FusedAlgebra/Topics/EntropyNoise.lean`](https://github.com/BrennanRPope/root-composition/blob/006c7b3295b0496897eb130b521380db160fda07/lean-library-mathlib/FusedAlgebra/Topics/EntropyNoise.lean)
+- `algebra`: [`lean-library-mathlib/FusedAlgebra.lean`](https://github.com/BrennanRPope/root-composition/blob/c295236dd784a716be17c833b33ecc5ff7f9e60d/lean-library-mathlib/FusedAlgebra.lean)
+- `algebra`: [`lean-library-mathlib/FusedAlgebra/Basic.lean`](https://github.com/BrennanRPope/root-composition/blob/c295236dd784a716be17c833b33ecc5ff7f9e60d/lean-library-mathlib/FusedAlgebra/Basic.lean)
+- `algebra`: [`lean-library-mathlib/FusedAlgebra/Cube.lean`](https://github.com/BrennanRPope/root-composition/blob/c295236dd784a716be17c833b33ecc5ff7f9e60d/lean-library-mathlib/FusedAlgebra/Cube.lean)
+- `algebraic-geometry`: [`lean-library-mathlib/FusedAlgebra/Topics/Toric/ProjectivePlane.lean`](https://github.com/BrennanRPope/root-composition/blob/c295236dd784a716be17c833b33ecc5ff7f9e60d/lean-library-mathlib/FusedAlgebra/Topics/Toric/ProjectivePlane.lean)
+- `algebraic-geometry`: [`lean-library-mathlib/FusedAlgebra/Topics/Toric/ToricCharts.lean`](https://github.com/BrennanRPope/root-composition/blob/c295236dd784a716be17c833b33ecc5ff7f9e60d/lean-library-mathlib/FusedAlgebra/Topics/Toric/ToricCharts.lean)
+- `algebraic-geometry`: [`lean-library/FusedAlgebra/Topics/Toric/Lean_2_1_1__PointCounts.lean`](https://github.com/BrennanRPope/root-composition/blob/c295236dd784a716be17c833b33ecc5ff7f9e60d/lean-library/FusedAlgebra/Topics/Toric/Lean_2_1_1__PointCounts.lean)
+- `analysis`: [`lean-library-mathlib/FusedAlgebra/Topics/NavierStokes.lean`](https://github.com/BrennanRPope/root-composition/blob/c295236dd784a716be17c833b33ecc5ff7f9e60d/lean-library-mathlib/FusedAlgebra/Topics/NavierStokes.lean)
+- `analysis`: [`lean-library/FusedAlgebra/Topics/Lean_6_2_2__NavierStokes.lean`](https://github.com/BrennanRPope/root-composition/blob/c295236dd784a716be17c833b33ecc5ff7f9e60d/lean-library/FusedAlgebra/Topics/Lean_6_2_2__NavierStokes.lean)
+- `analysis`: [`lean-library/FusedAlgebra/Topics/Lean_7_2_11__FourierBridge.lean`](https://github.com/BrennanRPope/root-composition/blob/c295236dd784a716be17c833b33ecc5ff7f9e60d/lean-library/FusedAlgebra/Topics/Lean_7_2_11__FourierBridge.lean)
+- `category-theory`: [`lean-library/FusedAlgebra/Topics/Lean_7_1_5__CategoryTheory.lean`](https://github.com/BrennanRPope/root-composition/blob/c295236dd784a716be17c833b33ecc5ff7f9e60d/lean-library/FusedAlgebra/Topics/Lean_7_1_5__CategoryTheory.lean)
+- `combinatorics`: [`lean-library/FusedAlgebra/Foundations/Lean_9_2_5_4_41__StirlingStep.lean`](https://github.com/BrennanRPope/root-composition/blob/c295236dd784a716be17c833b33ecc5ff7f9e60d/lean-library/FusedAlgebra/Foundations/Lean_9_2_5_4_41__StirlingStep.lean)
+- `combinatorics`: [`lean-library/FusedAlgebra/Foundations/Lean_9_2_5_4_42__StirlingRemainder.lean`](https://github.com/BrennanRPope/root-composition/blob/c295236dd784a716be17c833b33ecc5ff7f9e60d/lean-library/FusedAlgebra/Foundations/Lean_9_2_5_4_42__StirlingRemainder.lean)
+- `combinatorics`: [`lean-library/FusedAlgebra/Foundations/Lean_9_2_5_4_43__StirlingConstant.lean`](https://github.com/BrennanRPope/root-composition/blob/c295236dd784a716be17c833b33ecc5ff7f9e60d/lean-library/FusedAlgebra/Foundations/Lean_9_2_5_4_43__StirlingConstant.lean)
+- `computer-science-verification`: [`lean-library-mathlib/FusedAlgebra/Topics/Consensus.lean`](https://github.com/BrennanRPope/root-composition/blob/c295236dd784a716be17c833b33ecc5ff7f9e60d/lean-library-mathlib/FusedAlgebra/Topics/Consensus.lean)
+- `computer-science-verification`: [`lean-library/FusedAlgebra/Topics/Lean_8_4_5__Consensus.lean`](https://github.com/BrennanRPope/root-composition/blob/c295236dd784a716be17c833b33ecc5ff7f9e60d/lean-library/FusedAlgebra/Topics/Lean_8_4_5__Consensus.lean)
+- `computer-science-verification`: [`topics/8__applied/8_4_5__consensus/lean/Lean_8_4_5__ConsensusFused.lean`](https://github.com/BrennanRPope/root-composition/blob/c295236dd784a716be17c833b33ecc5ff7f9e60d/topics/8__applied/8_4_5__consensus/lean/Lean_8_4_5__ConsensusFused.lean)
+- `geometry-topology`: [`lean-library/FusedAlgebra/Topics/Lean_7_3_2__KnotTheory.lean`](https://github.com/BrennanRPope/root-composition/blob/c295236dd784a716be17c833b33ecc5ff7f9e60d/lean-library/FusedAlgebra/Topics/Lean_7_3_2__KnotTheory.lean)
+- `information-game-theory`: [`lean-library-mathlib/FusedAlgebra/Topics/EntropyNoise.lean`](https://github.com/BrennanRPope/root-composition/blob/c295236dd784a716be17c833b33ecc5ff7f9e60d/lean-library-mathlib/FusedAlgebra/Topics/EntropyNoise.lean)

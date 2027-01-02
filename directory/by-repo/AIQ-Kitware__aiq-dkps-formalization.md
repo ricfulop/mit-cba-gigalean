@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `35568ca27606583a70b9474664b208581cb6d684`
 - **Formal Proof Files:** `1,576` (out of `3,375` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AIQ-Kitware__aiq-dkps-formalization.jsonl.gz` (21.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `61.93 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-11T22:48:18Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

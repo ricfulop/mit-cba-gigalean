@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `10,727` (out of `11,340` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/competemath__tengoku-sandbox.jsonl.gz` (129.1 KB)
 - **Upstream Git Size:** `653.88 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2027-01-01T10:56:48Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2027-01-02T10:09:17Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

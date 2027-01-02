@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `40598306622038e0a1ce8df8917951e14d71dc5a`
 - **Formal Proof Files:** `123` (out of `159` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jinzi-2026__vibe-math.jsonl.gz` (2.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `16.65 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-02T16:48:38Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

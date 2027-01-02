@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Flatency/s8s10-cdd101
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `fd65d7dc5dc7501d532eedf9dbf8191ca1f8c11e`
-- **Formal Proof Files:** `429` (out of `1,032` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/Flatency__s8s10-cdd101.jsonl.gz` (8.4 KB)
+- **Pinned Commit (`main`):** `91ec0788381f045f248bdeaf254d0d3fc2e8f2f3`
+- **Formal Proof Files:** `438` (out of `1,066` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/Flatency__s8s10-cdd101.jsonl.gz` (8.5 KB)
 - **Upstream Git Size:** `33.15 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-30T14:31:50Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T12:07:09Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch Flatency/s8s10-cdd101 --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 393 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 402 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 9 |
 | [`algebra`](../by-domain/algebra.md) | 8 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 5 |
@@ -36,8 +36,8 @@ python3 scripts/gigalean.py fetch Flatency/s8s10-cdd101 --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `computer-science-verification` | `formalization` | 375 |
-| `computer-science-verification` | `prototypes` | 18 |
+| `computer-science-verification` | `formalization` | 383 |
+| `computer-science-verification` | `prototypes` | 19 |
 | `theoretical-physics-quantum-gravity` | `formalization` | 9 |
 | `algebra` | `formalization` | 8 |
 | `linear-representation` | `formalization` | 5 |
@@ -54,21 +54,21 @@ python3 scripts/gigalean.py fetch Flatency/s8s10-cdd101 --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`formalization/lean4/lean_pkg/BreakpointCocycleAlgebra.lean`](https://github.com/Flatency/s8s10-cdd101/blob/fd65d7dc5dc7501d532eedf9dbf8191ca1f8c11e/formalization/lean4/lean_pkg/BreakpointCocycleAlgebra.lean)
-- `algebra`: [`formalization/lean4/lean_pkg/BreakpointSupportIntervalAlgebra.lean`](https://github.com/Flatency/s8s10-cdd101/blob/fd65d7dc5dc7501d532eedf9dbf8191ca1f8c11e/formalization/lean4/lean_pkg/BreakpointSupportIntervalAlgebra.lean)
-- `algebra`: [`formalization/lean4/lean_pkg/DynamicAlgebraThompsonEmbed.lean`](https://github.com/Flatency/s8s10-cdd101/blob/fd65d7dc5dc7501d532eedf9dbf8191ca1f8c11e/formalization/lean4/lean_pkg/DynamicAlgebraThompsonEmbed.lean)
-- `algebraic-geometry`: [`formalization/lean4/lean_pkg/DyadicUltrametricJetSheaf.lean`](https://github.com/Flatency/s8s10-cdd101/blob/fd65d7dc5dc7501d532eedf9dbf8191ca1f8c11e/formalization/lean4/lean_pkg/DyadicUltrametricJetSheaf.lean)
-- `category-theory`: [`formalization/lean4/lean_pkg/NonAbelianFindHalveAlpha.lean`](https://github.com/Flatency/s8s10-cdd101/blob/fd65d7dc5dc7501d532eedf9dbf8191ca1f8c11e/formalization/lean4/lean_pkg/NonAbelianFindHalveAlpha.lean)
-- `combinatorics`: [`formalization/lean4/lean_pkg/PlanarBoxWindingTopologicalK.lean`](https://github.com/Flatency/s8s10-cdd101/blob/fd65d7dc5dc7501d532eedf9dbf8191ca1f8c11e/formalization/lean4/lean_pkg/PlanarBoxWindingTopologicalK.lean)
-- `computer-science-verification`: [`formalization/lean4/lean_pkg/ATGMultiCutAndCodeBK.lean`](https://github.com/Flatency/s8s10-cdd101/blob/fd65d7dc5dc7501d532eedf9dbf8191ca1f8c11e/formalization/lean4/lean_pkg/ATGMultiCutAndCodeBK.lean)
-- `computer-science-verification`: [`formalization/lean4/lean_pkg/ATGW1SortingAndBregmanBK.lean`](https://github.com/Flatency/s8s10-cdd101/blob/fd65d7dc5dc7501d532eedf9dbf8191ca1f8c11e/formalization/lean4/lean_pkg/ATGW1SortingAndBregmanBK.lean)
-- `computer-science-verification`: [`formalization/lean4/lean_pkg/AbsorbingCompAndLineageBounds.lean`](https://github.com/Flatency/s8s10-cdd101/blob/fd65d7dc5dc7501d532eedf9dbf8191ca1f8c11e/formalization/lean4/lean_pkg/AbsorbingCompAndLineageBounds.lean)
-- `geometry-topology`: [`formalization/lean4/lean_pkg/JointRelativeAffinePairEval.lean`](https://github.com/Flatency/s8s10-cdd101/blob/fd65d7dc5dc7501d532eedf9dbf8191ca1f8c11e/formalization/lean4/lean_pkg/JointRelativeAffinePairEval.lean)
-- `geometry-topology`: [`formalization/lean4/lean_pkg/TropicalPiecewiseAffineDuality.lean`](https://github.com/Flatency/s8s10-cdd101/blob/fd65d7dc5dc7501d532eedf9dbf8191ca1f8c11e/formalization/lean4/lean_pkg/TropicalPiecewiseAffineDuality.lean)
-- `hardware-circuits-zk`: [`formalization/lean4/lean_pkg/LazyTreeMuxAndCopyTaxBarrier.lean`](https://github.com/Flatency/s8s10-cdd101/blob/fd65d7dc5dc7501d532eedf9dbf8191ca1f8c11e/formalization/lean4/lean_pkg/LazyTreeMuxAndCopyTaxBarrier.lean)
-- `information-game-theory`: [`formalization/lean4/lean_pkg/AltS1RelativeJetEntropyBound.lean`](https://github.com/Flatency/s8s10-cdd101/blob/fd65d7dc5dc7501d532eedf9dbf8191ca1f8c11e/formalization/lean4/lean_pkg/AltS1RelativeJetEntropyBound.lean)
-- `information-game-theory`: [`formalization/lean4/lean_pkg/ScopeChannelClosureAndConfluentTreeSheet.lean`](https://github.com/Flatency/s8s10-cdd101/blob/fd65d7dc5dc7501d532eedf9dbf8191ca1f8c11e/formalization/lean4/lean_pkg/ScopeChannelClosureAndConfluentTreeSheet.lean)
-- `linear-representation`: [`formalization/lean4/lean_pkg/CanonicalQuotientGramCut.lean`](https://github.com/Flatency/s8s10-cdd101/blob/fd65d7dc5dc7501d532eedf9dbf8191ca1f8c11e/formalization/lean4/lean_pkg/CanonicalQuotientGramCut.lean)
-- `linear-representation`: [`formalization/lean4/lean_pkg/LocalRankSoundnessAndGramCut.lean`](https://github.com/Flatency/s8s10-cdd101/blob/fd65d7dc5dc7501d532eedf9dbf8191ca1f8c11e/formalization/lean4/lean_pkg/LocalRankSoundnessAndGramCut.lean)
-- `linear-representation`: [`formalization/lean4/lean_pkg/OnlineDynamicGramCutSynthesizer.lean`](https://github.com/Flatency/s8s10-cdd101/blob/fd65d7dc5dc7501d532eedf9dbf8191ca1f8c11e/formalization/lean4/lean_pkg/OnlineDynamicGramCutSynthesizer.lean)
-- `logic-foundations`: [`formalization/lean4/lean_pkg/LinearLogicBoxResonanceBound.lean`](https://github.com/Flatency/s8s10-cdd101/blob/fd65d7dc5dc7501d532eedf9dbf8191ca1f8c11e/formalization/lean4/lean_pkg/LinearLogicBoxResonanceBound.lean)
+- `algebra`: [`formalization/lean4/lean_pkg/BreakpointCocycleAlgebra.lean`](https://github.com/Flatency/s8s10-cdd101/blob/91ec0788381f045f248bdeaf254d0d3fc2e8f2f3/formalization/lean4/lean_pkg/BreakpointCocycleAlgebra.lean)
+- `algebra`: [`formalization/lean4/lean_pkg/BreakpointSupportIntervalAlgebra.lean`](https://github.com/Flatency/s8s10-cdd101/blob/91ec0788381f045f248bdeaf254d0d3fc2e8f2f3/formalization/lean4/lean_pkg/BreakpointSupportIntervalAlgebra.lean)
+- `algebra`: [`formalization/lean4/lean_pkg/DynamicAlgebraThompsonEmbed.lean`](https://github.com/Flatency/s8s10-cdd101/blob/91ec0788381f045f248bdeaf254d0d3fc2e8f2f3/formalization/lean4/lean_pkg/DynamicAlgebraThompsonEmbed.lean)
+- `algebraic-geometry`: [`formalization/lean4/lean_pkg/DyadicUltrametricJetSheaf.lean`](https://github.com/Flatency/s8s10-cdd101/blob/91ec0788381f045f248bdeaf254d0d3fc2e8f2f3/formalization/lean4/lean_pkg/DyadicUltrametricJetSheaf.lean)
+- `category-theory`: [`formalization/lean4/lean_pkg/NonAbelianFindHalveAlpha.lean`](https://github.com/Flatency/s8s10-cdd101/blob/91ec0788381f045f248bdeaf254d0d3fc2e8f2f3/formalization/lean4/lean_pkg/NonAbelianFindHalveAlpha.lean)
+- `combinatorics`: [`formalization/lean4/lean_pkg/PlanarBoxWindingTopologicalK.lean`](https://github.com/Flatency/s8s10-cdd101/blob/91ec0788381f045f248bdeaf254d0d3fc2e8f2f3/formalization/lean4/lean_pkg/PlanarBoxWindingTopologicalK.lean)
+- `computer-science-verification`: [`formalization/lean4/lean_pkg/ATGMultiCutAndCodeBK.lean`](https://github.com/Flatency/s8s10-cdd101/blob/91ec0788381f045f248bdeaf254d0d3fc2e8f2f3/formalization/lean4/lean_pkg/ATGMultiCutAndCodeBK.lean)
+- `computer-science-verification`: [`formalization/lean4/lean_pkg/ATGW1SortingAndBregmanBK.lean`](https://github.com/Flatency/s8s10-cdd101/blob/91ec0788381f045f248bdeaf254d0d3fc2e8f2f3/formalization/lean4/lean_pkg/ATGW1SortingAndBregmanBK.lean)
+- `computer-science-verification`: [`formalization/lean4/lean_pkg/AbsorbingCompAndLineageBounds.lean`](https://github.com/Flatency/s8s10-cdd101/blob/91ec0788381f045f248bdeaf254d0d3fc2e8f2f3/formalization/lean4/lean_pkg/AbsorbingCompAndLineageBounds.lean)
+- `geometry-topology`: [`formalization/lean4/lean_pkg/JointRelativeAffinePairEval.lean`](https://github.com/Flatency/s8s10-cdd101/blob/91ec0788381f045f248bdeaf254d0d3fc2e8f2f3/formalization/lean4/lean_pkg/JointRelativeAffinePairEval.lean)
+- `geometry-topology`: [`formalization/lean4/lean_pkg/TropicalPiecewiseAffineDuality.lean`](https://github.com/Flatency/s8s10-cdd101/blob/91ec0788381f045f248bdeaf254d0d3fc2e8f2f3/formalization/lean4/lean_pkg/TropicalPiecewiseAffineDuality.lean)
+- `hardware-circuits-zk`: [`formalization/lean4/lean_pkg/LazyTreeMuxAndCopyTaxBarrier.lean`](https://github.com/Flatency/s8s10-cdd101/blob/91ec0788381f045f248bdeaf254d0d3fc2e8f2f3/formalization/lean4/lean_pkg/LazyTreeMuxAndCopyTaxBarrier.lean)
+- `information-game-theory`: [`formalization/lean4/lean_pkg/AltS1RelativeJetEntropyBound.lean`](https://github.com/Flatency/s8s10-cdd101/blob/91ec0788381f045f248bdeaf254d0d3fc2e8f2f3/formalization/lean4/lean_pkg/AltS1RelativeJetEntropyBound.lean)
+- `information-game-theory`: [`formalization/lean4/lean_pkg/ScopeChannelClosureAndConfluentTreeSheet.lean`](https://github.com/Flatency/s8s10-cdd101/blob/91ec0788381f045f248bdeaf254d0d3fc2e8f2f3/formalization/lean4/lean_pkg/ScopeChannelClosureAndConfluentTreeSheet.lean)
+- `linear-representation`: [`formalization/lean4/lean_pkg/CanonicalQuotientGramCut.lean`](https://github.com/Flatency/s8s10-cdd101/blob/91ec0788381f045f248bdeaf254d0d3fc2e8f2f3/formalization/lean4/lean_pkg/CanonicalQuotientGramCut.lean)
+- `linear-representation`: [`formalization/lean4/lean_pkg/LocalRankSoundnessAndGramCut.lean`](https://github.com/Flatency/s8s10-cdd101/blob/91ec0788381f045f248bdeaf254d0d3fc2e8f2f3/formalization/lean4/lean_pkg/LocalRankSoundnessAndGramCut.lean)
+- `linear-representation`: [`formalization/lean4/lean_pkg/OnlineDynamicGramCutSynthesizer.lean`](https://github.com/Flatency/s8s10-cdd101/blob/91ec0788381f045f248bdeaf254d0d3fc2e8f2f3/formalization/lean4/lean_pkg/OnlineDynamicGramCutSynthesizer.lean)
+- `logic-foundations`: [`formalization/lean4/lean_pkg/LinearLogicBoxResonanceBound.lean`](https://github.com/Flatency/s8s10-cdd101/blob/91ec0788381f045f248bdeaf254d0d3fc2e8f2f3/formalization/lean4/lean_pkg/LinearLogicBoxResonanceBound.lean)

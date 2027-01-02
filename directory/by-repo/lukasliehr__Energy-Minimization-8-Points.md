@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `51c415bc78d4c3b164e4296d458a9d0e98c3f74d`
 - **Formal Proof Files:** `16,321` (out of `17,337` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lukasliehr__Energy-Minimization-8-Points.jsonl.gz` (133.4 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `276.72 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-14T22:02:10Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

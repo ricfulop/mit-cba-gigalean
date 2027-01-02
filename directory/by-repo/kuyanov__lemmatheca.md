@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a7c63b4e3df9f25b07275f13d1e3c94324473f76`
 - **Formal Proof Files:** `1,279` (out of `18,313` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kuyanov__lemmatheca.jsonl.gz` (18.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `18.85 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-11-27T17:49:10Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

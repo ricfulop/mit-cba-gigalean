@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e5bd624b79c5968bdbb4a48c0747c342b12542c1`
 - **Formal Proof Files:** `537` (out of `604` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/KeShih__coupling-independence-implies-zero-freeness.jsonl.gz` (6.9 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `9.04 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-11-02T13:05:56Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

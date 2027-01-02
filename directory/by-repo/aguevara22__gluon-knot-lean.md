@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a6a5705cb2c3e2aeeb5175f9fa72b682af9179e7`
 - **Formal Proof Files:** `4,036` (out of `8,433` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/aguevara22__gluon-knot-lean.jsonl.gz` (44.9 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `48.50 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-11-07T08:21:38Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

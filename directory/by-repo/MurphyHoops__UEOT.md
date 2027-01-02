@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3ba3134ddd0681f0e2d6ba43f46abc1db63318d4`
 - **Formal Proof Files:** `1,728` (out of `10,349` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/MurphyHoops__UEOT.jsonl.gz` (28.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `183.75 MB` | **Stars:** `2` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-11-27T06:51:28Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

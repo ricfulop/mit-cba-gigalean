@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f8c09f563b3ac343958855f62aeeaacb85c2dad2`
 - **Formal Proof Files:** `12,511` (out of `50,250` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Anchen-AI4Math__prove2me_workspace.jsonl.gz` (157.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `371.34 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-10-17T02:52:58Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

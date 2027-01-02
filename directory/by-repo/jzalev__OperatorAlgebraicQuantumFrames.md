@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `2812dc8a8f36ddb8cb7d537fdd00874a5ab05f7e`
 - **Formal Proof Files:** `607` (out of `707` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jzalev__OperatorAlgebraicQuantumFrames.jsonl.gz` (8.5 KB)
-- **Upstream Git Size:** `69.48 MB` | **Stars:** `2` | **License:** `CC-BY-4.0`
+- **Upstream Git Size:** `69.50 MB` | **Stars:** `2` | **License:** `CC-BY-4.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T08:39:35Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Unifying particles and gravity with relational quantum frames from algebraic first principles.
 

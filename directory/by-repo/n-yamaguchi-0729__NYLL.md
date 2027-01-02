@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/n-yamaguchi-0729/NYLL
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`transitive_lake`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `5e6262018eed79cb71a1565a5a5d3cf9d084cfc2`
-- **Formal Proof Files:** `21,963` (out of `22,083` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `3b2289b0e5877d2ce77468be713c965f81be4460`
+- **Formal Proof Files:** `21,963` (out of `22,084` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/n-yamaguchi-0729__NYLL.jsonl.gz` (282.0 KB)
 - **Upstream Git Size:** `80.54 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-02T00:47:59Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-02T11:40:55Z`
 - **Notes:** Transitive Lake/submodule dependency discovered via shencebebetterme/CatLib.
 
 ## Agent Commands
@@ -63,21 +63,21 @@ python3 scripts/gigalean.py fetch n-yamaguchi-0729/NYLL --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Nyll/AlgebraicCurves/Cohomology/ModulePresheafIsClosedSetOfLeCechFinrankBaseChangeResidueField.lean`](https://github.com/n-yamaguchi-0729/NYLL/blob/5e6262018eed79cb71a1565a5a5d3cf9d084cfc2/Nyll/AlgebraicCurves/Cohomology/ModulePresheafIsClosedSetOfLeCechFinrankBaseChangeResidueField.lean)
-- `algebra`: [`Nyll/AlgebraicCurves/Cohomology/Sheaves/EulerCharacteristic/InvertibleIdealEulerCharSectionsOfTensorInvModuleEq.lean`](https://github.com/n-yamaguchi-0729/NYLL/blob/5e6262018eed79cb71a1565a5a5d3cf9d084cfc2/Nyll/AlgebraicCurves/Cohomology/Sheaves/EulerCharacteristic/InvertibleIdealEulerCharSectionsOfTensorInvModuleEq.lean)
-- `algebra`: [`Nyll/AlgebraicCurves/Differentials/Kaehler/AlgebraTraceInvMulDerivationEqInvNormMulDerivationNorm.lean`](https://github.com/n-yamaguchi-0729/NYLL/blob/5e6262018eed79cb71a1565a5a5d3cf9d084cfc2/Nyll/AlgebraicCurves/Differentials/Kaehler/AlgebraTraceInvMulDerivationEqInvNormMulDerivationNorm.lean)
-- `algebraic-geometry`: [`Nyll/AbelianVarieties/All.lean`](https://github.com/n-yamaguchi-0729/NYLL/blob/5e6262018eed79cb71a1565a5a5d3cf9d084cfc2/Nyll/AbelianVarieties/All.lean)
-- `algebraic-geometry`: [`Nyll/AbelianVarieties/Basic.lean`](https://github.com/n-yamaguchi-0729/NYLL/blob/5e6262018eed79cb71a1565a5a5d3cf9d084cfc2/Nyll/AbelianVarieties/Basic.lean)
-- `algebraic-geometry`: [`Nyll/AbelianVarieties/Cohomology/All.lean`](https://github.com/n-yamaguchi-0729/NYLL/blob/5e6262018eed79cb71a1565a5a5d3cf9d084cfc2/Nyll/AbelianVarieties/Cohomology/All.lean)
-- `analysis`: [`Nyll/AlgebraicCurves/Differentials/Cartier/CartierOperatorUnique.lean`](https://github.com/n-yamaguchi-0729/NYLL/blob/5e6262018eed79cb71a1565a5a5d3cf9d084cfc2/Nyll/AlgebraicCurves/Differentials/Cartier/CartierOperatorUnique.lean)
-- `analysis`: [`Nyll/AlgebraicCurves/Differentials/Cartier/DlogCartierOperatorFixed.lean`](https://github.com/n-yamaguchi-0729/NYLL/blob/5e6262018eed79cb71a1565a5a5d3cf9d084cfc2/Nyll/AlgebraicCurves/Differentials/Cartier/DlogCartierOperatorFixed.lean)
-- `analysis`: [`Nyll/AlgebraicCurves/Hilbert/All.lean`](https://github.com/n-yamaguchi-0729/NYLL/blob/5e6262018eed79cb71a1565a5a5d3cf9d084cfc2/Nyll/AlgebraicCurves/Hilbert/All.lean)
-- `category-theory`: [`Nyll/AlgebraicCurves/RelativeDivisors/Representability/RelEffCartierDivFunctor.lean`](https://github.com/n-yamaguchi-0729/NYLL/blob/5e6262018eed79cb71a1565a5a5d3cf9d084cfc2/Nyll/AlgebraicCurves/RelativeDivisors/Representability/RelEffCartierDivFunctor.lean)
-- `category-theory`: [`Nyll/ClassFieldTheory/AlgebraicFunctionFieldTheory/Artin/AbelianRestriction.lean`](https://github.com/n-yamaguchi-0729/NYLL/blob/5e6262018eed79cb71a1565a5a5d3cf9d084cfc2/Nyll/ClassFieldTheory/AlgebraicFunctionFieldTheory/Artin/AbelianRestriction.lean)
-- `category-theory`: [`Nyll/ClassFieldTheory/AlgebraicFunctionFieldTheory/Artin/FiniteAbelian.lean`](https://github.com/n-yamaguchi-0729/NYLL/blob/5e6262018eed79cb71a1565a5a5d3cf9d084cfc2/Nyll/ClassFieldTheory/AlgebraicFunctionFieldTheory/Artin/FiniteAbelian.lean)
-- `combinatorics`: [`Nyll/AlgebraicCurves/FunctionFields/Transcendence/GraphRelation.lean`](https://github.com/n-yamaguchi-0729/NYLL/blob/5e6262018eed79cb71a1565a5a5d3cf9d084cfc2/Nyll/AlgebraicCurves/FunctionFields/Transcendence/GraphRelation.lean)
-- `combinatorics`: [`Nyll/AlgebraicCurves/RelativeDivisors/PointSums/IEqKerGraphOverMul.lean`](https://github.com/n-yamaguchi-0729/NYLL/blob/5e6262018eed79cb71a1565a5a5d3cf9d084cfc2/Nyll/AlgebraicCurves/RelativeDivisors/PointSums/IEqKerGraphOverMul.lean)
-- `combinatorics`: [`Nyll/AlgebraicCurves/RelativeDivisors/PointSums/IEqProdKerGraph.lean`](https://github.com/n-yamaguchi-0729/NYLL/blob/5e6262018eed79cb71a1565a5a5d3cf9d084cfc2/Nyll/AlgebraicCurves/RelativeDivisors/PointSums/IEqProdKerGraph.lean)
-- `computer-science-verification`: [`Nyll/AlgebraicCurves/Differentials/Residues/TateCompression.lean`](https://github.com/n-yamaguchi-0729/NYLL/blob/5e6262018eed79cb71a1565a5a5d3cf9d084cfc2/Nyll/AlgebraicCurves/Differentials/Residues/TateCompression.lean)
-- `computer-science-verification`: [`Nyll/EtaleHomotopy/Pro/Homotopy/Higher/Compression.lean`](https://github.com/n-yamaguchi-0729/NYLL/blob/5e6262018eed79cb71a1565a5a5d3cf9d084cfc2/Nyll/EtaleHomotopy/Pro/Homotopy/Higher/Compression.lean)
-- `formalized-papers-general`: [`.github/scripts/ReplayDelta.lean`](https://github.com/n-yamaguchi-0729/NYLL/blob/5e6262018eed79cb71a1565a5a5d3cf9d084cfc2/.github/scripts/ReplayDelta.lean)
+- `algebra`: [`Nyll/AlgebraicCurves/Cohomology/ModulePresheafIsClosedSetOfLeCechFinrankBaseChangeResidueField.lean`](https://github.com/n-yamaguchi-0729/NYLL/blob/3b2289b0e5877d2ce77468be713c965f81be4460/Nyll/AlgebraicCurves/Cohomology/ModulePresheafIsClosedSetOfLeCechFinrankBaseChangeResidueField.lean)
+- `algebra`: [`Nyll/AlgebraicCurves/Cohomology/Sheaves/EulerCharacteristic/InvertibleIdealEulerCharSectionsOfTensorInvModuleEq.lean`](https://github.com/n-yamaguchi-0729/NYLL/blob/3b2289b0e5877d2ce77468be713c965f81be4460/Nyll/AlgebraicCurves/Cohomology/Sheaves/EulerCharacteristic/InvertibleIdealEulerCharSectionsOfTensorInvModuleEq.lean)
+- `algebra`: [`Nyll/AlgebraicCurves/Differentials/Kaehler/AlgebraTraceInvMulDerivationEqInvNormMulDerivationNorm.lean`](https://github.com/n-yamaguchi-0729/NYLL/blob/3b2289b0e5877d2ce77468be713c965f81be4460/Nyll/AlgebraicCurves/Differentials/Kaehler/AlgebraTraceInvMulDerivationEqInvNormMulDerivationNorm.lean)
+- `algebraic-geometry`: [`Nyll/AbelianVarieties/All.lean`](https://github.com/n-yamaguchi-0729/NYLL/blob/3b2289b0e5877d2ce77468be713c965f81be4460/Nyll/AbelianVarieties/All.lean)
+- `algebraic-geometry`: [`Nyll/AbelianVarieties/Basic.lean`](https://github.com/n-yamaguchi-0729/NYLL/blob/3b2289b0e5877d2ce77468be713c965f81be4460/Nyll/AbelianVarieties/Basic.lean)
+- `algebraic-geometry`: [`Nyll/AbelianVarieties/Cohomology/All.lean`](https://github.com/n-yamaguchi-0729/NYLL/blob/3b2289b0e5877d2ce77468be713c965f81be4460/Nyll/AbelianVarieties/Cohomology/All.lean)
+- `analysis`: [`Nyll/AlgebraicCurves/Differentials/Cartier/CartierOperatorUnique.lean`](https://github.com/n-yamaguchi-0729/NYLL/blob/3b2289b0e5877d2ce77468be713c965f81be4460/Nyll/AlgebraicCurves/Differentials/Cartier/CartierOperatorUnique.lean)
+- `analysis`: [`Nyll/AlgebraicCurves/Differentials/Cartier/DlogCartierOperatorFixed.lean`](https://github.com/n-yamaguchi-0729/NYLL/blob/3b2289b0e5877d2ce77468be713c965f81be4460/Nyll/AlgebraicCurves/Differentials/Cartier/DlogCartierOperatorFixed.lean)
+- `analysis`: [`Nyll/AlgebraicCurves/Hilbert/All.lean`](https://github.com/n-yamaguchi-0729/NYLL/blob/3b2289b0e5877d2ce77468be713c965f81be4460/Nyll/AlgebraicCurves/Hilbert/All.lean)
+- `category-theory`: [`Nyll/AlgebraicCurves/RelativeDivisors/Representability/RelEffCartierDivFunctor.lean`](https://github.com/n-yamaguchi-0729/NYLL/blob/3b2289b0e5877d2ce77468be713c965f81be4460/Nyll/AlgebraicCurves/RelativeDivisors/Representability/RelEffCartierDivFunctor.lean)
+- `category-theory`: [`Nyll/ClassFieldTheory/AlgebraicFunctionFieldTheory/Artin/AbelianRestriction.lean`](https://github.com/n-yamaguchi-0729/NYLL/blob/3b2289b0e5877d2ce77468be713c965f81be4460/Nyll/ClassFieldTheory/AlgebraicFunctionFieldTheory/Artin/AbelianRestriction.lean)
+- `category-theory`: [`Nyll/ClassFieldTheory/AlgebraicFunctionFieldTheory/Artin/FiniteAbelian.lean`](https://github.com/n-yamaguchi-0729/NYLL/blob/3b2289b0e5877d2ce77468be713c965f81be4460/Nyll/ClassFieldTheory/AlgebraicFunctionFieldTheory/Artin/FiniteAbelian.lean)
+- `combinatorics`: [`Nyll/AlgebraicCurves/FunctionFields/Transcendence/GraphRelation.lean`](https://github.com/n-yamaguchi-0729/NYLL/blob/3b2289b0e5877d2ce77468be713c965f81be4460/Nyll/AlgebraicCurves/FunctionFields/Transcendence/GraphRelation.lean)
+- `combinatorics`: [`Nyll/AlgebraicCurves/RelativeDivisors/PointSums/IEqKerGraphOverMul.lean`](https://github.com/n-yamaguchi-0729/NYLL/blob/3b2289b0e5877d2ce77468be713c965f81be4460/Nyll/AlgebraicCurves/RelativeDivisors/PointSums/IEqKerGraphOverMul.lean)
+- `combinatorics`: [`Nyll/AlgebraicCurves/RelativeDivisors/PointSums/IEqProdKerGraph.lean`](https://github.com/n-yamaguchi-0729/NYLL/blob/3b2289b0e5877d2ce77468be713c965f81be4460/Nyll/AlgebraicCurves/RelativeDivisors/PointSums/IEqProdKerGraph.lean)
+- `computer-science-verification`: [`Nyll/AlgebraicCurves/Differentials/Residues/TateCompression.lean`](https://github.com/n-yamaguchi-0729/NYLL/blob/3b2289b0e5877d2ce77468be713c965f81be4460/Nyll/AlgebraicCurves/Differentials/Residues/TateCompression.lean)
+- `computer-science-verification`: [`Nyll/EtaleHomotopy/Pro/Homotopy/Higher/Compression.lean`](https://github.com/n-yamaguchi-0729/NYLL/blob/3b2289b0e5877d2ce77468be713c965f81be4460/Nyll/EtaleHomotopy/Pro/Homotopy/Higher/Compression.lean)
+- `formalized-papers-general`: [`.github/scripts/ReplayDelta.lean`](https://github.com/n-yamaguchi-0729/NYLL/blob/3b2289b0e5877d2ce77468be713c965f81be4460/.github/scripts/ReplayDelta.lean)

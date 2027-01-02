@@ -5,8 +5,8 @@
 - **Pinned Commit (`csqit-main`):** `88735c7449a4c4ab62d16fc74885d573c736390c`
 - **Formal Proof Files:** `208` (out of `312` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/New-Beginning-Universe-Research-Group__CSQIT.jsonl.gz` (3.5 KB)
-- **Upstream Git Size:** `9.73 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc6` | **Last Pushed:** `2027-01-02T06:40:39Z`
+- **Upstream Git Size:** `9.80 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc6` | **Last Pushed:** `2027-01-02T09:56:48Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d4a69c86099cf2d5c43cfc64431a4f4addc2f248`
 - **Formal Proof Files:** `333` (out of `404` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yuanchenyang__nonconvex_sos_landscape.jsonl.gz` (4.6 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `4.29 MB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-08-25T00:21:56Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

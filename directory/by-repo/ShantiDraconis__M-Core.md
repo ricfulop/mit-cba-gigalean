@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `638f5a4bf6040421aaa1f26d9f0ae4bd29eb37dc`
 - **Formal Proof Files:** `5,092` (out of `13,788` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ShantiDraconis__M-Core.jsonl.gz` (72.9 KB)
-- **Upstream Git Size:** `72.91 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `72.97 MB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2027-01-02T08:43:23Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b81582ed8675b3ee6cd89f128cf400dd0cae83c2`
 - **Formal Proof Files:** `518` (out of `3,221` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BIOSxDELIRIUM__records-and-proofs.jsonl.gz` (6.4 KB)
-- **Upstream Git Size:** `121.62 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T08:50:45Z`
+- **Upstream Git Size:** `121.89 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T09:24:52Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

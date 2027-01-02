@@ -2,8 +2,8 @@
 
 Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, and entanglement.
 
-- **Total Formal Files:** `521,365`
-- **Contributing Repositories:** `1395`
+- **Total Formal Files:** `522,797`
+- **Contributing Repositories:** `1429`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain theoretical-physics-quantum-gravity`
 
 ## Contributing Repositories
@@ -11,17 +11,17 @@ Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, an
 |---|---:|---:|---|
 | [`formal-math-library/quantum-topology`](../by-repo/formal-math-library__quantum-topology.md) | 202,926 | 356,344 | `cc485809` |
 | [`math-proof/lemma`](../by-repo/math-proof__lemma.md) | 30,471 | 73,165 | `6af39523` |
-| [`lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory`](../by-repo/lbotao399-stack__AI-attempts-on-constructing-SUSY-gauge-theory.md) | 22,798 | 31,809 | `167e2a15` |
+| [`lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory`](../by-repo/lbotao399-stack__AI-attempts-on-constructing-SUSY-gauge-theory.md) | 23,293 | 32,382 | `a1b98bb2` |
 | [`ealdent/quantum-clock-networks`](../by-repo/ealdent__quantum-clock-networks.md) | 15,485 | 18,778 | `b4c6f510` |
 | [`mischa-thisness/PhysProof`](../by-repo/mischa-thisness__PhysProof.md) | 13,073 | 17,868 | `ae4ccf17` |
 | [`ethanwsussman/Yang--Mills-LLM-experiment`](../by-repo/ethanwsussman__Yang--Mills-LLM-experiment.md) | 12,570 | 12,591 | `0507d38d` |
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 11,258 | 337,495 | `aabc7405` |
 | [`Njakasoa/finite-causal-lab`](../by-repo/Njakasoa__finite-causal-lab.md) | 8,340 | 14,566 | `0d7f8cfb` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 7,936 | 42,195 | `5d34759b` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 7,940 | 42,207 | `30bed56b` |
 | [`MettaMazza/SFT-v4-LEAN-VERIFIED`](../by-repo/MettaMazza__SFT-v4-LEAN-VERIFIED.md) | 7,918 | 25,910 | `cf433237` |
 | [`xishan2024/lean-formalizations-5`](../by-repo/xishan2024__lean-formalizations-5.md) | 7,739 | 7,740 | `963d2a3d` |
 | [`yang-mills-group/OpenAI-YM-20261028`](../by-repo/yang-mills-group__OpenAI-YM-20261028.md) | 7,618 | 9,477 | `3456e5e7` |
-| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 6,724 | 514,770 | `b3ff270b` |
+| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 6,736 | 516,000 | `f13f07fc` |
 | [`michael-haufschild-gib/hgt`](../by-repo/michael-haufschild-gib__hgt.md) | 6,047 | 82,914 | `317c0011` |
 | [`Jiyuan-Tan/CausalSmith`](../by-repo/Jiyuan-Tan__CausalSmith.md) | 5,026 | 6,635 | `cf971ab5` |
 | [`yimeng2026/TOE-SYLVA`](../by-repo/yimeng2026__TOE-SYLVA.md) | 4,052 | 22,453 | `a8d4ae82` |
@@ -33,22 +33,22 @@ Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, an
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `library` | 205,436 |
-| `n1` | 22,783 |
+| `library` | 205,506 |
+| `n1` | 23,278 |
 | `Theorem` | 16,225 |
 | `studies` | 13,945 |
 | `YM4 Lean` | 12,570 |
 | `vendor` | 12,247 |
 | `Def` | 12,085 |
 | `formal` | 10,188 |
-| `model` | 8,879 |
+| `model` | 8,880 |
 | `experiments` | 8,497 |
-| `research` | 7,900 |
+| `research` | 7,903 |
 | `QuantumFormalizations` | 7,736 |
 | `YM` | 7,602 |
 | `openai` | 7,240 |
-| `D5` | 5,981 |
-| `sylva_formalization` | 4,046 |
+| `D5` | 5,985 |
+| `sylva_formalization` | 4,093 |
 | `CausalSmith` | 3,793 |
 | `LGTLean` | 3,388 |
 | `paper:openai-math` | 3,180 |
