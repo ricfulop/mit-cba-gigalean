@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/bigospeedrun/verifier
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ac36a9986a51d278683d8b4b9d6ccb308b628f47`
-- **Formal Proof Files:** `9,032` (out of `9,757` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/bigospeedrun__verifier.jsonl.gz` (103.9 KB)
-- **Upstream Git Size:** `118.67 MB` | **Stars:** `6` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-02T07:47:54Z`
+- **Pinned Commit (`main`):** `61665aaca51c1354febf573f0f06aa98eb3694ba`
+- **Formal Proof Files:** `9,038` (out of `9,779` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/bigospeedrun__verifier.jsonl.gz` (104.0 KB)
+- **Upstream Git Size:** `118.84 MB` | **Stars:** `6` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-02T08:42:31Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch bigospeedrun/verifier --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 6,653 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 6,654 |
 | [`analysis`](../by-domain/analysis.md) | 1,058 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 671 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 240 |
@@ -30,9 +30,9 @@ python3 scripts/gigalean.py fetch bigospeedrun/verifier --dest .cache/checkouts
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 27 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 13 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 12 |
+| [`geometry-topology`](../by-domain/geometry-topology.md) | 6 |
 | [`logic-foundations`](../by-domain/logic-foundations.md) | 4 |
 | [`information-game-theory`](../by-domain/information-game-theory.md) | 3 |
-| [`geometry-topology`](../by-domain/geometry-topology.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
@@ -45,7 +45,7 @@ python3 scripts/gigalean.py fetch bigospeedrun/verifier --dest .cache/checkouts
 | `theoretical-physics-quantum-gravity` | `submissions` | 91 |
 | `algebra` | `submissions` | 62 |
 | `number-theory` | `submissions` | 42 |
-| `tactics-meta-infrastructure` | `challenges` | 39 |
+| `tactics-meta-infrastructure` | `challenges` | 40 |
 | `hardware-circuits-zk` | `submissions` | 27 |
 | `combinatorics` | `submissions` | 26 |
 | `tactics-meta-infrastructure` | `auto-research` | 24 |
@@ -53,28 +53,28 @@ python3 scripts/gigalean.py fetch bigospeedrun/verifier --dest .cache/checkouts
 | `measure-dynamics` | `submissions` | 11 |
 | `tactics-meta-infrastructure` | `tests` | 8 |
 | `linear-representation` | `challenges` | 5 |
+| `geometry-topology` | `challenges` | 5 |
 | `combinatorics` | `challenges` | 4 |
 | `logic-foundations` | `submissions` | 4 |
 | `number-theory` | `auto-research` | 3 |
-| `combinatorics` | `auto-research` | 3 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`submissions/3sum/xgbtxy-width-budget/Submission/Boost/Algebra.lean`](https://github.com/bigospeedrun/verifier/blob/ac36a9986a51d278683d8b4b9d6ccb308b628f47/submissions/3sum/xgbtxy-width-budget/Submission/Boost/Algebra.lean)
-- `algebra`: [`submissions/3sum/xgbtxy-width-budget/Submission/ThreeSum/LightBooleanDot.lean`](https://github.com/bigospeedrun/verifier/blob/ac36a9986a51d278683d8b4b9d6ccb308b628f47/submissions/3sum/xgbtxy-width-budget/Submission/ThreeSum/LightBooleanDot.lean)
-- `algebra`: [`submissions/3sum/xgbtxy-width-budget/Submission/ThreeSum/LightPolynomialCoefficient.lean`](https://github.com/bigospeedrun/verifier/blob/ac36a9986a51d278683d8b4b9d6ccb308b628f47/submissions/3sum/xgbtxy-width-budget/Submission/ThreeSum/LightPolynomialCoefficient.lean)
-- `analysis`: [`auto-research/audits/2026-10-28-sovereignsteak-fourier-c588-local/code/Scope.lean`](https://github.com/bigospeedrun/verifier/blob/ac36a9986a51d278683d8b4b9d6ccb308b628f47/auto-research/audits/2026-10-28-sovereignsteak-fourier-c588-local/code/Scope.lean)
-- `analysis`: [`challenges/dft/UniformFourierE8.lean`](https://github.com/bigospeedrun/verifier/blob/ac36a9986a51d278683d8b4b9d6ccb308b628f47/challenges/dft/UniformFourierE8.lean)
-- `analysis`: [`submissions/dft/ananasclassic-relays5585/Submission/OAI/Computability/FourierTransform/Goal.lean`](https://github.com/bigospeedrun/verifier/blob/ac36a9986a51d278683d8b4b9d6ccb308b628f47/submissions/dft/ananasclassic-relays5585/Submission/OAI/Computability/FourierTransform/Goal.lean)
-- `combinatorics`: [`auto-research/audits/2026-10-29-sovereignsteak-matroid-prophet-local/code/Scope.lean`](https://github.com/bigospeedrun/verifier/blob/ac36a9986a51d278683d8b4b9d6ccb308b628f47/auto-research/audits/2026-10-29-sovereignsteak-matroid-prophet-local/code/Scope.lean)
-- `combinatorics`: [`auto-research/audits/2026-10-29-sovereignsteak-spherical-ramsey-local/code/Scope.lean`](https://github.com/bigospeedrun/verifier/blob/ac36a9986a51d278683d8b4b9d6ccb308b628f47/auto-research/audits/2026-10-29-sovereignsteak-spherical-ramsey-local/code/Scope.lean)
-- `combinatorics`: [`auto-research/formalization/2026-10-21-ptweezy-matroid-prophet-scalar-certificate/code/MatroidScalar.lean`](https://github.com/bigospeedrun/verifier/blob/ac36a9986a51d278683d8b4b9d6ccb308b628f47/auto-research/formalization/2026-10-21-ptweezy-matroid-prophet-scalar-certificate/code/MatroidScalar.lean)
-- `computer-science-verification`: [`submissions/3sum/xgbtxy-width-budget/Submission/Boost/Compiler.lean`](https://github.com/bigospeedrun/verifier/blob/ac36a9986a51d278683d8b4b9d6ccb308b628f47/submissions/3sum/xgbtxy-width-budget/Submission/Boost/Compiler.lean)
-- `computer-science-verification`: [`submissions/3sum/xgbtxy-width-budget/Submission/Boost/Hash.lean`](https://github.com/bigospeedrun/verifier/blob/ac36a9986a51d278683d8b4b9d6ccb308b628f47/submissions/3sum/xgbtxy-width-budget/Submission/Boost/Hash.lean)
-- `computer-science-verification`: [`submissions/3sum/xgbtxy-width-budget/Submission/ThreeSum/HashFamily.lean`](https://github.com/bigospeedrun/verifier/blob/ac36a9986a51d278683d8b4b9d6ccb308b628f47/submissions/3sum/xgbtxy-width-budget/Submission/ThreeSum/HashFamily.lean)
-- `geometry-topology`: [`auto-research/audits/2026-10-29-sovereignsteak-euclidean-five-color-local/code/Scope.lean`](https://github.com/bigospeedrun/verifier/blob/ac36a9986a51d278683d8b4b9d6ccb308b628f47/auto-research/audits/2026-10-29-sovereignsteak-euclidean-five-color-local/code/Scope.lean)
-- `hardware-circuits-zk`: [`submissions/apsp/emre9690-absorption-retune/Submission/ThreeSumApsp/Programs/Sec4/Theorem30/Lookup.lean`](https://github.com/bigospeedrun/verifier/blob/ac36a9986a51d278683d8b4b9d6ccb308b628f47/submissions/apsp/emre9690-absorption-retune/Submission/ThreeSumApsp/Programs/Sec4/Theorem30/Lookup.lean)
-- `hardware-circuits-zk`: [`submissions/apsp/fringewidth-apsp-299556085/Submission/ThreeSumApsp/Programs/Sec4/Theorem30/Lookup.lean`](https://github.com/bigospeedrun/verifier/blob/ac36a9986a51d278683d8b4b9d6ccb308b628f47/submissions/apsp/fringewidth-apsp-299556085/Submission/ThreeSumApsp/Programs/Sec4/Theorem30/Lookup.lean)
-- `hardware-circuits-zk`: [`submissions/apsp/ldct-apsp-2995561/Submission/ThreeSumApsp/Programs/Sec4/Theorem30/Lookup.lean`](https://github.com/bigospeedrun/verifier/blob/ac36a9986a51d278683d8b4b9d6ccb308b628f47/submissions/apsp/ldct-apsp-2995561/Submission/ThreeSumApsp/Programs/Sec4/Theorem30/Lookup.lean)
-- `information-game-theory`: [`auto-research/audits/2026-10-29-sovereignsteak-metric-entropy-local/code/Scope.lean`](https://github.com/bigospeedrun/verifier/blob/ac36a9986a51d278683d8b4b9d6ccb308b628f47/auto-research/audits/2026-10-29-sovereignsteak-metric-entropy-local/code/Scope.lean)
-- `information-game-theory`: [`submissions/3sum/xgbtxy-width-budget/Submission/Boost/Channel.lean`](https://github.com/bigospeedrun/verifier/blob/ac36a9986a51d278683d8b4b9d6ccb308b628f47/submissions/3sum/xgbtxy-width-budget/Submission/Boost/Channel.lean)
+- `algebra`: [`submissions/3sum/xgbtxy-width-budget/Submission/Boost/Algebra.lean`](https://github.com/bigospeedrun/verifier/blob/61665aaca51c1354febf573f0f06aa98eb3694ba/submissions/3sum/xgbtxy-width-budget/Submission/Boost/Algebra.lean)
+- `algebra`: [`submissions/3sum/xgbtxy-width-budget/Submission/ThreeSum/LightBooleanDot.lean`](https://github.com/bigospeedrun/verifier/blob/61665aaca51c1354febf573f0f06aa98eb3694ba/submissions/3sum/xgbtxy-width-budget/Submission/ThreeSum/LightBooleanDot.lean)
+- `algebra`: [`submissions/3sum/xgbtxy-width-budget/Submission/ThreeSum/LightPolynomialCoefficient.lean`](https://github.com/bigospeedrun/verifier/blob/61665aaca51c1354febf573f0f06aa98eb3694ba/submissions/3sum/xgbtxy-width-budget/Submission/ThreeSum/LightPolynomialCoefficient.lean)
+- `analysis`: [`auto-research/audits/2026-10-28-sovereignsteak-fourier-c588-local/code/Scope.lean`](https://github.com/bigospeedrun/verifier/blob/61665aaca51c1354febf573f0f06aa98eb3694ba/auto-research/audits/2026-10-28-sovereignsteak-fourier-c588-local/code/Scope.lean)
+- `analysis`: [`challenges/dft/UniformFourierE8.lean`](https://github.com/bigospeedrun/verifier/blob/61665aaca51c1354febf573f0f06aa98eb3694ba/challenges/dft/UniformFourierE8.lean)
+- `analysis`: [`submissions/dft/ananasclassic-relays5585/Submission/OAI/Computability/FourierTransform/Goal.lean`](https://github.com/bigospeedrun/verifier/blob/61665aaca51c1354febf573f0f06aa98eb3694ba/submissions/dft/ananasclassic-relays5585/Submission/OAI/Computability/FourierTransform/Goal.lean)
+- `combinatorics`: [`auto-research/audits/2026-10-29-sovereignsteak-matroid-prophet-local/code/Scope.lean`](https://github.com/bigospeedrun/verifier/blob/61665aaca51c1354febf573f0f06aa98eb3694ba/auto-research/audits/2026-10-29-sovereignsteak-matroid-prophet-local/code/Scope.lean)
+- `combinatorics`: [`auto-research/audits/2026-10-29-sovereignsteak-spherical-ramsey-local/code/Scope.lean`](https://github.com/bigospeedrun/verifier/blob/61665aaca51c1354febf573f0f06aa98eb3694ba/auto-research/audits/2026-10-29-sovereignsteak-spherical-ramsey-local/code/Scope.lean)
+- `combinatorics`: [`auto-research/formalization/2026-10-21-ptweezy-matroid-prophet-scalar-certificate/code/MatroidScalar.lean`](https://github.com/bigospeedrun/verifier/blob/61665aaca51c1354febf573f0f06aa98eb3694ba/auto-research/formalization/2026-10-21-ptweezy-matroid-prophet-scalar-certificate/code/MatroidScalar.lean)
+- `computer-science-verification`: [`submissions/3sum/xgbtxy-width-budget/Submission/Boost/Compiler.lean`](https://github.com/bigospeedrun/verifier/blob/61665aaca51c1354febf573f0f06aa98eb3694ba/submissions/3sum/xgbtxy-width-budget/Submission/Boost/Compiler.lean)
+- `computer-science-verification`: [`submissions/3sum/xgbtxy-width-budget/Submission/Boost/Hash.lean`](https://github.com/bigospeedrun/verifier/blob/61665aaca51c1354febf573f0f06aa98eb3694ba/submissions/3sum/xgbtxy-width-budget/Submission/Boost/Hash.lean)
+- `computer-science-verification`: [`submissions/3sum/xgbtxy-width-budget/Submission/ThreeSum/HashFamily.lean`](https://github.com/bigospeedrun/verifier/blob/61665aaca51c1354febf573f0f06aa98eb3694ba/submissions/3sum/xgbtxy-width-budget/Submission/ThreeSum/HashFamily.lean)
+- `geometry-topology`: [`auto-research/audits/2026-10-29-sovereignsteak-euclidean-five-color-local/code/Scope.lean`](https://github.com/bigospeedrun/verifier/blob/61665aaca51c1354febf573f0f06aa98eb3694ba/auto-research/audits/2026-10-29-sovereignsteak-euclidean-five-color-local/code/Scope.lean)
+- `geometry-topology`: [`challenges/other-metric-tsp/Lists.lean`](https://github.com/bigospeedrun/verifier/blob/61665aaca51c1354febf573f0f06aa98eb3694ba/challenges/other-metric-tsp/Lists.lean)
+- `geometry-topology`: [`challenges/other-metric-tsp/Outside.lean`](https://github.com/bigospeedrun/verifier/blob/61665aaca51c1354febf573f0f06aa98eb3694ba/challenges/other-metric-tsp/Outside.lean)
+- `hardware-circuits-zk`: [`submissions/apsp/emre9690-absorption-retune/Submission/ThreeSumApsp/Programs/Sec4/Theorem30/Lookup.lean`](https://github.com/bigospeedrun/verifier/blob/61665aaca51c1354febf573f0f06aa98eb3694ba/submissions/apsp/emre9690-absorption-retune/Submission/ThreeSumApsp/Programs/Sec4/Theorem30/Lookup.lean)
+- `hardware-circuits-zk`: [`submissions/apsp/fringewidth-apsp-299556085/Submission/ThreeSumApsp/Programs/Sec4/Theorem30/Lookup.lean`](https://github.com/bigospeedrun/verifier/blob/61665aaca51c1354febf573f0f06aa98eb3694ba/submissions/apsp/fringewidth-apsp-299556085/Submission/ThreeSumApsp/Programs/Sec4/Theorem30/Lookup.lean)
+- `hardware-circuits-zk`: [`submissions/apsp/ldct-apsp-2995561/Submission/ThreeSumApsp/Programs/Sec4/Theorem30/Lookup.lean`](https://github.com/bigospeedrun/verifier/blob/61665aaca51c1354febf573f0f06aa98eb3694ba/submissions/apsp/ldct-apsp-2995561/Submission/ThreeSumApsp/Programs/Sec4/Theorem30/Lookup.lean)

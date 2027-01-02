@@ -2,14 +2,14 @@
 
 Open problem corpora, formal physics libraries, and large collaborative proof blueprints.
 
-- **Repositories:** `88` | **Total Formal Files:** `1,306,643`
+- **Repositories:** `88` | **Total Formal Files:** `1,306,981`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
 | [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | `lean4` | `curated` | 259,793 | `open-conjectures` | `36de99f0b1` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | `lean4` | `curated` | 228,491 | `algebra` | `a41915e0ff` |
 | [`open-goat/pequalnp-proofs`](../by-repo/open-goat__pequalnp-proofs.md) | `lean4` | `curated` | 148,626 | `tactics-meta-infrastructure` | `4db4bf9514` |
-| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | `lean4` | `curated` | 138,753 | `langlands-automorphic` | `821f6b28b8` |
+| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | `lean4` | `curated` | 139,091 | `langlands-automorphic` | `838ac526dc` |
 | [`constantterm/gln`](../by-repo/constantterm__gln.md) | `lean4` | `curated` | 129,497 | `langlands-automorphic` | `9924a353b7` |
 | [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | `lean4` | `curated` | 93,940 | `algebra` | `0c6635528a` |
 | [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | `lean4` | `curated` | 64,216 | `algebraic-geometry` | `d759079eeb` |
@@ -20,7 +20,7 @@ Open problem corpora, formal physics libraries, and large collaborative proof bl
 | [`1337isnot1337/solved-conjectures`](../by-repo/1337isnot1337__solved-conjectures.md) | `lean4` | `curated` | 15,442 | `tactics-meta-infrastructure` | `7154fc12ea` |
 | [`yang-mills-group/OpenAI-YM-20261028`](../by-repo/yang-mills-group__OpenAI-YM-20261028.md) | `lean4` | `curated` | 9,477 | `theoretical-physics-quantum-gravity` | `3456e5e75c` |
 | [`subfish-zhou/goldbach-lean`](../by-repo/subfish-zhou__goldbach-lean.md) | `lean4` | `curated` | 7,347 | `number-theory` | `9d4c3a4010` |
-| [`vlad902/dart-lean`](../by-repo/vlad902__dart-lean.md) | `lean4` | `curated` | 7,059 | `algebra` | `d9d4e76588` |
+| [`vlad902/dart-lean`](../by-repo/vlad902__dart-lean.md) | `lean4` | `curated` | 7,059 | `algebra` | `0969874a60` |
 | [`lean-dojo/PDEAtlas`](../by-repo/lean-dojo__PDEAtlas.md) | `lean4` | `curated` | 6,891 | `analysis` | `20990308cb` |
 | [`manolesc/ExoticFourSphere`](../by-repo/manolesc__ExoticFourSphere.md) | `lean4` | `curated` | 6,421 | `geometry-topology` | `5845c7a2c1` |
 | [`plby/Erdos90`](../by-repo/plby__Erdos90.md) | `lean4` | `curated` | 5,271 | `algebra` | `2062b0e6c9` |

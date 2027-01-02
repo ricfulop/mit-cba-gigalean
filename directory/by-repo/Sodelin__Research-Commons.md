@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `61,236` (out of `112,276` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Sodelin__Research-Commons__part01.jsonl.gz`, `index/repos/Sodelin__Research-Commons__part02.jsonl.gz`, `index/repos/Sodelin__Research-Commons__part03.jsonl.gz`, `index/repos/Sodelin__Research-Commons__part04.jsonl.gz`, `index/repos/Sodelin__Research-Commons__part05.jsonl.gz` (2.23 MB)
 - **Upstream Git Size:** `1.13 GB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-02T03:27:17Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-02T08:38:39Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

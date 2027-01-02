@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c122afba0f428527f3340f0f95eae546287f90d6`
 - **Formal Proof Files:** `87,467` (out of `87,628` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dan-blank__gln-compact__part01.jsonl.gz`, `index/repos/dan-blank__gln-compact__part02.jsonl.gz`, `index/repos/dan-blank__gln-compact__part03.jsonl.gz`, `index/repos/dan-blank__gln-compact__part04.jsonl.gz` (1.20 MB)
-- **Upstream Git Size:** `384.38 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `427.66 MB` | **Stars:** `4` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-02T07:50:51Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

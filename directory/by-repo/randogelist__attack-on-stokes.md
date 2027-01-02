@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `974eedf7abfaa215e7eb046a250af2bb4dcb4bfa`
 - **Formal Proof Files:** `43,068` (out of `47,198` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/randogelist__attack-on-stokes__part01.jsonl.gz`, `index/repos/randogelist__attack-on-stokes__part02.jsonl.gz` (554.7 KB)
-- **Upstream Git Size:** `91.04 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `91.04 MB` | **Stars:** `0` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2027-01-01T20:57:30Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

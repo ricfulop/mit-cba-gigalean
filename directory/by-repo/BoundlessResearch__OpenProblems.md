@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/BoundlessResearch/OpenProblems
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8b990a46dffacef6148200e06da35b2ceb93c916`
-- **Formal Proof Files:** `1,212` (out of `20,210` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/BoundlessResearch__OpenProblems.jsonl.gz` (21.7 KB)
-- **Upstream Git Size:** `296.66 MB` | **Stars:** `11` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T07:49:46Z`
+- **Pinned Commit (`main`):** `5fce5d6f22c1d3412c8c03d0db7de9e55212263f`
+- **Formal Proof Files:** `1,216` (out of `20,363` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/BoundlessResearch__OpenProblems.jsonl.gz` (21.8 KB)
+- **Upstream Git Size:** `301.37 MB` | **Stars:** `11` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T08:53:20Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch BoundlessResearch/OpenProblems --dest .cache/c
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 1,025 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 1,029 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 52 |
 | [`algebra`](../by-domain/algebra.md) | 28 |
 | [`number-theory`](../by-domain/number-theory.md) | 18 |
@@ -42,7 +42,7 @@ python3 scripts/gigalean.py fetch BoundlessResearch/OpenProblems --dest .cache/c
 | Domain | Subarea | Files |
 |---|---|---:|
 | `formalized-papers-general` | `Boundless` | 558 |
-| `formalized-papers-general` | `proofs` | 467 |
+| `formalized-papers-general` | `proofs` | 471 |
 | `combinatorics` | `Boundless` | 52 |
 | `algebra` | `Boundless` | 28 |
 | `number-theory` | `Boundless` | 16 |
@@ -64,21 +64,21 @@ python3 scripts/gigalean.py fetch BoundlessResearch/OpenProblems --dest .cache/c
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Boundless/Problems/Curated/AreAllFinitelyGeneratedGroupsWithEdt0lWord.lean`](https://github.com/BoundlessResearch/OpenProblems/blob/8b990a46dffacef6148200e06da35b2ceb93c916/Boundless/Problems/Curated/AreAllFinitelyGeneratedGroupsWithEdt0lWord.lean)
-- `algebra`: [`Boundless/Problems/Curated/AutomaticityOfTheFieldOfRealNumbersUnderAu.lean`](https://github.com/BoundlessResearch/OpenProblems/blob/8b990a46dffacef6148200e06da35b2ceb93c916/Boundless/Problems/Curated/AutomaticityOfTheFieldOfRealNumbersUnderAu.lean)
-- `algebra`: [`Boundless/Problems/Curated/CanADeterministicPolynomialTimeAlgorithmFin.lean`](https://github.com/BoundlessResearch/OpenProblems/blob/8b990a46dffacef6148200e06da35b2ceb93c916/Boundless/Problems/Curated/CanADeterministicPolynomialTimeAlgorithmFin.lean)
-- `algebraic-geometry`: [`Boundless/Problems/Curated/ParameterizedApproximationSchemeForWeightedRe.lean`](https://github.com/BoundlessResearch/OpenProblems/blob/8b990a46dffacef6148200e06da35b2ceb93c916/Boundless/Problems/Curated/ParameterizedApproximationSchemeForWeightedRe.lean)
-- `analysis`: [`Boundless/Problems/Curated/AsymptoticKissingNumberGrowthOfCraigSLatt.lean`](https://github.com/BoundlessResearch/OpenProblems/blob/8b990a46dffacef6148200e06da35b2ceb93c916/Boundless/Problems/Curated/AsymptoticKissingNumberGrowthOfCraigSLatt.lean)
-- `analysis`: [`Boundless/Problems/Curated/AsymptoticMinimizationOf4CyclesInTournam.lean`](https://github.com/BoundlessResearch/OpenProblems/blob/8b990a46dffacef6148200e06da35b2ceb93c916/Boundless/Problems/Curated/AsymptoticMinimizationOf4CyclesInTournam.lean)
-- `analysis`: [`Boundless/Problems/Curated/DecidabilityOfHilbertSTenthProblemForCubic.lean`](https://github.com/BoundlessResearch/OpenProblems/blob/8b990a46dffacef6148200e06da35b2ceb93c916/Boundless/Problems/Curated/DecidabilityOfHilbertSTenthProblemForCubic.lean)
-- `category-theory`: [`Boundless/Problems/Curated/IsTheAbelianRepetitionThresholdMathrmArtK.lean`](https://github.com/BoundlessResearch/OpenProblems/blob/8b990a46dffacef6148200e06da35b2ceb93c916/Boundless/Problems/Curated/IsTheAbelianRepetitionThresholdMathrmArtK.lean)
-- `combinatorics`: [`Boundless/Featured/RamseyFiveFive.lean`](https://github.com/BoundlessResearch/OpenProblems/blob/8b990a46dffacef6148200e06da35b2ceb93c916/Boundless/Featured/RamseyFiveFive.lean)
-- `combinatorics`: [`Boundless/Problems/Curated/AnOreTypeTheoremFor3GraphsDoesA2Shad.lean`](https://github.com/BoundlessResearch/OpenProblems/blob/8b990a46dffacef6148200e06da35b2ceb93c916/Boundless/Problems/Curated/AnOreTypeTheoremFor3GraphsDoesA2Shad.lean)
-- `combinatorics`: [`Boundless/Problems/Curated/CanEveryBridgelessCubicGraphBeCoveredByFo.lean`](https://github.com/BoundlessResearch/OpenProblems/blob/8b990a46dffacef6148200e06da35b2ceb93c916/Boundless/Problems/Curated/CanEveryBridgelessCubicGraphBeCoveredByFo.lean)
-- `computer-science-verification`: [`Boundless/Featured/SortingNineWires.lean`](https://github.com/BoundlessResearch/OpenProblems/blob/8b990a46dffacef6148200e06da35b2ceb93c916/Boundless/Featured/SortingNineWires.lean)
-- `computer-science-verification`: [`Boundless/Problems/Curated/AdaptivePolynomialTimeTuringReductionsWithM.lean`](https://github.com/BoundlessResearch/OpenProblems/blob/8b990a46dffacef6148200e06da35b2ceb93c916/Boundless/Problems/Curated/AdaptivePolynomialTimeTuringReductionsWithM.lean)
-- `computer-science-verification`: [`Boundless/Problems/Curated/AlonS23ConjectureIsLambdaMinGTauGeFra.lean`](https://github.com/BoundlessResearch/OpenProblems/blob/8b990a46dffacef6148200e06da35b2ceb93c916/Boundless/Problems/Curated/AlonS23ConjectureIsLambdaMinGTauGeFra.lean)
-- `formalized-papers-general`: [`Boundless/Featured/AnonymousPricing.lean`](https://github.com/BoundlessResearch/OpenProblems/blob/8b990a46dffacef6148200e06da35b2ceb93c916/Boundless/Featured/AnonymousPricing.lean)
-- `formalized-papers-general`: [`Boundless/Featured/BinaryRandomizedResponse.lean`](https://github.com/BoundlessResearch/OpenProblems/blob/8b990a46dffacef6148200e06da35b2ceb93c916/Boundless/Featured/BinaryRandomizedResponse.lean)
-- `formalized-papers-general`: [`Boundless/Featured/CernyReset.lean`](https://github.com/BoundlessResearch/OpenProblems/blob/8b990a46dffacef6148200e06da35b2ceb93c916/Boundless/Featured/CernyReset.lean)
-- `geometry-topology`: [`Boundless/Problems/Curated/CanTheCompactnessGapForAgnosticTransductiveL.lean`](https://github.com/BoundlessResearch/OpenProblems/blob/8b990a46dffacef6148200e06da35b2ceb93c916/Boundless/Problems/Curated/CanTheCompactnessGapForAgnosticTransductiveL.lean)
+- `algebra`: [`Boundless/Problems/Curated/AreAllFinitelyGeneratedGroupsWithEdt0lWord.lean`](https://github.com/BoundlessResearch/OpenProblems/blob/5fce5d6f22c1d3412c8c03d0db7de9e55212263f/Boundless/Problems/Curated/AreAllFinitelyGeneratedGroupsWithEdt0lWord.lean)
+- `algebra`: [`Boundless/Problems/Curated/AutomaticityOfTheFieldOfRealNumbersUnderAu.lean`](https://github.com/BoundlessResearch/OpenProblems/blob/5fce5d6f22c1d3412c8c03d0db7de9e55212263f/Boundless/Problems/Curated/AutomaticityOfTheFieldOfRealNumbersUnderAu.lean)
+- `algebra`: [`Boundless/Problems/Curated/CanADeterministicPolynomialTimeAlgorithmFin.lean`](https://github.com/BoundlessResearch/OpenProblems/blob/5fce5d6f22c1d3412c8c03d0db7de9e55212263f/Boundless/Problems/Curated/CanADeterministicPolynomialTimeAlgorithmFin.lean)
+- `algebraic-geometry`: [`Boundless/Problems/Curated/ParameterizedApproximationSchemeForWeightedRe.lean`](https://github.com/BoundlessResearch/OpenProblems/blob/5fce5d6f22c1d3412c8c03d0db7de9e55212263f/Boundless/Problems/Curated/ParameterizedApproximationSchemeForWeightedRe.lean)
+- `analysis`: [`Boundless/Problems/Curated/AsymptoticKissingNumberGrowthOfCraigSLatt.lean`](https://github.com/BoundlessResearch/OpenProblems/blob/5fce5d6f22c1d3412c8c03d0db7de9e55212263f/Boundless/Problems/Curated/AsymptoticKissingNumberGrowthOfCraigSLatt.lean)
+- `analysis`: [`Boundless/Problems/Curated/AsymptoticMinimizationOf4CyclesInTournam.lean`](https://github.com/BoundlessResearch/OpenProblems/blob/5fce5d6f22c1d3412c8c03d0db7de9e55212263f/Boundless/Problems/Curated/AsymptoticMinimizationOf4CyclesInTournam.lean)
+- `analysis`: [`Boundless/Problems/Curated/DecidabilityOfHilbertSTenthProblemForCubic.lean`](https://github.com/BoundlessResearch/OpenProblems/blob/5fce5d6f22c1d3412c8c03d0db7de9e55212263f/Boundless/Problems/Curated/DecidabilityOfHilbertSTenthProblemForCubic.lean)
+- `category-theory`: [`Boundless/Problems/Curated/IsTheAbelianRepetitionThresholdMathrmArtK.lean`](https://github.com/BoundlessResearch/OpenProblems/blob/5fce5d6f22c1d3412c8c03d0db7de9e55212263f/Boundless/Problems/Curated/IsTheAbelianRepetitionThresholdMathrmArtK.lean)
+- `combinatorics`: [`Boundless/Featured/RamseyFiveFive.lean`](https://github.com/BoundlessResearch/OpenProblems/blob/5fce5d6f22c1d3412c8c03d0db7de9e55212263f/Boundless/Featured/RamseyFiveFive.lean)
+- `combinatorics`: [`Boundless/Problems/Curated/AnOreTypeTheoremFor3GraphsDoesA2Shad.lean`](https://github.com/BoundlessResearch/OpenProblems/blob/5fce5d6f22c1d3412c8c03d0db7de9e55212263f/Boundless/Problems/Curated/AnOreTypeTheoremFor3GraphsDoesA2Shad.lean)
+- `combinatorics`: [`Boundless/Problems/Curated/CanEveryBridgelessCubicGraphBeCoveredByFo.lean`](https://github.com/BoundlessResearch/OpenProblems/blob/5fce5d6f22c1d3412c8c03d0db7de9e55212263f/Boundless/Problems/Curated/CanEveryBridgelessCubicGraphBeCoveredByFo.lean)
+- `computer-science-verification`: [`Boundless/Featured/SortingNineWires.lean`](https://github.com/BoundlessResearch/OpenProblems/blob/5fce5d6f22c1d3412c8c03d0db7de9e55212263f/Boundless/Featured/SortingNineWires.lean)
+- `computer-science-verification`: [`Boundless/Problems/Curated/AdaptivePolynomialTimeTuringReductionsWithM.lean`](https://github.com/BoundlessResearch/OpenProblems/blob/5fce5d6f22c1d3412c8c03d0db7de9e55212263f/Boundless/Problems/Curated/AdaptivePolynomialTimeTuringReductionsWithM.lean)
+- `computer-science-verification`: [`Boundless/Problems/Curated/AlonS23ConjectureIsLambdaMinGTauGeFra.lean`](https://github.com/BoundlessResearch/OpenProblems/blob/5fce5d6f22c1d3412c8c03d0db7de9e55212263f/Boundless/Problems/Curated/AlonS23ConjectureIsLambdaMinGTauGeFra.lean)
+- `formalized-papers-general`: [`Boundless/Featured/AnonymousPricing.lean`](https://github.com/BoundlessResearch/OpenProblems/blob/5fce5d6f22c1d3412c8c03d0db7de9e55212263f/Boundless/Featured/AnonymousPricing.lean)
+- `formalized-papers-general`: [`Boundless/Featured/BinaryRandomizedResponse.lean`](https://github.com/BoundlessResearch/OpenProblems/blob/5fce5d6f22c1d3412c8c03d0db7de9e55212263f/Boundless/Featured/BinaryRandomizedResponse.lean)
+- `formalized-papers-general`: [`Boundless/Featured/CernyReset.lean`](https://github.com/BoundlessResearch/OpenProblems/blob/5fce5d6f22c1d3412c8c03d0db7de9e55212263f/Boundless/Featured/CernyReset.lean)
+- `geometry-topology`: [`Boundless/Problems/Curated/CanTheCompactnessGapForAgnosticTransductiveL.lean`](https://github.com/BoundlessResearch/OpenProblems/blob/5fce5d6f22c1d3412c8c03d0db7de9e55212263f/Boundless/Problems/Curated/CanTheCompactnessGapForAgnosticTransductiveL.lean)
