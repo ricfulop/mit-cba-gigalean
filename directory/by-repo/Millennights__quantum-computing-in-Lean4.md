@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5f28b2fe8e0b6fa28668f7efcd85c0889d2ba2d8`
 - **Formal Proof Files:** `15` (out of `23` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Millennights__quantum-computing-in-Lean4.jsonl.gz` (408 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `70.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `2026-07-19T13:02:30Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

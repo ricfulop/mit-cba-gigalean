@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2027-01-02T10:18:48Z",
+  "checked_at_utc": "2027-01-02T13:23:39Z",
   "lookback_days": 14,
-  "candidate_count": 78,
+  "candidate_count": 82,
   "candidates": [
     {
       "full_name": "yang-mills-group/YM",
@@ -316,7 +316,7 @@
         "source_files": 2421,
         "overlaps": "n-yamaguchi-0729/NYLL",
         "subset_of": "n-yamaguchi-0729/NYLL",
-        "reference_sha": "5e6262018eed79cb71a1565a5a5d3cf9d084cfc2",
+        "reference_sha": "3b2289b0e5877d2ce77468be713c965f81be4460",
         "estimated_jaccard": 0.09931,
         "estimated_containment": 1.0,
         "relation": "subset_mirror"
@@ -393,20 +393,6 @@
       "head_sha": "2bb800ba09f69497244fe70e2315c4b04c3b8bba"
     },
     {
-      "full_name": "ahmetozer27/HodgeConjecture",
-      "html_url": "https://github.com/ahmetozer27/HodgeConjecture",
-      "stars": 1,
-      "default_branch": "main",
-      "pushed_at": "2027-01-01T11:04:29Z",
-      "description": "Lean 4 Hodge Conjecture formalization (233 files, 0 sorry) + 62 reports: van Geemen-Schutt 2025 §5.9, Weil 8-folds, Fermat d<=64, c_NL=426, kappa=4 VHS",
-      "suggested_domain": "algebraic-geometry",
-      "discovery_source": "lean_zulip",
-      "zulip_channel": "AI authored projects",
-      "zulip_topic": "HodgeConjecture and  solved some problems",
-      "zulip_mentions": 1,
-      "head_sha": "7385e46f70a886b5a5833b2055a2634f06a74929"
-    },
-    {
       "full_name": "LucDuponcheelAtGitHub/formal-conjectures",
       "html_url": "https://github.com/LucDuponcheelAtGitHub/formal-conjectures",
       "default_branch": "main",
@@ -432,31 +418,6 @@
         "relation": "near_duplicate"
       },
       "head_sha": "fed3ae33aa2f5ccadfc7b4a6d3ed135bf408ca92"
-    },
-    {
-      "full_name": "alexgrowing/whalestudio",
-      "html_url": "https://github.com/alexgrowing/whalestudio",
-      "default_branch": "main",
-      "stars": 1,
-      "pushed_at": "2026-12-20T06:21:20Z",
-      "description": "",
-      "suggested_domain": "formalized-papers-general",
-      "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "alexgrowing/whalestudio",
-        "head_sha": "329597d0bf40b7f0e317cf7435c1429cc174fe07",
-        "status": "review_overlap",
-        "default_branch": "main",
-        "stars": 1,
-        "pushed_at": "2026-12-20T06:21:20Z",
-        "formal_files": 176013,
-        "distinct_files": 175998,
-        "source_files": 175998,
-        "overlaps": "CocoSgt/riemann-hypothesis-lean",
-        "reference_sha": "7cbf7a0c32fca1badf05931879a37c3f8a2b03b4",
-        "estimated_jaccard": 1.0
-      },
-      "head_sha": "329597d0bf40b7f0e317cf7435c1429cc174fe07"
     },
     {
       "full_name": "aaddbda/collatz-explicit-density-e146",
@@ -504,7 +465,7 @@
         "source_files": 11102,
         "overlaps": "n-yamaguchi-0729/NYLL",
         "subset_of": "n-yamaguchi-0729/NYLL",
-        "reference_sha": "5e6262018eed79cb71a1565a5a5d3cf9d084cfc2",
+        "reference_sha": "3b2289b0e5877d2ce77468be713c965f81be4460",
         "estimated_jaccard": 0.503448,
         "estimated_containment": 1.0,
         "relation": "subset_mirror"
@@ -532,40 +493,12 @@
         "source_files": 4791,
         "overlaps": "n-yamaguchi-0729/NYLL",
         "subset_of": "n-yamaguchi-0729/NYLL",
-        "reference_sha": "5e6262018eed79cb71a1565a5a5d3cf9d084cfc2",
+        "reference_sha": "3b2289b0e5877d2ce77468be713c965f81be4460",
         "estimated_jaccard": 0.22674,
         "estimated_containment": 0.99697,
         "relation": "subset_mirror"
       },
       "head_sha": "d4e408c39151e0b673db2841d2cff6abd0564d33"
-    },
-    {
-      "full_name": "n-yamaguchi-0729/JannsenWingberg",
-      "html_url": "https://github.com/n-yamaguchi-0729/JannsenWingberg",
-      "default_branch": "main",
-      "stars": 1,
-      "pushed_at": "2027-01-02T00:48:06Z",
-      "description": "",
-      "suggested_domain": "formalized-papers-general",
-      "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "n-yamaguchi-0729/JannsenWingberg",
-        "head_sha": "bea080cd7b640b17c20fe683ae338e0186b40aa8",
-        "status": "review_overlap",
-        "default_branch": "main",
-        "stars": 1,
-        "pushed_at": "2027-01-02T00:48:06Z",
-        "formal_files": 1938,
-        "distinct_files": 1938,
-        "source_files": 1938,
-        "overlaps": "n-yamaguchi-0729/NYLL",
-        "subset_of": "n-yamaguchi-0729/NYLL",
-        "reference_sha": "5e6262018eed79cb71a1565a5a5d3cf9d084cfc2",
-        "estimated_jaccard": 0.077241,
-        "estimated_containment": 1.0,
-        "relation": "subset_mirror"
-      },
-      "head_sha": "bea080cd7b640b17c20fe683ae338e0186b40aa8"
     },
     {
       "full_name": "n-yamaguchi-0729/SawinTotallyRealTowers",
@@ -588,40 +521,12 @@
         "source_files": 1902,
         "overlaps": "n-yamaguchi-0729/NYLL",
         "subset_of": "n-yamaguchi-0729/NYLL",
-        "reference_sha": "5e6262018eed79cb71a1565a5a5d3cf9d084cfc2",
+        "reference_sha": "3b2289b0e5877d2ce77468be713c965f81be4460",
         "estimated_jaccard": 0.077877,
         "estimated_containment": 0.991228,
         "relation": "subset_mirror"
       },
       "head_sha": "0ea2364d01d387e0d74f1a636fdae48f233ecae3"
-    },
-    {
-      "full_name": "nousentllc/VP-VNP-Review",
-      "html_url": "https://github.com/nousentllc/VP-VNP-Review",
-      "default_branch": "main",
-      "stars": 1,
-      "pushed_at": "2027-01-02T01:08:21Z",
-      "description": "",
-      "suggested_domain": "formalized-papers-general",
-      "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "nousentllc/VP-VNP-Review",
-        "head_sha": "26de0ccc59de4fa35e8f1aafcaa0b70c60306d02",
-        "status": "review_overlap",
-        "default_branch": "main",
-        "stars": 1,
-        "pushed_at": "2027-01-02T01:08:21Z",
-        "formal_files": 350,
-        "distinct_files": 350,
-        "source_files": 350,
-        "overlaps": "Stratum-Research-Group/0.LeanMathlibs_proofed",
-        "subset_of": "Stratum-Research-Group/0.LeanMathlibs_proofed",
-        "reference_sha": "b3ff270b4c27ce614f9c0200f2b06a5b97f77ff3",
-        "estimated_jaccard": 0.000472,
-        "estimated_containment": 1.0,
-        "relation": "subset_mirror"
-      },
-      "head_sha": "26de0ccc59de4fa35e8f1aafcaa0b70c60306d02"
     },
     {
       "full_name": "Layr-Labs/ecdsafail-lean",
@@ -649,6 +554,33 @@
         "relation": "near_duplicate"
       },
       "head_sha": "0eb3ce1d055c15eea541a391f406fa951501ddbf"
+    },
+    {
+      "full_name": "alb-i/mathlib4g",
+      "html_url": "https://github.com/alb-i/mathlib4g",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2027-01-02T09:08:30Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "alb-i/mathlib4g",
+        "head_sha": "b5d0621b1cea556f9f0f69b6d5113b8b398644a1",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 1,
+        "pushed_at": "2027-01-02T09:08:30Z",
+        "formal_files": 9452,
+        "distinct_files": 9451,
+        "source_files": 521,
+        "overlaps": "leanprover-community/mathlib4",
+        "reference_sha": "23ccdf81d8da81d31c63a72a92624908a0ec7213",
+        "estimated_jaccard": 0.998395,
+        "estimated_containment": 1.0,
+        "relation": "near_duplicate"
+      },
+      "head_sha": "b5d0621b1cea556f9f0f69b6d5113b8b398644a1"
     },
     {
       "full_name": "p-gourseaud/perfect-number",
@@ -697,7 +629,7 @@
       "html_url": "https://github.com/physlib-community/physlib-website",
       "stars": 0,
       "default_branch": "main",
-      "pushed_at": "2027-01-02T09:50:17Z",
+      "pushed_at": "2027-01-02T11:16:56Z",
       "description": "A prototype of a new website for Physlib, the library of formalized physics in Lean 4",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "lean_zulip",
@@ -705,6 +637,37 @@
       "zulip_topic": "Physlib website update",
       "zulip_mentions": 1,
       "head_sha": "f201c0605af80a114f48c608749aa443f228338f"
+    },
+    {
+      "full_name": "Aflo23/tex_lean_retriever",
+      "html_url": "https://github.com/Aflo23/tex_lean_retriever",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": null,
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "Aflo23/tex_lean_retriever",
+        "head_sha": "32da86930cbf3a5e74e6a601023aecf6b3f7a252",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 0,
+        "pushed_at": null,
+        "formal_files": 1526,
+        "distinct_files": 716,
+        "source_files": 633,
+        "overlaps": "leanprover-community/lean-liquid",
+        "reference_sha": "ee4795874a99ea5f9d85bd0b364425f07b932377",
+        "estimated_jaccard": 0.46875,
+        "estimated_containment": 1.0,
+        "relation": "superset_aggregator",
+        "contains_repos": [
+          "leanprover-community/lean-liquid"
+        ],
+        "contains_count": 1
+      },
+      "head_sha": "32da86930cbf3a5e74e6a601023aecf6b3f7a252"
     },
     {
       "full_name": "ChironTheCentaur/rh-lab-anisotropic-calderon-log-stability-3d",
@@ -946,6 +909,61 @@
       "head_sha": "51cabe2575fdef2713e14dbaa1ba93cb4a51cc41"
     },
     {
+      "full_name": "XiaoyangLiu-sjtu/VeriScale",
+      "html_url": "https://github.com/XiaoyangLiu-sjtu/VeriScale",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": null,
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "XiaoyangLiu-sjtu/VeriScale",
+        "head_sha": "a7ea3616bcff04fc220b88b74e38b16a15edddaf",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 0,
+        "pushed_at": null,
+        "formal_files": 570,
+        "distinct_files": 193,
+        "source_files": 193,
+        "overlaps": "sunblaze-ucb/verina",
+        "reference_sha": "66b3ce5014edafb20cb26b87c681e7f31847249f",
+        "estimated_jaccard": 0.96875,
+        "estimated_containment": 1.0,
+        "relation": "near_duplicate"
+      },
+      "head_sha": "a7ea3616bcff04fc220b88b74e38b16a15edddaf"
+    },
+    {
+      "full_name": "aanderson3456/MyLean4Code",
+      "html_url": "https://github.com/aanderson3456/MyLean4Code",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": null,
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "aanderson3456/MyLean4Code",
+        "head_sha": "8612ab018aa8252f09ad8f516a6c48af894e1af9",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 0,
+        "pushed_at": null,
+        "formal_files": 3080,
+        "distinct_files": 3078,
+        "source_files": 3078,
+        "overlaps": "anaxia-research/liouville-energy-rh",
+        "subset_of": "anaxia-research/liouville-energy-rh",
+        "reference_sha": "4b02c0170e75f458e40a962e54f8792d3fdef2b8",
+        "estimated_jaccard": 0.484375,
+        "estimated_containment": 1.0,
+        "relation": "subset_mirror"
+      },
+      "head_sha": "8612ab018aa8252f09ad8f516a6c48af894e1af9"
+    },
+    {
       "full_name": "ad-he-nx/sharp-shifts-lean",
       "html_url": "https://github.com/ad-he-nx/sharp-shifts-lean",
       "default_branch": "main",
@@ -971,6 +989,87 @@
         "relation": "near_duplicate"
       },
       "head_sha": "aaeb5249852f182a131920b19d3b046982870a63"
+    },
+    {
+      "full_name": "aimathpapers/Jensen-2-Thirds",
+      "html_url": "https://github.com/aimathpapers/Jensen-2-Thirds",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": null,
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "aimathpapers/Jensen-2-Thirds",
+        "head_sha": "dd030d883064fb3cdefb1ea7e758c656a912ae97",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 0,
+        "pushed_at": null,
+        "formal_files": 504,
+        "distinct_files": 498,
+        "source_files": 496,
+        "overlaps": "aimathpapers/Jensen-Two-Thirds-Palomar-T5",
+        "reference_sha": "6c4ac2b98f4479c37b3479d9daafa1d679479614",
+        "estimated_jaccard": 1.0,
+        "estimated_containment": 1.0,
+        "relation": "near_duplicate"
+      },
+      "head_sha": "dd030d883064fb3cdefb1ea7e758c656a912ae97"
+    },
+    {
+      "full_name": "alexgrowing/whalestudio",
+      "html_url": "https://github.com/alexgrowing/whalestudio",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": null,
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "alexgrowing/whalestudio",
+        "head_sha": "329597d0bf40b7f0e317cf7435c1429cc174fe07",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 0,
+        "pushed_at": null,
+        "formal_files": 176013,
+        "distinct_files": 175998,
+        "source_files": 175998,
+        "overlaps": "CocoSgt/riemann-hypothesis-lean",
+        "reference_sha": "7cbf7a0c32fca1badf05931879a37c3f8a2b03b4",
+        "estimated_jaccard": 1.0,
+        "estimated_containment": 1.0,
+        "relation": "near_duplicate"
+      },
+      "head_sha": "329597d0bf40b7f0e317cf7435c1429cc174fe07"
+    },
+    {
+      "full_name": "anastasiosfragkosmath/lean-verification-quadratic-carleson",
+      "html_url": "https://github.com/anastasiosfragkosmath/lean-verification-quadratic-carleson",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": null,
+      "description": "",
+      "suggested_domain": "number-theory",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "anastasiosfragkosmath/lean-verification-quadratic-carleson",
+        "head_sha": "3611a2ba0b28f135680156290f63ec72a3acd77e",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 0,
+        "pushed_at": null,
+        "formal_files": 297,
+        "distinct_files": 297,
+        "source_files": 297,
+        "overlaps": "anastasiosfragkosmath/quadratic-carleson-palomar-submission",
+        "reference_sha": "3d3cf4316acac4c23140059a78fb570b1440394b",
+        "estimated_jaccard": 0.953846,
+        "estimated_containment": 0.984127,
+        "relation": "near_duplicate"
+      },
+      "head_sha": "3611a2ba0b28f135680156290f63ec72a3acd77e"
     },
     {
       "full_name": "anotb/collatz-density-116",
@@ -1079,6 +1178,34 @@
         "relation": "near_duplicate"
       },
       "head_sha": "edcd06aacf9f7e17039e788b5708741920157e78"
+    },
+    {
+      "full_name": "bartman081523/riemann-nuclear-synthesis",
+      "html_url": "https://github.com/bartman081523/riemann-nuclear-synthesis",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": null,
+      "description": "",
+      "suggested_domain": "number-theory",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "bartman081523/riemann-nuclear-synthesis",
+        "head_sha": "43d3043dd9c21bbff65174928ec4026cb417faed",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 0,
+        "pushed_at": null,
+        "formal_files": 355,
+        "distinct_files": 354,
+        "source_files": 352,
+        "overlaps": "aimathpapers/Jensen-Two-Thirds-Palomar-T5",
+        "subset_of": "aimathpapers/Jensen-Two-Thirds-Palomar-T5",
+        "reference_sha": "6c4ac2b98f4479c37b3479d9daafa1d679479614",
+        "estimated_jaccard": 0.591549,
+        "estimated_containment": 0.857143,
+        "relation": "subset_mirror"
+      },
+      "head_sha": "43d3043dd9c21bbff65174928ec4026cb417faed"
     },
     {
       "full_name": "bocowgill/deterministic-game-reduction",
@@ -1499,7 +1626,7 @@
       "discovery_source": "active_lean",
       "content_screen": {
         "full_name": "n-yamaguchi-0729/Stacks",
-        "head_sha": "50bb92ab3b7782518f2669f19c836e66524c7e88",
+        "head_sha": "58615706f64d85159f3774fbce47834cc9573291",
         "status": "review_overlap",
         "default_branch": "main",
         "stars": 0,
@@ -1513,7 +1640,7 @@
         "estimated_containment": 1.0,
         "relation": "near_duplicate"
       },
-      "head_sha": "50bb92ab3b7782518f2669f19c836e66524c7e88"
+      "head_sha": "58615706f64d85159f3774fbce47834cc9573291"
     },
     {
       "full_name": "runtimeverification/rust-to-lean",
@@ -1937,7 +2064,7 @@
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
-      "head_sha": "3fff729824564da0231247c9fa434962c1b541bd"
+      "head_sha": "4a77902db0e406abc026cd30b24c014a198772ae"
     }
   ]
 }
