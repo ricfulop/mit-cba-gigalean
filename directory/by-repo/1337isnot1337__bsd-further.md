@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/1337isnot1337/bsd-further
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1b85127efa4bda1908e63cb4e0f9eb8033c9a79a`
+- **Pinned Commit (`main`):** `8100d0a70553975a9ea34132248655eab06f5c09`
 - **Formal Proof Files:** `31,402` (out of `32,267` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/1337isnot1337__bsd-further__part01.jsonl.gz`, `index/repos/1337isnot1337__bsd-further__part02.jsonl.gz` (322.6 KB)
-- **Upstream Git Size:** `119.29 MB` | **Stars:** `11` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-02T00:57:58Z`
+- **Upstream Git Size:** `119.23 MB` | **Stars:** `11` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-02T04:25:44Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -36,13 +36,13 @@ python3 scripts/gigalean.py fetch 1337isnot1337/bsd-further --dest .cache/checko
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`OAI/Algebra/Order/MultiplicationBounds.lean`](https://github.com/1337isnot1337/bsd-further/blob/1b85127efa4bda1908e63cb4e0f9eb8033c9a79a/OAI/Algebra/Order/MultiplicationBounds.lean)
-- `formalized-papers-general`: [`ComparatorChallenges/BSD.lean`](https://github.com/1337isnot1337/bsd-further/blob/1b85127efa4bda1908e63cb4e0f9eb8033c9a79a/ComparatorChallenges/BSD.lean)
-- `formalized-papers-general`: [`checks/Assembly.lean`](https://github.com/1337isnot1337/bsd-further/blob/1b85127efa4bda1908e63cb4e0f9eb8033c9a79a/checks/Assembly.lean)
-- `formalized-papers-general`: [`checks/Closure.lean`](https://github.com/1337isnot1337/bsd-further/blob/1b85127efa4bda1908e63cb4e0f9eb8033c9a79a/checks/Closure.lean)
-- `number-theory`: [`OAI/NumberTheory/AdditiveExtension.lean`](https://github.com/1337isnot1337/bsd-further/blob/1b85127efa4bda1908e63cb4e0f9eb8033c9a79a/OAI/NumberTheory/AdditiveExtension.lean)
-- `number-theory`: [`OAI/NumberTheory/Amortize.lean`](https://github.com/1337isnot1337/bsd-further/blob/1b85127efa4bda1908e63cb4e0f9eb8033c9a79a/OAI/NumberTheory/Amortize.lean)
-- `number-theory`: [`OAI/NumberTheory/BSD/AtlasEuler.lean`](https://github.com/1337isnot1337/bsd-further/blob/1b85127efa4bda1908e63cb4e0f9eb8033c9a79a/OAI/NumberTheory/BSD/AtlasEuler.lean)
-- `tactics-meta-infrastructure`: [`strong-bsd/lean/ComparatorChallenges/AbelianVarietyLFunctionNonvanishing.lean`](https://github.com/1337isnot1337/bsd-further/blob/1b85127efa4bda1908e63cb4e0f9eb8033c9a79a/strong-bsd/lean/ComparatorChallenges/AbelianVarietyLFunctionNonvanishing.lean)
-- `tactics-meta-infrastructure`: [`strong-bsd/lean/ComparatorChallenges/ConjugateEigenformRanks.lean`](https://github.com/1337isnot1337/bsd-further/blob/1b85127efa4bda1908e63cb4e0f9eb8033c9a79a/strong-bsd/lean/ComparatorChallenges/ConjugateEigenformRanks.lean)
-- `tactics-meta-infrastructure`: [`strong-bsd/lean/ComparatorChallenges/EllipticCurveRiemannHypothesis.lean`](https://github.com/1337isnot1337/bsd-further/blob/1b85127efa4bda1908e63cb4e0f9eb8033c9a79a/strong-bsd/lean/ComparatorChallenges/EllipticCurveRiemannHypothesis.lean)
+- `algebra`: [`OAI/Algebra/Order/MultiplicationBounds.lean`](https://github.com/1337isnot1337/bsd-further/blob/8100d0a70553975a9ea34132248655eab06f5c09/OAI/Algebra/Order/MultiplicationBounds.lean)
+- `formalized-papers-general`: [`ComparatorChallenges/BSD.lean`](https://github.com/1337isnot1337/bsd-further/blob/8100d0a70553975a9ea34132248655eab06f5c09/ComparatorChallenges/BSD.lean)
+- `formalized-papers-general`: [`checks/Assembly.lean`](https://github.com/1337isnot1337/bsd-further/blob/8100d0a70553975a9ea34132248655eab06f5c09/checks/Assembly.lean)
+- `formalized-papers-general`: [`checks/Closure.lean`](https://github.com/1337isnot1337/bsd-further/blob/8100d0a70553975a9ea34132248655eab06f5c09/checks/Closure.lean)
+- `number-theory`: [`OAI/NumberTheory/AdditiveExtension.lean`](https://github.com/1337isnot1337/bsd-further/blob/8100d0a70553975a9ea34132248655eab06f5c09/OAI/NumberTheory/AdditiveExtension.lean)
+- `number-theory`: [`OAI/NumberTheory/Amortize.lean`](https://github.com/1337isnot1337/bsd-further/blob/8100d0a70553975a9ea34132248655eab06f5c09/OAI/NumberTheory/Amortize.lean)
+- `number-theory`: [`OAI/NumberTheory/BSD/AtlasEuler.lean`](https://github.com/1337isnot1337/bsd-further/blob/8100d0a70553975a9ea34132248655eab06f5c09/OAI/NumberTheory/BSD/AtlasEuler.lean)
+- `tactics-meta-infrastructure`: [`strong-bsd/lean/ComparatorChallenges/AbelianVarietyLFunctionNonvanishing.lean`](https://github.com/1337isnot1337/bsd-further/blob/8100d0a70553975a9ea34132248655eab06f5c09/strong-bsd/lean/ComparatorChallenges/AbelianVarietyLFunctionNonvanishing.lean)
+- `tactics-meta-infrastructure`: [`strong-bsd/lean/ComparatorChallenges/ConjugateEigenformRanks.lean`](https://github.com/1337isnot1337/bsd-further/blob/8100d0a70553975a9ea34132248655eab06f5c09/strong-bsd/lean/ComparatorChallenges/ConjugateEigenformRanks.lean)
+- `tactics-meta-infrastructure`: [`strong-bsd/lean/ComparatorChallenges/EllipticCurveRiemannHypothesis.lean`](https://github.com/1337isnot1337/bsd-further/blob/8100d0a70553975a9ea34132248655eab06f5c09/strong-bsd/lean/ComparatorChallenges/EllipticCurveRiemannHypothesis.lean)

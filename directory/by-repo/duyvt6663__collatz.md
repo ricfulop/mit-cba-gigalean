@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/duyvt6663/collatz
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c76901ecb22815fda5eb57e51df851020b7a045b`
-- **Formal Proof Files:** `3,940` (out of `7,561` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/duyvt6663__collatz.jsonl.gz` (30.5 KB)
-- **Upstream Git Size:** `38.80 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-01T04:10:34Z`
+- **Pinned Commit (`main`):** `d70b7b31c284d0ab098afa7a1e67e361053afd7e`
+- **Formal Proof Files:** `3,948` (out of `7,586` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/duyvt6663__collatz.jsonl.gz` (30.6 KB)
+- **Upstream Git Size:** `38.75 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-02T03:08:02Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch duyvt6663/collatz --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`number-theory`](../by-domain/number-theory.md) | 3,915 |
+| [`number-theory`](../by-domain/number-theory.md) | 3,923 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 18 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 5 |
 | [`algebra`](../by-domain/algebra.md) | 1 |
@@ -27,7 +27,7 @@ python3 scripts/gigalean.py fetch duyvt6663/collatz --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `number-theory` | `Collatz` | 3,722 |
+| `number-theory` | `Collatz` | 3,730 |
 | `number-theory` | `experiments` | 180 |
 | `optimization-numerical` | `experiments` | 18 |
 | `number-theory` | `Erdos1135` | 11 |
@@ -38,14 +38,14 @@ python3 scripts/gigalean.py fetch duyvt6663/collatz --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`experiments/cycle-minima/Erdos1135/NumberTheory/Rhin/LiteralPolynomial.lean`](https://github.com/duyvt6663/collatz/blob/c76901ecb22815fda5eb57e51df851020b7a045b/experiments/cycle-minima/Erdos1135/NumberTheory/Rhin/LiteralPolynomial.lean)
-- `hardware-circuits-zk`: [`Collatz/FourRise/Lookup.lean`](https://github.com/duyvt6663/collatz/blob/c76901ecb22815fda5eb57e51df851020b7a045b/Collatz/FourRise/Lookup.lean)
-- `number-theory`: [`Collatz.lean`](https://github.com/duyvt6663/collatz/blob/c76901ecb22815fda5eb57e51df851020b7a045b/Collatz.lean)
-- `number-theory`: [`Collatz/Affine.lean`](https://github.com/duyvt6663/collatz/blob/c76901ecb22815fda5eb57e51df851020b7a045b/Collatz/Affine.lean)
-- `number-theory`: [`Collatz/BilateralRivalScales.lean`](https://github.com/duyvt6663/collatz/blob/c76901ecb22815fda5eb57e51df851020b7a045b/Collatz/BilateralRivalScales.lean)
-- `optimization-numerical`: [`experiments/audit/PolylogDescentAudit.lean`](https://github.com/duyvt6663/collatz/blob/c76901ecb22815fda5eb57e51df851020b7a045b/experiments/audit/PolylogDescentAudit.lean)
-- `optimization-numerical`: [`experiments/descent/AuditDescent.lean`](https://github.com/duyvt6663/collatz/blob/c76901ecb22815fda5eb57e51df851020b7a045b/experiments/descent/AuditDescent.lean)
-- `optimization-numerical`: [`experiments/descent/DBase.lean`](https://github.com/duyvt6663/collatz/blob/c76901ecb22815fda5eb57e51df851020b7a045b/experiments/descent/DBase.lean)
-- `tensors-ml-gpu`: [`Collatz/FourRise/PureKernel.lean`](https://github.com/duyvt6663/collatz/blob/c76901ecb22815fda5eb57e51df851020b7a045b/Collatz/FourRise/PureKernel.lean)
-- `tensors-ml-gpu`: [`Collatz/MultiLagKernel.lean`](https://github.com/duyvt6663/collatz/blob/c76901ecb22815fda5eb57e51df851020b7a045b/Collatz/MultiLagKernel.lean)
-- `tensors-ml-gpu`: [`Collatz/RiseCapsKernel.lean`](https://github.com/duyvt6663/collatz/blob/c76901ecb22815fda5eb57e51df851020b7a045b/Collatz/RiseCapsKernel.lean)
+- `algebra`: [`experiments/cycle-minima/Erdos1135/NumberTheory/Rhin/LiteralPolynomial.lean`](https://github.com/duyvt6663/collatz/blob/d70b7b31c284d0ab098afa7a1e67e361053afd7e/experiments/cycle-minima/Erdos1135/NumberTheory/Rhin/LiteralPolynomial.lean)
+- `hardware-circuits-zk`: [`Collatz/FourRise/Lookup.lean`](https://github.com/duyvt6663/collatz/blob/d70b7b31c284d0ab098afa7a1e67e361053afd7e/Collatz/FourRise/Lookup.lean)
+- `number-theory`: [`Collatz.lean`](https://github.com/duyvt6663/collatz/blob/d70b7b31c284d0ab098afa7a1e67e361053afd7e/Collatz.lean)
+- `number-theory`: [`Collatz/Affine.lean`](https://github.com/duyvt6663/collatz/blob/d70b7b31c284d0ab098afa7a1e67e361053afd7e/Collatz/Affine.lean)
+- `number-theory`: [`Collatz/BilateralRivalScales.lean`](https://github.com/duyvt6663/collatz/blob/d70b7b31c284d0ab098afa7a1e67e361053afd7e/Collatz/BilateralRivalScales.lean)
+- `optimization-numerical`: [`experiments/audit/PolylogDescentAudit.lean`](https://github.com/duyvt6663/collatz/blob/d70b7b31c284d0ab098afa7a1e67e361053afd7e/experiments/audit/PolylogDescentAudit.lean)
+- `optimization-numerical`: [`experiments/descent/AuditDescent.lean`](https://github.com/duyvt6663/collatz/blob/d70b7b31c284d0ab098afa7a1e67e361053afd7e/experiments/descent/AuditDescent.lean)
+- `optimization-numerical`: [`experiments/descent/DBase.lean`](https://github.com/duyvt6663/collatz/blob/d70b7b31c284d0ab098afa7a1e67e361053afd7e/experiments/descent/DBase.lean)
+- `tensors-ml-gpu`: [`Collatz/FourRise/PureKernel.lean`](https://github.com/duyvt6663/collatz/blob/d70b7b31c284d0ab098afa7a1e67e361053afd7e/Collatz/FourRise/PureKernel.lean)
+- `tensors-ml-gpu`: [`Collatz/MultiLagKernel.lean`](https://github.com/duyvt6663/collatz/blob/d70b7b31c284d0ab098afa7a1e67e361053afd7e/Collatz/MultiLagKernel.lean)
+- `tensors-ml-gpu`: [`Collatz/RiseCapsKernel.lean`](https://github.com/duyvt6663/collatz/blob/d70b7b31c284d0ab098afa7a1e67e361053afd7e/Collatz/RiseCapsKernel.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/kazah-png/athanor
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `fe6e7a09777a5de1dc8ad282d73eda122ff4c59d`
+- **Pinned Commit (`main`):** `340ccf74b55e11829a12a58be04c1a325ea7c8fa`
 - **Formal Proof Files:** `9` (out of `63` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kazah-png__athanor.jsonl.gz` (367 B)
-- **Upstream Git Size:** `777.0 KB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-30T00:20:41Z`
+- **Upstream Git Size:** `915.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T02:21:12Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -36,10 +36,10 @@ python3 scripts/gigalean.py fetch kazah-png/athanor --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`Athanor/Graph/EdgeList.lean`](https://github.com/kazah-png/athanor/blob/fe6e7a09777a5de1dc8ad282d73eda122ff4c59d/Athanor/Graph/EdgeList.lean)
-- `computer-science-verification`: [`Athanor/Verification/Trust.lean`](https://github.com/kazah-png/athanor/blob/fe6e7a09777a5de1dc8ad282d73eda122ff4c59d/Athanor/Verification/Trust.lean)
-- `formalized-papers-general`: [`Athanor/Examples/Foundation.lean`](https://github.com/kazah-png/athanor/blob/fe6e7a09777a5de1dc8ad282d73eda122ff4c59d/Athanor/Examples/Foundation.lean)
-- `logic-foundations`: [`Athanor/Logic/Formula.lean`](https://github.com/kazah-png/athanor/blob/fe6e7a09777a5de1dc8ad282d73eda122ff4c59d/Athanor/Logic/Formula.lean)
-- `tactics-meta-infrastructure`: [`Athanor.lean`](https://github.com/kazah-png/athanor/blob/fe6e7a09777a5de1dc8ad282d73eda122ff4c59d/Athanor.lean)
-- `tactics-meta-infrastructure`: [`Athanor/CLI.lean`](https://github.com/kazah-png/athanor/blob/fe6e7a09777a5de1dc8ad282d73eda122ff4c59d/Athanor/CLI.lean)
-- `tactics-meta-infrastructure`: [`Athanor/Core/Epistemic.lean`](https://github.com/kazah-png/athanor/blob/fe6e7a09777a5de1dc8ad282d73eda122ff4c59d/Athanor/Core/Epistemic.lean)
+- `combinatorics`: [`Athanor/Graph/EdgeList.lean`](https://github.com/kazah-png/athanor/blob/340ccf74b55e11829a12a58be04c1a325ea7c8fa/Athanor/Graph/EdgeList.lean)
+- `computer-science-verification`: [`Athanor/Verification/Trust.lean`](https://github.com/kazah-png/athanor/blob/340ccf74b55e11829a12a58be04c1a325ea7c8fa/Athanor/Verification/Trust.lean)
+- `formalized-papers-general`: [`Athanor/Examples/Foundation.lean`](https://github.com/kazah-png/athanor/blob/340ccf74b55e11829a12a58be04c1a325ea7c8fa/Athanor/Examples/Foundation.lean)
+- `logic-foundations`: [`Athanor/Logic/Formula.lean`](https://github.com/kazah-png/athanor/blob/340ccf74b55e11829a12a58be04c1a325ea7c8fa/Athanor/Logic/Formula.lean)
+- `tactics-meta-infrastructure`: [`Athanor.lean`](https://github.com/kazah-png/athanor/blob/340ccf74b55e11829a12a58be04c1a325ea7c8fa/Athanor.lean)
+- `tactics-meta-infrastructure`: [`Athanor/CLI.lean`](https://github.com/kazah-png/athanor/blob/340ccf74b55e11829a12a58be04c1a325ea7c8fa/Athanor/CLI.lean)
+- `tactics-meta-infrastructure`: [`Athanor/Core/Epistemic.lean`](https://github.com/kazah-png/athanor/blob/340ccf74b55e11829a12a58be04c1a325ea7c8fa/Athanor/Core/Epistemic.lean)

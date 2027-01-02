@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d39900123e1370efe48f0a49305409f785ef9138`
 - **Formal Proof Files:** `496` (out of `2,201` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Jorge-Alda__leanhep.jsonl.gz` (3.8 KB)
-- **Upstream Git Size:** `16.71 MB` | **Stars:** `2` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2027-01-02T01:10:14Z`
+- **Upstream Git Size:** `17.20 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2027-01-02T03:06:00Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

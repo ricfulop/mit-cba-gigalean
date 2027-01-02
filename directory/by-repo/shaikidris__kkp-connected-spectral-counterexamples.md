@@ -5,8 +5,8 @@
 - **Pinned Commit (`main-attribution`):** `861937817150bf699d65a6496cb4944808032970`
 - **Formal Proof Files:** `13` (out of `25` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/shaikidris__kkp-connected-spectral-counterexamples.jsonl.gz` (417 B)
-- **Upstream Git Size:** `64.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-11-17T19:14:27Z`
+- **Upstream Git Size:** `67.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-30T23:12:39Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Connected counterexamples to the exact color-critical two-eigenvalue bound.
 
 ## Agent Commands

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `7` (out of `13` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hdmkindom__mathmatic_in_elementary_number_th.jsonl.gz` (339 B)
 - **Upstream Git Size:** `13.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0-rc1` | **Last Pushed:** `2025-09-23T15:41:06Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0-rc1` | **Last Pushed:** `2025-09-23T15:41:11Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

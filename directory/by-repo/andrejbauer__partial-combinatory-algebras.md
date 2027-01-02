@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `9` (out of `33` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/andrejbauer__partial-combinatory-algebras.jsonl.gz` (306 B)
 - **Upstream Git Size:** `753.0 KB` | **Stars:** `15` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.15.0-rc1` | **Last Pushed:** `2026-08-08T19:07:53Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.15.0-rc1` | **Last Pushed:** `2025-01-06T15:13:38Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

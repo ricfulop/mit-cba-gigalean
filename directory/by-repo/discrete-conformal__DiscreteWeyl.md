@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6267da58c513557f0c080bc4040f780c700febca`
 - **Formal Proof Files:** `24` (out of `54` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/discrete-conformal__DiscreteWeyl.jsonl.gz` (621 B)
-- **Upstream Git Size:** `472.0 KB` | **Stars:** `1` | **License:** `CC0-1.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.14.0` | **Last Pushed:** `2027-01-02T01:14:07Z`
+- **Upstream Git Size:** `480.0 KB` | **Stars:** `1` | **License:** `CC0-1.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.14.0` | **Last Pushed:** `2027-01-02T01:34:39Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

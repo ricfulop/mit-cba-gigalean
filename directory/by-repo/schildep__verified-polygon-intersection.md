@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `26f5110a5b22cd1493d6a0ec5ce106f1e10cac1e`
 - **Formal Proof Files:** `47` (out of `68` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/schildep__verified-polygon-intersection.jsonl.gz` (678 B)
-- **Upstream Git Size:** `998.0 KB` | **Stars:** `49` | **License:** `MIT`
+- **Upstream Git Size:** `998.0 KB` | **Stars:** `50` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.15.0` | **Last Pushed:** `2026-05-30T01:32:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

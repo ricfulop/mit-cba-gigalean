@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `7` (out of `25` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pitmonticone__LeanCHANGE.jsonl.gz` (254 B)
 - **Upstream Git Size:** `1.29 MB` | **Stars:** `5` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-07-02T04:20:08Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-07-02T04:20:11Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

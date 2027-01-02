@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `48` (out of `56` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mjarret__products-of-unitaries-lean.jsonl.gz` (962 B)
 - **Upstream Git Size:** `173.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2027-01-01T22:42:05Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2027-01-02T01:31:59Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

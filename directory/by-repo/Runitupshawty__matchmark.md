@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Runitupshawty/matchmark
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `bd92fe2731737b82c74ecbde35b20519a96b7308`
+- **Pinned Commit (`main`):** `9e7bf6e6570b5d68b96e4fd64e7b063cc4c037b4`
 - **Formal Proof Files:** `153` (out of `1,442` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Runitupshawty__matchmark.jsonl.gz` (1.7 KB)
-- **Upstream Git Size:** `4.54 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T01:13:45Z`
+- **Upstream Git Size:** `4.27 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T02:12:22Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -35,10 +35,10 @@ python3 scripts/gigalean.py fetch Runitupshawty/matchmark --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`Matchmark/Prove/Sat/Access.lean`](https://github.com/Runitupshawty/matchmark/blob/bd92fe2731737b82c74ecbde35b20519a96b7308/Matchmark/Prove/Sat/Access.lean)
-- `computer-science-verification`: [`Matchmark/Prove/Sat/Apart.lean`](https://github.com/Runitupshawty/matchmark/blob/bd92fe2731737b82c74ecbde35b20519a96b7308/Matchmark/Prove/Sat/Apart.lean)
-- `computer-science-verification`: [`Matchmark/Prove/Sat/Arm.lean`](https://github.com/Runitupshawty/matchmark/blob/bd92fe2731737b82c74ecbde35b20519a96b7308/Matchmark/Prove/Sat/Arm.lean)
-- `hardware-circuits-zk`: [`Matchmark/Prove/Sat/Lookup.lean`](https://github.com/Runitupshawty/matchmark/blob/bd92fe2731737b82c74ecbde35b20519a96b7308/Matchmark/Prove/Sat/Lookup.lean)
-- `tensors-ml-gpu`: [`Main.lean`](https://github.com/Runitupshawty/matchmark/blob/bd92fe2731737b82c74ecbde35b20519a96b7308/Main.lean)
-- `tensors-ml-gpu`: [`Matchmark.lean`](https://github.com/Runitupshawty/matchmark/blob/bd92fe2731737b82c74ecbde35b20519a96b7308/Matchmark.lean)
-- `tensors-ml-gpu`: [`Matchmark/Builds.lean`](https://github.com/Runitupshawty/matchmark/blob/bd92fe2731737b82c74ecbde35b20519a96b7308/Matchmark/Builds.lean)
+- `computer-science-verification`: [`Matchmark/Prove/Sat/Access.lean`](https://github.com/Runitupshawty/matchmark/blob/9e7bf6e6570b5d68b96e4fd64e7b063cc4c037b4/Matchmark/Prove/Sat/Access.lean)
+- `computer-science-verification`: [`Matchmark/Prove/Sat/Apart.lean`](https://github.com/Runitupshawty/matchmark/blob/9e7bf6e6570b5d68b96e4fd64e7b063cc4c037b4/Matchmark/Prove/Sat/Apart.lean)
+- `computer-science-verification`: [`Matchmark/Prove/Sat/Arm.lean`](https://github.com/Runitupshawty/matchmark/blob/9e7bf6e6570b5d68b96e4fd64e7b063cc4c037b4/Matchmark/Prove/Sat/Arm.lean)
+- `hardware-circuits-zk`: [`Matchmark/Prove/Sat/Lookup.lean`](https://github.com/Runitupshawty/matchmark/blob/9e7bf6e6570b5d68b96e4fd64e7b063cc4c037b4/Matchmark/Prove/Sat/Lookup.lean)
+- `tensors-ml-gpu`: [`Main.lean`](https://github.com/Runitupshawty/matchmark/blob/9e7bf6e6570b5d68b96e4fd64e7b063cc4c037b4/Main.lean)
+- `tensors-ml-gpu`: [`Matchmark.lean`](https://github.com/Runitupshawty/matchmark/blob/9e7bf6e6570b5d68b96e4fd64e7b063cc4c037b4/Matchmark.lean)
+- `tensors-ml-gpu`: [`Matchmark/Builds.lean`](https://github.com/Runitupshawty/matchmark/blob/9e7bf6e6570b5d68b96e4fd64e7b063cc4c037b4/Matchmark/Builds.lean)

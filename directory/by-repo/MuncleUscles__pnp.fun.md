@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `7342b87fe192be4703dbef367cc6c0a5b443097c`
 - **Formal Proof Files:** `14` (out of `1,085` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/MuncleUscles__pnp.fun.jsonl.gz` (509 B)
-- **Upstream Git Size:** `20.96 MB` | **Stars:** `6` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `21.06 MB` | **Stars:** `6` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2027-01-02T00:55:52Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

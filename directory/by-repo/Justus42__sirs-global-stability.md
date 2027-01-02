@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `0c63ca3fc1f513ca6247a9888df7dc757a050435`
 - **Formal Proof Files:** `519` (out of `4,289` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Justus42__sirs-global-stability.jsonl.gz` (5.6 KB)
-- **Upstream Git Size:** `17.70 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `17.84 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T00:40:03Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Global threshold theorems for network SIRS epidemics with births, deaths, vaccination and saturation.
 

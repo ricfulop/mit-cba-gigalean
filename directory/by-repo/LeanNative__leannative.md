@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b1c995e14a06d4821ea6337f3a1349285f85bee6`
 - **Formal Proof Files:** `181` (out of `345` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LeanNative__leannative.jsonl.gz` (2.3 KB)
-- **Upstream Git Size:** `2.16 MB` | **Stars:** `3` | **License:** `AGPL-3.0`
-- **Lean Toolchain:** `leanplusplus/lean4:v4.38.0-lnpp.4` | **Last Pushed:** `2027-01-01T20:47:34Z`
+- **Upstream Git Size:** `2.21 MB` | **Stars:** `3` | **License:** `AGPL-3.0`
+- **Lean Toolchain:** `leanplusplus/lean4:v4.38.0-lnpp.4` | **Last Pushed:** `2027-01-02T04:29:34Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

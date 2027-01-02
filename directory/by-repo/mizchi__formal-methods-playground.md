@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3accbd4f13450e0ae552b6293eac2d0bc60b6fa3`
 - **Formal Proof Files:** `46` (out of `382` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mizchi__formal-methods-playground.jsonl.gz` (892 B)
-- **Upstream Git Size:** `711.0 KB` | **Stars:** `14` | **License:** `Unknown`
+- **Upstream Git Size:** `711.0 KB` | **Stars:** `15` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-12-28T11:03:43Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

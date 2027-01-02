@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ce07966460a06a4f798f74f1edc43c465dbdb2eb`
 - **Formal Proof Files:** `81` (out of `630` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/clpi__software-redundant-compute-expands.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `2.81 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `2.88 MB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2027-01-02T01:02:31Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/JonasMoss/univariateML
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b91f8c7a291a57791ce8415cc844864699b9b98c`
-- **Formal Proof Files:** `5,776` (out of `11,005` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `440997e3cddc7033583f0861bc9972e8cb0068ac`
+- **Formal Proof Files:** `5,776` (out of `11,024` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/JonasMoss__univariateML.jsonl.gz` (54.8 KB)
-- **Upstream Git Size:** `178.65 MB` | **Stars:** `10` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T01:11:05Z`
+- **Upstream Git Size:** `179.05 MB` | **Stars:** `10` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T02:18:54Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -31,10 +31,10 @@ python3 scripts/gigalean.py fetch JonasMoss/univariateML --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`dev/validation/rounding/CauchyDiskChecks.lean`](https://github.com/JonasMoss/univariateML/blob/b91f8c7a291a57791ce8415cc844864699b9b98c/dev/validation/rounding/CauchyDiskChecks.lean)
-- `formalized-papers-general`: [`dev/research/regular-mle/lean/BetaPower.lean`](https://github.com/JonasMoss/univariateML/blob/b91f8c7a291a57791ce8415cc844864699b9b98c/dev/research/regular-mle/lean/BetaPower.lean)
-- `formalized-papers-general`: [`dev/research/regular-mle/lean/Contrast.lean`](https://github.com/JonasMoss/univariateML/blob/b91f8c7a291a57791ce8415cc844864699b9b98c/dev/research/regular-mle/lean/Contrast.lean)
-- `formalized-papers-general`: [`dev/research/regular-mle/lean/GedEfficiency.lean`](https://github.com/JonasMoss/univariateML/blob/b91f8c7a291a57791ce8415cc844864699b9b98c/dev/research/regular-mle/lean/GedEfficiency.lean)
-- `tactics-meta-infrastructure`: [`dev/lean/Asymptotics.lean`](https://github.com/JonasMoss/univariateML/blob/b91f8c7a291a57791ce8415cc844864699b9b98c/dev/lean/Asymptotics.lean)
-- `tactics-meta-infrastructure`: [`dev/lean/Asymptotics/Argmax/Window.lean`](https://github.com/JonasMoss/univariateML/blob/b91f8c7a291a57791ce8415cc844864699b9b98c/dev/lean/Asymptotics/Argmax/Window.lean)
-- `tactics-meta-infrastructure`: [`dev/lean/Asymptotics/Basic/AffinityTest.lean`](https://github.com/JonasMoss/univariateML/blob/b91f8c7a291a57791ce8415cc844864699b9b98c/dev/lean/Asymptotics/Basic/AffinityTest.lean)
+- `analysis`: [`dev/validation/rounding/CauchyDiskChecks.lean`](https://github.com/JonasMoss/univariateML/blob/440997e3cddc7033583f0861bc9972e8cb0068ac/dev/validation/rounding/CauchyDiskChecks.lean)
+- `formalized-papers-general`: [`dev/research/regular-mle/lean/BetaPower.lean`](https://github.com/JonasMoss/univariateML/blob/440997e3cddc7033583f0861bc9972e8cb0068ac/dev/research/regular-mle/lean/BetaPower.lean)
+- `formalized-papers-general`: [`dev/research/regular-mle/lean/Contrast.lean`](https://github.com/JonasMoss/univariateML/blob/440997e3cddc7033583f0861bc9972e8cb0068ac/dev/research/regular-mle/lean/Contrast.lean)
+- `formalized-papers-general`: [`dev/research/regular-mle/lean/GedEfficiency.lean`](https://github.com/JonasMoss/univariateML/blob/440997e3cddc7033583f0861bc9972e8cb0068ac/dev/research/regular-mle/lean/GedEfficiency.lean)
+- `tactics-meta-infrastructure`: [`dev/lean/Asymptotics.lean`](https://github.com/JonasMoss/univariateML/blob/440997e3cddc7033583f0861bc9972e8cb0068ac/dev/lean/Asymptotics.lean)
+- `tactics-meta-infrastructure`: [`dev/lean/Asymptotics/Argmax/Window.lean`](https://github.com/JonasMoss/univariateML/blob/440997e3cddc7033583f0861bc9972e8cb0068ac/dev/lean/Asymptotics/Argmax/Window.lean)
+- `tactics-meta-infrastructure`: [`dev/lean/Asymptotics/Basic/AffinityTest.lean`](https://github.com/JonasMoss/univariateML/blob/440997e3cddc7033583f0861bc9972e8cb0068ac/dev/lean/Asymptotics/Basic/AffinityTest.lean)

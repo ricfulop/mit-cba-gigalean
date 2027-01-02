@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6cd5bd5234f48d37d3311d1e9f8ea3f0c6711fb7`
 - **Formal Proof Files:** `10` (out of `32` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/patators-commits__cover-hellman-deterministic-bandit.jsonl.gz` (362 B)
-- **Upstream Git Size:** `131.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-25T20:21:42Z`
+- **Upstream Git Size:** `136.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-01T17:34:14Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Deterministic Time-Invariant Finite-Memory Two-Armed Bandit Theory.
 
 ## Agent Commands

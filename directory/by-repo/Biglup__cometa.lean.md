@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7c390b0773e9f3d4350888eb1d825803897bf76b`
 - **Formal Proof Files:** `151` (out of `247` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Biglup__cometa.lean.jsonl.gz` (1.7 KB)
-- **Upstream Git Size:** `1.65 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T12:07:40Z`
+- **Upstream Git Size:** `1.70 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T03:59:40Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

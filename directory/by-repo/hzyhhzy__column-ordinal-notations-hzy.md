@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3653fb487cfce4c7da2ad4ea0ff5668dd1c81cbd`
 - **Formal Proof Files:** `1,357` (out of `3,936` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hzyhhzy__column-ordinal-notations-hzy.jsonl.gz` (14.2 KB)
-- **Upstream Git Size:** `52.74 MB` | **Stars:** `2` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-29T20:52:27Z`
+- **Upstream Git Size:** `53.15 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-02T01:41:19Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/LionSR/TNLean
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ba1aab960798de5989d43c4175876634088a1047`
+- **Pinned Commit (`main`):** `4ad7bda79d5184fa57c014aefe3443ac34603fb4`
 - **Formal Proof Files:** `4,655` (out of `7,353` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LionSR__TNLean.jsonl.gz` (62.1 KB)
-- **Upstream Git Size:** `182.98 MB` | **Stars:** `54` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc1` | **Last Pushed:** `2027-01-01T23:51:27Z`
+- **Upstream Git Size:** `182.99 MB` | **Stars:** `54` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc1` | **Last Pushed:** `2027-01-02T03:51:34Z`
 - **Notes:** Tensor-network theory formalized in Lean 4.
 
 ## Agent Commands
@@ -38,14 +38,14 @@ python3 scripts/gigalean.py fetch LionSR/TNLean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`TNLean/Algebra/ActiveConfigurationGap.lean`](https://github.com/LionSR/TNLean/blob/ba1aab960798de5989d43c4175876634088a1047/TNLean/Algebra/ActiveConfigurationGap.lean)
-- `algebra`: [`TNLean/Algebra/AlmostOrthonormal.lean`](https://github.com/LionSR/TNLean/blob/ba1aab960798de5989d43c4175876634088a1047/TNLean/Algebra/AlmostOrthonormal.lean)
-- `algebra`: [`TNLean/Algebra/AntitoneGrid.lean`](https://github.com/LionSR/TNLean/blob/ba1aab960798de5989d43c4175876634088a1047/TNLean/Algebra/AntitoneGrid.lean)
-- `computer-science-verification`: [`verification/TNLeanComparator/MPSFundamentalTheorem/Challenge.lean`](https://github.com/LionSR/TNLean/blob/ba1aab960798de5989d43c4175876634088a1047/verification/TNLeanComparator/MPSFundamentalTheorem/Challenge.lean)
-- `computer-science-verification`: [`verification/TNLeanComparator/MPSFundamentalTheorem/Solution.lean`](https://github.com/LionSR/TNLean/blob/ba1aab960798de5989d43c4175876634088a1047/verification/TNLeanComparator/MPSFundamentalTheorem/Solution.lean)
-- `computer-science-verification`: [`verification/TNLeanComparator/PEPSFundamentalTheorem/Challenge.lean`](https://github.com/LionSR/TNLean/blob/ba1aab960798de5989d43c4175876634088a1047/verification/TNLeanComparator/PEPSFundamentalTheorem/Challenge.lean)
-- `tactics-meta-infrastructure`: [`TNLean/Tactic/Attr.lean`](https://github.com/LionSR/TNLean/blob/ba1aab960798de5989d43c4175876634088a1047/TNLean/Tactic/Attr.lean)
-- `tactics-meta-infrastructure`: [`TNLean/Tactic/MatrixReciprocalSmul.lean`](https://github.com/LionSR/TNLean/blob/ba1aab960798de5989d43c4175876634088a1047/TNLean/Tactic/MatrixReciprocalSmul.lean)
-- `tensors-ml-gpu`: [`TNLean.lean`](https://github.com/LionSR/TNLean/blob/ba1aab960798de5989d43c4175876634088a1047/TNLean.lean)
-- `tensors-ml-gpu`: [`TNLean/Archive/BlockSepCounterexample.lean`](https://github.com/LionSR/TNLean/blob/ba1aab960798de5989d43c4175876634088a1047/TNLean/Archive/BlockSepCounterexample.lean)
-- `tensors-ml-gpu`: [`TNLean/Archive/PerronFrobeniusRankOneCounterexample.lean`](https://github.com/LionSR/TNLean/blob/ba1aab960798de5989d43c4175876634088a1047/TNLean/Archive/PerronFrobeniusRankOneCounterexample.lean)
+- `algebra`: [`TNLean/Algebra/ActiveConfigurationGap.lean`](https://github.com/LionSR/TNLean/blob/4ad7bda79d5184fa57c014aefe3443ac34603fb4/TNLean/Algebra/ActiveConfigurationGap.lean)
+- `algebra`: [`TNLean/Algebra/AlmostOrthonormal.lean`](https://github.com/LionSR/TNLean/blob/4ad7bda79d5184fa57c014aefe3443ac34603fb4/TNLean/Algebra/AlmostOrthonormal.lean)
+- `algebra`: [`TNLean/Algebra/AntitoneGrid.lean`](https://github.com/LionSR/TNLean/blob/4ad7bda79d5184fa57c014aefe3443ac34603fb4/TNLean/Algebra/AntitoneGrid.lean)
+- `computer-science-verification`: [`verification/TNLeanComparator/MPSFundamentalTheorem/Challenge.lean`](https://github.com/LionSR/TNLean/blob/4ad7bda79d5184fa57c014aefe3443ac34603fb4/verification/TNLeanComparator/MPSFundamentalTheorem/Challenge.lean)
+- `computer-science-verification`: [`verification/TNLeanComparator/MPSFundamentalTheorem/Solution.lean`](https://github.com/LionSR/TNLean/blob/4ad7bda79d5184fa57c014aefe3443ac34603fb4/verification/TNLeanComparator/MPSFundamentalTheorem/Solution.lean)
+- `computer-science-verification`: [`verification/TNLeanComparator/PEPSFundamentalTheorem/Challenge.lean`](https://github.com/LionSR/TNLean/blob/4ad7bda79d5184fa57c014aefe3443ac34603fb4/verification/TNLeanComparator/PEPSFundamentalTheorem/Challenge.lean)
+- `tactics-meta-infrastructure`: [`TNLean/Tactic/Attr.lean`](https://github.com/LionSR/TNLean/blob/4ad7bda79d5184fa57c014aefe3443ac34603fb4/TNLean/Tactic/Attr.lean)
+- `tactics-meta-infrastructure`: [`TNLean/Tactic/MatrixReciprocalSmul.lean`](https://github.com/LionSR/TNLean/blob/4ad7bda79d5184fa57c014aefe3443ac34603fb4/TNLean/Tactic/MatrixReciprocalSmul.lean)
+- `tensors-ml-gpu`: [`TNLean.lean`](https://github.com/LionSR/TNLean/blob/4ad7bda79d5184fa57c014aefe3443ac34603fb4/TNLean.lean)
+- `tensors-ml-gpu`: [`TNLean/Archive/BlockSepCounterexample.lean`](https://github.com/LionSR/TNLean/blob/4ad7bda79d5184fa57c014aefe3443ac34603fb4/TNLean/Archive/BlockSepCounterexample.lean)
+- `tensors-ml-gpu`: [`TNLean/Archive/PerronFrobeniusRankOneCounterexample.lean`](https://github.com/LionSR/TNLean/blob/4ad7bda79d5184fa57c014aefe3443ac34603fb4/TNLean/Archive/PerronFrobeniusRankOneCounterexample.lean)

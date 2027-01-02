@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/witt3rd/vbm
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9dd238fcb669688eeab64ca4691b53bc729837bf`
-- **Formal Proof Files:** `517` (out of `2,506` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `7741fe0c8c81ee088521b48ac709eceefd81a64b`
+- **Formal Proof Files:** `517` (out of `2,509` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/witt3rd__vbm.jsonl.gz` (5.5 KB)
-- **Upstream Git Size:** `5.59 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-02T01:02:56Z`
+- **Upstream Git Size:** `5.60 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-02T03:51:55Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -34,14 +34,14 @@ python3 scripts/gigalean.py fetch witt3rd/vbm --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`docs/examples/AreaEvidence.lean`](https://github.com/witt3rd/vbm/blob/9dd238fcb669688eeab64ca4691b53bc729837bf/docs/examples/AreaEvidence.lean)
-- `formalized-papers-general`: [`docs/examples/GateMovement.lean`](https://github.com/witt3rd/vbm/blob/9dd238fcb669688eeab64ca4691b53bc729837bf/docs/examples/GateMovement.lean)
-- `formalized-papers-general`: [`docs/examples/LandingEvidence.lean`](https://github.com/witt3rd/vbm/blob/9dd238fcb669688eeab64ca4691b53bc729837bf/docs/examples/LandingEvidence.lean)
-- `information-game-theory`: [`lib/vbm-rank/VbmRank/MultiChannel.lean`](https://github.com/witt3rd/vbm/blob/9dd238fcb669688eeab64ca4691b53bc729837bf/lib/vbm-rank/VbmRank/MultiChannel.lean)
-- `information-game-theory`: [`lib/vbm-rank/VbmRankProofs/MultiChannel.lean`](https://github.com/witt3rd/vbm/blob/9dd238fcb669688eeab64ca4691b53bc729837bf/lib/vbm-rank/VbmRankProofs/MultiChannel.lean)
-- `probability-statistics`: [`lib/vbm-prob/VbmProb/Prob/Bayes.lean`](https://github.com/witt3rd/vbm/blob/9dd238fcb669688eeab64ca4691b53bc729837bf/lib/vbm-prob/VbmProb/Prob/Bayes.lean)
-- `probability-statistics`: [`lib/vbm-prob/VbmProbProofs/Prob/Bayes.lean`](https://github.com/witt3rd/vbm/blob/9dd238fcb669688eeab64ca4691b53bc729837bf/lib/vbm-prob/VbmProbProofs/Prob/Bayes.lean)
-- `probability-statistics`: [`lib/vbm-rng/VbmRng/Bernoulli.lean`](https://github.com/witt3rd/vbm/blob/9dd238fcb669688eeab64ca4691b53bc729837bf/lib/vbm-rng/VbmRng/Bernoulli.lean)
-- `tactics-meta-infrastructure`: [`.land/tool/lean/AxiomGate.lean`](https://github.com/witt3rd/vbm/blob/9dd238fcb669688eeab64ca4691b53bc729837bf/.land/tool/lean/AxiomGate.lean)
-- `tactics-meta-infrastructure`: [`.land/tool/lean/LandLedger.lean`](https://github.com/witt3rd/vbm/blob/9dd238fcb669688eeab64ca4691b53bc729837bf/.land/tool/lean/LandLedger.lean)
-- `tactics-meta-infrastructure`: [`.land/tool/lean/LandWalk.lean`](https://github.com/witt3rd/vbm/blob/9dd238fcb669688eeab64ca4691b53bc729837bf/.land/tool/lean/LandWalk.lean)
+- `formalized-papers-general`: [`docs/examples/AreaEvidence.lean`](https://github.com/witt3rd/vbm/blob/7741fe0c8c81ee088521b48ac709eceefd81a64b/docs/examples/AreaEvidence.lean)
+- `formalized-papers-general`: [`docs/examples/GateMovement.lean`](https://github.com/witt3rd/vbm/blob/7741fe0c8c81ee088521b48ac709eceefd81a64b/docs/examples/GateMovement.lean)
+- `formalized-papers-general`: [`docs/examples/LandingEvidence.lean`](https://github.com/witt3rd/vbm/blob/7741fe0c8c81ee088521b48ac709eceefd81a64b/docs/examples/LandingEvidence.lean)
+- `information-game-theory`: [`lib/vbm-rank/VbmRank/MultiChannel.lean`](https://github.com/witt3rd/vbm/blob/7741fe0c8c81ee088521b48ac709eceefd81a64b/lib/vbm-rank/VbmRank/MultiChannel.lean)
+- `information-game-theory`: [`lib/vbm-rank/VbmRankProofs/MultiChannel.lean`](https://github.com/witt3rd/vbm/blob/7741fe0c8c81ee088521b48ac709eceefd81a64b/lib/vbm-rank/VbmRankProofs/MultiChannel.lean)
+- `probability-statistics`: [`lib/vbm-prob/VbmProb/Prob/Bayes.lean`](https://github.com/witt3rd/vbm/blob/7741fe0c8c81ee088521b48ac709eceefd81a64b/lib/vbm-prob/VbmProb/Prob/Bayes.lean)
+- `probability-statistics`: [`lib/vbm-prob/VbmProbProofs/Prob/Bayes.lean`](https://github.com/witt3rd/vbm/blob/7741fe0c8c81ee088521b48ac709eceefd81a64b/lib/vbm-prob/VbmProbProofs/Prob/Bayes.lean)
+- `probability-statistics`: [`lib/vbm-rng/VbmRng/Bernoulli.lean`](https://github.com/witt3rd/vbm/blob/7741fe0c8c81ee088521b48ac709eceefd81a64b/lib/vbm-rng/VbmRng/Bernoulli.lean)
+- `tactics-meta-infrastructure`: [`.land/tool/lean/AxiomGate.lean`](https://github.com/witt3rd/vbm/blob/7741fe0c8c81ee088521b48ac709eceefd81a64b/.land/tool/lean/AxiomGate.lean)
+- `tactics-meta-infrastructure`: [`.land/tool/lean/LandLedger.lean`](https://github.com/witt3rd/vbm/blob/7741fe0c8c81ee088521b48ac709eceefd81a64b/.land/tool/lean/LandLedger.lean)
+- `tactics-meta-infrastructure`: [`.land/tool/lean/LandWalk.lean`](https://github.com/witt3rd/vbm/blob/7741fe0c8c81ee088521b48ac709eceefd81a64b/.land/tool/lean/LandWalk.lean)

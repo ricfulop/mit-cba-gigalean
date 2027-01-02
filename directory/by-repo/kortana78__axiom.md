@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/kortana78/axiom
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ccabe95a6297dae664fde54045c5fd5651de601b`
+- **Pinned Commit (`main`):** `ad1c9149ed53239137f8fb2c4ceb5070e153d6c5`
 - **Formal Proof Files:** `56` (out of `468` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kortana78__axiom.jsonl.gz` (1004 B)
 - **Upstream Git Size:** `1.18 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2027-01-01T20:56:31Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2027-01-02T06:04:53Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -42,14 +42,14 @@ python3 scripts/gigalean.py fetch kortana78/axiom --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`research_final/open/open_erdos_straus/final_proof.lean`](https://github.com/kortana78/axiom/blob/ccabe95a6297dae664fde54045c5fd5651de601b/research_final/open/open_erdos_straus/final_proof.lean)
-- `combinatorics`: [`sample_runs/erdos_straus.lean`](https://github.com/kortana78/axiom/blob/ccabe95a6297dae664fde54045c5fd5651de601b/sample_runs/erdos_straus.lean)
-- `formalized-papers-general`: [`research/es_explicit/final_proof.lean`](https://github.com/kortana78/axiom/blob/ccabe95a6297dae664fde54045c5fd5651de601b/research/es_explicit/final_proof.lean)
-- `formalized-papers-general`: [`research/sierpinski_5n/final_proof.lean`](https://github.com/kortana78/axiom/blob/ccabe95a6297dae664fde54045c5fd5651de601b/research/sierpinski_5n/final_proof.lean)
-- `formalized-papers-general`: [`research_final/hidden/hidden_div_30/final_proof.lean`](https://github.com/kortana78/axiom/blob/ccabe95a6297dae664fde54045c5fd5651de601b/research_final/hidden/hidden_div_30/final_proof.lean)
-- `number-theory`: [`research_final/open/open_collatz/final_proof.lean`](https://github.com/kortana78/axiom/blob/ccabe95a6297dae664fde54045c5fd5651de601b/research_final/open/open_collatz/final_proof.lean)
-- `number-theory`: [`runs/fermat_scan.lean`](https://github.com/kortana78/axiom/blob/ccabe95a6297dae664fde54045c5fd5651de601b/runs/fermat_scan.lean)
-- `number-theory`: [`sample_runs/collatz.lean`](https://github.com/kortana78/axiom/blob/ccabe95a6297dae664fde54045c5fd5651de601b/sample_runs/collatz.lean)
-- `tactics-meta-infrastructure`: [`lean/Abc/Statement.lean`](https://github.com/kortana78/axiom/blob/ccabe95a6297dae664fde54045c5fd5651de601b/lean/Abc/Statement.lean)
-- `tactics-meta-infrastructure`: [`results/abc/lean/abc.lean`](https://github.com/kortana78/axiom/blob/ccabe95a6297dae664fde54045c5fd5651de601b/results/abc/lean/abc.lean)
-- `tactics-meta-infrastructure`: [`results/erdos_straus/lean/erdos_straus.lean`](https://github.com/kortana78/axiom/blob/ccabe95a6297dae664fde54045c5fd5651de601b/results/erdos_straus/lean/erdos_straus.lean)
+- `combinatorics`: [`research_final/open/open_erdos_straus/final_proof.lean`](https://github.com/kortana78/axiom/blob/ad1c9149ed53239137f8fb2c4ceb5070e153d6c5/research_final/open/open_erdos_straus/final_proof.lean)
+- `combinatorics`: [`sample_runs/erdos_straus.lean`](https://github.com/kortana78/axiom/blob/ad1c9149ed53239137f8fb2c4ceb5070e153d6c5/sample_runs/erdos_straus.lean)
+- `formalized-papers-general`: [`research/es_explicit/final_proof.lean`](https://github.com/kortana78/axiom/blob/ad1c9149ed53239137f8fb2c4ceb5070e153d6c5/research/es_explicit/final_proof.lean)
+- `formalized-papers-general`: [`research/sierpinski_5n/final_proof.lean`](https://github.com/kortana78/axiom/blob/ad1c9149ed53239137f8fb2c4ceb5070e153d6c5/research/sierpinski_5n/final_proof.lean)
+- `formalized-papers-general`: [`research_final/hidden/hidden_div_30/final_proof.lean`](https://github.com/kortana78/axiom/blob/ad1c9149ed53239137f8fb2c4ceb5070e153d6c5/research_final/hidden/hidden_div_30/final_proof.lean)
+- `number-theory`: [`research_final/open/open_collatz/final_proof.lean`](https://github.com/kortana78/axiom/blob/ad1c9149ed53239137f8fb2c4ceb5070e153d6c5/research_final/open/open_collatz/final_proof.lean)
+- `number-theory`: [`runs/fermat_scan.lean`](https://github.com/kortana78/axiom/blob/ad1c9149ed53239137f8fb2c4ceb5070e153d6c5/runs/fermat_scan.lean)
+- `number-theory`: [`sample_runs/collatz.lean`](https://github.com/kortana78/axiom/blob/ad1c9149ed53239137f8fb2c4ceb5070e153d6c5/sample_runs/collatz.lean)
+- `tactics-meta-infrastructure`: [`lean/Abc/Statement.lean`](https://github.com/kortana78/axiom/blob/ad1c9149ed53239137f8fb2c4ceb5070e153d6c5/lean/Abc/Statement.lean)
+- `tactics-meta-infrastructure`: [`results/abc/lean/abc.lean`](https://github.com/kortana78/axiom/blob/ad1c9149ed53239137f8fb2c4ceb5070e153d6c5/results/abc/lean/abc.lean)
+- `tactics-meta-infrastructure`: [`results/erdos_straus/lean/erdos_straus.lean`](https://github.com/kortana78/axiom/blob/ad1c9149ed53239137f8fb2c4ceb5070e153d6c5/results/erdos_straus/lean/erdos_straus.lean)

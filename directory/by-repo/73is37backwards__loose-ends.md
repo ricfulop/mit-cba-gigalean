@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/73is37backwards/loose-ends
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ca89043962e0e6ead81a6f037fd643dcf560c492`
-- **Formal Proof Files:** `2,675` (out of `3,761` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/73is37backwards__loose-ends.jsonl.gz` (31.5 KB)
-- **Upstream Git Size:** `46.38 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T01:07:57Z`
+- **Pinned Commit (`main`):** `4e242eba9f64b425cca2e4e090e10650afc86c48`
+- **Formal Proof Files:** `2,735` (out of `3,824` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/73is37backwards__loose-ends.jsonl.gz` (32.2 KB)
+- **Upstream Git Size:** `46.31 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T05:47:55Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Problem 5.1 of Chen and Chen: the recursive-line Zarankiewicz number at 14 by 4.
 
 ## Agent Commands
@@ -18,14 +18,14 @@ python3 scripts/gigalean.py fetch 73is37backwards/loose-ends --dest .cache/check
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 2,657 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 2,717 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 17 |
 | [`analysis`](../by-domain/analysis.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `problems` | 2,657 |
+| `tactics-meta-infrastructure` | `problems` | 2,717 |
 | `combinatorics` | `problems` | 5 |
 | `combinatorics` | `.github` | 2 |
 | `combinatorics` | `paper:palomar/dow_recurrence_index` | 2 |
@@ -37,10 +37,10 @@ python3 scripts/gigalean.py fetch 73is37backwards/loose-ends --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`problems/avkhadiev_hardy_problem8/scripts/audit.lean`](https://github.com/73is37backwards/loose-ends/blob/ca89043962e0e6ead81a6f037fd643dcf560c492/problems/avkhadiev_hardy_problem8/scripts/audit.lean)
-- `combinatorics`: [`.github/axioms.lean`](https://github.com/73is37backwards/loose-ends/blob/ca89043962e0e6ead81a6f037fd643dcf560c492/.github/axioms.lean)
-- `combinatorics`: [`.github/trees.lean`](https://github.com/73is37backwards/loose-ends/blob/ca89043962e0e6ead81a6f037fd643dcf560c492/.github/trees.lean)
-- `combinatorics`: [`palomar/dow_recurrence_index/Challenge.lean`](https://github.com/73is37backwards/loose-ends/blob/ca89043962e0e6ead81a6f037fd643dcf560c492/palomar/dow_recurrence_index/Challenge.lean)
-- `tactics-meta-infrastructure`: [`problems/alesker_zonoid_moments/lean/BasisCertificate.lean`](https://github.com/73is37backwards/loose-ends/blob/ca89043962e0e6ead81a6f037fd643dcf560c492/problems/alesker_zonoid_moments/lean/BasisCertificate.lean)
-- `tactics-meta-infrastructure`: [`problems/alesker_zonoid_moments/lean/Clone.lean`](https://github.com/73is37backwards/loose-ends/blob/ca89043962e0e6ead81a6f037fd643dcf560c492/problems/alesker_zonoid_moments/lean/Clone.lean)
-- `tactics-meta-infrastructure`: [`problems/alesker_zonoid_moments/lean/CloneGeometry.lean`](https://github.com/73is37backwards/loose-ends/blob/ca89043962e0e6ead81a6f037fd643dcf560c492/problems/alesker_zonoid_moments/lean/CloneGeometry.lean)
+- `analysis`: [`problems/avkhadiev_hardy_problem8/scripts/audit.lean`](https://github.com/73is37backwards/loose-ends/blob/4e242eba9f64b425cca2e4e090e10650afc86c48/problems/avkhadiev_hardy_problem8/scripts/audit.lean)
+- `combinatorics`: [`.github/axioms.lean`](https://github.com/73is37backwards/loose-ends/blob/4e242eba9f64b425cca2e4e090e10650afc86c48/.github/axioms.lean)
+- `combinatorics`: [`.github/trees.lean`](https://github.com/73is37backwards/loose-ends/blob/4e242eba9f64b425cca2e4e090e10650afc86c48/.github/trees.lean)
+- `combinatorics`: [`palomar/dow_recurrence_index/Challenge.lean`](https://github.com/73is37backwards/loose-ends/blob/4e242eba9f64b425cca2e4e090e10650afc86c48/palomar/dow_recurrence_index/Challenge.lean)
+- `tactics-meta-infrastructure`: [`problems/alesker_zonoid_moments/lean/BasisCertificate.lean`](https://github.com/73is37backwards/loose-ends/blob/4e242eba9f64b425cca2e4e090e10650afc86c48/problems/alesker_zonoid_moments/lean/BasisCertificate.lean)
+- `tactics-meta-infrastructure`: [`problems/alesker_zonoid_moments/lean/Clone.lean`](https://github.com/73is37backwards/loose-ends/blob/4e242eba9f64b425cca2e4e090e10650afc86c48/problems/alesker_zonoid_moments/lean/Clone.lean)
+- `tactics-meta-infrastructure`: [`problems/alesker_zonoid_moments/lean/CloneGeometry.lean`](https://github.com/73is37backwards/loose-ends/blob/4e242eba9f64b425cca2e4e090e10650afc86c48/problems/alesker_zonoid_moments/lean/CloneGeometry.lean)

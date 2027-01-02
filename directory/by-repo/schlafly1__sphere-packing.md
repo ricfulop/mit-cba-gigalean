@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/schlafly1/sphere-packing
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `52c2e04b21c65da585d2ff77ee63f0e780321b0a`
+- **Pinned Commit (`main`):** `a0934f16c32a764ded25956c678f1c37bd3be0ca`
 - **Formal Proof Files:** `585` (out of `3,198` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/schlafly1__sphere-packing.jsonl.gz` (5.7 KB)
-- **Upstream Git Size:** `196.67 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T16:42:30Z`
+- **Upstream Git Size:** `199.88 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T02:30:39Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Packing congruent equilateral spherical triangles, regular spherical squares, and regular spherical polygons.
 
 ## Agent Commands
@@ -38,13 +38,13 @@ python3 scripts/gigalean.py fetch schlafly1/sphere-packing --dest .cache/checkou
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`lean-n6/N6/Lambda/JBounds.lean`](https://github.com/schlafly1/sphere-packing/blob/52c2e04b21c65da585d2ff77ee63f0e780321b0a/lean-n6/N6/Lambda/JBounds.lean)
-- `computer-science-verification`: [`lean-n6/N6/Lambda/Lambda.lean`](https://github.com/schlafly1/sphere-packing/blob/52c2e04b21c65da585d2ff77ee63f0e780321b0a/lean-n6/N6/Lambda/Lambda.lean)
-- `formalized-papers-general`: [`lean-n4/FourSqExact.lean`](https://github.com/schlafly1/sphere-packing/blob/52c2e04b21c65da585d2ff77ee63f0e780321b0a/lean-n4/FourSqExact.lean)
-- `formalized-papers-general`: [`lean-n4/FourSqExact/Basic.lean`](https://github.com/schlafly1/sphere-packing/blob/52c2e04b21c65da585d2ff77ee63f0e780321b0a/lean-n4/FourSqExact/Basic.lean)
-- `formalized-papers-general`: [`lean-n4/FourSqExact/CandPacking.lean`](https://github.com/schlafly1/sphere-packing/blob/52c2e04b21c65da585d2ff77ee63f0e780321b0a/lean-n4/FourSqExact/CandPacking.lean)
-- `tactics-meta-infrastructure`: [`lean/Challenge.lean`](https://github.com/schlafly1/sphere-packing/blob/52c2e04b21c65da585d2ff77ee63f0e780321b0a/lean/Challenge.lean)
-- `tactics-meta-infrastructure`: [`lean/ChallengeAll.lean`](https://github.com/schlafly1/sphere-packing/blob/52c2e04b21c65da585d2ff77ee63f0e780321b0a/lean/ChallengeAll.lean)
-- `tactics-meta-infrastructure`: [`lean/ChallengeN19.lean`](https://github.com/schlafly1/sphere-packing/blob/52c2e04b21c65da585d2ff77ee63f0e780321b0a/lean/ChallengeN19.lean)
-- `tensors-ml-gpu`: [`lean-n6/RealFPGridN6NDFullGpu.lean`](https://github.com/schlafly1/sphere-packing/blob/52c2e04b21c65da585d2ff77ee63f0e780321b0a/lean-n6/RealFPGridN6NDFullGpu.lean)
-- `theoretical-physics-quantum-gravity`: [`lean-n4/FourSqExact/Gauge.lean`](https://github.com/schlafly1/sphere-packing/blob/52c2e04b21c65da585d2ff77ee63f0e780321b0a/lean-n4/FourSqExact/Gauge.lean)
+- `computer-science-verification`: [`lean-n6/N6/Lambda/JBounds.lean`](https://github.com/schlafly1/sphere-packing/blob/a0934f16c32a764ded25956c678f1c37bd3be0ca/lean-n6/N6/Lambda/JBounds.lean)
+- `computer-science-verification`: [`lean-n6/N6/Lambda/Lambda.lean`](https://github.com/schlafly1/sphere-packing/blob/a0934f16c32a764ded25956c678f1c37bd3be0ca/lean-n6/N6/Lambda/Lambda.lean)
+- `formalized-papers-general`: [`lean-n4/FourSqExact.lean`](https://github.com/schlafly1/sphere-packing/blob/a0934f16c32a764ded25956c678f1c37bd3be0ca/lean-n4/FourSqExact.lean)
+- `formalized-papers-general`: [`lean-n4/FourSqExact/Basic.lean`](https://github.com/schlafly1/sphere-packing/blob/a0934f16c32a764ded25956c678f1c37bd3be0ca/lean-n4/FourSqExact/Basic.lean)
+- `formalized-papers-general`: [`lean-n4/FourSqExact/CandPacking.lean`](https://github.com/schlafly1/sphere-packing/blob/a0934f16c32a764ded25956c678f1c37bd3be0ca/lean-n4/FourSqExact/CandPacking.lean)
+- `tactics-meta-infrastructure`: [`lean/Challenge.lean`](https://github.com/schlafly1/sphere-packing/blob/a0934f16c32a764ded25956c678f1c37bd3be0ca/lean/Challenge.lean)
+- `tactics-meta-infrastructure`: [`lean/ChallengeAll.lean`](https://github.com/schlafly1/sphere-packing/blob/a0934f16c32a764ded25956c678f1c37bd3be0ca/lean/ChallengeAll.lean)
+- `tactics-meta-infrastructure`: [`lean/ChallengeN19.lean`](https://github.com/schlafly1/sphere-packing/blob/a0934f16c32a764ded25956c678f1c37bd3be0ca/lean/ChallengeN19.lean)
+- `tensors-ml-gpu`: [`lean-n6/RealFPGridN6NDFullGpu.lean`](https://github.com/schlafly1/sphere-packing/blob/a0934f16c32a764ded25956c678f1c37bd3be0ca/lean-n6/RealFPGridN6NDFullGpu.lean)
+- `theoretical-physics-quantum-gravity`: [`lean-n4/FourSqExact/Gauge.lean`](https://github.com/schlafly1/sphere-packing/blob/a0934f16c32a764ded25956c678f1c37bd3be0ca/lean-n4/FourSqExact/Gauge.lean)

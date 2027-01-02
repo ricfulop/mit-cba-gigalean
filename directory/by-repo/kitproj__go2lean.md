@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/kitproj/go2lean
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d9c03e5555d2409b453c0379e82a19ffbfb72a9e`
-- **Formal Proof Files:** `801` (out of `4,691` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/kitproj__go2lean.jsonl.gz` (8.5 KB)
-- **Upstream Git Size:** `15.84 MB` | **Stars:** `39` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-02T01:13:29Z`
+- **Pinned Commit (`main`):** `53715bbe194e3744b31f99b52e534939a26734dc`
+- **Formal Proof Files:** `840` (out of `4,840` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/kitproj__go2lean.jsonl.gz` (8.9 KB)
+- **Upstream Git Size:** `14.30 MB` | **Stars:** `39` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-02T06:00:15Z`
 - **Notes:** Translate Go programs to Lean 4 for formal verification.
 
 ## Agent Commands
@@ -18,20 +18,20 @@ python3 scripts/gigalean.py fetch kitproj/go2lean --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 550 |
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 140 |
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 107 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 586 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 142 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 108 |
 | [`algebra`](../by-domain/algebra.md) | 2 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 2 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `computer-science-verification` | `internal` | 494 |
-| `formalized-papers-general` | `examples` | 140 |
-| `tactics-meta-infrastructure` | `lean` | 107 |
+| `computer-science-verification` | `internal` | 529 |
+| `formalized-papers-general` | `examples` | 142 |
+| `tactics-meta-infrastructure` | `lean` | 108 |
 | `computer-science-verification` | `cmd` | 40 |
-| `computer-science-verification` | `corpus` | 11 |
+| `computer-science-verification` | `corpus` | 12 |
 | `computer-science-verification` | `spike` | 3 |
 | `algebra` | `cmd` | 2 |
 | `measure-dynamics` | `cmd` | 2 |
@@ -39,16 +39,16 @@ python3 scripts/gigalean.py fetch kitproj/go2lean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`cmd/go2lean/testdata/leanimport/Field.lean`](https://github.com/kitproj/go2lean/blob/d9c03e5555d2409b453c0379e82a19ffbfb72a9e/cmd/go2lean/testdata/leanimport/Field.lean)
-- `algebra`: [`cmd/go2lean/testdata/leanimport/field/field_proofs.lean`](https://github.com/kitproj/go2lean/blob/d9c03e5555d2409b453c0379e82a19ffbfb72a9e/cmd/go2lean/testdata/leanimport/field/field_proofs.lean)
-- `computer-science-verification`: [`cmd/go2lean/assets/CheckAxioms.lean`](https://github.com/kitproj/go2lean/blob/d9c03e5555d2409b453c0379e82a19ffbfb72a9e/cmd/go2lean/assets/CheckAxioms.lean)
-- `computer-science-verification`: [`cmd/go2lean/testdata/axioms/AxiomAgain.lean`](https://github.com/kitproj/go2lean/blob/d9c03e5555d2409b453c0379e82a19ffbfb72a9e/cmd/go2lean/testdata/axioms/AxiomAgain.lean)
-- `computer-science-verification`: [`cmd/go2lean/testdata/axioms/Axioms.lean`](https://github.com/kitproj/go2lean/blob/d9c03e5555d2409b453c0379e82a19ffbfb72a9e/cmd/go2lean/testdata/axioms/Axioms.lean)
-- `formalized-papers-general`: [`examples/abs/abs_gen.lean`](https://github.com/kitproj/go2lean/blob/d9c03e5555d2409b453c0379e82a19ffbfb72a9e/examples/abs/abs_gen.lean)
-- `formalized-papers-general`: [`examples/abs/abs_proofs.lean`](https://github.com/kitproj/go2lean/blob/d9c03e5555d2409b453c0379e82a19ffbfb72a9e/examples/abs/abs_proofs.lean)
-- `formalized-papers-general`: [`examples/aliases/aliases_gen.lean`](https://github.com/kitproj/go2lean/blob/d9c03e5555d2409b453c0379e82a19ffbfb72a9e/examples/aliases/aliases_gen.lean)
-- `measure-dynamics`: [`cmd/go2lean/testdata/leanimport/Measure.lean`](https://github.com/kitproj/go2lean/blob/d9c03e5555d2409b453c0379e82a19ffbfb72a9e/cmd/go2lean/testdata/leanimport/Measure.lean)
-- `measure-dynamics`: [`cmd/go2lean/testdata/leanimport/measure/measure_proofs.lean`](https://github.com/kitproj/go2lean/blob/d9c03e5555d2409b453c0379e82a19ffbfb72a9e/cmd/go2lean/testdata/leanimport/measure/measure_proofs.lean)
-- `tactics-meta-infrastructure`: [`lean/Go2Lean.lean`](https://github.com/kitproj/go2lean/blob/d9c03e5555d2409b453c0379e82a19ffbfb72a9e/lean/Go2Lean.lean)
-- `tactics-meta-infrastructure`: [`lean/Go2Lean/Any.lean`](https://github.com/kitproj/go2lean/blob/d9c03e5555d2409b453c0379e82a19ffbfb72a9e/lean/Go2Lean/Any.lean)
-- `tactics-meta-infrastructure`: [`lean/Go2Lean/AnyMap.lean`](https://github.com/kitproj/go2lean/blob/d9c03e5555d2409b453c0379e82a19ffbfb72a9e/lean/Go2Lean/AnyMap.lean)
+- `algebra`: [`cmd/go2lean/testdata/leanimport/Field.lean`](https://github.com/kitproj/go2lean/blob/53715bbe194e3744b31f99b52e534939a26734dc/cmd/go2lean/testdata/leanimport/Field.lean)
+- `algebra`: [`cmd/go2lean/testdata/leanimport/field/field_proofs.lean`](https://github.com/kitproj/go2lean/blob/53715bbe194e3744b31f99b52e534939a26734dc/cmd/go2lean/testdata/leanimport/field/field_proofs.lean)
+- `computer-science-verification`: [`cmd/go2lean/assets/CheckAxioms.lean`](https://github.com/kitproj/go2lean/blob/53715bbe194e3744b31f99b52e534939a26734dc/cmd/go2lean/assets/CheckAxioms.lean)
+- `computer-science-verification`: [`cmd/go2lean/testdata/axioms/AxiomAgain.lean`](https://github.com/kitproj/go2lean/blob/53715bbe194e3744b31f99b52e534939a26734dc/cmd/go2lean/testdata/axioms/AxiomAgain.lean)
+- `computer-science-verification`: [`cmd/go2lean/testdata/axioms/Axioms.lean`](https://github.com/kitproj/go2lean/blob/53715bbe194e3744b31f99b52e534939a26734dc/cmd/go2lean/testdata/axioms/Axioms.lean)
+- `formalized-papers-general`: [`examples/abs/abs_gen.lean`](https://github.com/kitproj/go2lean/blob/53715bbe194e3744b31f99b52e534939a26734dc/examples/abs/abs_gen.lean)
+- `formalized-papers-general`: [`examples/abs/abs_proofs.lean`](https://github.com/kitproj/go2lean/blob/53715bbe194e3744b31f99b52e534939a26734dc/examples/abs/abs_proofs.lean)
+- `formalized-papers-general`: [`examples/aliases/aliases_gen.lean`](https://github.com/kitproj/go2lean/blob/53715bbe194e3744b31f99b52e534939a26734dc/examples/aliases/aliases_gen.lean)
+- `measure-dynamics`: [`cmd/go2lean/testdata/leanimport/Measure.lean`](https://github.com/kitproj/go2lean/blob/53715bbe194e3744b31f99b52e534939a26734dc/cmd/go2lean/testdata/leanimport/Measure.lean)
+- `measure-dynamics`: [`cmd/go2lean/testdata/leanimport/measure/measure_proofs.lean`](https://github.com/kitproj/go2lean/blob/53715bbe194e3744b31f99b52e534939a26734dc/cmd/go2lean/testdata/leanimport/measure/measure_proofs.lean)
+- `tactics-meta-infrastructure`: [`lean/Go2Lean.lean`](https://github.com/kitproj/go2lean/blob/53715bbe194e3744b31f99b52e534939a26734dc/lean/Go2Lean.lean)
+- `tactics-meta-infrastructure`: [`lean/Go2Lean/Any.lean`](https://github.com/kitproj/go2lean/blob/53715bbe194e3744b31f99b52e534939a26734dc/lean/Go2Lean/Any.lean)
+- `tactics-meta-infrastructure`: [`lean/Go2Lean/AnyMap.lean`](https://github.com/kitproj/go2lean/blob/53715bbe194e3744b31f99b52e534939a26734dc/lean/Go2Lean/AnyMap.lean)

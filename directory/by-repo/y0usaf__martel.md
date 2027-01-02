@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `306` (out of `324` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/y0usaf__martel.jsonl.gz` (3.5 KB)
 - **Upstream Git Size:** `2.07 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-01T19:25:30Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T03:54:52Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

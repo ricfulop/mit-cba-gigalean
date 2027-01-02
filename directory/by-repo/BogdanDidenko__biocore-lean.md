@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `39cb9a5b1a8c5aa6b7e9c015fafda44c023d3eca`
 - **Formal Proof Files:** `141` (out of `276` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BogdanDidenko__biocore-lean.jsonl.gz` (1.6 KB)
-- **Upstream Git Size:** `72.00 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T01:01:02Z`
+- **Upstream Git Size:** `72.71 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T04:25:32Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
