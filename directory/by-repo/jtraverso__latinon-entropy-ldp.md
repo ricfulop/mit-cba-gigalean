@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `05a64167b295116ce108cabb2c8ec1ad8d119314`
 - **Formal Proof Files:** `174` (out of `991` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jtraverso__latinon-entropy-ldp.jsonl.gz` (2.2 KB)
-- **Upstream Git Size:** `201.05 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `208.15 MB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T01:15:58Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Counting Steiner designs with prescribed color profiles.
 
