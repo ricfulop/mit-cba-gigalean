@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `cb1935a0d10e265bb2935ac2018a61c2a50a83c9`
 - **Formal Proof Files:** `575` (out of `1,030` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LeanEconomics__EconomicGrowth.jsonl.gz` (9.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `6.31 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-31T22:15:29Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

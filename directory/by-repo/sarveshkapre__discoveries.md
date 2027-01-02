@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9f62b513f89dc9eba97137d1d544f7a17fd0ebfd`
 - **Formal Proof Files:** `3,371` (out of `8,242` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sarveshkapre__discoveries.jsonl.gz` (55.5 KB)
-- **Upstream Git Size:** `203.10 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `206.81 MB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-02T06:37:23Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (2 entries) — Nested cutoffs for one-round cycle coloring.
 

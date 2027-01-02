@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a37f71ad43ee7c8bb6331ec8626e4faa19d1f4bd`
 - **Formal Proof Files:** `3,994` (out of `24,463` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Dugongue__MathProofs.jsonl.gz` (59.4 KB)
-- **Upstream Git Size:** `215.61 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `218.63 MB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2027-01-02T06:44:33Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

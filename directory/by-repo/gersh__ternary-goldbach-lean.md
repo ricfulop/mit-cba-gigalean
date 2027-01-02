@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `27df23af6a712895f22204d0d81102baa74f0ebe`
 - **Formal Proof Files:** `16,267` (out of `18,289` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gersh__ternary-goldbach-lean.jsonl.gz` (136.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `66.88 MB` | **Stars:** `6` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.1` | **Last Pushed:** `2026-09-02T01:41:47Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

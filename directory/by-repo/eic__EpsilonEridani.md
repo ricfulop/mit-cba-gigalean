@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `08663781675c00348736c305f7e58935eead4bf9`
 - **Formal Proof Files:** `1,274` (out of `1,537` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/eic__EpsilonEridani.jsonl.gz` (18.9 KB)
-- **Upstream Git Size:** `69.41 MB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T06:02:31Z`
+- **Upstream Git Size:** `69.44 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T07:50:25Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

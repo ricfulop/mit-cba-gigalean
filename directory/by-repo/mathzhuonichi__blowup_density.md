@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `af963994418ae32ff16e00a942bf532410928b09`
 - **Formal Proof Files:** `2,293` (out of `2,386` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathzhuonichi__blowup_density.jsonl.gz` (26.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `33.31 MB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-09-22T06:00:41Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `10,230` (out of `10,271` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/higher-category-formalization__higher-topos-theory.jsonl.gz` (132.0 KB)
 - **Upstream Git Size:** `81.67 MB` | **Stars:** `5` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T05:45:31Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T07:40:34Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

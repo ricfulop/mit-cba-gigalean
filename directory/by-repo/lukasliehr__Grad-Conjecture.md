@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1b2d0c1e8e06fbabd1c388f2c87238215c8bb0f7`
 - **Formal Proof Files:** `5,847` (out of `5,870` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lukasliehr__Grad-Conjecture.jsonl.gz` (85.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `16.12 MB` | **Stars:** `13` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-09-22T05:00:47Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

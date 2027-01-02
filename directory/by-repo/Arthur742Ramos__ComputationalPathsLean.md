@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3795f695aa4192ac00cd7832aab166bedcec1bec`
 - **Formal Proof Files:** `1,057` (out of `1,135` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Arthur742Ramos__ComputationalPathsLean.jsonl.gz` (13.3 KB)
-- **Upstream Git Size:** `48.99 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2027-01-02T07:02:18Z`
+- **Upstream Git Size:** `49.03 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2027-01-02T07:41:14Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

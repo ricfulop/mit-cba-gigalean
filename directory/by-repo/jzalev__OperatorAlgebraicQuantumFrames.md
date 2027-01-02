@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/jzalev/OperatorAlgebraicQuantumFrames
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8163c65dcadad16cf88270a42a7571073064d744`
+- **Pinned Commit (`main`):** `2812dc8a8f36ddb8cb7d537fdd00874a5ab05f7e`
 - **Formal Proof Files:** `607` (out of `707` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jzalev__OperatorAlgebraicQuantumFrames.jsonl.gz` (8.5 KB)
 - **Upstream Git Size:** `69.48 MB` | **Stars:** `2` | **License:** `CC-BY-4.0`
@@ -58,21 +58,21 @@ python3 scripts/gigalean.py fetch jzalev/OperatorAlgebraicQuantumFrames --dest .
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Solution/CornerAlgebra.lean`](https://github.com/jzalev/OperatorAlgebraicQuantumFrames/blob/8163c65dcadad16cf88270a42a7571073064d744/Solution/CornerAlgebra.lean)
-- `algebra`: [`Solution/Original/marked-signature-check/ParentDerivedAlgebra.lean`](https://github.com/jzalev/OperatorAlgebraicQuantumFrames/blob/8163c65dcadad16cf88270a42a7571073064d744/Solution/Original/marked-signature-check/ParentDerivedAlgebra.lean)
-- `algebra`: [`Solution/Original/marked-signature-check/ParentDerivedProductAlgebra.lean`](https://github.com/jzalev/OperatorAlgebraicQuantumFrames/blob/8163c65dcadad16cf88270a42a7571073064d744/Solution/Original/marked-signature-check/ParentDerivedProductAlgebra.lean)
-- `analysis`: [`Solution/Original/joint-spectral-check/CrossFaces.lean`](https://github.com/jzalev/OperatorAlgebraicQuantumFrames/blob/8163c65dcadad16cf88270a42a7571073064d744/Solution/Original/joint-spectral-check/CrossFaces.lean)
-- `analysis`: [`Solution/Original/joint-spectral-check/DefectDimension.lean`](https://github.com/jzalev/OperatorAlgebraicQuantumFrames/blob/8163c65dcadad16cf88270a42a7571073064d744/Solution/Original/joint-spectral-check/DefectDimension.lean)
-- `analysis`: [`Solution/Original/joint-spectral-check/ExactImage.lean`](https://github.com/jzalev/OperatorAlgebraicQuantumFrames/blob/8163c65dcadad16cf88270a42a7571073064d744/Solution/Original/joint-spectral-check/ExactImage.lean)
-- `combinatorics`: [`CompanionChallenges/UniversalityAndUniqueness/Solution/Recovery/Graph.lean`](https://github.com/jzalev/OperatorAlgebraicQuantumFrames/blob/8163c65dcadad16cf88270a42a7571073064d744/CompanionChallenges/UniversalityAndUniqueness/Solution/Recovery/Graph.lean)
-- `combinatorics`: [`Solution/Original/part-iv-lean-clean/ChallengeIV/IV4Matching.lean`](https://github.com/jzalev/OperatorAlgebraicQuantumFrames/blob/8163c65dcadad16cf88270a42a7571073064d744/Solution/Original/part-iv-lean-clean/ChallengeIV/IV4Matching.lean)
-- `combinatorics`: [`Solution/SpanningResponses.lean`](https://github.com/jzalev/OperatorAlgebraicQuantumFrames/blob/8163c65dcadad16cf88270a42a7571073064d744/Solution/SpanningResponses.lean)
-- `computer-science-verification`: [`CompanionChallenges/CosmologicalConstant/LambdaKChallenge.lean`](https://github.com/jzalev/OperatorAlgebraicQuantumFrames/blob/8163c65dcadad16cf88270a42a7571073064d744/CompanionChallenges/CosmologicalConstant/LambdaKChallenge.lean)
-- `computer-science-verification`: [`CompanionChallenges/CosmologicalConstant/LambdaKProof.lean`](https://github.com/jzalev/OperatorAlgebraicQuantumFrames/blob/8163c65dcadad16cf88270a42a7571073064d744/CompanionChallenges/CosmologicalConstant/LambdaKProof.lean)
-- `computer-science-verification`: [`Solution/ZeroCompression.lean`](https://github.com/jzalev/OperatorAlgebraicQuantumFrames/blob/8163c65dcadad16cf88270a42a7571073064d744/Solution/ZeroCompression.lean)
-- `geometry-topology`: [`CompanionChallenges/CosmologicalConstant/MetricTest.lean`](https://github.com/jzalev/OperatorAlgebraicQuantumFrames/blob/8163c65dcadad16cf88270a42a7571073064d744/CompanionChallenges/CosmologicalConstant/MetricTest.lean)
-- `geometry-topology`: [`Solution/ConstantCurvature.lean`](https://github.com/jzalev/OperatorAlgebraicQuantumFrames/blob/8163c65dcadad16cf88270a42a7571073064d744/Solution/ConstantCurvature.lean)
-- `geometry-topology`: [`Solution/Original/part-iv-lean-clean/ChallengeIV/IV3Curvature.lean`](https://github.com/jzalev/OperatorAlgebraicQuantumFrames/blob/8163c65dcadad16cf88270a42a7571073064d744/Solution/Original/part-iv-lean-clean/ChallengeIV/IV3Curvature.lean)
-- `hardware-circuits-zk`: [`CompanionChallenges/PassiveCircuit/Problem/PassiveCircuitChallenge.lean`](https://github.com/jzalev/OperatorAlgebraicQuantumFrames/blob/8163c65dcadad16cf88270a42a7571073064d744/CompanionChallenges/PassiveCircuit/Problem/PassiveCircuitChallenge.lean)
-- `hardware-circuits-zk`: [`CompanionChallenges/PassiveCircuit/Proofs/AlignedShell.lean`](https://github.com/jzalev/OperatorAlgebraicQuantumFrames/blob/8163c65dcadad16cf88270a42a7571073064d744/CompanionChallenges/PassiveCircuit/Proofs/AlignedShell.lean)
-- `hardware-circuits-zk`: [`CompanionChallenges/PassiveCircuit/Proofs/Audit.lean`](https://github.com/jzalev/OperatorAlgebraicQuantumFrames/blob/8163c65dcadad16cf88270a42a7571073064d744/CompanionChallenges/PassiveCircuit/Proofs/Audit.lean)
+- `algebra`: [`Solution/CornerAlgebra.lean`](https://github.com/jzalev/OperatorAlgebraicQuantumFrames/blob/2812dc8a8f36ddb8cb7d537fdd00874a5ab05f7e/Solution/CornerAlgebra.lean)
+- `algebra`: [`Solution/Original/marked-signature-check/ParentDerivedAlgebra.lean`](https://github.com/jzalev/OperatorAlgebraicQuantumFrames/blob/2812dc8a8f36ddb8cb7d537fdd00874a5ab05f7e/Solution/Original/marked-signature-check/ParentDerivedAlgebra.lean)
+- `algebra`: [`Solution/Original/marked-signature-check/ParentDerivedProductAlgebra.lean`](https://github.com/jzalev/OperatorAlgebraicQuantumFrames/blob/2812dc8a8f36ddb8cb7d537fdd00874a5ab05f7e/Solution/Original/marked-signature-check/ParentDerivedProductAlgebra.lean)
+- `analysis`: [`Solution/Original/joint-spectral-check/CrossFaces.lean`](https://github.com/jzalev/OperatorAlgebraicQuantumFrames/blob/2812dc8a8f36ddb8cb7d537fdd00874a5ab05f7e/Solution/Original/joint-spectral-check/CrossFaces.lean)
+- `analysis`: [`Solution/Original/joint-spectral-check/DefectDimension.lean`](https://github.com/jzalev/OperatorAlgebraicQuantumFrames/blob/2812dc8a8f36ddb8cb7d537fdd00874a5ab05f7e/Solution/Original/joint-spectral-check/DefectDimension.lean)
+- `analysis`: [`Solution/Original/joint-spectral-check/ExactImage.lean`](https://github.com/jzalev/OperatorAlgebraicQuantumFrames/blob/2812dc8a8f36ddb8cb7d537fdd00874a5ab05f7e/Solution/Original/joint-spectral-check/ExactImage.lean)
+- `combinatorics`: [`CompanionChallenges/UniversalityAndUniqueness/Solution/Recovery/Graph.lean`](https://github.com/jzalev/OperatorAlgebraicQuantumFrames/blob/2812dc8a8f36ddb8cb7d537fdd00874a5ab05f7e/CompanionChallenges/UniversalityAndUniqueness/Solution/Recovery/Graph.lean)
+- `combinatorics`: [`Solution/Original/part-iv-lean-clean/ChallengeIV/IV4Matching.lean`](https://github.com/jzalev/OperatorAlgebraicQuantumFrames/blob/2812dc8a8f36ddb8cb7d537fdd00874a5ab05f7e/Solution/Original/part-iv-lean-clean/ChallengeIV/IV4Matching.lean)
+- `combinatorics`: [`Solution/SpanningResponses.lean`](https://github.com/jzalev/OperatorAlgebraicQuantumFrames/blob/2812dc8a8f36ddb8cb7d537fdd00874a5ab05f7e/Solution/SpanningResponses.lean)
+- `computer-science-verification`: [`CompanionChallenges/CosmologicalConstant/LambdaKChallenge.lean`](https://github.com/jzalev/OperatorAlgebraicQuantumFrames/blob/2812dc8a8f36ddb8cb7d537fdd00874a5ab05f7e/CompanionChallenges/CosmologicalConstant/LambdaKChallenge.lean)
+- `computer-science-verification`: [`CompanionChallenges/CosmologicalConstant/LambdaKProof.lean`](https://github.com/jzalev/OperatorAlgebraicQuantumFrames/blob/2812dc8a8f36ddb8cb7d537fdd00874a5ab05f7e/CompanionChallenges/CosmologicalConstant/LambdaKProof.lean)
+- `computer-science-verification`: [`Solution/ZeroCompression.lean`](https://github.com/jzalev/OperatorAlgebraicQuantumFrames/blob/2812dc8a8f36ddb8cb7d537fdd00874a5ab05f7e/Solution/ZeroCompression.lean)
+- `geometry-topology`: [`CompanionChallenges/CosmologicalConstant/MetricTest.lean`](https://github.com/jzalev/OperatorAlgebraicQuantumFrames/blob/2812dc8a8f36ddb8cb7d537fdd00874a5ab05f7e/CompanionChallenges/CosmologicalConstant/MetricTest.lean)
+- `geometry-topology`: [`Solution/ConstantCurvature.lean`](https://github.com/jzalev/OperatorAlgebraicQuantumFrames/blob/2812dc8a8f36ddb8cb7d537fdd00874a5ab05f7e/Solution/ConstantCurvature.lean)
+- `geometry-topology`: [`Solution/Original/part-iv-lean-clean/ChallengeIV/IV3Curvature.lean`](https://github.com/jzalev/OperatorAlgebraicQuantumFrames/blob/2812dc8a8f36ddb8cb7d537fdd00874a5ab05f7e/Solution/Original/part-iv-lean-clean/ChallengeIV/IV3Curvature.lean)
+- `hardware-circuits-zk`: [`CompanionChallenges/PassiveCircuit/Problem/PassiveCircuitChallenge.lean`](https://github.com/jzalev/OperatorAlgebraicQuantumFrames/blob/2812dc8a8f36ddb8cb7d537fdd00874a5ab05f7e/CompanionChallenges/PassiveCircuit/Problem/PassiveCircuitChallenge.lean)
+- `hardware-circuits-zk`: [`CompanionChallenges/PassiveCircuit/Proofs/AlignedShell.lean`](https://github.com/jzalev/OperatorAlgebraicQuantumFrames/blob/2812dc8a8f36ddb8cb7d537fdd00874a5ab05f7e/CompanionChallenges/PassiveCircuit/Proofs/AlignedShell.lean)
+- `hardware-circuits-zk`: [`CompanionChallenges/PassiveCircuit/Proofs/Audit.lean`](https://github.com/jzalev/OperatorAlgebraicQuantumFrames/blob/2812dc8a8f36ddb8cb7d537fdd00874a5ab05f7e/CompanionChallenges/PassiveCircuit/Proofs/Audit.lean)

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `803e32c24f75b33cd99e5f49d955fa97ae54aeef`
 - **Formal Proof Files:** `1,328` (out of `2,604` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pengzhang91__generation-in-the-limit-lib.jsonl.gz` (17.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `26.90 MB` | **Stars:** `7` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-12-11T08:33:20Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

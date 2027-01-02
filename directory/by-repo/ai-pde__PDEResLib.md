@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `2,270` (out of `2,393` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ai-pde__PDEResLib.jsonl.gz` (32.9 KB)
 - **Upstream Git Size:** `40.77 MB` | **Stars:** `6` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T06:18:39Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T07:46:44Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

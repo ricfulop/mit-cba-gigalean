@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ee32b221beab644d8fd586637dd42dfa95979f8b`
 - **Formal Proof Files:** `977` (out of `12,491` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/CBirkbeck__tauceti-explorer.jsonl.gz` (14.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `771.15 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T16:53:33Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

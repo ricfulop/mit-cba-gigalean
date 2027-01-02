@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `040c4f94b0536fd9aa232ff9addf391cfa2203b6`
 - **Formal Proof Files:** `1,993` (out of `2,065` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Layr-Labs__commit.golf.jsonl.gz` (21.8 KB)
-- **Upstream Git Size:** `49.81 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `49.89 MB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T06:44:23Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

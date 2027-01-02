@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b42e9e7b599930e22ca6cf08951ff87722fca081`
 - **Formal Proof Files:** `15,503` (out of `17,450` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sthubbar__lean-lab-ci.jsonl.gz` (164.8 KB)
-- **Upstream Git Size:** `140.70 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T06:43:51Z`
+- **Upstream Git Size:** `140.94 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T07:54:40Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c6f8d07369937cad77a6e70d282a20c278c39940`
 - **Formal Proof Files:** `7,699` (out of `8,645` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/OathTech__lean-ux-proto.jsonl.gz` (70.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `27.38 MB` | **Stars:** `5` | **License:** `GPL-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-24T03:07:44Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

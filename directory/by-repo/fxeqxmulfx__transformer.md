@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/fxeqxmulfx/transformer
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `95392c44129efc574fb73bf025eedad32589f9a9`
-- **Formal Proof Files:** `9,402` (out of `17,288` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/fxeqxmulfx__transformer.jsonl.gz` (111.3 KB)
-- **Upstream Git Size:** `453.02 MB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T06:49:41Z`
+- **Pinned Commit (`main`):** `46348c365198d60619e75013917fe3261f89892f`
+- **Formal Proof Files:** `9,406` (out of `17,306` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/fxeqxmulfx__transformer.jsonl.gz` (111.4 KB)
+- **Upstream Git Size:** `458.32 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T07:47:16Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch fxeqxmulfx/transformer --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 5,488 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 5,492 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 1,150 |
 | [`number-theory`](../by-domain/number-theory.md) | 877 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 274 |
@@ -41,7 +41,7 @@ python3 scripts/gigalean.py fetch fxeqxmulfx/transformer --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `Transformer` | 5,311 |
+| `formalized-papers-general` | `Transformer` | 5,315 |
 | `optimization-numerical` | `Transformer` | 1,144 |
 | `number-theory` | `third_party` | 743 |
 | `combinatorics` | `Transformer` | 247 |
@@ -64,21 +64,21 @@ python3 scripts/gigalean.py fetch fxeqxmulfx/transformer --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`scripts/FlatPolynomialAxioms.lean`](https://github.com/fxeqxmulfx/transformer/blob/95392c44129efc574fb73bf025eedad32589f9a9/scripts/FlatPolynomialAxioms.lean)
-- `algebra`: [`scripts/MeanFieldClusteringAxioms.lean`](https://github.com/fxeqxmulfx/transformer/blob/95392c44129efc574fb73bf025eedad32589f9a9/scripts/MeanFieldClusteringAxioms.lean)
-- `algebra`: [`scripts/MeanFieldWidthAxioms.lean`](https://github.com/fxeqxmulfx/transformer/blob/95392c44129efc574fb73bf025eedad32589f9a9/scripts/MeanFieldWidthAxioms.lean)
-- `analysis`: [`experiments/rotate90_analytic/tools/SamplerWordStart.lean`](https://github.com/fxeqxmulfx/transformer/blob/95392c44129efc574fb73bf025eedad32589f9a9/experiments/rotate90_analytic/tools/SamplerWordStart.lean)
-- `analysis`: [`scripts/AnalyticPreparationAxioms.lean`](https://github.com/fxeqxmulfx/transformer/blob/95392c44129efc574fb73bf025eedad32589f9a9/scripts/AnalyticPreparationAxioms.lean)
-- `analysis`: [`scripts/RecurrentHilbertAxioms.lean`](https://github.com/fxeqxmulfx/transformer/blob/95392c44129efc574fb73bf025eedad32589f9a9/scripts/RecurrentHilbertAxioms.lean)
-- `category-theory`: [`src/Transformer/Landscape/PhaseModel/Abelian.lean`](https://github.com/fxeqxmulfx/transformer/blob/95392c44129efc574fb73bf025eedad32589f9a9/src/Transformer/Landscape/PhaseModel/Abelian.lean)
-- `category-theory`: [`src/Transformer/Landscape/PhaseModel/Abelian/Basic.lean`](https://github.com/fxeqxmulfx/transformer/blob/95392c44129efc574fb73bf025eedad32589f9a9/src/Transformer/Landscape/PhaseModel/Abelian/Basic.lean)
-- `category-theory`: [`src/Transformer/Landscape/PhaseModel/Abelian/Basin.lean`](https://github.com/fxeqxmulfx/transformer/blob/95392c44129efc574fb73bf025eedad32589f9a9/src/Transformer/Landscape/PhaseModel/Abelian/Basin.lean)
-- `combinatorics`: [`src/Transformer/ALM/FloatLattice.lean`](https://github.com/fxeqxmulfx/transformer/blob/95392c44129efc574fb73bf025eedad32589f9a9/src/Transformer/ALM/FloatLattice.lean)
-- `combinatorics`: [`src/Transformer/ALM/Lattice.lean`](https://github.com/fxeqxmulfx/transformer/blob/95392c44129efc574fb73bf025eedad32589f9a9/src/Transformer/ALM/Lattice.lean)
-- `combinatorics`: [`src/Transformer/ALM/PlanarHead.lean`](https://github.com/fxeqxmulfx/transformer/blob/95392c44129efc574fb73bf025eedad32589f9a9/src/Transformer/ALM/PlanarHead.lean)
-- `computer-science-verification`: [`scripts/GrokProtocolAxioms.lean`](https://github.com/fxeqxmulfx/transformer/blob/95392c44129efc574fb73bf025eedad32589f9a9/scripts/GrokProtocolAxioms.lean)
-- `computer-science-verification`: [`src/Transformer/AdaFisher/SectionA_Distributed.lean`](https://github.com/fxeqxmulfx/transformer/blob/95392c44129efc574fb73bf025eedad32589f9a9/src/Transformer/AdaFisher/SectionA_Distributed.lean)
-- `computer-science-verification`: [`src/Transformer/CapriFourBit/HashWords.lean`](https://github.com/fxeqxmulfx/transformer/blob/95392c44129efc574fb73bf025eedad32589f9a9/src/Transformer/CapriFourBit/HashWords.lean)
-- `formalized-papers-general`: [`experiments/archive/synthetic_trainers/baselines/adamw_sparsemax_final_certificate_20261003/snapshot-SparsemaxCertificateAudit.lean`](https://github.com/fxeqxmulfx/transformer/blob/95392c44129efc574fb73bf025eedad32589f9a9/experiments/archive/synthetic_trainers/baselines/adamw_sparsemax_final_certificate_20261003/snapshot-SparsemaxCertificateAudit.lean)
-- `formalized-papers-general`: [`experiments/archive/synthetic_trainers/protocols/adamw_stability_20261002/SparsemaxCertificateAudit.lean`](https://github.com/fxeqxmulfx/transformer/blob/95392c44129efc574fb73bf025eedad32589f9a9/experiments/archive/synthetic_trainers/protocols/adamw_stability_20261002/SparsemaxCertificateAudit.lean)
-- `formalized-papers-general`: [`experiments/archive/synthetic_trainers/protocols/adamw_stability_20261002/sparsemax-preparation/lean-audit.lean`](https://github.com/fxeqxmulfx/transformer/blob/95392c44129efc574fb73bf025eedad32589f9a9/experiments/archive/synthetic_trainers/protocols/adamw_stability_20261002/sparsemax-preparation/lean-audit.lean)
+- `algebra`: [`scripts/FlatPolynomialAxioms.lean`](https://github.com/fxeqxmulfx/transformer/blob/46348c365198d60619e75013917fe3261f89892f/scripts/FlatPolynomialAxioms.lean)
+- `algebra`: [`scripts/MeanFieldClusteringAxioms.lean`](https://github.com/fxeqxmulfx/transformer/blob/46348c365198d60619e75013917fe3261f89892f/scripts/MeanFieldClusteringAxioms.lean)
+- `algebra`: [`scripts/MeanFieldWidthAxioms.lean`](https://github.com/fxeqxmulfx/transformer/blob/46348c365198d60619e75013917fe3261f89892f/scripts/MeanFieldWidthAxioms.lean)
+- `analysis`: [`experiments/rotate90_analytic/tools/SamplerWordStart.lean`](https://github.com/fxeqxmulfx/transformer/blob/46348c365198d60619e75013917fe3261f89892f/experiments/rotate90_analytic/tools/SamplerWordStart.lean)
+- `analysis`: [`scripts/AnalyticPreparationAxioms.lean`](https://github.com/fxeqxmulfx/transformer/blob/46348c365198d60619e75013917fe3261f89892f/scripts/AnalyticPreparationAxioms.lean)
+- `analysis`: [`scripts/RecurrentHilbertAxioms.lean`](https://github.com/fxeqxmulfx/transformer/blob/46348c365198d60619e75013917fe3261f89892f/scripts/RecurrentHilbertAxioms.lean)
+- `category-theory`: [`src/Transformer/Landscape/PhaseModel/Abelian.lean`](https://github.com/fxeqxmulfx/transformer/blob/46348c365198d60619e75013917fe3261f89892f/src/Transformer/Landscape/PhaseModel/Abelian.lean)
+- `category-theory`: [`src/Transformer/Landscape/PhaseModel/Abelian/Basic.lean`](https://github.com/fxeqxmulfx/transformer/blob/46348c365198d60619e75013917fe3261f89892f/src/Transformer/Landscape/PhaseModel/Abelian/Basic.lean)
+- `category-theory`: [`src/Transformer/Landscape/PhaseModel/Abelian/Basin.lean`](https://github.com/fxeqxmulfx/transformer/blob/46348c365198d60619e75013917fe3261f89892f/src/Transformer/Landscape/PhaseModel/Abelian/Basin.lean)
+- `combinatorics`: [`src/Transformer/ALM/FloatLattice.lean`](https://github.com/fxeqxmulfx/transformer/blob/46348c365198d60619e75013917fe3261f89892f/src/Transformer/ALM/FloatLattice.lean)
+- `combinatorics`: [`src/Transformer/ALM/Lattice.lean`](https://github.com/fxeqxmulfx/transformer/blob/46348c365198d60619e75013917fe3261f89892f/src/Transformer/ALM/Lattice.lean)
+- `combinatorics`: [`src/Transformer/ALM/PlanarHead.lean`](https://github.com/fxeqxmulfx/transformer/blob/46348c365198d60619e75013917fe3261f89892f/src/Transformer/ALM/PlanarHead.lean)
+- `computer-science-verification`: [`scripts/GrokProtocolAxioms.lean`](https://github.com/fxeqxmulfx/transformer/blob/46348c365198d60619e75013917fe3261f89892f/scripts/GrokProtocolAxioms.lean)
+- `computer-science-verification`: [`src/Transformer/AdaFisher/SectionA_Distributed.lean`](https://github.com/fxeqxmulfx/transformer/blob/46348c365198d60619e75013917fe3261f89892f/src/Transformer/AdaFisher/SectionA_Distributed.lean)
+- `computer-science-verification`: [`src/Transformer/CapriFourBit/HashWords.lean`](https://github.com/fxeqxmulfx/transformer/blob/46348c365198d60619e75013917fe3261f89892f/src/Transformer/CapriFourBit/HashWords.lean)
+- `formalized-papers-general`: [`experiments/archive/synthetic_trainers/baselines/adamw_sparsemax_final_certificate_20261003/snapshot-SparsemaxCertificateAudit.lean`](https://github.com/fxeqxmulfx/transformer/blob/46348c365198d60619e75013917fe3261f89892f/experiments/archive/synthetic_trainers/baselines/adamw_sparsemax_final_certificate_20261003/snapshot-SparsemaxCertificateAudit.lean)
+- `formalized-papers-general`: [`experiments/archive/synthetic_trainers/protocols/adamw_stability_20261002/SparsemaxCertificateAudit.lean`](https://github.com/fxeqxmulfx/transformer/blob/46348c365198d60619e75013917fe3261f89892f/experiments/archive/synthetic_trainers/protocols/adamw_stability_20261002/SparsemaxCertificateAudit.lean)
+- `formalized-papers-general`: [`experiments/archive/synthetic_trainers/protocols/adamw_stability_20261002/sparsemax-preparation/lean-audit.lean`](https://github.com/fxeqxmulfx/transformer/blob/46348c365198d60619e75013917fe3261f89892f/experiments/archive/synthetic_trainers/protocols/adamw_stability_20261002/sparsemax-preparation/lean-audit.lean)
