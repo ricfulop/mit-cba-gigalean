@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `28b83b6f215cb886d2abdc89b33fdae3f17a7e3f`
 - **Formal Proof Files:** `355` (out of `1,794` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/taeyool__tetrahedron-turan.jsonl.gz` (3.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.27.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `316.31 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.27.0` | **Last Pushed:** `2026-10-02T16:45:46Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

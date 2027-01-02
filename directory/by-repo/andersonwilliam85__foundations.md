@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0227322ed8432dbc4b082dfe51f4988491bfca58`
 - **Formal Proof Files:** `14` (out of `33` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/andersonwilliam85__foundations.jsonl.gz` (398 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.89 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-09-09T11:30:17Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

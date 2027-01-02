@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `87cfe71d578ca7236d2bae1dfad88a80462c0b29`
 - **Formal Proof Files:** `151` (out of `598` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bcavileer__Tessella.jsonl.gz` (2.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `18.25 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-25T03:12:48Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

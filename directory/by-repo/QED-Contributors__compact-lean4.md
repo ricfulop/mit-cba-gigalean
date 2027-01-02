@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `7b38d56816fec5f2a5d99c242f4efe84ac6d02b8`
 - **Formal Proof Files:** `35` (out of `97` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/QED-Contributors__compact-lean4.jsonl.gz` (727 B)
-- **Upstream Git Size:** `129.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `131.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T12:00:55Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `52844154cc7a9e4eb0444eef385d5ff789024103`
 - **Formal Proof Files:** `55` (out of `82` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AamindMandragora__lean4game.jsonl.gz` (958 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `118.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `2026-04-03T02:57:09Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

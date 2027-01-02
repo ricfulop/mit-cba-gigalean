@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `cb518724009a1f6410716bcc2ecf3d6059e84526`
 - **Formal Proof Files:** `25` (out of `141` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/almanac-editions__almanacA0a.jsonl.gz` (566 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.84 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-11-06T21:30:11Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

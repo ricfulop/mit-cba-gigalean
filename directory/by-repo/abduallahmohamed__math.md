@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/abduallahmohamed/math
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9e93145f68e3076f038a2e7407f179843b0de9f9`
+- **Pinned Commit (`main`):** `d6fc0760ffa40e5b6e608d904ceaa85dbef77a26`
 - **Formal Proof Files:** `1,305` (out of `2,573` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/abduallahmohamed__math.jsonl.gz` (11.7 KB)
 - **Upstream Git Size:** `45.38 MB` | **Stars:** `3` | **License:** `Unknown`
@@ -31,9 +31,9 @@ python3 scripts/gigalean.py fetch abduallahmohamed/math --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`erdos-straus/history/claude/erdos-straus/lean/ErdosStrausFamilies.lean`](https://github.com/abduallahmohamed/math/blob/9e93145f68e3076f038a2e7407f179843b0de9f9/erdos-straus/history/claude/erdos-straus/lean/ErdosStrausFamilies.lean)
-- `combinatorics`: [`erdos-straus/research-2026-12-15/Class121.lean`](https://github.com/abduallahmohamed/math/blob/9e93145f68e3076f038a2e7407f179843b0de9f9/erdos-straus/research-2026-12-15/Class121.lean)
-- `combinatorics`: [`erdos-straus/research-2026-12-15/MonotoneSeed.lean`](https://github.com/abduallahmohamed/math/blob/9e93145f68e3076f038a2e7407f179843b0de9f9/erdos-straus/research-2026-12-15/MonotoneSeed.lean)
-- `tactics-meta-infrastructure`: [`erdos-straus/divisor-gaps-2026-12-31/lean/AddSieve.lean`](https://github.com/abduallahmohamed/math/blob/9e93145f68e3076f038a2e7407f179843b0de9f9/erdos-straus/divisor-gaps-2026-12-31/lean/AddSieve.lean)
-- `tactics-meta-infrastructure`: [`erdos-straus/divisor-gaps-2026-12-31/lean/AllCounts.lean`](https://github.com/abduallahmohamed/math/blob/9e93145f68e3076f038a2e7407f179843b0de9f9/erdos-straus/divisor-gaps-2026-12-31/lean/AllCounts.lean)
-- `tactics-meta-infrastructure`: [`erdos-straus/divisor-gaps-2026-12-31/lean/Character.lean`](https://github.com/abduallahmohamed/math/blob/9e93145f68e3076f038a2e7407f179843b0de9f9/erdos-straus/divisor-gaps-2026-12-31/lean/Character.lean)
+- `combinatorics`: [`erdos-straus/history/claude/erdos-straus/lean/ErdosStrausFamilies.lean`](https://github.com/abduallahmohamed/math/blob/d6fc0760ffa40e5b6e608d904ceaa85dbef77a26/erdos-straus/history/claude/erdos-straus/lean/ErdosStrausFamilies.lean)
+- `combinatorics`: [`erdos-straus/research-2026-12-15/Class121.lean`](https://github.com/abduallahmohamed/math/blob/d6fc0760ffa40e5b6e608d904ceaa85dbef77a26/erdos-straus/research-2026-12-15/Class121.lean)
+- `combinatorics`: [`erdos-straus/research-2026-12-15/MonotoneSeed.lean`](https://github.com/abduallahmohamed/math/blob/d6fc0760ffa40e5b6e608d904ceaa85dbef77a26/erdos-straus/research-2026-12-15/MonotoneSeed.lean)
+- `tactics-meta-infrastructure`: [`erdos-straus/divisor-gaps-2026-12-31/lean/AddSieve.lean`](https://github.com/abduallahmohamed/math/blob/d6fc0760ffa40e5b6e608d904ceaa85dbef77a26/erdos-straus/divisor-gaps-2026-12-31/lean/AddSieve.lean)
+- `tactics-meta-infrastructure`: [`erdos-straus/divisor-gaps-2026-12-31/lean/AllCounts.lean`](https://github.com/abduallahmohamed/math/blob/d6fc0760ffa40e5b6e608d904ceaa85dbef77a26/erdos-straus/divisor-gaps-2026-12-31/lean/AllCounts.lean)
+- `tactics-meta-infrastructure`: [`erdos-straus/divisor-gaps-2026-12-31/lean/Character.lean`](https://github.com/abduallahmohamed/math/blob/d6fc0760ffa40e5b6e608d904ceaa85dbef77a26/erdos-straus/divisor-gaps-2026-12-31/lean/Character.lean)

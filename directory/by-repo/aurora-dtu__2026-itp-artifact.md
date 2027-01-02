@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f376fdf05ee7189742cd412cf2245e0134d9e20f`
 - **Formal Proof Files:** `55` (out of `4,916` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/aurora-dtu__2026-itp-artifact.jsonl.gz` (831 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `31.19 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-02-20T08:26:47Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4051f4a4f0f07907ad14eaf66d8dd074fccefe26`
 - **Formal Proof Files:** `158` (out of `200` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AHartNtkn__lean-4-game-creator.jsonl.gz` (2.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `60.82 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `2026-03-24T09:13:25Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

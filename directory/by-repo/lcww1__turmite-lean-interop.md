@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `29,282` (out of `30,237` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lcww1__turmite-lean-interop__part01.jsonl.gz`, `index/repos/lcww1__turmite-lean-interop__part02.jsonl.gz` (239.3 KB)
 - **Upstream Git Size:** `1.44 GB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T11:50:52Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T14:02:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

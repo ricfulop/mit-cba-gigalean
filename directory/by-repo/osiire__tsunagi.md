@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `37cc5f2808ac782ea9abca935837dfab60eed186`
 - **Formal Proof Files:** `221` (out of `409` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/osiire__tsunagi.jsonl.gz` (2.5 KB)
-- **Upstream Git Size:** `4.68 MB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T09:35:42Z`
+- **Upstream Git Size:** `4.80 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T12:05:44Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

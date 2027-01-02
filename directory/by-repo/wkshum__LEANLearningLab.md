@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8f1ccf7671d96033b7cc18c6b48afbc4a352eb2f`
 - **Formal Proof Files:** `27` (out of `30` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/wkshum__LEANLearningLab.jsonl.gz` (678 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `148.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-07-17T05:58:29Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

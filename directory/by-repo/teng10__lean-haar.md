@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `85b74565d636281afe1d2548ac0a82cb1c6333a9`
 - **Formal Proof Files:** `39` (out of `104` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/teng10__lean-haar.jsonl.gz` (819 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.84 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-14T22:20:55Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

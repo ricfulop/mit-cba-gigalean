@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3cf6f654885a07e407bfccbf0af3daf1b0d3e5ae`
 - **Formal Proof Files:** `106` (out of `132` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/antsaaims__mathematical-cryptography-in-lean.jsonl.gz` (1.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `447.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-20T18:43:57Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

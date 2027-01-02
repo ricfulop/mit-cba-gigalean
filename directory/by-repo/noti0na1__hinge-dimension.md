@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `dbd8a5a94df0f0c4fe35a50ea13c60cb37ab8505`
 - **Formal Proof Files:** `25` (out of `34` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/noti0na1__hinge-dimension.jsonl.gz` (471 B)
-- **Upstream Git Size:** `371.0 KB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T08:12:05Z`
+- **Upstream Git Size:** `826.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T12:33:33Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

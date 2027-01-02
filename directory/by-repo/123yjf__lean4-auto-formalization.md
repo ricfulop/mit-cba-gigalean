@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `134dece357c51703366b7501790f21eaeb73c2db`
 - **Formal Proof Files:** `487` (out of `984` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/123yjf__lean4-auto-formalization.jsonl.gz` (4.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `592.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2025-11-13T08:52:21Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `09f366baceec20a34dce92f15e582baee9b3f1d1`
 - **Formal Proof Files:** `78` (out of `85` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BioDisCo__formalization-majority-consensus-thresholds.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `700.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.1` | **Last Pushed:** `2026-08-08T18:39:32Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

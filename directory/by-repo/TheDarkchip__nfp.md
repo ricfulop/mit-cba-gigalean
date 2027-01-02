@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3576f788ea2da7fe9d70c2a38ecdb762efaf541f`
 - **Formal Proof Files:** `89` (out of `121` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TheDarkchip__nfp.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.80 MB` | **Stars:** `2` | **License:** `AGPL-3.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `2026-08-15T11:27:49Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

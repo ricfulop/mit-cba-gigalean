@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5c55362d54cf1f4af2ef2d1110a4c513cba54afd`
 - **Formal Proof Files:** `56` (out of `209` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Animish-Sharma__Erdos.jsonl.gz` (851 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `3.13 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0-rc1` | **Last Pushed:** `2026-07-26T12:55:28Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

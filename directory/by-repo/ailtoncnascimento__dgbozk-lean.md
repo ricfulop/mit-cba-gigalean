@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `366919a76e40afd2929f416cfdbf4df59ecf3162`
 - **Formal Proof Files:** `67` (out of `83` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ailtoncnascimento__dgbozk-lean.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.22.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `344.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.22.0` | **Last Pushed:** `2026-09-28T17:44:44Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

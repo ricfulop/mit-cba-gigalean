@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f94b3ab2ddfb806b4a8cd14c4820491e8dcd259f`
 - **Formal Proof Files:** `81` (out of `118` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/arclabs561__geometry-of-numbers.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `733.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `2026-11-23T11:28:24Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

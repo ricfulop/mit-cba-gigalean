@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `879aba8e6c7419bf40549f470e8867ef52c12a54`
 - **Formal Proof Files:** `30` (out of `92` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/argumentcomputer__Palomar.ix.jsonl.gz` (662 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `144.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-08-23T16:46:50Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

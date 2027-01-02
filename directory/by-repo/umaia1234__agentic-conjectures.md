@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `96ea0039d9dc3a1940b9d5ec1cbe616ed58d1da2`
 - **Formal Proof Files:** `53` (out of `457` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/umaia1234__agentic-conjectures.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `3.36 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-08-23T19:37:17Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

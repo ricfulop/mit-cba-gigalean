@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/eunomia-bpf/bash-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `837ef8695cf59c096122b4a9f0df7e6617c61902`
-- **Formal Proof Files:** `103` (out of `134` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `6047d2c5f606acc5ebd824c3e866f096f8a94c43`
+- **Formal Proof Files:** `107` (out of `138` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/eunomia-bpf__bash-lean.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `1.78 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T12:03:29Z`
+- **Upstream Git Size:** `1.34 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T14:04:06Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch eunomia-bpf/bash-lean --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 60 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 64 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 41 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 1 |
 | [`number-theory`](../by-domain/number-theory.md) | 1 |
@@ -26,7 +26,7 @@ python3 scripts/gigalean.py fetch eunomia-bpf/bash-lean --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `computer-science-verification` | `BashLean` | 59 |
+| `computer-science-verification` | `BashLean` | 63 |
 | `formalized-papers-general` | `BashLean` | 33 |
 | `formalized-papers-general` | `tests` | 5 |
 | `formalized-papers-general` | `Root` | 3 |
@@ -36,11 +36,11 @@ python3 scripts/gigalean.py fetch eunomia-bpf/bash-lean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`BashLean/Parser/AnsiC.lean`](https://github.com/eunomia-bpf/bash-lean/blob/837ef8695cf59c096122b4a9f0df7e6617c61902/BashLean/Parser/AnsiC.lean)
-- `computer-science-verification`: [`BashLean/Parser/Command.lean`](https://github.com/eunomia-bpf/bash-lean/blob/837ef8695cf59c096122b4a9f0df7e6617c61902/BashLean/Parser/Command.lean)
-- `computer-science-verification`: [`BashLean/Parser/Lexer.lean`](https://github.com/eunomia-bpf/bash-lean/blob/837ef8695cf59c096122b4a9f0df7e6617c61902/BashLean/Parser/Lexer.lean)
-- `formalized-papers-general`: [`BashLean.lean`](https://github.com/eunomia-bpf/bash-lean/blob/837ef8695cf59c096122b4a9f0df7e6617c61902/BashLean.lean)
-- `formalized-papers-general`: [`BashLean/Audit/AxiomGate.lean`](https://github.com/eunomia-bpf/bash-lean/blob/837ef8695cf59c096122b4a9f0df7e6617c61902/BashLean/Audit/AxiomGate.lean)
-- `formalized-papers-general`: [`BashLean/Audit/AxiomSelftest.lean`](https://github.com/eunomia-bpf/bash-lean/blob/837ef8695cf59c096122b4a9f0df7e6617c61902/BashLean/Audit/AxiomSelftest.lean)
-- `measure-dynamics`: [`tests/ControlFlow.lean`](https://github.com/eunomia-bpf/bash-lean/blob/837ef8695cf59c096122b4a9f0df7e6617c61902/tests/ControlFlow.lean)
-- `number-theory`: [`tests/Arithmetic.lean`](https://github.com/eunomia-bpf/bash-lean/blob/837ef8695cf59c096122b4a9f0df7e6617c61902/tests/Arithmetic.lean)
+- `computer-science-verification`: [`BashLean/Parser/AnsiC.lean`](https://github.com/eunomia-bpf/bash-lean/blob/6047d2c5f606acc5ebd824c3e866f096f8a94c43/BashLean/Parser/AnsiC.lean)
+- `computer-science-verification`: [`BashLean/Parser/Command.lean`](https://github.com/eunomia-bpf/bash-lean/blob/6047d2c5f606acc5ebd824c3e866f096f8a94c43/BashLean/Parser/Command.lean)
+- `computer-science-verification`: [`BashLean/Parser/Lexer.lean`](https://github.com/eunomia-bpf/bash-lean/blob/6047d2c5f606acc5ebd824c3e866f096f8a94c43/BashLean/Parser/Lexer.lean)
+- `formalized-papers-general`: [`BashLean.lean`](https://github.com/eunomia-bpf/bash-lean/blob/6047d2c5f606acc5ebd824c3e866f096f8a94c43/BashLean.lean)
+- `formalized-papers-general`: [`BashLean/Audit/AxiomGate.lean`](https://github.com/eunomia-bpf/bash-lean/blob/6047d2c5f606acc5ebd824c3e866f096f8a94c43/BashLean/Audit/AxiomGate.lean)
+- `formalized-papers-general`: [`BashLean/Audit/AxiomSelftest.lean`](https://github.com/eunomia-bpf/bash-lean/blob/6047d2c5f606acc5ebd824c3e866f096f8a94c43/BashLean/Audit/AxiomSelftest.lean)
+- `measure-dynamics`: [`tests/ControlFlow.lean`](https://github.com/eunomia-bpf/bash-lean/blob/6047d2c5f606acc5ebd824c3e866f096f8a94c43/tests/ControlFlow.lean)
+- `number-theory`: [`tests/Arithmetic.lean`](https://github.com/eunomia-bpf/bash-lean/blob/6047d2c5f606acc5ebd824c3e866f096f8a94c43/tests/Arithmetic.lean)

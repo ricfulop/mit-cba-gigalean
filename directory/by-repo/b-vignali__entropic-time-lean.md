@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/b-vignali/entropic-time-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `de86d3346e0334c26509c7a344f28f5a9089bf07`
+- **Pinned Commit (`main`):** `a3ef440104a8b98bdc92ef809476aeb855a5770a`
 - **Formal Proof Files:** `166` (out of `176` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/b-vignali__entropic-time-lean.jsonl.gz` (1.7 KB)
 - **Upstream Git Size:** `1.07 MB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -38,15 +38,15 @@ python3 scripts/gigalean.py fetch b-vignali/entropic-time-lean --dest .cache/che
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`EntropicTime/ThresholdField.lean`](https://github.com/b-vignali/entropic-time-lean/blob/de86d3346e0334c26509c7a344f28f5a9089bf07/EntropicTime/ThresholdField.lean)
-- `analysis`: [`EntropicTime/ComplementSobolev.lean`](https://github.com/b-vignali/entropic-time-lean/blob/de86d3346e0334c26509c7a344f28f5a9089bf07/EntropicTime/ComplementSobolev.lean)
-- `analysis`: [`EntropicTime/RankWave.lean`](https://github.com/b-vignali/entropic-time-lean/blob/de86d3346e0334c26509c7a344f28f5a9089bf07/EntropicTime/RankWave.lean)
-- `analysis`: [`EntropicTime/Sobolev.lean`](https://github.com/b-vignali/entropic-time-lean/blob/de86d3346e0334c26509c7a344f28f5a9089bf07/EntropicTime/Sobolev.lean)
-- `information-game-theory`: [`EntropicTime/ArticleEntropy.lean`](https://github.com/b-vignali/entropic-time-lean/blob/de86d3346e0334c26509c7a344f28f5a9089bf07/EntropicTime/ArticleEntropy.lean)
-- `measure-dynamics`: [`EntropicTime/ComplementFlow.lean`](https://github.com/b-vignali/entropic-time-lean/blob/de86d3346e0334c26509c7a344f28f5a9089bf07/EntropicTime/ComplementFlow.lean)
-- `measure-dynamics`: [`EntropicTime/ComplementJumpMeasure.lean`](https://github.com/b-vignali/entropic-time-lean/blob/de86d3346e0334c26509c7a344f28f5a9089bf07/EntropicTime/ComplementJumpMeasure.lean)
-- `measure-dynamics`: [`EntropicTime/Flow.lean`](https://github.com/b-vignali/entropic-time-lean/blob/de86d3346e0334c26509c7a344f28f5a9089bf07/EntropicTime/Flow.lean)
-- `probability-statistics`: [`EntropicTime/RankPoisson.lean`](https://github.com/b-vignali/entropic-time-lean/blob/de86d3346e0334c26509c7a344f28f5a9089bf07/EntropicTime/RankPoisson.lean)
-- `theoretical-physics-quantum-gravity`: [`Challenge.lean`](https://github.com/b-vignali/entropic-time-lean/blob/de86d3346e0334c26509c7a344f28f5a9089bf07/Challenge.lean)
-- `theoretical-physics-quantum-gravity`: [`EntropicTime.lean`](https://github.com/b-vignali/entropic-time-lean/blob/de86d3346e0334c26509c7a344f28f5a9089bf07/EntropicTime.lean)
-- `theoretical-physics-quantum-gravity`: [`EntropicTime/Absorption.lean`](https://github.com/b-vignali/entropic-time-lean/blob/de86d3346e0334c26509c7a344f28f5a9089bf07/EntropicTime/Absorption.lean)
+- `algebra`: [`EntropicTime/ThresholdField.lean`](https://github.com/b-vignali/entropic-time-lean/blob/a3ef440104a8b98bdc92ef809476aeb855a5770a/EntropicTime/ThresholdField.lean)
+- `analysis`: [`EntropicTime/ComplementSobolev.lean`](https://github.com/b-vignali/entropic-time-lean/blob/a3ef440104a8b98bdc92ef809476aeb855a5770a/EntropicTime/ComplementSobolev.lean)
+- `analysis`: [`EntropicTime/RankWave.lean`](https://github.com/b-vignali/entropic-time-lean/blob/a3ef440104a8b98bdc92ef809476aeb855a5770a/EntropicTime/RankWave.lean)
+- `analysis`: [`EntropicTime/Sobolev.lean`](https://github.com/b-vignali/entropic-time-lean/blob/a3ef440104a8b98bdc92ef809476aeb855a5770a/EntropicTime/Sobolev.lean)
+- `information-game-theory`: [`EntropicTime/ArticleEntropy.lean`](https://github.com/b-vignali/entropic-time-lean/blob/a3ef440104a8b98bdc92ef809476aeb855a5770a/EntropicTime/ArticleEntropy.lean)
+- `measure-dynamics`: [`EntropicTime/ComplementFlow.lean`](https://github.com/b-vignali/entropic-time-lean/blob/a3ef440104a8b98bdc92ef809476aeb855a5770a/EntropicTime/ComplementFlow.lean)
+- `measure-dynamics`: [`EntropicTime/ComplementJumpMeasure.lean`](https://github.com/b-vignali/entropic-time-lean/blob/a3ef440104a8b98bdc92ef809476aeb855a5770a/EntropicTime/ComplementJumpMeasure.lean)
+- `measure-dynamics`: [`EntropicTime/Flow.lean`](https://github.com/b-vignali/entropic-time-lean/blob/a3ef440104a8b98bdc92ef809476aeb855a5770a/EntropicTime/Flow.lean)
+- `probability-statistics`: [`EntropicTime/RankPoisson.lean`](https://github.com/b-vignali/entropic-time-lean/blob/a3ef440104a8b98bdc92ef809476aeb855a5770a/EntropicTime/RankPoisson.lean)
+- `theoretical-physics-quantum-gravity`: [`Challenge.lean`](https://github.com/b-vignali/entropic-time-lean/blob/a3ef440104a8b98bdc92ef809476aeb855a5770a/Challenge.lean)
+- `theoretical-physics-quantum-gravity`: [`EntropicTime.lean`](https://github.com/b-vignali/entropic-time-lean/blob/a3ef440104a8b98bdc92ef809476aeb855a5770a/EntropicTime.lean)
+- `theoretical-physics-quantum-gravity`: [`EntropicTime/Absorption.lean`](https://github.com/b-vignali/entropic-time-lean/blob/a3ef440104a8b98bdc92ef809476aeb855a5770a/EntropicTime/Absorption.lean)

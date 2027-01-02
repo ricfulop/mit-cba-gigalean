@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0e4304f94dc308b4d5e147744759a3c4e4f99ffe33e1c852d85def368c921db1`
 - **Formal Proof Files:** `21` (out of `522` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DuhItzAniket__Cartesian.jsonl.gz` (438 B)
-- **Upstream Git Size:** `9.49 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-28T20:48:05Z`
+- **Upstream Git Size:** `10.93 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T13:39:14Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

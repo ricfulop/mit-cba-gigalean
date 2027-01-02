@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `1,843` (out of `6,323` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/argotorg__solcore-rs.jsonl.gz` (22.0 KB)
 - **Upstream Git Size:** `95.77 MB` | **Stars:** `6` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-02T09:42:02Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-02T13:41:25Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

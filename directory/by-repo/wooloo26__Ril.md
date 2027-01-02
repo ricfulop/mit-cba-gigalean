@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `acee826e43b867e2c79a88195f04366779971032`
 - **Formal Proof Files:** `72` (out of `1,093` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/wooloo26__Ril.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `22.91 MB` | **Stars:** `3` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2027-01-02T11:54:58Z`
+- **Upstream Git Size:** `25.13 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2027-01-02T13:09:37Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

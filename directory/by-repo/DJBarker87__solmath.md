@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3db40be59e85ceae453aa940373f213ada02a889`
 - **Formal Proof Files:** `47` (out of `299` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DJBarker87__solmath.jsonl.gz` (658 B)
-- **Upstream Git Size:** `7.36 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `9.31 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `2027-01-02T11:46:08Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

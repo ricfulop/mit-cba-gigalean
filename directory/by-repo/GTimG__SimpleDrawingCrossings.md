@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d59c4a583345acd32de70209931086f7d14ec793`
 - **Formal Proof Files:** `255` (out of `268` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/GTimG__SimpleDrawingCrossings.jsonl.gz` (2.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.29 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-31T15:13:59Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Linear crossing families in dense drawings of graphs.
 
 ## Agent Commands

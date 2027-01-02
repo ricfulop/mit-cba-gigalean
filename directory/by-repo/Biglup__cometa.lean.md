@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/Biglup/cometa.lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `7c390b0773e9f3d4350888eb1d825803897bf76b`
+- **Pinned Commit (`main`):** `5a4db4232150b069fcb02a0fca1e817b99bcdaa6`
 - **Formal Proof Files:** `151` (out of `247` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Biglup__cometa.lean.jsonl.gz` (1.7 KB)
 - **Upstream Git Size:** `1.70 MB` | **Stars:** `2` | **License:** `Apache-2.0`
@@ -33,10 +33,10 @@ python3 scripts/gigalean.py fetch Biglup/cometa.lean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`Cometa.lean`](https://github.com/Biglup/cometa.lean/blob/7c390b0773e9f3d4350888eb1d825803897bf76b/Cometa.lean)
-- `computer-science-verification`: [`Cometa/Accounting.lean`](https://github.com/Biglup/cometa.lean/blob/7c390b0773e9f3d4350888eb1d825803897bf76b/Cometa/Accounting.lean)
-- `computer-science-verification`: [`Cometa/Address.lean`](https://github.com/Biglup/cometa.lean/blob/7c390b0773e9f3d4350888eb1d825803897bf76b/Cometa/Address.lean)
-- `formalized-papers-general`: [`Examples/AttachBootstrapWitnesses.lean`](https://github.com/Biglup/cometa.lean/blob/7c390b0773e9f3d4350888eb1d825803897bf76b/Examples/AttachBootstrapWitnesses.lean)
-- `formalized-papers-general`: [`Examples/AttachKeyWitnesses.lean`](https://github.com/Biglup/cometa.lean/blob/7c390b0773e9f3d4350888eb1d825803897bf76b/Examples/AttachKeyWitnesses.lean)
-- `formalized-papers-general`: [`Examples/AttachScriptWitnesses.lean`](https://github.com/Biglup/cometa.lean/blob/7c390b0773e9f3d4350888eb1d825803897bf76b/Examples/AttachScriptWitnesses.lean)
-- `information-game-theory`: [`Cometa/Voting.lean`](https://github.com/Biglup/cometa.lean/blob/7c390b0773e9f3d4350888eb1d825803897bf76b/Cometa/Voting.lean)
+- `computer-science-verification`: [`Cometa.lean`](https://github.com/Biglup/cometa.lean/blob/5a4db4232150b069fcb02a0fca1e817b99bcdaa6/Cometa.lean)
+- `computer-science-verification`: [`Cometa/Accounting.lean`](https://github.com/Biglup/cometa.lean/blob/5a4db4232150b069fcb02a0fca1e817b99bcdaa6/Cometa/Accounting.lean)
+- `computer-science-verification`: [`Cometa/Address.lean`](https://github.com/Biglup/cometa.lean/blob/5a4db4232150b069fcb02a0fca1e817b99bcdaa6/Cometa/Address.lean)
+- `formalized-papers-general`: [`Examples/AttachBootstrapWitnesses.lean`](https://github.com/Biglup/cometa.lean/blob/5a4db4232150b069fcb02a0fca1e817b99bcdaa6/Examples/AttachBootstrapWitnesses.lean)
+- `formalized-papers-general`: [`Examples/AttachKeyWitnesses.lean`](https://github.com/Biglup/cometa.lean/blob/5a4db4232150b069fcb02a0fca1e817b99bcdaa6/Examples/AttachKeyWitnesses.lean)
+- `formalized-papers-general`: [`Examples/AttachScriptWitnesses.lean`](https://github.com/Biglup/cometa.lean/blob/5a4db4232150b069fcb02a0fca1e817b99bcdaa6/Examples/AttachScriptWitnesses.lean)
+- `information-game-theory`: [`Cometa/Voting.lean`](https://github.com/Biglup/cometa.lean/blob/5a4db4232150b069fcb02a0fca1e817b99bcdaa6/Cometa/Voting.lean)

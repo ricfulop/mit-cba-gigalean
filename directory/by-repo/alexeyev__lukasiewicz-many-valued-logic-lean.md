@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7f1a2e0b6d0c6f2a14409e6250724d7d7b345944`
 - **Formal Proof Files:** `21` (out of `31` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alexeyev__lukasiewicz-many-valued-logic-lean.jsonl.gz` (451 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `130.0 KB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-06-19T06:40:33Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

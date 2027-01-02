@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0abc886e06a4867b19ad36ac0815ddd15a7c7155`
 - **Formal Proof Files:** `92` (out of `121` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yuiseki__LeanGeospatial.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `389.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-12T20:15:23Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

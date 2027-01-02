@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1ee0c1b28edfb9b4b707f25c12581d19993cd52d`
 - **Formal Proof Files:** `37` (out of `363` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TJUEZ__solving-maths.jsonl.gz` (763 B)
-- **Upstream Git Size:** `1.60 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T12:03:26Z`
+- **Upstream Git Size:** `1.65 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T12:14:35Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Ballantine-Beck-Merca inequality o_3(n) >= d_3(n) for all n >= 21.
 
 ## Agent Commands

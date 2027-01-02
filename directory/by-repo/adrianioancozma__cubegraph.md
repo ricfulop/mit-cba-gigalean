@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `559c2d3081b14efd871813586e0de86f386f1bbf`
 - **Formal Proof Files:** `377` (out of `393` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/adrianioancozma__cubegraph.jsonl.gz` (4.4 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `3.67 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `2026-04-20T20:10:11Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Proof-Line/proofline
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ddbb7c23199554b19968250fff1ff413fe6db499`
-- **Formal Proof Files:** `32` (out of `2,359` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `ad5bbb8a4bd516d8c9e9503fa541a01b87237720`
+- **Formal Proof Files:** `32` (out of `2,458` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kongtou20070406__proofline.jsonl.gz` (889 B)
-- **Upstream Git Size:** `11.61 MB` | **Stars:** `53` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T11:37:52Z`
+- **Upstream Git Size:** `11.65 MB` | **Stars:** `53` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T14:01:49Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -39,12 +39,12 @@ python3 scripts/gigalean.py fetch kongtou20070406/proofline --dest .cache/checko
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`proofs/DistributedCollectivesBounds.lean`](https://github.com/kongtou20070406/proofline/blob/ddbb7c23199554b19968250fff1ff413fe6db499/proofs/DistributedCollectivesBounds.lean)
-- `formalized-papers-general`: [`proofs/examples/RecurrentWM_RTX5090_Cert.lean`](https://github.com/kongtou20070406/proofline/blob/ddbb7c23199554b19968250fff1ff413fe6db499/proofs/examples/RecurrentWM_RTX5090_Cert.lean)
-- `number-theory`: [`proofs/ModularBankConflictBounds.lean`](https://github.com/kongtou20070406/proofline/blob/ddbb7c23199554b19968250fff1ff413fe6db499/proofs/ModularBankConflictBounds.lean)
-- `optimization-numerical`: [`proofs/MicrokernelMinimaxSFU.lean`](https://github.com/kongtou20070406/proofline/blob/ddbb7c23199554b19968250fff1ff413fe6db499/proofs/MicrokernelMinimaxSFU.lean)
-- `probability-statistics`: [`proofs/StochasticQueuingBounds.lean`](https://github.com/kongtou20070406/proofline/blob/ddbb7c23199554b19968250fff1ff413fe6db499/proofs/StochasticQueuingBounds.lean)
-- `tensors-ml-gpu`: [`proofs/AlgebraicEGraphAndTilingTV.lean`](https://github.com/kongtou20070406/proofline/blob/ddbb7c23199554b19968250fff1ff413fe6db499/proofs/AlgebraicEGraphAndTilingTV.lean)
-- `tensors-ml-gpu`: [`proofs/BinomialRematerialization.lean`](https://github.com/kongtou20070406/proofline/blob/ddbb7c23199554b19968250fff1ff413fe6db499/proofs/BinomialRematerialization.lean)
-- `tensors-ml-gpu`: [`proofs/BoundLadderComparability.lean`](https://github.com/kongtou20070406/proofline/blob/ddbb7c23199554b19968250fff1ff413fe6db499/proofs/BoundLadderComparability.lean)
-- `theoretical-physics-quantum-gravity`: [`proofs/CausalFlashAttentionIO.lean`](https://github.com/kongtou20070406/proofline/blob/ddbb7c23199554b19968250fff1ff413fe6db499/proofs/CausalFlashAttentionIO.lean)
+- `computer-science-verification`: [`proofs/DistributedCollectivesBounds.lean`](https://github.com/kongtou20070406/proofline/blob/ad5bbb8a4bd516d8c9e9503fa541a01b87237720/proofs/DistributedCollectivesBounds.lean)
+- `formalized-papers-general`: [`proofs/examples/RecurrentWM_RTX5090_Cert.lean`](https://github.com/kongtou20070406/proofline/blob/ad5bbb8a4bd516d8c9e9503fa541a01b87237720/proofs/examples/RecurrentWM_RTX5090_Cert.lean)
+- `number-theory`: [`proofs/ModularBankConflictBounds.lean`](https://github.com/kongtou20070406/proofline/blob/ad5bbb8a4bd516d8c9e9503fa541a01b87237720/proofs/ModularBankConflictBounds.lean)
+- `optimization-numerical`: [`proofs/MicrokernelMinimaxSFU.lean`](https://github.com/kongtou20070406/proofline/blob/ad5bbb8a4bd516d8c9e9503fa541a01b87237720/proofs/MicrokernelMinimaxSFU.lean)
+- `probability-statistics`: [`proofs/StochasticQueuingBounds.lean`](https://github.com/kongtou20070406/proofline/blob/ad5bbb8a4bd516d8c9e9503fa541a01b87237720/proofs/StochasticQueuingBounds.lean)
+- `tensors-ml-gpu`: [`proofs/AlgebraicEGraphAndTilingTV.lean`](https://github.com/kongtou20070406/proofline/blob/ad5bbb8a4bd516d8c9e9503fa541a01b87237720/proofs/AlgebraicEGraphAndTilingTV.lean)
+- `tensors-ml-gpu`: [`proofs/BinomialRematerialization.lean`](https://github.com/kongtou20070406/proofline/blob/ad5bbb8a4bd516d8c9e9503fa541a01b87237720/proofs/BinomialRematerialization.lean)
+- `tensors-ml-gpu`: [`proofs/BoundLadderComparability.lean`](https://github.com/kongtou20070406/proofline/blob/ad5bbb8a4bd516d8c9e9503fa541a01b87237720/proofs/BoundLadderComparability.lean)
+- `theoretical-physics-quantum-gravity`: [`proofs/CausalFlashAttentionIO.lean`](https://github.com/kongtou20070406/proofline/blob/ad5bbb8a4bd516d8c9e9503fa541a01b87237720/proofs/CausalFlashAttentionIO.lean)

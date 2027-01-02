@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `17c959e6f234dce1a613aa3670839f0f9610c5dd`
 - **Formal Proof Files:** `45` (out of `135` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/VerifiedMechanisms__xorformer.jsonl.gz` (919 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `26.39 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-12-18T16:44:35Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

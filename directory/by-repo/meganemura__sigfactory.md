@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/meganemura/sigfactory
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `2538fb39018ab52652af6b251635c85027bddb96`
-- **Formal Proof Files:** `485` (out of `8,870` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `fe2b056a7ceaf0427adbc440da9aff9376cdbc57`
+- **Formal Proof Files:** `485` (out of `8,879` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/meganemura__sigfactory.jsonl.gz` (8.1 KB)
-- **Upstream Git Size:** `67.52 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T11:57:41Z`
+- **Upstream Git Size:** `68.87 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T13:51:47Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -32,11 +32,11 @@ python3 scripts/gigalean.py fetch meganemura/sigfactory --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`verification/contracts/gems/actioncable/cable_assertions/CableAssertions.lean`](https://github.com/meganemura/sigfactory/blob/2538fb39018ab52652af6b251635c85027bddb96/verification/contracts/gems/actioncable/cable_assertions/CableAssertions.lean)
-- `computer-science-verification`: [`verification/contracts/gems/actioncable/channel_rejection/ChannelRejection.lean`](https://github.com/meganemura/sigfactory/blob/2538fb39018ab52652af6b251635c85027bddb96/verification/contracts/gems/actioncable/channel_rejection/ChannelRejection.lean)
-- `computer-science-verification`: [`verification/contracts/gems/actioncable/rejected_connections/RejectedConnections.lean`](https://github.com/meganemura/sigfactory/blob/2538fb39018ab52652af6b251635c85027bddb96/verification/contracts/gems/actioncable/rejected_connections/RejectedConnections.lean)
-- `formalized-papers-general`: [`docs/learn/examples/chats.lean`](https://github.com/meganemura/sigfactory/blob/2538fb39018ab52652af6b251635c85027bddb96/docs/learn/examples/chats.lean)
-- `formalized-papers-general`: [`docs/learn/examples/proofs.lean`](https://github.com/meganemura/sigfactory/blob/2538fb39018ab52652af6b251635c85027bddb96/docs/learn/examples/proofs.lean)
-- `tactics-meta-infrastructure`: [`lean_to_ruby/Example.lean`](https://github.com/meganemura/sigfactory/blob/2538fb39018ab52652af6b251635c85027bddb96/lean_to_ruby/Example.lean)
-- `tactics-meta-infrastructure`: [`lean_to_ruby/Export.lean`](https://github.com/meganemura/sigfactory/blob/2538fb39018ab52652af6b251635c85027bddb96/lean_to_ruby/Export.lean)
-- `tactics-meta-infrastructure`: [`verification/lean/ArgumentBinding.lean`](https://github.com/meganemura/sigfactory/blob/2538fb39018ab52652af6b251635c85027bddb96/verification/lean/ArgumentBinding.lean)
+- `computer-science-verification`: [`verification/contracts/gems/actioncable/cable_assertions/CableAssertions.lean`](https://github.com/meganemura/sigfactory/blob/fe2b056a7ceaf0427adbc440da9aff9376cdbc57/verification/contracts/gems/actioncable/cable_assertions/CableAssertions.lean)
+- `computer-science-verification`: [`verification/contracts/gems/actioncable/channel_rejection/ChannelRejection.lean`](https://github.com/meganemura/sigfactory/blob/fe2b056a7ceaf0427adbc440da9aff9376cdbc57/verification/contracts/gems/actioncable/channel_rejection/ChannelRejection.lean)
+- `computer-science-verification`: [`verification/contracts/gems/actioncable/rejected_connections/RejectedConnections.lean`](https://github.com/meganemura/sigfactory/blob/fe2b056a7ceaf0427adbc440da9aff9376cdbc57/verification/contracts/gems/actioncable/rejected_connections/RejectedConnections.lean)
+- `formalized-papers-general`: [`docs/learn/examples/chats.lean`](https://github.com/meganemura/sigfactory/blob/fe2b056a7ceaf0427adbc440da9aff9376cdbc57/docs/learn/examples/chats.lean)
+- `formalized-papers-general`: [`docs/learn/examples/proofs.lean`](https://github.com/meganemura/sigfactory/blob/fe2b056a7ceaf0427adbc440da9aff9376cdbc57/docs/learn/examples/proofs.lean)
+- `tactics-meta-infrastructure`: [`lean_to_ruby/Example.lean`](https://github.com/meganemura/sigfactory/blob/fe2b056a7ceaf0427adbc440da9aff9376cdbc57/lean_to_ruby/Example.lean)
+- `tactics-meta-infrastructure`: [`lean_to_ruby/Export.lean`](https://github.com/meganemura/sigfactory/blob/fe2b056a7ceaf0427adbc440da9aff9376cdbc57/lean_to_ruby/Export.lean)
+- `tactics-meta-infrastructure`: [`verification/lean/ArgumentBinding.lean`](https://github.com/meganemura/sigfactory/blob/fe2b056a7ceaf0427adbc440da9aff9376cdbc57/verification/lean/ArgumentBinding.lean)

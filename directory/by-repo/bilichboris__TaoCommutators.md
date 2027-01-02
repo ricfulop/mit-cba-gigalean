@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3e2bec109128b0f7c65a893aa69d71e71293c3ef`
 - **Formal Proof Files:** `18` (out of `28` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bilichboris__TaoCommutators.jsonl.gz` (439 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `434.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0-rc1` | **Last Pushed:** `2026-07-17T04:56:26Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `92da452d591007ba83cf8c090ec90ed14c5bb071`
 - **Formal Proof Files:** `23` (out of `44` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alma-n__Polya-lean.jsonl.gz` (499 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `140.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-08-10T13:51:27Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

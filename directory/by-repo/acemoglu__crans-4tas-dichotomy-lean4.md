@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `b0f0c2645ceb48b012ec37976e0e250441c4c078`
 - **Formal Proof Files:** `201` (out of `212` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/acemoglu__crans-4tas-dichotomy-lean4.jsonl.gz` (2.2 KB)
-- **Upstream Git Size:** `703.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `800.0 KB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-02T12:03:11Z`
 - **Notes:** Auto-discovered via Lean Zulip (#AI authored projects).
 

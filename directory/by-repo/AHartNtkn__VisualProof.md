@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `34b4c8e2ececccb7b023f263a0bcce8fda307951`
 - **Formal Proof Files:** `154` (out of `622` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AHartNtkn__VisualProof.jsonl.gz` (1.9 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `45.71 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-08-31T05:34:04Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

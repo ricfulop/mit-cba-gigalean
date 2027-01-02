@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `407c4cc49b2a3c31043504b2064217c5b7b65c48`
 - **Formal Proof Files:** `107` (out of `314` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/akesling__hubby.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.56 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-11-07T20:01:20Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

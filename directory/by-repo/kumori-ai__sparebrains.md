@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/kumori-ai/sparebrains
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `78db012075bf65dcf88742bae19fa1d878c0934b`
-- **Formal Proof Files:** `12,711` (out of `16,544` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `a59795cb0ecda29ed5571e405ebe6d3f26d2af68`
+- **Formal Proof Files:** `12,711` (out of `16,550` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kumori-ai__sparebrains.jsonl.gz` (202.6 KB)
-- **Upstream Git Size:** `30.52 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-02T11:14:32Z`
+- **Upstream Git Size:** `30.54 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-02T13:52:53Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -37,13 +37,13 @@ python3 scripts/gigalean.py fetch kumori-ai/sparebrains --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`targets/minif2f/test/algebra_2varlineareq_fp3zeq11_3tfm1m5zeqn68_feqn10_zeq7.lean`](https://github.com/kumori-ai/sparebrains/blob/78db012075bf65dcf88742bae19fa1d878c0934b/targets/minif2f/test/algebra_2varlineareq_fp3zeq11_3tfm1m5zeqn68_feqn10_zeq7.lean)
-- `algebra`: [`targets/minif2f/test/algebra_9onxpypzleqsum2onxpy.lean`](https://github.com/kumori-ai/sparebrains/blob/78db012075bf65dcf88742bae19fa1d878c0934b/targets/minif2f/test/algebra_9onxpypzleqsum2onxpy.lean)
-- `algebra`: [`targets/minif2f/test/algebra_abpbcpcageq3_sumaonsqrtapbgeq3onsqrt2.lean`](https://github.com/kumori-ai/sparebrains/blob/78db012075bf65dcf88742bae19fa1d878c0934b/targets/minif2f/test/algebra_abpbcpcageq3_sumaonsqrtapbgeq3onsqrt2.lean)
-- `number-theory`: [`checks/accept/prime_97.lean`](https://github.com/kumori-ai/sparebrains/blob/78db012075bf65dcf88742bae19fa1d878c0934b/checks/accept/prime_97.lean)
-- `optimization-numerical`: [`verified/mil/mil_c02_s01_ex01/openrouter-minimax-m2-7.baee8285558f1ce3e14b97e2e28054e6d78961f0d92991acd1befa8dca09aa1d.lean`](https://github.com/kumori-ai/sparebrains/blob/78db012075bf65dcf88742bae19fa1d878c0934b/verified/mil/mil_c02_s01_ex01/openrouter-minimax-m2-7.baee8285558f1ce3e14b97e2e28054e6d78961f0d92991acd1befa8dca09aa1d.lean)
-- `optimization-numerical`: [`verified/mil/mil_c02_s01_ex01/openrouter-minimax-m2-7.lean`](https://github.com/kumori-ai/sparebrains/blob/78db012075bf65dcf88742bae19fa1d878c0934b/verified/mil/mil_c02_s01_ex01/openrouter-minimax-m2-7.lean)
-- `optimization-numerical`: [`verified/mil/mil_c02_s01_ex01/openrouter-minimax-m3-1-flash.lean`](https://github.com/kumori-ai/sparebrains/blob/78db012075bf65dcf88742bae19fa1d878c0934b/verified/mil/mil_c02_s01_ex01/openrouter-minimax-m3-1-flash.lean)
-- `tensors-ml-gpu`: [`Sparebrains.lean`](https://github.com/kumori-ai/sparebrains/blob/78db012075bf65dcf88742bae19fa1d878c0934b/Sparebrains.lean)
-- `tensors-ml-gpu`: [`checks/accept/square_expand.lean`](https://github.com/kumori-ai/sparebrains/blob/78db012075bf65dcf88742bae19fa1d878c0934b/checks/accept/square_expand.lean)
-- `tensors-ml-gpu`: [`checks/accept/two_plus_two.lean`](https://github.com/kumori-ai/sparebrains/blob/78db012075bf65dcf88742bae19fa1d878c0934b/checks/accept/two_plus_two.lean)
+- `algebra`: [`targets/minif2f/test/algebra_2varlineareq_fp3zeq11_3tfm1m5zeqn68_feqn10_zeq7.lean`](https://github.com/kumori-ai/sparebrains/blob/a59795cb0ecda29ed5571e405ebe6d3f26d2af68/targets/minif2f/test/algebra_2varlineareq_fp3zeq11_3tfm1m5zeqn68_feqn10_zeq7.lean)
+- `algebra`: [`targets/minif2f/test/algebra_9onxpypzleqsum2onxpy.lean`](https://github.com/kumori-ai/sparebrains/blob/a59795cb0ecda29ed5571e405ebe6d3f26d2af68/targets/minif2f/test/algebra_9onxpypzleqsum2onxpy.lean)
+- `algebra`: [`targets/minif2f/test/algebra_abpbcpcageq3_sumaonsqrtapbgeq3onsqrt2.lean`](https://github.com/kumori-ai/sparebrains/blob/a59795cb0ecda29ed5571e405ebe6d3f26d2af68/targets/minif2f/test/algebra_abpbcpcageq3_sumaonsqrtapbgeq3onsqrt2.lean)
+- `number-theory`: [`checks/accept/prime_97.lean`](https://github.com/kumori-ai/sparebrains/blob/a59795cb0ecda29ed5571e405ebe6d3f26d2af68/checks/accept/prime_97.lean)
+- `optimization-numerical`: [`verified/mil/mil_c02_s01_ex01/openrouter-minimax-m2-7.baee8285558f1ce3e14b97e2e28054e6d78961f0d92991acd1befa8dca09aa1d.lean`](https://github.com/kumori-ai/sparebrains/blob/a59795cb0ecda29ed5571e405ebe6d3f26d2af68/verified/mil/mil_c02_s01_ex01/openrouter-minimax-m2-7.baee8285558f1ce3e14b97e2e28054e6d78961f0d92991acd1befa8dca09aa1d.lean)
+- `optimization-numerical`: [`verified/mil/mil_c02_s01_ex01/openrouter-minimax-m2-7.lean`](https://github.com/kumori-ai/sparebrains/blob/a59795cb0ecda29ed5571e405ebe6d3f26d2af68/verified/mil/mil_c02_s01_ex01/openrouter-minimax-m2-7.lean)
+- `optimization-numerical`: [`verified/mil/mil_c02_s01_ex01/openrouter-minimax-m3-1-flash.lean`](https://github.com/kumori-ai/sparebrains/blob/a59795cb0ecda29ed5571e405ebe6d3f26d2af68/verified/mil/mil_c02_s01_ex01/openrouter-minimax-m3-1-flash.lean)
+- `tensors-ml-gpu`: [`Sparebrains.lean`](https://github.com/kumori-ai/sparebrains/blob/a59795cb0ecda29ed5571e405ebe6d3f26d2af68/Sparebrains.lean)
+- `tensors-ml-gpu`: [`checks/accept/square_expand.lean`](https://github.com/kumori-ai/sparebrains/blob/a59795cb0ecda29ed5571e405ebe6d3f26d2af68/checks/accept/square_expand.lean)
+- `tensors-ml-gpu`: [`checks/accept/two_plus_two.lean`](https://github.com/kumori-ai/sparebrains/blob/a59795cb0ecda29ed5571e405ebe6d3f26d2af68/checks/accept/two_plus_two.lean)

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1c367b4070c7ae76abe09e8e8ab081ede7d79ab3`
 - **Formal Proof Files:** `1,047` (out of `1,065` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/banr1__tailored-verified-consensus.jsonl.gz` (14.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `3.87 MB` | **Stars:** `1` | **License:** `CC0-1.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `2026-09-26T18:04:39Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a1e25499960ed4f333f0e5ba95deda53308bdcaf`
 - **Formal Proof Files:** `108` (out of `126` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/GTimG__CrossingFamilyConstant.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `458.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-31T15:43:43Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Bounds on the crossing-family constant.
 
 ## Agent Commands

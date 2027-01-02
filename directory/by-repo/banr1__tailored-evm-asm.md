@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ddcdf5437fe5f7173c6b906af0125c8f500d0687`
 - **Formal Proof Files:** `38` (out of `47` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/banr1__tailored-evm-asm.jsonl.gz` (667 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `362.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc1` | **Last Pushed:** `2026-02-20T10:50:17Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

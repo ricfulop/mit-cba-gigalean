@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `021c3bf3285003a897ec3fee0b98218150e91e09`
 - **Formal Proof Files:** `487` (out of `1,387` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/zirui-HIT__FormalTCS.jsonl.gz` (6.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `4.05 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `2026-09-02T12:06:06Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

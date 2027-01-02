@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1106bece35e15451c17b9345f4f5258a4bcd1e8a`
 - **Formal Proof Files:** `306` (out of `334` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alok__cordis-lean.jsonl.gz` (3.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `7.62 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-09-14T01:27:58Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

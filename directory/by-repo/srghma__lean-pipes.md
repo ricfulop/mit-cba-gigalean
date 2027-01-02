@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5d642cb3c1ac39947aa750049de1d4e75234f321`
 - **Formal Proof Files:** `28` (out of `43` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/srghma__lean-pipes.jsonl.gz` (610 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.23.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `261.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.23.0-rc2` | **Last Pushed:** `2026-07-25T10:42:16Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `217` (out of `258` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jcobosmeta__lean-matveev-theorem.jsonl.gz` (2.3 KB)
 - **Upstream Git Size:** `1.74 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-01T22:04:57Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T13:10:37Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Matveev's theorem: an explicit lower bound for linear forms in logarithms.
 
 ## Agent Commands

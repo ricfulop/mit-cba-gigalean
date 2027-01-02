@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/gijzelaerr/s7commplus-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `97ef4e9d45ea44228db0a6500b7a017db8db3d68`
-- **Formal Proof Files:** `120` (out of `181` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `71d52d25eed3c62e53bbf152cf95f854d29dccef`
+- **Formal Proof Files:** `120` (out of `183` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gijzelaerr__s7commplus-lean.jsonl.gz` (1.4 KB)
 - **Upstream Git Size:** `5.46 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2027-01-02T06:20:14Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2027-01-02T14:02:33Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -37,12 +37,12 @@ python3 scripts/gigalean.py fetch gijzelaerr/s7commplus-lean --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`LeanS7CommPlus/CurveGroup.lean`](https://github.com/gijzelaerr/s7commplus-lean/blob/97ef4e9d45ea44228db0a6500b7a017db8db3d68/LeanS7CommPlus/CurveGroup.lean)
-- `algebra`: [`LeanS7CommPlus/SubscriptionGroups.lean`](https://github.com/gijzelaerr/s7commplus-lean/blob/97ef4e9d45ea44228db0a6500b7a017db8db3d68/LeanS7CommPlus/SubscriptionGroups.lean)
-- `algebraic-geometry`: [`LeanS7CommPlus/CurveModuli.lean`](https://github.com/gijzelaerr/s7commplus-lean/blob/97ef4e9d45ea44228db0a6500b7a017db8db3d68/LeanS7CommPlus/CurveModuli.lean)
-- `computer-science-verification`: [`AxiomAuditMain.lean`](https://github.com/gijzelaerr/s7commplus-lean/blob/97ef4e9d45ea44228db0a6500b7a017db8db3d68/AxiomAuditMain.lean)
-- `computer-science-verification`: [`CliMain.lean`](https://github.com/gijzelaerr/s7commplus-lean/blob/97ef4e9d45ea44228db0a6500b7a017db8db3d68/CliMain.lean)
-- `computer-science-verification`: [`DecodeMain.lean`](https://github.com/gijzelaerr/s7commplus-lean/blob/97ef4e9d45ea44228db0a6500b7a017db8db3d68/DecodeMain.lean)
-- `hardware-circuits-zk`: [`LeanS7CommPlus/BlockLookup.lean`](https://github.com/gijzelaerr/s7commplus-lean/blob/97ef4e9d45ea44228db0a6500b7a017db8db3d68/LeanS7CommPlus/BlockLookup.lean)
-- `hardware-circuits-zk`: [`LeanS7CommPlus/BlockLookupIO.lean`](https://github.com/gijzelaerr/s7commplus-lean/blob/97ef4e9d45ea44228db0a6500b7a017db8db3d68/LeanS7CommPlus/BlockLookupIO.lean)
-- `number-theory`: [`LeanS7CommPlus/PrimeField.lean`](https://github.com/gijzelaerr/s7commplus-lean/blob/97ef4e9d45ea44228db0a6500b7a017db8db3d68/LeanS7CommPlus/PrimeField.lean)
+- `algebra`: [`LeanS7CommPlus/CurveGroup.lean`](https://github.com/gijzelaerr/s7commplus-lean/blob/71d52d25eed3c62e53bbf152cf95f854d29dccef/LeanS7CommPlus/CurveGroup.lean)
+- `algebra`: [`LeanS7CommPlus/SubscriptionGroups.lean`](https://github.com/gijzelaerr/s7commplus-lean/blob/71d52d25eed3c62e53bbf152cf95f854d29dccef/LeanS7CommPlus/SubscriptionGroups.lean)
+- `algebraic-geometry`: [`LeanS7CommPlus/CurveModuli.lean`](https://github.com/gijzelaerr/s7commplus-lean/blob/71d52d25eed3c62e53bbf152cf95f854d29dccef/LeanS7CommPlus/CurveModuli.lean)
+- `computer-science-verification`: [`AxiomAuditMain.lean`](https://github.com/gijzelaerr/s7commplus-lean/blob/71d52d25eed3c62e53bbf152cf95f854d29dccef/AxiomAuditMain.lean)
+- `computer-science-verification`: [`CliMain.lean`](https://github.com/gijzelaerr/s7commplus-lean/blob/71d52d25eed3c62e53bbf152cf95f854d29dccef/CliMain.lean)
+- `computer-science-verification`: [`DecodeMain.lean`](https://github.com/gijzelaerr/s7commplus-lean/blob/71d52d25eed3c62e53bbf152cf95f854d29dccef/DecodeMain.lean)
+- `hardware-circuits-zk`: [`LeanS7CommPlus/BlockLookup.lean`](https://github.com/gijzelaerr/s7commplus-lean/blob/71d52d25eed3c62e53bbf152cf95f854d29dccef/LeanS7CommPlus/BlockLookup.lean)
+- `hardware-circuits-zk`: [`LeanS7CommPlus/BlockLookupIO.lean`](https://github.com/gijzelaerr/s7commplus-lean/blob/71d52d25eed3c62e53bbf152cf95f854d29dccef/LeanS7CommPlus/BlockLookupIO.lean)
+- `number-theory`: [`LeanS7CommPlus/PrimeField.lean`](https://github.com/gijzelaerr/s7commplus-lean/blob/71d52d25eed3c62e53bbf152cf95f854d29dccef/LeanS7CommPlus/PrimeField.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `79dbb2d2715dc6e712731e1ab7cdf552bce1a062`
 - **Formal Proof Files:** `104` (out of `107` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/josevalim__lynx_stt.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `14.66 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Upstream Git Size:** `14.72 MB` | **Stars:** `2` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T11:57:36Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

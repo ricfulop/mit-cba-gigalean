@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b23e1c0e5998b78f90e0344503bef01fb9196564`
 - **Formal Proof Files:** `3,335` (out of `13,899` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jvvk__mathematics.jsonl.gz` (38.9 KB)
-- **Upstream Git Size:** `225.34 MB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2027-01-02T02:16:14Z`
+- **Upstream Git Size:** `226.48 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2027-01-02T12:39:49Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0bfa2580a68cd70b7095965194cc2011bb65bb22`
 - **Formal Proof Files:** `2,312` (out of `5,824` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/asving__p-adic-splitting-densities.jsonl.gz` (22.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `56.24 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-08-31T20:24:35Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

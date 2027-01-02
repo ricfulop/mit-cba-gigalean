@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3079b1a6b81e87c86fc427739ef4e8af1c9dddc9`
 - **Formal Proof Files:** `969` (out of `1,132` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BenFrohman__p2q-jumps-lean.jsonl.gz` (7.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `17.28 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `2027-01-02T03:23:32Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

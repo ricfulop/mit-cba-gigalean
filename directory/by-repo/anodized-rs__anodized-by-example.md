@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `bb446f151eae8c6963dae2d9c2c940fc9766e1cd`
 - **Formal Proof Files:** `67` (out of `112` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/anodized-rs__anodized-by-example.jsonl.gz` (948 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `195.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-22T12:57:31Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b71b1d22b6f7ebb0f0173fc70a66075f44c86ce6`
 - **Formal Proof Files:** `841` (out of `857` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AnanasClassic__conway-soifer-n3-lean.jsonl.gz` (7.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.72 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-09-22T17:54:06Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c7e4ad80e8553daeda88d457b3a81802cff326a9`
 - **Formal Proof Files:** `44` (out of `63` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/subfish-zhou__star-shaped-kakeya-lean.jsonl.gz` (733 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `21.94 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `2026-12-05T00:46:35Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0c3927ba4d6773b4cfd1d949cba342268b104d91`
 - **Formal Proof Files:** `289` (out of `392` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/trailofbits__scroll-fv.jsonl.gz` (3.5 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.58 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-05-14T12:51:15Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

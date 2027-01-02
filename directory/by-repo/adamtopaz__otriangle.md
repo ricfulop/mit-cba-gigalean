@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4378b1ec2bbca3f2e10665784f85ce305b4c953d`
 - **Formal Proof Files:** `89` (out of `147` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/adamtopaz__otriangle.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `12.43 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-07-19T22:49:30Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

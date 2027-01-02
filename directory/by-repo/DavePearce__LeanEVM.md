@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `11` (out of `16` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DavePearce__LeanEVM.jsonl.gz` (371 B)
 - **Upstream Git Size:** `82.0 KB` | **Stars:** `10` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.8.0-rc2` | **Last Pushed:** `2024-05-26T23:17:22Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.8.0-rc2` | **Last Pushed:** `2024-05-29T03:24:07Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

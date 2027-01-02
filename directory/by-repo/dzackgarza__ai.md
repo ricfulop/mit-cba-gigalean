@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/dzackgarza/ai
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e03514da3ecb41b907c61ad088ffd4f927b99b51`
+- **Pinned Commit (`main`):** `3b8811a3302a762fdcc133721574e81c0f2f6bc4`
 - **Formal Proof Files:** `339` (out of `1,749` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dzackgarza__ai.jsonl.gz` (3.5 KB)
-- **Upstream Git Size:** `81.22 MB` | **Stars:** `2` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2027-01-02T11:53:53Z`
+- **Upstream Git Size:** `82.22 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2027-01-02T13:43:15Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -34,11 +34,11 @@ python3 scripts/gigalean.py fetch dzackgarza/ai --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`spec-kit/workflows/formal/ExtensionGraphs.lean`](https://github.com/dzackgarza/ai/blob/e03514da3ecb41b907c61ad088ffd4f927b99b51/spec-kit/workflows/formal/ExtensionGraphs.lean)
-- `formalized-papers-general`: [`scripts/tests/fixtures/reduction/Fix.lean`](https://github.com/dzackgarza/ai/blob/e03514da3ecb41b907c61ad088ffd4f927b99b51/scripts/tests/fixtures/reduction/Fix.lean)
-- `formalized-papers-general`: [`scripts/tests/fixtures/reduction/Fix/Sol.lean`](https://github.com/dzackgarza/ai/blob/e03514da3ecb41b907c61ad088ffd4f927b99b51/scripts/tests/fixtures/reduction/Fix/Sol.lean)
-- `formalized-papers-general`: [`spec-kit/workflows/OperatingPolicy.lean`](https://github.com/dzackgarza/ai/blob/e03514da3ecb41b907c61ad088ffd4f927b99b51/spec-kit/workflows/OperatingPolicy.lean)
-- `measure-dynamics`: [`spec-kit/workflows/formal/Flow.lean`](https://github.com/dzackgarza/ai/blob/e03514da3ecb41b907c61ad088ffd4f927b99b51/spec-kit/workflows/formal/Flow.lean)
-- `measure-dynamics`: [`spec-kit/workflows/formal/FlowCheck.lean`](https://github.com/dzackgarza/ai/blob/e03514da3ecb41b907c61ad088ffd4f927b99b51/spec-kit/workflows/formal/FlowCheck.lean)
-- `measure-dynamics`: [`spec-kit/workflows/formal/FlowFixture.lean`](https://github.com/dzackgarza/ai/blob/e03514da3ecb41b907c61ad088ffd4f927b99b51/spec-kit/workflows/formal/FlowFixture.lean)
-- `probability-statistics`: [`spec-kit/workflows/formal/Regression.lean`](https://github.com/dzackgarza/ai/blob/e03514da3ecb41b907c61ad088ffd4f927b99b51/spec-kit/workflows/formal/Regression.lean)
+- `combinatorics`: [`spec-kit/workflows/formal/ExtensionGraphs.lean`](https://github.com/dzackgarza/ai/blob/3b8811a3302a762fdcc133721574e81c0f2f6bc4/spec-kit/workflows/formal/ExtensionGraphs.lean)
+- `formalized-papers-general`: [`scripts/tests/fixtures/reduction/Fix.lean`](https://github.com/dzackgarza/ai/blob/3b8811a3302a762fdcc133721574e81c0f2f6bc4/scripts/tests/fixtures/reduction/Fix.lean)
+- `formalized-papers-general`: [`scripts/tests/fixtures/reduction/Fix/Sol.lean`](https://github.com/dzackgarza/ai/blob/3b8811a3302a762fdcc133721574e81c0f2f6bc4/scripts/tests/fixtures/reduction/Fix/Sol.lean)
+- `formalized-papers-general`: [`spec-kit/workflows/OperatingPolicy.lean`](https://github.com/dzackgarza/ai/blob/3b8811a3302a762fdcc133721574e81c0f2f6bc4/spec-kit/workflows/OperatingPolicy.lean)
+- `measure-dynamics`: [`spec-kit/workflows/formal/Flow.lean`](https://github.com/dzackgarza/ai/blob/3b8811a3302a762fdcc133721574e81c0f2f6bc4/spec-kit/workflows/formal/Flow.lean)
+- `measure-dynamics`: [`spec-kit/workflows/formal/FlowCheck.lean`](https://github.com/dzackgarza/ai/blob/3b8811a3302a762fdcc133721574e81c0f2f6bc4/spec-kit/workflows/formal/FlowCheck.lean)
+- `measure-dynamics`: [`spec-kit/workflows/formal/FlowFixture.lean`](https://github.com/dzackgarza/ai/blob/3b8811a3302a762fdcc133721574e81c0f2f6bc4/spec-kit/workflows/formal/FlowFixture.lean)
+- `probability-statistics`: [`spec-kit/workflows/formal/Regression.lean`](https://github.com/dzackgarza/ai/blob/3b8811a3302a762fdcc133721574e81c0f2f6bc4/spec-kit/workflows/formal/Regression.lean)

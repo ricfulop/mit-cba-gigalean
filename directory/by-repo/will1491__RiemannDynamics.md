@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b3fa37cc0f18a23ea66b654ea3f73eb472129010`
 - **Formal Proof Files:** `334` (out of `341` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/will1491__RiemannDynamics.jsonl.gz` (5.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `8.21 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-08-17T00:37:21Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9924a353b78b2920c20fdf585ae0e302d6206451`
 - **Formal Proof Files:** `129,497` (out of `129,503` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/constantterm__gln__part01.jsonl.gz`, `index/repos/constantterm__gln__part02.jsonl.gz`, `index/repos/constantterm__gln__part03.jsonl.gz`, `index/repos/constantterm__gln__part04.jsonl.gz`, `index/repos/constantterm__gln__part05.jsonl.gz`, `index/repos/constantterm__gln__part06.jsonl.gz` (1.71 MB)
-- **Upstream Git Size:** `361.61 MB` | **Stars:** `3,170` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `361.61 MB` | **Stars:** `3,169` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-29T06:49:31Z`
 - **Notes:** Large-scale Lean 4 formalization (~129.5k files, ~1.55M decls) of Langlands reciprocity, Ramanujan, Selberg, Artin, ABC, Zilber-Pink, Grand Riemann, and Fontaine-Mazur for GL_n over number fields.
 

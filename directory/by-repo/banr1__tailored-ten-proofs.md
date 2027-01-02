@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e9049a20df3ca37575388bdafd1e96e2fdca05da`
 - **Formal Proof Files:** `23` (out of `44` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/banr1__tailored-ten-proofs.jsonl.gz` (609 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.98 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-08-05T06:09:50Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

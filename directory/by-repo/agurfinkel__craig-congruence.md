@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4ec369b6c6e7db8adfe299d8e6e0134ffcaac16b`
 - **Formal Proof Files:** `47` (out of `72` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/agurfinkel__craig-congruence.jsonl.gz` (849 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.51 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-21T15:42:00Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
