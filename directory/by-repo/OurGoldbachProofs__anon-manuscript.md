@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/OurGoldbachProofs/anon-manuscript
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `879325d1f3a7448bf9eaf8e181fec127b7c13840`
-- **Formal Proof Files:** `10,991` (out of `11,603` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/OurGoldbachProofs__anon-manuscript.jsonl.gz` (142.4 KB)
+- **Pinned Commit (`main`):** `d21b2fa3b713c3ec41863b443ce709b399e94cae`
+- **Formal Proof Files:** `11,033` (out of `11,671` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/OurGoldbachProofs__anon-manuscript.jsonl.gz` (143.0 KB)
 - **Upstream Git Size:** `125.64 MB` | **Stars:** `17` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T14:12:31Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T14:12:31Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,17 +18,18 @@ python3 scripts/gigalean.py fetch OurGoldbachProofs/anon-manuscript --dest .cach
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 9,947 |
-| [`number-theory`](../by-domain/number-theory.md) | 541 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 9,989 |
+| [`number-theory`](../by-domain/number-theory.md) | 501 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 244 |
-| [`algebra`](../by-domain/algebra.md) | 78 |
+| [`algebra`](../by-domain/algebra.md) | 77 |
+| [`langlands-automorphic`](../by-domain/langlands-automorphic.md) | 52 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 38 |
-| [`analysis`](../by-domain/analysis.md) | 31 |
-| [`linear-representation`](../by-domain/linear-representation.md) | 25 |
+| [`analysis`](../by-domain/analysis.md) | 30 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 24 |
-| [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 20 |
+| [`linear-representation`](../by-domain/linear-representation.md) | 24 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 16 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 13 |
+| [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 11 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 8 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 5 |
 | [`quantum-computation-info`](../by-domain/quantum-computation-info.md) | 1 |
@@ -41,7 +42,7 @@ python3 scripts/gigalean.py fetch OurGoldbachProofs/anon-manuscript --dest .cach
 | `tactics-meta-infrastructure` | `21-algebraic-lifting-pe-tensors-and-exact-bezout` | 1,087 |
 | `tactics-meta-infrastructure` | `24-simultaneous-elliptic-higher-genus-and-cassels-tate-twists` | 952 |
 | `tactics-meta-infrastructure` | `23-condensed-solid-cohomology-and-liquid-operator-ideals` | 721 |
-| `number-theory` | `00-all-scales-eps-elliott` | 523 |
+| `number-theory` | `00-all-scales-eps-elliott` | 485 |
 | `tactics-meta-infrastructure` | `00-all-scales-eps-elliott` | 378 |
 | `tactics-meta-infrastructure` | `13-general-skolem-decidability-and-positivity` | 322 |
 | `tactics-meta-infrastructure` | `14-non-cm-elliptic-artin-and-sharp-points` | 283 |
@@ -50,30 +51,30 @@ python3 scripts/gigalean.py fetch OurGoldbachProofs/anon-manuscript --dest .cach
 | `combinatorics` | `00-all-scales-eps-elliott` | 243 |
 | `tactics-meta-infrastructure` | `16-beal-darmon-big-image-witt2-and-concrete-closures` | 197 |
 | `tactics-meta-infrastructure` | `19-full-1d-morton-silverman-and-dynamical-lang` | 121 |
+| `tactics-meta-infrastructure` | `17-small-q-fq-twin-primes-and-goldbach` | 115 |
 | `tactics-meta-infrastructure` | `30-malle-conjecture-stacky-tamagawa-and-wreath-systems` | 113 |
 | `tactics-meta-infrastructure` | `12-fouvry-iwaniec-bombieri-vinogradov-and-artin` | 108 |
-| `tactics-meta-infrastructure` | `17-small-q-fq-twin-primes-and-goldbach` | 104 |
-| `tactics-meta-infrastructure` | `18-thin-prime-and-fixed-q-goldbach-exceptional-sets` | 79 |
-| `algebra` | `00-all-scales-eps-elliott` | 78 |
+| `tactics-meta-infrastructure` | `18-thin-prime-and-fixed-q-goldbach-exceptional-sets` | 92 |
+| `algebra` | `00-all-scales-eps-elliott` | 77 |
 | `tactics-meta-infrastructure` | `27-kaplansky-char-zero-group-rings` | 54 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Adelic/TraceFormula/LevelAlgebra.lean`](https://github.com/OurGoldbachProofs/anon-manuscript/blob/879325d1f3a7448bf9eaf8e181fec127b7c13840/00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Adelic/TraceFormula/LevelAlgebra.lean)
-- `algebra`: [`00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/CM/FormalGroup/FormalParameter.lean`](https://github.com/OurGoldbachProofs/anon-manuscript/blob/879325d1f3a7448bf9eaf8e181fec127b7c13840/00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/CM/FormalGroup/FormalParameter.lean)
-- `algebra`: [`00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/CM/FormalGroup/InseparableDegree.lean`](https://github.com/OurGoldbachProofs/anon-manuscript/blob/879325d1f3a7448bf9eaf8e181fec127b7c13840/00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/CM/FormalGroup/InseparableDegree.lean)
-- `algebraic-geometry`: [`00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Cohomology/Etale/Basic.lean`](https://github.com/OurGoldbachProofs/anon-manuscript/blob/879325d1f3a7448bf9eaf8e181fec127b7c13840/00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Cohomology/Etale/Basic.lean)
-- `algebraic-geometry`: [`00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Cohomology/Etale/BijectiveComparisons.lean`](https://github.com/OurGoldbachProofs/anon-manuscript/blob/879325d1f3a7448bf9eaf8e181fec127b7c13840/00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Cohomology/Etale/BijectiveComparisons.lean)
-- `algebraic-geometry`: [`00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Cohomology/Etale/DenseSubfunctors.lean`](https://github.com/OurGoldbachProofs/anon-manuscript/blob/879325d1f3a7448bf9eaf8e181fec127b7c13840/00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Cohomology/Etale/DenseSubfunctors.lean)
-- `analysis`: [`00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Analytic/EntireLFunction.lean`](https://github.com/OurGoldbachProofs/anon-manuscript/blob/879325d1f3a7448bf9eaf8e181fec127b7c13840/00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Analytic/EntireLFunction.lean)
-- `analysis`: [`00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Analytic/Landau.lean`](https://github.com/OurGoldbachProofs/anon-manuscript/blob/879325d1f3a7448bf9eaf8e181fec127b7c13840/00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Analytic/Landau.lean)
-- `analysis`: [`00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Analytic/PolyaVinogradov.lean`](https://github.com/OurGoldbachProofs/anon-manuscript/blob/879325d1f3a7448bf9eaf8e181fec127b7c13840/00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Analytic/PolyaVinogradov.lean)
-- `combinatorics`: [`00-all-scales-eps-elliott/CommunityTasks/Conjectures/Erdos/EpsMarkedSmoothPairUnsmoothing.lean`](https://github.com/OurGoldbachProofs/anon-manuscript/blob/879325d1f3a7448bf9eaf8e181fec127b7c13840/00-all-scales-eps-elliott/CommunityTasks/Conjectures/Erdos/EpsMarkedSmoothPairUnsmoothing.lean)
-- `combinatorics`: [`00-all-scales-eps-elliott/CommunityTasks/Conjectures/Erdos/EpsModFiveTheta.lean`](https://github.com/OurGoldbachProofs/anon-manuscript/blob/879325d1f3a7448bf9eaf8e181fec127b7c13840/00-all-scales-eps-elliott/CommunityTasks/Conjectures/Erdos/EpsModFiveTheta.lean)
-- `combinatorics`: [`00-all-scales-eps-elliott/CommunityTasks/Conjectures/Erdos/EpsMrtHalaszBound.lean`](https://github.com/OurGoldbachProofs/anon-manuscript/blob/879325d1f3a7448bf9eaf8e181fec127b7c13840/00-all-scales-eps-elliott/CommunityTasks/Conjectures/Erdos/EpsMrtHalaszBound.lean)
-- `geometry-topology`: [`00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Cohomology/Hodge/CupProduct.lean`](https://github.com/OurGoldbachProofs/anon-manuscript/blob/879325d1f3a7448bf9eaf8e181fec127b7c13840/00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Cohomology/Hodge/CupProduct.lean)
-- `geometry-topology`: [`00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Cohomology/Hodge/DepthVanishing.lean`](https://github.com/OurGoldbachProofs/anon-manuscript/blob/879325d1f3a7448bf9eaf8e181fec127b7c13840/00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Cohomology/Hodge/DepthVanishing.lean)
-- `geometry-topology`: [`00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Cohomology/Hodge/DiagonalClass.lean`](https://github.com/OurGoldbachProofs/anon-manuscript/blob/879325d1f3a7448bf9eaf8e181fec127b7c13840/00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Cohomology/Hodge/DiagonalClass.lean)
-- `linear-representation`: [`00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Adelic/Adeles/AdditiveCharacter.lean`](https://github.com/OurGoldbachProofs/anon-manuscript/blob/879325d1f3a7448bf9eaf8e181fec127b7c13840/00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Adelic/Adeles/AdditiveCharacter.lean)
-- `linear-representation`: [`00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Adelic/Unitary/GramMatrix.lean`](https://github.com/OurGoldbachProofs/anon-manuscript/blob/879325d1f3a7448bf9eaf8e181fec127b7c13840/00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Adelic/Unitary/GramMatrix.lean)
-- `linear-representation`: [`00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/DiscreteSeries/Character/FormalDegree.lean`](https://github.com/OurGoldbachProofs/anon-manuscript/blob/879325d1f3a7448bf9eaf8e181fec127b7c13840/00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/DiscreteSeries/Character/FormalDegree.lean)
+- `algebra`: [`00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Adelic/TraceFormula/LevelAlgebra.lean`](https://github.com/OurGoldbachProofs/anon-manuscript/blob/d21b2fa3b713c3ec41863b443ce709b399e94cae/00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Adelic/TraceFormula/LevelAlgebra.lean)
+- `algebra`: [`00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/CM/FormalGroup/FormalParameter.lean`](https://github.com/OurGoldbachProofs/anon-manuscript/blob/d21b2fa3b713c3ec41863b443ce709b399e94cae/00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/CM/FormalGroup/FormalParameter.lean)
+- `algebra`: [`00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/CM/FormalGroup/InseparableDegree.lean`](https://github.com/OurGoldbachProofs/anon-manuscript/blob/d21b2fa3b713c3ec41863b443ce709b399e94cae/00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/CM/FormalGroup/InseparableDegree.lean)
+- `algebraic-geometry`: [`00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Cohomology/Etale/Basic.lean`](https://github.com/OurGoldbachProofs/anon-manuscript/blob/d21b2fa3b713c3ec41863b443ce709b399e94cae/00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Cohomology/Etale/Basic.lean)
+- `algebraic-geometry`: [`00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Cohomology/Etale/BijectiveComparisons.lean`](https://github.com/OurGoldbachProofs/anon-manuscript/blob/d21b2fa3b713c3ec41863b443ce709b399e94cae/00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Cohomology/Etale/BijectiveComparisons.lean)
+- `algebraic-geometry`: [`00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Cohomology/Etale/DenseSubfunctors.lean`](https://github.com/OurGoldbachProofs/anon-manuscript/blob/d21b2fa3b713c3ec41863b443ce709b399e94cae/00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Cohomology/Etale/DenseSubfunctors.lean)
+- `analysis`: [`00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Analytic/EntireLFunction.lean`](https://github.com/OurGoldbachProofs/anon-manuscript/blob/d21b2fa3b713c3ec41863b443ce709b399e94cae/00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Analytic/EntireLFunction.lean)
+- `analysis`: [`00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Analytic/Landau.lean`](https://github.com/OurGoldbachProofs/anon-manuscript/blob/d21b2fa3b713c3ec41863b443ce709b399e94cae/00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Analytic/Landau.lean)
+- `analysis`: [`00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Analytic/PolyaVinogradov.lean`](https://github.com/OurGoldbachProofs/anon-manuscript/blob/d21b2fa3b713c3ec41863b443ce709b399e94cae/00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Analytic/PolyaVinogradov.lean)
+- `combinatorics`: [`00-all-scales-eps-elliott/CommunityTasks/Conjectures/Erdos/EpsMarkedSmoothPairUnsmoothing.lean`](https://github.com/OurGoldbachProofs/anon-manuscript/blob/d21b2fa3b713c3ec41863b443ce709b399e94cae/00-all-scales-eps-elliott/CommunityTasks/Conjectures/Erdos/EpsMarkedSmoothPairUnsmoothing.lean)
+- `combinatorics`: [`00-all-scales-eps-elliott/CommunityTasks/Conjectures/Erdos/EpsModFiveTheta.lean`](https://github.com/OurGoldbachProofs/anon-manuscript/blob/d21b2fa3b713c3ec41863b443ce709b399e94cae/00-all-scales-eps-elliott/CommunityTasks/Conjectures/Erdos/EpsModFiveTheta.lean)
+- `combinatorics`: [`00-all-scales-eps-elliott/CommunityTasks/Conjectures/Erdos/EpsMrtHalaszBound.lean`](https://github.com/OurGoldbachProofs/anon-manuscript/blob/d21b2fa3b713c3ec41863b443ce709b399e94cae/00-all-scales-eps-elliott/CommunityTasks/Conjectures/Erdos/EpsMrtHalaszBound.lean)
+- `geometry-topology`: [`00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Cohomology/Hodge/CupProduct.lean`](https://github.com/OurGoldbachProofs/anon-manuscript/blob/d21b2fa3b713c3ec41863b443ce709b399e94cae/00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Cohomology/Hodge/CupProduct.lean)
+- `geometry-topology`: [`00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Cohomology/Hodge/DepthVanishing.lean`](https://github.com/OurGoldbachProofs/anon-manuscript/blob/d21b2fa3b713c3ec41863b443ce709b399e94cae/00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Cohomology/Hodge/DepthVanishing.lean)
+- `geometry-topology`: [`00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Cohomology/Hodge/DiagonalClass.lean`](https://github.com/OurGoldbachProofs/anon-manuscript/blob/d21b2fa3b713c3ec41863b443ce709b399e94cae/00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Cohomology/Hodge/DiagonalClass.lean)
+- `langlands-automorphic`: [`00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`](https://github.com/OurGoldbachProofs/anon-manuscript/blob/d21b2fa3b713c3ec41863b443ce709b399e94cae/00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean)
+- `langlands-automorphic`: [`00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Adelic/AutomorphicForms/Basic.lean`](https://github.com/OurGoldbachProofs/anon-manuscript/blob/d21b2fa3b713c3ec41863b443ce709b399e94cae/00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Adelic/AutomorphicForms/Basic.lean)
+- `langlands-automorphic`: [`00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Adelic/AutomorphicForms/BlockPeriods.lean`](https://github.com/OurGoldbachProofs/anon-manuscript/blob/d21b2fa3b713c3ec41863b443ce709b399e94cae/00-all-scales-eps-elliott/CommunityTasks/Migrated/lsernau/grh-lean/grh_show_term/src/Lib/Adelic/AutomorphicForms/BlockPeriods.lean)

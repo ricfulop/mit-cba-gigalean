@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `4213afa5f7aee26420f895d2b7325ab0f42693b4`
 - **Formal Proof Files:** `998` (out of `6,916` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/d3lefts__d3lefts.jsonl.gz` (15.9 KB)
-- **Upstream Git Size:** `150.69 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `150.70 MB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `2027-01-02T06:53:51Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

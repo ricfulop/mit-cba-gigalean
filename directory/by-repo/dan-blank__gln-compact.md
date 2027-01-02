@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/dan-blank/gln-compact
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `5e84f115b98d2167619c9ab97980ed6a85b4ed8b`
-- **Formal Proof Files:** `87,467` (out of `87,627` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `c122afba0f428527f3340f0f95eae546287f90d6`
+- **Formal Proof Files:** `87,467` (out of `87,628` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dan-blank__gln-compact__part01.jsonl.gz`, `index/repos/dan-blank__gln-compact__part02.jsonl.gz`, `index/repos/dan-blank__gln-compact__part03.jsonl.gz`, `index/repos/dan-blank__gln-compact__part04.jsonl.gz` (1.20 MB)
 - **Upstream Git Size:** `384.38 MB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-01T21:53:25Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-02T07:50:51Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -65,21 +65,21 @@ python3 scripts/gigalean.py fetch dan-blank/gln-compact --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`AbcConjecture/Foundations/DiagonalArgument/CrossingsGadget/FourWordCrossing/RingOfNets.lean`](https://github.com/dan-blank/gln-compact/blob/5e84f115b98d2167619c9ab97980ed6a85b4ed8b/AbcConjecture/Foundations/DiagonalArgument/CrossingsGadget/FourWordCrossing/RingOfNets.lean)
-- `algebra`: [`AbcConjecture/Foundations/DiagonalArgument/WeightAlgebraDigits.lean`](https://github.com/dan-blank/gln-compact/blob/5e84f115b98d2167619c9ab97980ed6a85b4ed8b/AbcConjecture/Foundations/DiagonalArgument/WeightAlgebraDigits.lean)
-- `algebra`: [`AbcConjecture/Foundations/HadamardValuedLattices/GenericModule/Construction.lean`](https://github.com/dan-blank/gln-compact/blob/5e84f115b98d2167619c9ab97980ed6a85b4ed8b/AbcConjecture/Foundations/HadamardValuedLattices/GenericModule/Construction.lean)
-- `algebraic-geometry`: [`AbcConjecture/NumberFields/Elimination/DivisorSupported.lean`](https://github.com/dan-blank/gln-compact/blob/5e84f115b98d2167619c9ab97980ed6a85b4ed8b/AbcConjecture/NumberFields/Elimination/DivisorSupported.lean)
-- `algebraic-geometry`: [`AbcConjecture/NumberFields/HeightInequalities/Effective/GenericPoint/EtaleJacobianDeterminant.lean`](https://github.com/dan-blank/gln-compact/blob/5e84f115b98d2167619c9ab97980ed6a85b4ed8b/AbcConjecture/NumberFields/HeightInequalities/Effective/GenericPoint/EtaleJacobianDeterminant.lean)
-- `algebraic-geometry`: [`AbcConjecture/NumberFields/HeightInequalities/Effective/GenericPoint/EtaleRelations.lean`](https://github.com/dan-blank/gln-compact/blob/5e84f115b98d2167619c9ab97980ed6a85b4ed8b/AbcConjecture/NumberFields/HeightInequalities/Effective/GenericPoint/EtaleRelations.lean)
-- `analysis`: [`AbcConjecture/Foundations/JetTheory/Bands/OrthogonalMeasure/SpectralMeasure.lean`](https://github.com/dan-blank/gln-compact/blob/5e84f115b98d2167619c9ab97980ed6a85b4ed8b/AbcConjecture/Foundations/JetTheory/Bands/OrthogonalMeasure/SpectralMeasure.lean)
-- `analysis`: [`AbcConjecture/Foundations/Preliminaries/HarderNarasimhan/OperatorMatrices.lean`](https://github.com/dan-blank/gln-compact/blob/5e84f115b98d2167619c9ab97980ed6a85b4ed8b/AbcConjecture/Foundations/Preliminaries/HarderNarasimhan/OperatorMatrices.lean)
-- `analysis`: [`AbcConjecture/Foundations/Spectral.lean`](https://github.com/dan-blank/gln-compact/blob/5e84f115b98d2167619c9ab97980ed6a85b4ed8b/AbcConjecture/Foundations/Spectral.lean)
-- `category-theory`: [`AbcConjecture/NumberFields/Vojta/EffectiveSharp/RationalAdjunction.lean`](https://github.com/dan-blank/gln-compact/blob/5e84f115b98d2167619c9ab97980ed6a85b4ed8b/AbcConjecture/NumberFields/Vojta/EffectiveSharp/RationalAdjunction.lean)
-- `category-theory`: [`ArtinConjecture/AllFields/GammaSpaces/AdamsTower/UnderCategory.lean`](https://github.com/dan-blank/gln-compact/blob/5e84f115b98d2167619c9ab97980ed6a85b4ed8b/ArtinConjecture/AllFields/GammaSpaces/AdamsTower/UnderCategory.lean)
-- `category-theory`: [`ArtinConjecture/AllFields/GammaSpaces/DayConvolution/Monoidal.lean`](https://github.com/dan-blank/gln-compact/blob/5e84f115b98d2167619c9ab97980ed6a85b4ed8b/ArtinConjecture/AllFields/GammaSpaces/DayConvolution/Monoidal.lean)
-- `combinatorics`: [`AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/GreedyMatching.lean`](https://github.com/dan-blank/gln-compact/blob/5e84f115b98d2167619c9ab97980ed6a85b4ed8b/AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/GreedyMatching.lean)
-- `combinatorics`: [`AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/PermutationCut.lean`](https://github.com/dan-blank/gln-compact/blob/5e84f115b98d2167619c9ab97980ed6a85b4ed8b/AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/PermutationCut.lean)
-- `combinatorics`: [`AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/PermutationExpansion.lean`](https://github.com/dan-blank/gln-compact/blob/5e84f115b98d2167619c9ab97980ed6a85b4ed8b/AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/PermutationExpansion.lean)
-- `computer-science-verification`: [`AbcConjecture/Preliminaries/Tensor/SortingNetworks/CoverTowers.lean`](https://github.com/dan-blank/gln-compact/blob/5e84f115b98d2167619c9ab97980ed6a85b4ed8b/AbcConjecture/Preliminaries/Tensor/SortingNetworks/CoverTowers.lean)
-- `computer-science-verification`: [`AbcConjecture/Preliminaries/Tensor/SortingNetworks/NormalizedStates.lean`](https://github.com/dan-blank/gln-compact/blob/5e84f115b98d2167619c9ab97980ed6a85b4ed8b/AbcConjecture/Preliminaries/Tensor/SortingNetworks/NormalizedStates.lean)
-- `computer-science-verification`: [`AbcConjecture/Preliminaries/Tensor/SortingNetworks/RoutingStep.lean`](https://github.com/dan-blank/gln-compact/blob/5e84f115b98d2167619c9ab97980ed6a85b4ed8b/AbcConjecture/Preliminaries/Tensor/SortingNetworks/RoutingStep.lean)
+- `algebra`: [`AbcConjecture/Foundations/DiagonalArgument/CrossingsGadget/FourWordCrossing/RingOfNets.lean`](https://github.com/dan-blank/gln-compact/blob/c122afba0f428527f3340f0f95eae546287f90d6/AbcConjecture/Foundations/DiagonalArgument/CrossingsGadget/FourWordCrossing/RingOfNets.lean)
+- `algebra`: [`AbcConjecture/Foundations/DiagonalArgument/WeightAlgebraDigits.lean`](https://github.com/dan-blank/gln-compact/blob/c122afba0f428527f3340f0f95eae546287f90d6/AbcConjecture/Foundations/DiagonalArgument/WeightAlgebraDigits.lean)
+- `algebra`: [`AbcConjecture/Foundations/HadamardValuedLattices/GenericModule/Construction.lean`](https://github.com/dan-blank/gln-compact/blob/c122afba0f428527f3340f0f95eae546287f90d6/AbcConjecture/Foundations/HadamardValuedLattices/GenericModule/Construction.lean)
+- `algebraic-geometry`: [`AbcConjecture/NumberFields/Elimination/DivisorSupported.lean`](https://github.com/dan-blank/gln-compact/blob/c122afba0f428527f3340f0f95eae546287f90d6/AbcConjecture/NumberFields/Elimination/DivisorSupported.lean)
+- `algebraic-geometry`: [`AbcConjecture/NumberFields/HeightInequalities/Effective/GenericPoint/EtaleJacobianDeterminant.lean`](https://github.com/dan-blank/gln-compact/blob/c122afba0f428527f3340f0f95eae546287f90d6/AbcConjecture/NumberFields/HeightInequalities/Effective/GenericPoint/EtaleJacobianDeterminant.lean)
+- `algebraic-geometry`: [`AbcConjecture/NumberFields/HeightInequalities/Effective/GenericPoint/EtaleRelations.lean`](https://github.com/dan-blank/gln-compact/blob/c122afba0f428527f3340f0f95eae546287f90d6/AbcConjecture/NumberFields/HeightInequalities/Effective/GenericPoint/EtaleRelations.lean)
+- `analysis`: [`AbcConjecture/Foundations/JetTheory/Bands/OrthogonalMeasure/SpectralMeasure.lean`](https://github.com/dan-blank/gln-compact/blob/c122afba0f428527f3340f0f95eae546287f90d6/AbcConjecture/Foundations/JetTheory/Bands/OrthogonalMeasure/SpectralMeasure.lean)
+- `analysis`: [`AbcConjecture/Foundations/Preliminaries/HarderNarasimhan/OperatorMatrices.lean`](https://github.com/dan-blank/gln-compact/blob/c122afba0f428527f3340f0f95eae546287f90d6/AbcConjecture/Foundations/Preliminaries/HarderNarasimhan/OperatorMatrices.lean)
+- `analysis`: [`AbcConjecture/Foundations/Spectral.lean`](https://github.com/dan-blank/gln-compact/blob/c122afba0f428527f3340f0f95eae546287f90d6/AbcConjecture/Foundations/Spectral.lean)
+- `category-theory`: [`AbcConjecture/NumberFields/Vojta/EffectiveSharp/RationalAdjunction.lean`](https://github.com/dan-blank/gln-compact/blob/c122afba0f428527f3340f0f95eae546287f90d6/AbcConjecture/NumberFields/Vojta/EffectiveSharp/RationalAdjunction.lean)
+- `category-theory`: [`ArtinConjecture/AllFields/GammaSpaces/AdamsTower/UnderCategory.lean`](https://github.com/dan-blank/gln-compact/blob/c122afba0f428527f3340f0f95eae546287f90d6/ArtinConjecture/AllFields/GammaSpaces/AdamsTower/UnderCategory.lean)
+- `category-theory`: [`ArtinConjecture/AllFields/GammaSpaces/DayConvolution/Monoidal.lean`](https://github.com/dan-blank/gln-compact/blob/c122afba0f428527f3340f0f95eae546287f90d6/ArtinConjecture/AllFields/GammaSpaces/DayConvolution/Monoidal.lean)
+- `combinatorics`: [`AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/GreedyMatching.lean`](https://github.com/dan-blank/gln-compact/blob/c122afba0f428527f3340f0f95eae546287f90d6/AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/GreedyMatching.lean)
+- `combinatorics`: [`AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/PermutationCut.lean`](https://github.com/dan-blank/gln-compact/blob/c122afba0f428527f3340f0f95eae546287f90d6/AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/PermutationCut.lean)
+- `combinatorics`: [`AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/PermutationExpansion.lean`](https://github.com/dan-blank/gln-compact/blob/c122afba0f428527f3340f0f95eae546287f90d6/AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/PermutationExpansion.lean)
+- `computer-science-verification`: [`AbcConjecture/Preliminaries/Tensor/SortingNetworks/CoverTowers.lean`](https://github.com/dan-blank/gln-compact/blob/c122afba0f428527f3340f0f95eae546287f90d6/AbcConjecture/Preliminaries/Tensor/SortingNetworks/CoverTowers.lean)
+- `computer-science-verification`: [`AbcConjecture/Preliminaries/Tensor/SortingNetworks/NormalizedStates.lean`](https://github.com/dan-blank/gln-compact/blob/c122afba0f428527f3340f0f95eae546287f90d6/AbcConjecture/Preliminaries/Tensor/SortingNetworks/NormalizedStates.lean)
+- `computer-science-verification`: [`AbcConjecture/Preliminaries/Tensor/SortingNetworks/RoutingStep.lean`](https://github.com/dan-blank/gln-compact/blob/c122afba0f428527f3340f0f95eae546287f90d6/AbcConjecture/Preliminaries/Tensor/SortingNetworks/RoutingStep.lean)

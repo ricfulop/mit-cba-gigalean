@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a7275d5a73814d3d9a400c6fe6577de9542b03a3`
 - **Formal Proof Files:** `4,508` (out of `9,647` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/x1xhlol__collatz-two-coordinate-obstruction.jsonl.gz` (63.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `26.75 MB` | **Stars:** `6` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `2026-10-08T12:49:06Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
