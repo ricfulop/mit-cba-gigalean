@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a49fe074238f9c6b38e0c4b25c3fb93c80f605ee`
 - **Formal Proof Files:** `2,837` (out of `2,851` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Theophilus1030__NeoMathlib.jsonl.gz` (31.6 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `9.88 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-07-28T08:37:15Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

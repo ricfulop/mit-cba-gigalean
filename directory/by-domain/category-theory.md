@@ -2,8 +2,8 @@
 
 Categories, functors, monads, topoi, infinity-categories, and noncommutative geometry.
 
-- **Total Formal Files:** `119,437`
-- **Contributing Repositories:** `623`
+- **Total Formal Files:** `120,494`
+- **Contributing Repositories:** `636`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain category-theory`
 
 ## Contributing Repositories
@@ -17,7 +17,7 @@ Categories, functors, monads, topoi, infinity-categories, and noncommutative geo
 | [`grwtsk/math`](../by-repo/grwtsk__math.md) | 5,069 | 78,648 | `6c564e59` |
 | [`formal-arithmetic-geometry/weil-conjectures`](../by-repo/formal-arithmetic-geometry__weil-conjectures.md) | 4,122 | 28,129 | `87f502c3` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 3,818 | 112,816 | `16d63430` |
-| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 3,552 | 516,000 | `f13f07fc` |
+| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 3,552 | 516,000 | `9f66edc7` |
 | [`randogelist/attack-on-stokes`](../by-repo/randogelist__attack-on-stokes.md) | 2,542 | 43,068 | `974eedf7` |
 | [`Corrram/leanify`](../by-repo/Corrram__leanify.md) | 2,496 | 41,675 | `0a0a2f28` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 2,326 | 121,169 | `0033e0c8` |
@@ -34,13 +34,13 @@ Categories, functors, monads, topoi, infinity-categories, and noncommutative geo
 | Subarea / Package | Files |
 |---|---:|
 | `library` | 17,863 |
-| `CategoryTheory` | 13,603 |
+| `CategoryTheory` | 13,622 |
 | `CatLib` | 6,942 |
 | `StacksFrontier` | 5,874 |
 | `InfoGeometry` | 5,213 |
 | `GRWTSK` | 5,069 |
 | `HigherToposTheory` | 4,383 |
-| `tests` | 4,262 |
+| `tests` | 4,266 |
 | `WeilConjectures` | 4,122 |
 | `Omega` | 3,709 |
 | `Tengoku` | 2,862 |

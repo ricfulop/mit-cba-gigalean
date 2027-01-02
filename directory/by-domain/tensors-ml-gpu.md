@@ -2,8 +2,8 @@
 
 GPU/PTX kernel verification, verified neural networks, autograd, tensor compilers, and tensor networks.
 
-- **Total Formal Files:** `337,641`
-- **Contributing Repositories:** `1827`
+- **Total Formal Files:** `338,879`
+- **Contributing Repositories:** `1874`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain tensors-ml-gpu`
 
 ## Contributing Repositories
@@ -13,7 +13,7 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 26,915 | 83,441 | `27113b69` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 26,860 | 228,491 | `a41915e0` |
 | [`joangorting/lean-danish-law`](../by-repo/joangorting__lean-danish-law.md) | 16,479 | 16,611 | `da4d744d` |
-| [`kumori-ai/sparebrains`](../by-repo/kumori-ai__sparebrains.md) | 9,736 | 12,711 | `78db0120` |
+| [`kumori-ai/sparebrains`](../by-repo/kumori-ai__sparebrains.md) | 9,736 | 12,711 | `a59795cb` |
 | [`opencompl/lean-mlir`](../by-repo/opencompl__lean-mlir.md) | 9,446 | 9,449 | `b8c4a771` |
 | [`tejasvi/romanoff-constant`](../by-repo/tejasvi__romanoff-constant.md) | 8,567 | 8,567 | `f3615de1` |
 | [`builtin-pb/Lachesis`](../by-repo/builtin-pb__Lachesis.md) | 7,975 | 8,650 | `b8e726c9` |
@@ -26,7 +26,7 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | [`umpolungfish/p4rakernel`](../by-repo/umpolungfish__p4rakernel.md) | 4,041 | 11,266 | `c0578b9a` |
 | [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | 3,745 | 93,940 | `0c663552` |
 | [`hongseok-yang/neural-combinatorics`](../by-repo/hongseok-yang__neural-combinatorics.md) | 3,328 | 3,907 | `98a0ad9f` |
-| [`levkropp/peanlib`](../by-repo/levkropp__peanlib.md) | 3,325 | 31,621 | `0aa3ad0a` |
+| [`levkropp/peanlib`](../by-repo/levkropp__peanlib.md) | 3,325 | 31,629 | `96c3b0f3` |
 | [`pmaronow/sk-mean-bias-palomar`](../by-repo/pmaronow__sk-mean-bias-palomar.md) | 3,263 | 4,634 | `7601a9d5` |
 | [`eth-sri/leanlean-october`](../by-repo/eth-sri__leanlean-october.md) | 3,180 | 245,521 | `70697f20` |
 
@@ -43,7 +43,7 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | `SSA` | 9,253 |
 | `lean_u3g_kernel` | 8,567 |
 | `Lachesis` | 7,975 |
-| `tests` | 7,753 |
+| `tests` | 7,754 |
 | `global` | 6,289 |
 | `formal` | 6,252 |
 | `Book` | 6,245 |
@@ -51,7 +51,7 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | `Theorems` | 4,547 |
 | `TNLean` | 4,542 |
 | `Solutions` | 4,194 |
-| `proofs` | 3,816 |
+| `proofs` | 3,819 |
 | `discussions` | 3,328 |
 
 ## Sample Indexed Modules

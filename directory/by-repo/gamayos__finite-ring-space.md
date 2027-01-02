@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/gamayos/finite-ring-space
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_date_slice`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `6f5d9552b022c473418b4e9e038796ee3db635f5`
+- **Pinned Commit (`main`):** `40da0cc56a157ce5dba15db577938cf8c646284e`
 - **Formal Proof Files:** `1,463` (out of `2,725` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gamayos__finite-ring-space.jsonl.gz` (13.7 KB)
 - **Upstream Git Size:** `181.64 MB` | **Stars:** `2` | **License:** `CC0-1.0`
@@ -44,21 +44,21 @@ python3 scripts/gigalean.py fetch gamayos/finite-ring-space --dest .cache/checko
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`docs/releases/frc-20261004/lean/web/Algebra.lean`](https://github.com/gamayos/finite-ring-space/blob/6f5d9552b022c473418b4e9e038796ee3db635f5/docs/releases/frc-20261004/lean/web/Algebra.lean)
-- `algebra`: [`docs/releases/frc-20261004/lean/web/Causality.lean`](https://github.com/gamayos/finite-ring-space/blob/6f5d9552b022c473418b4e9e038796ee3db635f5/docs/releases/frc-20261004/lean/web/Causality.lean)
-- `algebra`: [`docs/releases/frc-20261004/lean/web/Dimensions.lean`](https://github.com/gamayos/finite-ring-space/blob/6f5d9552b022c473418b4e9e038796ee3db635f5/docs/releases/frc-20261004/lean/web/Dimensions.lean)
-- `analysis`: [`docs/releases/frc-20261004/lean/web/Fourier.lean`](https://github.com/gamayos/finite-ring-space/blob/6f5d9552b022c473418b4e9e038796ee3db635f5/docs/releases/frc-20261004/lean/web/Fourier.lean)
-- `analysis`: [`docs/releases/frc-20261004/lean/web/core/Fourier.lean`](https://github.com/gamayos/finite-ring-space/blob/6f5d9552b022c473418b4e9e038796ee3db635f5/docs/releases/frc-20261004/lean/web/core/Fourier.lean)
-- `analysis`: [`docs/releases/frc-20261009/lean/web/Fourier.lean`](https://github.com/gamayos/finite-ring-space/blob/6f5d9552b022c473418b4e9e038796ee3db635f5/docs/releases/frc-20261009/lean/web/Fourier.lean)
-- `geometry-topology`: [`docs/releases/frc-20261009/lean/web/core/Keys.Projective.lean`](https://github.com/gamayos/finite-ring-space/blob/6f5d9552b022c473418b4e9e038796ee3db635f5/docs/releases/frc-20261009/lean/web/core/Keys.Projective.lean)
-- `geometry-topology`: [`docs/releases/frc-20261015/lean/web/core/Keys.Projective.lean`](https://github.com/gamayos/finite-ring-space/blob/6f5d9552b022c473418b4e9e038796ee3db635f5/docs/releases/frc-20261015/lean/web/core/Keys.Projective.lean)
-- `geometry-topology`: [`docs/releases/frc-20261017/lean/web/core/Keys.Projective.lean`](https://github.com/gamayos/finite-ring-space/blob/6f5d9552b022c473418b4e9e038796ee3db635f5/docs/releases/frc-20261017/lean/web/core/Keys.Projective.lean)
-- `information-game-theory`: [`docs/releases/frc-20261004/lean/web/Entropy.lean`](https://github.com/gamayos/finite-ring-space/blob/6f5d9552b022c473418b4e9e038796ee3db635f5/docs/releases/frc-20261004/lean/web/Entropy.lean)
-- `information-game-theory`: [`docs/releases/frc-20261004/lean/web/core/Entropy.lean`](https://github.com/gamayos/finite-ring-space/blob/6f5d9552b022c473418b4e9e038796ee3db635f5/docs/releases/frc-20261004/lean/web/core/Entropy.lean)
-- `information-game-theory`: [`docs/releases/frc-20261009/lean/web/Entropy.lean`](https://github.com/gamayos/finite-ring-space/blob/6f5d9552b022c473418b4e9e038796ee3db635f5/docs/releases/frc-20261009/lean/web/Entropy.lean)
-- `linear-representation`: [`docs/releases/frc-20261004/lean/web/Representation.lean`](https://github.com/gamayos/finite-ring-space/blob/6f5d9552b022c473418b4e9e038796ee3db635f5/docs/releases/frc-20261004/lean/web/Representation.lean)
-- `linear-representation`: [`docs/releases/frc-20261004/lean/web/core/Representation.lean`](https://github.com/gamayos/finite-ring-space/blob/6f5d9552b022c473418b4e9e038796ee3db635f5/docs/releases/frc-20261004/lean/web/core/Representation.lean)
-- `linear-representation`: [`docs/releases/frc-20261009/lean/web/Representation.lean`](https://github.com/gamayos/finite-ring-space/blob/6f5d9552b022c473418b4e9e038796ee3db635f5/docs/releases/frc-20261009/lean/web/Representation.lean)
-- `logic-foundations`: [`docs/releases/frc-20261004/lean/web/Godel.lean`](https://github.com/gamayos/finite-ring-space/blob/6f5d9552b022c473418b4e9e038796ee3db635f5/docs/releases/frc-20261004/lean/web/Godel.lean)
-- `logic-foundations`: [`docs/releases/frc-20261004/lean/web/core/Godel.lean`](https://github.com/gamayos/finite-ring-space/blob/6f5d9552b022c473418b4e9e038796ee3db635f5/docs/releases/frc-20261004/lean/web/core/Godel.lean)
-- `logic-foundations`: [`docs/releases/frc-20261009/lean/web/Godel.lean`](https://github.com/gamayos/finite-ring-space/blob/6f5d9552b022c473418b4e9e038796ee3db635f5/docs/releases/frc-20261009/lean/web/Godel.lean)
+- `algebra`: [`docs/releases/frc-20261004/lean/web/Algebra.lean`](https://github.com/gamayos/finite-ring-space/blob/40da0cc56a157ce5dba15db577938cf8c646284e/docs/releases/frc-20261004/lean/web/Algebra.lean)
+- `algebra`: [`docs/releases/frc-20261004/lean/web/Causality.lean`](https://github.com/gamayos/finite-ring-space/blob/40da0cc56a157ce5dba15db577938cf8c646284e/docs/releases/frc-20261004/lean/web/Causality.lean)
+- `algebra`: [`docs/releases/frc-20261004/lean/web/Dimensions.lean`](https://github.com/gamayos/finite-ring-space/blob/40da0cc56a157ce5dba15db577938cf8c646284e/docs/releases/frc-20261004/lean/web/Dimensions.lean)
+- `analysis`: [`docs/releases/frc-20261004/lean/web/Fourier.lean`](https://github.com/gamayos/finite-ring-space/blob/40da0cc56a157ce5dba15db577938cf8c646284e/docs/releases/frc-20261004/lean/web/Fourier.lean)
+- `analysis`: [`docs/releases/frc-20261004/lean/web/core/Fourier.lean`](https://github.com/gamayos/finite-ring-space/blob/40da0cc56a157ce5dba15db577938cf8c646284e/docs/releases/frc-20261004/lean/web/core/Fourier.lean)
+- `analysis`: [`docs/releases/frc-20261009/lean/web/Fourier.lean`](https://github.com/gamayos/finite-ring-space/blob/40da0cc56a157ce5dba15db577938cf8c646284e/docs/releases/frc-20261009/lean/web/Fourier.lean)
+- `geometry-topology`: [`docs/releases/frc-20261009/lean/web/core/Keys.Projective.lean`](https://github.com/gamayos/finite-ring-space/blob/40da0cc56a157ce5dba15db577938cf8c646284e/docs/releases/frc-20261009/lean/web/core/Keys.Projective.lean)
+- `geometry-topology`: [`docs/releases/frc-20261015/lean/web/core/Keys.Projective.lean`](https://github.com/gamayos/finite-ring-space/blob/40da0cc56a157ce5dba15db577938cf8c646284e/docs/releases/frc-20261015/lean/web/core/Keys.Projective.lean)
+- `geometry-topology`: [`docs/releases/frc-20261017/lean/web/core/Keys.Projective.lean`](https://github.com/gamayos/finite-ring-space/blob/40da0cc56a157ce5dba15db577938cf8c646284e/docs/releases/frc-20261017/lean/web/core/Keys.Projective.lean)
+- `information-game-theory`: [`docs/releases/frc-20261004/lean/web/Entropy.lean`](https://github.com/gamayos/finite-ring-space/blob/40da0cc56a157ce5dba15db577938cf8c646284e/docs/releases/frc-20261004/lean/web/Entropy.lean)
+- `information-game-theory`: [`docs/releases/frc-20261004/lean/web/core/Entropy.lean`](https://github.com/gamayos/finite-ring-space/blob/40da0cc56a157ce5dba15db577938cf8c646284e/docs/releases/frc-20261004/lean/web/core/Entropy.lean)
+- `information-game-theory`: [`docs/releases/frc-20261009/lean/web/Entropy.lean`](https://github.com/gamayos/finite-ring-space/blob/40da0cc56a157ce5dba15db577938cf8c646284e/docs/releases/frc-20261009/lean/web/Entropy.lean)
+- `linear-representation`: [`docs/releases/frc-20261004/lean/web/Representation.lean`](https://github.com/gamayos/finite-ring-space/blob/40da0cc56a157ce5dba15db577938cf8c646284e/docs/releases/frc-20261004/lean/web/Representation.lean)
+- `linear-representation`: [`docs/releases/frc-20261004/lean/web/core/Representation.lean`](https://github.com/gamayos/finite-ring-space/blob/40da0cc56a157ce5dba15db577938cf8c646284e/docs/releases/frc-20261004/lean/web/core/Representation.lean)
+- `linear-representation`: [`docs/releases/frc-20261009/lean/web/Representation.lean`](https://github.com/gamayos/finite-ring-space/blob/40da0cc56a157ce5dba15db577938cf8c646284e/docs/releases/frc-20261009/lean/web/Representation.lean)
+- `logic-foundations`: [`docs/releases/frc-20261004/lean/web/Godel.lean`](https://github.com/gamayos/finite-ring-space/blob/40da0cc56a157ce5dba15db577938cf8c646284e/docs/releases/frc-20261004/lean/web/Godel.lean)
+- `logic-foundations`: [`docs/releases/frc-20261004/lean/web/core/Godel.lean`](https://github.com/gamayos/finite-ring-space/blob/40da0cc56a157ce5dba15db577938cf8c646284e/docs/releases/frc-20261004/lean/web/core/Godel.lean)
+- `logic-foundations`: [`docs/releases/frc-20261009/lean/web/Godel.lean`](https://github.com/gamayos/finite-ring-space/blob/40da0cc56a157ce5dba15db577938cf8c646284e/docs/releases/frc-20261009/lean/web/Godel.lean)

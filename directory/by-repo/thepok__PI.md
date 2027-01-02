@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/thepok/PI
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `46ebb0f190bcfa369b24f860bea526cc9909c7a8`
+- **Pinned Commit (`main`):** `ed4d195faadc4c475a1f5003656ae5c56901d2fd`
 - **Formal Proof Files:** `404` (out of `1,578` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/thepok__PI.jsonl.gz` (8.2 KB)
 - **Upstream Git Size:** `54.53 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2027-01-02T10:52:26Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2027-01-02T13:54:59Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -54,21 +54,21 @@ python3 scripts/gigalean.py fetch thepok/PI --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`TheoryLib/PiLongLagBlockCollisionDecay/T60T60DefectLaurentPolynomial.lean`](https://github.com/thepok/PI/blob/46ebb0f190bcfa369b24f860bea526cc9909c7a8/TheoryLib/PiLongLagBlockCollisionDecay/T60T60DefectLaurentPolynomial.lean)
-- `algebra`: [`TheoryLib/PiQuantitativeBlockHitting/T130T130BoundaryNonzeroCoefficientAlgebra.lean`](https://github.com/thepok/PI/blob/46ebb0f190bcfa369b24f860bea526cc9909c7a8/TheoryLib/PiQuantitativeBlockHitting/T130T130BoundaryNonzeroCoefficientAlgebra.lean)
-- `analysis`: [`TheoryLib/PiDecimalFactorComplexity/T10PiWeightedFourierReduction.lean`](https://github.com/thepok/PI/blob/46ebb0f190bcfa369b24f860bea526cc9909c7a8/TheoryLib/PiDecimalFactorComplexity/T10PiWeightedFourierReduction.lean)
-- `analysis`: [`TheoryLib/PiLongLagBlockCollisionDecay/T12T12ScaleMatchedSpectralFrontier.lean`](https://github.com/thepok/PI/blob/46ebb0f190bcfa369b24f860bea526cc9909c7a8/TheoryLib/PiLongLagBlockCollisionDecay/T12T12ScaleMatchedSpectralFrontier.lean)
-- `analysis`: [`TheoryLib/PiLongLagBlockCollisionDecay/T8T8SpectralLongLagReduction.lean`](https://github.com/thepok/PI/blob/46ebb0f190bcfa369b24f860bea526cc9909c7a8/TheoryLib/PiLongLagBlockCollisionDecay/T8T8SpectralLongLagReduction.lean)
-- `combinatorics`: [`TheoryLib/PiLongLagBlockCollisionDecay/T34T34CancellingRepunitIncidence.lean`](https://github.com/thepok/PI/blob/46ebb0f190bcfa369b24f860bea526cc9909c7a8/TheoryLib/PiLongLagBlockCollisionDecay/T34T34CancellingRepunitIncidence.lean)
-- `combinatorics`: [`TheoryLib/PiLongLagBlockCollisionDecay/T49T49PrimitiveIncidenceAssembly.lean`](https://github.com/thepok/PI/blob/46ebb0f190bcfa369b24f860bea526cc9909c7a8/TheoryLib/PiLongLagBlockCollisionDecay/T49T49PrimitiveIncidenceAssembly.lean)
-- `computer-science-verification`: [`TheoryLib/PiPositiveLowerBlockDensity/T14T14PrefixAutomatonCertificates.lean`](https://github.com/thepok/PI/blob/46ebb0f190bcfa369b24f860bea526cc9909c7a8/TheoryLib/PiPositiveLowerBlockDensity/T14T14PrefixAutomatonCertificates.lean)
-- `computer-science-verification`: [`TheoryLib/Shared/DigitAutomata/T12T12CyclicWindowCertificates.lean`](https://github.com/thepok/PI/blob/46ebb0f190bcfa369b24f860bea526cc9909c7a8/TheoryLib/Shared/DigitAutomata/T12T12CyclicWindowCertificates.lean)
-- `computer-science-verification`: [`TheoryLib/Shared/DigitAutomata/T24T24ActivePrefixAutomaton.lean`](https://github.com/thepok/PI/blob/46ebb0f190bcfa369b24f860bea526cc9909c7a8/TheoryLib/Shared/DigitAutomata/T24T24ActivePrefixAutomaton.lean)
-- `formalized-papers-general`: [`TheoryLib.lean`](https://github.com/thepok/PI/blob/46ebb0f190bcfa369b24f860bea526cc9909c7a8/TheoryLib.lean)
-- `formalized-papers-general`: [`TheoryLib/PiDecimalFactorComplexity/T1DecimalFactorComplexity.lean`](https://github.com/thepok/PI/blob/46ebb0f190bcfa369b24f860bea526cc9909c7a8/TheoryLib/PiDecimalFactorComplexity/T1DecimalFactorComplexity.lean)
-- `formalized-papers-general`: [`TheoryLib/PiDecimalFactorComplexity/T3RightExtensionBranching.lean`](https://github.com/thepok/PI/blob/46ebb0f190bcfa369b24f860bea526cc9909c7a8/TheoryLib/PiDecimalFactorComplexity/T3RightExtensionBranching.lean)
-- `information-game-theory`: [`TheoryLib/PiDigits/T32FactorEntropyObstruction.lean`](https://github.com/thepok/PI/blob/46ebb0f190bcfa369b24f860bea526cc9909c7a8/TheoryLib/PiDigits/T32FactorEntropyObstruction.lean)
-- `information-game-theory`: [`TheoryLib/PiDigits/T33RecurrentAlphabetEntropy.lean`](https://github.com/thepok/PI/blob/46ebb0f190bcfa369b24f860bea526cc9909c7a8/TheoryLib/PiDigits/T33RecurrentAlphabetEntropy.lean)
-- `information-game-theory`: [`TheoryLib/PiPositiveDecimalFactorEntropy/T10T10ScaleAdaptiveOrbitFourier.lean`](https://github.com/thepok/PI/blob/46ebb0f190bcfa369b24f860bea526cc9909c7a8/TheoryLib/PiPositiveDecimalFactorEntropy/T10T10ScaleAdaptiveOrbitFourier.lean)
-- `linear-representation`: [`TheoryLib/PiDigits/T26WeylCancellationV1.lean`](https://github.com/thepok/PI/blob/46ebb0f190bcfa369b24f860bea526cc9909c7a8/TheoryLib/PiDigits/T26WeylCancellationV1.lean)
-- `logic-foundations`: [`TheoryLib/PiQuantitativeBlockHitting/T40T40MachinLocalForcing.lean`](https://github.com/thepok/PI/blob/46ebb0f190bcfa369b24f860bea526cc9909c7a8/TheoryLib/PiQuantitativeBlockHitting/T40T40MachinLocalForcing.lean)
+- `algebra`: [`TheoryLib/PiLongLagBlockCollisionDecay/T60T60DefectLaurentPolynomial.lean`](https://github.com/thepok/PI/blob/ed4d195faadc4c475a1f5003656ae5c56901d2fd/TheoryLib/PiLongLagBlockCollisionDecay/T60T60DefectLaurentPolynomial.lean)
+- `algebra`: [`TheoryLib/PiQuantitativeBlockHitting/T130T130BoundaryNonzeroCoefficientAlgebra.lean`](https://github.com/thepok/PI/blob/ed4d195faadc4c475a1f5003656ae5c56901d2fd/TheoryLib/PiQuantitativeBlockHitting/T130T130BoundaryNonzeroCoefficientAlgebra.lean)
+- `analysis`: [`TheoryLib/PiDecimalFactorComplexity/T10PiWeightedFourierReduction.lean`](https://github.com/thepok/PI/blob/ed4d195faadc4c475a1f5003656ae5c56901d2fd/TheoryLib/PiDecimalFactorComplexity/T10PiWeightedFourierReduction.lean)
+- `analysis`: [`TheoryLib/PiLongLagBlockCollisionDecay/T12T12ScaleMatchedSpectralFrontier.lean`](https://github.com/thepok/PI/blob/ed4d195faadc4c475a1f5003656ae5c56901d2fd/TheoryLib/PiLongLagBlockCollisionDecay/T12T12ScaleMatchedSpectralFrontier.lean)
+- `analysis`: [`TheoryLib/PiLongLagBlockCollisionDecay/T8T8SpectralLongLagReduction.lean`](https://github.com/thepok/PI/blob/ed4d195faadc4c475a1f5003656ae5c56901d2fd/TheoryLib/PiLongLagBlockCollisionDecay/T8T8SpectralLongLagReduction.lean)
+- `combinatorics`: [`TheoryLib/PiLongLagBlockCollisionDecay/T34T34CancellingRepunitIncidence.lean`](https://github.com/thepok/PI/blob/ed4d195faadc4c475a1f5003656ae5c56901d2fd/TheoryLib/PiLongLagBlockCollisionDecay/T34T34CancellingRepunitIncidence.lean)
+- `combinatorics`: [`TheoryLib/PiLongLagBlockCollisionDecay/T49T49PrimitiveIncidenceAssembly.lean`](https://github.com/thepok/PI/blob/ed4d195faadc4c475a1f5003656ae5c56901d2fd/TheoryLib/PiLongLagBlockCollisionDecay/T49T49PrimitiveIncidenceAssembly.lean)
+- `computer-science-verification`: [`TheoryLib/PiPositiveLowerBlockDensity/T14T14PrefixAutomatonCertificates.lean`](https://github.com/thepok/PI/blob/ed4d195faadc4c475a1f5003656ae5c56901d2fd/TheoryLib/PiPositiveLowerBlockDensity/T14T14PrefixAutomatonCertificates.lean)
+- `computer-science-verification`: [`TheoryLib/Shared/DigitAutomata/T12T12CyclicWindowCertificates.lean`](https://github.com/thepok/PI/blob/ed4d195faadc4c475a1f5003656ae5c56901d2fd/TheoryLib/Shared/DigitAutomata/T12T12CyclicWindowCertificates.lean)
+- `computer-science-verification`: [`TheoryLib/Shared/DigitAutomata/T24T24ActivePrefixAutomaton.lean`](https://github.com/thepok/PI/blob/ed4d195faadc4c475a1f5003656ae5c56901d2fd/TheoryLib/Shared/DigitAutomata/T24T24ActivePrefixAutomaton.lean)
+- `formalized-papers-general`: [`TheoryLib.lean`](https://github.com/thepok/PI/blob/ed4d195faadc4c475a1f5003656ae5c56901d2fd/TheoryLib.lean)
+- `formalized-papers-general`: [`TheoryLib/PiDecimalFactorComplexity/T1DecimalFactorComplexity.lean`](https://github.com/thepok/PI/blob/ed4d195faadc4c475a1f5003656ae5c56901d2fd/TheoryLib/PiDecimalFactorComplexity/T1DecimalFactorComplexity.lean)
+- `formalized-papers-general`: [`TheoryLib/PiDecimalFactorComplexity/T3RightExtensionBranching.lean`](https://github.com/thepok/PI/blob/ed4d195faadc4c475a1f5003656ae5c56901d2fd/TheoryLib/PiDecimalFactorComplexity/T3RightExtensionBranching.lean)
+- `information-game-theory`: [`TheoryLib/PiDigits/T32FactorEntropyObstruction.lean`](https://github.com/thepok/PI/blob/ed4d195faadc4c475a1f5003656ae5c56901d2fd/TheoryLib/PiDigits/T32FactorEntropyObstruction.lean)
+- `information-game-theory`: [`TheoryLib/PiDigits/T33RecurrentAlphabetEntropy.lean`](https://github.com/thepok/PI/blob/ed4d195faadc4c475a1f5003656ae5c56901d2fd/TheoryLib/PiDigits/T33RecurrentAlphabetEntropy.lean)
+- `information-game-theory`: [`TheoryLib/PiPositiveDecimalFactorEntropy/T10T10ScaleAdaptiveOrbitFourier.lean`](https://github.com/thepok/PI/blob/ed4d195faadc4c475a1f5003656ae5c56901d2fd/TheoryLib/PiPositiveDecimalFactorEntropy/T10T10ScaleAdaptiveOrbitFourier.lean)
+- `linear-representation`: [`TheoryLib/PiDigits/T26WeylCancellationV1.lean`](https://github.com/thepok/PI/blob/ed4d195faadc4c475a1f5003656ae5c56901d2fd/TheoryLib/PiDigits/T26WeylCancellationV1.lean)
+- `logic-foundations`: [`TheoryLib/PiQuantitativeBlockHitting/T40T40MachinLocalForcing.lean`](https://github.com/thepok/PI/blob/ed4d195faadc4c475a1f5003656ae5c56901d2fd/TheoryLib/PiQuantitativeBlockHitting/T40T40MachinLocalForcing.lean)

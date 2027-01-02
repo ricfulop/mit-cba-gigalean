@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1b4e2e4ac3b096f7857fb1710693bc8453eae00e`
 - **Formal Proof Files:** `1,239` (out of `1,512` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/az9713__torchlean-demo.jsonl.gz` (15.4 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `48.85 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-08-27T20:10:27Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

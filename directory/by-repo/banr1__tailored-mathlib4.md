@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ef368bddeaaad0937e31d8a7b1d5e9aab43aa62b`
 - **Formal Proof Files:** `9,353` (out of `9,558` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/banr1__tailored-mathlib4.jsonl.gz` (110.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `289.63 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2027-01-01T11:04:33Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

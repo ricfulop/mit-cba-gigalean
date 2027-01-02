@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `8,076` (out of `8,412` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mizar__PseudoPrimeLean.jsonl.gz` (83.0 KB)
 - **Upstream Git Size:** `109.21 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-01T16:53:28Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T13:59:36Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/siddhartha-gadgil/PastaLean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `6da9f7f047f7166063a66eccd41172030582e26a`
-- **Formal Proof Files:** `1,522` (out of `4,337` total files; `truncated: false`)
+- **Pinned Commit (`master`):** `79ff9620603d6869fc7ee049ba2091ea96d9ee0f`
+- **Formal Proof Files:** `1,525` (out of `4,341` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/siddhartha-gadgil__PastaLean.jsonl.gz` (20.1 KB)
-- **Upstream Git Size:** `10.38 MB` | **Stars:** `35` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2027-01-01T11:24:37Z`
+- **Upstream Git Size:** `10.47 MB` | **Stars:** `35` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2027-01-02T13:26:41Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch siddhartha-gadgil/PastaLean --dest .cache/chec
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 1,421 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 1,424 |
 | [`number-theory`](../by-domain/number-theory.md) | 18 |
 | [`algebra`](../by-domain/algebra.md) | 14 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 12 |
@@ -38,8 +38,8 @@ python3 scripts/gigalean.py fetch siddhartha-gadgil/PastaLean --dest .cache/chec
 | Domain | Subarea | Files |
 |---|---|---:|
 | `formalized-papers-general` | `PastaBench` | 877 |
-| `formalized-papers-general` | `example_scripts` | 171 |
-| `formalized-papers-general` | `PastaLean` | 130 |
+| `formalized-papers-general` | `example_scripts` | 170 |
+| `formalized-papers-general` | `PastaLean` | 134 |
 | `formalized-papers-general` | `docs` | 72 |
 | `formalized-papers-general` | `Libraries` | 71 |
 | `formalized-papers-general` | `PALC` | 43 |
@@ -60,21 +60,21 @@ python3 scripts/gigalean.py fetch siddhartha-gadgil/PastaLean --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Libraries/numpy/LinearAlgebra.lean`](https://github.com/siddhartha-gadgil/PastaLean/blob/6da9f7f047f7166063a66eccd41172030582e26a/Libraries/numpy/LinearAlgebra.lean)
-- `algebra`: [`Libraries/pandas/GroupBy.lean`](https://github.com/siddhartha-gadgil/PastaLean/blob/6da9f7f047f7166063a66eccd41172030582e26a/Libraries/pandas/GroupBy.lean)
-- `algebra`: [`PastaBench/humaneval/DoAlgebra/Generated.lean`](https://github.com/siddhartha-gadgil/PastaLean/blob/6da9f7f047f7166063a66eccd41172030582e26a/PastaBench/humaneval/DoAlgebra/Generated.lean)
-- `algebraic-geometry`: [`PastaBench/humaneval/GreatestCommonDivisor/Generated.lean`](https://github.com/siddhartha-gadgil/PastaLean/blob/6da9f7f047f7166063a66eccd41172030582e26a/PastaBench/humaneval/GreatestCommonDivisor/Generated.lean)
-- `algebraic-geometry`: [`PastaBench/humaneval/GreatestCommonDivisor/Proofs.lean`](https://github.com/siddhartha-gadgil/PastaLean/blob/6da9f7f047f7166063a66eccd41172030582e26a/PastaBench/humaneval/GreatestCommonDivisor/Proofs.lean)
-- `algebraic-geometry`: [`PastaBench/humaneval/LargestDivisor/Generated.lean`](https://github.com/siddhartha-gadgil/PastaLean/blob/6da9f7f047f7166063a66eccd41172030582e26a/PastaBench/humaneval/LargestDivisor/Generated.lean)
-- `analysis`: [`Libraries/operator/Mapping.lean`](https://github.com/siddhartha-gadgil/PastaLean/blob/6da9f7f047f7166063a66eccd41172030582e26a/Libraries/operator/Mapping.lean)
-- `analysis`: [`Libraries/operator/OperatorDef.lean`](https://github.com/siddhartha-gadgil/PastaLean/blob/6da9f7f047f7166063a66eccd41172030582e26a/Libraries/operator/OperatorDef.lean)
-- `analysis`: [`example_scripts/commands/class_operator_effects.lean`](https://github.com/siddhartha-gadgil/PastaLean/blob/6da9f7f047f7166063a66eccd41172030582e26a/example_scripts/commands/class_operator_effects.lean)
-- `category-theory`: [`PastaLean/PyAPI/Heap/Monad.lean`](https://github.com/siddhartha-gadgil/PastaLean/blob/6da9f7f047f7166063a66eccd41172030582e26a/PastaLean/PyAPI/Heap/Monad.lean)
-- `combinatorics`: [`PALC/TypeInfer/TestLattice.lean`](https://github.com/siddhartha-gadgil/PastaLean/blob/6da9f7f047f7166063a66eccd41172030582e26a/PALC/TypeInfer/TestLattice.lean)
-- `combinatorics`: [`PastaBench/leetcode/BuildArrayFromPermutation/Generated.lean`](https://github.com/siddhartha-gadgil/PastaLean/blob/6da9f7f047f7166063a66eccd41172030582e26a/PastaBench/leetcode/BuildArrayFromPermutation/Generated.lean)
-- `combinatorics`: [`PastaBench/leetcode/BuildArrayFromPermutation/Proofs.lean`](https://github.com/siddhartha-gadgil/PastaLean/blob/6da9f7f047f7166063a66eccd41172030582e26a/PastaBench/leetcode/BuildArrayFromPermutation/Proofs.lean)
-- `computer-science-verification`: [`Libraries/re/Parser.lean`](https://github.com/siddhartha-gadgil/PastaLean/blob/6da9f7f047f7166063a66eccd41172030582e26a/Libraries/re/Parser.lean)
-- `computer-science-verification`: [`PastaBench/leetcode/GoalParserInterpretation/Generated.lean`](https://github.com/siddhartha-gadgil/PastaLean/blob/6da9f7f047f7166063a66eccd41172030582e26a/PastaBench/leetcode/GoalParserInterpretation/Generated.lean)
-- `computer-science-verification`: [`PastaBench/leetcode/GoalParserInterpretation/Proofs.lean`](https://github.com/siddhartha-gadgil/PastaLean/blob/6da9f7f047f7166063a66eccd41172030582e26a/PastaBench/leetcode/GoalParserInterpretation/Proofs.lean)
-- `formalized-papers-general`: [`FFI/Nerodia/PastaFFI.lean`](https://github.com/siddhartha-gadgil/PastaLean/blob/6da9f7f047f7166063a66eccd41172030582e26a/FFI/Nerodia/PastaFFI.lean)
-- `formalized-papers-general`: [`FFI/Nerodia/PastaFFI/Bridge.lean`](https://github.com/siddhartha-gadgil/PastaLean/blob/6da9f7f047f7166063a66eccd41172030582e26a/FFI/Nerodia/PastaFFI/Bridge.lean)
+- `algebra`: [`Libraries/numpy/LinearAlgebra.lean`](https://github.com/siddhartha-gadgil/PastaLean/blob/79ff9620603d6869fc7ee049ba2091ea96d9ee0f/Libraries/numpy/LinearAlgebra.lean)
+- `algebra`: [`Libraries/pandas/GroupBy.lean`](https://github.com/siddhartha-gadgil/PastaLean/blob/79ff9620603d6869fc7ee049ba2091ea96d9ee0f/Libraries/pandas/GroupBy.lean)
+- `algebra`: [`PastaBench/humaneval/DoAlgebra/Generated.lean`](https://github.com/siddhartha-gadgil/PastaLean/blob/79ff9620603d6869fc7ee049ba2091ea96d9ee0f/PastaBench/humaneval/DoAlgebra/Generated.lean)
+- `algebraic-geometry`: [`PastaBench/humaneval/GreatestCommonDivisor/Generated.lean`](https://github.com/siddhartha-gadgil/PastaLean/blob/79ff9620603d6869fc7ee049ba2091ea96d9ee0f/PastaBench/humaneval/GreatestCommonDivisor/Generated.lean)
+- `algebraic-geometry`: [`PastaBench/humaneval/GreatestCommonDivisor/Proofs.lean`](https://github.com/siddhartha-gadgil/PastaLean/blob/79ff9620603d6869fc7ee049ba2091ea96d9ee0f/PastaBench/humaneval/GreatestCommonDivisor/Proofs.lean)
+- `algebraic-geometry`: [`PastaBench/humaneval/LargestDivisor/Generated.lean`](https://github.com/siddhartha-gadgil/PastaLean/blob/79ff9620603d6869fc7ee049ba2091ea96d9ee0f/PastaBench/humaneval/LargestDivisor/Generated.lean)
+- `analysis`: [`Libraries/operator/Mapping.lean`](https://github.com/siddhartha-gadgil/PastaLean/blob/79ff9620603d6869fc7ee049ba2091ea96d9ee0f/Libraries/operator/Mapping.lean)
+- `analysis`: [`Libraries/operator/OperatorDef.lean`](https://github.com/siddhartha-gadgil/PastaLean/blob/79ff9620603d6869fc7ee049ba2091ea96d9ee0f/Libraries/operator/OperatorDef.lean)
+- `analysis`: [`example_scripts/commands/class_operator_effects.lean`](https://github.com/siddhartha-gadgil/PastaLean/blob/79ff9620603d6869fc7ee049ba2091ea96d9ee0f/example_scripts/commands/class_operator_effects.lean)
+- `category-theory`: [`PastaLean/PyAPI/Heap/Monad.lean`](https://github.com/siddhartha-gadgil/PastaLean/blob/79ff9620603d6869fc7ee049ba2091ea96d9ee0f/PastaLean/PyAPI/Heap/Monad.lean)
+- `combinatorics`: [`PALC/TypeInfer/TestLattice.lean`](https://github.com/siddhartha-gadgil/PastaLean/blob/79ff9620603d6869fc7ee049ba2091ea96d9ee0f/PALC/TypeInfer/TestLattice.lean)
+- `combinatorics`: [`PastaBench/leetcode/BuildArrayFromPermutation/Generated.lean`](https://github.com/siddhartha-gadgil/PastaLean/blob/79ff9620603d6869fc7ee049ba2091ea96d9ee0f/PastaBench/leetcode/BuildArrayFromPermutation/Generated.lean)
+- `combinatorics`: [`PastaBench/leetcode/BuildArrayFromPermutation/Proofs.lean`](https://github.com/siddhartha-gadgil/PastaLean/blob/79ff9620603d6869fc7ee049ba2091ea96d9ee0f/PastaBench/leetcode/BuildArrayFromPermutation/Proofs.lean)
+- `computer-science-verification`: [`Libraries/re/Parser.lean`](https://github.com/siddhartha-gadgil/PastaLean/blob/79ff9620603d6869fc7ee049ba2091ea96d9ee0f/Libraries/re/Parser.lean)
+- `computer-science-verification`: [`PastaBench/leetcode/GoalParserInterpretation/Generated.lean`](https://github.com/siddhartha-gadgil/PastaLean/blob/79ff9620603d6869fc7ee049ba2091ea96d9ee0f/PastaBench/leetcode/GoalParserInterpretation/Generated.lean)
+- `computer-science-verification`: [`PastaBench/leetcode/GoalParserInterpretation/Proofs.lean`](https://github.com/siddhartha-gadgil/PastaLean/blob/79ff9620603d6869fc7ee049ba2091ea96d9ee0f/PastaBench/leetcode/GoalParserInterpretation/Proofs.lean)
+- `formalized-papers-general`: [`FFI/Nerodia/PastaFFI.lean`](https://github.com/siddhartha-gadgil/PastaLean/blob/79ff9620603d6869fc7ee049ba2091ea96d9ee0f/FFI/Nerodia/PastaFFI.lean)
+- `formalized-papers-general`: [`FFI/Nerodia/PastaFFI/Bridge.lean`](https://github.com/siddhartha-gadgil/PastaLean/blob/79ff9620603d6869fc7ee049ba2091ea96d9ee0f/FFI/Nerodia/PastaFFI/Bridge.lean)

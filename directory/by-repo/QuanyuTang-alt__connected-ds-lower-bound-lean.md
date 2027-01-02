@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/QuanyuTang-alt/connected-ds-lower-bound-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `920e2325f9134da169a33c031add2d7dfabef959`
+- **Pinned Commit (`main`):** `249298c4ed46ca9f6c7637c54a41ec02a6da4456`
 - **Formal Proof Files:** `519` (out of `544` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/QuanyuTang-alt__connected-ds-lower-bound-lean.jsonl.gz` (5.1 KB)
 - **Upstream Git Size:** `679.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
@@ -54,21 +54,21 @@ python3 scripts/gigalean.py fetch QuanyuTang-alt/connected-ds-lower-bound-lean -
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`ConnectedDS/EveryField.lean`](https://github.com/QuanyuTang-alt/connected-ds-lower-bound-lean/blob/920e2325f9134da169a33c031add2d7dfabef959/ConnectedDS/EveryField.lean)
-- `algebra`: [`ConnectedDS/FieldTrial.lean`](https://github.com/QuanyuTang-alt/connected-ds-lower-bound-lean/blob/920e2325f9134da169a33c031add2d7dfabef959/ConnectedDS/FieldTrial.lean)
-- `algebraic-geometry`: [`ConnectedDS/DivisorCount.lean`](https://github.com/QuanyuTang-alt/connected-ds-lower-bound-lean/blob/920e2325f9134da169a33c031add2d7dfabef959/ConnectedDS/DivisorCount.lean)
-- `algebraic-geometry`: [`ConnectedDS/SchemeSize.lean`](https://github.com/QuanyuTang-alt/connected-ds-lower-bound-lean/blob/920e2325f9134da169a33c031add2d7dfabef959/ConnectedDS/SchemeSize.lean)
-- `algebraic-geometry`: [`ConnectedDS/WordScheme.lean`](https://github.com/QuanyuTang-alt/connected-ds-lower-bound-lean/blob/920e2325f9134da169a33c031add2d7dfabef959/ConnectedDS/WordScheme.lean)
-- `analysis`: [`ConnectedDS/CellWave.lean`](https://github.com/QuanyuTang-alt/connected-ds-lower-bound-lean/blob/920e2325f9134da169a33c031add2d7dfabef959/ConnectedDS/CellWave.lean)
-- `analysis`: [`ConnectedDS/SpectralBound.lean`](https://github.com/QuanyuTang-alt/connected-ds-lower-bound-lean/blob/920e2325f9134da169a33c031add2d7dfabef959/ConnectedDS/SpectralBound.lean)
-- `analysis`: [`ConnectedDS/SpectralRank.lean`](https://github.com/QuanyuTang-alt/connected-ds-lower-bound-lean/blob/920e2325f9134da169a33c031add2d7dfabef959/ConnectedDS/SpectralRank.lean)
-- `combinatorics`: [`Challenge.lean`](https://github.com/QuanyuTang-alt/connected-ds-lower-bound-lean/blob/920e2325f9134da169a33c031add2d7dfabef959/Challenge.lean)
-- `combinatorics`: [`ConnectedDS.lean`](https://github.com/QuanyuTang-alt/connected-ds-lower-bound-lean/blob/920e2325f9134da169a33c031add2d7dfabef959/ConnectedDS.lean)
-- `combinatorics`: [`ConnectedDS/Accepted.lean`](https://github.com/QuanyuTang-alt/connected-ds-lower-bound-lean/blob/920e2325f9134da169a33c031add2d7dfabef959/ConnectedDS/Accepted.lean)
-- `computer-science-verification`: [`ConnectedDS/Compression.lean`](https://github.com/QuanyuTang-alt/connected-ds-lower-bound-lean/blob/920e2325f9134da169a33c031add2d7dfabef959/ConnectedDS/Compression.lean)
-- `computer-science-verification`: [`verification/Audit.lean`](https://github.com/QuanyuTang-alt/connected-ds-lower-bound-lean/blob/920e2325f9134da169a33c031add2d7dfabef959/verification/Audit.lean)
-- `geometry-topology`: [`ConnectedDS/AffineLift.lean`](https://github.com/QuanyuTang-alt/connected-ds-lower-bound-lean/blob/920e2325f9134da169a33c031add2d7dfabef959/ConnectedDS/AffineLift.lean)
-- `geometry-topology`: [`ConnectedDS/AffineMinor.lean`](https://github.com/QuanyuTang-alt/connected-ds-lower-bound-lean/blob/920e2325f9134da169a33c031add2d7dfabef959/ConnectedDS/AffineMinor.lean)
-- `geometry-topology`: [`ConnectedDS/AffineSlice.lean`](https://github.com/QuanyuTang-alt/connected-ds-lower-bound-lean/blob/920e2325f9134da169a33c031add2d7dfabef959/ConnectedDS/AffineSlice.lean)
-- `information-game-theory`: [`ConnectedDS/EntropyBudget.lean`](https://github.com/QuanyuTang-alt/connected-ds-lower-bound-lean/blob/920e2325f9134da169a33c031add2d7dfabef959/ConnectedDS/EntropyBudget.lean)
-- `information-game-theory`: [`ConnectedDS/EntropyEstimate.lean`](https://github.com/QuanyuTang-alt/connected-ds-lower-bound-lean/blob/920e2325f9134da169a33c031add2d7dfabef959/ConnectedDS/EntropyEstimate.lean)
+- `algebra`: [`ConnectedDS/EveryField.lean`](https://github.com/QuanyuTang-alt/connected-ds-lower-bound-lean/blob/249298c4ed46ca9f6c7637c54a41ec02a6da4456/ConnectedDS/EveryField.lean)
+- `algebra`: [`ConnectedDS/FieldTrial.lean`](https://github.com/QuanyuTang-alt/connected-ds-lower-bound-lean/blob/249298c4ed46ca9f6c7637c54a41ec02a6da4456/ConnectedDS/FieldTrial.lean)
+- `algebraic-geometry`: [`ConnectedDS/DivisorCount.lean`](https://github.com/QuanyuTang-alt/connected-ds-lower-bound-lean/blob/249298c4ed46ca9f6c7637c54a41ec02a6da4456/ConnectedDS/DivisorCount.lean)
+- `algebraic-geometry`: [`ConnectedDS/SchemeSize.lean`](https://github.com/QuanyuTang-alt/connected-ds-lower-bound-lean/blob/249298c4ed46ca9f6c7637c54a41ec02a6da4456/ConnectedDS/SchemeSize.lean)
+- `algebraic-geometry`: [`ConnectedDS/WordScheme.lean`](https://github.com/QuanyuTang-alt/connected-ds-lower-bound-lean/blob/249298c4ed46ca9f6c7637c54a41ec02a6da4456/ConnectedDS/WordScheme.lean)
+- `analysis`: [`ConnectedDS/CellWave.lean`](https://github.com/QuanyuTang-alt/connected-ds-lower-bound-lean/blob/249298c4ed46ca9f6c7637c54a41ec02a6da4456/ConnectedDS/CellWave.lean)
+- `analysis`: [`ConnectedDS/SpectralBound.lean`](https://github.com/QuanyuTang-alt/connected-ds-lower-bound-lean/blob/249298c4ed46ca9f6c7637c54a41ec02a6da4456/ConnectedDS/SpectralBound.lean)
+- `analysis`: [`ConnectedDS/SpectralRank.lean`](https://github.com/QuanyuTang-alt/connected-ds-lower-bound-lean/blob/249298c4ed46ca9f6c7637c54a41ec02a6da4456/ConnectedDS/SpectralRank.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/QuanyuTang-alt/connected-ds-lower-bound-lean/blob/249298c4ed46ca9f6c7637c54a41ec02a6da4456/Challenge.lean)
+- `combinatorics`: [`ConnectedDS.lean`](https://github.com/QuanyuTang-alt/connected-ds-lower-bound-lean/blob/249298c4ed46ca9f6c7637c54a41ec02a6da4456/ConnectedDS.lean)
+- `combinatorics`: [`ConnectedDS/Accepted.lean`](https://github.com/QuanyuTang-alt/connected-ds-lower-bound-lean/blob/249298c4ed46ca9f6c7637c54a41ec02a6da4456/ConnectedDS/Accepted.lean)
+- `computer-science-verification`: [`ConnectedDS/Compression.lean`](https://github.com/QuanyuTang-alt/connected-ds-lower-bound-lean/blob/249298c4ed46ca9f6c7637c54a41ec02a6da4456/ConnectedDS/Compression.lean)
+- `computer-science-verification`: [`verification/Audit.lean`](https://github.com/QuanyuTang-alt/connected-ds-lower-bound-lean/blob/249298c4ed46ca9f6c7637c54a41ec02a6da4456/verification/Audit.lean)
+- `geometry-topology`: [`ConnectedDS/AffineLift.lean`](https://github.com/QuanyuTang-alt/connected-ds-lower-bound-lean/blob/249298c4ed46ca9f6c7637c54a41ec02a6da4456/ConnectedDS/AffineLift.lean)
+- `geometry-topology`: [`ConnectedDS/AffineMinor.lean`](https://github.com/QuanyuTang-alt/connected-ds-lower-bound-lean/blob/249298c4ed46ca9f6c7637c54a41ec02a6da4456/ConnectedDS/AffineMinor.lean)
+- `geometry-topology`: [`ConnectedDS/AffineSlice.lean`](https://github.com/QuanyuTang-alt/connected-ds-lower-bound-lean/blob/249298c4ed46ca9f6c7637c54a41ec02a6da4456/ConnectedDS/AffineSlice.lean)
+- `information-game-theory`: [`ConnectedDS/EntropyBudget.lean`](https://github.com/QuanyuTang-alt/connected-ds-lower-bound-lean/blob/249298c4ed46ca9f6c7637c54a41ec02a6da4456/ConnectedDS/EntropyBudget.lean)
+- `information-game-theory`: [`ConnectedDS/EntropyEstimate.lean`](https://github.com/QuanyuTang-alt/connected-ds-lower-bound-lean/blob/249298c4ed46ca9f6c7637c54a41ec02a6da4456/ConnectedDS/EntropyEstimate.lean)

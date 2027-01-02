@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `4e04d8e1150d2be5d043d31a22d90aaac526654fd650f808dfa3f80633d46e2e`
 - **Formal Proof Files:** `316` (out of `324` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Zhongyi-Lu__infinite-families-lean.jsonl.gz` (3.4 KB)
-- **Upstream Git Size:** `425.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Upstream Git Size:** `579.0 KB` | **Stars:** `2` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T11:11:44Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

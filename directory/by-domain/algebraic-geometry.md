@@ -2,8 +2,8 @@
 
 Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomology.
 
-- **Total Formal Files:** `418,510`
-- **Contributing Repositories:** `733`
+- **Total Formal Files:** `420,558`
+- **Contributing Repositories:** `755`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain algebraic-geometry`
 
 ## Contributing Repositories
@@ -14,7 +14,7 @@ Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomo
 | [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | 45,821 | 64,216 | `d759079e` |
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 23,024 | 38,418 | `35194a3e` |
 | [`formal-arithmetic-geometry/weil-conjectures`](../by-repo/formal-arithmetic-geometry__weil-conjectures.md) | 16,529 | 28,129 | `87f502c3` |
-| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 12,739 | 516,000 | `f13f07fc` |
+| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 12,739 | 516,000 | `9f66edc7` |
 | [`AxelHu/math-research`](../by-repo/AxelHu__math-research.md) | 8,969 | 14,287 | `de090d0e` |
 | [`latticedefect/rh-lean`](../by-repo/latticedefect__rh-lean.md) | 8,836 | 138,584 | `411a1688` |
 | [`lankp/Formalization-Project`](../by-repo/lankp__Formalization-Project.md) | 8,766 | 15,373 | `5891dc18` |
@@ -39,7 +39,7 @@ Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomo
 | `library` | 21,495 |
 | `Desingularization` | 19,910 |
 | `WeilConjectures` | 16,529 |
-| `AlgebraicGeometry` | 11,244 |
+| `AlgebraicGeometry` | 11,247 |
 | `formalization` | 8,843 |
 | `formal` | 8,577 |
 | `Nyll` | 7,807 |

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7385e46f70a886b5a5833b2055a2634f06a74929`
 - **Formal Proof Files:** `233` (out of `371` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ahmetozer27__HodgeConjecture.jsonl.gz` (5.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `13.11 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2027-01-01T11:04:29Z`
 - **Notes:** Auto-discovered via Lean Zulip (#AI authored projects).
 
 ## Agent Commands

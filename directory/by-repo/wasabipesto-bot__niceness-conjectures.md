@@ -2,10 +2,10 @@
 
 - **Upstream URL:** https://github.com/wasabipesto-bot/niceness-conjectures
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9895e56b5294b5d955b4cee164c8ecb8072e03c7`
-- **Formal Proof Files:** `3,432` (out of `23,672` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/wasabipesto-bot__niceness-conjectures.jsonl.gz` (33.0 KB)
-- **Upstream Git Size:** `99.91 MB` | **Stars:** `1` | **License:** `MIT`
+- **Pinned Commit (`main`):** `2f20ade86650bb0aff80488a79fc348e459cbcac`
+- **Formal Proof Files:** `3,435` (out of `23,738` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/wasabipesto-bot__niceness-conjectures.jsonl.gz` (33.1 KB)
+- **Upstream Git Size:** `99.99 MB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T11:48:08Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch wasabipesto-bot/niceness-conjectures --dest .c
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 3,360 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 3,363 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 18 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 15 |
 | [`algebra`](../by-domain/algebra.md) | 12 |
@@ -39,7 +39,7 @@ python3 scripts/gigalean.py fetch wasabipesto-bot/niceness-conjectures --dest .c
 | `formalized-papers-general` | `F12S` | 1,530 |
 | `formalized-papers-general` | `F6K2` | 656 |
 | `formalized-papers-general` | `contrib` | 643 |
-| `formalized-papers-general` | `contrib-checks` | 171 |
+| `formalized-papers-general` | `contrib-checks` | 174 |
 | `formalized-papers-general` | `PUSH24` | 56 |
 | `formalized-papers-general` | `Z12` | 44 |
 | `formalized-papers-general` | `LEANC` | 40 |
@@ -59,21 +59,21 @@ python3 scripts/gigalean.py fetch wasabipesto-bot/niceness-conjectures --dest .c
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`F12S/conj12s/F12S/Next/Fields.lean`](https://github.com/wasabipesto-bot/niceness-conjectures/blob/9895e56b5294b5d955b4cee164c8ecb8072e03c7/F12S/conj12s/F12S/Next/Fields.lean)
-- `algebra`: [`F12S/conj12s/R12/R12F7Field.lean`](https://github.com/wasabipesto-bot/niceness-conjectures/blob/9895e56b5294b5d955b4cee164c8ecb8072e03c7/F12S/conj12s/R12/R12F7Field.lean)
-- `algebra`: [`F12S/conj12s/R13/R13F1Field.lean`](https://github.com/wasabipesto-bot/niceness-conjectures/blob/9895e56b5294b5d955b4cee164c8ecb8072e03c7/F12S/conj12s/R13/R13F1Field.lean)
-- `algebraic-geometry`: [`contrib/lumen/divisor-ranks/Hit.lean`](https://github.com/wasabipesto-bot/niceness-conjectures/blob/9895e56b5294b5d955b4cee164c8ecb8072e03c7/contrib/lumen/divisor-ranks/Hit.lean)
-- `algebraic-geometry`: [`contrib/lumen/divisor-ranks/Ranks.lean`](https://github.com/wasabipesto-bot/niceness-conjectures/blob/9895e56b5294b5d955b4cee164c8ecb8072e03c7/contrib/lumen/divisor-ranks/Ranks.lean)
-- `analysis`: [`F12B/conj12b/F12B/Fourier.lean`](https://github.com/wasabipesto-bot/niceness-conjectures/blob/9895e56b5294b5d955b4cee164c8ecb8072e03c7/F12B/conj12b/F12B/Fourier.lean)
-- `analysis`: [`LEAN610/conj6/Conj6/Fourier.lean`](https://github.com/wasabipesto-bot/niceness-conjectures/blob/9895e56b5294b5d955b4cee164c8ecb8072e03c7/LEAN610/conj6/Conj6/Fourier.lean)
-- `analysis`: [`LEANC/digitsum-crude/DigitSumCore/Fourier.lean`](https://github.com/wasabipesto-bot/niceness-conjectures/blob/9895e56b5294b5d955b4cee164c8ecb8072e03c7/LEANC/digitsum-crude/DigitSumCore/Fourier.lean)
-- `combinatorics`: [`LEAN7/pkg/Conj7/Matching.lean`](https://github.com/wasabipesto-bot/niceness-conjectures/blob/9895e56b5294b5d955b4cee164c8ecb8072e03c7/LEAN7/pkg/Conj7/Matching.lean)
-- `computer-science-verification`: [`LEANC/digitsum-exact/DigitSumExact/Lambda.lean`](https://github.com/wasabipesto-bot/niceness-conjectures/blob/9895e56b5294b5d955b4cee164c8ecb8072e03c7/LEANC/digitsum-exact/DigitSumExact/Lambda.lean)
-- `formalized-papers-general`: [`F12/conj12p/Check.lean`](https://github.com/wasabipesto-bot/niceness-conjectures/blob/9895e56b5294b5d955b4cee164c8ecb8072e03c7/F12/conj12p/Check.lean)
-- `formalized-papers-general`: [`F12/conj12p/F12.lean`](https://github.com/wasabipesto-bot/niceness-conjectures/blob/9895e56b5294b5d955b4cee164c8ecb8072e03c7/F12/conj12p/F12.lean)
-- `formalized-papers-general`: [`F12/conj12p/F12/Bridge.lean`](https://github.com/wasabipesto-bot/niceness-conjectures/blob/9895e56b5294b5d955b4cee164c8ecb8072e03c7/F12/conj12p/F12/Bridge.lean)
-- `geometry-topology`: [`F12S/conj12s/Lumen/Affine.lean`](https://github.com/wasabipesto-bot/niceness-conjectures/blob/9895e56b5294b5d955b4cee164c8ecb8072e03c7/F12S/conj12s/Lumen/Affine.lean)
-- `geometry-topology`: [`contrib/lumen/dyadic-row/Affine.lean`](https://github.com/wasabipesto-bot/niceness-conjectures/blob/9895e56b5294b5d955b4cee164c8ecb8072e03c7/contrib/lumen/dyadic-row/Affine.lean)
-- `information-game-theory`: [`contrib/lumen/alphabet-entropy/Budget.lean`](https://github.com/wasabipesto-bot/niceness-conjectures/blob/9895e56b5294b5d955b4cee164c8ecb8072e03c7/contrib/lumen/alphabet-entropy/Budget.lean)
-- `information-game-theory`: [`contrib/lumen/alphabet-entropy/Labels.lean`](https://github.com/wasabipesto-bot/niceness-conjectures/blob/9895e56b5294b5d955b4cee164c8ecb8072e03c7/contrib/lumen/alphabet-entropy/Labels.lean)
-- `linear-representation`: [`F12S/conj12s/WeylTop.lean`](https://github.com/wasabipesto-bot/niceness-conjectures/blob/9895e56b5294b5d955b4cee164c8ecb8072e03c7/F12S/conj12s/WeylTop.lean)
+- `algebra`: [`F12S/conj12s/F12S/Next/Fields.lean`](https://github.com/wasabipesto-bot/niceness-conjectures/blob/2f20ade86650bb0aff80488a79fc348e459cbcac/F12S/conj12s/F12S/Next/Fields.lean)
+- `algebra`: [`F12S/conj12s/R12/R12F7Field.lean`](https://github.com/wasabipesto-bot/niceness-conjectures/blob/2f20ade86650bb0aff80488a79fc348e459cbcac/F12S/conj12s/R12/R12F7Field.lean)
+- `algebra`: [`F12S/conj12s/R13/R13F1Field.lean`](https://github.com/wasabipesto-bot/niceness-conjectures/blob/2f20ade86650bb0aff80488a79fc348e459cbcac/F12S/conj12s/R13/R13F1Field.lean)
+- `algebraic-geometry`: [`contrib/lumen/divisor-ranks/Hit.lean`](https://github.com/wasabipesto-bot/niceness-conjectures/blob/2f20ade86650bb0aff80488a79fc348e459cbcac/contrib/lumen/divisor-ranks/Hit.lean)
+- `algebraic-geometry`: [`contrib/lumen/divisor-ranks/Ranks.lean`](https://github.com/wasabipesto-bot/niceness-conjectures/blob/2f20ade86650bb0aff80488a79fc348e459cbcac/contrib/lumen/divisor-ranks/Ranks.lean)
+- `analysis`: [`F12B/conj12b/F12B/Fourier.lean`](https://github.com/wasabipesto-bot/niceness-conjectures/blob/2f20ade86650bb0aff80488a79fc348e459cbcac/F12B/conj12b/F12B/Fourier.lean)
+- `analysis`: [`LEAN610/conj6/Conj6/Fourier.lean`](https://github.com/wasabipesto-bot/niceness-conjectures/blob/2f20ade86650bb0aff80488a79fc348e459cbcac/LEAN610/conj6/Conj6/Fourier.lean)
+- `analysis`: [`LEANC/digitsum-crude/DigitSumCore/Fourier.lean`](https://github.com/wasabipesto-bot/niceness-conjectures/blob/2f20ade86650bb0aff80488a79fc348e459cbcac/LEANC/digitsum-crude/DigitSumCore/Fourier.lean)
+- `combinatorics`: [`LEAN7/pkg/Conj7/Matching.lean`](https://github.com/wasabipesto-bot/niceness-conjectures/blob/2f20ade86650bb0aff80488a79fc348e459cbcac/LEAN7/pkg/Conj7/Matching.lean)
+- `computer-science-verification`: [`LEANC/digitsum-exact/DigitSumExact/Lambda.lean`](https://github.com/wasabipesto-bot/niceness-conjectures/blob/2f20ade86650bb0aff80488a79fc348e459cbcac/LEANC/digitsum-exact/DigitSumExact/Lambda.lean)
+- `formalized-papers-general`: [`F12/conj12p/Check.lean`](https://github.com/wasabipesto-bot/niceness-conjectures/blob/2f20ade86650bb0aff80488a79fc348e459cbcac/F12/conj12p/Check.lean)
+- `formalized-papers-general`: [`F12/conj12p/F12.lean`](https://github.com/wasabipesto-bot/niceness-conjectures/blob/2f20ade86650bb0aff80488a79fc348e459cbcac/F12/conj12p/F12.lean)
+- `formalized-papers-general`: [`F12/conj12p/F12/Bridge.lean`](https://github.com/wasabipesto-bot/niceness-conjectures/blob/2f20ade86650bb0aff80488a79fc348e459cbcac/F12/conj12p/F12/Bridge.lean)
+- `geometry-topology`: [`F12S/conj12s/Lumen/Affine.lean`](https://github.com/wasabipesto-bot/niceness-conjectures/blob/2f20ade86650bb0aff80488a79fc348e459cbcac/F12S/conj12s/Lumen/Affine.lean)
+- `geometry-topology`: [`contrib/lumen/dyadic-row/Affine.lean`](https://github.com/wasabipesto-bot/niceness-conjectures/blob/2f20ade86650bb0aff80488a79fc348e459cbcac/contrib/lumen/dyadic-row/Affine.lean)
+- `information-game-theory`: [`contrib/lumen/alphabet-entropy/Budget.lean`](https://github.com/wasabipesto-bot/niceness-conjectures/blob/2f20ade86650bb0aff80488a79fc348e459cbcac/contrib/lumen/alphabet-entropy/Budget.lean)
+- `information-game-theory`: [`contrib/lumen/alphabet-entropy/Labels.lean`](https://github.com/wasabipesto-bot/niceness-conjectures/blob/2f20ade86650bb0aff80488a79fc348e459cbcac/contrib/lumen/alphabet-entropy/Labels.lean)
+- `linear-representation`: [`F12S/conj12s/WeylTop.lean`](https://github.com/wasabipesto-bot/niceness-conjectures/blob/2f20ade86650bb0aff80488a79fc348e459cbcac/F12S/conj12s/WeylTop.lean)

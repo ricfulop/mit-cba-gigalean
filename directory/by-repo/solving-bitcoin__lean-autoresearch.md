@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b344b78a80eac105161a75e3a02f0b0b18a8b47b`
 - **Formal Proof Files:** `327` (out of `409` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/solving-bitcoin__lean-autoresearch.jsonl.gz` (4.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.47 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-10-12T09:07:48Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

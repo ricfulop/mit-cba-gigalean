@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/QuanyuTang/three-omitted-values-palomar
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f0ca65d5c3e23af54633d6be69365b04d957d23d`
+- **Pinned Commit (`main`):** `fde65382549d2ef426269a271dbd2d79e5ae6575`
 - **Formal Proof Files:** `168` (out of `192` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/QuanyuTang__three-omitted-values-palomar.jsonl.gz` (2.7 KB)
 - **Upstream Git Size:** `698.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
@@ -44,21 +44,21 @@ python3 scripts/gigalean.py fetch QuanyuTang/three-omitted-values-palomar --dest
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebraic-geometry`: [`Theorem12Proof/DivisorPositivity.lean`](https://github.com/QuanyuTang/three-omitted-values-palomar/blob/f0ca65d5c3e23af54633d6be69365b04d957d23d/Theorem12Proof/DivisorPositivity.lean)
-- `algebraic-geometry`: [`Theorem12Proof/DivisorSums.lean`](https://github.com/QuanyuTang/three-omitted-values-palomar/blob/f0ca65d5c3e23af54633d6be69365b04d957d23d/Theorem12Proof/DivisorSums.lean)
-- `analysis`: [`Challenge.lean`](https://github.com/QuanyuTang/three-omitted-values-palomar/blob/f0ca65d5c3e23af54633d6be69365b04d957d23d/Challenge.lean)
-- `analysis`: [`Solution.lean`](https://github.com/QuanyuTang/three-omitted-values-palomar/blob/f0ca65d5c3e23af54633d6be69365b04d957d23d/Solution.lean)
-- `analysis`: [`Theorem12Proof/AnalyticReflection.lean`](https://github.com/QuanyuTang/three-omitted-values-palomar/blob/f0ca65d5c3e23af54633d6be69365b04d957d23d/Theorem12Proof/AnalyticReflection.lean)
-- `combinatorics`: [`Theorem12Proof/CompactGraphFrontier.lean`](https://github.com/QuanyuTang/three-omitted-values-palomar/blob/f0ca65d5c3e23af54633d6be69365b04d957d23d/Theorem12Proof/CompactGraphFrontier.lean)
-- `combinatorics`: [`Theorem12Proof/CompactGraphNeighborhoods.lean`](https://github.com/QuanyuTang/three-omitted-values-palomar/blob/f0ca65d5c3e23af54633d6be69365b04d957d23d/Theorem12Proof/CompactGraphNeighborhoods.lean)
-- `combinatorics`: [`Theorem12Proof/FareyBelowGraph.lean`](https://github.com/QuanyuTang/three-omitted-values-palomar/blob/f0ca65d5c3e23af54633d6be69365b04d957d23d/Theorem12Proof/FareyBelowGraph.lean)
-- `computer-science-verification`: [`verification/Audit.lean`](https://github.com/QuanyuTang/three-omitted-values-palomar/blob/f0ca65d5c3e23af54633d6be69365b04d957d23d/verification/Audit.lean)
-- `geometry-topology`: [`Theorem12Proof/NoWanderingDomains/Hyperbolic/DiskModel/DiskMetric.lean`](https://github.com/QuanyuTang/three-omitted-values-palomar/blob/f0ca65d5c3e23af54633d6be69365b04d957d23d/Theorem12Proof/NoWanderingDomains/Hyperbolic/DiskModel/DiskMetric.lean)
-- `geometry-topology`: [`Theorem12Proof/NoWanderingDomains/Hyperbolic/Gamma2FundamentalDomain/BoundaryRealArcs.lean`](https://github.com/QuanyuTang/three-omitted-values-palomar/blob/f0ca65d5c3e23af54633d6be69365b04d957d23d/Theorem12Proof/NoWanderingDomains/Hyperbolic/Gamma2FundamentalDomain/BoundaryRealArcs.lean)
-- `geometry-topology`: [`Theorem12Proof/NoWanderingDomains/Hyperbolic/Gamma2FundamentalDomain/CuspAsymptotics.lean`](https://github.com/QuanyuTang/three-omitted-values-palomar/blob/f0ca65d5c3e23af54633d6be69365b04d957d23d/Theorem12Proof/NoWanderingDomains/Hyperbolic/Gamma2FundamentalDomain/CuspAsymptotics.lean)
-- `linear-representation`: [`Theorem12Proof/FareyCompactJordan.lean`](https://github.com/QuanyuTang/three-omitted-values-palomar/blob/f0ca65d5c3e23af54633d6be69365b04d957d23d/Theorem12Proof/FareyCompactJordan.lean)
-- `linear-representation`: [`Theorem12Proof/FareyVertexMatrix.lean`](https://github.com/QuanyuTang/three-omitted-values-palomar/blob/f0ca65d5c3e23af54633d6be69365b04d957d23d/Theorem12Proof/FareyVertexMatrix.lean)
-- `linear-representation`: [`Theorem12Proof/RequestProject/JordanWinding.lean`](https://github.com/QuanyuTang/three-omitted-values-palomar/blob/f0ca65d5c3e23af54633d6be69365b04d957d23d/Theorem12Proof/RequestProject/JordanWinding.lean)
-- `number-theory`: [`Theorem12Proof/FareyVertexQuadratic.lean`](https://github.com/QuanyuTang/three-omitted-values-palomar/blob/f0ca65d5c3e23af54633d6be69365b04d957d23d/Theorem12Proof/FareyVertexQuadratic.lean)
-- `number-theory`: [`Theorem12Proof/ModularCuspLimits.lean`](https://github.com/QuanyuTang/three-omitted-values-palomar/blob/f0ca65d5c3e23af54633d6be69365b04d957d23d/Theorem12Proof/ModularCuspLimits.lean)
-- `number-theory`: [`Theorem12Proof/ModularRealTransforms.lean`](https://github.com/QuanyuTang/three-omitted-values-palomar/blob/f0ca65d5c3e23af54633d6be69365b04d957d23d/Theorem12Proof/ModularRealTransforms.lean)
+- `algebraic-geometry`: [`Theorem12Proof/DivisorPositivity.lean`](https://github.com/QuanyuTang/three-omitted-values-palomar/blob/fde65382549d2ef426269a271dbd2d79e5ae6575/Theorem12Proof/DivisorPositivity.lean)
+- `algebraic-geometry`: [`Theorem12Proof/DivisorSums.lean`](https://github.com/QuanyuTang/three-omitted-values-palomar/blob/fde65382549d2ef426269a271dbd2d79e5ae6575/Theorem12Proof/DivisorSums.lean)
+- `analysis`: [`Challenge.lean`](https://github.com/QuanyuTang/three-omitted-values-palomar/blob/fde65382549d2ef426269a271dbd2d79e5ae6575/Challenge.lean)
+- `analysis`: [`Solution.lean`](https://github.com/QuanyuTang/three-omitted-values-palomar/blob/fde65382549d2ef426269a271dbd2d79e5ae6575/Solution.lean)
+- `analysis`: [`Theorem12Proof/AnalyticReflection.lean`](https://github.com/QuanyuTang/three-omitted-values-palomar/blob/fde65382549d2ef426269a271dbd2d79e5ae6575/Theorem12Proof/AnalyticReflection.lean)
+- `combinatorics`: [`Theorem12Proof/CompactGraphFrontier.lean`](https://github.com/QuanyuTang/three-omitted-values-palomar/blob/fde65382549d2ef426269a271dbd2d79e5ae6575/Theorem12Proof/CompactGraphFrontier.lean)
+- `combinatorics`: [`Theorem12Proof/CompactGraphNeighborhoods.lean`](https://github.com/QuanyuTang/three-omitted-values-palomar/blob/fde65382549d2ef426269a271dbd2d79e5ae6575/Theorem12Proof/CompactGraphNeighborhoods.lean)
+- `combinatorics`: [`Theorem12Proof/FareyBelowGraph.lean`](https://github.com/QuanyuTang/three-omitted-values-palomar/blob/fde65382549d2ef426269a271dbd2d79e5ae6575/Theorem12Proof/FareyBelowGraph.lean)
+- `computer-science-verification`: [`verification/Audit.lean`](https://github.com/QuanyuTang/three-omitted-values-palomar/blob/fde65382549d2ef426269a271dbd2d79e5ae6575/verification/Audit.lean)
+- `geometry-topology`: [`Theorem12Proof/NoWanderingDomains/Hyperbolic/DiskModel/DiskMetric.lean`](https://github.com/QuanyuTang/three-omitted-values-palomar/blob/fde65382549d2ef426269a271dbd2d79e5ae6575/Theorem12Proof/NoWanderingDomains/Hyperbolic/DiskModel/DiskMetric.lean)
+- `geometry-topology`: [`Theorem12Proof/NoWanderingDomains/Hyperbolic/Gamma2FundamentalDomain/BoundaryRealArcs.lean`](https://github.com/QuanyuTang/three-omitted-values-palomar/blob/fde65382549d2ef426269a271dbd2d79e5ae6575/Theorem12Proof/NoWanderingDomains/Hyperbolic/Gamma2FundamentalDomain/BoundaryRealArcs.lean)
+- `geometry-topology`: [`Theorem12Proof/NoWanderingDomains/Hyperbolic/Gamma2FundamentalDomain/CuspAsymptotics.lean`](https://github.com/QuanyuTang/three-omitted-values-palomar/blob/fde65382549d2ef426269a271dbd2d79e5ae6575/Theorem12Proof/NoWanderingDomains/Hyperbolic/Gamma2FundamentalDomain/CuspAsymptotics.lean)
+- `linear-representation`: [`Theorem12Proof/FareyCompactJordan.lean`](https://github.com/QuanyuTang/three-omitted-values-palomar/blob/fde65382549d2ef426269a271dbd2d79e5ae6575/Theorem12Proof/FareyCompactJordan.lean)
+- `linear-representation`: [`Theorem12Proof/FareyVertexMatrix.lean`](https://github.com/QuanyuTang/three-omitted-values-palomar/blob/fde65382549d2ef426269a271dbd2d79e5ae6575/Theorem12Proof/FareyVertexMatrix.lean)
+- `linear-representation`: [`Theorem12Proof/RequestProject/JordanWinding.lean`](https://github.com/QuanyuTang/three-omitted-values-palomar/blob/fde65382549d2ef426269a271dbd2d79e5ae6575/Theorem12Proof/RequestProject/JordanWinding.lean)
+- `number-theory`: [`Theorem12Proof/FareyVertexQuadratic.lean`](https://github.com/QuanyuTang/three-omitted-values-palomar/blob/fde65382549d2ef426269a271dbd2d79e5ae6575/Theorem12Proof/FareyVertexQuadratic.lean)
+- `number-theory`: [`Theorem12Proof/ModularCuspLimits.lean`](https://github.com/QuanyuTang/three-omitted-values-palomar/blob/fde65382549d2ef426269a271dbd2d79e5ae6575/Theorem12Proof/ModularCuspLimits.lean)
+- `number-theory`: [`Theorem12Proof/ModularRealTransforms.lean`](https://github.com/QuanyuTang/three-omitted-values-palomar/blob/fde65382549d2ef426269a271dbd2d79e5ae6575/Theorem12Proof/ModularRealTransforms.lean)

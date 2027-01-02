@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5d28cf742535ea38bec54f5b07f76496486c3969`
 - **Formal Proof Files:** `1,486` (out of `1,807` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alexspetty__nfield.jsonl.gz` (19.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `5.22 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.1` | **Last Pushed:** `2026-11-18T00:59:09Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

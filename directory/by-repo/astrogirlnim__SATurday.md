@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `334fbfe4e10eed5dc31737b631ba5a9784615f9e`
 - **Formal Proof Files:** `262` (out of `585` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/astrogirlnim__SATurday.jsonl.gz` (3.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `4.10 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `2026-12-30T20:35:31Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

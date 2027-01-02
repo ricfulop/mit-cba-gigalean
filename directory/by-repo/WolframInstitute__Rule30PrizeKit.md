@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a2dbf4de8763f33893f8f1b187066a7d8913ae29`
 - **Formal Proof Files:** `1,478` (out of `1,504` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/WolframInstitute__Rule30PrizeKit.jsonl.gz` (17.3 KB)
-- **Upstream Git Size:** `27.41 MB` | **Stars:** `8` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T06:17:44Z`
+- **Upstream Git Size:** `25.06 MB` | **Stars:** `9` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T12:22:57Z`
 - **Notes:** Wolfram Rule 30 Prize Lean 4 formalization kit and cellular-automaton problem statements.
 
 ## Agent Commands

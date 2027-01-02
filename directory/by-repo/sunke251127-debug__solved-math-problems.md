@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/sunke251127-debug/solved-math-problems
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `45b99ec349d603d880ab3279a6b995f4d1f83faa`
+- **Pinned Commit (`main`):** `5845683bcd00d664e1e1e4fdbfdc7979cb6465a2`
 - **Formal Proof Files:** `11,526` (out of `12,401` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sunke251127-debug__solved-math-problems.jsonl.gz` (84.9 KB)
-- **Upstream Git Size:** `138.28 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2027-01-02T11:06:51Z`
+- **Upstream Git Size:** `139.52 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2027-01-02T13:34:47Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -45,21 +45,21 @@ python3 scripts/gigalean.py fetch sunke251127-debug/solved-math-problems --dest 
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`problems/hexagonal-forcing/formal/Asymptotic.lean`](https://github.com/sunke251127-debug/solved-math-problems/blob/45b99ec349d603d880ab3279a6b995f4d1f83faa/problems/hexagonal-forcing/formal/Asymptotic.lean)
-- `analysis`: [`problems/hexagonal-forcing/formal/WaveTerm.lean`](https://github.com/sunke251127-debug/solved-math-problems/blob/45b99ec349d603d880ab3279a6b995f4d1f83faa/problems/hexagonal-forcing/formal/WaveTerm.lean)
-- `combinatorics`: [`problems/hexagonal-forcing/formal/BottomGraph.lean`](https://github.com/sunke251127-debug/solved-math-problems/blob/45b99ec349d603d880ab3279a6b995f4d1f83faa/problems/hexagonal-forcing/formal/BottomGraph.lean)
-- `combinatorics`: [`problems/hexagonal-forcing/formal/GapGraph.lean`](https://github.com/sunke251127-debug/solved-math-problems/blob/45b99ec349d603d880ab3279a6b995f4d1f83faa/problems/hexagonal-forcing/formal/GapGraph.lean)
-- `combinatorics`: [`problems/hexagonal-forcing/formal/GraphPolynomial.lean`](https://github.com/sunke251127-debug/solved-math-problems/blob/45b99ec349d603d880ab3279a6b995f4d1f83faa/problems/hexagonal-forcing/formal/GraphPolynomial.lean)
-- `geometry-topology`: [`problems/hexagonal-forcing/formal/Affine.lean`](https://github.com/sunke251127-debug/solved-math-problems/blob/45b99ec349d603d880ab3279a6b995f4d1f83faa/problems/hexagonal-forcing/formal/Affine.lean)
-- `information-game-theory`: [`problems/hexagonal-forcing/formal/ArmCapacity.lean`](https://github.com/sunke251127-debug/solved-math-problems/blob/45b99ec349d603d880ab3279a6b995f4d1f83faa/problems/hexagonal-forcing/formal/ArmCapacity.lean)
-- `information-game-theory`: [`problems/hexagonal-forcing/formal/LongCapacity.lean`](https://github.com/sunke251127-debug/solved-math-problems/blob/45b99ec349d603d880ab3279a6b995f4d1f83faa/problems/hexagonal-forcing/formal/LongCapacity.lean)
-- `information-game-theory`: [`problems/refusal-screening/formal/CubeGame.lean`](https://github.com/sunke251127-debug/solved-math-problems/blob/45b99ec349d603d880ab3279a6b995f4d1f83faa/problems/refusal-screening/formal/CubeGame.lean)
-- `linear-representation`: [`problems/hexagonal-forcing/formal/twelve/SpinAlone.lean`](https://github.com/sunke251127-debug/solved-math-problems/blob/45b99ec349d603d880ab3279a6b995f4d1f83faa/problems/hexagonal-forcing/formal/twelve/SpinAlone.lean)
-- `linear-representation`: [`problems/hexagonal-forcing/formal/twelve/SpinEnd86.lean`](https://github.com/sunke251127-debug/solved-math-problems/blob/45b99ec349d603d880ab3279a6b995f4d1f83faa/problems/hexagonal-forcing/formal/twelve/SpinEnd86.lean)
-- `linear-representation`: [`problems/hexagonal-forcing/formal/twelve/SpinHub.lean`](https://github.com/sunke251127-debug/solved-math-problems/blob/45b99ec349d603d880ab3279a6b995f4d1f83faa/problems/hexagonal-forcing/formal/twelve/SpinHub.lean)
-- `logic-foundations`: [`problems/hexagonal-forcing/formal/Accounting.lean`](https://github.com/sunke251127-debug/solved-math-problems/blob/45b99ec349d603d880ab3279a6b995f4d1f83faa/problems/hexagonal-forcing/formal/Accounting.lean)
-- `logic-foundations`: [`problems/hexagonal-forcing/formal/AcrossCorner.lean`](https://github.com/sunke251127-debug/solved-math-problems/blob/45b99ec349d603d880ab3279a6b995f4d1f83faa/problems/hexagonal-forcing/formal/AcrossCorner.lean)
-- `logic-foundations`: [`problems/hexagonal-forcing/formal/AcrossOrders.lean`](https://github.com/sunke251127-debug/solved-math-problems/blob/45b99ec349d603d880ab3279a6b995f4d1f83faa/problems/hexagonal-forcing/formal/AcrossOrders.lean)
-- `measure-dynamics`: [`problems/hexagonal-forcing/formal/LightFlow.lean`](https://github.com/sunke251127-debug/solved-math-problems/blob/45b99ec349d603d880ab3279a6b995f4d1f83faa/problems/hexagonal-forcing/formal/LightFlow.lean)
-- `measure-dynamics`: [`problems/hexagonal-forcing/formal/twelve/AreaFlow.lean`](https://github.com/sunke251127-debug/solved-math-problems/blob/45b99ec349d603d880ab3279a6b995f4d1f83faa/problems/hexagonal-forcing/formal/twelve/AreaFlow.lean)
-- `measure-dynamics`: [`problems/hexagonal-forcing/formal/twelve/FlowSum.lean`](https://github.com/sunke251127-debug/solved-math-problems/blob/45b99ec349d603d880ab3279a6b995f4d1f83faa/problems/hexagonal-forcing/formal/twelve/FlowSum.lean)
+- `analysis`: [`problems/hexagonal-forcing/formal/Asymptotic.lean`](https://github.com/sunke251127-debug/solved-math-problems/blob/5845683bcd00d664e1e1e4fdbfdc7979cb6465a2/problems/hexagonal-forcing/formal/Asymptotic.lean)
+- `analysis`: [`problems/hexagonal-forcing/formal/WaveTerm.lean`](https://github.com/sunke251127-debug/solved-math-problems/blob/5845683bcd00d664e1e1e4fdbfdc7979cb6465a2/problems/hexagonal-forcing/formal/WaveTerm.lean)
+- `combinatorics`: [`problems/hexagonal-forcing/formal/BottomGraph.lean`](https://github.com/sunke251127-debug/solved-math-problems/blob/5845683bcd00d664e1e1e4fdbfdc7979cb6465a2/problems/hexagonal-forcing/formal/BottomGraph.lean)
+- `combinatorics`: [`problems/hexagonal-forcing/formal/GapGraph.lean`](https://github.com/sunke251127-debug/solved-math-problems/blob/5845683bcd00d664e1e1e4fdbfdc7979cb6465a2/problems/hexagonal-forcing/formal/GapGraph.lean)
+- `combinatorics`: [`problems/hexagonal-forcing/formal/GraphPolynomial.lean`](https://github.com/sunke251127-debug/solved-math-problems/blob/5845683bcd00d664e1e1e4fdbfdc7979cb6465a2/problems/hexagonal-forcing/formal/GraphPolynomial.lean)
+- `geometry-topology`: [`problems/hexagonal-forcing/formal/Affine.lean`](https://github.com/sunke251127-debug/solved-math-problems/blob/5845683bcd00d664e1e1e4fdbfdc7979cb6465a2/problems/hexagonal-forcing/formal/Affine.lean)
+- `information-game-theory`: [`problems/hexagonal-forcing/formal/ArmCapacity.lean`](https://github.com/sunke251127-debug/solved-math-problems/blob/5845683bcd00d664e1e1e4fdbfdc7979cb6465a2/problems/hexagonal-forcing/formal/ArmCapacity.lean)
+- `information-game-theory`: [`problems/hexagonal-forcing/formal/LongCapacity.lean`](https://github.com/sunke251127-debug/solved-math-problems/blob/5845683bcd00d664e1e1e4fdbfdc7979cb6465a2/problems/hexagonal-forcing/formal/LongCapacity.lean)
+- `information-game-theory`: [`problems/refusal-screening/formal/CubeGame.lean`](https://github.com/sunke251127-debug/solved-math-problems/blob/5845683bcd00d664e1e1e4fdbfdc7979cb6465a2/problems/refusal-screening/formal/CubeGame.lean)
+- `linear-representation`: [`problems/hexagonal-forcing/formal/twelve/SpinAlone.lean`](https://github.com/sunke251127-debug/solved-math-problems/blob/5845683bcd00d664e1e1e4fdbfdc7979cb6465a2/problems/hexagonal-forcing/formal/twelve/SpinAlone.lean)
+- `linear-representation`: [`problems/hexagonal-forcing/formal/twelve/SpinEnd86.lean`](https://github.com/sunke251127-debug/solved-math-problems/blob/5845683bcd00d664e1e1e4fdbfdc7979cb6465a2/problems/hexagonal-forcing/formal/twelve/SpinEnd86.lean)
+- `linear-representation`: [`problems/hexagonal-forcing/formal/twelve/SpinHub.lean`](https://github.com/sunke251127-debug/solved-math-problems/blob/5845683bcd00d664e1e1e4fdbfdc7979cb6465a2/problems/hexagonal-forcing/formal/twelve/SpinHub.lean)
+- `logic-foundations`: [`problems/hexagonal-forcing/formal/Accounting.lean`](https://github.com/sunke251127-debug/solved-math-problems/blob/5845683bcd00d664e1e1e4fdbfdc7979cb6465a2/problems/hexagonal-forcing/formal/Accounting.lean)
+- `logic-foundations`: [`problems/hexagonal-forcing/formal/AcrossCorner.lean`](https://github.com/sunke251127-debug/solved-math-problems/blob/5845683bcd00d664e1e1e4fdbfdc7979cb6465a2/problems/hexagonal-forcing/formal/AcrossCorner.lean)
+- `logic-foundations`: [`problems/hexagonal-forcing/formal/AcrossOrders.lean`](https://github.com/sunke251127-debug/solved-math-problems/blob/5845683bcd00d664e1e1e4fdbfdc7979cb6465a2/problems/hexagonal-forcing/formal/AcrossOrders.lean)
+- `measure-dynamics`: [`problems/hexagonal-forcing/formal/LightFlow.lean`](https://github.com/sunke251127-debug/solved-math-problems/blob/5845683bcd00d664e1e1e4fdbfdc7979cb6465a2/problems/hexagonal-forcing/formal/LightFlow.lean)
+- `measure-dynamics`: [`problems/hexagonal-forcing/formal/twelve/AreaFlow.lean`](https://github.com/sunke251127-debug/solved-math-problems/blob/5845683bcd00d664e1e1e4fdbfdc7979cb6465a2/problems/hexagonal-forcing/formal/twelve/AreaFlow.lean)
+- `measure-dynamics`: [`problems/hexagonal-forcing/formal/twelve/FlowSum.lean`](https://github.com/sunke251127-debug/solved-math-problems/blob/5845683bcd00d664e1e1e4fdbfdc7979cb6465a2/problems/hexagonal-forcing/formal/twelve/FlowSum.lean)

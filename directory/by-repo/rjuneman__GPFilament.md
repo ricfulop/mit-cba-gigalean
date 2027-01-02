@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `03d2514d874e0a88fa9df5771027fd894deeee31`
 - **Formal Proof Files:** `1,696` (out of `1,714` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rjuneman__GPFilament.jsonl.gz` (16.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `5.31 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-30T08:46:19Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The vortex filament conjecture for the Gross–Pitaevskii equation in Lean 4.
 
 ## Agent Commands

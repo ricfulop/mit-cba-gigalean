@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `1,064` (out of `1,094` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/narumiruna__optimlib.jsonl.gz` (12.6 KB)
 - **Upstream Git Size:** `3.53 MB` | **Stars:** `3` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2027-01-02T08:41:32Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2027-01-02T12:18:38Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

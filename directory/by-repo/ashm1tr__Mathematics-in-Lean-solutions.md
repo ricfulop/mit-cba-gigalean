@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9af6add5fcc02ce69bf632b23fb480d29d466780`
 - **Formal Proof Files:** `89` (out of `204` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ashm1tr__Mathematics-in-Lean-solutions.jsonl.gz` (1.6 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `58.41 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-11-26T17:45:35Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

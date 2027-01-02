@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1eeff0d8a8b6d005ca8b478412b98c6032e4a0a5`
 - **Formal Proof Files:** `1,949` (out of `2,354` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tdarshan0917-hub__RH-Formalization-.jsonl.gz` (25.9 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `6.50 MB` | **Stars:** `2` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `2027-01-02T02:16:39Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

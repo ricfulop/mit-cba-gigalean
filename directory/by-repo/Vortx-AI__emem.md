@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6f324ce0f8913fbfbee6a1b85d852529bea078cf`
 - **Formal Proof Files:** `10` (out of `1,582` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Vortx-AI__emem.jsonl.gz` (269 B)
-- **Upstream Git Size:** `259.67 MB` | **Stars:** `94` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-02T11:55:04Z`
+- **Upstream Git Size:** `259.91 MB` | **Stars:** `94` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-02T12:28:32Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

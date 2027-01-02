@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/QuanyuTang/three-im-one-cm-formalization
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `be1db0490fb346c70ddccb835b16636c18395476`
+- **Pinned Commit (`main`):** `d2ddd219c3fec3cad2660e95bd1c1620c4313540`
 - **Formal Proof Files:** `411` (out of `432` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/QuanyuTang__three-im-one-cm-formalization.jsonl.gz` (4.7 KB)
 - **Upstream Git Size:** `1014.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
@@ -48,21 +48,21 @@ python3 scripts/gigalean.py fetch QuanyuTang/three-im-one-cm-formalization --des
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebraic-geometry`: [`RequestProject/ThreeIM/ClusterAuxiliaryDivisor.lean`](https://github.com/QuanyuTang/three-im-one-cm-formalization/blob/be1db0490fb346c70ddccb835b16636c18395476/RequestProject/ThreeIM/ClusterAuxiliaryDivisor.lean)
-- `algebraic-geometry`: [`RequestProject/ThreeIM/ClusterDivisorBudget.lean`](https://github.com/QuanyuTang/three-im-one-cm-formalization/blob/be1db0490fb346c70ddccb835b16636c18395476/RequestProject/ThreeIM/ClusterDivisorBudget.lean)
-- `algebraic-geometry`: [`RequestProject/ThreeIM/ClusterDivisorCount.lean`](https://github.com/QuanyuTang/three-im-one-cm-formalization/blob/be1db0490fb346c70ddccb835b16636c18395476/RequestProject/ThreeIM/ClusterDivisorCount.lean)
-- `analysis`: [`NoWanderingDomains/Sphere/SphereHolomorphic.lean`](https://github.com/QuanyuTang/three-im-one-cm-formalization/blob/be1db0490fb346c70ddccb835b16636c18395476/NoWanderingDomains/Sphere/SphereHolomorphic.lean)
-- `analysis`: [`RequestProject/ThreeIM/Holomorphic.lean`](https://github.com/QuanyuTang/three-im-one-cm-formalization/blob/be1db0490fb346c70ddccb835b16636c18395476/RequestProject/ThreeIM/Holomorphic.lean)
-- `analysis`: [`RequestProject/ThreeIM/HolomorphicSphericalLimits.lean`](https://github.com/QuanyuTang/three-im-one-cm-formalization/blob/be1db0490fb346c70ddccb835b16636c18395476/RequestProject/ThreeIM/HolomorphicSphericalLimits.lean)
-- `combinatorics`: [`RequestProject/ThreeIM/ExponentialStableGraph.lean`](https://github.com/QuanyuTang/three-im-one-cm-formalization/blob/be1db0490fb346c70ddccb835b16636c18395476/RequestProject/ThreeIM/ExponentialStableGraph.lean)
-- `computer-science-verification`: [`RequestProject/ThreeIM/LambdaLocal.lean`](https://github.com/QuanyuTang/three-im-one-cm-formalization/blob/be1db0490fb346c70ddccb835b16636c18395476/RequestProject/ThreeIM/LambdaLocal.lean)
-- `computer-science-verification`: [`RequestProject/ThreeIM/LambdaProximity.lean`](https://github.com/QuanyuTang/three-im-one-cm-formalization/blob/be1db0490fb346c70ddccb835b16636c18395476/RequestProject/ThreeIM/LambdaProximity.lean)
-- `computer-science-verification`: [`verification/Audit.lean`](https://github.com/QuanyuTang/three-im-one-cm-formalization/blob/be1db0490fb346c70ddccb835b16636c18395476/verification/Audit.lean)
-- `geometry-topology`: [`NoWanderingDomains/Sphere/SphericalMetric.lean`](https://github.com/QuanyuTang/three-im-one-cm-formalization/blob/be1db0490fb346c70ddccb835b16636c18395476/NoWanderingDomains/Sphere/SphericalMetric.lean)
-- `geometry-topology`: [`RequestProject/ThreeIM/AmplitudeCompactness.lean`](https://github.com/QuanyuTang/three-im-one-cm-formalization/blob/be1db0490fb346c70ddccb835b16636c18395476/RequestProject/ThreeIM/AmplitudeCompactness.lean)
-- `geometry-topology`: [`RequestProject/ThreeIM/AmplitudeSequenceCompactness.lean`](https://github.com/QuanyuTang/three-im-one-cm-formalization/blob/be1db0490fb346c70ddccb835b16636c18395476/RequestProject/ThreeIM/AmplitudeSequenceCompactness.lean)
-- `linear-representation`: [`RequestProject/ThreeIM/CharacterCertificates/Data.lean`](https://github.com/QuanyuTang/three-im-one-cm-formalization/blob/be1db0490fb346c70ddccb835b16636c18395476/RequestProject/ThreeIM/CharacterCertificates/Data.lean)
-- `linear-representation`: [`RequestProject/ThreeIM/CharacterCertificates/Order3Batch1.lean`](https://github.com/QuanyuTang/three-im-one-cm-formalization/blob/be1db0490fb346c70ddccb835b16636c18395476/RequestProject/ThreeIM/CharacterCertificates/Order3Batch1.lean)
-- `linear-representation`: [`RequestProject/ThreeIM/CharacterCertificates/Order3Batch2.lean`](https://github.com/QuanyuTang/three-im-one-cm-formalization/blob/be1db0490fb346c70ddccb835b16636c18395476/RequestProject/ThreeIM/CharacterCertificates/Order3Batch2.lean)
-- `number-theory`: [`Challenge.lean`](https://github.com/QuanyuTang/three-im-one-cm-formalization/blob/be1db0490fb346c70ddccb835b16636c18395476/Challenge.lean)
-- `number-theory`: [`NoWanderingDomains.lean`](https://github.com/QuanyuTang/three-im-one-cm-formalization/blob/be1db0490fb346c70ddccb835b16636c18395476/NoWanderingDomains.lean)
+- `algebraic-geometry`: [`RequestProject/ThreeIM/ClusterAuxiliaryDivisor.lean`](https://github.com/QuanyuTang/three-im-one-cm-formalization/blob/d2ddd219c3fec3cad2660e95bd1c1620c4313540/RequestProject/ThreeIM/ClusterAuxiliaryDivisor.lean)
+- `algebraic-geometry`: [`RequestProject/ThreeIM/ClusterDivisorBudget.lean`](https://github.com/QuanyuTang/three-im-one-cm-formalization/blob/d2ddd219c3fec3cad2660e95bd1c1620c4313540/RequestProject/ThreeIM/ClusterDivisorBudget.lean)
+- `algebraic-geometry`: [`RequestProject/ThreeIM/ClusterDivisorCount.lean`](https://github.com/QuanyuTang/three-im-one-cm-formalization/blob/d2ddd219c3fec3cad2660e95bd1c1620c4313540/RequestProject/ThreeIM/ClusterDivisorCount.lean)
+- `analysis`: [`NoWanderingDomains/Sphere/SphereHolomorphic.lean`](https://github.com/QuanyuTang/three-im-one-cm-formalization/blob/d2ddd219c3fec3cad2660e95bd1c1620c4313540/NoWanderingDomains/Sphere/SphereHolomorphic.lean)
+- `analysis`: [`RequestProject/ThreeIM/Holomorphic.lean`](https://github.com/QuanyuTang/three-im-one-cm-formalization/blob/d2ddd219c3fec3cad2660e95bd1c1620c4313540/RequestProject/ThreeIM/Holomorphic.lean)
+- `analysis`: [`RequestProject/ThreeIM/HolomorphicSphericalLimits.lean`](https://github.com/QuanyuTang/three-im-one-cm-formalization/blob/d2ddd219c3fec3cad2660e95bd1c1620c4313540/RequestProject/ThreeIM/HolomorphicSphericalLimits.lean)
+- `combinatorics`: [`RequestProject/ThreeIM/ExponentialStableGraph.lean`](https://github.com/QuanyuTang/three-im-one-cm-formalization/blob/d2ddd219c3fec3cad2660e95bd1c1620c4313540/RequestProject/ThreeIM/ExponentialStableGraph.lean)
+- `computer-science-verification`: [`RequestProject/ThreeIM/LambdaLocal.lean`](https://github.com/QuanyuTang/three-im-one-cm-formalization/blob/d2ddd219c3fec3cad2660e95bd1c1620c4313540/RequestProject/ThreeIM/LambdaLocal.lean)
+- `computer-science-verification`: [`RequestProject/ThreeIM/LambdaProximity.lean`](https://github.com/QuanyuTang/three-im-one-cm-formalization/blob/d2ddd219c3fec3cad2660e95bd1c1620c4313540/RequestProject/ThreeIM/LambdaProximity.lean)
+- `computer-science-verification`: [`verification/Audit.lean`](https://github.com/QuanyuTang/three-im-one-cm-formalization/blob/d2ddd219c3fec3cad2660e95bd1c1620c4313540/verification/Audit.lean)
+- `geometry-topology`: [`NoWanderingDomains/Sphere/SphericalMetric.lean`](https://github.com/QuanyuTang/three-im-one-cm-formalization/blob/d2ddd219c3fec3cad2660e95bd1c1620c4313540/NoWanderingDomains/Sphere/SphericalMetric.lean)
+- `geometry-topology`: [`RequestProject/ThreeIM/AmplitudeCompactness.lean`](https://github.com/QuanyuTang/three-im-one-cm-formalization/blob/d2ddd219c3fec3cad2660e95bd1c1620c4313540/RequestProject/ThreeIM/AmplitudeCompactness.lean)
+- `geometry-topology`: [`RequestProject/ThreeIM/AmplitudeSequenceCompactness.lean`](https://github.com/QuanyuTang/three-im-one-cm-formalization/blob/d2ddd219c3fec3cad2660e95bd1c1620c4313540/RequestProject/ThreeIM/AmplitudeSequenceCompactness.lean)
+- `linear-representation`: [`RequestProject/ThreeIM/CharacterCertificates/Data.lean`](https://github.com/QuanyuTang/three-im-one-cm-formalization/blob/d2ddd219c3fec3cad2660e95bd1c1620c4313540/RequestProject/ThreeIM/CharacterCertificates/Data.lean)
+- `linear-representation`: [`RequestProject/ThreeIM/CharacterCertificates/Order3Batch1.lean`](https://github.com/QuanyuTang/three-im-one-cm-formalization/blob/d2ddd219c3fec3cad2660e95bd1c1620c4313540/RequestProject/ThreeIM/CharacterCertificates/Order3Batch1.lean)
+- `linear-representation`: [`RequestProject/ThreeIM/CharacterCertificates/Order3Batch2.lean`](https://github.com/QuanyuTang/three-im-one-cm-formalization/blob/d2ddd219c3fec3cad2660e95bd1c1620c4313540/RequestProject/ThreeIM/CharacterCertificates/Order3Batch2.lean)
+- `number-theory`: [`Challenge.lean`](https://github.com/QuanyuTang/three-im-one-cm-formalization/blob/d2ddd219c3fec3cad2660e95bd1c1620c4313540/Challenge.lean)
+- `number-theory`: [`NoWanderingDomains.lean`](https://github.com/QuanyuTang/three-im-one-cm-formalization/blob/d2ddd219c3fec3cad2660e95bd1c1620c4313540/NoWanderingDomains.lean)

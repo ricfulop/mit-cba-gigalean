@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `25f31880fb8f9d13ae6639a2209ee4f9f78ec9c7`
 - **Formal Proof Files:** `3,326` (out of `5,264` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/WoshuaJolk__jig-verifier.jsonl.gz` (55.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `18.64 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-31T18:52:38Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

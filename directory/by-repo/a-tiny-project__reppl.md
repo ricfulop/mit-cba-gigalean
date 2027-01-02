@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `66a5a631d5fb2eeec544a21050f3688c222daf02`
 - **Formal Proof Files:** `3,114` (out of `5,179` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/a-tiny-project__reppl.jsonl.gz` (35.6 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `19.14 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-20T04:04:43Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

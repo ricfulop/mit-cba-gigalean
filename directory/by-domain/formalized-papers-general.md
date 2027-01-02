@@ -2,8 +2,8 @@
 
 Standalone paper modules classified by period/arXiv/journal identifier lacking narrower token cues.
 
-- **Total Formal Files:** `2,377,261`
-- **Contributing Repositories:** `3036`
+- **Total Formal Files:** `2,392,069`
+- **Contributing Repositories:** `3194`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain formalized-papers-general`
 
 ## Contributing Repositories
@@ -13,7 +13,7 @@ Standalone paper modules classified by period/arXiv/journal identifier lacking n
 | [`eth-sri/leanlean-october`](../by-repo/eth-sri__leanlean-october.md) | 74,470 | 245,521 | `70697f20` |
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 71,434 | 337,495 | `aabc7405` |
 | [`crowdsharp/slices`](../by-repo/crowdsharp__slices.md) | 66,285 | 95,637 | `9a9dc14e` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 65,314 | 138,737 | `c693e13f` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 65,384 | 138,814 | `52ef685c` |
 | [`willdguo/levine_hat_problem`](../by-repo/willdguo__levine_hat_problem.md) | 65,175 | 65,694 | `a63b72b5` |
 | [`SkidanovAlex/leaneval-deepseek`](../by-repo/SkidanovAlex__leaneval-deepseek.md) | 60,297 | 107,041 | `896822d0` |
 | [`Layr-Labs/evm.fast`](../by-repo/Layr-Labs__evm.fast.md) | 59,427 | 59,810 | `38e87f0c` |
@@ -34,13 +34,13 @@ Standalone paper modules classified by period/arXiv/journal identifier lacking n
 | Subarea / Package | Files |
 |---|---:|
 | `cfsg` | 75,157 |
-| `research` | 70,006 |
+| `research` | 70,243 |
 | `lean formalization` | 65,175 |
 | `submission` | 59,777 |
 | `LocalLaw` | 57,598 |
 | `VerifiedTalmud` | 49,049 |
-| `formalization` | 36,413 |
-| `tests` | 36,221 |
+| `formalization` | 36,426 |
+| `tests` | 36,328 |
 | `library` | 31,577 |
 | `projects` | 29,783 |
 | `studies` | 29,326 |
@@ -50,8 +50,8 @@ Standalone paper modules classified by period/arXiv/journal identifier lacking n
 | `ConnesWeilRH` | 28,028 |
 | `_ports` | 25,997 |
 | `Sequencelib` | 25,881 |
-| `proofs` | 23,849 |
-| `formal` | 21,640 |
+| `proofs` | 24,086 |
+| `formal` | 21,899 |
 | `Proof` | 20,093 |
 
 ## Sample Indexed Modules

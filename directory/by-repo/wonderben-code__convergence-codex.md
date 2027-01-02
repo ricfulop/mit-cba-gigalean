@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ae355dd10b939be7cb3489b9a53a269fcb466120`
 - **Formal Proof Files:** `116` (out of `2,001` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/wonderben-code__convergence-codex.jsonl.gz` (2.2 KB)
-- **Upstream Git Size:** `19.72 MB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2027-01-02T04:38:00Z`
+- **Upstream Git Size:** `19.75 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2027-01-02T12:55:43Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
