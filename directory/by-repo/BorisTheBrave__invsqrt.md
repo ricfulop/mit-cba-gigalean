@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5c23a6bf1974b0f179d13514c2cf3f6e2caba47d`
 - **Formal Proof Files:** `24` (out of `30` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BorisTheBrave__invsqrt.jsonl.gz` (493 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `119.0 KB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-08-29T15:21:27Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

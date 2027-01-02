@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5e64458d4bab3fa17f24b38272326d69b6ca5378`
 - **Formal Proof Files:** `10` (out of `88` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/meta-introspector__aok.jsonl.gz` (568 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `29.81 MB` | **Stars:** `7` | **License:** `AGPL-3.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-11-03T10:57:28Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

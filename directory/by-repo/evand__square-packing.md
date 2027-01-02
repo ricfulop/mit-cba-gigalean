@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9f54954265a209a6abab9463cccd459252ea8108`
 - **Formal Proof Files:** `2,579` (out of `8,419` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/evand__square-packing.jsonl.gz` (17.6 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `95.49 MB` | **Stars:** `4` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-24T03:32:16Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

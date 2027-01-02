@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `acb0a1f088b993811d07b100804b8a063dbac03c`
 - **Formal Proof Files:** `220` (out of `18,680` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/weir-lang__weir.jsonl.gz` (2.1 KB)
-- **Upstream Git Size:** `54.40 MB` | **Stars:** `14` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-02T06:58:52Z`
+- **Upstream Git Size:** `56.35 MB` | **Stars:** `14` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-02T07:21:55Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

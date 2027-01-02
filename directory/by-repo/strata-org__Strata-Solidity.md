@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `87df510d239230820cebd5a45eccb7ef153723d1`
 - **Formal Proof Files:** `27` (out of `353` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/strata-org__Strata-Solidity.jsonl.gz` (541 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.21 MB` | **Stars:** `4` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-10-23T17:22:04Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

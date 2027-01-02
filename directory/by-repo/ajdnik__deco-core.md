@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `81` (out of `277` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ajdnik__deco-core.jsonl.gz` (1.0 KB)
 - **Upstream Git Size:** `2.74 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T06:43:05Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T07:24:15Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

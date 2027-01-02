@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e0705986c5dea547848bf80c10b5c4f88ae6868c`
 - **Formal Proof Files:** `83` (out of `91` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SecPriv__leandy.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `195.0 KB` | **Stars:** `6` | **License:** `LGPL-3.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0-rc1` | **Last Pushed:** `2026-07-07T04:38:13Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

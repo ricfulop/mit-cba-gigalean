@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2ee55ff6e521eabe71ecddac797e12f64448a5b6`
 - **Formal Proof Files:** `15` (out of `33` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/PierreSenellart__result-graph.jsonl.gz` (363 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `789.0 KB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-10-20T14:59:44Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

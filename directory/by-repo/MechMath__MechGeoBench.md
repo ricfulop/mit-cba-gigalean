@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8e88f158f615d6577c6728d8d2b4aef7c18c199f`
 - **Formal Proof Files:** `121` (out of `192` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/MechMath__MechGeoBench.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.27.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `600.0 KB` | **Stars:** `10` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.27.0` | **Last Pushed:** `2026-12-07T07:08:11Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

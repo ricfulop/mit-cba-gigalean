@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `82e84b1f910310bd4aadd67d927f8dadfc5e6be9`
 - **Formal Proof Files:** `57` (out of `737` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Svyable__FraudLib.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `91.79 MB` | **Stars:** `1` | **License:** `0BSD`
+- **Upstream Git Size:** `91.80 MB` | **Stars:** `1` | **License:** `0BSD`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T06:20:16Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

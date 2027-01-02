@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d434979fc34b5c4b8adaa203fd43de8525139781`
 - **Formal Proof Files:** `138` (out of `185` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/savarin__NLA-SP-08-rank-two-spread-maximizers.jsonl.gz` (1.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.31 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-25T06:39:11Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Rank-two maximizers of spectral spread on an entry interval.
 
 ## Agent Commands

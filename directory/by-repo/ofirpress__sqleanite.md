@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `fa78f0e63f56042b39453a2381fb47e9194d45d3`
 - **Formal Proof Files:** `100` (out of `249` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ofirpress__sqleanite.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.38 MB` | **Stars:** `4` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2026-08-17T17:31:10Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

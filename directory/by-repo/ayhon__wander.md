@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3dd2882cd162258b58352f3927056fee885d7649`
 - **Formal Proof Files:** `75` (out of `81` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ayhon__wander.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `337.0 KB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `2026-09-06T16:17:34Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/natsuzora-dev/tazuna
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `7f13e640f802c9a8a8a19343558d73f36460eac1`
+- **Pinned Commit (`main`):** `cba281c64d780b80f77d2abb55d7e19af4059ad7`
 - **Formal Proof Files:** `186` (out of `721` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/natsuzora-dev__tazuna.jsonl.gz` (2.0 KB)
 - **Upstream Git Size:** `26.08 MB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T03:32:51Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T07:50:37Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,9 +29,9 @@ python3 scripts/gigalean.py fetch natsuzora-dev/tazuna --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`test/compile-fail/cases/writes_a_file.lean`](https://github.com/natsuzora-dev/tazuna/blob/7f13e640f802c9a8a8a19343558d73f36460eac1/test/compile-fail/cases/writes_a_file.lean)
-- `computer-science-verification`: [`test/compile-fail/cases/writes_a_program.lean`](https://github.com/natsuzora-dev/tazuna/blob/7f13e640f802c9a8a8a19343558d73f36460eac1/test/compile-fail/cases/writes_a_program.lean)
-- `computer-science-verification`: [`test/compile-fail/cases/writes_by_lake.lean`](https://github.com/natsuzora-dev/tazuna/blob/7f13e640f802c9a8a8a19343558d73f36460eac1/test/compile-fail/cases/writes_by_lake.lean)
-- `tactics-meta-infrastructure`: [`lean/EngineCheck.lean`](https://github.com/natsuzora-dev/tazuna/blob/7f13e640f802c9a8a8a19343558d73f36460eac1/lean/EngineCheck.lean)
-- `tactics-meta-infrastructure`: [`lean/EngineCheck/Args.lean`](https://github.com/natsuzora-dev/tazuna/blob/7f13e640f802c9a8a8a19343558d73f36460eac1/lean/EngineCheck/Args.lean)
-- `tactics-meta-infrastructure`: [`lean/EngineCheck/Explore.lean`](https://github.com/natsuzora-dev/tazuna/blob/7f13e640f802c9a8a8a19343558d73f36460eac1/lean/EngineCheck/Explore.lean)
+- `computer-science-verification`: [`test/compile-fail/cases/writes_a_file.lean`](https://github.com/natsuzora-dev/tazuna/blob/cba281c64d780b80f77d2abb55d7e19af4059ad7/test/compile-fail/cases/writes_a_file.lean)
+- `computer-science-verification`: [`test/compile-fail/cases/writes_a_program.lean`](https://github.com/natsuzora-dev/tazuna/blob/cba281c64d780b80f77d2abb55d7e19af4059ad7/test/compile-fail/cases/writes_a_program.lean)
+- `computer-science-verification`: [`test/compile-fail/cases/writes_by_lake.lean`](https://github.com/natsuzora-dev/tazuna/blob/cba281c64d780b80f77d2abb55d7e19af4059ad7/test/compile-fail/cases/writes_by_lake.lean)
+- `tactics-meta-infrastructure`: [`lean/EngineCheck.lean`](https://github.com/natsuzora-dev/tazuna/blob/cba281c64d780b80f77d2abb55d7e19af4059ad7/lean/EngineCheck.lean)
+- `tactics-meta-infrastructure`: [`lean/EngineCheck/Args.lean`](https://github.com/natsuzora-dev/tazuna/blob/cba281c64d780b80f77d2abb55d7e19af4059ad7/lean/EngineCheck/Args.lean)
+- `tactics-meta-infrastructure`: [`lean/EngineCheck/Explore.lean`](https://github.com/natsuzora-dev/tazuna/blob/cba281c64d780b80f77d2abb55d7e19af4059ad7/lean/EngineCheck/Explore.lean)

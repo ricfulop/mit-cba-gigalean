@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2a63051847f1ca12ed1c7f74e125b01eb3110fe1`
 - **Formal Proof Files:** `119` (out of `151` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/asymmetric-research__lean-mlir.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:nightly-2026-09-16` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `37.87 MB` | **Stars:** `4` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:nightly-2026-09-16` | **Last Pushed:** `2026-11-03T08:53:15Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

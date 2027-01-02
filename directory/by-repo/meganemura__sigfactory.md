@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a930b4e3036f04d9560189b40aeef80733f6de31`
 - **Formal Proof Files:** `485` (out of `8,846` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/meganemura__sigfactory.jsonl.gz` (8.1 KB)
-- **Upstream Git Size:** `67.37 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T06:50:11Z`
+- **Upstream Git Size:** `67.53 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T07:42:21Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `86062a8b9e1f732385275d3edb4ea019b55e73aa`
 - **Formal Proof Files:** `149` (out of `292` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/philnguyen__lean-sdl3.jsonl.gz` (1.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.07 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-08-23T08:21:40Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

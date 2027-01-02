@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `31` (out of `74` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dak2__lydite.jsonl.gz` (566 B)
 - **Upstream Git Size:** `896.0 KB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-01T11:16:53Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T07:59:20Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

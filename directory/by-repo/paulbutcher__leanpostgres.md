@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c2edf31ebcefe75b3ac032c272b43c93cfb7ae79`
 - **Formal Proof Files:** `43` (out of `63` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/paulbutcher__leanpostgres.jsonl.gz` (687 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `275.0 KB` | **Stars:** `7` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-21T13:41:41Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

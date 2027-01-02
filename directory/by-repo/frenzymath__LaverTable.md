@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1f5ee8c0f6dee8fe25f8971371ff6533dca0a707`
 - **Formal Proof Files:** `136` (out of `144` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/frenzymath__LaverTable.jsonl.gz` (1.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `622.0 KB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-09-22T09:30:10Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

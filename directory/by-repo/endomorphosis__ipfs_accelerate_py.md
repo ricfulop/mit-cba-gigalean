@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `09ed5485a1224eb70d948d8b475e44c34fa0303c`
 - **Formal Proof Files:** `27` (out of `29,657` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/endomorphosis__ipfs_accelerate_py.jsonl.gz` (815 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `484.97 MB` | **Stars:** `12` | **License:** `AGPL-3.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T04:02:52Z`
 - **Notes:** Transitive Lake/submodule dependency discovered via endomorphosis/ipfs_datasets_py.
 
 ## Agent Commands

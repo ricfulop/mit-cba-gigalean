@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `93ab90661a9de604ea815cffd53f7b2285ea2293`
 - **Formal Proof Files:** `30` (out of `68` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/zksecurity__caliper.jsonl.gz` (525 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.37 MB` | **Stars:** `7` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-13T08:46:44Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

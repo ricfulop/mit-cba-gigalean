@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `eeec09bdf7e54984b65f04892e7106b446c00192`
 - **Formal Proof Files:** `205` (out of `637` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/emberian__dragons-net.jsonl.gz` (2.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `6.18 MB` | **Stars:** `5` | **License:** `AGPL-3.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-11-11T08:49:20Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

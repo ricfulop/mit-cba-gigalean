@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0fb48b8664a1da60236bcd62d9f8c5cc694d6cfc`
 - **Formal Proof Files:** `844` (out of `7,784` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/amaybaum__incompleteness.jsonl.gz` (12.1 KB)
-- **Upstream Git Size:** `1.02 GB` | **Stars:** `2` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2027-01-02T07:00:28Z`
+- **Upstream Git Size:** `1.03 GB` | **Stars:** `2` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2027-01-02T07:25:01Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `8` (out of `51` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/YaelDillies__forbidden-matrix.jsonl.gz` (335 B)
 - **Upstream Git Size:** `223.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-11-23T10:10:22Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-16T03:04:04Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8fab4f24314f8737c098d4a10543d2d3cb151c24`
 - **Formal Proof Files:** `67` (out of `240` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Shuvomoy__AutoOPT.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.35 MB` | **Stars:** `19` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-08-28T22:07:09Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9b6b82d780877448b4b33f15c3d04693a4d39788`
 - **Formal Proof Files:** `32` (out of `82` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/blueshift-gg__solana-winternitz.jsonl.gz` (582 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `553.0 KB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `2026-12-17T10:18:27Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

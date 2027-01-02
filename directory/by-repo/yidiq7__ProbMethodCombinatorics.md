@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `12a1781f83ae71745f9bf2ca67afb717125508e5`
 - **Formal Proof Files:** `32` (out of `180` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yidiq7__ProbMethodCombinatorics.jsonl.gz` (570 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `5.95 MB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-11-27T15:07:01Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

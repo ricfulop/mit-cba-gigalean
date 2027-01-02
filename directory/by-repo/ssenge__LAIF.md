@@ -2,8 +2,8 @@
 
 - **Upstream URL:** https://github.com/ssenge/LAIF
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3924fc3e69e13f55a22138be1233a22cbf3bb451`
-- **Formal Proof Files:** `3,632` (out of `9,273` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `7d8c5cdaed01351274c388b46a8bbb5d23ef61e3`
+- **Formal Proof Files:** `3,632` (out of `9,276` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ssenge__LAIF.jsonl.gz` (40.7 KB)
 - **Upstream Git Size:** `71.38 MB` | **Stars:** `5` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc1` | **Last Pushed:** `2027-01-02T06:17:23Z`
@@ -29,9 +29,9 @@ python3 scripts/gigalean.py fetch ssenge/LAIF --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`laif/minimum-dominating-set-on-planar-graphs/op4/lean/Axioms.lean`](https://github.com/ssenge/LAIF/blob/3924fc3e69e13f55a22138be1233a22cbf3bb451/laif/minimum-dominating-set-on-planar-graphs/op4/lean/Axioms.lean)
-- `combinatorics`: [`laif/minimum-dominating-set-on-planar-graphs/op4/lean/Op4.lean`](https://github.com/ssenge/LAIF/blob/3924fc3e69e13f55a22138be1233a22cbf3bb451/laif/minimum-dominating-set-on-planar-graphs/op4/lean/Op4.lean)
-- `combinatorics`: [`laif/minimum-dominating-set-on-planar-graphs/op4/lean/Op4/Apollonian.lean`](https://github.com/ssenge/LAIF/blob/3924fc3e69e13f55a22138be1233a22cbf3bb451/laif/minimum-dominating-set-on-planar-graphs/op4/lean/Op4/Apollonian.lean)
-- `tactics-meta-infrastructure`: [`laif/adaptive-depolarizing-channel-certification/lean/ChanCert.lean`](https://github.com/ssenge/LAIF/blob/3924fc3e69e13f55a22138be1233a22cbf3bb451/laif/adaptive-depolarizing-channel-certification/lean/ChanCert.lean)
-- `tactics-meta-infrastructure`: [`laif/adaptive-depolarizing-channel-certification/lean/ChanCert/Axioms.lean`](https://github.com/ssenge/LAIF/blob/3924fc3e69e13f55a22138be1233a22cbf3bb451/laif/adaptive-depolarizing-channel-certification/lean/ChanCert/Axioms.lean)
-- `tactics-meta-infrastructure`: [`laif/adaptive-depolarizing-channel-certification/lean/ChanCert/Basic.lean`](https://github.com/ssenge/LAIF/blob/3924fc3e69e13f55a22138be1233a22cbf3bb451/laif/adaptive-depolarizing-channel-certification/lean/ChanCert/Basic.lean)
+- `combinatorics`: [`laif/minimum-dominating-set-on-planar-graphs/op4/lean/Axioms.lean`](https://github.com/ssenge/LAIF/blob/7d8c5cdaed01351274c388b46a8bbb5d23ef61e3/laif/minimum-dominating-set-on-planar-graphs/op4/lean/Axioms.lean)
+- `combinatorics`: [`laif/minimum-dominating-set-on-planar-graphs/op4/lean/Op4.lean`](https://github.com/ssenge/LAIF/blob/7d8c5cdaed01351274c388b46a8bbb5d23ef61e3/laif/minimum-dominating-set-on-planar-graphs/op4/lean/Op4.lean)
+- `combinatorics`: [`laif/minimum-dominating-set-on-planar-graphs/op4/lean/Op4/Apollonian.lean`](https://github.com/ssenge/LAIF/blob/7d8c5cdaed01351274c388b46a8bbb5d23ef61e3/laif/minimum-dominating-set-on-planar-graphs/op4/lean/Op4/Apollonian.lean)
+- `tactics-meta-infrastructure`: [`laif/adaptive-depolarizing-channel-certification/lean/ChanCert.lean`](https://github.com/ssenge/LAIF/blob/7d8c5cdaed01351274c388b46a8bbb5d23ef61e3/laif/adaptive-depolarizing-channel-certification/lean/ChanCert.lean)
+- `tactics-meta-infrastructure`: [`laif/adaptive-depolarizing-channel-certification/lean/ChanCert/Axioms.lean`](https://github.com/ssenge/LAIF/blob/7d8c5cdaed01351274c388b46a8bbb5d23ef61e3/laif/adaptive-depolarizing-channel-certification/lean/ChanCert/Axioms.lean)
+- `tactics-meta-infrastructure`: [`laif/adaptive-depolarizing-channel-certification/lean/ChanCert/Basic.lean`](https://github.com/ssenge/LAIF/blob/7d8c5cdaed01351274c388b46a8bbb5d23ef61e3/laif/adaptive-depolarizing-channel-certification/lean/ChanCert/Basic.lean)

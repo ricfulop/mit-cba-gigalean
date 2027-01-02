@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3e96f27762b454d73fa966d6bfdf777b4892653e`
 - **Formal Proof Files:** `37` (out of `160` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Amey-Thakur__SAIR-LEAN-KERNEL-CHALLENGE.jsonl.gz` (634 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.52 MB` | **Stars:** `4` | **License:** `CC-BY-4.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-12-17T01:36:18Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

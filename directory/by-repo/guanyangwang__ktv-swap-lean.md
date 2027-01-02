@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `15b5f47c9ac833bfdf99b8b29374af7a678ef4bc`
 - **Formal Proof Files:** `49` (out of `56` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/guanyangwang__ktv-swap-lean.jsonl.gz` (882 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.15 MB` | **Stars:** `8` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-06-22T11:38:34Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

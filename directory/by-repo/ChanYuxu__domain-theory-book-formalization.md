@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2e2021ae626af4ed58edb47bc2aa8d6a76314c57`
 - **Formal Proof Files:** `90` (out of `195` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ChanYuxu__domain-theory-book-formalization.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `4.09 MB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `2026-10-15T04:54:19Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

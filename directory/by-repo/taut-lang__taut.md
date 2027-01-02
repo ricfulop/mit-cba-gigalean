@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/taut-lang/taut
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `96ffb83da98f9079be3af409c0383dec9e6f6c3f`
+- **Pinned Commit (`main`):** `d36671ce05f589dcc28326b897b70c3597dbf8f0`
 - **Formal Proof Files:** `58` (out of `2,106` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/taut-lang__taut.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `48.38 MB` | **Stars:** `6` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T06:50:33Z`
+- **Upstream Git Size:** `48.43 MB` | **Stars:** `6` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T07:48:12Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -30,9 +30,9 @@ python3 scripts/gigalean.py fetch taut-lang/taut --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`packages/taut-compiler/driver/proofs/lean4/DriverDdcMetatheory.lean`](https://github.com/taut-lang/taut/blob/96ffb83da98f9079be3af409c0383dec9e6f6c3f/packages/taut-compiler/driver/proofs/lean4/DriverDdcMetatheory.lean)
-- `computer-science-verification`: [`packages/taut-compiler/driver/proofs/lean4/TautSpecDefs.lean`](https://github.com/taut-lang/taut/blob/96ffb83da98f9079be3af409c0383dec9e6f6c3f/packages/taut-compiler/driver/proofs/lean4/TautSpecDefs.lean)
-- `computer-science-verification`: [`packages/taut-compiler/loader/proofs/lean4/LoaderLspMetatheory.lean`](https://github.com/taut-lang/taut/blob/96ffb83da98f9079be3af409c0383dec9e6f6c3f/packages/taut-compiler/loader/proofs/lean4/LoaderLspMetatheory.lean)
-- `tensors-ml-gpu`: [`packages/taut-gpu/proofs/lean4/GpuTileMetatheory.lean`](https://github.com/taut-lang/taut/blob/96ffb83da98f9079be3af409c0383dec9e6f6c3f/packages/taut-gpu/proofs/lean4/GpuTileMetatheory.lean)
-- `tensors-ml-gpu`: [`packages/taut-gpu/proofs/lean4/TautSpecDefs.lean`](https://github.com/taut-lang/taut/blob/96ffb83da98f9079be3af409c0383dec9e6f6c3f/packages/taut-gpu/proofs/lean4/TautSpecDefs.lean)
-- `tensors-ml-gpu`: [`packages/taut-kernel/proofs/lean4/TautKernelMetatheory.lean`](https://github.com/taut-lang/taut/blob/96ffb83da98f9079be3af409c0383dec9e6f6c3f/packages/taut-kernel/proofs/lean4/TautKernelMetatheory.lean)
+- `computer-science-verification`: [`packages/taut-compiler/driver/proofs/lean4/DriverDdcMetatheory.lean`](https://github.com/taut-lang/taut/blob/d36671ce05f589dcc28326b897b70c3597dbf8f0/packages/taut-compiler/driver/proofs/lean4/DriverDdcMetatheory.lean)
+- `computer-science-verification`: [`packages/taut-compiler/driver/proofs/lean4/TautSpecDefs.lean`](https://github.com/taut-lang/taut/blob/d36671ce05f589dcc28326b897b70c3597dbf8f0/packages/taut-compiler/driver/proofs/lean4/TautSpecDefs.lean)
+- `computer-science-verification`: [`packages/taut-compiler/loader/proofs/lean4/LoaderLspMetatheory.lean`](https://github.com/taut-lang/taut/blob/d36671ce05f589dcc28326b897b70c3597dbf8f0/packages/taut-compiler/loader/proofs/lean4/LoaderLspMetatheory.lean)
+- `tensors-ml-gpu`: [`packages/taut-gpu/proofs/lean4/GpuTileMetatheory.lean`](https://github.com/taut-lang/taut/blob/d36671ce05f589dcc28326b897b70c3597dbf8f0/packages/taut-gpu/proofs/lean4/GpuTileMetatheory.lean)
+- `tensors-ml-gpu`: [`packages/taut-gpu/proofs/lean4/TautSpecDefs.lean`](https://github.com/taut-lang/taut/blob/d36671ce05f589dcc28326b897b70c3597dbf8f0/packages/taut-gpu/proofs/lean4/TautSpecDefs.lean)
+- `tensors-ml-gpu`: [`packages/taut-kernel/proofs/lean4/TautKernelMetatheory.lean`](https://github.com/taut-lang/taut/blob/d36671ce05f589dcc28326b897b70c3597dbf8f0/packages/taut-kernel/proofs/lean4/TautKernelMetatheory.lean)

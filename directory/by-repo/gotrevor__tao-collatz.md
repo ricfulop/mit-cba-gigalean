@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `907302e6dcf796ad64261d668b18b12fecdd7096`
 - **Formal Proof Files:** `50` (out of `230` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gotrevor__tao-collatz.jsonl.gz` (842 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `4.88 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-11-29T21:03:46Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

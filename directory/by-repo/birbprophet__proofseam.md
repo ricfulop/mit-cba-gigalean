@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/birbprophet/proofseam
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `db42bb730cefa34c442a0bd01580bfccf7814a07`
-- **Formal Proof Files:** `77` (out of `1,936` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `32389de099e9c23417a894c796f0af7bbb95e1b5`
+- **Formal Proof Files:** `77` (out of `1,952` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/birbprophet__proofseam.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `13.78 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T06:48:47Z`
+- **Upstream Git Size:** `13.80 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T07:52:36Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -30,9 +30,9 @@ python3 scripts/gigalean.py fetch birbprophet/proofseam --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`examples/quickstart/lean/base.lean`](https://github.com/birbprophet/proofseam/blob/db42bb730cefa34c442a0bd01580bfccf7814a07/examples/quickstart/lean/base.lean)
-- `formalized-papers-general`: [`examples/quickstart/lean/head.lean`](https://github.com/birbprophet/proofseam/blob/db42bb730cefa34c442a0bd01580bfccf7814a07/examples/quickstart/lean/head.lean)
-- `formalized-papers-general`: [`packages/core/src/witness/driver.lean`](https://github.com/birbprophet/proofseam/blob/db42bb730cefa34c442a0bd01580bfccf7814a07/packages/core/src/witness/driver.lean)
-- `tactics-meta-infrastructure`: [`lean/pbt/plausiblecheck.lean`](https://github.com/birbprophet/proofseam/blob/db42bb730cefa34c442a0bd01580bfccf7814a07/lean/pbt/plausiblecheck.lean)
-- `tactics-meta-infrastructure`: [`lean/proofseam.lean`](https://github.com/birbprophet/proofseam/blob/db42bb730cefa34c442a0bd01580bfccf7814a07/lean/proofseam.lean)
-- `tactics-meta-infrastructure`: [`lean/proofseam/anchor.lean`](https://github.com/birbprophet/proofseam/blob/db42bb730cefa34c442a0bd01580bfccf7814a07/lean/proofseam/anchor.lean)
+- `formalized-papers-general`: [`examples/quickstart/lean/base.lean`](https://github.com/birbprophet/proofseam/blob/32389de099e9c23417a894c796f0af7bbb95e1b5/examples/quickstart/lean/base.lean)
+- `formalized-papers-general`: [`examples/quickstart/lean/head.lean`](https://github.com/birbprophet/proofseam/blob/32389de099e9c23417a894c796f0af7bbb95e1b5/examples/quickstart/lean/head.lean)
+- `formalized-papers-general`: [`packages/core/src/witness/driver.lean`](https://github.com/birbprophet/proofseam/blob/32389de099e9c23417a894c796f0af7bbb95e1b5/packages/core/src/witness/driver.lean)
+- `tactics-meta-infrastructure`: [`lean/pbt/plausiblecheck.lean`](https://github.com/birbprophet/proofseam/blob/32389de099e9c23417a894c796f0af7bbb95e1b5/lean/pbt/plausiblecheck.lean)
+- `tactics-meta-infrastructure`: [`lean/proofseam.lean`](https://github.com/birbprophet/proofseam/blob/32389de099e9c23417a894c796f0af7bbb95e1b5/lean/proofseam.lean)
+- `tactics-meta-infrastructure`: [`lean/proofseam/anchor.lean`](https://github.com/birbprophet/proofseam/blob/32389de099e9c23417a894c796f0af7bbb95e1b5/lean/proofseam/anchor.lean)

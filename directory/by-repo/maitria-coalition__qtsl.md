@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3c437e39dc788c3305e8e730ba19ab214279861e`
 - **Formal Proof Files:** `698` (out of `2,114` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/maitria-coalition__qtsl.jsonl.gz` (8.5 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `130.93 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `2026-12-10T02:28:21Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

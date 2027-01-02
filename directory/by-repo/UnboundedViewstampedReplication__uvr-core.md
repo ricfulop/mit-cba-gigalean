@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/UnboundedViewstampedReplication/uvr-core
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e8ee2fef9a4d86e49a989d4cfdf807fb936668e1`
+- **Pinned Commit (`main`):** `43950f178563ef7f1de7223d6708a86cad1f4e88`
 - **Formal Proof Files:** `72` (out of `623` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/UnboundedViewstampedReplication__uvr-core.jsonl.gz` (1.1 KB)
 - **Upstream Git Size:** `91.28 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-01T09:33:29Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-02T07:22:51Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -30,8 +30,8 @@ python3 scripts/gigalean.py fetch UnboundedViewstampedReplication/uvr-core --des
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`formal/lean-c-spike/Bridge.lean`](https://github.com/UnboundedViewstampedReplication/uvr-core/blob/e8ee2fef9a4d86e49a989d4cfdf807fb936668e1/formal/lean-c-spike/Bridge.lean)
-- `computer-science-verification`: [`formal/lean-c-spike/Bridge/Wire.lean`](https://github.com/UnboundedViewstampedReplication/uvr-core/blob/e8ee2fef9a4d86e49a989d4cfdf807fb936668e1/formal/lean-c-spike/Bridge/Wire.lean)
-- `computer-science-verification`: [`formal/lean-c-spike/Hello.lean`](https://github.com/UnboundedViewstampedReplication/uvr-core/blob/e8ee2fef9a4d86e49a989d4cfdf807fb936668e1/formal/lean-c-spike/Hello.lean)
-- `hardware-circuits-zk`: [`formal/uvr-lean/UVR/Core/Pipeline.lean`](https://github.com/UnboundedViewstampedReplication/uvr-core/blob/e8ee2fef9a4d86e49a989d4cfdf807fb936668e1/formal/uvr-lean/UVR/Core/Pipeline.lean)
-- `hardware-circuits-zk`: [`formal/uvr-lean/UVR/Core/PipelineTransitions.lean`](https://github.com/UnboundedViewstampedReplication/uvr-core/blob/e8ee2fef9a4d86e49a989d4cfdf807fb936668e1/formal/uvr-lean/UVR/Core/PipelineTransitions.lean)
+- `computer-science-verification`: [`formal/lean-c-spike/Bridge.lean`](https://github.com/UnboundedViewstampedReplication/uvr-core/blob/43950f178563ef7f1de7223d6708a86cad1f4e88/formal/lean-c-spike/Bridge.lean)
+- `computer-science-verification`: [`formal/lean-c-spike/Bridge/Wire.lean`](https://github.com/UnboundedViewstampedReplication/uvr-core/blob/43950f178563ef7f1de7223d6708a86cad1f4e88/formal/lean-c-spike/Bridge/Wire.lean)
+- `computer-science-verification`: [`formal/lean-c-spike/Hello.lean`](https://github.com/UnboundedViewstampedReplication/uvr-core/blob/43950f178563ef7f1de7223d6708a86cad1f4e88/formal/lean-c-spike/Hello.lean)
+- `hardware-circuits-zk`: [`formal/uvr-lean/UVR/Core/Pipeline.lean`](https://github.com/UnboundedViewstampedReplication/uvr-core/blob/43950f178563ef7f1de7223d6708a86cad1f4e88/formal/uvr-lean/UVR/Core/Pipeline.lean)
+- `hardware-circuits-zk`: [`formal/uvr-lean/UVR/Core/PipelineTransitions.lean`](https://github.com/UnboundedViewstampedReplication/uvr-core/blob/43950f178563ef7f1de7223d6708a86cad1f4e88/formal/uvr-lean/UVR/Core/PipelineTransitions.lean)

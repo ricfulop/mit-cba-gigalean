@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `20aff6555c1688781923bb48112b2d56f0d5a043`
 - **Formal Proof Files:** `46` (out of `77` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/paulbutcher__lean-routing.jsonl.gz` (712 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `465.0 KB` | **Stars:** `6` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-21T14:33:16Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

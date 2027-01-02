@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `df560b7e7fc743ea26e453b0f6e6cc5e0470b034`
 - **Formal Proof Files:** `249` (out of `727` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/muzafferkal__circuitprover-sv.jsonl.gz` (2.5 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `463.0 KB` | **Stars:** `6` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-09-05T16:39:37Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

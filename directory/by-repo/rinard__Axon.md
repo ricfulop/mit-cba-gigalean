@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `036e0f34cde561ebffbadba6f54bcb06c14c4c04`
 - **Formal Proof Files:** `68` (out of `788` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rinard__Axon.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `901.0 KB` | **Stars:** `6` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-11-27T14:10:51Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

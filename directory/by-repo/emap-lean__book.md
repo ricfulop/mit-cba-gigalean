@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3a8e05588b5e166e72f0d9bad6a8e4fc9711e271`
 - **Formal Proof Files:** `26` (out of `32` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/emap-lean__book.jsonl.gz` (510 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `438.0 KB` | **Stars:** `8` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-26T11:33:14Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

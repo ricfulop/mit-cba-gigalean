@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0c2c2d7b6037f3e7146c541f24a5d68ac6db19b0`
 - **Formal Proof Files:** `29` (out of `46` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Antoine2718__LeanTorch-Cert.jsonl.gz` (567 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.15.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `440.0 KB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.15.0` | **Last Pushed:** `2026-12-02T13:58:00Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

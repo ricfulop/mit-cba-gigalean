@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `56ed0cae3dc3bb2fdba5d31e0c114a41d9466aaf`
 - **Formal Proof Files:** `268` (out of `1,741` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/math-fournity__ZFC-Failure.jsonl.gz` (3.6 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `594.87 MB` | **Stars:** `6` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-10-23T18:14:57Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

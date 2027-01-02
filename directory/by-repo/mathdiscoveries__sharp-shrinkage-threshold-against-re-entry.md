@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `54d2b671f1369b632c30f7ec1ed8c9ab9dc1797c`
 - **Formal Proof Files:** `19` (out of `46` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__sharp-shrinkage-threshold-against-re-entry.jsonl.gz` (425 B)
-- **Upstream Git Size:** `132.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T06:11:58Z`
+- **Upstream Git Size:** `147.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T07:12:54Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The sharp amount of correlation shrinkage that prevents re-entry under a common position limit.
 
 ## Agent Commands

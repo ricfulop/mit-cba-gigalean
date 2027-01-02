@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/DRMacIver/topology-by-example
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `37cea7abf1e1f5ca95f49a66927f05188b61063f`
+- **Pinned Commit (`main`):** `97f9684e66b31d431c5c814cae2b94b5c69a8442`
 - **Formal Proof Files:** `41,498` (out of `117,745` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DRMacIver__topology-by-example__part01.jsonl.gz`, `index/repos/DRMacIver__topology-by-example__part02.jsonl.gz` (434.6 KB)
 - **Upstream Git Size:** `1.27 GB` | **Stars:** `7` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2027-01-02T06:27:23Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2027-01-02T07:45:03Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -34,11 +34,11 @@ python3 scripts/gigalean.py fetch DRMacIver/topology-by-example --dest .cache/ch
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`tests/fixtures/mathlib_crosswalk/Counterexamples/Toy.lean`](https://github.com/DRMacIver/topology-by-example/blob/37cea7abf1e1f5ca95f49a66927f05188b61063f/tests/fixtures/mathlib_crosswalk/Counterexamples/Toy.lean)
-- `formalized-papers-general`: [`tools/RankExport.lean`](https://github.com/DRMacIver/topology-by-example/blob/37cea7abf1e1f5ca95f49a66927f05188b61063f/tools/RankExport.lean)
-- `formalized-papers-general`: [`tools/check_awards.lean`](https://github.com/DRMacIver/topology-by-example/blob/37cea7abf1e1f5ca95f49a66927f05188b61063f/tools/check_awards.lean)
-- `hardware-circuits-zk`: [`tools/textbook_pipeline/halbeisen/scripts/AxiomAudit.lean`](https://github.com/DRMacIver/topology-by-example/blob/37cea7abf1e1f5ca95f49a66927f05188b61063f/tools/textbook_pipeline/halbeisen/scripts/AxiomAudit.lean)
-- `logic-foundations`: [`tools/forcing_search.lean`](https://github.com/DRMacIver/topology-by-example/blob/37cea7abf1e1f5ca95f49a66927f05188b61063f/tools/forcing_search.lean)
-- `tactics-meta-infrastructure`: [`lean/ComplexDynamics/Carleson/Calculations.lean`](https://github.com/DRMacIver/topology-by-example/blob/37cea7abf1e1f5ca95f49a66927f05188b61063f/lean/ComplexDynamics/Carleson/Calculations.lean)
-- `tactics-meta-infrastructure`: [`lean/ComplexDynamics/Carleson/Defs.lean`](https://github.com/DRMacIver/topology-by-example/blob/37cea7abf1e1f5ca95f49a66927f05188b61063f/lean/ComplexDynamics/Carleson/Defs.lean)
-- `tactics-meta-infrastructure`: [`lean/ComplexDynamics/Carleson/DoublingMeasure.lean`](https://github.com/DRMacIver/topology-by-example/blob/37cea7abf1e1f5ca95f49a66927f05188b61063f/lean/ComplexDynamics/Carleson/DoublingMeasure.lean)
+- `formalized-papers-general`: [`tests/fixtures/mathlib_crosswalk/Counterexamples/Toy.lean`](https://github.com/DRMacIver/topology-by-example/blob/97f9684e66b31d431c5c814cae2b94b5c69a8442/tests/fixtures/mathlib_crosswalk/Counterexamples/Toy.lean)
+- `formalized-papers-general`: [`tools/RankExport.lean`](https://github.com/DRMacIver/topology-by-example/blob/97f9684e66b31d431c5c814cae2b94b5c69a8442/tools/RankExport.lean)
+- `formalized-papers-general`: [`tools/check_awards.lean`](https://github.com/DRMacIver/topology-by-example/blob/97f9684e66b31d431c5c814cae2b94b5c69a8442/tools/check_awards.lean)
+- `hardware-circuits-zk`: [`tools/textbook_pipeline/halbeisen/scripts/AxiomAudit.lean`](https://github.com/DRMacIver/topology-by-example/blob/97f9684e66b31d431c5c814cae2b94b5c69a8442/tools/textbook_pipeline/halbeisen/scripts/AxiomAudit.lean)
+- `logic-foundations`: [`tools/forcing_search.lean`](https://github.com/DRMacIver/topology-by-example/blob/97f9684e66b31d431c5c814cae2b94b5c69a8442/tools/forcing_search.lean)
+- `tactics-meta-infrastructure`: [`lean/ComplexDynamics/Carleson/Calculations.lean`](https://github.com/DRMacIver/topology-by-example/blob/97f9684e66b31d431c5c814cae2b94b5c69a8442/lean/ComplexDynamics/Carleson/Calculations.lean)
+- `tactics-meta-infrastructure`: [`lean/ComplexDynamics/Carleson/Defs.lean`](https://github.com/DRMacIver/topology-by-example/blob/97f9684e66b31d431c5c814cae2b94b5c69a8442/lean/ComplexDynamics/Carleson/Defs.lean)
+- `tactics-meta-infrastructure`: [`lean/ComplexDynamics/Carleson/DoublingMeasure.lean`](https://github.com/DRMacIver/topology-by-example/blob/97f9684e66b31d431c5c814cae2b94b5c69a8442/lean/ComplexDynamics/Carleson/DoublingMeasure.lean)

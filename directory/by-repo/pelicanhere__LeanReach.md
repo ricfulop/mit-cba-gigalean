@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6c584d2da28cb866c6f7f43424be44c48b7a8c72`
 - **Formal Proof Files:** `41` (out of `62` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pelicanhere__LeanReach.jsonl.gz` (707 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.09 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-08-15T09:30:51Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

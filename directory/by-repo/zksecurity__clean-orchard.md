@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b5b93ee42a2b97ec2b997a4924c87c755663c5e8`
 - **Formal Proof Files:** `50` (out of `59` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/zksecurity__clean-orchard.jsonl.gz` (871 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `543.0 KB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-07-14T09:49:51Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

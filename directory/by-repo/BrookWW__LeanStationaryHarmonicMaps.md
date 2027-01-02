@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `bde641f98085e5a0443c10779a6fe519190b6adc`
 - **Formal Proof Files:** `36` (out of `49` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BrookWW__LeanStationaryHarmonicMaps.jsonl.gz` (682 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `278.0 KB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `2026-06-28T18:20:56Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

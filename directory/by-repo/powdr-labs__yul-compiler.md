@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `330923e0be35fc02c6cdb325e737003bb79230a8`
 - **Formal Proof Files:** `248` (out of `318` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/powdr-labs__yul-compiler.jsonl.gz` (2.9 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `5.67 MB` | **Stars:** `6` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-09-04T14:47:33Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

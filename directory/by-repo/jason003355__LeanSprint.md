@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `14` (out of `126` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jason003355__LeanSprint.jsonl.gz` (392 B)
 - **Upstream Git Size:** `287.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T06:54:53Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T07:04:48Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `89` (out of `7,933` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/libdither__disp.jsonl.gz` (1.2 KB)
 - **Upstream Git Size:** `54.76 MB` | **Stars:** `43` | **License:** `Unlicense`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2027-01-02T05:21:46Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2027-01-02T07:31:49Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

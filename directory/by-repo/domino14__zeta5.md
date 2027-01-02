@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3da8eb1b91f9a90a1c0b7959e845c060dbd16256`
 - **Formal Proof Files:** `61` (out of `88` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/domino14__zeta5.jsonl.gz` (808 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `363.0 KB` | **Stars:** `12` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-09-23T17:19:53Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

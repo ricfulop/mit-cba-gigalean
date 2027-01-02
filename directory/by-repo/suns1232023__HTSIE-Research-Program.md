@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `42` (out of `85` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/suns1232023__HTSIE-Research-Program.jsonl.gz` (849 B)
 - **Upstream Git Size:** `18.80 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.14.0` | **Last Pushed:** `2027-01-02T04:59:01Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.14.0` | **Last Pushed:** `2027-01-02T07:29:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
