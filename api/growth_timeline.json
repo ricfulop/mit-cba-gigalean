@@ -1,28 +1,28 @@
 {
-  "generated_at_utc": "2027-01-02T10:18:49Z",
+  "generated_at_utc": "2027-01-02T13:23:40Z",
   "snapshot_date": "2027-01-02",
-  "total_lean4_repos": 8535,
-  "total_lean4_files": 14282338,
+  "total_lean4_repos": 8938,
+  "total_lean4_files": 14421027,
   "exact_git_repos_count": 47,
   "exact_git_files_covered": 6691442,
-  "exact_git_coverage_pct": 46.9,
+  "exact_git_coverage_pct": 46.4,
   "summary_metrics": {
-    "growth_2022_to_now_x": 634.8,
-    "growth_2026_ytd_x": 49.8,
+    "growth_2022_to_now_x": 641.0,
+    "growth_2026_ytd_x": 50.3,
     "cagr_2022_to_2026_jan_pct": 89.0,
-    "added_since_2026_09_01": 13302645,
+    "added_since_2026_09_01": 13441334,
     "days_since_2026_09_01": 123,
-    "added_since_2026_11_01": 11401589,
-    "added_since_2026_12_01": 9368860,
-    "doubling_time_30d_days": 21.0,
-    "doubling_time_14d_days": 23.8,
-    "q4_2026_doubling_time_days": 27.7,
-    "sep_2026_doubling_time_days": 31.8,
-    "repos_added_in_2026": 7096,
+    "added_since_2026_11_01": 11540278,
+    "added_since_2026_12_01": 9507549,
+    "doubling_time_30d_days": 20.8,
+    "doubling_time_14d_days": 23.3,
+    "q4_2026_doubling_time_days": 27.6,
+    "sep_2026_doubling_time_days": 31.7,
+    "repos_added_in_2026": 7499,
     "cohort_shares_pct": {
-      "frontier": 15.5,
+      "frontier": 15.4,
       "papers": 1.8,
-      "community": 82.3,
+      "community": 82.5,
       "core": 0.4
     }
   },
@@ -128,11 +128,11 @@
     },
     {
       "date": "2027-01-02",
-      "total_files": 14282338,
-      "repo_count": 8535,
-      "core": 52580,
-      "community": 11761017,
-      "frontier": 2209957,
+      "total_files": 14421027,
+      "repo_count": 8938,
+      "core": 52776,
+      "community": 11894405,
+      "frontier": 2215062,
       "papers": 258784
     }
   ],
@@ -148,7 +148,7 @@
     },
     {
       "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
-      "formal_files": 514770,
+      "formal_files": 516000,
       "launch_date": "2026-12-04",
       "cohort": "community",
       "primary_domain": "tactics-meta-infrastructure",
@@ -157,7 +157,7 @@
     },
     {
       "repo": "dbccpage/omega_codex",
-      "formal_files": 360054,
+      "formal_files": 360058,
       "launch_date": "2026-10-31",
       "cohort": "community",
       "primary_domain": "tactics-meta-infrastructure",
@@ -179,7 +179,7 @@
       "launch_date": "2026-10-06",
       "cohort": "frontier",
       "primary_domain": "tactics-meta-infrastructure",
-      "stars": 23047,
+      "stars": 23100,
       "exact_git_history": true
     },
     {
@@ -1167,11 +1167,11 @@
     },
     {
       "date": "2027-01-02",
-      "total_files": 14282338,
-      "repo_count": 8535,
-      "core": 52580,
-      "community": 11761017,
-      "frontier": 2209957,
+      "total_files": 14421027,
+      "repo_count": 8938,
+      "core": 52776,
+      "community": 11894405,
+      "frontier": 2215062,
       "papers": 258784
     }
   ]
