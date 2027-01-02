@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `812c7ca31b71303a7e6620dd5ca96bd48fcc5090`
 - **Formal Proof Files:** `6` (out of `1,598` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kent-tokyo__sekirei.jsonl.gz` (227 B)
-- **Upstream Git Size:** `12.07 MB` | **Stars:** `5` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2027-01-02T06:54:28Z`
+- **Upstream Git Size:** `12.08 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2027-01-02T13:09:39Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

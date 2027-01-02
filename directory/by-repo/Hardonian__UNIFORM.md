@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8313c0496711bea62642b1930aa9854cca9dbd55`
 - **Formal Proof Files:** `149` (out of `525` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Hardonian__UNIFORM.jsonl.gz` (1.9 KB)
-- **Upstream Git Size:** `3.46 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T04:25:10Z`
+- **Upstream Git Size:** `3.70 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T12:44:47Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

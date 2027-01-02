@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `43f303e3addd00b02ed01a99be9d432ccc9f8605`
 - **Formal Proof Files:** `36` (out of `202` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/thomasahle__halftime-hash-audit.jsonl.gz` (580 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `9.69 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-09-19T08:33:14Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5186a35bf2499b39aa71c5e8b459961d0869a666`
 - **Formal Proof Files:** `820` (out of `1,094` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/zkcompiler__zkc.jsonl.gz` (9.3 KB)
-- **Upstream Git Size:** `59.68 MB` | **Stars:** `12` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T10:32:40Z`
+- **Upstream Git Size:** `59.73 MB` | **Stars:** `12` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T14:07:59Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

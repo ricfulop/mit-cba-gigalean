@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f1768440a06107b58b0057c75a711d60e85b30a0`
 - **Formal Proof Files:** `15` (out of `99` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/adrenalineusmle__native-cognition-kernel.jsonl.gz` (270 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `5.09 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.1` | **Last Pushed:** `2026-09-05T09:57:21Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

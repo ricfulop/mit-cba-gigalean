@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a7600b913958595d8ef66584a5020fe788f4cf2c`
 - **Formal Proof Files:** `7` (out of `196` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/l4rp7__vexil.jsonl.gz` (302 B)
-- **Upstream Git Size:** `2.90 MB` | **Stars:** `3` | **License:** `MIT`
+- **Upstream Git Size:** `2.93 MB` | **Stars:** `3` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T11:26:26Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

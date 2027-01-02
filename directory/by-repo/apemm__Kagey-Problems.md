@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `96194d22e1d8ae1fca1fd1ffd6cb6e4433a73906`
 - **Formal Proof Files:** `620` (out of `1,221` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/apemm__Kagey-Problems.jsonl.gz` (6.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `162.19 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-11-19T19:36:14Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

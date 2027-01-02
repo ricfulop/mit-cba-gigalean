@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `cc1b15ecdae120c2bac7d2fc4696181dfd712c0a`
 - **Formal Proof Files:** `30` (out of `36` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/barineco__lean-lexicon.jsonl.gz` (489 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `57.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-04-20T14:37:12Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

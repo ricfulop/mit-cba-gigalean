@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `37515618b36cc623a3dd8165edc4814278a4ffbc`
 - **Formal Proof Files:** `34` (out of `1,357` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gosuda__bitcoin-rs.jsonl.gz` (647 B)
-- **Upstream Git Size:** `66.62 MB` | **Stars:** `64` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T11:04:34Z`
+- **Upstream Git Size:** `66.64 MB` | **Stars:** `64` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T12:50:44Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:lean-toolchain leanprover/lean4).
 
 ## Agent Commands

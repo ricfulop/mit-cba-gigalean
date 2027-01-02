@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2ac494fe54670d0dd332f103d494827a2f67c001`
 - **Formal Proof Files:** `9` (out of `107` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Th0rgal__folio-photos.jsonl.gz` (247 B)
-- **Upstream Git Size:** `3.40 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T09:10:52Z`
+- **Upstream Git Size:** `3.41 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T12:25:49Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

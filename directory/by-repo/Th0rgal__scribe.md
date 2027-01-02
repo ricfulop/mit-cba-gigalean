@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `6` (out of `236` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Th0rgal__scribe.jsonl.gz` (216 B)
 - **Upstream Git Size:** `25.51 MB` | **Stars:** `3` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T09:17:03Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T12:25:45Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

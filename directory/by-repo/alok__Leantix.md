@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `12` (out of `27` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alok__Leantix.jsonl.gz` (333 B)
 - **Upstream Git Size:** `126.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4-nightly:nightly-2025-06-09` | **Last Pushed:** `2026-01-02T00:04:16Z`
+- **Lean Toolchain:** `leanprover/lean4-nightly:nightly-2025-06-09` | **Last Pushed:** `2026-12-02T06:39:34Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `bc434e22ef16b70614e026f513f0977287adc9bd`
 - **Formal Proof Files:** `5` (out of `1,102` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TimWillebrands__slarp.jsonl.gz` (199 B)
-- **Upstream Git Size:** `13.58 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T11:33:08Z`
+- **Upstream Git Size:** `13.73 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T12:59:41Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

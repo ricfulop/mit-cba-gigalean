@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `91a79e28cc13d8a7a239d33342ef8f60b1fbe91f`
 - **Formal Proof Files:** `2` (out of `34` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ayame-aqua__bayesian-security-games.jsonl.gz` (176 B)
-- **Upstream Git Size:** `3.57 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-02T11:21:00Z`
+- **Upstream Git Size:** `3.58 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-02T13:20:34Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/beautyofhelin/percolator-watch
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `22f4abad8e4d4884ff57b74f8707f2e1482b23c9`
+- **Pinned Commit (`main`):** `3f2aa51a757089010b0c58de816249600451d61d`
 - **Formal Proof Files:** `1` (out of `85` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/beautyofhelin__percolator-watch.jsonl.gz` (164 B)
 - **Upstream Git Size:** `7.41 MB` | **Stars:** `1` | **License:** `MIT`
@@ -27,4 +27,4 @@ python3 scripts/gigalean.py fetch beautyofhelin/percolator-watch --dest .cache/c
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`scripts/ProofIndex.lean`](https://github.com/beautyofhelin/percolator-watch/blob/22f4abad8e4d4884ff57b74f8707f2e1482b23c9/scripts/ProofIndex.lean)
+- `formalized-papers-general`: [`scripts/ProofIndex.lean`](https://github.com/beautyofhelin/percolator-watch/blob/3f2aa51a757089010b0c58de816249600451d61d/scripts/ProofIndex.lean)

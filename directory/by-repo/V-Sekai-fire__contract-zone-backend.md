@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f3c1e2f3adfe26d718d7d729f1b36028bed7ce58`
 - **Formal Proof Files:** `52` (out of `2,254` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/V-Sekai-fire__contract-zone-backend.jsonl.gz` (779 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `98.48 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-06T23:01:17Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

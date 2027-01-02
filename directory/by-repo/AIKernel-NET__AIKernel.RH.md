@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5a9b625af2bd3393cf0a90e364e3aa939aa2c810`
 - **Formal Proof Files:** `13` (out of `78` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AIKernel-NET__AIKernel.RH.jsonl.gz` (322 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.10 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0-rc1` | **Last Pushed:** `2026-11-29T21:17:15Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

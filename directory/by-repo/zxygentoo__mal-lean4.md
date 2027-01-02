@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `40ccea2ef5aa70ce50707b0524ef28ea208acf95`
 - **Formal Proof Files:** `19` (out of `31` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/zxygentoo__mal-lean4.jsonl.gz` (342 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `225.0 KB` | **Stars:** `2` | **License:** `MPL-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-05-28T09:27:05Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

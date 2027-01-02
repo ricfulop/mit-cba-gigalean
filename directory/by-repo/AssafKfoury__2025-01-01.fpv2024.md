@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `123c5b15277a1deb7c8eba522ae88ae7d24c34a6`
 - **Formal Proof Files:** `37` (out of `47` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AssafKfoury__2025-01-01.fpv2024.jsonl.gz` (649 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.10.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `186.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.10.0` | **Last Pushed:** `2025-02-03T21:05:42Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

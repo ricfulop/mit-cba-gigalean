@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `59430d960e10ac2df9fa461bba1c737e31b0054b`
 - **Formal Proof Files:** `28` (out of `282` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/zwyhahaha__FormalTextbooks.jsonl.gz` (439 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.13.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `3.67 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.13.0` | **Last Pushed:** `2026-03-23T17:36:37Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

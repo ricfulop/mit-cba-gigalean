@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Rageking8/lean-irrational-pi-add-e
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a66d0449f147641319c70f8075b91684b3f8121e`
+- **Pinned Commit (`main`):** `2c274b12992cc83b58cab47e3dec6cf6a5f7c82a`
 - **Formal Proof Files:** `1` (out of `7` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Rageking8__lean-irrational-pi-add-e.jsonl.gz` (160 B)
 - **Upstream Git Size:** `1.43 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-01T19:22:20Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-02T13:10:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,4 +27,4 @@ python3 scripts/gigalean.py fetch Rageking8/lean-irrational-pi-add-e --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`irrational_pi_add_e.lean`](https://github.com/Rageking8/lean-irrational-pi-add-e/blob/a66d0449f147641319c70f8075b91684b3f8121e/irrational_pi_add_e.lean)
+- `tactics-meta-infrastructure`: [`irrational_pi_add_e.lean`](https://github.com/Rageking8/lean-irrational-pi-add-e/blob/2c274b12992cc83b58cab47e3dec6cf6a5f7c82a/irrational_pi_add_e.lean)

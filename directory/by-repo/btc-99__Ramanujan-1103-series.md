@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `52ddefa3994434915f75524b469f523801bd75fb`
 - **Formal Proof Files:** `26` (out of `33` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/btc-99__Ramanujan-1103-series.jsonl.gz` (419 B)
-- **Upstream Git Size:** `463.0 KB` | **Stars:** `15` | **License:** `Unknown`
+- **Upstream Git Size:** `463.0 KB` | **Stars:** `16` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2027-01-01T03:35:22Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

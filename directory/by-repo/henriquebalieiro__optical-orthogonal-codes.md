@@ -2,8 +2,8 @@
 
 - **Upstream URL:** https://github.com/henriquebalieiro/optical-orthogonal-codes
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f9f5a446cb39ea85263b64c3b4c19852b313f04b`
-- **Formal Proof Files:** `32` (out of `167` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `8fd95e7e094bbaa9211c09ae29cec303b59e14ba`
+- **Formal Proof Files:** `32` (out of `169` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/henriquebalieiro__optical-orthogonal-codes.jsonl.gz` (401 B)
 - **Upstream Git Size:** `22.26 MB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.20.0` | **Last Pushed:** `2027-01-02T09:06:00Z`
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch henriquebalieiro/optical-orthogonal-codes --de
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/Ooc.lean`](https://github.com/henriquebalieiro/optical-orthogonal-codes/blob/f9f5a446cb39ea85263b64c3b4c19852b313f04b/lean/Ooc.lean)
-- `tactics-meta-infrastructure`: [`lean/Ooc/Bound.lean`](https://github.com/henriquebalieiro/optical-orthogonal-codes/blob/f9f5a446cb39ea85263b64c3b4c19852b313f04b/lean/Ooc/Bound.lean)
-- `tactics-meta-infrastructure`: [`lean/Ooc/Check.lean`](https://github.com/henriquebalieiro/optical-orthogonal-codes/blob/f9f5a446cb39ea85263b64c3b4c19852b313f04b/lean/Ooc/Check.lean)
+- `tactics-meta-infrastructure`: [`lean/Ooc.lean`](https://github.com/henriquebalieiro/optical-orthogonal-codes/blob/8fd95e7e094bbaa9211c09ae29cec303b59e14ba/lean/Ooc.lean)
+- `tactics-meta-infrastructure`: [`lean/Ooc/Bound.lean`](https://github.com/henriquebalieiro/optical-orthogonal-codes/blob/8fd95e7e094bbaa9211c09ae29cec303b59e14ba/lean/Ooc/Bound.lean)
+- `tactics-meta-infrastructure`: [`lean/Ooc/Check.lean`](https://github.com/henriquebalieiro/optical-orthogonal-codes/blob/8fd95e7e094bbaa9211c09ae29cec303b59e14ba/lean/Ooc/Check.lean)

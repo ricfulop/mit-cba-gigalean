@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `76b18d08aa2927ac1c898ff2a60242597b87be80`
 - **Formal Proof Files:** `21` (out of `36` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alok__LeanNetHack.jsonl.gz` (404 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4-nightly:nightly-2025-06-19` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `53.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4-nightly:nightly-2025-06-19` | **Last Pushed:** `2026-01-02T00:04:14Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

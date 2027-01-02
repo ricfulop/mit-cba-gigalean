@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f3ea5e7d4d37eb65e2a8ca6d546f609fa4351c11`
 - **Formal Proof Files:** `279` (out of `421` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/anshM123__GYNI-Causal-Problem.jsonl.gz` (2.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `29.37 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-10-22T03:43:24Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

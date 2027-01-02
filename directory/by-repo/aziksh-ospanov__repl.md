@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0d0e88de2e5d5bebe311d5009f9f4c0b53d4377d`
 - **Formal Proof Files:** `20` (out of `143` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/aziksh-ospanov__repl.jsonl.gz` (442 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.17.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `188.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.17.0` | **Last Pushed:** `2025-06-11T05:22:13Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

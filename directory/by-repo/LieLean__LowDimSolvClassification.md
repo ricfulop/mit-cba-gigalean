@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `11` (out of `17` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LieLean__LowDimSolvClassification.jsonl.gz` (287 B)
 - **Upstream Git Size:** `55.0 KB` | **Stars:** `12` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2025-05-18T22:09:09Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2026-11-03T01:31:01Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

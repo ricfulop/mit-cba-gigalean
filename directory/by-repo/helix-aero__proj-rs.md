@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `21aaee654264c2e8a84fad4acc62d009dbcdc364`
 - **Formal Proof Files:** `2,140` (out of `4,050` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/helix-aero__proj-rs.jsonl.gz` (19.6 KB)
-- **Upstream Git Size:** `35.07 MB` | **Stars:** `1` | **License:** `AGPL-3.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T05:05:00Z`
+- **Upstream Git Size:** `35.12 MB` | **Stars:** `1` | **License:** `AGPL-3.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T14:00:09Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

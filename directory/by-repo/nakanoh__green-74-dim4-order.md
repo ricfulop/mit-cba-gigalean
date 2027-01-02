@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6dfbab013808db7a55516f09d85f7a4cbce932b0`
 - **Formal Proof Files:** `16` (out of `52` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nakanoh__green-74-dim4-order.jsonl.gz` (327 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `56.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T05:35:01Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Green problem 74 in dimension four.
 
 ## Agent Commands

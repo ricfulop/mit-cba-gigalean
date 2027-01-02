@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d3756dbce226960a22201d00cc8547e613800375`
 - **Formal Proof Files:** `66` (out of `287` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/amacgregor__lean-payroll-ca.jsonl.gz` (864 B)
-- **Upstream Git Size:** `2.91 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-31T17:22:29Z`
+- **Upstream Git Size:** `3.04 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-02T12:39:14Z`
 - **Notes:** Auto-discovered from arXiv:2612.49502 — Executable Payroll Rules: Empirical Evaluation of a Multi-Layer Verification Pipeline for Canadian Statutory Updates
 
 ## Agent Commands

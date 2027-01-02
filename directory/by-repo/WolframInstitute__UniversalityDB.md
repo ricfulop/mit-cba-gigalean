@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `edc872942c0df1b1bf2d9b0b6e4a325d1143ee13`
 - **Formal Proof Files:** `19` (out of `105` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/WolframInstitute__UniversalityDB.jsonl.gz` (463 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc6` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `363.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc6` | **Last Pushed:** `2026-11-23T21:59:59Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

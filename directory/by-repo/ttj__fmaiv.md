@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6c8847c7d109f489339ce938b8b8eec901ae2087`
 - **Formal Proof Files:** `32` (out of `159` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ttj__fmaiv.jsonl.gz` (539 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.14 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-05-29T14:14:33Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

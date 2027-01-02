@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1cd3a67d26c9ad22e8eded02fc39960b42e67d36`
 - **Formal Proof Files:** `14` (out of `35` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/beautiful-numbers__even-perfect-structure.jsonl.gz` (357 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `141.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-01T04:13:52Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

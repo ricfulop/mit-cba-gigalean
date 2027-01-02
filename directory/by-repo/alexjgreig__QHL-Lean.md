@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `12` (out of `19` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alexjgreig__QHL-Lean.jsonl.gz` (297 B)
 - **Upstream Git Size:** `67.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.16.0-rc2` | **Last Pushed:** `2025-08-17T11:16:25Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.16.0-rc2` | **Last Pushed:** `2026-11-24T05:57:45Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ca45e175b20c89104cb14a313d0a46311bc2e0ee`
 - **Formal Proof Files:** `32` (out of `38` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/birchmd__lean-aoc.jsonl.gz` (415 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `79.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-03-09T19:48:08Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

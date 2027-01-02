@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `499930a6ed2eeb893d45111ba9248cfd6f3f7b6e`
 - **Formal Proof Files:** `14` (out of `58` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/abcrtzyn__sudoku_prover.jsonl.gz` (373 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.27.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `530.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.27.0` | **Last Pushed:** `2027-01-02T04:28:53Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4dfddcbbc9429bf40cb2232daa7a2c3e2a525ccb`
 - **Formal Proof Files:** `34` (out of `335` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ai4ci__pit-wasserstein.jsonl.gz` (560 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `24.95 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-02T22:35:09Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

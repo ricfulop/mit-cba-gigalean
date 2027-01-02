@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `0efd277035ea5d906d16cb464fab654bb2b37bb3`
 - **Formal Proof Files:** `38` (out of `304` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/luisagreda-aidev__pwtp.jsonl.gz` (451 B)
-- **Upstream Git Size:** `25.59 MB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `28.90 MB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T11:08:58Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

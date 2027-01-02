@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1ee3e44301d5b8993c2cde28ac543faf5f8900de`
 - **Formal Proof Files:** `24` (out of `33` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ArsenyBochkarev__Curtis.jsonl.gz` (457 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `137.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-10-25T13:46:59Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

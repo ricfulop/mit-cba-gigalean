@@ -2,8 +2,8 @@
 
 - **Upstream URL:** https://github.com/PCfVW/oris
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f092ed769c1f8cbfbd34ff78ee97c7c425f29257`
-- **Formal Proof Files:** `66` (out of `626` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `3860f3ce190af9079c49614f72bc06a19d8ab618`
+- **Formal Proof Files:** `66` (out of `630` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/PCfVW__oris.jsonl.gz` (895 B)
 - **Upstream Git Size:** `2.73 MB` | **Stars:** `2` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-02T11:07:43Z`
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch PCfVW/oris --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`Lean/Oris.lean`](https://github.com/PCfVW/oris/blob/f092ed769c1f8cbfbd34ff78ee97c7c425f29257/Lean/Oris.lean)
-- `tactics-meta-infrastructure`: [`Lean/Oris/Arith.lean`](https://github.com/PCfVW/oris/blob/f092ed769c1f8cbfbd34ff78ee97c7c425f29257/Lean/Oris/Arith.lean)
-- `tactics-meta-infrastructure`: [`Lean/Oris/Mem.lean`](https://github.com/PCfVW/oris/blob/f092ed769c1f8cbfbd34ff78ee97c7c425f29257/Lean/Oris/Mem.lean)
+- `tactics-meta-infrastructure`: [`Lean/Oris.lean`](https://github.com/PCfVW/oris/blob/3860f3ce190af9079c49614f72bc06a19d8ab618/Lean/Oris.lean)
+- `tactics-meta-infrastructure`: [`Lean/Oris/Arith.lean`](https://github.com/PCfVW/oris/blob/3860f3ce190af9079c49614f72bc06a19d8ab618/Lean/Oris/Arith.lean)
+- `tactics-meta-infrastructure`: [`Lean/Oris/Mem.lean`](https://github.com/PCfVW/oris/blob/3860f3ce190af9079c49614f72bc06a19d8ab618/Lean/Oris/Mem.lean)

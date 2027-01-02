@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `eaf653eda25a80e176ca0451b27dd5866c39e721`
 - **Formal Proof Files:** `7` (out of `648` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kent-tokyo__chemilva.jsonl.gz` (235 B)
-- **Upstream Git Size:** `8.40 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `8.44 MB` | **Stars:** `4` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2027-01-02T11:46:29Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

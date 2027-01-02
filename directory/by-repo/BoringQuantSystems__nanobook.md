@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `0449ee6b733ad276ca9c77ea49f740d24eb8bc32`
 - **Formal Proof Files:** `17` (out of `511` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BoringQuantSystems__nanobook.jsonl.gz` (383 B)
-- **Upstream Git Size:** `9.28 MB` | **Stars:** `12` | **License:** `MIT`
+- **Upstream Git Size:** `9.30 MB` | **Stars:** `12` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T11:41:26Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ace85fca22f594293da0fbdea22e6e0d757893ba`
 - **Formal Proof Files:** `23` (out of `65` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AlesKracik__Qedrick.jsonl.gz` (518 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.22.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `3.01 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.22.0` | **Last Pushed:** `2026-12-21T15:53:18Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

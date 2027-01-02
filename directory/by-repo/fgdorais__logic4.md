@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `12` (out of `23` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fgdorais__logic4.jsonl.gz` (297 B)
 - **Upstream Git Size:** `86.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc3` | **Last Pushed:** `2026-06-18T08:05:00Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc3` | **Last Pushed:** `2026-06-18T08:05:22Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

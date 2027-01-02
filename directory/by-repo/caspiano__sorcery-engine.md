@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `974ad9822f8381b69adef95b9814021a1e3699c1`
 - **Formal Proof Files:** `61` (out of `1,161` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/caspiano__sorcery-engine.jsonl.gz` (783 B)
-- **Upstream Git Size:** `16.64 MB` | **Stars:** `1` | **License:** `MPL-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.12.0` | **Last Pushed:** `2027-01-02T11:45:12Z`
+- **Upstream Git Size:** `16.98 MB` | **Stars:** `1` | **License:** `MPL-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.12.0` | **Last Pushed:** `2027-01-02T13:03:48Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

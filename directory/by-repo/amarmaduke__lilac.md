@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5e7f7a518be4731f53d06a96e931868cd14140b9`
 - **Formal Proof Files:** `15` (out of `25` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/amarmaduke__lilac.jsonl.gz` (311 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `46.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-09-01T17:24:19Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

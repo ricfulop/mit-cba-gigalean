@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `19f59bb1f7c0c13e77ac2e3492a35c34fbd542aa`
 - **Formal Proof Files:** `214` (out of `5,216` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/babelbible__babel-bible.jsonl.gz` (3.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `57.36 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `2026-10-07T04:29:56Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

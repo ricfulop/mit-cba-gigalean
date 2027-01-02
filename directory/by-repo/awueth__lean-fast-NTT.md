@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ed3e38a254a0d2a484af8c8f8b2c92721caa0c49`
 - **Formal Proof Files:** `14` (out of `19` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/awueth__lean-fast-NTT.jsonl.gz` (329 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.25.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `234.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.25.0` | **Last Pushed:** `2026-01-24T15:16:04Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

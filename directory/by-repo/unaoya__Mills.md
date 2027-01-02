@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3f190750a283191f46e1d381a7653078c2ea6ce2`
 - **Formal Proof Files:** `15` (out of `66` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/unaoya__Mills.jsonl.gz` (324 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.18.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `15.48 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.18.0-rc1` | **Last Pushed:** `2026-06-04T18:35:54Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

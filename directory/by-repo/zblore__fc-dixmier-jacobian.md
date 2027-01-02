@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `12` (out of `27` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/zblore__fc-dixmier-jacobian.jsonl.gz` (304 B)
 - **Upstream Git Size:** `50.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-11-05T14:37:27Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-11-06T10:56:41Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

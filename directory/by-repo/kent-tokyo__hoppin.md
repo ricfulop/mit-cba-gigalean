@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4c757c88950b96451260a9ab39b918a887a708e6`
 - **Formal Proof Files:** `28` (out of `10,186` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kent-tokyo__hoppin.jsonl.gz` (440 B)
-- **Upstream Git Size:** `24.97 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T11:55:57Z`
+- **Upstream Git Size:** `26.28 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T13:18:20Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
