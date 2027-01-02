@@ -2,17 +2,17 @@
 
 Matrices, spectral theory, Lie/group representations, and quantum groups.
 
-- **Total Formal Files:** `314,615`
-- **Contributing Repositories:** `1768`
+- **Total Formal Files:** `314,739`
+- **Contributing Repositories:** `1772`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain linear-representation`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`primaryhosting/brockian-mathematics`](../by-repo/primaryhosting__brockian-mathematics.md) | 30,511 | 43,150 | `fd774550` |
-| [`HuanHuanHuanFFF/lean-math-lab`](../by-repo/HuanHuanHuanFFF__lean-math-lab.md) | 28,365 | 30,540 | `df815b43` |
+| [`HuanHuanHuanFFF/lean-math-lab`](../by-repo/HuanHuanHuanFFF__lean-math-lab.md) | 28,375 | 30,552 | `9c9f565b` |
 | [`formal-math-library/quantum-topology`](../by-repo/formal-math-library__quantum-topology.md) | 16,581 | 356,344 | `cc485809` |
-| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 16,387 | 506,739 | `48482e06` |
+| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 16,482 | 514,770 | `b3ff270b` |
 | [`Oxelra-AI/Qiushi-Engine-Matmul-Research`](../by-repo/Oxelra-AI__Qiushi-Engine-Matmul-Research.md) | 13,428 | 13,438 | `4649c032` |
 | [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | 12,746 | 93,940 | `0c663552` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 11,794 | 112,816 | `16d63430` |
@@ -28,13 +28,13 @@ Matrices, spectral theory, Lie/group representations, and quantum groups.
 | [`mathlib-initiative/Etingof-RepresentationTheory-draft1`](../by-repo/mathlib-initiative__Etingof-RepresentationTheory-draft1.md) | 3,740 | 3,815 | `9377f63e` |
 | [`math-proof/lemma`](../by-repo/math-proof__lemma.md) | 3,564 | 73,165 | `6af39523` |
 | [`grwtsk/math`](../by-repo/grwtsk__math.md) | 3,445 | 78,648 | `6c564e59` |
-| [`benblackthorn/formalizations`](../by-repo/benblackthorn__formalizations.md) | 2,820 | 15,312 | `733d2233` |
+| [`benblackthorn/formalizations`](../by-repo/benblackthorn__formalizations.md) | 2,820 | 15,312 | `0d3d856e` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
 | `aristotle` | 29,821 |
-| `research` | 28,776 |
+| `research` | 28,786 |
 | `library` | 19,351 |
 | `formalization` | 18,711 |
 | `CFSG` | 11,685 |

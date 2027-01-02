@@ -2,15 +2,15 @@
 
 Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integration.
 
-- **Total Formal Files:** `107,491`
-- **Contributing Repositories:** `1260`
+- **Total Formal Files:** `107,685`
+- **Contributing Repositories:** `1263`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain measure-dynamics`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`gexahedron/unit-vector-flows-lean`](../by-repo/gexahedron__unit-vector-flows-lean.md) | 10,166 | 13,359 | `8d6ad53c` |
-| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 8,304 | 506,739 | `48482e06` |
+| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 8,376 | 514,770 | `b3ff270b` |
 | [`scottnarmstrong/KAM-dev`](../by-repo/scottnarmstrong__KAM-dev.md) | 7,474 | 29,952 | `418d78c3` |
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 6,164 | 337,495 | `aabc7405` |
 | [`mahdi-jfri/MinCostFlowAlmostLinear`](../by-repo/mahdi-jfri__MinCostFlowAlmostLinear.md) | 4,645 | 4,794 | `f9954ce0` |
@@ -18,7 +18,7 @@ Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integrati
 | [`SkidanovAlex/leaneval-deepseek`](../by-repo/SkidanovAlex__leaneval-deepseek.md) | 4,378 | 107,041 | `896822d0` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 3,776 | 112,816 | `16d63430` |
 | [`MichaelDevine/Alpoge-Anonymous-Claude`](../by-repo/MichaelDevine__Alpoge-Anonymous-Claude.md) | 2,632 | 100,481 | `26fd7862` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 2,409 | 138,695 | `8f925f38` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 2,409 | 138,702 | `9e00ed6e` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 1,995 | 43,617 | `8391c739` |
 | [`randogelist/attack-on-stokes`](../by-repo/randogelist__attack-on-stokes.md) | 1,970 | 43,068 | `974eedf7` |
 | [`eth-sri/leanlean-october`](../by-repo/eth-sri__leanlean-october.md) | 1,613 | 245,521 | `70697f20` |

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `4,677` (out of `5,116` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/willmcginnis__principia-mathematica-lean.jsonl.gz` (45.7 KB)
 - **Upstream Git Size:** `33.98 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-31T23:29:20Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-02T08:11:19Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/narumiruna/optimlib
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `576914a0160325150f106d79975ffc88f7fd2090`
+- **Pinned Commit (`main`):** `c08333fa1fcd29d4828fb7f60f6d7300cb7952e7`
 - **Formal Proof Files:** `1,064` (out of `1,107` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/narumiruna__optimlib.jsonl.gz` (12.6 KB)
 - **Upstream Git Size:** `3.09 MB` | **Stars:** `3` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2027-01-02T03:11:55Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2027-01-02T08:41:32Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -58,21 +58,21 @@ python3 scripts/gigalean.py fetch narumiruna/optimlib --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Optimlib/Algorithm/GroupLasso.lean`](https://github.com/narumiruna/optimlib/blob/576914a0160325150f106d79975ffc88f7fd2090/Optimlib/Algorithm/GroupLasso.lean)
-- `algebra`: [`OptimlibTest/GroupLasso.lean`](https://github.com/narumiruna/optimlib/blob/576914a0160325150f106d79975ffc88f7fd2090/OptimlibTest/GroupLasso.lean)
-- `analysis`: [`Optimlib/Algorithm/HomogeneousLP.lean`](https://github.com/narumiruna/optimlib/blob/576914a0160325150f106d79975ffc88f7fd2090/Optimlib/Algorithm/HomogeneousLP.lean)
-- `analysis`: [`Optimlib/Algorithm/OperatorNormProjection.lean`](https://github.com/narumiruna/optimlib/blob/576914a0160325150f106d79975ffc88f7fd2090/Optimlib/Algorithm/OperatorNormProjection.lean)
-- `analysis`: [`Optimlib/Analysis/AdaptiveHeight.lean`](https://github.com/narumiruna/optimlib/blob/576914a0160325150f106d79975ffc88f7fd2090/Optimlib/Analysis/AdaptiveHeight.lean)
-- `combinatorics`: [`Optimlib/Cone/PositiveSemidefinite/TranslationSpanning.lean`](https://github.com/narumiruna/optimlib/blob/576914a0160325150f106d79975ffc88f7fd2090/Optimlib/Cone/PositiveSemidefinite/TranslationSpanning.lean)
-- `combinatorics`: [`Optimlib/Cone/SecondOrder/ProjectionGraph.lean`](https://github.com/narumiruna/optimlib/blob/576914a0160325150f106d79975ffc88f7fd2090/Optimlib/Cone/SecondOrder/ProjectionGraph.lean)
-- `combinatorics`: [`Optimlib/Convex/PolyhedralGraph.lean`](https://github.com/narumiruna/optimlib/blob/576914a0160325150f106d79975ffc88f7fd2090/Optimlib/Convex/PolyhedralGraph.lean)
-- `computer-science-verification`: [`OptimlibTest/RowCompression.lean`](https://github.com/narumiruna/optimlib/blob/576914a0160325150f106d79975ffc88f7fd2090/OptimlibTest/RowCompression.lean)
-- `formalized-papers-general`: [`Examples/BauschkeCombettes2017.lean`](https://github.com/narumiruna/optimlib/blob/576914a0160325150f106d79975ffc88f7fd2090/Examples/BauschkeCombettes2017.lean)
-- `formalized-papers-general`: [`Examples/BilevelSensitivity.lean`](https://github.com/narumiruna/optimlib/blob/576914a0160325150f106d79975ffc88f7fd2090/Examples/BilevelSensitivity.lean)
-- `formalized-papers-general`: [`Examples/BoydVandenberghe2004.lean`](https://github.com/narumiruna/optimlib/blob/576914a0160325150f106d79975ffc88f7fd2090/Examples/BoydVandenberghe2004.lean)
-- `geometry-topology`: [`Optimlib/Duality/AffineBound.lean`](https://github.com/narumiruna/optimlib/blob/576914a0160325150f106d79975ffc88f7fd2090/Optimlib/Duality/AffineBound.lean)
-- `geometry-topology`: [`Optimlib/Duality/AffineSlater.lean`](https://github.com/narumiruna/optimlib/blob/576914a0160325150f106d79975ffc88f7fd2090/Optimlib/Duality/AffineSlater.lean)
-- `geometry-topology`: [`Optimlib/Problem/IntegralPolyhedron.lean`](https://github.com/narumiruna/optimlib/blob/576914a0160325150f106d79975ffc88f7fd2090/Optimlib/Problem/IntegralPolyhedron.lean)
-- `information-game-theory`: [`Optimlib/Algorithm/EntropyMirrorProx.lean`](https://github.com/narumiruna/optimlib/blob/576914a0160325150f106d79975ffc88f7fd2090/Optimlib/Algorithm/EntropyMirrorProx.lean)
-- `information-game-theory`: [`Optimlib/Problem/MaximumEntropy.lean`](https://github.com/narumiruna/optimlib/blob/576914a0160325150f106d79975ffc88f7fd2090/Optimlib/Problem/MaximumEntropy.lean)
-- `information-game-theory`: [`OptimlibTest/Entropy.lean`](https://github.com/narumiruna/optimlib/blob/576914a0160325150f106d79975ffc88f7fd2090/OptimlibTest/Entropy.lean)
+- `algebra`: [`Optimlib/Algorithm/GroupLasso.lean`](https://github.com/narumiruna/optimlib/blob/c08333fa1fcd29d4828fb7f60f6d7300cb7952e7/Optimlib/Algorithm/GroupLasso.lean)
+- `algebra`: [`OptimlibTest/GroupLasso.lean`](https://github.com/narumiruna/optimlib/blob/c08333fa1fcd29d4828fb7f60f6d7300cb7952e7/OptimlibTest/GroupLasso.lean)
+- `analysis`: [`Optimlib/Algorithm/HomogeneousLP.lean`](https://github.com/narumiruna/optimlib/blob/c08333fa1fcd29d4828fb7f60f6d7300cb7952e7/Optimlib/Algorithm/HomogeneousLP.lean)
+- `analysis`: [`Optimlib/Algorithm/OperatorNormProjection.lean`](https://github.com/narumiruna/optimlib/blob/c08333fa1fcd29d4828fb7f60f6d7300cb7952e7/Optimlib/Algorithm/OperatorNormProjection.lean)
+- `analysis`: [`Optimlib/Analysis/AdaptiveHeight.lean`](https://github.com/narumiruna/optimlib/blob/c08333fa1fcd29d4828fb7f60f6d7300cb7952e7/Optimlib/Analysis/AdaptiveHeight.lean)
+- `combinatorics`: [`Optimlib/Cone/PositiveSemidefinite/TranslationSpanning.lean`](https://github.com/narumiruna/optimlib/blob/c08333fa1fcd29d4828fb7f60f6d7300cb7952e7/Optimlib/Cone/PositiveSemidefinite/TranslationSpanning.lean)
+- `combinatorics`: [`Optimlib/Cone/SecondOrder/ProjectionGraph.lean`](https://github.com/narumiruna/optimlib/blob/c08333fa1fcd29d4828fb7f60f6d7300cb7952e7/Optimlib/Cone/SecondOrder/ProjectionGraph.lean)
+- `combinatorics`: [`Optimlib/Convex/PolyhedralGraph.lean`](https://github.com/narumiruna/optimlib/blob/c08333fa1fcd29d4828fb7f60f6d7300cb7952e7/Optimlib/Convex/PolyhedralGraph.lean)
+- `computer-science-verification`: [`OptimlibTest/RowCompression.lean`](https://github.com/narumiruna/optimlib/blob/c08333fa1fcd29d4828fb7f60f6d7300cb7952e7/OptimlibTest/RowCompression.lean)
+- `formalized-papers-general`: [`Examples/BauschkeCombettes2017.lean`](https://github.com/narumiruna/optimlib/blob/c08333fa1fcd29d4828fb7f60f6d7300cb7952e7/Examples/BauschkeCombettes2017.lean)
+- `formalized-papers-general`: [`Examples/BilevelSensitivity.lean`](https://github.com/narumiruna/optimlib/blob/c08333fa1fcd29d4828fb7f60f6d7300cb7952e7/Examples/BilevelSensitivity.lean)
+- `formalized-papers-general`: [`Examples/BoydVandenberghe2004.lean`](https://github.com/narumiruna/optimlib/blob/c08333fa1fcd29d4828fb7f60f6d7300cb7952e7/Examples/BoydVandenberghe2004.lean)
+- `geometry-topology`: [`Optimlib/Duality/AffineBound.lean`](https://github.com/narumiruna/optimlib/blob/c08333fa1fcd29d4828fb7f60f6d7300cb7952e7/Optimlib/Duality/AffineBound.lean)
+- `geometry-topology`: [`Optimlib/Duality/AffineSlater.lean`](https://github.com/narumiruna/optimlib/blob/c08333fa1fcd29d4828fb7f60f6d7300cb7952e7/Optimlib/Duality/AffineSlater.lean)
+- `geometry-topology`: [`Optimlib/Problem/IntegralPolyhedron.lean`](https://github.com/narumiruna/optimlib/blob/c08333fa1fcd29d4828fb7f60f6d7300cb7952e7/Optimlib/Problem/IntegralPolyhedron.lean)
+- `information-game-theory`: [`Optimlib/Algorithm/EntropyMirrorProx.lean`](https://github.com/narumiruna/optimlib/blob/c08333fa1fcd29d4828fb7f60f6d7300cb7952e7/Optimlib/Algorithm/EntropyMirrorProx.lean)
+- `information-game-theory`: [`Optimlib/Problem/MaximumEntropy.lean`](https://github.com/narumiruna/optimlib/blob/c08333fa1fcd29d4828fb7f60f6d7300cb7952e7/Optimlib/Problem/MaximumEntropy.lean)
+- `information-game-theory`: [`OptimlibTest/Entropy.lean`](https://github.com/narumiruna/optimlib/blob/c08333fa1fcd29d4828fb7f60f6d7300cb7952e7/OptimlibTest/Entropy.lean)

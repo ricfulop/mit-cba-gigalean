@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/englib-community/Englib
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f33b0d24e2fd5ba3b33bdfca9c8873ce0efb02d1`
-- **Formal Proof Files:** `2,411` (out of `6,809` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/englib-community__Englib.jsonl.gz` (26.7 KB)
+- **Pinned Commit (`main`):** `30d76f887503ef14d8d8c67da29f4b96b9c72a57`
+- **Formal Proof Files:** `2,415` (out of `6,824` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/englib-community__Englib.jsonl.gz` (26.8 KB)
 - **Upstream Git Size:** `29.41 MB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T07:04:06Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T08:26:47Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch englib-community/Englib --dest .cache/checkout
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 1,928 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 1,932 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 106 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 94 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 63 |
@@ -39,7 +39,7 @@ python3 scripts/gigalean.py fetch englib-community/Englib --dest .cache/checkout
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `theoretical-physics-quantum-gravity` | `Englib` | 1,752 |
+| `theoretical-physics-quantum-gravity` | `Englib` | 1,756 |
 | `theoretical-physics-quantum-gravity` | `Tests` | 172 |
 | `tactics-meta-infrastructure` | `Englib` | 106 |
 | `tensors-ml-gpu` | `Englib` | 93 |
@@ -62,21 +62,21 @@ python3 scripts/gigalean.py fetch englib-community/Englib --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Englib/Cert/Communications/FarField.lean`](https://github.com/englib-community/Englib/blob/f33b0d24e2fd5ba3b33bdfca9c8873ce0efb02d1/Englib/Cert/Communications/FarField.lean)
-- `algebra`: [`Englib/Cert/Communications/FarField/Meaning.lean`](https://github.com/englib-community/Englib/blob/f33b0d24e2fd5ba3b33bdfca9c8873ce0efb02d1/Englib/Cert/Communications/FarField/Meaning.lean)
-- `algebra`: [`Englib/Cert/Core/Statistics/ConformalGroups.lean`](https://github.com/englib-community/Englib/blob/f33b0d24e2fd5ba3b33bdfca9c8873ce0efb02d1/Englib/Cert/Core/Statistics/ConformalGroups.lean)
-- `algebraic-geometry`: [`Englib/Cert/Core/VarietyReduction.lean`](https://github.com/englib-community/Englib/blob/f33b0d24e2fd5ba3b33bdfca9c8873ce0efb02d1/Englib/Cert/Core/VarietyReduction.lean)
-- `algebraic-geometry`: [`Englib/Cert/Core/VarietyReduction/Meaning.lean`](https://github.com/englib-community/Englib/blob/f33b0d24e2fd5ba3b33bdfca9c8873ce0efb02d1/Englib/Cert/Core/VarietyReduction/Meaning.lean)
-- `algebraic-geometry`: [`Englib/Core/VarietyReduction.lean`](https://github.com/englib-community/Englib/blob/f33b0d24e2fd5ba3b33bdfca9c8873ce0efb02d1/Englib/Core/VarietyReduction.lean)
-- `analysis`: [`Englib/Building/HeatLoss.lean`](https://github.com/englib-community/Englib/blob/f33b0d24e2fd5ba3b33bdfca9c8873ce0efb02d1/Englib/Building/HeatLoss.lean)
-- `analysis`: [`Englib/Building/HeatLoss/Defs.lean`](https://github.com/englib-community/Englib/blob/f33b0d24e2fd5ba3b33bdfca9c8873ce0efb02d1/Englib/Building/HeatLoss/Defs.lean)
-- `analysis`: [`Englib/Cert/Building/HeatLoss.lean`](https://github.com/englib-community/Englib/blob/f33b0d24e2fd5ba3b33bdfca9c8873ce0efb02d1/Englib/Cert/Building/HeatLoss.lean)
-- `combinatorics`: [`Englib/Cert/Materials/LatticeMatch.lean`](https://github.com/englib-community/Englib/blob/f33b0d24e2fd5ba3b33bdfca9c8873ce0efb02d1/Englib/Cert/Materials/LatticeMatch.lean)
-- `combinatorics`: [`Englib/Cert/Materials/LatticeMatch/Meaning.lean`](https://github.com/englib-community/Englib/blob/f33b0d24e2fd5ba3b33bdfca9c8873ce0efb02d1/Englib/Cert/Materials/LatticeMatch/Meaning.lean)
-- `combinatorics`: [`Englib/Core/Graph.lean`](https://github.com/englib-community/Englib/blob/f33b0d24e2fd5ba3b33bdfca9c8873ce0efb02d1/Englib/Core/Graph.lean)
-- `computer-science-verification`: [`Englib/Civil/Steel/EN1993Compression.lean`](https://github.com/englib-community/Englib/blob/f33b0d24e2fd5ba3b33bdfca9c8873ce0efb02d1/Englib/Civil/Steel/EN1993Compression.lean)
-- `computer-science-verification`: [`Englib/Core/Verification/Cohort.lean`](https://github.com/englib-community/Englib/blob/f33b0d24e2fd5ba3b33bdfca9c8873ce0efb02d1/Englib/Core/Verification/Cohort.lean)
-- `computer-science-verification`: [`Englib/Core/Verification/Cohort/Defs.lean`](https://github.com/englib-community/Englib/blob/f33b0d24e2fd5ba3b33bdfca9c8873ce0efb02d1/Englib/Core/Verification/Cohort/Defs.lean)
-- `geometry-topology`: [`Englib/Cert/Geomatic/CurvatureCorrection.lean`](https://github.com/englib-community/Englib/blob/f33b0d24e2fd5ba3b33bdfca9c8873ce0efb02d1/Englib/Cert/Geomatic/CurvatureCorrection.lean)
-- `geometry-topology`: [`Englib/Cert/Geomatic/CurvatureCorrection/Meaning.lean`](https://github.com/englib-community/Englib/blob/f33b0d24e2fd5ba3b33bdfca9c8873ce0efb02d1/Englib/Cert/Geomatic/CurvatureCorrection/Meaning.lean)
-- `geometry-topology`: [`Englib/Core/Validation/AreaMetric.lean`](https://github.com/englib-community/Englib/blob/f33b0d24e2fd5ba3b33bdfca9c8873ce0efb02d1/Englib/Core/Validation/AreaMetric.lean)
+- `algebra`: [`Englib/Cert/Communications/FarField.lean`](https://github.com/englib-community/Englib/blob/30d76f887503ef14d8d8c67da29f4b96b9c72a57/Englib/Cert/Communications/FarField.lean)
+- `algebra`: [`Englib/Cert/Communications/FarField/Meaning.lean`](https://github.com/englib-community/Englib/blob/30d76f887503ef14d8d8c67da29f4b96b9c72a57/Englib/Cert/Communications/FarField/Meaning.lean)
+- `algebra`: [`Englib/Cert/Core/Statistics/ConformalGroups.lean`](https://github.com/englib-community/Englib/blob/30d76f887503ef14d8d8c67da29f4b96b9c72a57/Englib/Cert/Core/Statistics/ConformalGroups.lean)
+- `algebraic-geometry`: [`Englib/Cert/Core/VarietyReduction.lean`](https://github.com/englib-community/Englib/blob/30d76f887503ef14d8d8c67da29f4b96b9c72a57/Englib/Cert/Core/VarietyReduction.lean)
+- `algebraic-geometry`: [`Englib/Cert/Core/VarietyReduction/Meaning.lean`](https://github.com/englib-community/Englib/blob/30d76f887503ef14d8d8c67da29f4b96b9c72a57/Englib/Cert/Core/VarietyReduction/Meaning.lean)
+- `algebraic-geometry`: [`Englib/Core/VarietyReduction.lean`](https://github.com/englib-community/Englib/blob/30d76f887503ef14d8d8c67da29f4b96b9c72a57/Englib/Core/VarietyReduction.lean)
+- `analysis`: [`Englib/Building/HeatLoss.lean`](https://github.com/englib-community/Englib/blob/30d76f887503ef14d8d8c67da29f4b96b9c72a57/Englib/Building/HeatLoss.lean)
+- `analysis`: [`Englib/Building/HeatLoss/Defs.lean`](https://github.com/englib-community/Englib/blob/30d76f887503ef14d8d8c67da29f4b96b9c72a57/Englib/Building/HeatLoss/Defs.lean)
+- `analysis`: [`Englib/Cert/Building/HeatLoss.lean`](https://github.com/englib-community/Englib/blob/30d76f887503ef14d8d8c67da29f4b96b9c72a57/Englib/Cert/Building/HeatLoss.lean)
+- `combinatorics`: [`Englib/Cert/Materials/LatticeMatch.lean`](https://github.com/englib-community/Englib/blob/30d76f887503ef14d8d8c67da29f4b96b9c72a57/Englib/Cert/Materials/LatticeMatch.lean)
+- `combinatorics`: [`Englib/Cert/Materials/LatticeMatch/Meaning.lean`](https://github.com/englib-community/Englib/blob/30d76f887503ef14d8d8c67da29f4b96b9c72a57/Englib/Cert/Materials/LatticeMatch/Meaning.lean)
+- `combinatorics`: [`Englib/Core/Graph.lean`](https://github.com/englib-community/Englib/blob/30d76f887503ef14d8d8c67da29f4b96b9c72a57/Englib/Core/Graph.lean)
+- `computer-science-verification`: [`Englib/Civil/Steel/EN1993Compression.lean`](https://github.com/englib-community/Englib/blob/30d76f887503ef14d8d8c67da29f4b96b9c72a57/Englib/Civil/Steel/EN1993Compression.lean)
+- `computer-science-verification`: [`Englib/Core/Verification/Cohort.lean`](https://github.com/englib-community/Englib/blob/30d76f887503ef14d8d8c67da29f4b96b9c72a57/Englib/Core/Verification/Cohort.lean)
+- `computer-science-verification`: [`Englib/Core/Verification/Cohort/Defs.lean`](https://github.com/englib-community/Englib/blob/30d76f887503ef14d8d8c67da29f4b96b9c72a57/Englib/Core/Verification/Cohort/Defs.lean)
+- `geometry-topology`: [`Englib/Cert/Geomatic/CurvatureCorrection.lean`](https://github.com/englib-community/Englib/blob/30d76f887503ef14d8d8c67da29f4b96b9c72a57/Englib/Cert/Geomatic/CurvatureCorrection.lean)
+- `geometry-topology`: [`Englib/Cert/Geomatic/CurvatureCorrection/Meaning.lean`](https://github.com/englib-community/Englib/blob/30d76f887503ef14d8d8c67da29f4b96b9c72a57/Englib/Cert/Geomatic/CurvatureCorrection/Meaning.lean)
+- `geometry-topology`: [`Englib/Core/Validation/AreaMetric.lean`](https://github.com/englib-community/Englib/blob/30d76f887503ef14d8d8c67da29f4b96b9c72a57/Englib/Core/Validation/AreaMetric.lean)

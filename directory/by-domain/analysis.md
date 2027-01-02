@@ -2,15 +2,15 @@
 
 Real, complex, functional, harmonic, and PDE analysis.
 
-- **Total Formal Files:** `516,972`
-- **Contributing Repositories:** `1996`
+- **Total Formal Files:** `517,203`
+- **Contributing Repositories:** `2000`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain analysis`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 48,412 | 337,495 | `aabc7405` |
-| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 37,407 | 506,739 | `48482e06` |
+| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 37,613 | 514,770 | `b3ff270b` |
 | [`LehengChen/PoincareConjecture`](../by-repo/LehengChen__PoincareConjecture.md) | 23,455 | 27,240 | `60de1a94` |
 | [`lean-dojo/BlowupZoo`](../by-repo/lean-dojo__BlowupZoo.md) | 22,777 | 25,188 | `df45ed78` |
 | [`randogelist/attack-on-stokes`](../by-repo/randogelist__attack-on-stokes.md) | 18,755 | 43,068 | `974eedf7` |
@@ -18,11 +18,11 @@ Real, complex, functional, harmonic, and PDE analysis.
 | [`Xuanxuan-Zhao/MathGenome`](../by-repo/Xuanxuan-Zhao__MathGenome.md) | 12,763 | 47,895 | `fbaaf5b3` |
 | [`scottnarmstrong/WaveTurbulence-dev`](../by-repo/scottnarmstrong__WaveTurbulence-dev.md) | 12,763 | 13,356 | `139ea3aa` |
 | [`dpwoodru/general-courtade-kumar-lean`](../by-repo/dpwoodru__general-courtade-kumar-lean.md) | 11,811 | 45,510 | `68cd46b4` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 10,686 | 138,695 | `8f925f38` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 10,686 | 138,702 | `9e00ed6e` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 9,690 | 43,617 | `8391c739` |
 | [`skydancerosel/polyfold_faithful`](../by-repo/skydancerosel__polyfold_faithful.md) | 8,891 | 9,505 | `4fdaaf6a` |
 | [`MColbrook/lean-spectral-regularisation`](../by-repo/MColbrook__lean-spectral-regularisation.md) | 7,630 | 8,041 | `104ca447` |
-| [`benblackthorn/formalizations`](../by-repo/benblackthorn__formalizations.md) | 6,788 | 15,312 | `733d2233` |
+| [`benblackthorn/formalizations`](../by-repo/benblackthorn__formalizations.md) | 6,788 | 15,312 | `0d3d856e` |
 | [`eth-sri/leanlean-october`](../by-repo/eth-sri__leanlean-october.md) | 6,665 | 245,521 | `70697f20` |
 | [`lean-dojo/PDEAtlas`](../by-repo/lean-dojo__PDEAtlas.md) | 6,614 | 6,891 | `20990308` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 6,004 | 175,187 | `7cbf7a0c` |

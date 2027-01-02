@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4628c00c2fed376797751d7773ded18c6367dd96`
 - **Formal Proof Files:** `3,297` (out of `42,175` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pmatos__mojo-grimoire.jsonl.gz` (31.9 KB)
-- **Upstream Git Size:** `43.63 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T07:49:13Z`
+- **Upstream Git Size:** `43.95 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T08:58:41Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `fb78468d9a9e3b6586b06b3461d485a4127a37e3`
 - **Formal Proof Files:** `1,433` (out of `4,151` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/randogelist__Methboke.jsonl.gz` (18.6 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `34.03 MB` | **Stars:** `0` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-11-21T21:05:46Z`
 - **Notes:** Transitive Lake/submodule dependency discovered via randogelist/attack-on-stokes.
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `d6863db00630ad39448b1eab257a191ecbea13fe`
 - **Formal Proof Files:** `4,883` (out of `16,588` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/daniel-munro__leaps-in-bounds.jsonl.gz` (42.6 KB)
-- **Upstream Git Size:** `86.16 MB` | **Stars:** `11` | **License:** `MIT`
+- **Upstream Git Size:** `86.30 MB` | **Stars:** `11` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T07:45:26Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

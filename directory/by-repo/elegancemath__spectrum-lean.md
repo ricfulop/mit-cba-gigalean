@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5ee75ed73373de778fac8e089a7f586ffcea2b86`
 - **Formal Proof Files:** `407` (out of `501` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/elegancemath__spectrum-lean.jsonl.gz` (5.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `9.85 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-29T05:03:41Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Spectrum: Explicit irrationality exponent bound for e + pi.
 
 ## Agent Commands

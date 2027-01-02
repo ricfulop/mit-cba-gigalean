@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `7,913` (out of `8,080` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mhogrefe__azurite.jsonl.gz` (84.3 KB)
 - **Upstream Git Size:** `40.67 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-01T11:45:23Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T08:28:59Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

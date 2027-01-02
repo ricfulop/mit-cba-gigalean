@@ -2,8 +2,8 @@
 
 Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids.
 
-- **Total Formal Files:** `832,147`
-- **Contributing Repositories:** `2789`
+- **Total Formal Files:** `832,799`
+- **Contributing Repositories:** `2793`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain combinatorics`
 
 ## Contributing Repositories
@@ -12,7 +12,7 @@ Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids
 | [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 80,707 | 259,793 | `36de99f0` |
 | [`epoch-research/LeanOpenProblems-results`](../by-repo/epoch-research__LeanOpenProblems-results.md) | 60,485 | 90,786 | `92d87bf2` |
 | [`slitsey/catalan-irrationality-measure`](../by-repo/slitsey__catalan-irrationality-measure.md) | 30,781 | 32,178 | `eacc6a71` |
-| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 28,726 | 506,739 | `48482e06` |
+| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 28,872 | 514,770 | `b3ff270b` |
 | [`plby/lean-proofs`](../by-repo/plby__lean-proofs.md) | 25,618 | 43,587 | `8822f7dd` |
 | [`jklaise/erdos-gyarfas-cubic-planar`](../by-repo/jklaise__erdos-gyarfas-cubic-planar.md) | 20,099 | 20,100 | `e7a195f3` |
 | [`wispiANt/lean-proofs`](../by-repo/wispiANt__lean-proofs.md) | 19,291 | 22,241 | `5ad25dc1` |
@@ -22,10 +22,10 @@ Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids
 | [`methuku-git-hub/erdos-nesetril-lean-blocks-326-337`](../by-repo/methuku-git-hub__erdos-nesetril-lean-blocks-326-337.md) | 12,663 | 12,973 | `83539b6f` |
 | [`methuku-git-hub/erdos-nesetril-lean-blocks-338-345`](../by-repo/methuku-git-hub__erdos-nesetril-lean-blocks-338-345.md) | 12,200 | 12,480 | `bd6ceecb` |
 | [`formal-math-library/quantum-topology`](../by-repo/formal-math-library__quantum-topology.md) | 11,886 | 356,344 | `cc485809` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 11,839 | 42,190 | `018c240a` |
-| [`sxlxc/dch`](../by-repo/sxlxc__dch.md) | 11,756 | 12,202 | `5d763022` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 11,841 | 42,195 | `5d34759b` |
+| [`sxlxc/dch`](../by-repo/sxlxc__dch.md) | 11,756 | 12,202 | `7a597520` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 11,478 | 116,469 | `97ec02d0` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 10,217 | 138,695 | `8f925f38` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 10,217 | 138,702 | `9e00ed6e` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 9,984 | 175,187 | `7cbf7a0c` |
 | [`eth-sri/leanlean-october`](../by-repo/eth-sri__leanlean-october.md) | 9,972 | 245,521 | `70697f20` |
 | [`methuku-git-hub/erdos-nesetril-lean`](../by-repo/methuku-git-hub__erdos-nesetril-lean.md) | 9,951 | 9,958 | `9b8a972a` |
@@ -45,9 +45,9 @@ Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids
 | `Combinatorics` | 14,499 |
 | `Oberwolfach` | 13,426 |
 | `DCH` | 11,752 |
-| `problems` | 11,491 |
+| `problems` | 11,547 |
 | `_ports` | 10,713 |
-| `D5` | 10,062 |
+| `D5` | 10,064 |
 | `results` | 9,904 |
 | `PlasmaLean` | 9,609 |
 | `preprints` | 8,569 |

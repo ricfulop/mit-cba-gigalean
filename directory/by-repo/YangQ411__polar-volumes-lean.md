@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3070883edc1cdac4930414e3e058bb18d50293a8`
 - **Formal Proof Files:** `1,450` (out of `1,475` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/YangQ411__polar-volumes-lean.jsonl.gz` (15.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.38 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-30T04:42:10Z`
 - **Notes:** Auto-discovered from arXiv:2612.46570 — Sharp algebraic degrees of minimum polar areas and toric Sasaki-Einstein volumes
 
 ## Agent Commands
