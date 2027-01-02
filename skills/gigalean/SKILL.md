@@ -132,6 +132,9 @@ Inside an OpenResearch experiment node (`orx up`):
 - Cross-check specialized Mathlib4 queries with **LeanSearch** (`leansearch.net`) and **Reservoir** (`reservoir.lean-lang.org`).
 - For executable Lean 4 models of real code (C/Rust/Python/Julia/etc.), run [**Diffo**](https://github.com/pae-labs/Diffo) (`diffo preflight` + `diffo run --mode random --count 10000`) to catch model-vs-implementation bugs before submission.
 - For deterministic Lean theorem prose (`EST`/`STE`)—including CSLib operational-semantics primitives (`LTS.Tr`, `LTS.MTr`, `IsBisimulation`, `Bisimilarity`, `TraceEq`, `DA.FinAcc.Accepts`, `CCS.Tr`, `CCS.Terminated`, `TimeM`)—use `gigalean_lean_to_english` or pair with the 34-tool [**FVLT Fourier MCP**](https://hypatiaa.github.io/FVLT/tools/fvlt-fourier/) server (`hypatiaa/FVLT`).
+- **Companion VBM Headless MCP (`https://vbm.gigalean.org/mcp/v1`):** Pair with the hosted 23-tool Streamable HTTP VBM server (discovery: `https://vbm.gigalean.org/.well-known/mcp.json`, workbench: `https://vbm.gigalean.org`) for headless Lean 4 verification, VBM proof objects, and retraction graphs.
+- **Wolfram Language (`MITCBA/GigaLean` + `Wolfram/LeanLink`):** Install the Wolfram paclet ([`ricfulop/gigalean-wolfram`](https://github.com/ricfulop/gigalean-wolfram)) for `GigaLeanTypeSearch`, `GigaLeanLLMTools[]`, and `VBMVerifyProofObject`.
+- **Editors & SDKs (`https://gigalean.org/#code`):** Use `@gigalean/sdk` ([`ricfulop/gigalean-js`](https://github.com/ricfulop/gigalean-js)), GigaLean Code for VS Code / Cursor ([`ricfulop/gigalean-vscode`](https://github.com/ricfulop/gigalean-vscode)), Neovim ([`ricfulop/gigalean.nvim`](https://github.com/ricfulop/gigalean.nvim)), and the native Lean 4 client ([`ricfulop/gigalean-lean4`](https://github.com/ricfulop/gigalean-lean4)).
 
 ### CSLib & Pillar 2 Program Verification Workflow
 When verifying algorithms, automata, protocols, concurrency, or imperative code in Lean 4:

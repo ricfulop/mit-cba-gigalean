@@ -1697,11 +1697,39 @@
     const canSlice = Boolean(h.repo && h.path);
     const vbmRef = `${h.repo}:${h.path || h.module || h.name}${h.head_sha ? `@${h.head_sha}` : ""}${h.line ? `#L${h.line}` : ""}`;
     const repoRec = state.reposByName.get(h.repo);
+    const foundationBadge = h.is_cslib_core
+      ? `<span class="tag good" title="CSLib Foundation Core (directly callable in CSLib projects)">CSLib Core</span>`
+      : h.is_mathlib_core && !isOlean
+        ? `<span class="tag good" title="Mathlib / Lean 4 Core (directly callable)">Mathlib/Core</span>`
+        : h.is_foundation_core && !isOlean
+          ? `<span class="tag good" title="Foundation Core (directly callable)">Foundation Core</span>`
+          : "";
+    const compiledBadge =
+      !isOlean && (h.type_match_mode === "elaborated_olean" || h.elaborated_type)
+        ? `<span class="tag palomar mono" title="${esc(h.elaborated_type ? `Elaborated .olean type: ${h.elaborated_type}` : "Matched against compiled .olean elaborated type")}">.olean type</span>`
+        : "";
+    const dupCount = Number(h.duplicate_count || 0);
+    const alsoInList = Array.isArray(h.also_in)
+      ? h.also_in
+          .slice(0, 6)
+          .map((m) => (typeof m === "string" ? m : m?.repo ? `${m.repo}${m.path ? `:${m.path}` : ""}` : ""))
+          .filter(Boolean)
+      : [];
+    const mirrorBadge =
+      dupCount > 1
+        ? `<span class="tag mono" title="${esc(`Canonical hit deduplicated across ${dupCount} copies${alsoInList.length ? ` · also in: ${alsoInList.join(", ")}` : ""}`)}">+${fmt(dupCount - 1)} mirror${dupCount - 1 === 1 ? "" : "s"}</span>`
+        : "";
+    const showElabLine =
+      Boolean(h.elaborated_type) &&
+      String(h.elaborated_type).trim() !== String(h.type_sig || "").trim();
     return `
     <article class="feed-card">
       <h3 class="card-title"><a href="${esc(h.url)}" target="_blank" rel="noopener"><code>${esc(h.name)}</code></a></h3>
       <div class="card-meta">
         <span class="tag ${isOlean ? "good" : "crimson"}">${isOlean ? "Mathlib4 .olean" : "GigaLean Decl"}</span>
+        ${foundationBadge}
+        ${compiledBadge}
+        ${mirrorBadge}
         ${renderAssuranceBadge(h)}
         ${renderPalomarBadge(repoRec)}
         ${renderDiffoBadge(repoRec)}
@@ -1714,6 +1742,7 @@
       </div>
       ${renderAuthorChips(h.repo)}
       <pre class="code-preview" style="margin:8px 0 8px;max-height:170px;overflow:auto;">${highlightLean(sigText)}</pre>
+      ${showElabLine ? `<div style="font-size:11.5px;color:var(--taste-ink-soft);font-family:var(--taste-mono);margin:-2px 0 8px;overflow-x:auto;white-space:nowrap;" title="Compiled .olean elaborated type"><strong>.olean:</strong> ${esc(h.elaborated_type)}</div>` : ""}
       ${h.doc ? `<p class="card-desc" style="font-size:12.5px;margin:0 0 8px;">${esc(h.doc)}</p>` : ""}
       <div class="card-footer">
         <div class="footer-left">
@@ -1745,6 +1774,9 @@
     const repo = document.getElementById("typesearch-repo")?.value || "";
     const kind = document.getElementById("typesearch-kind")?.value || "";
     const includeUpstream = document.getElementById("typesearch-include-upstream")?.checked !== false;
+    const preferCslib = document.getElementById("typesearch-prefer-cslib")?.checked ? "true" : "auto";
+    const includeCompiled = document.getElementById("typesearch-include-compiled")?.checked !== false;
+    const deduplicate = document.getElementById("typesearch-deduplicate")?.checked !== false;
     const sorryFree = Boolean(state.sorryFree);
     const t0Only = Boolean(state.t0Only);
     const reqId = (state.typeSearchReqId = (state.typeSearchReqId || 0) + 1);
@@ -1764,6 +1796,9 @@
           include_upstream: includeUpstream && !t0Only ? "true" : "false",
           sorry_free: sorryFree ? "true" : "false",
           t0_only: t0Only ? "true" : "false",
+          prefer_cslib: preferCslib,
+          include_compiled: includeCompiled ? "true" : "false",
+          deduplicate: deduplicate ? "true" : "false",
         });
         if (repo) params.set("repo", repo);
         if (kind) params.set("kind", kind);
@@ -3897,7 +3932,14 @@
       e.preventDefault();
       runTypeSearch();
     });
-    ["typesearch-repo", "typesearch-kind", "typesearch-include-upstream"].forEach((id) =>
+    [
+      "typesearch-repo",
+      "typesearch-kind",
+      "typesearch-include-upstream",
+      "typesearch-prefer-cslib",
+      "typesearch-include-compiled",
+      "typesearch-deduplicate",
+    ].forEach((id) =>
       document.getElementById(id)?.addEventListener("change", () => {
         if ((document.getElementById("typesearch-q")?.value || "").trim()) runTypeSearch();
       })

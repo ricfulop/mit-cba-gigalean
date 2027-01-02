@@ -1,10 +1,13 @@
 {
   "name": "mit-cba-gigalean",
   "display_name": "MIT CBA GigaLean Directory",
+  "version": "1.3.0",
   "website": "https://gigalean.org",
   "repository": "https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean",
   "github_mirror": "https://github.com/ricfulop/mit-cba-gigalean",
   "protocol_version": "2025-11-25",
+  "tools_count": 35,
+  "resources_count": 6,
   "transports": {
     "stdio": {
       "command": "python3",
@@ -22,9 +25,12 @@
   "verifier_status_url": "https://api.gigalean.org/api/v1/verifier/status",
   "spec_audit_url": "https://api.gigalean.org/api/v1/spec-audit",
   "vbm_chat_url": "https://vbm.gigalean.org",
+  "vbm_mcp_url": "https://vbm.gigalean.org/mcp/v1",
+  "vbm_mcp_discovery": "https://vbm.gigalean.org/.well-known/mcp.json",
+  "wolfram_paclet": "https://github.com/ricfulop/gigalean-wolfram",
   "skill_url": "https://gigalean.org/skills/gigalean/SKILL.md",
   "llms_txt": "https://gigalean.org/llms.txt",
   "openapi": "https://gigalean.org/api/openapi.json",
   "openresearch_compatible": true,
-  "lean4_ecosystem": ["mathlib4", "TauCeti", "PaperLib", "Physlib", "cslib", "turbo-lean", "lean-lsp-mcp", "loogle", "leansearch", "reservoir"]
+  "lean4_ecosystem": ["mathlib4", "TauCeti", "PaperLib", "Physlib", "cslib", "turbo-lean", "lean-lsp-mcp", "loogle", "leansearch", "reservoir", "LeanLink"]
 }

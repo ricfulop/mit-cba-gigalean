@@ -215,6 +215,14 @@ def test_upload_and_restore_roundtrip_zstd_and_gz_and_precondition(
     if gzip_bin:
         os.symlink(gzip_bin, no_zstd_bin / "gzip")
     monkeypatch.setenv("PATH", str(no_zstd_bin))
+    # `_build_env()` intentionally prepends system dirs such as `/usr/local/bin`
+    # for production daemons; hide `zstd` explicitly so this fallback test stays
+    # deterministic on Linux hosts where `/usr/local/bin/zstd` is installed.
+    real_which = shutil.which
+    monkeypatch.setattr(
+        "gigalean.t0_pools.shutil.which",
+        lambda cmd, mode=os.F_OK, path=None: None if cmd == "zstd" else real_which(cmd, mode=mode, path=path),
+    )
 
     gcs_store_gz = tmp_path / "gcs_store_gz"
     _install_fake_gcloud(no_zstd_bin, gcs_store_gz)

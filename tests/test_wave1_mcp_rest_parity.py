@@ -351,3 +351,44 @@ def test_openapi_v1_3_endpoints_and_cli_subcommands(tmp_path: Path) -> None:
     local_help = subprocess.check_output([sys.executable, str(REPO_ROOT / "scripts" / "gigalean.py"), "--help"], text=True)
     for cmd in ("typesearch-batch", "hybrid", "subgoal-retrieve", "translate", "spec-audit", "audit-lean", "t0-coverage", "t3", "vbm"):
         assert cmd in local_help, f"Missing local CLI subcommand: {cmd}"
+
+
+def test_docs_and_discovery_manifests_match_v1_3_0() -> None:
+    mcp_manifest = json.loads((REPO_ROOT / "docs" / ".well-known" / "mcp.json").read_text(encoding="utf-8"))
+    assert mcp_manifest["version"] == "1.3.0"
+    assert mcp_manifest["tools_count"] == len(MCP_TOOLS) == 35
+    assert mcp_manifest["resources_count"] == len(MCP_RESOURCES) == 6
+    assert mcp_manifest["vbm_mcp_url"] == "https://vbm.gigalean.org/mcp/v1"
+    assert mcp_manifest["wolfram_paclet"] == "https://github.com/ricfulop/gigalean-wolfram"
+
+    docs_skill = (REPO_ROOT / "docs" / "skills" / "gigalean" / "SKILL.md").read_text(encoding="utf-8")
+    root_skill = (REPO_ROOT / "skills" / "gigalean" / "SKILL.md").read_text(encoding="utf-8")
+    assert docs_skill == root_skill
+    assert "https://vbm.gigalean.org/mcp/v1" in docs_skill
+    assert "https://github.com/ricfulop/gigalean-wolfram" in docs_skill
+
+    readme = (REPO_ROOT / "README.md").read_text(encoding="utf-8")
+    assert "18-tool MCP server" not in readme
+    assert "All 18 Hosted MCP Tools" not in readme
+    for tool in MCP_TOOLS:
+        assert tool["name"] in readme, f"README.md missing MCP tool: {tool['name']}"
+
+    llms_txt = (REPO_ROOT / "llms.txt").read_text(encoding="utf-8")
+    assert "https://vbm.gigalean.org/mcp/v1" in llms_txt
+    assert "https://github.com/ricfulop/gigalean-wolfram" in llms_txt
+
+    html = (REPO_ROOT / "docs" / "index.html").read_text(encoding="utf-8")
+    for needle in (
+        "typesearch-prefer-cslib",
+        "typesearch-include-compiled",
+        "typesearch-deduplicate",
+        "https://github.com/leanprover/cslib",
+        "https://github.com/lfglabs-dev/turbo-lean",
+        "https://vbm.gigalean.org/",
+    ):
+        assert needle in html, f"docs/index.html missing: {needle}"
+    assert "GigaLean's 2.8M files" not in html
+
+    app_js = (REPO_ROOT / "docs" / "assets" / "app.js").read_text(encoding="utf-8")
+    for needle in ("prefer_cslib", "include_compiled", "deduplicate", "elaborated_olean", "duplicate_count"):
+        assert needle in app_js, f"docs/assets/app.js missing: {needle}"

@@ -1,6 +1,6 @@
-# Launching `gigalean.org` (Cloudflare Pages + Fly.io + Porkbun)
+# Launching & Operating `gigalean.org` (Cloudflare Pages + GCP NVMe Primary API + Fly.io Fallback)
 
-This is the production launch guide for **Cloudflare Pages** (`gigalean.org`, $0/mo unlimited CDN bandwidth) + **Fly.io** (`api.gigalean.org`, multi-worker Uvicorn ASGI + memory-mapped SQLite FTS5 + Streamable HTTP MCP `/mcp/v1`).
+This is the production operations guide for **Cloudflare Pages** (`gigalean.org`, $0/mo unlimited CDN bandwidth) + **GCP NVMe Primary Host (`gigalean-api-host`)** for `api.gigalean.org` (multi-worker Uvicorn ASGI, 16 GB mmap SQLite declaration/FTS5/T0/T3 indexes, Streamable HTTP MCP `/mcp/v1`, and sandboxed `turbo-lean` + `bwrap` T0 verification) + optional **Fly.io** secondary fallback.
 
 ---
 
@@ -33,7 +33,34 @@ git push origin main   # MIT CBA Forgejo mirror
 
 ---
 
-## Step 3 — Deploy the High-Performance API to Fly.io (`api.gigalean.org`)
+## Step 3 — Primary Production API Host on GCP NVMe (`gigalean-api-host` · `api.gigalean.org`)
+
+The primary production `api.gigalean.org` deployment runs on a dedicated 64+ GB RAM / NVMe Linux host (`gigalean-api-host`, repo checkout at `/opt/gigalean`, persistent NVMe data volume mounted at `/mnt/gigalean-data`):
+
+1. **Initial host prep (kernel VM sysctl + data directories):**
+   ```bash
+   sudo bash /opt/gigalean/deploy/nvme-host/setup_nvme_host.sh /mnt/gigalean-data
+   ```
+2. **Deploy or update the `gigalean-api` container + Caddy TLS reverse proxy:**
+   ```bash
+   cd /opt/gigalean
+   git fetch origin && git checkout main && git reset --hard origin/main
+   cd /opt/gigalean/deploy/nvme-host
+   docker compose up -d --build gigalean-api
+   ```
+   - `docker-compose.yml` mounts `/mnt/gigalean-data:/data` with `GIGALEAN_SQLITE_MMAP_BYTES=17179869184` (16 GB mmap) and serves `gigalean_decls.db`, `gigalean_t3_audit.db`, `gigalean_t0_receipts.db`, `vbm_store.db`, `gigalean_profiles.db`, and `analytics.db` behind Caddy (`Caddyfile`).
+3. **Host-level systemd services & timers (`deploy/nvme-host/`):**
+   - `gigalean-t0-verifier.service` — `bwrap`-sandboxed `turbo-lean` T0 verification daemon for queued proof submissions on `leanprover/lean4:v4.37.1`
+   - `gigalean-t0-corpus-worker.{service,timer}` — periodic corpus T0 kernel verification worker
+   - `gigalean-analytics-rollup.{service,timer}` — analytics rollup timer
+   - `sync_catalog_gcp.sh` — periodic catalog & snapshot sync timer keeping `/mnt/gigalean-data` in lockstep with `main`
+4. **Point Cloudflare DNS `A` record for `api.gigalean.org`** to `gigalean-api-host`'s public IP (proxied through Cloudflare for edge caching and TLS).
+
+---
+
+## Step 3B — Optional Secondary / Fallback API on Fly.io
+
+If deploying a lightweight secondary or staging API instance on Fly.io:
 
 1. Install & authenticate `flyctl`:
    ```bash
