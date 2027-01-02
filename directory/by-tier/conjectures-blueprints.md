@@ -2,14 +2,14 @@
 
 Open problem corpora, formal physics libraries, and large collaborative proof blueprints.
 
-- **Repositories:** `88` | **Total Formal Files:** `1,306,309`
+- **Repositories:** `88` | **Total Formal Files:** `1,306,454`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
 | [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | `lean4` | `curated` | 259,793 | `open-conjectures` | `36de99f0b1` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | `lean4` | `curated` | 228,491 | `algebra` | `a41915e0ff` |
 | [`open-goat/pequalnp-proofs`](../by-repo/open-goat__pequalnp-proofs.md) | `lean4` | `curated` | 148,626 | `tactics-meta-infrastructure` | `4db4bf9514` |
-| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | `lean4` | `curated` | 138,495 | `langlands-automorphic` | `4823fa06fd` |
+| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | `lean4` | `curated` | 138,640 | `langlands-automorphic` | `658feaf113` |
 | [`constantterm/gln`](../by-repo/constantterm__gln.md) | `lean4` | `curated` | 129,497 | `langlands-automorphic` | `9924a353b7` |
 | [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | `lean4` | `curated` | 93,940 | `algebra` | `0c6635528a` |
 | [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | `lean4` | `curated` | 64,216 | `algebraic-geometry` | `d759079eeb` |
