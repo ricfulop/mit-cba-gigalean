@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Layr-Labs/commit.golf
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `9957fef436a1431753ca0e90f5fdac023b39f189`
+- **Pinned Commit (`master`):** `040c4f94b0536fd9aa232ff9addf391cfa2203b6`
 - **Formal Proof Files:** `1,993` (out of `2,065` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Layr-Labs__commit.golf.jsonl.gz` (21.8 KB)
 - **Upstream Git Size:** `49.81 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-01T19:24:34Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T06:44:23Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -57,21 +57,21 @@ python3 scripts/gigalean.py fetch Layr-Labs/commit.golf --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`submission-commit-golf-64-32-product/CommitGolfCandidate/C19B/GroupEnvs.lean`](https://github.com/Layr-Labs/commit.golf/blob/9957fef436a1431753ca0e90f5fdac023b39f189/submission-commit-golf-64-32-product/CommitGolfCandidate/C19B/GroupEnvs.lean)
-- `algebra`: [`submission-commit-golf-64-32-product/CommitGolfCandidate/C19B/OpenField.lean`](https://github.com/Layr-Labs/commit.golf/blob/9957fef436a1431753ca0e90f5fdac023b39f189/submission-commit-golf-64-32-product/CommitGolfCandidate/C19B/OpenField.lean)
-- `algebra`: [`submission-commit-golf-64-32-product/CommitGolfCandidate/C19B/OpenFieldAB.lean`](https://github.com/Layr-Labs/commit.golf/blob/9957fef436a1431753ca0e90f5fdac023b39f189/submission-commit-golf-64-32-product/CommitGolfCandidate/C19B/OpenFieldAB.lean)
-- `algebraic-geometry`: [`CommitGolf/Scheme.lean`](https://github.com/Layr-Labs/commit.golf/blob/9957fef436a1431753ca0e90f5fdac023b39f189/CommitGolf/Scheme.lean)
-- `algebraic-geometry`: [`submission-commit-golf-64-32-product/CommitGolfCandidate/GradedReference/C3PHidingScheme.lean`](https://github.com/Layr-Labs/commit.golf/blob/9957fef436a1431753ca0e90f5fdac023b39f189/submission-commit-golf-64-32-product/CommitGolfCandidate/GradedReference/C3PHidingScheme.lean)
-- `algebraic-geometry`: [`submission-commit-golf-64-32-product/CommitGolfCandidate/GradedReference/MirrorHidingScheme.lean`](https://github.com/Layr-Labs/commit.golf/blob/9957fef436a1431753ca0e90f5fdac023b39f189/submission-commit-golf-64-32-product/CommitGolfCandidate/GradedReference/MirrorHidingScheme.lean)
-- `analysis`: [`submission-commit-golf-64-32-product/CommitGolfCandidate/GradedReference/C2LCore/Analytic.lean`](https://github.com/Layr-Labs/commit.golf/blob/9957fef436a1431753ca0e90f5fdac023b39f189/submission-commit-golf-64-32-product/CommitGolfCandidate/GradedReference/C2LCore/Analytic.lean)
-- `analysis`: [`submission/CommitGolfCandidate/GradedReference/C2LCore/Analytic.lean`](https://github.com/Layr-Labs/commit.golf/blob/9957fef436a1431753ca0e90f5fdac023b39f189/submission/CommitGolfCandidate/GradedReference/C2LCore/Analytic.lean)
-- `combinatorics`: [`submission-commit-golf-64-32-product/CommitGolfCandidate/GradedReference/TwoPermutationAdaptive.lean`](https://github.com/Layr-Labs/commit.golf/blob/9957fef436a1431753ca0e90f5fdac023b39f189/submission-commit-golf-64-32-product/CommitGolfCandidate/GradedReference/TwoPermutationAdaptive.lean)
-- `combinatorics`: [`submission-commit-golf-64-32-product/CommitGolfCandidate/GradedReference/TwoPermutationBindingBridge.lean`](https://github.com/Layr-Labs/commit.golf/blob/9957fef436a1431753ca0e90f5fdac023b39f189/submission-commit-golf-64-32-product/CommitGolfCandidate/GradedReference/TwoPermutationBindingBridge.lean)
-- `combinatorics`: [`submission-commit-golf-64-32-product/CommitGolfCandidate/GradedReference/TwoPermutationBindingEvents.lean`](https://github.com/Layr-Labs/commit.golf/blob/9957fef436a1431753ca0e90f5fdac023b39f189/submission-commit-golf-64-32-product/CommitGolfCandidate/GradedReference/TwoPermutationBindingEvents.lean)
-- `computer-science-verification`: [`CommitGolf.lean`](https://github.com/Layr-Labs/commit.golf/blob/9957fef436a1431753ca0e90f5fdac023b39f189/CommitGolf.lean)
-- `computer-science-verification`: [`CommitGolf/ArtifactEncoding.lean`](https://github.com/Layr-Labs/commit.golf/blob/9957fef436a1431753ca0e90f5fdac023b39f189/CommitGolf/ArtifactEncoding.lean)
-- `computer-science-verification`: [`CommitGolf/Binding.lean`](https://github.com/Layr-Labs/commit.golf/blob/9957fef436a1431753ca0e90f5fdac023b39f189/CommitGolf/Binding.lean)
-- `geometry-topology`: [`submission-commit-golf-64-32-product/CommitGolfCandidate/C19B/Affine.lean`](https://github.com/Layr-Labs/commit.golf/blob/9957fef436a1431753ca0e90f5fdac023b39f189/submission-commit-golf-64-32-product/CommitGolfCandidate/C19B/Affine.lean)
-- `hardware-circuits-zk`: [`submission-commit-golf-96-32-product/CommitGolfCandidate/D2Latch.lean`](https://github.com/Layr-Labs/commit.golf/blob/9957fef436a1431753ca0e90f5fdac023b39f189/submission-commit-golf-96-32-product/CommitGolfCandidate/D2Latch.lean)
-- `hardware-circuits-zk`: [`submission-commit-golf-96-32-product/CommitGolfCandidate/S10ALU.lean`](https://github.com/Layr-Labs/commit.golf/blob/9957fef436a1431753ca0e90f5fdac023b39f189/submission-commit-golf-96-32-product/CommitGolfCandidate/S10ALU.lean)
-- `hardware-circuits-zk`: [`submission-commit-golf-96-32-product/CommitGolfCandidate/S4NormalLatch.lean`](https://github.com/Layr-Labs/commit.golf/blob/9957fef436a1431753ca0e90f5fdac023b39f189/submission-commit-golf-96-32-product/CommitGolfCandidate/S4NormalLatch.lean)
+- `algebra`: [`submission-commit-golf-64-32-product/CommitGolfCandidate/C19B/GroupEnvs.lean`](https://github.com/Layr-Labs/commit.golf/blob/040c4f94b0536fd9aa232ff9addf391cfa2203b6/submission-commit-golf-64-32-product/CommitGolfCandidate/C19B/GroupEnvs.lean)
+- `algebra`: [`submission-commit-golf-64-32-product/CommitGolfCandidate/C19B/OpenField.lean`](https://github.com/Layr-Labs/commit.golf/blob/040c4f94b0536fd9aa232ff9addf391cfa2203b6/submission-commit-golf-64-32-product/CommitGolfCandidate/C19B/OpenField.lean)
+- `algebra`: [`submission-commit-golf-64-32-product/CommitGolfCandidate/C19B/OpenFieldAB.lean`](https://github.com/Layr-Labs/commit.golf/blob/040c4f94b0536fd9aa232ff9addf391cfa2203b6/submission-commit-golf-64-32-product/CommitGolfCandidate/C19B/OpenFieldAB.lean)
+- `algebraic-geometry`: [`CommitGolf/Scheme.lean`](https://github.com/Layr-Labs/commit.golf/blob/040c4f94b0536fd9aa232ff9addf391cfa2203b6/CommitGolf/Scheme.lean)
+- `algebraic-geometry`: [`submission-commit-golf-64-32-product/CommitGolfCandidate/GradedReference/C3PHidingScheme.lean`](https://github.com/Layr-Labs/commit.golf/blob/040c4f94b0536fd9aa232ff9addf391cfa2203b6/submission-commit-golf-64-32-product/CommitGolfCandidate/GradedReference/C3PHidingScheme.lean)
+- `algebraic-geometry`: [`submission-commit-golf-64-32-product/CommitGolfCandidate/GradedReference/MirrorHidingScheme.lean`](https://github.com/Layr-Labs/commit.golf/blob/040c4f94b0536fd9aa232ff9addf391cfa2203b6/submission-commit-golf-64-32-product/CommitGolfCandidate/GradedReference/MirrorHidingScheme.lean)
+- `analysis`: [`submission-commit-golf-64-32-product/CommitGolfCandidate/GradedReference/C2LCore/Analytic.lean`](https://github.com/Layr-Labs/commit.golf/blob/040c4f94b0536fd9aa232ff9addf391cfa2203b6/submission-commit-golf-64-32-product/CommitGolfCandidate/GradedReference/C2LCore/Analytic.lean)
+- `analysis`: [`submission/CommitGolfCandidate/GradedReference/C2LCore/Analytic.lean`](https://github.com/Layr-Labs/commit.golf/blob/040c4f94b0536fd9aa232ff9addf391cfa2203b6/submission/CommitGolfCandidate/GradedReference/C2LCore/Analytic.lean)
+- `combinatorics`: [`submission-commit-golf-64-32-product/CommitGolfCandidate/GradedReference/TwoPermutationAdaptive.lean`](https://github.com/Layr-Labs/commit.golf/blob/040c4f94b0536fd9aa232ff9addf391cfa2203b6/submission-commit-golf-64-32-product/CommitGolfCandidate/GradedReference/TwoPermutationAdaptive.lean)
+- `combinatorics`: [`submission-commit-golf-64-32-product/CommitGolfCandidate/GradedReference/TwoPermutationBindingBridge.lean`](https://github.com/Layr-Labs/commit.golf/blob/040c4f94b0536fd9aa232ff9addf391cfa2203b6/submission-commit-golf-64-32-product/CommitGolfCandidate/GradedReference/TwoPermutationBindingBridge.lean)
+- `combinatorics`: [`submission-commit-golf-64-32-product/CommitGolfCandidate/GradedReference/TwoPermutationBindingEvents.lean`](https://github.com/Layr-Labs/commit.golf/blob/040c4f94b0536fd9aa232ff9addf391cfa2203b6/submission-commit-golf-64-32-product/CommitGolfCandidate/GradedReference/TwoPermutationBindingEvents.lean)
+- `computer-science-verification`: [`CommitGolf.lean`](https://github.com/Layr-Labs/commit.golf/blob/040c4f94b0536fd9aa232ff9addf391cfa2203b6/CommitGolf.lean)
+- `computer-science-verification`: [`CommitGolf/ArtifactEncoding.lean`](https://github.com/Layr-Labs/commit.golf/blob/040c4f94b0536fd9aa232ff9addf391cfa2203b6/CommitGolf/ArtifactEncoding.lean)
+- `computer-science-verification`: [`CommitGolf/Binding.lean`](https://github.com/Layr-Labs/commit.golf/blob/040c4f94b0536fd9aa232ff9addf391cfa2203b6/CommitGolf/Binding.lean)
+- `geometry-topology`: [`submission-commit-golf-64-32-product/CommitGolfCandidate/C19B/Affine.lean`](https://github.com/Layr-Labs/commit.golf/blob/040c4f94b0536fd9aa232ff9addf391cfa2203b6/submission-commit-golf-64-32-product/CommitGolfCandidate/C19B/Affine.lean)
+- `hardware-circuits-zk`: [`submission-commit-golf-96-32-product/CommitGolfCandidate/D2Latch.lean`](https://github.com/Layr-Labs/commit.golf/blob/040c4f94b0536fd9aa232ff9addf391cfa2203b6/submission-commit-golf-96-32-product/CommitGolfCandidate/D2Latch.lean)
+- `hardware-circuits-zk`: [`submission-commit-golf-96-32-product/CommitGolfCandidate/S10ALU.lean`](https://github.com/Layr-Labs/commit.golf/blob/040c4f94b0536fd9aa232ff9addf391cfa2203b6/submission-commit-golf-96-32-product/CommitGolfCandidate/S10ALU.lean)
+- `hardware-circuits-zk`: [`submission-commit-golf-96-32-product/CommitGolfCandidate/S4NormalLatch.lean`](https://github.com/Layr-Labs/commit.golf/blob/040c4f94b0536fd9aa232ff9addf391cfa2203b6/submission-commit-golf-96-32-product/CommitGolfCandidate/S4NormalLatch.lean)

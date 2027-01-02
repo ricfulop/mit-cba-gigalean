@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/LionSR/LGTLean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `6493d84e25230506f4d9c85f44f1f26f66043309`
+- **Pinned Commit (`main`):** `d87d5727aa2e04b79f42038b826702976580f191`
 - **Formal Proof Files:** `5,342` (out of `5,748` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LionSR__LGTLean.jsonl.gz` (62.5 KB)
 - **Upstream Git Size:** `49.67 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2027-01-02T03:12:06Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2027-01-02T06:47:59Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -63,21 +63,21 @@ python3 scripts/gigalean.py fetch LionSR/LGTLean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`LGTLean/Models/CenterSubsets/PhasePolynomial.lean`](https://github.com/LionSR/LGTLean/blob/6493d84e25230506f4d9c85f44f1f26f66043309/LGTLean/Models/CenterSubsets/PhasePolynomial.lean)
-- `algebra`: [`LGTLean/Models/DualWeights/WilsonFields.lean`](https://github.com/LionSR/LGTLean/blob/6493d84e25230506f4d9c85f44f1f26f66043309/LGTLean/Models/DualWeights/WilsonFields.lean)
-- `algebra`: [`LGTLean/Models/FiniteGroupFermion/Lattice.lean`](https://github.com/LionSR/LGTLean/blob/6493d84e25230506f4d9c85f44f1f26f66043309/LGTLean/Models/FiniteGroupFermion/Lattice.lean)
-- `analysis`: [`LGTLean/Models/Digitization/TorusWave.lean`](https://github.com/LionSR/LGTLean/blob/6493d84e25230506f4d9c85f44f1f26f66043309/LGTLean/Models/Digitization/TorusWave.lean)
-- `analysis`: [`LGTLean/Models/ReducedStaggered/Operator.lean`](https://github.com/LionSR/LGTLean/blob/6493d84e25230506f4d9c85f44f1f26f66043309/LGTLean/Models/ReducedStaggered/Operator.lean)
-- `analysis`: [`LGTLean/Models/SU3Vertex/CubicOperator.lean`](https://github.com/LionSR/LGTLean/blob/6493d84e25230506f4d9c85f44f1f26f66043309/LGTLean/Models/SU3Vertex/CubicOperator.lean)
-- `category-theory`: [`LGTLean/Models/AbelianHiggs/Defs.lean`](https://github.com/LionSR/LGTLean/blob/6493d84e25230506f4d9c85f44f1f26f66043309/LGTLean/Models/AbelianHiggs/Defs.lean)
-- `category-theory`: [`LGTLean/Models/PureFlux/StrongCouplingAbelian.lean`](https://github.com/LionSR/LGTLean/blob/6493d84e25230506f4d9c85f44f1f26f66043309/LGTLean/Models/PureFlux/StrongCouplingAbelian.lean)
-- `category-theory`: [`LGTLean/Realization/AbelianFlux.lean`](https://github.com/LionSR/LGTLean/blob/6493d84e25230506f4d9c85f44f1f26f66043309/LGTLean/Realization/AbelianFlux.lean)
-- `combinatorics`: [`LGTLean/Models/Linearization/LatticePolygon.lean`](https://github.com/LionSR/LGTLean/blob/6493d84e25230506f4d9c85f44f1f26f66043309/LGTLean/Models/Linearization/LatticePolygon.lean)
-- `combinatorics`: [`LGTLean/Models/RepBasisLattice/FluxTubeMinimal.lean`](https://github.com/LionSR/LGTLean/blob/6493d84e25230506f4d9c85f44f1f26f66043309/LGTLean/Models/RepBasisLattice/FluxTubeMinimal.lean)
-- `combinatorics`: [`LGTLean/Models/RepBasisLattice/InfiniteLattice.lean`](https://github.com/LionSR/LGTLean/blob/6493d84e25230506f4d9c85f44f1f26f66043309/LGTLean/Models/RepBasisLattice/InfiniteLattice.lean)
-- `computer-science-verification`: [`LGTLean/Models/SU3Vertex/GroundCompression.lean`](https://github.com/LionSR/LGTLean/blob/6493d84e25230506f4d9c85f44f1f26f66043309/LGTLean/Models/SU3Vertex/GroundCompression.lean)
-- `computer-science-verification`: [`LGTLean/Models/SU3Vertex/IntegerCompression.lean`](https://github.com/LionSR/LGTLean/blob/6493d84e25230506f4d9c85f44f1f26f66043309/LGTLean/Models/SU3Vertex/IntegerCompression.lean)
-- `computer-science-verification`: [`LGTLean/Net/Band/ScalarCompression.lean`](https://github.com/LionSR/LGTLean/blob/6493d84e25230506f4d9c85f44f1f26f66043309/LGTLean/Net/Band/ScalarCompression.lean)
-- `formalized-papers-general`: [`LGTLean/Examples/AbelianBoxDecay.lean`](https://github.com/LionSR/LGTLean/blob/6493d84e25230506f4d9c85f44f1f26f66043309/LGTLean/Examples/AbelianBoxDecay.lean)
-- `formalized-papers-general`: [`LGTLean/Examples/AbelianChargedTraces.lean`](https://github.com/LionSR/LGTLean/blob/6493d84e25230506f4d9c85f44f1f26f66043309/LGTLean/Examples/AbelianChargedTraces.lean)
-- `formalized-papers-general`: [`LGTLean/Examples/AbelianClusterTraces.lean`](https://github.com/LionSR/LGTLean/blob/6493d84e25230506f4d9c85f44f1f26f66043309/LGTLean/Examples/AbelianClusterTraces.lean)
+- `algebra`: [`LGTLean/Models/CenterSubsets/PhasePolynomial.lean`](https://github.com/LionSR/LGTLean/blob/d87d5727aa2e04b79f42038b826702976580f191/LGTLean/Models/CenterSubsets/PhasePolynomial.lean)
+- `algebra`: [`LGTLean/Models/DualWeights/WilsonFields.lean`](https://github.com/LionSR/LGTLean/blob/d87d5727aa2e04b79f42038b826702976580f191/LGTLean/Models/DualWeights/WilsonFields.lean)
+- `algebra`: [`LGTLean/Models/FiniteGroupFermion/Lattice.lean`](https://github.com/LionSR/LGTLean/blob/d87d5727aa2e04b79f42038b826702976580f191/LGTLean/Models/FiniteGroupFermion/Lattice.lean)
+- `analysis`: [`LGTLean/Models/Digitization/TorusWave.lean`](https://github.com/LionSR/LGTLean/blob/d87d5727aa2e04b79f42038b826702976580f191/LGTLean/Models/Digitization/TorusWave.lean)
+- `analysis`: [`LGTLean/Models/ReducedStaggered/Operator.lean`](https://github.com/LionSR/LGTLean/blob/d87d5727aa2e04b79f42038b826702976580f191/LGTLean/Models/ReducedStaggered/Operator.lean)
+- `analysis`: [`LGTLean/Models/SU3Vertex/CubicOperator.lean`](https://github.com/LionSR/LGTLean/blob/d87d5727aa2e04b79f42038b826702976580f191/LGTLean/Models/SU3Vertex/CubicOperator.lean)
+- `category-theory`: [`LGTLean/Models/AbelianHiggs/Defs.lean`](https://github.com/LionSR/LGTLean/blob/d87d5727aa2e04b79f42038b826702976580f191/LGTLean/Models/AbelianHiggs/Defs.lean)
+- `category-theory`: [`LGTLean/Models/PureFlux/StrongCouplingAbelian.lean`](https://github.com/LionSR/LGTLean/blob/d87d5727aa2e04b79f42038b826702976580f191/LGTLean/Models/PureFlux/StrongCouplingAbelian.lean)
+- `category-theory`: [`LGTLean/Realization/AbelianFlux.lean`](https://github.com/LionSR/LGTLean/blob/d87d5727aa2e04b79f42038b826702976580f191/LGTLean/Realization/AbelianFlux.lean)
+- `combinatorics`: [`LGTLean/Models/Linearization/LatticePolygon.lean`](https://github.com/LionSR/LGTLean/blob/d87d5727aa2e04b79f42038b826702976580f191/LGTLean/Models/Linearization/LatticePolygon.lean)
+- `combinatorics`: [`LGTLean/Models/RepBasisLattice/FluxTubeMinimal.lean`](https://github.com/LionSR/LGTLean/blob/d87d5727aa2e04b79f42038b826702976580f191/LGTLean/Models/RepBasisLattice/FluxTubeMinimal.lean)
+- `combinatorics`: [`LGTLean/Models/RepBasisLattice/InfiniteLattice.lean`](https://github.com/LionSR/LGTLean/blob/d87d5727aa2e04b79f42038b826702976580f191/LGTLean/Models/RepBasisLattice/InfiniteLattice.lean)
+- `computer-science-verification`: [`LGTLean/Models/SU3Vertex/GroundCompression.lean`](https://github.com/LionSR/LGTLean/blob/d87d5727aa2e04b79f42038b826702976580f191/LGTLean/Models/SU3Vertex/GroundCompression.lean)
+- `computer-science-verification`: [`LGTLean/Models/SU3Vertex/IntegerCompression.lean`](https://github.com/LionSR/LGTLean/blob/d87d5727aa2e04b79f42038b826702976580f191/LGTLean/Models/SU3Vertex/IntegerCompression.lean)
+- `computer-science-verification`: [`LGTLean/Net/Band/ScalarCompression.lean`](https://github.com/LionSR/LGTLean/blob/d87d5727aa2e04b79f42038b826702976580f191/LGTLean/Net/Band/ScalarCompression.lean)
+- `formalized-papers-general`: [`LGTLean/Examples/AbelianBoxDecay.lean`](https://github.com/LionSR/LGTLean/blob/d87d5727aa2e04b79f42038b826702976580f191/LGTLean/Examples/AbelianBoxDecay.lean)
+- `formalized-papers-general`: [`LGTLean/Examples/AbelianChargedTraces.lean`](https://github.com/LionSR/LGTLean/blob/d87d5727aa2e04b79f42038b826702976580f191/LGTLean/Examples/AbelianChargedTraces.lean)
+- `formalized-papers-general`: [`LGTLean/Examples/AbelianClusterTraces.lean`](https://github.com/LionSR/LGTLean/blob/d87d5727aa2e04b79f42038b826702976580f191/LGTLean/Examples/AbelianClusterTraces.lean)

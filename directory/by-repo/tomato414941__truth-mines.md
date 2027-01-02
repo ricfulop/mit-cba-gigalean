@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `24,510` (out of `26,493` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tomato414941__truth-mines.jsonl.gz` (308.7 KB)
 - **Upstream Git Size:** `478.89 MB` | **Stars:** `3` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T04:29:17Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T06:01:41Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands

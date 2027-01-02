@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `41,890` (out of `82,832` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/endomorphosis__ipfs_datasets_py__part01.jsonl.gz`, `index/repos/endomorphosis__ipfs_datasets_py__part02.jsonl.gz` (278.0 KB)
 - **Upstream Git Size:** `3.87 GB` | **Stars:** `24` | **License:** `AGPL-3.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-01T23:38:11Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-02T06:51:53Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

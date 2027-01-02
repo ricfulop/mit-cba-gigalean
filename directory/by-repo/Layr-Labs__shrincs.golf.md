@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `0e0f8627fe2d6ef3b3018d79a85fda55959476ce`
 - **Formal Proof Files:** `825` (out of `853` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Layr-Labs__shrincs.golf.jsonl.gz` (9.1 KB)
-- **Upstream Git Size:** `248.53 MB` | **Stars:** `7` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-02T06:00:24Z`
+- **Upstream Git Size:** `249.43 MB` | **Stars:** `7` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-02T06:39:09Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/virtualsecureplatform/FormalProof4FHE
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d4d1956c82949d2b5e6b2ad980833aaea328f73b`
-- **Formal Proof Files:** `16,374` (out of `21,832` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/virtualsecureplatform__FormalProof4FHE.jsonl.gz` (166.6 KB)
-- **Upstream Git Size:** `113.00 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T05:59:23Z`
+- **Pinned Commit (`main`):** `700cd33bc8999738233c44c863294feb8f7b7d4e`
+- **Formal Proof Files:** `16,425` (out of `21,892` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/virtualsecureplatform__FormalProof4FHE.jsonl.gz` (167.0 KB)
+- **Upstream Git Size:** `116.77 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T06:53:02Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch virtualsecureplatform/FormalProof4FHE --dest .
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 14,211 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 14,262 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 612 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 402 |
 | [`algebra`](../by-domain/algebra.md) | 265 |
@@ -39,7 +39,7 @@ python3 scripts/gigalean.py fetch virtualsecureplatform/FormalProof4FHE --dest .
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `FormalProof4FHE` | 12,697 |
+| `formalized-papers-general` | `FormalProof4FHE` | 12,748 |
 | `formalized-papers-general` | `FormalProof4FHETest` | 1,191 |
 | `hardware-circuits-zk` | `FormalProof4FHE` | 493 |
 | `computer-science-verification` | `FormalProof4FHE` | 376 |
@@ -62,21 +62,21 @@ python3 scripts/gigalean.py fetch virtualsecureplatform/FormalProof4FHE --dest .
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`FormalProof4FHE/HasteBoots/AcceptedBatchFieldCandidate.lean`](https://github.com/virtualsecureplatform/FormalProof4FHE/blob/d4d1956c82949d2b5e6b2ad980833aaea328f73b/FormalProof4FHE/HasteBoots/AcceptedBatchFieldCandidate.lean)
-- `algebra`: [`FormalProof4FHE/HasteBoots/AdaptiveBatchFieldLifetime.lean`](https://github.com/virtualsecureplatform/FormalProof4FHE/blob/d4d1956c82949d2b5e6b2ad980833aaea328f73b/FormalProof4FHE/HasteBoots/AdaptiveBatchFieldLifetime.lean)
-- `algebra`: [`FormalProof4FHE/HasteBoots/BatchFieldContextName.lean`](https://github.com/virtualsecureplatform/FormalProof4FHE/blob/d4d1956c82949d2b5e6b2ad980833aaea328f73b/FormalProof4FHE/HasteBoots/BatchFieldContextName.lean)
-- `algebraic-geometry`: [`FormalProof4FHE/LWE/GSWOneCircularHintGramDivisor.lean`](https://github.com/virtualsecureplatform/FormalProof4FHE/blob/d4d1956c82949d2b5e6b2ad980833aaea328f73b/FormalProof4FHE/LWE/GSWOneCircularHintGramDivisor.lean)
-- `algebraic-geometry`: [`FormalProof4FHE/LWE/GSWOneCircularHintGramDivisorFamily.lean`](https://github.com/virtualsecureplatform/FormalProof4FHE/blob/d4d1956c82949d2b5e6b2ad980833aaea328f73b/FormalProof4FHE/LWE/GSWOneCircularHintGramDivisorFamily.lean)
-- `algebraic-geometry`: [`FormalProof4FHE/LWE/GSWOneCircularTensorDivisor.lean`](https://github.com/virtualsecureplatform/FormalProof4FHE/blob/d4d1956c82949d2b5e6b2ad980833aaea328f73b/FormalProof4FHE/LWE/GSWOneCircularTensorDivisor.lean)
-- `analysis`: [`FormalProof4FHE/HasteBoots/HayateWave.lean`](https://github.com/virtualsecureplatform/FormalProof4FHE/blob/d4d1956c82949d2b5e6b2ad980833aaea328f73b/FormalProof4FHE/HasteBoots/HayateWave.lean)
-- `analysis`: [`FormalProof4FHE/LWE/GSWOneCircularStoredParityWorstPaddingCutRotateOperator.lean`](https://github.com/virtualsecureplatform/FormalProof4FHE/blob/d4d1956c82949d2b5e6b2ad980833aaea328f73b/FormalProof4FHE/LWE/GSWOneCircularStoredParityWorstPaddingCutRotateOperator.lean)
-- `analysis`: [`FormalProof4FHE/LWE/GSWOneCircularStoredParityWorstPaddingCutWave.lean`](https://github.com/virtualsecureplatform/FormalProof4FHE/blob/d4d1956c82949d2b5e6b2ad980833aaea328f73b/FormalProof4FHE/LWE/GSWOneCircularStoredParityWorstPaddingCutWave.lean)
-- `combinatorics`: [`FormalProof4FHE/HasteBoots/HayateDesignIncidence.lean`](https://github.com/virtualsecureplatform/FormalProof4FHE/blob/d4d1956c82949d2b5e6b2ad980833aaea328f73b/FormalProof4FHE/HasteBoots/HayateDesignIncidence.lean)
-- `combinatorics`: [`FormalProof4FHE/HasteBoots/HayateJointSurfaceFreshLimitGraph.lean`](https://github.com/virtualsecureplatform/FormalProof4FHE/blob/d4d1956c82949d2b5e6b2ad980833aaea328f73b/FormalProof4FHE/HasteBoots/HayateJointSurfaceFreshLimitGraph.lean)
-- `combinatorics`: [`FormalProof4FHE/HasteBoots/HayateRustSupportGraph.lean`](https://github.com/virtualsecureplatform/FormalProof4FHE/blob/d4d1956c82949d2b5e6b2ad980833aaea328f73b/FormalProof4FHE/HasteBoots/HayateRustSupportGraph.lean)
-- `computer-science-verification`: [`FormalProof4FHE/HasteBoots/CachedHashCheckpoint.lean`](https://github.com/virtualsecureplatform/FormalProof4FHE/blob/d4d1956c82949d2b5e6b2ad980833aaea328f73b/FormalProof4FHE/HasteBoots/CachedHashCheckpoint.lean)
-- `computer-science-verification`: [`FormalProof4FHE/HasteBoots/CachedHashCollision.lean`](https://github.com/virtualsecureplatform/FormalProof4FHE/blob/d4d1956c82949d2b5e6b2ad980833aaea328f73b/FormalProof4FHE/HasteBoots/CachedHashCollision.lean)
-- `computer-science-verification`: [`FormalProof4FHE/HasteBoots/CachedHashHandler.lean`](https://github.com/virtualsecureplatform/FormalProof4FHE/blob/d4d1956c82949d2b5e6b2ad980833aaea328f73b/FormalProof4FHE/HasteBoots/CachedHashHandler.lean)
-- `formalized-papers-general`: [`FormalProof4FHE.lean`](https://github.com/virtualsecureplatform/FormalProof4FHE/blob/d4d1956c82949d2b5e6b2ad980833aaea328f73b/FormalProof4FHE.lean)
-- `formalized-papers-general`: [`FormalProof4FHE/HasteBoots.lean`](https://github.com/virtualsecureplatform/FormalProof4FHE/blob/d4d1956c82949d2b5e6b2ad980833aaea328f73b/FormalProof4FHE/HasteBoots.lean)
-- `formalized-papers-general`: [`FormalProof4FHE/HasteBoots/AcceptedBatchAdaptiveCoverage.lean`](https://github.com/virtualsecureplatform/FormalProof4FHE/blob/d4d1956c82949d2b5e6b2ad980833aaea328f73b/FormalProof4FHE/HasteBoots/AcceptedBatchAdaptiveCoverage.lean)
+- `algebra`: [`FormalProof4FHE/HasteBoots/AcceptedBatchFieldCandidate.lean`](https://github.com/virtualsecureplatform/FormalProof4FHE/blob/700cd33bc8999738233c44c863294feb8f7b7d4e/FormalProof4FHE/HasteBoots/AcceptedBatchFieldCandidate.lean)
+- `algebra`: [`FormalProof4FHE/HasteBoots/AdaptiveBatchFieldLifetime.lean`](https://github.com/virtualsecureplatform/FormalProof4FHE/blob/700cd33bc8999738233c44c863294feb8f7b7d4e/FormalProof4FHE/HasteBoots/AdaptiveBatchFieldLifetime.lean)
+- `algebra`: [`FormalProof4FHE/HasteBoots/BatchFieldContextName.lean`](https://github.com/virtualsecureplatform/FormalProof4FHE/blob/700cd33bc8999738233c44c863294feb8f7b7d4e/FormalProof4FHE/HasteBoots/BatchFieldContextName.lean)
+- `algebraic-geometry`: [`FormalProof4FHE/LWE/GSWOneCircularHintGramDivisor.lean`](https://github.com/virtualsecureplatform/FormalProof4FHE/blob/700cd33bc8999738233c44c863294feb8f7b7d4e/FormalProof4FHE/LWE/GSWOneCircularHintGramDivisor.lean)
+- `algebraic-geometry`: [`FormalProof4FHE/LWE/GSWOneCircularHintGramDivisorFamily.lean`](https://github.com/virtualsecureplatform/FormalProof4FHE/blob/700cd33bc8999738233c44c863294feb8f7b7d4e/FormalProof4FHE/LWE/GSWOneCircularHintGramDivisorFamily.lean)
+- `algebraic-geometry`: [`FormalProof4FHE/LWE/GSWOneCircularTensorDivisor.lean`](https://github.com/virtualsecureplatform/FormalProof4FHE/blob/700cd33bc8999738233c44c863294feb8f7b7d4e/FormalProof4FHE/LWE/GSWOneCircularTensorDivisor.lean)
+- `analysis`: [`FormalProof4FHE/HasteBoots/HayateWave.lean`](https://github.com/virtualsecureplatform/FormalProof4FHE/blob/700cd33bc8999738233c44c863294feb8f7b7d4e/FormalProof4FHE/HasteBoots/HayateWave.lean)
+- `analysis`: [`FormalProof4FHE/LWE/GSWOneCircularStoredParityWorstPaddingCutRotateOperator.lean`](https://github.com/virtualsecureplatform/FormalProof4FHE/blob/700cd33bc8999738233c44c863294feb8f7b7d4e/FormalProof4FHE/LWE/GSWOneCircularStoredParityWorstPaddingCutRotateOperator.lean)
+- `analysis`: [`FormalProof4FHE/LWE/GSWOneCircularStoredParityWorstPaddingCutWave.lean`](https://github.com/virtualsecureplatform/FormalProof4FHE/blob/700cd33bc8999738233c44c863294feb8f7b7d4e/FormalProof4FHE/LWE/GSWOneCircularStoredParityWorstPaddingCutWave.lean)
+- `combinatorics`: [`FormalProof4FHE/HasteBoots/HayateDesignIncidence.lean`](https://github.com/virtualsecureplatform/FormalProof4FHE/blob/700cd33bc8999738233c44c863294feb8f7b7d4e/FormalProof4FHE/HasteBoots/HayateDesignIncidence.lean)
+- `combinatorics`: [`FormalProof4FHE/HasteBoots/HayateJointSurfaceFreshLimitGraph.lean`](https://github.com/virtualsecureplatform/FormalProof4FHE/blob/700cd33bc8999738233c44c863294feb8f7b7d4e/FormalProof4FHE/HasteBoots/HayateJointSurfaceFreshLimitGraph.lean)
+- `combinatorics`: [`FormalProof4FHE/HasteBoots/HayateRustSupportGraph.lean`](https://github.com/virtualsecureplatform/FormalProof4FHE/blob/700cd33bc8999738233c44c863294feb8f7b7d4e/FormalProof4FHE/HasteBoots/HayateRustSupportGraph.lean)
+- `computer-science-verification`: [`FormalProof4FHE/HasteBoots/CachedHashCheckpoint.lean`](https://github.com/virtualsecureplatform/FormalProof4FHE/blob/700cd33bc8999738233c44c863294feb8f7b7d4e/FormalProof4FHE/HasteBoots/CachedHashCheckpoint.lean)
+- `computer-science-verification`: [`FormalProof4FHE/HasteBoots/CachedHashCollision.lean`](https://github.com/virtualsecureplatform/FormalProof4FHE/blob/700cd33bc8999738233c44c863294feb8f7b7d4e/FormalProof4FHE/HasteBoots/CachedHashCollision.lean)
+- `computer-science-verification`: [`FormalProof4FHE/HasteBoots/CachedHashHandler.lean`](https://github.com/virtualsecureplatform/FormalProof4FHE/blob/700cd33bc8999738233c44c863294feb8f7b7d4e/FormalProof4FHE/HasteBoots/CachedHashHandler.lean)
+- `formalized-papers-general`: [`FormalProof4FHE.lean`](https://github.com/virtualsecureplatform/FormalProof4FHE/blob/700cd33bc8999738233c44c863294feb8f7b7d4e/FormalProof4FHE.lean)
+- `formalized-papers-general`: [`FormalProof4FHE/HasteBoots.lean`](https://github.com/virtualsecureplatform/FormalProof4FHE/blob/700cd33bc8999738233c44c863294feb8f7b7d4e/FormalProof4FHE/HasteBoots.lean)
+- `formalized-papers-general`: [`FormalProof4FHE/HasteBoots/AcceptedBatchAdaptiveCoverage.lean`](https://github.com/virtualsecureplatform/FormalProof4FHE/blob/700cd33bc8999738233c44c863294feb8f7b7d4e/FormalProof4FHE/HasteBoots/AcceptedBatchAdaptiveCoverage.lean)

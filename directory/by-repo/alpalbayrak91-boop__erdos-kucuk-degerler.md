@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9d556674fa53083fcf2e96e78a68c4402542cba0`
 - **Formal Proof Files:** `465` (out of `2,791` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alpalbayrak91-boop__erdos-kucuk-degerler.jsonl.gz` (10.8 KB)
-- **Upstream Git Size:** `390.97 MB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `409.93 MB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T05:46:41Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

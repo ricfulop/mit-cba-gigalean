@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `516f610e5a3ce007701f7233a3a3e6afec474813`
 - **Formal Proof Files:** `506` (out of `1,030` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ProjectDXAI__math.jsonl.gz` (12.5 KB)
-- **Upstream Git Size:** `77.77 MB` | **Stars:** `19` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `79.00 MB` | **Stars:** `19` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T05:30:54Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
