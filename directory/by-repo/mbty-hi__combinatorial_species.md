@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `df01522666b283a9839225ae3d9e909791071353`
 - **Formal Proof Files:** `50` (out of `57` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mbty-hi__combinatorial_species.jsonl.gz` (735 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `372.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-10-16T12:43:47Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
