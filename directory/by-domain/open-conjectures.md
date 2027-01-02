@@ -2,8 +2,8 @@
 
 Open conjecture statements across Erdos problems, OEIS, and benchmark challenge suites.
 
-- **Total Formal Files:** `213,598`
-- **Contributing Repositories:** `301`
+- **Total Formal Files:** `213,602`
+- **Contributing Repositories:** `302`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain open-conjectures`
 
 ## Contributing Repositories
@@ -19,7 +19,7 @@ Open conjecture statements across Erdos problems, OEIS, and benchmark challenge 
 | [`brianrabern/bkdb`](../by-repo/brianrabern__bkdb.md) | 1,330 | 1,714 | `769f1683` |
 | [`1337isnot1337/solved-conjectures`](../by-repo/1337isnot1337__solved-conjectures.md) | 1,110 | 15,442 | `7154fc12` |
 | [`Thormatt/generalized-fermat-twenty-one`](../by-repo/Thormatt__generalized-fermat-twenty-one.md) | 1,108 | 1,312 | `b3c495b8` |
-| [`rajveersinh-is-dev/ProofGen`](../by-repo/rajveersinh-is-dev__ProofGen.md) | 996 | 1,077 | `b1005f9d` |
+| [`rajveersinh-is-dev/ProofGen`](../by-repo/rajveersinh-is-dev__ProofGen.md) | 996 | 1,077 | `be2ff7a3` |
 | [`realyoumingliu/formal-conjectures`](../by-repo/realyoumingliu__formal-conjectures.md) | 803 | 2,371 | `fcc65ae9` |
 | [`Svyable/formal-conjectures`](../by-repo/Svyable__formal-conjectures.md) | 757 | 2,230 | `2e7c6cc0` |
 | [`frido22/formal-conjectures`](../by-repo/frido22__formal-conjectures.md) | 735 | 2,200 | `f606af16` |
@@ -44,7 +44,7 @@ Open conjecture statements across Erdos problems, OEIS, and benchmark challenge 
 | `Erdos302` | 1,624 |
 | `Proofs` | 1,210 |
 | `integrations` | 1,101 |
-| `Root` | 1,048 |
+| `Root` | 1,049 |
 | `ProofGen` | 972 |
 | `Zeta23` | 713 |
 | `Erdos1066` | 645 |

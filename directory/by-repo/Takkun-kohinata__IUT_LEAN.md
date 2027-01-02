@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9d56c46db270896876a83a484f857a7186a2a8bf`
 - **Formal Proof Files:** `68` (out of `74` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Takkun-kohinata__IUT_LEAN.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `268.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-07-15T22:33:15Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

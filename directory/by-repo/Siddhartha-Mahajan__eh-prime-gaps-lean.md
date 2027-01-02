@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `13c1c19fa9c07d985298aeb2cd196f08821ecb00`
 - **Formal Proof Files:** `233` (out of `246` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Siddhartha-Mahajan__eh-prime-gaps-lean.jsonl.gz` (3.5 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `914.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-31T21:57:58Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Small gaps between primes from a level of distribution.
 
 ## Agent Commands

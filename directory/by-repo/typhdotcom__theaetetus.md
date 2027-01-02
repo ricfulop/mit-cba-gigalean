@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b5bb537423cfe2f0f9793c9ec3344d157a992752`
 - **Formal Proof Files:** `79` (out of `142` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/typhdotcom__theaetetus.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.54 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-22T05:59:14Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

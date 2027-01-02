@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `09eb36b305dec39146e4336feecca04093a0678b`
 - **Formal Proof Files:** `366` (out of `986` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/anuna-research__cbcl-rs.jsonl.gz` (4.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.27.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `64.80 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.27.0` | **Last Pushed:** `2026-12-26T11:22:06Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

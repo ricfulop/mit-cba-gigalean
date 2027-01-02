@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ff946c26c683f5d2c0332c32061019443751d1a5`
 - **Formal Proof Files:** `4,647` (out of `4,716` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cw-ggg__Weak-Omega-Y-BTBMS-3211.jsonl.gz` (37.1 KB)
-- **Upstream Git Size:** `11.65 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Upstream Git Size:** `11.65 MB` | **Stars:** `3` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-01T14:04:26Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

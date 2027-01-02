@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `2743f34b24c869eff8118480ac511c1cec30a5db`
 - **Formal Proof Files:** `340` (out of `2,850` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/corykacal__All-Potential-Puzzles.jsonl.gz` (4.3 KB)
-- **Upstream Git Size:** `53.53 MB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `55.87 MB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T11:47:29Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

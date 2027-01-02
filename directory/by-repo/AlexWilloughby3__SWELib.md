@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `407358ea1c38b57aec61c72ade555b9d30ade2eb`
 - **Formal Proof Files:** `428` (out of `500` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AlexWilloughby3__SWELib.jsonl.gz` (5.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `959.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-04-04T22:21:21Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

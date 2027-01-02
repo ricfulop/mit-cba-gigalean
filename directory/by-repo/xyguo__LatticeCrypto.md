@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ca0c66db3746fad6c0c9f24a3379b4c1d7ce9639`
 - **Formal Proof Files:** `36` (out of `42` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/xyguo__LatticeCrypto.jsonl.gz` (750 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `819.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-04-08T19:32:02Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

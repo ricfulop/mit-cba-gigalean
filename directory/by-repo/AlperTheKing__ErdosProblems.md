@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0588f49ac1a51bfafb2b5f8d7e71bffb265f936d`
 - **Formal Proof Files:** `2,205` (out of `22,516` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AlperTheKing__ErdosProblems.jsonl.gz` (23.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.39 GB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-12-06T17:54:55Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

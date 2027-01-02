@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `dfbadec9084fa58e147ff130541ba35263ea0528`
 - **Formal Proof Files:** `117` (out of `130` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yannpequignot__lean-wqo-continuous-functions.jsonl.gz` (1.9 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `3.45 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-09-21T14:38:47Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

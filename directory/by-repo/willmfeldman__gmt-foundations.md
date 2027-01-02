@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `bc1a40b12ff43e48f27b9bdb966a2fd89e05be71`
 - **Formal Proof Files:** `189` (out of `214` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/willmfeldman__gmt-foundations.jsonl.gz` (2.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.39 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-09T02:54:41Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

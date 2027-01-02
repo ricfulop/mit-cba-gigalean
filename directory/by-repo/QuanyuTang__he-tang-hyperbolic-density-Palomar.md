@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/QuanyuTang/he-tang-hyperbolic-density-Palomar
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `cf7ed2e1f7cf3dbc65d0ebdcc3fdeb070e8b5404`
+- **Pinned Commit (`main`):** `fbf5b41f9282955e9f0291a242c681db0e8b6dba`
 - **Formal Proof Files:** `127` (out of `142` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/QuanyuTang__he-tang-hyperbolic-density-Palomar.jsonl.gz` (2.1 KB)
 - **Upstream Git Size:** `964.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
@@ -38,16 +38,16 @@ python3 scripts/gigalean.py fetch QuanyuTang/he-tang-hyperbolic-density-Palomar 
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`RiemannDynamics/Analysis/GrotzschRing/RingPotential.lean`](https://github.com/QuanyuTang/he-tang-hyperbolic-density-Palomar/blob/cf7ed2e1f7cf3dbc65d0ebdcc3fdeb070e8b5404/RiemannDynamics/Analysis/GrotzschRing/RingPotential.lean)
-- `analysis`: [`RiemannDynamics/Analysis/Potential/HarmonicHarnack.lean`](https://github.com/QuanyuTang/he-tang-hyperbolic-density-Palomar/blob/cf7ed2e1f7cf3dbc65d0ebdcc3fdeb070e8b5404/RiemannDynamics/Analysis/Potential/HarmonicHarnack.lean)
-- `analysis`: [`RiemannDynamics/Analysis/Potential/PerronEnvelope.lean`](https://github.com/QuanyuTang/he-tang-hyperbolic-density-Palomar/blob/cf7ed2e1f7cf3dbc65d0ebdcc3fdeb070e8b5404/RiemannDynamics/Analysis/Potential/PerronEnvelope.lean)
-- `combinatorics`: [`HeTang/PlanarTopology.lean`](https://github.com/QuanyuTang/he-tang-hyperbolic-density-Palomar/blob/cf7ed2e1f7cf3dbc65d0ebdcc3fdeb070e8b5404/HeTang/PlanarTopology.lean)
-- `combinatorics`: [`HeTang/Prerequisites/PlanarComplement.lean`](https://github.com/QuanyuTang/he-tang-hyperbolic-density-Palomar/blob/cf7ed2e1f7cf3dbc65d0ebdcc3fdeb070e8b5404/HeTang/Prerequisites/PlanarComplement.lean)
-- `combinatorics`: [`HeTang/Prerequisites/PlanarPicard.lean`](https://github.com/QuanyuTang/he-tang-hyperbolic-density-Palomar/blob/cf7ed2e1f7cf3dbc65d0ebdcc3fdeb070e8b5404/HeTang/Prerequisites/PlanarPicard.lean)
-- `formalized-papers-general`: [`Challenge.lean`](https://github.com/QuanyuTang/he-tang-hyperbolic-density-Palomar/blob/cf7ed2e1f7cf3dbc65d0ebdcc3fdeb070e8b5404/Challenge.lean)
-- `formalized-papers-general`: [`HeTang.lean`](https://github.com/QuanyuTang/he-tang-hyperbolic-density-Palomar/blob/cf7ed2e1f7cf3dbc65d0ebdcc3fdeb070e8b5404/HeTang.lean)
-- `formalized-papers-general`: [`HeTang/AngularTransport.lean`](https://github.com/QuanyuTang/he-tang-hyperbolic-density-Palomar/blob/cf7ed2e1f7cf3dbc65d0ebdcc3fdeb070e8b5404/HeTang/AngularTransport.lean)
-- `information-game-theory`: [`HeTang/Capacity.lean`](https://github.com/QuanyuTang/he-tang-hyperbolic-density-Palomar/blob/cf7ed2e1f7cf3dbc65d0ebdcc3fdeb070e8b5404/HeTang/Capacity.lean)
-- `number-theory`: [`HeTang/External/RiemannDynamics/HarmonicReflection.lean`](https://github.com/QuanyuTang/he-tang-hyperbolic-density-Palomar/blob/cf7ed2e1f7cf3dbc65d0ebdcc3fdeb070e8b5404/HeTang/External/RiemannDynamics/HarmonicReflection.lean)
-- `number-theory`: [`HeTang/External/RiemannDynamics/PoissonDirichlet.lean`](https://github.com/QuanyuTang/he-tang-hyperbolic-density-Palomar/blob/cf7ed2e1f7cf3dbc65d0ebdcc3fdeb070e8b5404/HeTang/External/RiemannDynamics/PoissonDirichlet.lean)
-- `number-theory`: [`HeTang/External/RiemannDynamics/SubharmonicMaximum.lean`](https://github.com/QuanyuTang/he-tang-hyperbolic-density-Palomar/blob/cf7ed2e1f7cf3dbc65d0ebdcc3fdeb070e8b5404/HeTang/External/RiemannDynamics/SubharmonicMaximum.lean)
+- `analysis`: [`RiemannDynamics/Analysis/GrotzschRing/RingPotential.lean`](https://github.com/QuanyuTang/he-tang-hyperbolic-density-Palomar/blob/fbf5b41f9282955e9f0291a242c681db0e8b6dba/RiemannDynamics/Analysis/GrotzschRing/RingPotential.lean)
+- `analysis`: [`RiemannDynamics/Analysis/Potential/HarmonicHarnack.lean`](https://github.com/QuanyuTang/he-tang-hyperbolic-density-Palomar/blob/fbf5b41f9282955e9f0291a242c681db0e8b6dba/RiemannDynamics/Analysis/Potential/HarmonicHarnack.lean)
+- `analysis`: [`RiemannDynamics/Analysis/Potential/PerronEnvelope.lean`](https://github.com/QuanyuTang/he-tang-hyperbolic-density-Palomar/blob/fbf5b41f9282955e9f0291a242c681db0e8b6dba/RiemannDynamics/Analysis/Potential/PerronEnvelope.lean)
+- `combinatorics`: [`HeTang/PlanarTopology.lean`](https://github.com/QuanyuTang/he-tang-hyperbolic-density-Palomar/blob/fbf5b41f9282955e9f0291a242c681db0e8b6dba/HeTang/PlanarTopology.lean)
+- `combinatorics`: [`HeTang/Prerequisites/PlanarComplement.lean`](https://github.com/QuanyuTang/he-tang-hyperbolic-density-Palomar/blob/fbf5b41f9282955e9f0291a242c681db0e8b6dba/HeTang/Prerequisites/PlanarComplement.lean)
+- `combinatorics`: [`HeTang/Prerequisites/PlanarPicard.lean`](https://github.com/QuanyuTang/he-tang-hyperbolic-density-Palomar/blob/fbf5b41f9282955e9f0291a242c681db0e8b6dba/HeTang/Prerequisites/PlanarPicard.lean)
+- `formalized-papers-general`: [`Challenge.lean`](https://github.com/QuanyuTang/he-tang-hyperbolic-density-Palomar/blob/fbf5b41f9282955e9f0291a242c681db0e8b6dba/Challenge.lean)
+- `formalized-papers-general`: [`HeTang.lean`](https://github.com/QuanyuTang/he-tang-hyperbolic-density-Palomar/blob/fbf5b41f9282955e9f0291a242c681db0e8b6dba/HeTang.lean)
+- `formalized-papers-general`: [`HeTang/AngularTransport.lean`](https://github.com/QuanyuTang/he-tang-hyperbolic-density-Palomar/blob/fbf5b41f9282955e9f0291a242c681db0e8b6dba/HeTang/AngularTransport.lean)
+- `information-game-theory`: [`HeTang/Capacity.lean`](https://github.com/QuanyuTang/he-tang-hyperbolic-density-Palomar/blob/fbf5b41f9282955e9f0291a242c681db0e8b6dba/HeTang/Capacity.lean)
+- `number-theory`: [`HeTang/External/RiemannDynamics/HarmonicReflection.lean`](https://github.com/QuanyuTang/he-tang-hyperbolic-density-Palomar/blob/fbf5b41f9282955e9f0291a242c681db0e8b6dba/HeTang/External/RiemannDynamics/HarmonicReflection.lean)
+- `number-theory`: [`HeTang/External/RiemannDynamics/PoissonDirichlet.lean`](https://github.com/QuanyuTang/he-tang-hyperbolic-density-Palomar/blob/fbf5b41f9282955e9f0291a242c681db0e8b6dba/HeTang/External/RiemannDynamics/PoissonDirichlet.lean)
+- `number-theory`: [`HeTang/External/RiemannDynamics/SubharmonicMaximum.lean`](https://github.com/QuanyuTang/he-tang-hyperbolic-density-Palomar/blob/fbf5b41f9282955e9f0291a242c681db0e8b6dba/HeTang/External/RiemannDynamics/SubharmonicMaximum.lean)

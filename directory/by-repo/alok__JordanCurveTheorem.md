@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `36864fb47e5eaea2431becad5b6ff2f0e689f7d4`
 - **Formal Proof Files:** `240` (out of `268` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alok__JordanCurveTheorem.jsonl.gz` (2.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `774.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-10T19:55:51Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

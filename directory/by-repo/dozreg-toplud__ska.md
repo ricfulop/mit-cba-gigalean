@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `57baf230394dedb8c92b9275648492e52e424c8a`
 - **Formal Proof Files:** `3,330` (out of `3,576` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dozreg-toplud__ska.jsonl.gz` (30.5 KB)
-- **Upstream Git Size:** `130.80 MB` | **Stars:** `8` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-01T20:10:07Z`
+- **Upstream Git Size:** `138.78 MB` | **Stars:** `8` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T12:13:34Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

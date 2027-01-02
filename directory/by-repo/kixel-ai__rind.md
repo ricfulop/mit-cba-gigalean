@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `92f7ae424981b8b451d8d5d4873c0ecb63d82d97`
 - **Formal Proof Files:** `4,502` (out of `9,753` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kixel-ai__rind.jsonl.gz` (45.3 KB)
-- **Upstream Git Size:** `272.96 MB` | **Stars:** `15` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T10:47:10Z`
+- **Upstream Git Size:** `274.55 MB` | **Stars:** `15` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T13:50:08Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

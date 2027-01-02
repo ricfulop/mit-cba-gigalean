@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0cbdc7c242a0bbd9235ac185276403f4a630f6e3`
 - **Formal Proof Files:** `57` (out of `131` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/akkeshavan__lean-qverify.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `532.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0-rc1` | **Last Pushed:** `2026-11-21T03:02:23Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

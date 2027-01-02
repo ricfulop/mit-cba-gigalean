@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `983ece29bf981cbf5a1f514dd71ff7ff0569f0ae`
 - **Formal Proof Files:** `312` (out of `338` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/willmfeldman__elliptic-bernoulli-foundations.jsonl.gz` (3.9 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.75 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-17T17:18:49Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

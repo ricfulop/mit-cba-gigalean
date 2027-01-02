@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d8fc1175126ba557a02e859bfef688180f647cae`
 - **Formal Proof Files:** `55` (out of `179` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/advpropsys__lean-stuff.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `14.82 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-09-06T07:35:44Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `acbf2a95367f6d6bdcf1aab920a665474072c41d`
 - **Formal Proof Files:** `622` (out of `649` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/magnusmhalldorsson__GraphExtraction.jsonl.gz` (7.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.40 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-30T11:15:19Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Polynomial-time extraction and approximation for independent set, clique and coloring.
 
 ## Agent Commands

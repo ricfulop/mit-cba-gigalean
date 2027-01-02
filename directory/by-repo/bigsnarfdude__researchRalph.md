@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1a4c5508d3341f6e40264e6135020da7a986ec95`
 - **Formal Proof Files:** `44,428` (out of `51,072` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bigsnarfdude__researchRalph__part01.jsonl.gz`, `index/repos/bigsnarfdude__researchRalph__part02.jsonl.gz` (406.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc8` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `84.49 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc8` | **Last Pushed:** `2026-09-07T01:54:11Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

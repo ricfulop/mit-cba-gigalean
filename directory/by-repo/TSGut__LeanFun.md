@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `010aa73c86da57b9670c2bff1debede54b5499e0`
 - **Formal Proof Files:** `722` (out of `769` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TSGut__LeanFun.jsonl.gz` (9.1 KB)
-- **Upstream Git Size:** `2.67 MB` | **Stars:** `3` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc4` | **Last Pushed:** `2027-01-02T02:01:01Z`
+- **Upstream Git Size:** `2.74 MB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc4` | **Last Pushed:** `2027-01-02T12:51:34Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

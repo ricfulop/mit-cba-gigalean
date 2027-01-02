@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4d1db0e696dec72bbc51d840a5680fe86c0a0796`
 - **Formal Proof Files:** `90` (out of `174` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Beneficial-AI-Foundation__KeyedVerificationAnonymousCredential-model.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `10.67 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-12-23T16:25:03Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

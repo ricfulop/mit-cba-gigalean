@@ -2,15 +2,15 @@
 
 Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scientific computing.
 
-- **Total Formal Files:** `245,044`
-- **Contributing Repositories:** `1616`
+- **Total Formal Files:** `245,921`
+- **Contributing Repositories:** `1647`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain optimization-numerical`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`MColbrook/Pompeiu_Schiffer`](../by-repo/MColbrook__Pompeiu_Schiffer.md) | 111,225 | 111,343 | `4269119d` |
-| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 10,336 | 516,000 | `f13f07fc` |
+| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 10,336 | 516,000 | `9f66edc7` |
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 5,983 | 337,495 | `aabc7405` |
 | [`eth-sri/leanlean-october`](../by-repo/eth-sri__leanlean-october.md) | 4,831 | 245,521 | `70697f20` |
 | [`RBarish-UTokyo/Convex-Polyhedron-Edge-Unfolding-Complexity`](../by-repo/RBarish-UTokyo__Convex-Polyhedron-Edge-Unfolding-Complexity.md) | 3,920 | 4,113 | `24dfca43` |
@@ -27,7 +27,7 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | [`SkidanovAlex/leaneval-deepseek`](../by-repo/SkidanovAlex__leaneval-deepseek.md) | 2,233 | 107,041 | `896822d0` |
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 2,127 | 38,418 | `35194a3e` |
 | [`alvnukov/idt-lang`](../by-repo/alvnukov__idt-lang.md) | 2,093 | 2,456 | `2f4ae39d` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,805 | 138,737 | `c693e13f` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,805 | 138,814 | `52ef685c` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,792 | 175,187 | `7cbf7a0c` |
 
 ## Top Auto-Classified Subareas
@@ -42,7 +42,7 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | `formal-papers` | 3,175 |
 | `HodgeAtoms` | 3,170 |
 | `openai` | 2,656 |
-| `ReasLib` | 2,464 |
+| `ReasLib` | 2,480 |
 | `projects` | 2,256 |
 | `resolutionOfSingularities` | 2,127 |
 | `Optimization` | 1,881 |

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `cc84823328e3a652a51aab82896dfe7e84ed9092`
 - **Formal Proof Files:** `221` (out of `614` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/datablazar__mathematical-research.jsonl.gz` (2.9 KB)
-- **Upstream Git Size:** `5.49 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `5.50 MB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T11:45:34Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

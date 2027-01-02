@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1fce00bf753aeb6a1c9d523c07e4feaf74dacb4c`
 - **Formal Proof Files:** `268` (out of `568` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alok__TetraGrayer.jsonl.gz` (3.6 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.25.2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `8.38 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.25.2` | **Last Pushed:** `2026-01-02T00:04:07Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

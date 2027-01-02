@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9a5aa0f22cb7464e2cd01c1b3750c3f1541133f8`
 - **Formal Proof Files:** `1,530` (out of `3,312` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/wpegden__spgt.jsonl.gz` (17.4 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `10.27 MB` | **Stars:** `2` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `2026-09-02T22:51:21Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

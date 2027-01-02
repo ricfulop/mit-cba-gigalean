@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `152b136cf5f03b26dd699bcc7337ab5fe528bbba`
 - **Formal Proof Files:** `2,341` (out of `4,026` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tomdif__RamanujanLean.jsonl.gz` (24.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `47.90 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `2027-01-01T16:15:59Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

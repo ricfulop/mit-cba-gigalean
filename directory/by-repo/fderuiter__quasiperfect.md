@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/fderuiter/quasiperfect
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `46f057f96d16b59a4cab6c7deed8bc73eca4ae2d`
+- **Pinned Commit (`main`):** `10a78ff1b5c7b2cdca8e3f914626548e2a287626`
 - **Formal Proof Files:** `1,812` (out of `2,006` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fderuiter__quasiperfect.jsonl.gz` (14.6 KB)
 - **Upstream Git Size:** `58.43 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2027-01-02T08:09:23Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2027-01-02T12:16:52Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -41,16 +41,16 @@ python3 scripts/gigalean.py fetch fderuiter/quasiperfect --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Search/ExportManifest/ModuleRole.lean`](https://github.com/fderuiter/quasiperfect/blob/46f057f96d16b59a4cab6c7deed8bc73eca4ae2d/Search/ExportManifest/ModuleRole.lean)
-- `algebra`: [`Search/ExportManifest/ModuleRoleTests.lean`](https://github.com/fderuiter/quasiperfect/blob/46f057f96d16b59a4cab6c7deed8bc73eca4ae2d/Search/ExportManifest/ModuleRoleTests.lean)
-- `hardware-circuits-zk`: [`Search/ZSqrt2Hunter/Pipeline.lean`](https://github.com/fderuiter/quasiperfect/blob/46f057f96d16b59a4cab6c7deed8bc73eca4ae2d/Search/ZSqrt2Hunter/Pipeline.lean)
-- `number-theory`: [`NumberTheory.lean`](https://github.com/fderuiter/quasiperfect/blob/46f057f96d16b59a4cab6c7deed8bc73eca4ae2d/NumberTheory.lean)
-- `number-theory`: [`NumberTheory/ABCConjecture.lean`](https://github.com/fderuiter/quasiperfect/blob/46f057f96d16b59a4cab6c7deed8bc73eca4ae2d/NumberTheory/ABCConjecture.lean)
-- `number-theory`: [`NumberTheory/ABCConjecture/LocalBoxClassification.lean`](https://github.com/fderuiter/quasiperfect/blob/46f057f96d16b59a4cab6c7deed8bc73eca4ae2d/NumberTheory/ABCConjecture/LocalBoxClassification.lean)
-- `optimization-numerical`: [`Search/SimplexSolver.lean`](https://github.com/fderuiter/quasiperfect/blob/46f057f96d16b59a4cab6c7deed8bc73eca4ae2d/Search/SimplexSolver.lean)
-- `tensors-ml-gpu`: [`Quasiperfect/Kernel/Checker.lean`](https://github.com/fderuiter/quasiperfect/blob/46f057f96d16b59a4cab6c7deed8bc73eca4ae2d/Quasiperfect/Kernel/Checker.lean)
-- `tensors-ml-gpu`: [`Quasiperfect/Kernel/CompressionCore.lean`](https://github.com/fderuiter/quasiperfect/blob/46f057f96d16b59a4cab6c7deed8bc73eca4ae2d/Quasiperfect/Kernel/CompressionCore.lean)
-- `tensors-ml-gpu`: [`Quasiperfect/Kernel/Core.lean`](https://github.com/fderuiter/quasiperfect/blob/46f057f96d16b59a4cab6c7deed8bc73eca4ae2d/Quasiperfect/Kernel/Core.lean)
-- `theoretical-physics-quantum-gravity`: [`Quasiperfect/LagrangianMultiplicity.lean`](https://github.com/fderuiter/quasiperfect/blob/46f057f96d16b59a4cab6c7deed8bc73eca4ae2d/Quasiperfect/LagrangianMultiplicity.lean)
-- `theoretical-physics-quantum-gravity`: [`Quasiperfect/LagrangianMultiplicity/Combinators.lean`](https://github.com/fderuiter/quasiperfect/blob/46f057f96d16b59a4cab6c7deed8bc73eca4ae2d/Quasiperfect/LagrangianMultiplicity/Combinators.lean)
-- `theoretical-physics-quantum-gravity`: [`Quasiperfect/LagrangianMultiplicity/Core.lean`](https://github.com/fderuiter/quasiperfect/blob/46f057f96d16b59a4cab6c7deed8bc73eca4ae2d/Quasiperfect/LagrangianMultiplicity/Core.lean)
+- `algebra`: [`Search/ExportManifest/ModuleRole.lean`](https://github.com/fderuiter/quasiperfect/blob/10a78ff1b5c7b2cdca8e3f914626548e2a287626/Search/ExportManifest/ModuleRole.lean)
+- `algebra`: [`Search/ExportManifest/ModuleRoleTests.lean`](https://github.com/fderuiter/quasiperfect/blob/10a78ff1b5c7b2cdca8e3f914626548e2a287626/Search/ExportManifest/ModuleRoleTests.lean)
+- `hardware-circuits-zk`: [`Search/ZSqrt2Hunter/Pipeline.lean`](https://github.com/fderuiter/quasiperfect/blob/10a78ff1b5c7b2cdca8e3f914626548e2a287626/Search/ZSqrt2Hunter/Pipeline.lean)
+- `number-theory`: [`NumberTheory.lean`](https://github.com/fderuiter/quasiperfect/blob/10a78ff1b5c7b2cdca8e3f914626548e2a287626/NumberTheory.lean)
+- `number-theory`: [`NumberTheory/ABCConjecture.lean`](https://github.com/fderuiter/quasiperfect/blob/10a78ff1b5c7b2cdca8e3f914626548e2a287626/NumberTheory/ABCConjecture.lean)
+- `number-theory`: [`NumberTheory/ABCConjecture/LocalBoxClassification.lean`](https://github.com/fderuiter/quasiperfect/blob/10a78ff1b5c7b2cdca8e3f914626548e2a287626/NumberTheory/ABCConjecture/LocalBoxClassification.lean)
+- `optimization-numerical`: [`Search/SimplexSolver.lean`](https://github.com/fderuiter/quasiperfect/blob/10a78ff1b5c7b2cdca8e3f914626548e2a287626/Search/SimplexSolver.lean)
+- `tensors-ml-gpu`: [`Quasiperfect/Kernel/Checker.lean`](https://github.com/fderuiter/quasiperfect/blob/10a78ff1b5c7b2cdca8e3f914626548e2a287626/Quasiperfect/Kernel/Checker.lean)
+- `tensors-ml-gpu`: [`Quasiperfect/Kernel/CompressionCore.lean`](https://github.com/fderuiter/quasiperfect/blob/10a78ff1b5c7b2cdca8e3f914626548e2a287626/Quasiperfect/Kernel/CompressionCore.lean)
+- `tensors-ml-gpu`: [`Quasiperfect/Kernel/Core.lean`](https://github.com/fderuiter/quasiperfect/blob/10a78ff1b5c7b2cdca8e3f914626548e2a287626/Quasiperfect/Kernel/Core.lean)
+- `theoretical-physics-quantum-gravity`: [`Quasiperfect/LagrangianMultiplicity.lean`](https://github.com/fderuiter/quasiperfect/blob/10a78ff1b5c7b2cdca8e3f914626548e2a287626/Quasiperfect/LagrangianMultiplicity.lean)
+- `theoretical-physics-quantum-gravity`: [`Quasiperfect/LagrangianMultiplicity/Combinators.lean`](https://github.com/fderuiter/quasiperfect/blob/10a78ff1b5c7b2cdca8e3f914626548e2a287626/Quasiperfect/LagrangianMultiplicity/Combinators.lean)
+- `theoretical-physics-quantum-gravity`: [`Quasiperfect/LagrangianMultiplicity/Core.lean`](https://github.com/fderuiter/quasiperfect/blob/10a78ff1b5c7b2cdca8e3f914626548e2a287626/Quasiperfect/LagrangianMultiplicity/Core.lean)

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ae04e529427c26b18fb89a276c31954176dec6dd`
 - **Formal Proof Files:** `129` (out of `598` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/abhmul__full-simplex-conjecture-lean.jsonl.gz` (1.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `696.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-10-21T09:33:48Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

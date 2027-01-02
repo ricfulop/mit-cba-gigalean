@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6639e1e9cb5b7c726bb12965e4069c771e9a0cdf`
 - **Formal Proof Files:** `32` (out of `53` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bardia01__Direction-Preserving-Number-Representations.jsonl.gz` (720 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `159.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-05-11T15:35:32Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

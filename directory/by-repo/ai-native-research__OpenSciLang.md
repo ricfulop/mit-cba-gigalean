@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `7501666cb3327632d7b69c6bae070855bbea612c`
 - **Formal Proof Files:** `382` (out of `22,494` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ai-native-research__OpenSciLang.jsonl.gz` (4.1 KB)
-- **Upstream Git Size:** `278.75 MB` | **Stars:** `14` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `278.76 MB` | **Stars:** `14` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T11:23:14Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

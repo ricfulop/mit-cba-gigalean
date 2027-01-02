@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `af41dc691152eae8aa9137830210fbea40d9e722`
 - **Formal Proof Files:** `92` (out of `547` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/adekau__chalkmath.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `5.47 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-26T22:15:58Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

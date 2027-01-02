@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5fadad70173afb85ed40f976d60b7945b6c0e944`
 - **Formal Proof Files:** `142` (out of `155` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bicmr-ai4math__Group_1_JZM_problem.jsonl.gz` (1.9 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.5.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.99 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.5.0-rc1` | **Last Pushed:** `2024-01-28T03:59:42Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

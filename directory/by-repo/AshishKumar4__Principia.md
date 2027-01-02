@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `bd699965eb5bd4edddf327cdc21a39fb3823ad96`
 - **Formal Proof Files:** `80` (out of `150` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AshishKumar4__Principia.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `777.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-08-24T11:21:15Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

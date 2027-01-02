@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c21f3efd3bede94aa1ac3c4ec4863dfec5946f0a`
 - **Formal Proof Files:** `422` (out of `572` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Anzaetek__FormalRV.jsonl.gz` (6.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `60.62 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-06-08T03:14:36Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

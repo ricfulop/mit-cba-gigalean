@@ -2,13 +2,13 @@
 
 Neural theorem provers, Lean REPL environments, corpora extractors, and cross-prover translators.
 
-- **Repositories:** `31` | **Total Formal Files:** `25,484`
+- **Repositories:** `31` | **Total Formal Files:** `25,488`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
 | [`Beneficial-AI-Foundation/vericoding`](../by-repo/Beneficial-AI-Foundation__vericoding.md) | `lean4` | `curated` | 8,686 | `tactics-meta-infrastructure` | `b265a3b2bc` |
 | [`Uncharted-Intelligence/leaner`](../by-repo/Uncharted-Intelligence__leaner.md) | `lean4` | `curated` | 7,441 | `tactics-meta-infrastructure` | `3245d0257a` |
-| [`vjeux/slean`](../by-repo/vjeux__slean.md) | `lean4` | `curated` | 5,933 | `tactics-meta-infrastructure` | `e296c289a6` |
+| [`vjeux/slean`](../by-repo/vjeux__slean.md) | `lean4` | `curated` | 5,937 | `tactics-meta-infrastructure` | `4fbe19a2cf` |
 | [`lfglabs-dev/ethereum-verification-benchmark`](../by-repo/lfglabs-dev__ethereum-verification-benchmark.md) | `lean4` | `curated` | 837 | `ai-provers-benchmarks` | `0acdcb32bc` |
 | [`ByteDance-Seed/Seed-Prover`](../by-repo/ByteDance-Seed__Seed-Prover.md) | `lean4` | `curated` | 553 | `ai-provers-benchmarks` | `38c59cebaf` |
 | [`lfglabs-dev/rust-formal-verification-benchmark`](../by-repo/lfglabs-dev__rust-formal-verification-benchmark.md) | `lean4` | `curated` | 460 | `ai-provers-benchmarks` | `97add2989d` |
@@ -21,7 +21,7 @@ Neural theorem provers, Lean REPL environments, corpora extractors, and cross-pr
 | [`google-deepmind/superhuman`](../by-repo/google-deepmind__superhuman.md) | `lean4` | `curated` | 82 | `ai-provers-benchmarks` | `40c1a885f5` |
 | [`WolframInstitute/LeanLink`](../by-repo/WolframInstitute__LeanLink.md) | `lean4` | `curated` | 81 | `tactics-meta-infrastructure` | `25b28d0c74` |
 | [`google-deepmind/alphaproof-nexus-results`](../by-repo/google-deepmind__alphaproof-nexus-results.md) | `lean4` | `curated` | 71 | `formalized-papers-general` | `0647711a71` |
-| [`lfglabs-dev/turbo-lean`](../by-repo/lfglabs-dev__turbo-lean.md) | `lean4` | `curated` | 55 | `tactics-meta-infrastructure` | `aada34c465` |
+| [`lfglabs-dev/turbo-lean`](../by-repo/lfglabs-dev__turbo-lean.md) | `lean4` | `curated` | 55 | `tactics-meta-infrastructure` | `e25b2297a1` |
 | [`leanprover/Pantograph`](../by-repo/leanprover__Pantograph.md) | `lean4` | `curated` | 41 | `ai-provers-benchmarks` | `6479c9bb8c` |
 | [`jsm28/IMOLean`](../by-repo/jsm28__IMOLean.md) | `lean4` | `curated` | 39 | `ai-provers-benchmarks` | `a36549bb60` |
 | [`LLM4Rocq/babel-formal`](../by-repo/LLM4Rocq__babel-formal.md) | `multi` | `curated` | 37 | `ai-provers-benchmarks` | `71c2aa9bc7` |

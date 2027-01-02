@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7650b121f37adc88b413f9fdffb52d951f13dff9`
 - **Formal Proof Files:** `242` (out of `266` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/astrio-labs__forall-lean-eval.jsonl.gz` (2.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `401.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-10-05T04:54:21Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

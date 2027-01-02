@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7569f12202041f8759a6274651de86361f183b98`
 - **Formal Proof Files:** `147` (out of `784` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TristenHarr__thegoldenalgebra.jsonl.gz` (1.9 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `58.18 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0-rc1` | **Last Pushed:** `2026-07-03T00:21:48Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `28bb50c583cb072cd21f71ec262646c1e577abcc`
 - **Formal Proof Files:** `800` (out of `1,269` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/beesyst__beejsp.jsonl.gz` (8.9 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `5.21 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2027-01-02T10:37:38Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

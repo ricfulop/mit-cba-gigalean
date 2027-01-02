@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `521f320612152a43a8bd020c12202c6294cd0552`
 - **Formal Proof Files:** `377` (out of `1,568` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/junhoyeo__loeb.jsonl.gz` (5.0 KB)
-- **Upstream Git Size:** `97.60 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T11:41:31Z`
+- **Upstream Git Size:** `99.54 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T12:55:41Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

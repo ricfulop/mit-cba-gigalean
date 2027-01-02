@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1b0fb282661f471bc48de089578c1bca0a81126f`
 - **Formal Proof Files:** `654` (out of `894` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/soispoke__verified-shielded-pool.jsonl.gz` (5.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `28.42 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-09-28T13:59:22Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
