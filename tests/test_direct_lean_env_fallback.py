@@ -220,3 +220,173 @@ def test_real_lean4_stub_lean_lib_plus_undeclared_dirs_streaming(tmp_path: Path)
     assert res["files_rejected"] == 0
     assert res["files_failed"] == 0
     assert len(streamed) == 5
+
+
+def test_interleave_and_depth2_prefix_inference_without_builds_txt(tmp_path: Path) -> None:
+    """Verifies round-robin parent-dir interleaving and depth-2 directory root inference."""
+    from gigalean.t0_corpus import _interleave_by_parent_dir
+
+    items = [
+        ("ex01", "a"),
+        ("ex01", "b"),
+        ("ex01", "c"),
+        ("ex02", "a"),
+        ("ex02", "b"),
+        ("ex03", "a"),
+    ]
+    out = _interleave_by_parent_dir(items, lambda x: x[0])
+    assert out[:3] == [("ex01", "a"), ("ex02", "a"), ("ex03", "a")]
+    assert out[3:5] == [("ex01", "b"), ("ex02", "b")]
+    assert out[5:] == [("ex01", "c")]
+
+    proj = tmp_path / "depth2_demo"
+    (proj / "quantum-proofs" / "clock-test").mkdir(parents=True)
+    (proj / "lean-toolchain").write_text("leanprover/lean4:v4.37.1\n", encoding="utf-8")
+    (proj / "lakefile.toml").write_text('name = "depth2"\n', encoding="utf-8")
+    (proj / "quantum-proofs" / "clock-test" / "QuerySpread.lean").write_text(
+        "theorem qs_ok : True := trivial\n", encoding="utf-8"
+    )
+    (proj / "quantum-proofs" / "clock-test" / "ClockInstances.lean").write_text(
+        "import QuerySpread\ntheorem ci_ok : True := qs_ok\n", encoding="utf-8"
+    )
+    audit = audit_repo_directory(proj, full_name="org/depth2-demo", head_sha="b" * 40)
+    eligible = [f for f in audit["files"] if f["t0_eligible"]]
+    waves, _ = _infer_direct_lean_compile_plan(
+        proj, "", all_eligible_files=eligible, target_files=eligible, proj_meta=audit["projects"][0]
+    )
+    assert [[it["eff_mod"] for it in w] for w in waves] == [["QuerySpread"], ["ClockInstances"]]
+    assert Path(waves[0][0]["src_root"]).name == "clock-test"
+
+
+@pytest.mark.skipif(_find_local_lean4_toolchain() is None, reason="No local Lean 4 toolchain installed")
+def test_real_lean4_sparebrains_dot_filenames_and_duplicate_theorems(tmp_path: Path) -> None:
+    """Real Lean 4 end-to-end test: dot-containing filenames + hyphenated filenames + duplicate theorem names."""
+    tc = _find_local_lean4_toolchain()
+    assert tc is not None
+
+    repo = tmp_path / "sparebrains_dots"
+    ex1 = repo / "verified" / "mil" / "mil_c02_s01_ex01"
+    ex2 = repo / "verified" / "mil" / "mil_c02_s01_ex02"
+    ex1.mkdir(parents=True)
+    ex2.mkdir(parents=True)
+    (repo / "lean-toolchain").write_text(f"{tc}\n", encoding="utf-8")
+    (repo / "lakefile.toml").write_text(
+        'name = "sparebrains"\ndefaultTargets = ["Sparebrains"]\n\n[[lean_lib]]\nname = "Sparebrains"\n',
+        encoding="utf-8",
+    )
+    (repo / "Sparebrains.lean").write_text("theorem stub_ok : True := trivial\n", encoding="utf-8")
+    # Two LLM proofs of the EXACT same theorem name inside ex1 (one with hyphens, one with a literal dot + hash!)
+    (ex1 / "agnes-agnes-2-5-flash.lean").write_text(
+        "theorem mil_c02_s01_ex01 : True := trivial\n", encoding="utf-8"
+    )
+    (ex1 / "groq-gpt-oss-safeguard-20b.35d1f7f50db6.lean").write_text(
+        "theorem mil_c02_s01_ex01 : True := by exact trivial\n", encoding="utf-8"
+    )
+    # Two more LLM proofs of a second theorem inside ex2 (round-robin interleaved with ex1!)
+    (ex2 / "mistral-devstral.lean").write_text(
+        "theorem mil_c02_s01_ex02 : True := trivial\n", encoding="utf-8"
+    )
+    (ex2 / "groq-gptoss.0183285a.lean").write_text(
+        "theorem mil_c02_s01_ex02 : True := by exact trivial\n", encoding="utf-8"
+    )
+
+    streamed: list[dict] = []
+    with (
+        patch("gigalean.t0_corpus.is_turbo_lean_compatible_toolchain", return_value=False),
+        patch("gigalean.t0_corpus.header_snapshots_enabled", return_value=False),
+    ):
+        res = verify_lake_project_t0(
+            repo,
+            full_name="org/sparebrains-dots",
+            project_root="",
+            head_sha="5" * 40,
+            t0_db_path=tmp_path / "t0_dots.db",
+            state_dir=tmp_path / "state_dots",
+            fetch_mathlib_cache=False,
+            build_chunk_size=2,
+            on_chunk_receipts=lambda rows: streamed.extend(rows),
+            timeout_s=120.0,
+        )
+
+    assert res["status"] == "t0_verified", f"Unexpected result: {res}"
+    assert res["files_verified"] == 5
+    assert res["files_rejected"] == 0
+    assert res["files_failed"] == 0
+    assert len(streamed) == 5
+
+
+@pytest.mark.skipif(_find_local_lean4_toolchain() is None, reason="No local Lean 4 toolchain installed")
+def test_real_lean4_builds_txt_multi_unit_colliding_names_and_shared_sibling(tmp_path: Path) -> None:
+    """Real Lean 4 end-to-end test mimicking `anthropics/crypto-notes/notes/000012-pq-zcash/lean`."""
+    tc = _find_local_lean4_toolchain()
+    assert tc is not None
+
+    repo = tmp_path / "crypto_notes"
+    std_lean = repo / "notes" / "000014-standards" / "lean"
+    (std_lean / "Forms").mkdir(parents=True)
+    (std_lean / "Forms" / "Core.lean").write_text("theorem std_core_ok : True := trivial\n", encoding="utf-8")
+
+    pq = repo / "notes" / "000012-pq-zcash" / "lean"
+    (pq / "quantum-proofs" / "clock-test").mkdir(parents=True)
+    (pq / "commitments" / "unit-a").mkdir(parents=True)
+    (pq / "shared" / "base").mkdir(parents=True)
+    (pq / "shared" / "standards").mkdir(parents=True)
+    (pq / "lean-toolchain").write_text(f"{tc}\n", encoding="utf-8")
+    (pq / "lakefile.toml").write_text('name = "pqzcash"\n', encoding="utf-8")
+    # Poison build.py to prove GigaLean NEVER executes repo build scripts
+    (pq / "build.py").write_text(
+        "SHARED = ['shared/standards', '../../000014-standards/lean']\n"
+        "raise RuntimeError('MUST NEVER EXECUTE build.py')\n",
+        encoding="utf-8",
+    )
+    (pq / "builds.txt").write_text(
+        "shared/base\n"
+        "quantum-proofs/clock-test | shared/base\n"
+        "commitments/unit-a\n",
+        encoding="utf-8",
+    )
+    (pq / "shared" / "standards" / "StdWord.lean").write_text(
+        "theorem std_word_ok : True := trivial\n", encoding="utf-8"
+    )
+    (pq / "shared" / "base" / "BaseHelper.lean").write_text(
+        "theorem base_helper_ok : True := trivial\n", encoding="utf-8"
+    )
+    # Deliberately colliding `Basic.lean` inside TWO separate units!
+    (pq / "quantum-proofs" / "clock-test" / "Basic.lean").write_text(
+        "theorem clock_basic_ok : True := trivial\n", encoding="utf-8"
+    )
+    (pq / "quantum-proofs" / "clock-test" / "Clock.lean").write_text(
+        "import Basic\nimport BaseHelper\nimport StdWord\nimport Forms.Core\n"
+        "theorem clock_all_ok : True := by\n"
+        "  have _ := clock_basic_ok\n"
+        "  have _ := base_helper_ok\n"
+        "  have _ := std_word_ok\n"
+        "  exact std_core_ok\n",
+        encoding="utf-8",
+    )
+    (pq / "commitments" / "unit-a" / "Basic.lean").write_text(
+        "theorem unit_a_basic_ok : True := trivial\n", encoding="utf-8"
+    )
+    (pq / "commitments" / "unit-a" / "Check.lean").write_text(
+        "import Basic\ntheorem unit_a_check_ok : True := unit_a_basic_ok\n", encoding="utf-8"
+    )
+
+    with (
+        patch("gigalean.t0_corpus.is_turbo_lean_compatible_toolchain", return_value=False),
+        patch("gigalean.t0_corpus.header_snapshots_enabled", return_value=False),
+    ):
+        res = verify_lake_project_t0(
+            repo,
+            full_name="org/pq-zcash-demo",
+            project_root="notes/000012-pq-zcash/lean",
+            head_sha="6" * 40,
+            t0_db_path=tmp_path / "t0_pq.db",
+            state_dir=tmp_path / "state_pq",
+            fetch_mathlib_cache=False,
+            timeout_s=120.0,
+        )
+
+    assert res["status"] == "t0_verified", f"Unexpected result: {res}"
+    assert res["files_verified"] == 6  # StdWord, BaseHelper, clock-test/{Basic,Clock}, unit-a/{Basic,Check}!
+    assert res["files_rejected"] == 0
+    assert res["files_failed"] == 0

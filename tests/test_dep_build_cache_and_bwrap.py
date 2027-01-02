@@ -1032,10 +1032,10 @@ def test_symlink_pkg_with_writable_lake_handles_depth2_and_depth3_nested_subpack
 
 
 def test_materialize_writable_package_builds_copies_without_mutating_pool(tmp_path: Path) -> None:
-    from gigalean.t0_pools import materialize_writable_package_builds
+    from gigalean.t0_pools import materialize_writable_package_builds, synthesize_mathlib_manifest
 
     pool_dir = tmp_path / "pool"
-    for pkg in ("importGraph", "batteries"):
+    for pkg in ("importGraph", "batteries", "customPkg"):
         b = pool_dir / ".lake" / "packages" / pkg / ".lake" / "build" / "lib" / "lean" / pkg
         b.mkdir(parents=True)
         (b / "Mod.olean").write_bytes(f"pool-{pkg}".encode("utf-8"))
@@ -1043,25 +1043,42 @@ def test_materialize_writable_package_builds_copies_without_mutating_pool(tmp_pa
     ml_b = pool_dir / ".lake" / "build" / "lib" / "lean" / "Mathlib"
     ml_b.mkdir(parents=True)
     (ml_b / "Init.olean").write_bytes(b"pool-mathlib")
+    (pool_dir / "lake-manifest.json").write_text(
+        json.dumps({"version": "1.1.0", "packagesDir": ".lake/packages", "packages": []}),
+        encoding="utf-8",
+    )
 
     proj_dir = tmp_path / "proj"
     proj_dir.mkdir()
     seed_workspace_from_pool(pool_dir, proj_dir, mode="symlink")
 
+    cust_build = proj_dir / ".lake" / "packages" / "customPkg" / ".lake" / "build"
     ig_build = proj_dir / ".lake" / "packages" / "importGraph" / ".lake" / "build"
     bat_build = proj_dir / ".lake" / "packages" / "batteries" / ".lake" / "build"
     ml_build = proj_dir / ".lake" / "packages" / "mathlib" / ".lake" / "build"
+    assert cust_build.is_symlink() and ig_build.is_symlink() and bat_build.is_symlink() and ml_build.is_symlink()
+
+    # Targeted EROFS on a non-core package materializes ONLY that package
+    err_cust = (
+        "error: .lake/packages/customPkg/.lake/build/lib/lean/customPkg/Mod.trace: "
+        "read-only file system (error code: 30)"
+    )
+    mat0 = materialize_writable_package_builds(proj_dir, err_text=err_cust)
+    assert mat0 == ["customPkg"]
+    assert cust_build.is_dir() and not cust_build.is_symlink()
     assert ig_build.is_symlink() and bat_build.is_symlink() and ml_build.is_symlink()
 
-    # Targeted EROFS on `importGraph` materializes ONLY `importGraph`
+    # Targeted EROFS on a core Mathlib pool subpackage (`importGraph`) batch-materializes all remaining
+    # tiny core non-`mathlib` pool packages (`importGraph` + `batteries`) in one retry, keeping `mathlib` symlinked!
     err_ig = (
         "error: .lake/packages/importGraph/.lake/build/lib/lean/ImportGraph/Widget.trace: "
         "read-only file system (error code: 30)"
     )
     mat1 = materialize_writable_package_builds(proj_dir, err_text=err_ig)
-    assert mat1 == ["importGraph"]
+    assert mat1 == ["importGraph", "batteries"]
     assert ig_build.is_dir() and not ig_build.is_symlink()
-    assert bat_build.is_symlink() and ml_build.is_symlink()
+    assert bat_build.is_dir() and not bat_build.is_symlink()
+    assert ml_build.is_symlink()
 
     # Verify independent inode copy (writing workspace copy MUST NOT mutate shared pool!)
     ws_trace = ig_build / "lib" / "lean" / "importGraph" / "Mod.trace"
@@ -1070,16 +1087,22 @@ def test_materialize_writable_package_builds_copies_without_mutating_pool(tmp_pa
     ws_trace.write_text("rebuilt-trace", encoding="utf-8")
     assert pool_trace.read_text(encoding="utf-8") == "orig-trace"
 
-    # Unlabeled EROFS falls back to remaining non-mathlib packages (`batteries`), keeping `mathlib` symlinked
-    mat2 = materialize_writable_package_builds(proj_dir, err_text="error: read-only file system (error code: 30)")
-    assert mat2 == ["batteries"]
-    assert bat_build.is_dir() and not bat_build.is_symlink()
-    assert ml_build.is_symlink()
-
     # Resolved pool realpath in error text targets `mathlib`
     mat3 = materialize_writable_package_builds(proj_dir, err_text=f"error: {pool_dir}/.lake/build/lib/lean/Mathlib/Init.trace: read-only file system")
     assert mat3 == ["mathlib"]
     assert ml_build.is_dir() and not ml_build.is_symlink()
+
+    # `synthesize_mathlib_manifest` honors monorepo parent `packagesDir` from `lakefile.toml`
+    mono_repo = tmp_path / "mono"
+    sub_proj = mono_repo / "notes" / "000126" / "lean"
+    sub_proj.mkdir(parents=True)
+    (sub_proj / "lakefile.toml").write_text(
+        'name = "paper"\npackagesDir = "../../000017/.lake/packages"\n',
+        encoding="utf-8",
+    )
+    assert synthesize_mathlib_manifest(pool_dir, sub_proj, mathlib_rev="a" * 40, repo_root=mono_repo)
+    syn_doc = json.loads((sub_proj / "lake-manifest.json").read_text(encoding="utf-8"))
+    assert syn_doc["packagesDir"] == "../../000017/.lake/packages"
 
 
 def test_lane2_rofs_retry_recovers_non_chunked_and_chunked_builds(tmp_path: Path) -> None:

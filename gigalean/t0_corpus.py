@@ -261,9 +261,15 @@ def auditBatch (modNames : Array Name) : IO Unit := do
       IO.println s!"SPLIT|{msg}"
       (← IO.getStdout).flush
 
+def parseModNameArg (a : String) : Name :=
+  if a.contains '/' then
+    (a.splitOn "/").foldl Name.mkStr Name.anonymous
+  else
+    (a.splitOn ".").foldl Name.mkStr Name.anonymous
+
 def main (args : List String) : IO UInt32 := do
   initSearchPath (← findSysroot)
-  let modNames := (args.map fun a => (a.splitOn ".").foldl Name.mkStr Name.anonymous).toArray
+  let modNames := (args.map parseModNameArg).toArray
   if modNames.isEmpty then
     return 0
   auditBatch modNames
@@ -646,7 +652,7 @@ def _locate_built_olean(proj_dir: Path, module_name: str) -> Path | None:
     parts = [p for p in module_name.split(".") if p]
     if not parts:
         return None
-    rel = Path(*parts).with_suffix(".olean")
+    rel = Path(*parts[:-1], f"{parts[-1]}.olean")
     for base in (
         proj_dir / ".lake" / "build" / "lib" / "lean",
         proj_dir / ".lake" / "build" / "lib",
@@ -723,6 +729,111 @@ def _detect_direct_lean_parallel_jobs(lean_num_threads: int | None) -> int:
     return max(1, base_jobs)
 
 
+_BUILD_PY_SHARED_RE = re.compile(r"(?m)^\s*SHARED\s*=\s*\[([^\]]{1,2000})\]")
+
+
+def _interleave_by_parent_dir(items: list[Any], parent_key_fn: Callable[[Any], str]) -> list[Any]:
+    """Round-robin interleave items across parent directories so sibling solutions with duplicate theorem names land in separate audit batches."""
+    if len(items) <= 2:
+        return list(items)
+    buckets: dict[str, list[Any]] = {}
+    for it in items:
+        buckets.setdefault(parent_key_fn(it), []).append(it)
+    if len(buckets) <= 1:
+        return list(items)
+    keys = sorted(buckets.keys())
+    out: list[Any] = []
+    idx = 0
+    while True:
+        added = False
+        for k in keys:
+            b = buckets[k]
+            if idx < len(b):
+                out.append(b[idx])
+                added = True
+        if not added:
+            break
+        idx += 1
+    return out
+
+
+def _parse_declarative_builds_txt(
+    proj_dir: Path,
+    repo_root: Path | None = None,
+) -> tuple[dict[str, list[Path]], list[Path]]:
+    """Statically parse declarative `builds.txt` (`unit [| base1 base2 ...]`) without executing any repo script.
+
+    Also inspects literal `SHARED = [...]` directory strings in `build.py` ONLY when `builds.txt`
+    is present, validating every resolved directory stays strictly inside `repo_root`.
+    """
+    proj_p = Path(proj_dir).resolve()
+    bound_p = Path(repo_root).resolve() if repo_root is not None else proj_p
+    builds_p = proj_p / "builds.txt"
+    if not builds_p.is_file():
+        return {}, []
+    try:
+        raw_lines = builds_p.read_text(encoding="utf-8", errors="replace").splitlines()
+    except OSError:
+        return {}, []
+
+    shared_dirs: list[Path] = []
+    seen_shared: set[Path] = set()
+    build_py = proj_p / "build.py"
+    if build_py.is_file():
+        try:
+            py_txt = build_py.read_text(encoding="utf-8", errors="replace")[:16384]
+            m = _BUILD_PY_SHARED_RE.search(py_txt)
+            if m:
+                for lit in re.findall(r"""['"]([^'"]+)['"]""", m.group(1)):
+                    cand = (proj_p / lit.strip()).resolve()
+                    if cand.is_dir() and cand.is_relative_to(bound_p) and cand not in seen_shared:
+                        seen_shared.add(cand)
+                        shared_dirs.append(cand)
+        except OSError:
+            pass
+    default_shared = (proj_p / "shared" / "standards").resolve()
+    if default_shared.is_dir() and default_shared.is_relative_to(proj_p) and default_shared not in seen_shared:
+        seen_shared.add(default_shared)
+        shared_dirs.append(default_shared)
+
+    units: dict[str, list[Path]] = {}
+    for raw_ln in raw_lines:
+        ln = raw_ln.split("#", 1)[0].strip()
+        if not ln:
+            continue
+        if "|" in ln:
+            lhs, rhs = ln.split("|", 1)
+            unit_toks = lhs.split()
+            base_toks = rhs.split()
+        else:
+            unit_toks = ln.split()
+            base_toks = []
+        if not unit_toks:
+            continue
+        unit_rel = unit_toks[0].strip().replace("\\", "/").strip("/")
+        if not unit_rel or ".." in Path(unit_rel).parts:
+            continue
+        unit_dir = (proj_p / unit_rel).resolve()
+        if not unit_dir.is_dir() or not unit_dir.is_relative_to(proj_p):
+            continue
+        roots: list[Path] = [unit_dir]
+        seen_r: set[Path] = {unit_dir}
+        for bt in base_toks:
+            b_clean = bt.strip().replace("\\", "/")
+            if not b_clean:
+                continue
+            b_dir = (proj_p / b_clean).resolve()
+            if b_dir.is_dir() and b_dir.is_relative_to(bound_p) and b_dir not in seen_r:
+                seen_r.add(b_dir)
+                roots.append(b_dir)
+        for sd in shared_dirs:
+            if sd not in seen_r:
+                seen_r.add(sd)
+                roots.append(sd)
+        units[unit_rel] = roots
+    return units, shared_dirs
+
+
 def _infer_direct_lean_compile_plan(
     proj_dir: Path,
     project_root: str,
@@ -730,24 +841,30 @@ def _infer_direct_lean_compile_plan(
     all_eligible_files: list[dict[str, Any]],
     target_files: list[dict[str, Any]],
     proj_meta: dict[str, Any],
+    repo_root: Path | None = None,
 ) -> tuple[list[list[dict[str, Any]]], dict[str, str]]:
     """Infer per-file `(-R src_root, effective_module_name)` and exact topological waves for direct `lean` compilation.
 
     Handles:
       - Declarative `srcDir` projects without `[[lean_lib]]` (e.g. `Goldbach-H1-Lean`'s `srcDir = "src"`),
-      - Undeclared source folders inferred directly from actual file `import` resolution
-        (e.g. `goldbach-lean`'s `src/`, `QRS`'s `Sources/`, `crypto-notes`'s subfolder units),
-      - Stub-`lean_lib` repos where thousands of standalone proofs live in undeclared folders
-        (e.g. `sparebrains`'s `verified/`, `targets/`, `checks/`).
+      - Declarative multi-unit `builds.txt` suites with per-unit output isolation and shared base roots
+        (e.g. `anthropics/crypto-notes/notes/000012-pq-zcash/lean`),
+      - Multi-depth (depth 1..3) undeclared source folders inferred directly from actual file `import`
+        resolution (e.g. `goldbach-lean`'s `src/`, `QRS`'s `Sources/`, nested sub-unit folders),
+      - Stub-`lean_lib` repos where thousands of standalone proofs (including filenames with hyphens
+        and literal dots like `groq-gpt-oss.35d1f7f5.lean`) live in undeclared folders
+        (e.g. `kumori-ai/sparebrains`'s `verified/`, `targets/`, `checks/`), interleaved round-robin
+        across parent directories to avoid duplicate-theorem audit batch collisions.
 
     Returns `(waves, cone_to_eff_mod)` where `waves` is ordered bottom-up so every local
     dependency's `.olean` is built before any file that imports it, and no two `.lean` files
-    ever map to the same `.olean` output path.
+    ever collide on the same `.olean` output path.
     """
     if not target_files:
         return [], {}
 
     proj_p = Path(proj_dir).resolve()
+    bound_p = Path(repo_root).resolve() if repo_root is not None else proj_p
     out_lib = proj_p / ".lake" / "build" / "lib" / "lean"
     target_cones = {str(f.get("cone_sha256") or "") for f in target_files if f.get("cone_sha256")}
     target_paths = {str(f.get("path") or "") for f in target_files}
@@ -793,34 +910,236 @@ def _infer_direct_lean_compile_plan(
     if not raw_entries:
         return [], {}
 
-    # Score top-level folders by how many intra-folder imports resolve when stripping that folder
-    # vs keeping the full project-root path.
+    # Path A: Declarative `builds.txt` multi-unit layout (e.g. `pq-zcash` 9.5K files) with
+    # isolated per-unit `.olean` output dirs and ordered cross-unit `LEAN_PATH`.
+    builds_units, _builds_shared = _parse_declarative_builds_txt(proj_p, repo_root=bound_p)
+    if builds_units:
+        root_out_cache: dict[Path, Path] = {}
+
+        def _root_out_dir(r_path: Path) -> Path:
+            r_res = r_path.resolve()
+            cached = root_out_cache.get(r_res)
+            if cached is not None:
+                return cached
+            try:
+                rel_key = os.path.relpath(r_res, bound_p).replace("\\", "/")
+            except ValueError:
+                rel_key = str(r_res)
+            slug = hashlib.sha256(rel_key.encode("utf-8")).hexdigest()[:12]
+            out_d = proj_p / ".lake" / "build" / "lib" / "lean_units" / slug
+            root_out_cache[r_res] = out_d
+            return out_d
+
+        # Register ALL in-project roots referenced by `builds.txt` (units, base dirs, and SHARED
+        # dirs) so files inside a base/shared root (e.g. `shared/base`, `shared/standards`) are
+        # owned by their canonical root once — never duplicated under both `proj_p` and that root.
+        all_roots_referenced: set[Path] = set(_builds_shared)
+        for r_list in builds_units.values():
+            all_roots_referenced.update(r_list)
+        in_proj_root_map: dict[str, list[Path]] = dict(builds_units)
+        for r_p in all_roots_referenced:
+            r_res = r_p.resolve()
+            if r_res != proj_p and r_res.is_relative_to(proj_p):
+                rel_r = r_res.relative_to(proj_p).as_posix().strip("/")
+                if rel_r and rel_r not in in_proj_root_map:
+                    in_proj_root_map[rel_r] = list(dict.fromkeys([r_res, *_builds_shared]))
+        unit_keys_sorted = sorted(in_proj_root_map.keys(), key=len, reverse=True)
+
+        # Index every `.lean` module inside each referenced root dir (excluding nested sub-units).
+        unit_dir_set = {(proj_p / u).resolve() for u in in_proj_root_map}
+        root_mod_files: dict[Path, dict[str, Path]] = {}
+
+        def _scan_root_modules(r_path: Path) -> dict[str, Path]:
+            r_res = r_path.resolve()
+            if r_res in root_mod_files:
+                return root_mod_files[r_res]
+            found: dict[str, Path] = {}
+            for dirpath, dirnames, filenames in os.walk(r_res):
+                dp = Path(dirpath)
+                dirnames[:] = sorted(
+                    d
+                    for d in dirnames
+                    if d not in (".git", ".lake", "_build", "build", "target")
+                    and (dp / d).resolve() not in unit_dir_set
+                )
+                for fn in sorted(filenames):
+                    if not fn.endswith(".lean"):
+                        continue
+                    fp = dp / fn
+                    rel_r = fp.relative_to(r_res).as_posix()
+                    mod_k = rel_r.removesuffix(".lean").replace("/", ".")
+                    found[mod_k] = fp
+            root_mod_files[r_res] = found
+            return found
+
+        for r_p in all_roots_referenced:
+            _scan_root_modules(r_p)
+
+        # Map absolute file path -> eligible entry metadata (for targets & cached cones).
+        abs_to_entry: dict[Path, dict[str, Any]] = {Path(e["src_abs"]).resolve(): e for e in raw_entries}
+        node_map: dict[tuple[str, str], dict[str, Any]] = {}
+        cone_to_eff_mod_u: dict[str, str] = {}
+
+        def _ensure_unit_node(r_path: Path, eff_mod: str, src_fp: Path, *, unit_roots: list[Path], is_target: bool, ent_opt: dict[str, Any] | None) -> tuple[str, str] | None:
+            r_res = r_path.resolve()
+            u_out = _root_out_dir(r_res)
+            rel_from_r = src_fp.resolve().relative_to(r_res).as_posix()
+            path_segs = [s for s in rel_from_r.removesuffix(".lean").split("/") if s]
+            if not path_segs or any(s in (".", "..") or not _SAFE_DIRECT_MOD_SEG_RE.fullmatch(s) for s in path_segs):
+                return None
+            u_key = str(u_out)
+            nkey = (u_key, eff_mod)
+            if nkey in node_map:
+                if is_target:
+                    node_map[nkey]["is_target"] = True
+                return nkey
+            imps = ent_opt["imports"] if ent_opt is not None else _extract_imports_from_lean_file(src_fp)
+            lp_list = [str(_root_out_dir(rp)) for rp in unit_roots]
+            if str(u_out) not in lp_list:
+                lp_list.insert(0, str(u_out))
+            if str(out_lib) not in lp_list:
+                lp_list.append(str(out_lib))
+            audit_arg = "/".join(path_segs) if any("." in s for s in path_segs) else eff_mod
+            rel_in_proj = ent_opt["rel"] if ent_opt is not None else os.path.relpath(src_fp.resolve(), proj_p).replace("\\", "/")
+            item = {
+                "file": ent_opt["file"] if ent_opt is not None else {"path": rel_in_proj, "cone_sha256": ""},
+                "rel_in_proj": rel_in_proj,
+                "src_abs": str(src_fp.resolve()),
+                "src_root": str(r_res),
+                "eff_mod": eff_mod,
+                "audit_arg": audit_arg,
+                "unit_key": u_key,
+                "lean_paths": lp_list,
+                "out_olean": str(u_out.joinpath(*path_segs[:-1], f"{path_segs[-1]}.olean")),
+                "imports": imps,
+                "is_target": bool(is_target),
+                "_unit_roots": unit_roots,
+            }
+            node_map[nkey] = item
+            if ent_opt is not None:
+                csha = str(ent_opt["file"].get("cone_sha256") or "")
+                if csha:
+                    cone_to_eff_mod_u[csha] = eff_mod
+            return nkey
+
+        # Seed all target entries belonging to a `builds.txt` unit/base/shared dir (plus fallback root for stray files).
+        seed_nodes: list[tuple[str, str]] = []
+        for ent in raw_entries:
+            if not ent["is_target"]:
+                continue
+            rel = ent["rel"]
+            matched_u = next((u for u in unit_keys_sorted if rel.startswith(u + "/")), "")
+            if matched_u:
+                u_roots = in_proj_root_map[matched_u]
+                r_path = u_roots[0]
+            else:
+                r_path = proj_p
+                u_roots = [proj_p, *_builds_shared]
+            rel_from_r = Path(ent["src_abs"]).resolve().relative_to(r_path.resolve()).as_posix()
+            eff_mod = rel_from_r.removesuffix(".lean").replace("/", ".")
+            nk = _ensure_unit_node(r_path, eff_mod, Path(ent["src_abs"]), unit_roots=u_roots, is_target=True, ent_opt=ent)
+            if nk is not None:
+                seed_nodes.append(nk)
+
+        # Resolve local + cross-unit + shared-base dependency closure via DFS.
+        deps_u: dict[tuple[str, str], set[tuple[str, str]]] = {}
+        rdeps_u: dict[tuple[str, str], list[tuple[str, str]]] = {}
+        stack_u = list(dict.fromkeys(seed_nodes))
+        visited_u: set[tuple[str, str]] = set()
+        while stack_u:
+            cur = stack_u.pop()
+            if cur in visited_u:
+                continue
+            visited_u.add(cur)
+            cur_item = node_map[cur]
+            u_roots = cur_item["_unit_roots"]
+            c_deps: set[tuple[str, str]] = set()
+            for im in cur_item["imports"]:
+                for rp in u_roots:
+                    r_mods = _scan_root_modules(rp)
+                    if im in r_mods:
+                        dep_fp = r_mods[im].resolve()
+                        dep_ent = abs_to_entry.get(dep_fp)
+                        # Inherit dependency root's own `builds.txt` search path if it is a declared unit/base/shared dir.
+                        dep_rel_proj = ""
+                        if dep_fp.is_relative_to(proj_p):
+                            dep_rel_proj = dep_fp.relative_to(proj_p).as_posix()
+                        dep_u = next((u for u in unit_keys_sorted if dep_rel_proj.startswith(u + "/")), "")
+                        dep_roots = in_proj_root_map[dep_u] if dep_u else [rp.resolve(), *_builds_shared]
+                        dep_nk = _ensure_unit_node(
+                            rp,
+                            im,
+                            dep_fp,
+                            unit_roots=dep_roots,
+                            is_target=bool(dep_ent and dep_ent["is_target"]),
+                            ent_opt=dep_ent,
+                        )
+                        if dep_nk is not None and dep_nk != cur:
+                            c_deps.add(dep_nk)
+                            if dep_nk not in visited_u:
+                                stack_u.append(dep_nk)
+                        break
+            deps_u[cur] = c_deps
+            rdeps_u.setdefault(cur, [])
+            for d_nk in c_deps:
+                rdeps_u.setdefault(d_nk, []).append(cur)
+
+        if visited_u:
+            in_deg_u = {nk: len(deps_u.get(nk, set())) for nk in visited_u}
+            waves_u: list[list[dict[str, Any]]] = []
+            ready_u = sorted(nk for nk, deg in in_deg_u.items() if deg == 0)
+            emitted_u: set[tuple[str, str]] = set()
+            while ready_u:
+                w_items = [node_map[nk] for nk in ready_u]
+                for it in w_items:
+                    it.pop("_unit_roots", None)
+                waves_u.append(w_items)
+                emitted_u.update(ready_u)
+                nxt_u: list[tuple[str, str]] = []
+                for nk in ready_u:
+                    for nxt in rdeps_u.get(nk, []):
+                        in_deg_u[nxt] -= 1
+                        if in_deg_u[nxt] == 0:
+                            nxt_u.append(nxt)
+                ready_u = sorted(nxt_u)
+            rem_u = sorted(visited_u - emitted_u)
+            if rem_u:
+                rem_items = [node_map[nk] for nk in rem_u]
+                for it in rem_items:
+                    it.pop("_unit_roots", None)
+                waves_u.append(rem_items)
+            return waves_u, cone_to_eff_mod_u
+
+    # Path B: Multi-depth directory prefix root scoring (depth 1..3) for non-`builds.txt` projects.
     hits_stripped: dict[str, int] = {}
     hits_full: dict[str, int] = {}
     for ent in raw_entries:
         rel = ent["rel"]
-        if "/" not in rel:
+        parts = rel.split("/")
+        if len(parts) <= 1:
             continue
-        top_dir = rel.split("/", 1)[0]
-        if not top_dir:
-            continue
-        s_cnt = 0
-        f_cnt = 0
-        for im in ent["imports"]:
-            im_rel = im.replace(".", "/") + ".lean"
-            if f"{top_dir}/{im_rel}" in rel_set:
-                s_cnt += 1
-            if im_rel in rel_set:
-                f_cnt += 1
-        if s_cnt:
-            hits_stripped[top_dir] = hits_stripped.get(top_dir, 0) + s_cnt
-        if f_cnt:
-            hits_full[top_dir] = hits_full.get(top_dir, 0) + f_cnt
+        dir_parts = parts[:-1]
+        max_d = min(3, len(dir_parts))
+        prefixes = ["/".join(dir_parts[:d]) for d in range(1, max_d + 1)]
+        for pref in prefixes:
+            s_cnt = 0
+            f_cnt = 0
+            for im in ent["imports"]:
+                im_rel = im.replace(".", "/") + ".lean"
+                if f"{pref}/{im_rel}" in rel_set:
+                    s_cnt += 1
+                if im_rel in rel_set:
+                    f_cnt += 1
+            if s_cnt:
+                hits_stripped[pref] = hits_stripped.get(pref, 0) + s_cnt
+            if f_cnt:
+                hits_full[pref] = hits_full.get(pref, 0) + f_cnt
 
-    stripped_top_dirs: set[str] = set()
-    for top_dir, s_cnt in hits_stripped.items():
-        if s_cnt > 0 and s_cnt > hits_full.get(top_dir, 0):
-            stripped_top_dirs.add(top_dir)
+    stripped_dirs: list[str] = sorted(
+        (pref for pref, s_cnt in hits_stripped.items() if s_cnt > 0 and s_cnt > hits_full.get(pref, 0)),
+        key=len,
+        reverse=True,
+    )
 
     def _root_priority(src_root_rel: str) -> tuple[int, int, int, int]:
         if not src_root_rel:
@@ -829,7 +1148,7 @@ def _infer_direct_lean_compile_plan(
             1 if src_root_rel in declared_src_set else 0,
             hits_stripped.get(src_root_rel, 0),
             1 if src_root_rel.lower() in ("src", "sources") else 0,
-            -len(src_root_rel),
+            len(src_root_rel),
         )
 
     def _candidate_root_and_mod(rel: str) -> tuple[str, str]:
@@ -837,10 +1156,11 @@ def _infer_direct_lean_compile_plan(
             if rel.startswith(d + "/"):
                 inner = rel[len(d) + 1 :]
                 return d, inner.removesuffix(".lean").replace("/", ".")
-        if "/" in rel:
-            top_dir, rest = rel.split("/", 1)
-            if top_dir in stripped_top_dirs and rest:
-                return top_dir, rest.removesuffix(".lean").replace("/", ".")
+        for d in stripped_dirs:
+            if rel.startswith(d + "/"):
+                inner = rel[len(d) + 1 :]
+                if inner:
+                    return d, inner.removesuffix(".lean").replace("/", ".")
         return "", rel.removesuffix(".lean").replace("/", ".")
 
     # Assign `(src_root_rel, eff_mod)` ordered by root priority so canonical roots (`src/`, `Sources/`)
@@ -863,18 +1183,23 @@ def _infer_direct_lean_compile_plan(
             eff_mod = ent["rel"].removesuffix(".lean").replace("/", ".")
         if eff_mod in used_eff_mods:
             continue
-        segs = [s for s in eff_mod.split(".") if s]
-        if not segs or any(s in (".", "..") or not _SAFE_DIRECT_MOD_SEG_RE.fullmatch(s) for s in segs):
+        rel_from_root = ent["rel"][len(eff_sr) + 1 :] if eff_sr and ent["rel"].startswith(eff_sr + "/") else ent["rel"]
+        path_segs = [s for s in rel_from_root.removesuffix(".lean").split("/") if s]
+        if not path_segs or any(s in (".", "..") or not _SAFE_DIRECT_MOD_SEG_RE.fullmatch(s) for s in path_segs):
             continue
         used_eff_mods.add(eff_mod)
         src_root_path = (proj_p / eff_sr) if eff_sr else proj_p
-        out_olean = out_lib.joinpath(*segs).with_suffix(".olean")
+        out_olean = out_lib.joinpath(*path_segs[:-1], f"{path_segs[-1]}.olean")
+        audit_arg = "/".join(path_segs) if any("." in s for s in path_segs) else eff_mod
         item = {
             "file": ent["file"],
             "rel_in_proj": ent["rel"],
             "src_abs": ent["src_abs"],
             "src_root": str(src_root_path),
             "eff_mod": eff_mod,
+            "audit_arg": audit_arg,
+            "unit_key": "",
+            "lean_paths": [str(out_lib)],
             "out_olean": str(out_olean),
             "imports": ent["imports"],
             "is_target": bool(ent["is_target"]),
@@ -915,7 +1240,10 @@ def _infer_direct_lean_compile_plan(
     ready = sorted(m for m, deg in in_deg.items() if deg == 0)
     emitted: set[str] = set()
     while ready:
-        wave_items = [mod_to_entry[m] for m in ready]
+        wave_items = _interleave_by_parent_dir(
+            [mod_to_entry[m] for m in ready],
+            lambda it: str(Path(it["rel_in_proj"]).parent),
+        )
         waves.append(wave_items)
         emitted.update(ready)
         next_ready: list[str] = []
@@ -929,7 +1257,12 @@ def _infer_direct_lean_compile_plan(
     # Append any cyclic residual modules in a final wave so nothing is silently dropped.
     remaining = sorted(needed_mods - emitted)
     if remaining:
-        waves.append([mod_to_entry[m] for m in remaining])
+        waves.append(
+            _interleave_by_parent_dir(
+                [mod_to_entry[m] for m in remaining],
+                lambda it: str(Path(it["rel_in_proj"]).parent),
+            )
+        )
 
     return waves, cone_to_eff_mod
 
@@ -950,9 +1283,7 @@ def main() -> int:
     lean_bin = shutil.which("lean") or "lean"
     base_env = dict(os.environ)
     cur_lp = base_env.get("LEAN_PATH", "")
-    lp_parts = [p for p in cur_lp.split(os.pathsep) if p]
-    if not lp_parts or lp_parts[0] != out_lib:
-        base_env["LEAN_PATH"] = os.pathsep.join([out_lib, *[p for p in lp_parts if p != out_lib]])
+    base_lp_parts = [p for p in cur_lp.split(os.pathsep) if p]
 
     deadline = time.monotonic() + batch_budget
     built = 0
@@ -968,6 +1299,9 @@ def main() -> int:
             return item["eff_mod"], False, "batch deadline reached"
         out_p.parent.mkdir(parents=True, exist_ok=True)
         env = dict(base_env)
+        item_lps = [str(p) for p in (item.get("lean_paths") or [out_lib]) if p]
+        merged_lp = list(dict.fromkeys([*item_lps, *base_lp_parts]))
+        env["LEAN_PATH"] = os.pathsep.join(merged_lp)
         env["LEAN_NUM_THREADS"] = str(max(1, threads_per_proc))
         cmd = [lean_bin, "-R", item["src_root"], "-o", str(out_p), *lean_opts, item["src_abs"]]
         try:
@@ -4567,7 +4901,7 @@ def verify_lake_project_t0(
                 )
                 pool_hit = True
                 if not is_self_mathlib and matched_rev and not (proj_dir / "lake-manifest.json").is_file():
-                    synthesize_mathlib_manifest(ready_dir, proj_dir, mathlib_rev=matched_rev)
+                    synthesize_mathlib_manifest(ready_dir, proj_dir, mathlib_rev=matched_rev, repo_root=root_p)
             elif uses_mathlib and not is_self_mathlib and fetch_mathlib_cache and not require_sandbox:
                 try:
                     subprocess.run(
@@ -4720,9 +5054,19 @@ def verify_lake_project_t0(
             low = (out_txt or "").lower()
             return "compiled configuration is invalid" in low and "-r" in low
 
-        def _recover_rofs_for_retry(out_txt: str, *, retries_used: int, max_retries: int = 3) -> bool:
+        def _is_rofs_or_pkg_write_error(out_txt: str) -> bool:
+            low = (out_txt or "").lower()
+            if "read-only file system" in low or "error code: 30" in low or "erofs" in low:
+                return True
+            if ("permission denied" in low or "operation not permitted" in low) and (
+                ".lake/packages/" in low or "/pkg-cache/" in low or "/pools/" in low
+            ):
+                return True
+            return False
+
+        def _recover_rofs_for_retry(out_txt: str, *, retries_used: int, max_retries: int = 5) -> bool:
             """Materialize read-only symlinked pool/pkg-cache packages writable when Lake hits EROFS."""
-            if retries_used >= max_retries or "read-only file system" not in (out_txt or "").lower():
+            if retries_used >= max_retries or not _is_rofs_or_pkg_write_error(out_txt):
                 return False
             mat_pkgs = materialize_writable_package_builds(proj_dir, repo_root=root_p, err_text=out_txt)
             if mat_pkgs:
@@ -4842,13 +5186,23 @@ def verify_lake_project_t0(
             audited_clean_mods: set[str],
             extra_proj_mod_names: set[str] | None = None,
             extra_verified_cached_mods: set[str] | None = None,
+            mod_audit_args: dict[str, str] | None = None,
+            extra_lean_paths: list[str] | None = None,
         ) -> tuple[list[dict[str, Any]], list[dict[str, Any]], int, int, str, str, bool]:
             """Kernel-audit, Ed25519-sign, and validate a batch of newly built `.olean` files.
 
             Returns `(all_rows, verified_rows, verified_cnt, rejected_cnt, receipt_blake3, err_summary, sig_fatal)`.
             """
             audit_script = proj_dir / f"_gigalean_t0_audit_{os.getpid()}_{threading.get_ident()}.lean"
-            b_mod_names = list(dict.fromkeys(mn for _, mn, _ in batch_files))
+            mod_parent_dir: dict[str, str] = {}
+            for fm, mn, _ in batch_files:
+                if mn not in mod_parent_dir:
+                    mod_parent_dir[mn] = str(Path(str(fm.get("path") or mn)).parent)
+            b_mod_names = _interleave_by_parent_dir(
+                list(dict.fromkeys(mn for _, mn, _ in batch_files)),
+                lambda mn: mod_parent_dir.get(mn, ""),
+            )
+            eff_mod_audit_args = mod_audit_args or {}
             b_audit_results: dict[str, dict[str, Any]] = {}
             b_audit_err = ""
             eff_all_proj_mods = all_proj_mod_names | extra_proj_mod_names if extra_proj_mod_names else all_proj_mod_names
@@ -4857,7 +5211,9 @@ def verify_lake_project_t0(
                 if extra_verified_cached_mods
                 else verified_cached_mods
             )
-            audit_lean_path_env = {"LEAN_PATH": str(proj_dir / ".lake" / "build" / "lib" / "lean")}
+            default_lp = str(proj_dir / ".lake" / "build" / "lib" / "lean")
+            merged_audit_lps = list(dict.fromkeys([*(extra_lean_paths or []), default_lp]))
+            audit_lean_path_env = {"LEAN_PATH": os.pathsep.join(merged_audit_lps)}
             try:
                 audit_script.write_text(_render_kernel_audit_script(tc_norm), encoding="utf-8")
                 audit_batch_sz = max(1, DEFAULT_LANE2_AUDIT_CHUNK_SIZE)
@@ -4888,8 +5244,9 @@ def verify_lake_project_t0(
 
                     def _run_one_audit(a_batch: list[str]) -> tuple[list[str], dict[str, dict[str, Any]], str, bool, str, int]:
                         try:
+                            cli_args = [eff_mod_audit_args.get(m, m) for m in a_batch]
                             ap = _run_offline_bwrap_command(
-                                ["lake", "env", "lean", "--run", audit_script.name, *a_batch],
+                                ["lake", "env", "lean", "--run", audit_script.name, *cli_args],
                                 proj_dir=proj_dir,
                                 bwrap_ok=bwrap_ok,
                                 elan_home=elan_home,
@@ -4956,8 +5313,9 @@ def verify_lake_project_t0(
                     # Never starve the axiom audit after a long build: guarantee at least 120s per batch.
                     audit_timeout = max(120.0, min(240.0, rem_budget_s))
                     try:
+                        cli_args = [eff_mod_audit_args.get(m, m) for m in a_batch]
                         audit_proc = _run_offline_bwrap_command(
-                            ["lake", "env", "lean", "--run", audit_script.name, *a_batch],
+                            ["lake", "env", "lean", "--run", audit_script.name, *cli_args],
                             proj_dir=proj_dir,
                             bwrap_ok=bwrap_ok,
                             elan_home=elan_home,
@@ -5217,6 +5575,7 @@ def verify_lake_project_t0(
         chunked_partial = False
         attempted_mods: set[str] = set()
         stream_processed_mods: set[str] = set()
+        stream_processed_paths: set[str] = set()
         stream_audited_clean: set[str] = set()
         stream_pending_files: list[tuple[dict[str, Any], str, Path]] = []
         stream_pending_mods: set[str] = set()
@@ -5336,7 +5695,7 @@ def verify_lake_project_t0(
                 # materialize the failing package(s) as independent writable copies and retry.
                 rofs_retries = 0
                 while build_proc.returncode != 0 and _recover_rofs_for_retry(
-                    combined_out, retries_used=rofs_retries, max_retries=3
+                    combined_out, retries_used=rofs_retries, max_retries=5
                 ):
                     remaining_s = float(timeout_s) - (time.perf_counter() - t_build_start)
                     if remaining_s <= 20.0:
@@ -5630,7 +5989,7 @@ def verify_lake_project_t0(
                                         break
 
                         while c_proc.returncode != 0 and _recover_rofs_for_retry(
-                            c_out, retries_used=chunk_rofs_retries_total, max_retries=4
+                            c_out, retries_used=chunk_rofs_retries_total, max_retries=5
                         ):
                             rem_retry = build_deadline - time.perf_counter()
                             if rem_retry <= 10.0:
@@ -5952,7 +6311,53 @@ def verify_lake_project_t0(
         # declares only a tiny stub library while thousands of verified files sit in undeclared dirs.
         direct_extra_proj_mods: set[str] = set()
         direct_extra_cached_mods: set[str] = set()
+        direct_built_meta: dict[tuple[str, str], tuple[str, tuple[str, ...], str]] = {}
+        direct_unit_clean_mods: dict[str, set[str]] = {}
+        direct_unit_all_mods: dict[str, set[str]] = {}
         direct_fallback_err = ""
+
+        def _topo_sort_unit_groups(
+            groups: dict[tuple[str, tuple[str, ...]], list[Any]],
+        ) -> list[tuple[tuple[str, tuple[str, ...]], list[Any]]]:
+            keys = list(groups.keys())
+            if len(keys) <= 1:
+                return [(k, groups[k]) for k in keys]
+            ukey_to_keys: dict[str, list[tuple[str, tuple[str, ...]]]] = {}
+            for k in keys:
+                ukey_to_keys.setdefault(k[0], []).append(k)
+            deps_g: dict[tuple[str, tuple[str, ...]], set[tuple[str, tuple[str, ...]]]] = {k: set() for k in keys}
+            rdeps_g: dict[tuple[str, tuple[str, ...]], list[tuple[str, tuple[str, ...]]]] = {k: [] for k in keys}
+            for k in keys:
+                uk, lps_g = k
+                if not uk:
+                    continue
+                for lp in lps_g:
+                    if lp == uk:
+                        continue
+                    for dk in ukey_to_keys.get(lp, ()):
+                        if dk != k and dk not in deps_g[k]:
+                            deps_g[k].add(dk)
+                            rdeps_g[dk].append(k)
+                for dk in ukey_to_keys.get("", ()):
+                    if dk != k and dk not in deps_g[k]:
+                        deps_g[k].add(dk)
+                        rdeps_g[dk].append(k)
+            in_deg_g = {k: len(deps_g[k]) for k in keys}
+            ready_g = [k for k in keys if in_deg_g[k] == 0]
+            ordered_g: list[tuple[str, tuple[str, ...]]] = []
+            seen_g: set[tuple[str, tuple[str, ...]]] = set()
+            while ready_g:
+                cur_g = ready_g.pop(0)
+                ordered_g.append(cur_g)
+                seen_g.add(cur_g)
+                for nxt_g in rdeps_g[cur_g]:
+                    in_deg_g[nxt_g] -= 1
+                    if in_deg_g[nxt_g] == 0:
+                        ready_g.append(nxt_g)
+            for k in keys:
+                if k not in seen_g:
+                    ordered_g.append(k)
+            return [(k, groups[k]) for k in ordered_g]
 
         def _should_run_direct_fallback_on_zero_built() -> bool:
             if build_timed_out or wave_fanout_active:
@@ -5997,11 +6402,17 @@ def verify_lake_project_t0(
                 all_eligible_files=eligible_files,
                 target_files=fallback_files,
                 proj_meta=proj_meta,
+                repo_root=root_p,
             )
             if not waves:
                 return []
 
             direct_extra_proj_mods.update(cone_to_eff_mod.values())
+            for w in waves:
+                for it in w:
+                    uk_w = str(it.get("unit_key") or "")
+                    if uk_w:
+                        direct_unit_all_mods.setdefault(uk_w, set()).add(str(it["eff_mod"]))
             for f_el in eligible_files:
                 csha_el = str(f_el.get("cone_sha256") or "")
                 if csha_el in already_verified and csha_el in cone_to_eff_mod:
@@ -6076,6 +6487,7 @@ def verify_lake_project_t0(
                                 "src_root": it["src_root"],
                                 "out_olean": it["out_olean"],
                                 "eff_mod": it["eff_mod"],
+                                "lean_paths": it.get("lean_paths") or [str(out_lib)],
                             }
                             for it in w
                         ]
@@ -6101,7 +6513,7 @@ def verify_lake_project_t0(
                     )
                     d_out = (d_proc.stderr or "") + "\n" + (d_proc.stdout or "")
                     while d_proc.returncode != 0 and _recover_rofs_for_retry(
-                        d_out, retries_used=rofs_d_retries, max_retries=2
+                        d_out, retries_used=rofs_d_retries, max_retries=3
                     ):
                         rem_retry = direct_deadline - time.perf_counter()
                         if rem_retry <= 10.0:
@@ -6158,48 +6570,83 @@ def verify_lake_project_t0(
                         except OSError:
                             pass
 
-                batch_built: list[tuple[dict[str, Any], str, Path]] = []
+                batch_built_groups: dict[tuple[str, tuple[str, ...]], list[tuple[dict[str, Any], str, Path, str]]] = {}
                 for it in b_items:
                     if not it["is_target"]:
                         continue
                     ol_p = Path(it["out_olean"])
                     if ol_p.is_file():
-                        batch_built.append((it["file"], str(it["eff_mod"]), ol_p))
+                        ukey = str(it.get("unit_key") or "")
+                        lps = tuple(str(p) for p in (it.get("lean_paths") or [str(out_lib)]))
+                        a_arg = str(it.get("audit_arg") or it["eff_mod"])
+                        fpath_k = str(it["file"].get("path") or "")
+                        if fpath_k:
+                            direct_built_meta[(fpath_k, str(it["eff_mod"]))] = (ukey, lps, a_arg)
+                        batch_built_groups.setdefault((ukey, lps), []).append((it["file"], str(it["eff_mod"]), ol_p, a_arg))
 
-                if batch_built:
+                if batch_built_groups:
                     zero_prog_batches = 0
                     if stream_results:
                         stream_any_built = True
-                        for fm, emod, _ol in batch_built:
-                            orig_mn = str(fm.get("module_name") or "").strip()
-                            if orig_mn:
-                                stream_processed_mods.add(orig_mn)
-                            stream_processed_mods.add(emod)
-                        b_all, b_ver, v_d, r_d, b_rcpt, b_err, sig_fatal = _audit_and_sign_batch(
-                            batch_built,
-                            audited_clean_mods=stream_audited_clean,
-                            extra_proj_mod_names=direct_extra_proj_mods,
-                            extra_verified_cached_mods=direct_extra_cached_mods,
-                        )
-                        if sig_fatal:
-                            stream_sig_fatal = (b_rcpt, b_err)
+                        for (ukey, lps), grp_items in _topo_sort_unit_groups(batch_built_groups):
+                            grp_files = [(fm, emod, ol_p) for fm, emod, ol_p, _ in grp_items]
+                            grp_audit_args = {emod: a_arg for _, emod, _, a_arg in grp_items if a_arg != emod}
+                            for fm, emod, _ol in grp_files:
+                                fpath_k = str(fm.get("path") or "")
+                                if fpath_k:
+                                    stream_processed_paths.add(fpath_k)
+                                orig_mn = str(fm.get("module_name") or "").strip()
+                                if orig_mn:
+                                    stream_processed_mods.add(orig_mn)
+                                if not ukey:
+                                    stream_processed_mods.add(emod)
+                            grp_own_mods = {emod for _, emod, _ in grp_files}
+                            if ukey:
+                                unit_clean_set = direct_unit_clean_mods.setdefault(ukey, set())
+                                unit_shadow_mods = direct_unit_all_mods.get(ukey, grp_own_mods)
+                                # Include clean modules from base unit dirs in `lps` (excluding shadowed local names)
+                                # so cross-unit imports propagate cleanly without cross-unit collisions.
+                                grp_clean_in = set(stream_audited_clean) | unit_clean_set
+                                for base_lp in lps:
+                                    if base_lp != ukey:
+                                        grp_clean_in |= direct_unit_clean_mods.get(base_lp, set()) - unit_shadow_mods
+                            else:
+                                grp_clean_in = stream_audited_clean
+                            b_all, b_ver, v_d, r_d, b_rcpt, b_err, sig_fatal = _audit_and_sign_batch(
+                                grp_files,
+                                audited_clean_mods=grp_clean_in,
+                                extra_proj_mod_names=direct_extra_proj_mods,
+                                extra_verified_cached_mods=direct_extra_cached_mods,
+                                mod_audit_args=grp_audit_args or None,
+                                extra_lean_paths=list(lps),
+                            )
+                            if ukey:
+                                direct_unit_clean_mods.setdefault(ukey, set()).update(
+                                    m for m in grp_own_mods if m in grp_clean_in
+                                )
+                            if sig_fatal:
+                                stream_sig_fatal = (b_rcpt, b_err)
+                                break
+                            if persist and b_all:
+                                init_t0_receipts_db(t0_db_path)
+                                record_cone_receipts(t0_db_path, b_all)
+                            stream_verified_cnt += v_d
+                            stream_rejected_cnt += r_d
+                            if b_rcpt:
+                                stream_last_rcpt = b_rcpt
+                            if b_err and not stream_last_err:
+                                stream_last_err = b_err
+                            if b_ver and on_chunk_receipts is not None:
+                                try:
+                                    on_chunk_receipts(b_ver)
+                                except Exception:
+                                    pass
+                        if stream_sig_fatal is not None:
                             break
-                        if persist and b_all:
-                            init_t0_receipts_db(t0_db_path)
-                            record_cone_receipts(t0_db_path, b_all)
-                        stream_verified_cnt += v_d
-                        stream_rejected_cnt += r_d
-                        if b_rcpt:
-                            stream_last_rcpt = b_rcpt
-                        if b_err and not stream_last_err:
-                            stream_last_err = b_err
-                        if b_ver and on_chunk_receipts is not None:
-                            try:
-                                on_chunk_receipts(b_ver)
-                            except Exception:
-                                pass
                     else:
-                        collected_built.extend(batch_built)
+                        for grp_items in batch_built_groups.values():
+                            for fm, emod, ol_p, _ in grp_items:
+                                collected_built.append((fm, emod, ol_p))
                 else:
                     if d_proc is not None and not direct_fallback_err:
                         for ln in ((d_proc.stdout or "") + "\n" + (d_proc.stderr or "")).splitlines():
@@ -6374,6 +6821,9 @@ def verify_lake_project_t0(
                 build_err_tail = (build_proc.stderr.strip() or build_proc.stdout.strip())[-300:]
             skip_unattempted_rows = wave_fanout_active or ((chunked_partial or len(uncached_eligible) > 10000) and stream_verified_cnt > 0)
             for f in uncached_eligible:
+                fpath_k = str(f.get("path") or "")
+                if fpath_k and fpath_k in stream_processed_paths:
+                    continue
                 mn = str(f.get("module_name") or "").strip()
                 if mn and mn in stream_processed_mods:
                     continue
@@ -6519,12 +6969,53 @@ def verify_lake_project_t0(
                 dep_cache_harvested=dep_harvested_cnt,
             )
 
-        receipts_out, _ver_rows, verified_cnt, rejected_cnt, rcpt_b3, batch_err_sum, sig_fatal = _audit_and_sign_batch(
-            built_files,
-            audited_clean_mods=set(),
-            extra_proj_mod_names=direct_extra_proj_mods or None,
-            extra_verified_cached_mods=direct_extra_cached_mods or None,
-        )
+        default_lp_tuple = (str(proj_dir / ".lake" / "build" / "lib" / "lean"),)
+        ns_groups: dict[tuple[str, tuple[str, ...]], list[tuple[dict[str, Any], str, Path, str]]] = {}
+        for fm, mn, ol_p in built_files:
+            fpath_k = str(fm.get("path") or "")
+            ukey, lps, a_arg = direct_built_meta.get((fpath_k, mn), ("", default_lp_tuple, mn))
+            ns_groups.setdefault((ukey, lps), []).append((fm, mn, ol_p, a_arg))
+
+        receipts_out: list[dict[str, Any]] = []
+        verified_cnt = 0
+        rejected_cnt = 0
+        rcpt_b3 = ""
+        batch_err_sum = ""
+        sig_fatal = False
+        ns_clean_default: set[str] = set()
+        ns_unit_clean: dict[str, set[str]] = {}
+        for (ukey, lps), grp_items in _topo_sort_unit_groups(ns_groups):
+            grp_files = [(fm, mn, ol_p) for fm, mn, ol_p, _ in grp_items]
+            grp_audit_args = {mn: a_arg for _, mn, _, a_arg in grp_items if a_arg != mn}
+            grp_own_mods = {mn for _, mn, _ in grp_files}
+            if ukey:
+                unit_shadow_mods = direct_unit_all_mods.get(ukey, grp_own_mods)
+                grp_clean_in = set(ns_clean_default) | set(ns_unit_clean.get(ukey, set()))
+                for base_lp in lps:
+                    if base_lp != ukey:
+                        grp_clean_in |= ns_unit_clean.get(base_lp, set()) - unit_shadow_mods
+            else:
+                grp_clean_in = ns_clean_default
+            g_rows, _g_ver, g_vcnt, g_rcnt, g_b3, g_err, g_sig_fatal = _audit_and_sign_batch(
+                grp_files,
+                audited_clean_mods=grp_clean_in,
+                extra_proj_mod_names=direct_extra_proj_mods or None,
+                extra_verified_cached_mods=direct_extra_cached_mods or None,
+                mod_audit_args=grp_audit_args or None,
+                extra_lean_paths=list(lps),
+            )
+            if ukey:
+                ns_unit_clean.setdefault(ukey, set()).update(m for m in grp_own_mods if m in grp_clean_in)
+            receipts_out.extend(g_rows)
+            verified_cnt += g_vcnt
+            rejected_cnt += g_rcnt
+            if g_b3:
+                rcpt_b3 = g_b3
+            if g_err and not batch_err_sum:
+                batch_err_sum = g_err
+            if g_sig_fatal:
+                sig_fatal = True
+                break
         if sig_fatal:
             return _finish(
                 "t0_rejected",

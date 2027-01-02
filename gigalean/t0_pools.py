@@ -1177,9 +1177,16 @@ def find_ready_cslib_pool_dir(
     return match[0] if match is not None else None
 
 
-def synthesize_mathlib_manifest(pool_dir: Path, project_dir: Path, *, mathlib_rev: str = "") -> bool:
+def synthesize_mathlib_manifest(
+    pool_dir: Path,
+    project_dir: Path,
+    *,
+    mathlib_rev: str = "",
+    repo_root: Path | None = None,
+) -> bool:
     """Generate a valid `lake-manifest.json` from a warmed Mathlib pool for manifest-less Mathlib repos."""
-    dst_manifest = Path(project_dir) / "lake-manifest.json"
+    proj_p = Path(project_dir).resolve()
+    dst_manifest = proj_p / "lake-manifest.json"
     if dst_manifest.is_file():
         return False
     pool_manifest = Path(pool_dir) / "lake-manifest.json"
@@ -1226,9 +1233,11 @@ def synthesize_mathlib_manifest(pool_dir: Path, project_dir: Path, *, mathlib_re
                 ),
             }
         )
+    dst_pkgs = resolve_project_packages_dir(proj_p, repo_root=repo_root)
+    packages_dir_rel = os.path.relpath(dst_pkgs, proj_p).replace("\\", "/")
     doc = {
         "version": pm.get("version", "1.1.0"),
-        "packagesDir": ".lake/packages",
+        "packagesDir": packages_dir_rel,
         "packages": pkgs,
     }
     dst_manifest.write_text(json.dumps(doc, indent=2) + "\n", encoding="utf-8")
@@ -1707,6 +1716,20 @@ def materialize_writable_package_builds(
                     if _materialize_symlink_entry_writable(g_e):
                         changed = True
         return changed
+
+    # When EROFS hits any core non-`mathlib` Mathlib pool subpackage (`batteries`, `importGraph`,
+    # `aesop`, `Qq`, etc.), custom package-wide `leanOptions` almost always invalidate the other
+    # tiny core pool subpackages too. Batch-materialize all still-symlinked core non-`mathlib`
+    # subpackages (<1s total on NVMe) in one retry instead of burning retries one package at a time,
+    # while still deferring multi-GB `mathlib` unless `mathlib` itself was named in `err_text`.
+    core_non_mathlib = _CORE_MATHLIB_POOL_PKG_NAMES - {"mathlib"}
+    if any(n.lower() in core_non_mathlib for n in matched_names):
+        for name, p_dir in all_pkgs.items():
+            if name in seen_matched or name.lower() not in core_non_mathlib:
+                continue
+            if p_dir.is_symlink() or (p_dir / ".lake").is_symlink() or (p_dir / ".lake" / "build").is_symlink():
+                seen_matched.add(name)
+                matched_names.append(name)
 
     materialized: list[str] = []
     for name in matched_names:
