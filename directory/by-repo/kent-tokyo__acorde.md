@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9842e77d64432aca84be64f63bc8a740997e4123`
 - **Formal Proof Files:** `10` (out of `2,404` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kent-tokyo__acorde.jsonl.gz` (256 B)
-- **Upstream Git Size:** `41.55 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `41.57 MB` | **Stars:** `5` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T05:25:56Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

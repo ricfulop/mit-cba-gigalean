@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/TomasOrtega/CapacityAtlas
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d8ce2e249d2ad2a80726a479b673def45581a1ee`
+- **Pinned Commit (`main`):** `3cc60913a71c3d9ca521450d7c2f7a86c815bb10`
 - **Formal Proof Files:** `409` (out of `552` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TomasOrtega__CapacityAtlas.jsonl.gz` (5.1 KB)
 - **Upstream Git Size:** `1.60 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2027-01-02T00:59:33Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2027-01-02T06:59:35Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch TomasOrtega/CapacityAtlas --dest .cache/checko
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/CapacityAtlas.lean`](https://github.com/TomasOrtega/CapacityAtlas/blob/d8ce2e249d2ad2a80726a479b673def45581a1ee/lean/CapacityAtlas.lean)
-- `tactics-meta-infrastructure`: [`lean/CapacityAtlas/Channels/AdditiveNoise.lean`](https://github.com/TomasOrtega/CapacityAtlas/blob/d8ce2e249d2ad2a80726a479b673def45581a1ee/lean/CapacityAtlas/Channels/AdditiveNoise.lean)
-- `tactics-meta-infrastructure`: [`lean/CapacityAtlas/Channels/Binary.lean`](https://github.com/TomasOrtega/CapacityAtlas/blob/d8ce2e249d2ad2a80726a479b673def45581a1ee/lean/CapacityAtlas/Channels/Binary.lean)
+- `tactics-meta-infrastructure`: [`lean/CapacityAtlas.lean`](https://github.com/TomasOrtega/CapacityAtlas/blob/3cc60913a71c3d9ca521450d7c2f7a86c815bb10/lean/CapacityAtlas.lean)
+- `tactics-meta-infrastructure`: [`lean/CapacityAtlas/Channels/AdditiveNoise.lean`](https://github.com/TomasOrtega/CapacityAtlas/blob/3cc60913a71c3d9ca521450d7c2f7a86c815bb10/lean/CapacityAtlas/Channels/AdditiveNoise.lean)
+- `tactics-meta-infrastructure`: [`lean/CapacityAtlas/Channels/Binary.lean`](https://github.com/TomasOrtega/CapacityAtlas/blob/3cc60913a71c3d9ca521450d7c2f7a86c815bb10/lean/CapacityAtlas/Channels/Binary.lean)

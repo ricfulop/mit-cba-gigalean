@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e36c54188e2324ee0d7d017db40b6f2ef6a1ecf1`
 - **Formal Proof Files:** `3` (out of `458` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kent-tokyo__harumi.jsonl.gz` (187 B)
-- **Upstream Git Size:** `10.34 MB` | **Stars:** `11` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T06:00:50Z`
+- **Upstream Git Size:** `10.48 MB` | **Stars:** `11` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T06:28:46Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/fgdorais/batteries-kmp
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f8f10aac562c7788e80260a38aa942ed5b97415b`
+- **Pinned Commit (`main`):** `6cb016568e1fbf09b526822f08d6108932c63795`
 - **Formal Proof Files:** `15` (out of `27` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fgdorais__batteries-kmp.jsonl.gz` (332 B)
 - **Upstream Git Size:** `236.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2027-01-02T00:53:20Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2027-01-02T07:00:47Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -30,6 +30,6 @@ python3 scripts/gigalean.py fetch fgdorais/batteries-kmp --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`.github/cell_info.lean`](https://github.com/fgdorais/batteries-kmp/blob/f8f10aac562c7788e80260a38aa942ed5b97415b/.github/cell_info.lean)
-- `formalized-papers-general`: [`BatteriesKMP.lean`](https://github.com/fgdorais/batteries-kmp/blob/f8f10aac562c7788e80260a38aa942ed5b97415b/BatteriesKMP.lean)
-- `formalized-papers-general`: [`BatteriesKMP/Array.lean`](https://github.com/fgdorais/batteries-kmp/blob/f8f10aac562c7788e80260a38aa942ed5b97415b/BatteriesKMP/Array.lean)
+- `formalized-papers-general`: [`.github/cell_info.lean`](https://github.com/fgdorais/batteries-kmp/blob/6cb016568e1fbf09b526822f08d6108932c63795/.github/cell_info.lean)
+- `formalized-papers-general`: [`BatteriesKMP.lean`](https://github.com/fgdorais/batteries-kmp/blob/6cb016568e1fbf09b526822f08d6108932c63795/BatteriesKMP.lean)
+- `formalized-papers-general`: [`BatteriesKMP/Array.lean`](https://github.com/fgdorais/batteries-kmp/blob/6cb016568e1fbf09b526822f08d6108932c63795/BatteriesKMP/Array.lean)

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `3,042` (out of `3,262` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lispc__kepler-lean4.jsonl.gz` (26.6 KB)
 - **Upstream Git Size:** `139.35 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-01T23:47:03Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-02T06:27:30Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

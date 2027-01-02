@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/LeanMachineLearning/bridges
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f2f164070eab83ffbb4ac24b1a0e4dff63aa53f3`
+- **Pinned Commit (`main`):** `a6240db605e47555e86d2863e10fb5a82ea133be`
 - **Formal Proof Files:** `1` (out of `9` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LeanMachineLearning__bridges.jsonl.gz` (156 B)
 - **Upstream Git Size:** `84.0 KB` | **Stars:** `1` | **License:** `Unknown`
@@ -27,4 +27,4 @@ python3 scripts/gigalean.py fetch LeanMachineLearning/bridges --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`LMLBridges.lean`](https://github.com/LeanMachineLearning/bridges/blob/f2f164070eab83ffbb4ac24b1a0e4dff63aa53f3/LMLBridges.lean)
+- `tactics-meta-infrastructure`: [`LMLBridges.lean`](https://github.com/LeanMachineLearning/bridges/blob/a6240db605e47555e86d2863e10fb5a82ea133be/LMLBridges.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `47d5736103f4934adbd7bf7a04701c4e89d366b6`
 - **Formal Proof Files:** `73` (out of `4,073` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Commutator-IO__grothendieck-project.jsonl.gz` (977 B)
-- **Upstream Git Size:** `400.73 MB` | **Stars:** `3` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `398.06 MB` | **Stars:** `3` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-02T05:31:13Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `12` (out of `189` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Svyable__lightcone.jsonl.gz` (322 B)
 - **Upstream Git Size:** `5.00 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T22:58:07Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T06:18:43Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

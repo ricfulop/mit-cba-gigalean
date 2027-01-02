@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `48` (out of `145` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hanzoai__proofs.jsonl.gz` (854 B)
 - **Upstream Git Size:** `893.0 KB` | **Stars:** `4` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.14.0` | **Last Pushed:** `2027-01-02T05:20:09Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.14.0` | **Last Pushed:** `2027-01-02T06:57:22Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

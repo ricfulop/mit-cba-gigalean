@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/c4milo/chapulin
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `08b238ba8f311bd26e760cdda89f172e7d574d3d`
-- **Formal Proof Files:** `71` (out of `5,816` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `9d77178f7188416d09ca8bc86f10b859e23de60d`
+- **Formal Proof Files:** `71` (out of `5,817` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/c4milo__chapulin.jsonl.gz` (829 B)
 - **Upstream Git Size:** `30.99 MB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2027-01-02T05:05:01Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2027-01-02T06:28:02Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch c4milo/chapulin --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`spec/lean/AxiomCheck.lean`](https://github.com/c4milo/chapulin/blob/08b238ba8f311bd26e760cdda89f172e7d574d3d/spec/lean/AxiomCheck.lean)
-- `tactics-meta-infrastructure`: [`spec/lean/Main.lean`](https://github.com/c4milo/chapulin/blob/08b238ba8f311bd26e760cdda89f172e7d574d3d/spec/lean/Main.lean)
-- `tactics-meta-infrastructure`: [`spec/lean/Spec.lean`](https://github.com/c4milo/chapulin/blob/08b238ba8f311bd26e760cdda89f172e7d574d3d/spec/lean/Spec.lean)
+- `tactics-meta-infrastructure`: [`spec/lean/AxiomCheck.lean`](https://github.com/c4milo/chapulin/blob/9d77178f7188416d09ca8bc86f10b859e23de60d/spec/lean/AxiomCheck.lean)
+- `tactics-meta-infrastructure`: [`spec/lean/Main.lean`](https://github.com/c4milo/chapulin/blob/9d77178f7188416d09ca8bc86f10b859e23de60d/spec/lean/Main.lean)
+- `tactics-meta-infrastructure`: [`spec/lean/Spec.lean`](https://github.com/c4milo/chapulin/blob/9d77178f7188416d09ca8bc86f10b859e23de60d/spec/lean/Spec.lean)

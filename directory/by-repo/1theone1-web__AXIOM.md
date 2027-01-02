@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c95667da9ab8b18a79950f17988120b573b15857`
 - **Formal Proof Files:** `4` (out of `184` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/1theone1-web__AXIOM.jsonl.gz` (253 B)
-- **Upstream Git Size:** `4.52 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `4.64 MB` | **Stars:** `3` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T05:40:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

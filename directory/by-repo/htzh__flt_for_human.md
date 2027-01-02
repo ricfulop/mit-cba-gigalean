@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `2,179` (out of `3,049` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/htzh__flt_for_human.jsonl.gz` (28.1 KB)
 - **Upstream Git Size:** `31.71 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2027-01-02T05:43:19Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2027-01-02T06:20:16Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

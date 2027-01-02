@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `20c3350e58b6f26283389966f73fc51d59f782d1`
 - **Formal Proof Files:** `11` (out of `948` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/eunomia-bpf__bpftime.jsonl.gz` (299 B)
-- **Upstream Git Size:** `37.92 MB` | **Stars:** `1,656` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T05:49:07Z`
+- **Upstream Git Size:** `37.93 MB` | **Stars:** `1,656` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T06:34:47Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
