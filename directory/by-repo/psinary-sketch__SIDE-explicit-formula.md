@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/psinary-sketch/SIDE-explicit-formula
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e3c0ed392506b5e1ae1212a1f6770fcfefc7e51e`
-- **Formal Proof Files:** `617` (out of `629` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/psinary-sketch__SIDE-explicit-formula.jsonl.gz` (6.8 KB)
-- **Upstream Git Size:** `5.22 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc1` | **Last Pushed:** `2027-01-01T21:18:48Z`
+- **Pinned Commit (`main`):** `0f6485686f43a7eb8df14fc5e4fa1a93eb6acc7c`
+- **Formal Proof Files:** `621` (out of `633` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/psinary-sketch__SIDE-explicit-formula.jsonl.gz` (6.9 KB)
+- **Upstream Git Size:** `5.29 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc1` | **Last Pushed:** `2027-01-02T03:01:03Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch psinary-sketch/SIDE-explicit-formula --dest .c
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 439 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 443 |
 | [`algebra`](../by-domain/algebra.md) | 147 |
 | [`number-theory`](../by-domain/number-theory.md) | 14 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 6 |
@@ -34,7 +34,7 @@ python3 scripts/gigalean.py fetch psinary-sketch/SIDE-explicit-formula --dest .c
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tensors-ml-gpu` | `SIDEExplicitFormula` | 318 |
+| `tensors-ml-gpu` | `SIDEExplicitFormula` | 322 |
 | `algebra` | `SIDEExplicitFormula` | 147 |
 | `tensors-ml-gpu` | `Zeta23` | 46 |
 | `tensors-ml-gpu` | `Root` | 43 |
@@ -54,21 +54,21 @@ python3 scripts/gigalean.py fetch psinary-sketch/SIDE-explicit-formula --dest .c
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`SIDEExplicitFormula/C2Field/M115.lean`](https://github.com/psinary-sketch/SIDE-explicit-formula/blob/e3c0ed392506b5e1ae1212a1f6770fcfefc7e51e/SIDEExplicitFormula/C2Field/M115.lean)
-- `algebra`: [`SIDEExplicitFormula/C2Field/M123.lean`](https://github.com/psinary-sketch/SIDE-explicit-formula/blob/e3c0ed392506b5e1ae1212a1f6770fcfefc7e51e/SIDEExplicitFormula/C2Field/M123.lean)
-- `algebra`: [`SIDEExplicitFormula/C2Field/M148.lean`](https://github.com/psinary-sketch/SIDE-explicit-formula/blob/e3c0ed392506b5e1ae1212a1f6770fcfefc7e51e/SIDEExplicitFormula/C2Field/M148.lean)
-- `analysis`: [`Zeta23/Analytic/RectangleLogDeriv.lean`](https://github.com/psinary-sketch/SIDE-explicit-formula/blob/e3c0ed392506b5e1ae1212a1f6770fcfefc7e51e/Zeta23/Analytic/RectangleLogDeriv.lean)
-- `analysis`: [`Zeta23/FromPNTPlus/Fourier.lean`](https://github.com/psinary-sketch/SIDE-explicit-formula/blob/e3c0ed392506b5e1ae1212a1f6770fcfefc7e51e/Zeta23/FromPNTPlus/Fourier.lean)
-- `analysis`: [`Zeta23/FromPNTPlus/Sobolev.lean`](https://github.com/psinary-sketch/SIDE-explicit-formula/blob/e3c0ed392506b5e1ae1212a1f6770fcfefc7e51e/Zeta23/FromPNTPlus/Sobolev.lean)
-- `combinatorics`: [`SIDEExplicitFormula/Schema/ZQ/FamLattice.lean`](https://github.com/psinary-sketch/SIDE-explicit-formula/blob/e3c0ed392506b5e1ae1212a1f6770fcfefc7e51e/SIDEExplicitFormula/Schema/ZQ/FamLattice.lean)
-- `combinatorics`: [`SIDEExplicitFormula/Schema/ZQ/FamLatticeAll.lean`](https://github.com/psinary-sketch/SIDE-explicit-formula/blob/e3c0ed392506b5e1ae1212a1f6770fcfefc7e51e/SIDEExplicitFormula/Schema/ZQ/FamLatticeAll.lean)
-- `combinatorics`: [`SIDEExplicitFormula/Schema/ZQ/FamLatticeB0.lean`](https://github.com/psinary-sketch/SIDE-explicit-formula/blob/e3c0ed392506b5e1ae1212a1f6770fcfefc7e51e/SIDEExplicitFormula/Schema/ZQ/FamLatticeB0.lean)
-- `hardware-circuits-zk`: [`CircuitClosure.lean`](https://github.com/psinary-sketch/SIDE-explicit-formula/blob/e3c0ed392506b5e1ae1212a1f6770fcfefc7e51e/CircuitClosure.lean)
-- `information-game-theory`: [`SIDEExplicitFormula/Schema/ZQ/Mechanism/CoeffSign.lean`](https://github.com/psinary-sketch/SIDE-explicit-formula/blob/e3c0ed392506b5e1ae1212a1f6770fcfefc7e51e/SIDEExplicitFormula/Schema/ZQ/Mechanism/CoeffSign.lean)
-- `information-game-theory`: [`SIDEExplicitFormula/Schema/ZQ/Mechanism/NoEuler.lean`](https://github.com/psinary-sketch/SIDE-explicit-formula/blob/e3c0ed392506b5e1ae1212a1f6770fcfefc7e51e/SIDEExplicitFormula/Schema/ZQ/Mechanism/NoEuler.lean)
-- `linear-representation`: [`Zeta23/LinAlg/Weyl.lean`](https://github.com/psinary-sketch/SIDE-explicit-formula/blob/e3c0ed392506b5e1ae1212a1f6770fcfefc7e51e/Zeta23/LinAlg/Weyl.lean)
-- `measure-dynamics`: [`Vendored/Bulka/FunctionsOfOneComplexVariable/BorelCaratheodory.lean`](https://github.com/psinary-sketch/SIDE-explicit-formula/blob/e3c0ed392506b5e1ae1212a1f6770fcfefc7e51e/Vendored/Bulka/FunctionsOfOneComplexVariable/BorelCaratheodory.lean)
-- `number-theory`: [`SIDEExplicitFormula/Chi/ZetaBounds.lean`](https://github.com/psinary-sketch/SIDE-explicit-formula/blob/e3c0ed392506b5e1ae1212a1f6770fcfefc7e51e/SIDEExplicitFormula/Chi/ZetaBounds.lean)
-- `number-theory`: [`SIDEExplicitFormula/Chi/ZetaBoundsStrip.lean`](https://github.com/psinary-sketch/SIDE-explicit-formula/blob/e3c0ed392506b5e1ae1212a1f6770fcfefc7e51e/SIDEExplicitFormula/Chi/ZetaBoundsStrip.lean)
-- `number-theory`: [`SIDEExplicitFormula/Chi/ZetaGrowth.lean`](https://github.com/psinary-sketch/SIDE-explicit-formula/blob/e3c0ed392506b5e1ae1212a1f6770fcfefc7e51e/SIDEExplicitFormula/Chi/ZetaGrowth.lean)
-- `optimization-numerical`: [`SIDEExplicitFormula/Window/Spline.lean`](https://github.com/psinary-sketch/SIDE-explicit-formula/blob/e3c0ed392506b5e1ae1212a1f6770fcfefc7e51e/SIDEExplicitFormula/Window/Spline.lean)
+- `algebra`: [`SIDEExplicitFormula/C2Field/M115.lean`](https://github.com/psinary-sketch/SIDE-explicit-formula/blob/0f6485686f43a7eb8df14fc5e4fa1a93eb6acc7c/SIDEExplicitFormula/C2Field/M115.lean)
+- `algebra`: [`SIDEExplicitFormula/C2Field/M123.lean`](https://github.com/psinary-sketch/SIDE-explicit-formula/blob/0f6485686f43a7eb8df14fc5e4fa1a93eb6acc7c/SIDEExplicitFormula/C2Field/M123.lean)
+- `algebra`: [`SIDEExplicitFormula/C2Field/M148.lean`](https://github.com/psinary-sketch/SIDE-explicit-formula/blob/0f6485686f43a7eb8df14fc5e4fa1a93eb6acc7c/SIDEExplicitFormula/C2Field/M148.lean)
+- `analysis`: [`Zeta23/Analytic/RectangleLogDeriv.lean`](https://github.com/psinary-sketch/SIDE-explicit-formula/blob/0f6485686f43a7eb8df14fc5e4fa1a93eb6acc7c/Zeta23/Analytic/RectangleLogDeriv.lean)
+- `analysis`: [`Zeta23/FromPNTPlus/Fourier.lean`](https://github.com/psinary-sketch/SIDE-explicit-formula/blob/0f6485686f43a7eb8df14fc5e4fa1a93eb6acc7c/Zeta23/FromPNTPlus/Fourier.lean)
+- `analysis`: [`Zeta23/FromPNTPlus/Sobolev.lean`](https://github.com/psinary-sketch/SIDE-explicit-formula/blob/0f6485686f43a7eb8df14fc5e4fa1a93eb6acc7c/Zeta23/FromPNTPlus/Sobolev.lean)
+- `combinatorics`: [`SIDEExplicitFormula/Schema/ZQ/FamLattice.lean`](https://github.com/psinary-sketch/SIDE-explicit-formula/blob/0f6485686f43a7eb8df14fc5e4fa1a93eb6acc7c/SIDEExplicitFormula/Schema/ZQ/FamLattice.lean)
+- `combinatorics`: [`SIDEExplicitFormula/Schema/ZQ/FamLatticeAll.lean`](https://github.com/psinary-sketch/SIDE-explicit-formula/blob/0f6485686f43a7eb8df14fc5e4fa1a93eb6acc7c/SIDEExplicitFormula/Schema/ZQ/FamLatticeAll.lean)
+- `combinatorics`: [`SIDEExplicitFormula/Schema/ZQ/FamLatticeB0.lean`](https://github.com/psinary-sketch/SIDE-explicit-formula/blob/0f6485686f43a7eb8df14fc5e4fa1a93eb6acc7c/SIDEExplicitFormula/Schema/ZQ/FamLatticeB0.lean)
+- `hardware-circuits-zk`: [`CircuitClosure.lean`](https://github.com/psinary-sketch/SIDE-explicit-formula/blob/0f6485686f43a7eb8df14fc5e4fa1a93eb6acc7c/CircuitClosure.lean)
+- `information-game-theory`: [`SIDEExplicitFormula/Schema/ZQ/Mechanism/CoeffSign.lean`](https://github.com/psinary-sketch/SIDE-explicit-formula/blob/0f6485686f43a7eb8df14fc5e4fa1a93eb6acc7c/SIDEExplicitFormula/Schema/ZQ/Mechanism/CoeffSign.lean)
+- `information-game-theory`: [`SIDEExplicitFormula/Schema/ZQ/Mechanism/NoEuler.lean`](https://github.com/psinary-sketch/SIDE-explicit-formula/blob/0f6485686f43a7eb8df14fc5e4fa1a93eb6acc7c/SIDEExplicitFormula/Schema/ZQ/Mechanism/NoEuler.lean)
+- `linear-representation`: [`Zeta23/LinAlg/Weyl.lean`](https://github.com/psinary-sketch/SIDE-explicit-formula/blob/0f6485686f43a7eb8df14fc5e4fa1a93eb6acc7c/Zeta23/LinAlg/Weyl.lean)
+- `measure-dynamics`: [`Vendored/Bulka/FunctionsOfOneComplexVariable/BorelCaratheodory.lean`](https://github.com/psinary-sketch/SIDE-explicit-formula/blob/0f6485686f43a7eb8df14fc5e4fa1a93eb6acc7c/Vendored/Bulka/FunctionsOfOneComplexVariable/BorelCaratheodory.lean)
+- `number-theory`: [`SIDEExplicitFormula/Chi/ZetaBounds.lean`](https://github.com/psinary-sketch/SIDE-explicit-formula/blob/0f6485686f43a7eb8df14fc5e4fa1a93eb6acc7c/SIDEExplicitFormula/Chi/ZetaBounds.lean)
+- `number-theory`: [`SIDEExplicitFormula/Chi/ZetaBoundsStrip.lean`](https://github.com/psinary-sketch/SIDE-explicit-formula/blob/0f6485686f43a7eb8df14fc5e4fa1a93eb6acc7c/SIDEExplicitFormula/Chi/ZetaBoundsStrip.lean)
+- `number-theory`: [`SIDEExplicitFormula/Chi/ZetaGrowth.lean`](https://github.com/psinary-sketch/SIDE-explicit-formula/blob/0f6485686f43a7eb8df14fc5e4fa1a93eb6acc7c/SIDEExplicitFormula/Chi/ZetaGrowth.lean)
+- `optimization-numerical`: [`SIDEExplicitFormula/Window/Spline.lean`](https://github.com/psinary-sketch/SIDE-explicit-formula/blob/0f6485686f43a7eb8df14fc5e4fa1a93eb6acc7c/SIDEExplicitFormula/Window/Spline.lean)

@@ -2,8 +2,8 @@
 
 Standalone paper modules classified by period/arXiv/journal identifier lacking narrower token cues.
 
-- **Total Formal Files:** `2,006,246`
-- **Contributing Repositories:** `2456`
+- **Total Formal Files:** `2,145,113`
+- **Contributing Repositories:** `2583`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain formalized-papers-general`
 
 ## Contributing Repositories
@@ -13,10 +13,11 @@ Standalone paper modules classified by period/arXiv/journal identifier lacking n
 | [`eth-sri/leanlean-october`](../by-repo/eth-sri__leanlean-october.md) | 74,470 | 245,521 | `70697f20` |
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 71,434 | 337,495 | `aabc7405` |
 | [`crowdsharp/slices`](../by-repo/crowdsharp__slices.md) | 66,285 | 95,637 | `9a9dc14e` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 65,283 | 138,695 | `8f925f38` |
 | [`willdguo/levine_hat_problem`](../by-repo/willdguo__levine_hat_problem.md) | 65,175 | 65,694 | `a63b72b5` |
 | [`Layr-Labs/evm.fast`](../by-repo/Layr-Labs__evm.fast.md) | 59,427 | 59,810 | `38e87f0c` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 59,126 | 125,647 | `174604de` |
 | [`reaganm99/China-Local-Law-in-Lean`](../by-repo/reaganm99__China-Local-Law-in-Lean.md) | 57,600 | 57,633 | `36895c3e` |
+| [`Sodelin/Research-Commons`](../by-repo/Sodelin__Research-Commons.md) | 53,371 | 61,235 | `cc7d68ba` |
 | [`firstpair/verifiedtalmud`](../by-repo/firstpair__verifiedtalmud.md) | 49,054 | 50,363 | `013feaff` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 35,118 | 43,854 | `1159bbba` |
 | [`Corrram/leanify`](../by-repo/Corrram__leanify.md) | 31,068 | 41,675 | `2490fcd3` |
@@ -28,31 +29,30 @@ Standalone paper modules classified by period/arXiv/journal identifier lacking n
 | [`AndrewVSutherland/alpoge-anon-claude`](../by-repo/AndrewVSutherland__alpoge-anon-claude.md) | 26,356 | 100,752 | `d4095ece` |
 | [`provables/sequencelib`](../by-repo/provables__sequencelib.md) | 25,890 | 25,905 | `dfb06c18` |
 | [`epoch-research/LeanOpenProblems-results`](../by-repo/epoch-research__LeanOpenProblems-results.md) | 25,320 | 90,786 | `92d87bf2` |
-| [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 25,156 | 30,732 | `b8813007` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
 | `cfsg` | 75,157 |
+| `research` | 69,159 |
 | `lean formalization` | 65,175 |
-| `submission` | 58,953 |
+| `submission` | 59,560 |
 | `LocalLaw` | 57,598 |
 | `VerifiedTalmud` | 49,049 |
-| `tests` | 36,000 |
-| `formalization` | 35,821 |
+| `tests` | 36,128 |
+| `formalization` | 35,830 |
 | `library` | 30,236 |
-| `projects` | 29,765 |
+| `projects` | 29,783 |
 | `studies` | 29,326 |
 | `runs` | 28,142 |
 | `_ports` | 25,997 |
 | `Sequencelib` | 25,881 |
-| `proofs` | 21,881 |
+| `proofs` | 22,272 |
 | `Proof` | 19,961 |
+| `NOTT` | 19,884 |
 | `openai` | 18,979 |
-| `formal` | 18,344 |
+| `formal` | 18,471 |
 | `lean-eval` | 18,069 |
-| `Certificates` | 17,995 |
-| `research` | 17,264 |
 
 ## Sample Indexed Modules
 

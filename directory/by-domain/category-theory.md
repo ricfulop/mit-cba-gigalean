@@ -2,8 +2,8 @@
 
 Categories, functors, monads, topoi, infinity-categories, and noncommutative geometry.
 
-- **Total Formal Files:** `109,919`
-- **Contributing Repositories:** `552`
+- **Total Formal Files:** `114,547`
+- **Contributing Repositories:** `574`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain category-theory`
 
 ## Contributing Repositories
@@ -16,25 +16,25 @@ Categories, functors, monads, topoi, infinity-categories, and noncommutative geo
 | [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | 5,990 | 64,216 | `d759079e` |
 | [`grwtsk/math`](../by-repo/grwtsk__math.md) | 5,069 | 78,648 | `6c564e59` |
 | [`formal-arithmetic-geometry/weil-conjectures`](../by-repo/formal-arithmetic-geometry__weil-conjectures.md) | 4,122 | 28,129 | `87f502c3` |
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 3,769 | 111,225 | `390dc8c5` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 3,818 | 112,816 | `16d63430` |
 | [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 3,525 | 506,739 | `48482e06` |
 | [`randogelist/attack-on-stokes`](../by-repo/randogelist__attack-on-stokes.md) | 2,542 | 43,068 | `974eedf7` |
 | [`Corrram/leanify`](../by-repo/Corrram__leanify.md) | 2,496 | 41,675 | `2490fcd3` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 2,197 | 116,469 | `97ec02d0` |
 | [`GrigoryEvko/FX`](../by-repo/GrigoryEvko__FX.md) | 1,904 | 5,663 | `e01b6e40` |
 | [`Xuanxuan-Zhao/MathGenome`](../by-repo/Xuanxuan-Zhao__MathGenome.md) | 1,798 | 47,895 | `fbaaf5b3` |
+| [`optpku/ReasLib`](../by-repo/optpku__ReasLib.md) | 1,783 | 14,955 | `7d0275b6` |
 | [`competemath/tengoku`](../by-repo/competemath__tengoku.md) | 1,736 | 48,770 | `21437882` |
-| [`lankp/Formalization-Project`](../by-repo/lankp__Formalization-Project.md) | 1,722 | 15,373 | `e6858ccc` |
-| [`latticedefect/rh-lean`](../by-repo/latticedefect__rh-lean.md) | 1,669 | 138,424 | `d73f1510` |
+| [`lankp/Formalization-Project`](../by-repo/lankp__Formalization-Project.md) | 1,722 | 15,373 | `5891dc18` |
+| [`latticedefect/rh-lean`](../by-repo/latticedefect__rh-lean.md) | 1,669 | 138,500 | `026f0108` |
 | [`alpha-squared-labs/Lean-Dimension-Growth`](../by-repo/alpha-squared-labs__Lean-Dimension-Growth.md) | 1,634 | 30,964 | `801ca897` |
 | [`1337isnot1337/alpoge-lean-deobfuscated`](../by-repo/1337isnot1337__alpoge-lean-deobfuscated.md) | 1,625 | 45,455 | `68903657` |
-| [`umpolungfish/ob3ect`](../by-repo/umpolungfish__ob3ect.md) | 1,387 | 1,821 | `b48a322c` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
 | `library` | 17,734 |
-| `CategoryTheory` | 10,180 |
+| `CategoryTheory` | 11,371 |
 | `CatLib` | 6,942 |
 | `StacksFrontier` | 5,874 |
 | `InfoGeometry` | 5,213 |
@@ -49,10 +49,10 @@ Categories, functors, monads, topoi, infinity-categories, and noncommutative geo
 | `CFSG` | 1,985 |
 | `lean-fx-3` | 1,904 |
 | `MathGenome` | 1,798 |
+| `ReasLib` | 1,783 |
 | `mathlib4` | 1,688 |
 | `DimensionGrowth` | 1,634 |
 | `Edition` | 1,625 |
-| `Ports` | 1,540 |
 
 ## Sample Indexed Modules
 

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/GoldenPhysicsProject/GPPVerify
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e20aee0ff2f9a0b0a66f53b82ec3ec3f407b1b87`
-- **Formal Proof Files:** `2,081` (out of `2,242` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `7743ddd9a1b48dcac1037987c9f6705b7d16e492`
+- **Formal Proof Files:** `2,086` (out of `2,247` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/GoldenPhysicsProject__GPPVerify.jsonl.gz` (29.4 KB)
-- **Upstream Git Size:** `16.63 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T01:03:25Z`
+- **Upstream Git Size:** `17.04 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T05:50:01Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch GoldenPhysicsProject/GPPVerify --dest .cache/c
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`number-theory`](../by-domain/number-theory.md) | 1,294 |
+| [`number-theory`](../by-domain/number-theory.md) | 1,299 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 703 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 25 |
 | [`analysis`](../by-domain/analysis.md) | 21 |
@@ -35,7 +35,7 @@ python3 scripts/gigalean.py fetch GoldenPhysicsProject/GPPVerify --dest .cache/c
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `number-theory` | `GppVerify` | 1,294 |
+| `number-theory` | `GppVerify` | 1,299 |
 | `theoretical-physics-quantum-gravity` | `GppVerify` | 696 |
 | `tensors-ml-gpu` | `GppVerify` | 25 |
 | `analysis` | `GppVerify` | 21 |
@@ -53,21 +53,21 @@ python3 scripts/gigalean.py fetch GoldenPhysicsProject/GPPVerify --dest .cache/c
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`GppVerify/QuantumFieldTheory/FiniteLatticeGap.lean`](https://github.com/GoldenPhysicsProject/GPPVerify/blob/e20aee0ff2f9a0b0a66f53b82ec3ec3f407b1b87/GppVerify/QuantumFieldTheory/FiniteLatticeGap.lean)
-- `algebra`: [`GppVerify/StandardModel/DiagonalPairObservableAlgebra.lean`](https://github.com/GoldenPhysicsProject/GPPVerify/blob/e20aee0ff2f9a0b0a66f53b82ec3ec3f407b1b87/GppVerify/StandardModel/DiagonalPairObservableAlgebra.lean)
-- `algebra`: [`GppVerify/Upstream/RatAdeleRingEquiv.lean`](https://github.com/GoldenPhysicsProject/GPPVerify/blob/e20aee0ff2f9a0b0a66f53b82ec3ec3f407b1b87/GppVerify/Upstream/RatAdeleRingEquiv.lean)
-- `analysis`: [`GppVerify/Analysis/CompactModeSewing.lean`](https://github.com/GoldenPhysicsProject/GPPVerify/blob/e20aee0ff2f9a0b0a66f53b82ec3ec3f407b1b87/GppVerify/Analysis/CompactModeSewing.lean)
-- `analysis`: [`GppVerify/Analysis/FourierPlancherelPointwise.lean`](https://github.com/GoldenPhysicsProject/GPPVerify/blob/e20aee0ff2f9a0b0a66f53b82ec3ec3f407b1b87/GppVerify/Analysis/FourierPlancherelPointwise.lean)
-- `analysis`: [`GppVerify/Analysis/GaussianSelfDualCentre.lean`](https://github.com/GoldenPhysicsProject/GPPVerify/blob/e20aee0ff2f9a0b0a66f53b82ec3ec3f407b1b87/GppVerify/Analysis/GaussianSelfDualCentre.lean)
-- `combinatorics`: [`GppVerify/StandardModel/FroggattNielsenLattice.lean`](https://github.com/GoldenPhysicsProject/GPPVerify/blob/e20aee0ff2f9a0b0a66f53b82ec3ec3f407b1b87/GppVerify/StandardModel/FroggattNielsenLattice.lean)
-- `geometry-topology`: [`GppVerify/StandardModel/TetradMetricOrderParameter.lean`](https://github.com/GoldenPhysicsProject/GPPVerify/blob/e20aee0ff2f9a0b0a66f53b82ec3ec3f407b1b87/GppVerify/StandardModel/TetradMetricOrderParameter.lean)
-- `geometry-topology`: [`GppVerify/StandardModel/WeylInvariantPhysicalMetric.lean`](https://github.com/GoldenPhysicsProject/GPPVerify/blob/e20aee0ff2f9a0b0a66f53b82ec3ec3f407b1b87/GppVerify/StandardModel/WeylInvariantPhysicalMetric.lean)
-- `geometry-topology`: [`GppVerify/StringTheory/AffineInvolutionLogScale.lean`](https://github.com/GoldenPhysicsProject/GPPVerify/blob/e20aee0ff2f9a0b0a66f53b82ec3ec3f407b1b87/GppVerify/StringTheory/AffineInvolutionLogScale.lean)
-- `langlands-automorphic`: [`GppVerify/RiemannHypothesis/SatakeTwoPointNoGo.lean`](https://github.com/GoldenPhysicsProject/GPPVerify/blob/e20aee0ff2f9a0b0a66f53b82ec3ec3f407b1b87/GppVerify/RiemannHypothesis/SatakeTwoPointNoGo.lean)
-- `linear-representation`: [`GppVerify/CelestialHolography/ContactCliffordWeylBridge.lean`](https://github.com/GoldenPhysicsProject/GPPVerify/blob/e20aee0ff2f9a0b0a66f53b82ec3ec3f407b1b87/GppVerify/CelestialHolography/ContactCliffordWeylBridge.lean)
-- `linear-representation`: [`GppVerify/CelestialHolography/SpinCenterRepresentationParity.lean`](https://github.com/GoldenPhysicsProject/GPPVerify/blob/e20aee0ff2f9a0b0a66f53b82ec3ec3f407b1b87/GppVerify/CelestialHolography/SpinCenterRepresentationParity.lean)
-- `linear-representation`: [`GppVerify/NoGo/ConfluentStieltjesGram.lean`](https://github.com/GoldenPhysicsProject/GPPVerify/blob/e20aee0ff2f9a0b0a66f53b82ec3ec3f407b1b87/GppVerify/NoGo/ConfluentStieltjesGram.lean)
-- `measure-dynamics`: [`GppVerify/StandardModel/ChargedKahlerDynamicalSign.lean`](https://github.com/GoldenPhysicsProject/GPPVerify/blob/e20aee0ff2f9a0b0a66f53b82ec3ec3f407b1b87/GppVerify/StandardModel/ChargedKahlerDynamicalSign.lean)
-- `number-theory`: [`GppVerify/CelestialHolography/ArithmeticPrimeFactorMap.lean`](https://github.com/GoldenPhysicsProject/GPPVerify/blob/e20aee0ff2f9a0b0a66f53b82ec3ec3f407b1b87/GppVerify/CelestialHolography/ArithmeticPrimeFactorMap.lean)
-- `number-theory`: [`GppVerify/CelestialHolography/ArithmeticPrimeLocalOS.lean`](https://github.com/GoldenPhysicsProject/GPPVerify/blob/e20aee0ff2f9a0b0a66f53b82ec3ec3f407b1b87/GppVerify/CelestialHolography/ArithmeticPrimeLocalOS.lean)
-- `number-theory`: [`GppVerify/CelestialHolography/ArithmeticPrimeWaveParticle.lean`](https://github.com/GoldenPhysicsProject/GPPVerify/blob/e20aee0ff2f9a0b0a66f53b82ec3ec3f407b1b87/GppVerify/CelestialHolography/ArithmeticPrimeWaveParticle.lean)
+- `algebra`: [`GppVerify/QuantumFieldTheory/FiniteLatticeGap.lean`](https://github.com/GoldenPhysicsProject/GPPVerify/blob/7743ddd9a1b48dcac1037987c9f6705b7d16e492/GppVerify/QuantumFieldTheory/FiniteLatticeGap.lean)
+- `algebra`: [`GppVerify/StandardModel/DiagonalPairObservableAlgebra.lean`](https://github.com/GoldenPhysicsProject/GPPVerify/blob/7743ddd9a1b48dcac1037987c9f6705b7d16e492/GppVerify/StandardModel/DiagonalPairObservableAlgebra.lean)
+- `algebra`: [`GppVerify/Upstream/RatAdeleRingEquiv.lean`](https://github.com/GoldenPhysicsProject/GPPVerify/blob/7743ddd9a1b48dcac1037987c9f6705b7d16e492/GppVerify/Upstream/RatAdeleRingEquiv.lean)
+- `analysis`: [`GppVerify/Analysis/CompactModeSewing.lean`](https://github.com/GoldenPhysicsProject/GPPVerify/blob/7743ddd9a1b48dcac1037987c9f6705b7d16e492/GppVerify/Analysis/CompactModeSewing.lean)
+- `analysis`: [`GppVerify/Analysis/FourierPlancherelPointwise.lean`](https://github.com/GoldenPhysicsProject/GPPVerify/blob/7743ddd9a1b48dcac1037987c9f6705b7d16e492/GppVerify/Analysis/FourierPlancherelPointwise.lean)
+- `analysis`: [`GppVerify/Analysis/GaussianSelfDualCentre.lean`](https://github.com/GoldenPhysicsProject/GPPVerify/blob/7743ddd9a1b48dcac1037987c9f6705b7d16e492/GppVerify/Analysis/GaussianSelfDualCentre.lean)
+- `combinatorics`: [`GppVerify/StandardModel/FroggattNielsenLattice.lean`](https://github.com/GoldenPhysicsProject/GPPVerify/blob/7743ddd9a1b48dcac1037987c9f6705b7d16e492/GppVerify/StandardModel/FroggattNielsenLattice.lean)
+- `geometry-topology`: [`GppVerify/StandardModel/TetradMetricOrderParameter.lean`](https://github.com/GoldenPhysicsProject/GPPVerify/blob/7743ddd9a1b48dcac1037987c9f6705b7d16e492/GppVerify/StandardModel/TetradMetricOrderParameter.lean)
+- `geometry-topology`: [`GppVerify/StandardModel/WeylInvariantPhysicalMetric.lean`](https://github.com/GoldenPhysicsProject/GPPVerify/blob/7743ddd9a1b48dcac1037987c9f6705b7d16e492/GppVerify/StandardModel/WeylInvariantPhysicalMetric.lean)
+- `geometry-topology`: [`GppVerify/StringTheory/AffineInvolutionLogScale.lean`](https://github.com/GoldenPhysicsProject/GPPVerify/blob/7743ddd9a1b48dcac1037987c9f6705b7d16e492/GppVerify/StringTheory/AffineInvolutionLogScale.lean)
+- `langlands-automorphic`: [`GppVerify/RiemannHypothesis/SatakeTwoPointNoGo.lean`](https://github.com/GoldenPhysicsProject/GPPVerify/blob/7743ddd9a1b48dcac1037987c9f6705b7d16e492/GppVerify/RiemannHypothesis/SatakeTwoPointNoGo.lean)
+- `linear-representation`: [`GppVerify/CelestialHolography/ContactCliffordWeylBridge.lean`](https://github.com/GoldenPhysicsProject/GPPVerify/blob/7743ddd9a1b48dcac1037987c9f6705b7d16e492/GppVerify/CelestialHolography/ContactCliffordWeylBridge.lean)
+- `linear-representation`: [`GppVerify/CelestialHolography/SpinCenterRepresentationParity.lean`](https://github.com/GoldenPhysicsProject/GPPVerify/blob/7743ddd9a1b48dcac1037987c9f6705b7d16e492/GppVerify/CelestialHolography/SpinCenterRepresentationParity.lean)
+- `linear-representation`: [`GppVerify/NoGo/ConfluentStieltjesGram.lean`](https://github.com/GoldenPhysicsProject/GPPVerify/blob/7743ddd9a1b48dcac1037987c9f6705b7d16e492/GppVerify/NoGo/ConfluentStieltjesGram.lean)
+- `measure-dynamics`: [`GppVerify/StandardModel/ChargedKahlerDynamicalSign.lean`](https://github.com/GoldenPhysicsProject/GPPVerify/blob/7743ddd9a1b48dcac1037987c9f6705b7d16e492/GppVerify/StandardModel/ChargedKahlerDynamicalSign.lean)
+- `number-theory`: [`GppVerify/CelestialHolography/ArithmeticPrimeFactorMap.lean`](https://github.com/GoldenPhysicsProject/GPPVerify/blob/7743ddd9a1b48dcac1037987c9f6705b7d16e492/GppVerify/CelestialHolography/ArithmeticPrimeFactorMap.lean)
+- `number-theory`: [`GppVerify/CelestialHolography/ArithmeticPrimeLocalOS.lean`](https://github.com/GoldenPhysicsProject/GPPVerify/blob/7743ddd9a1b48dcac1037987c9f6705b7d16e492/GppVerify/CelestialHolography/ArithmeticPrimeLocalOS.lean)
+- `number-theory`: [`GppVerify/CelestialHolography/ArithmeticPrimeWaveParticle.lean`](https://github.com/GoldenPhysicsProject/GPPVerify/blob/7743ddd9a1b48dcac1037987c9f6705b7d16e492/GppVerify/CelestialHolography/ArithmeticPrimeWaveParticle.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `b9816ed75dd3c2f094003e977adcc1fd36d4f7e0`
 - **Formal Proof Files:** `575` (out of `787` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cheolminkimresearch86__half-lattice-rigidity.jsonl.gz` (6.6 KB)
-- **Upstream Git Size:** `26.27 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `26.28 MB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T00:19:16Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Half-Lattice Rigidity and a Stability Criterion for the Zeros of the Riemann Zeta Function.
 

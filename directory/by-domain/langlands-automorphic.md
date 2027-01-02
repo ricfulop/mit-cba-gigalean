@@ -2,38 +2,38 @@
 
 Langlands reciprocity and functoriality, automorphic forms and representations, Shimura varieties, p-adic modular forms, Galois representations, and anabelian geometry.
 
-- **Total Formal Files:** `344,738`
-- **Contributing Repositories:** `96`
+- **Total Formal Files:** `345,714`
+- **Contributing Repositories:** `105`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain langlands-automorphic`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 138,258 | 138,258 | `ef69e241` |
+| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 138,495 | 138,495 | `4823fa06` |
 | [`constantterm/gln`](../by-repo/constantterm__gln.md) | 129,497 | 129,497 | `9924a353` |
 | [`dan-blank/gln-compact`](../by-repo/dan-blank__gln-compact.md) | 40,144 | 87,467 | `5e84f115` |
 | [`formal-math-library/quantum-topology`](../by-repo/formal-math-library__quantum-topology.md) | 17,031 | 356,344 | `cc485809` |
 | [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 8,002 | 506,739 | `48482e06` |
 | [`kdwong/ABPTV`](../by-repo/kdwong__ABPTV.md) | 3,160 | 3,160 | `3447f7ae` |
 | [`n-yamaguchi-0729/NYLL`](../by-repo/n-yamaguchi-0729__NYLL.md) | 2,545 | 21,963 | `5e626201` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,175 | 125,647 | `174604de` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,175 | 138,695 | `8f925f38` |
 | [`michael-haufschild-gib/hgt`](../by-repo/michael-haufschild-gib__hgt.md) | 883 | 82,914 | `317c0011` |
-| [`latticedefect/rh-lean`](../by-repo/latticedefect__rh-lean.md) | 717 | 138,424 | `d73f1510` |
+| [`latticedefect/rh-lean`](../by-repo/latticedefect__rh-lean.md) | 717 | 138,500 | `026f0108` |
+| [`mattrobball/cubic-fourfold`](../by-repo/mattrobball__cubic-fourfold.md) | 612 | 38,567 | `64b0d096` |
 | [`Deicyde/Langlands`](../by-repo/Deicyde__Langlands.md) | 604 | 604 | `f87adee1` |
 | [`competemath/tengoku`](../by-repo/competemath__tengoku.md) | 523 | 48,770 | `21437882` |
 | [`randogelist/attack-on-stokes`](../by-repo/randogelist__attack-on-stokes.md) | 504 | 43,068 | `974eedf7` |
-| [`math-proof/lemma`](../by-repo/math-proof__lemma.md) | 268 | 73,090 | `fb83c279` |
+| [`math-proof/lemma`](../by-repo/math-proof__lemma.md) | 268 | 73,165 | `6af39523` |
 | [`sthubbar/goldbach-lean`](../by-repo/sthubbar__goldbach-lean.md) | 149 | 6,940 | `e054e890` |
+| [`CBirkbeck/tauceti-explorer`](../by-repo/CBirkbeck__tauceti-explorer.md) | 113 | 977 | `ee32b221` |
 | [`error-wtf/beweise`](../by-repo/error-wtf__beweise.md) | 100 | 2,676 | `fb12cdfa` |
-| [`dbccpage/omega_codex`](../by-repo/dbccpage__omega_codex.md) | 95 | 359,953 | `7c5829a8` |
+| [`dbccpage/omega_codex`](../by-repo/dbccpage__omega_codex.md) | 95 | 360,047 | `6f7054f2` |
 | [`alpha-squared-labs/Lean-Dimension-Growth`](../by-repo/alpha-squared-labs__Lean-Dimension-Growth.md) | 68 | 30,964 | `801ca897` |
-| [`ProjectDXAI/math`](../by-repo/ProjectDXAI__math.md) | 65 | 494 | `8aa25ae7` |
-| [`sthubbar/lean-lab-ci`](../by-repo/sthubbar__lean-lab-ci.md) | 65 | 15,481 | `96d2ee78` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `Langlands` | 103,590 |
+| `Langlands` | 103,827 |
 | `AnabelianGeometry` | 66,059 |
 | `GaussianModel` | 28,175 |
 | `external` | 26,796 |

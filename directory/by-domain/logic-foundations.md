@@ -2,8 +2,8 @@
 
 Mathematical logic, proof theory, computability theory, ZFC sets, and model theory.
 
-- **Total Formal Files:** `112,700`
-- **Contributing Repositories:** `738`
+- **Total Formal Files:** `114,281`
+- **Contributing Repositories:** `765`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain logic-foundations`
 
 ## Contributing Repositories
@@ -27,8 +27,8 @@ Mathematical logic, proof theory, computability theory, ZFC sets, and model theo
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 926 | 116,469 | `97ec02d0` |
 | [`Mira-Cult/math`](../by-repo/Mira-Cult__math.md) | 903 | 23,275 | `585965d0` |
 | [`cameronfreer/vaught-conjecture-palomar`](../by-repo/cameronfreer__vaught-conjecture-palomar.md) | 860 | 915 | `c69ad137` |
+| [`moritzbrantner/formal-logos`](../by-repo/moritzbrantner__formal-logos.md) | 765 | 4,878 | `997f16e4` |
 | [`JosephKeir/QML`](../by-repo/JosephKeir__QML.md) | 695 | 707 | `017b63e9` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 650 | 125,647 | `174604de` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -41,18 +41,18 @@ Mathematical logic, proof theory, computability theory, ZFC sets, and model theo
 | `GRWTSK` | 3,961 |
 | `ConstructibleBridge` | 2,228 |
 | `MathGenome` | 1,854 |
-| `SetTheory` | 1,734 |
-| `Logic` | 1,555 |
+| `SetTheory` | 1,792 |
+| `Logic` | 1,602 |
 | `Forcing` | 1,091 |
 | `library` | 994 |
 | `OpenTuring` | 990 |
 | `formal-papers` | 982 |
 | `notes` | 913 |
-| `ModelTheory` | 854 |
+| `ModelTheory` | 888 |
 | `MeyerGeneralProblem` | 834 |
+| `TruthCore` | 763 |
 | `VaughtConjecture` | 729 |
 | `QML` | 690 |
-| `FormalSystem` | 665 |
 
 ## Sample Indexed Modules
 

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `2bf607ad2121091e1481b32c45376016a7a22d51`
 - **Formal Proof Files:** `2,078` (out of `6,039` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/neopunisher__texas-law-lean.jsonl.gz` (33.1 KB)
-- **Upstream Git Size:** `120.47 MB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `120.48 MB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T01:08:13Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

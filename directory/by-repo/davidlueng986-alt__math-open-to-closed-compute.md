@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/davidlueng986-alt/math-open-to-closed-compute
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1557becb6052ab4ae4e8bcb139e89b035e4ef7bd`
-- **Formal Proof Files:** `332` (out of `1,695` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `fdae15b00657b0e52086fda531379cbeb4e98353`
+- **Formal Proof Files:** `332` (out of `1,697` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/davidlueng986-alt__math-open-to-closed-compute.jsonl.gz` (6.6 KB)
-- **Upstream Git Size:** `40.92 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.14.0` | **Last Pushed:** `2027-01-02T00:46:09Z`
+- **Upstream Git Size:** `40.98 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.14.0` | **Last Pushed:** `2027-01-02T05:47:49Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -45,21 +45,21 @@ python3 scripts/gigalean.py fetch davidlueng986-alt/math-open-to-closed-compute 
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`jobs/erdos64-wave23-batch/Wave23Agent3Torus3Ring.lean`](https://github.com/davidlueng986-alt/math-open-to-closed-compute/blob/1557becb6052ab4ae4e8bcb139e89b035e4ef7bd/jobs/erdos64-wave23-batch/Wave23Agent3Torus3Ring.lean)
-- `analysis`: [`jobs/erdos25-dag-proof-wave-20261127/AffineResidues.lean`](https://github.com/davidlueng986-alt/math-open-to-closed-compute/blob/1557becb6052ab4ae4e8bcb139e89b035e4ef7bd/jobs/erdos25-dag-proof-wave-20261127/AffineResidues.lean)
-- `analysis`: [`jobs/erdos25-dag-proof-wave-20261127/BoundedGcdSignature.lean`](https://github.com/davidlueng986-alt/math-open-to-closed-compute/blob/1557becb6052ab4ae4e8bcb139e89b035e4ef7bd/jobs/erdos25-dag-proof-wave-20261127/BoundedGcdSignature.lean)
-- `analysis`: [`jobs/erdos25-dag-proof-wave-20261127/BoundedQuotient.lean`](https://github.com/davidlueng986-alt/math-open-to-closed-compute/blob/1557becb6052ab4ae4e8bcb139e89b035e4ef7bd/jobs/erdos25-dag-proof-wave-20261127/BoundedQuotient.lean)
-- `category-theory`: [`jobs/erdos64-wave10-agent4-lean/Wave10Agent4NormalAbelian.lean`](https://github.com/davidlueng986-alt/math-open-to-closed-compute/blob/1557becb6052ab4ae4e8bcb139e89b035e4ef7bd/jobs/erdos64-wave10-agent4-lean/Wave10Agent4NormalAbelian.lean)
-- `category-theory`: [`jobs/erdos64-wave9-agent8-lean/Wave9Agent8Index2AbelianCayley.lean`](https://github.com/davidlueng986-alt/math-open-to-closed-compute/blob/1557becb6052ab4ae4e8bcb139e89b035e4ef7bd/jobs/erdos64-wave9-agent8-lean/Wave9Agent8Index2AbelianCayley.lean)
-- `combinatorics`: [`jobs/erdos-64-lean-descent/Descent.lean`](https://github.com/davidlueng986-alt/math-open-to-closed-compute/blob/1557becb6052ab4ae4e8bcb139e89b035e4ef7bd/jobs/erdos-64-lean-descent/Descent.lean)
-- `combinatorics`: [`jobs/erdos-64-lean-factor/Pentagon.lean`](https://github.com/davidlueng986-alt/math-open-to-closed-compute/blob/1557becb6052ab4ae4e8bcb139e89b035e4ef7bd/jobs/erdos-64-lean-factor/Pentagon.lean)
-- `combinatorics`: [`jobs/erdos-64-lean-shadow/Shadow.lean`](https://github.com/davidlueng986-alt/math-open-to-closed-compute/blob/1557becb6052ab4ae4e8bcb139e89b035e4ef7bd/jobs/erdos-64-lean-shadow/Shadow.lean)
-- `computer-science-verification`: [`jobs/erdos64-global-compression/Compression.lean`](https://github.com/davidlueng986-alt/math-open-to-closed-compute/blob/1557becb6052ab4ae4e8bcb139e89b035e4ef7bd/jobs/erdos64-global-compression/Compression.lean)
-- `formalized-papers-general`: [`jobs/abc-orbit-verify/OrbitMass.lean`](https://github.com/davidlueng986-alt/math-open-to-closed-compute/blob/1557becb6052ab4ae4e8bcb139e89b035e4ef7bd/jobs/abc-orbit-verify/OrbitMass.lean)
-- `formalized-papers-general`: [`jobs/abc-w4-exp1/RootEquivalenceAndBarriers.lean`](https://github.com/davidlueng986-alt/math-open-to-closed-compute/blob/1557becb6052ab4ae4e8bcb139e89b035e4ef7bd/jobs/abc-w4-exp1/RootEquivalenceAndBarriers.lean)
-- `formalized-papers-general`: [`jobs/abc-wave1-agent6-lean/Structural.lean`](https://github.com/davidlueng986-alt/math-open-to-closed-compute/blob/1557becb6052ab4ae4e8bcb139e89b035e4ef7bd/jobs/abc-wave1-agent6-lean/Structural.lean)
-- `logic-foundations`: [`jobs/erdos64-wave3-agent1-structural/PathCycleForcing.lean`](https://github.com/davidlueng986-alt/math-open-to-closed-compute/blob/1557becb6052ab4ae4e8bcb139e89b035e4ef7bd/jobs/erdos64-wave3-agent1-structural/PathCycleForcing.lean)
-- `logic-foundations`: [`jobs/erdos64-wave3-agent6-structural/P3AndDefectForcing.lean`](https://github.com/davidlueng986-alt/math-open-to-closed-compute/blob/1557becb6052ab4ae4e8bcb139e89b035e4ef7bd/jobs/erdos64-wave3-agent6-structural/P3AndDefectForcing.lean)
-- `logic-foundations`: [`jobs/erdos64-wave7-agent6-cycle-interval/Wave7Agent6CycleIntervalForcing.lean`](https://github.com/davidlueng986-alt/math-open-to-closed-compute/blob/1557becb6052ab4ae4e8bcb139e89b035e4ef7bd/jobs/erdos64-wave7-agent6-cycle-interval/Wave7Agent6CycleIntervalForcing.lean)
-- `number-theory`: [`jobs/abc-wave3-agent4-lean/FermatSquareArea.lean`](https://github.com/davidlueng986-alt/math-open-to-closed-compute/blob/1557becb6052ab4ae4e8bcb139e89b035e4ef7bd/jobs/abc-wave3-agent4-lean/FermatSquareArea.lean)
-- `number-theory`: [`jobs/abc-wave3-agent6-audit/snapshot/research/ABC/wave3_agent4/FermatSquareArea.lean`](https://github.com/davidlueng986-alt/math-open-to-closed-compute/blob/1557becb6052ab4ae4e8bcb139e89b035e4ef7bd/jobs/abc-wave3-agent6-audit/snapshot/research/ABC/wave3_agent4/FermatSquareArea.lean)
+- `algebra`: [`jobs/erdos64-wave23-batch/Wave23Agent3Torus3Ring.lean`](https://github.com/davidlueng986-alt/math-open-to-closed-compute/blob/fdae15b00657b0e52086fda531379cbeb4e98353/jobs/erdos64-wave23-batch/Wave23Agent3Torus3Ring.lean)
+- `analysis`: [`jobs/erdos25-dag-proof-wave-20261127/AffineResidues.lean`](https://github.com/davidlueng986-alt/math-open-to-closed-compute/blob/fdae15b00657b0e52086fda531379cbeb4e98353/jobs/erdos25-dag-proof-wave-20261127/AffineResidues.lean)
+- `analysis`: [`jobs/erdos25-dag-proof-wave-20261127/BoundedGcdSignature.lean`](https://github.com/davidlueng986-alt/math-open-to-closed-compute/blob/fdae15b00657b0e52086fda531379cbeb4e98353/jobs/erdos25-dag-proof-wave-20261127/BoundedGcdSignature.lean)
+- `analysis`: [`jobs/erdos25-dag-proof-wave-20261127/BoundedQuotient.lean`](https://github.com/davidlueng986-alt/math-open-to-closed-compute/blob/fdae15b00657b0e52086fda531379cbeb4e98353/jobs/erdos25-dag-proof-wave-20261127/BoundedQuotient.lean)
+- `category-theory`: [`jobs/erdos64-wave10-agent4-lean/Wave10Agent4NormalAbelian.lean`](https://github.com/davidlueng986-alt/math-open-to-closed-compute/blob/fdae15b00657b0e52086fda531379cbeb4e98353/jobs/erdos64-wave10-agent4-lean/Wave10Agent4NormalAbelian.lean)
+- `category-theory`: [`jobs/erdos64-wave9-agent8-lean/Wave9Agent8Index2AbelianCayley.lean`](https://github.com/davidlueng986-alt/math-open-to-closed-compute/blob/fdae15b00657b0e52086fda531379cbeb4e98353/jobs/erdos64-wave9-agent8-lean/Wave9Agent8Index2AbelianCayley.lean)
+- `combinatorics`: [`jobs/erdos-64-lean-descent/Descent.lean`](https://github.com/davidlueng986-alt/math-open-to-closed-compute/blob/fdae15b00657b0e52086fda531379cbeb4e98353/jobs/erdos-64-lean-descent/Descent.lean)
+- `combinatorics`: [`jobs/erdos-64-lean-factor/Pentagon.lean`](https://github.com/davidlueng986-alt/math-open-to-closed-compute/blob/fdae15b00657b0e52086fda531379cbeb4e98353/jobs/erdos-64-lean-factor/Pentagon.lean)
+- `combinatorics`: [`jobs/erdos-64-lean-shadow/Shadow.lean`](https://github.com/davidlueng986-alt/math-open-to-closed-compute/blob/fdae15b00657b0e52086fda531379cbeb4e98353/jobs/erdos-64-lean-shadow/Shadow.lean)
+- `computer-science-verification`: [`jobs/erdos64-global-compression/Compression.lean`](https://github.com/davidlueng986-alt/math-open-to-closed-compute/blob/fdae15b00657b0e52086fda531379cbeb4e98353/jobs/erdos64-global-compression/Compression.lean)
+- `formalized-papers-general`: [`jobs/abc-orbit-verify/OrbitMass.lean`](https://github.com/davidlueng986-alt/math-open-to-closed-compute/blob/fdae15b00657b0e52086fda531379cbeb4e98353/jobs/abc-orbit-verify/OrbitMass.lean)
+- `formalized-papers-general`: [`jobs/abc-w4-exp1/RootEquivalenceAndBarriers.lean`](https://github.com/davidlueng986-alt/math-open-to-closed-compute/blob/fdae15b00657b0e52086fda531379cbeb4e98353/jobs/abc-w4-exp1/RootEquivalenceAndBarriers.lean)
+- `formalized-papers-general`: [`jobs/abc-wave1-agent6-lean/Structural.lean`](https://github.com/davidlueng986-alt/math-open-to-closed-compute/blob/fdae15b00657b0e52086fda531379cbeb4e98353/jobs/abc-wave1-agent6-lean/Structural.lean)
+- `logic-foundations`: [`jobs/erdos64-wave3-agent1-structural/PathCycleForcing.lean`](https://github.com/davidlueng986-alt/math-open-to-closed-compute/blob/fdae15b00657b0e52086fda531379cbeb4e98353/jobs/erdos64-wave3-agent1-structural/PathCycleForcing.lean)
+- `logic-foundations`: [`jobs/erdos64-wave3-agent6-structural/P3AndDefectForcing.lean`](https://github.com/davidlueng986-alt/math-open-to-closed-compute/blob/fdae15b00657b0e52086fda531379cbeb4e98353/jobs/erdos64-wave3-agent6-structural/P3AndDefectForcing.lean)
+- `logic-foundations`: [`jobs/erdos64-wave7-agent6-cycle-interval/Wave7Agent6CycleIntervalForcing.lean`](https://github.com/davidlueng986-alt/math-open-to-closed-compute/blob/fdae15b00657b0e52086fda531379cbeb4e98353/jobs/erdos64-wave7-agent6-cycle-interval/Wave7Agent6CycleIntervalForcing.lean)
+- `number-theory`: [`jobs/abc-wave3-agent4-lean/FermatSquareArea.lean`](https://github.com/davidlueng986-alt/math-open-to-closed-compute/blob/fdae15b00657b0e52086fda531379cbeb4e98353/jobs/abc-wave3-agent4-lean/FermatSquareArea.lean)
+- `number-theory`: [`jobs/abc-wave3-agent6-audit/snapshot/research/ABC/wave3_agent4/FermatSquareArea.lean`](https://github.com/davidlueng986-alt/math-open-to-closed-compute/blob/fdae15b00657b0e52086fda531379cbeb4e98353/jobs/abc-wave3-agent6-audit/snapshot/research/ABC/wave3_agent4/FermatSquareArea.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/westurner/sustainablefactory
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9cd1df64b281395c8592d406f7362d0ab779073b`
+- **Pinned Commit (`main`):** `541030c338f656c41e15c5d59c29a2e86afc5293`
 - **Formal Proof Files:** `154` (out of `2,180` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/westurner__sustainablefactory.jsonl.gz` (2.6 KB)
-- **Upstream Git Size:** `294.36 MB` | **Stars:** `2` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-29T05:55:03Z`
+- **Upstream Git Size:** `311.42 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T04:49:05Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -53,21 +53,21 @@ python3 scripts/gigalean.py fetch westurner/sustainablefactory --dest .cache/che
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`src/signals/Signals/LayerGroups.lean`](https://github.com/westurner/sustainablefactory/blob/9cd1df64b281395c8592d406f7362d0ab779073b/src/signals/Signals/LayerGroups.lean)
-- `algebra`: [`src/signals/Signals/SatoGrassmannian/TraceIdealInstance.lean`](https://github.com/westurner/sustainablefactory/blob/9cd1df64b281395c8592d406f7362d0ab779073b/src/signals/Signals/SatoGrassmannian/TraceIdealInstance.lean)
-- `analysis`: [`src/signals/Signals/NavierStokes.lean`](https://github.com/westurner/sustainablefactory/blob/9cd1df64b281395c8592d406f7362d0ab779073b/src/signals/Signals/NavierStokes.lean)
-- `analysis`: [`src/signals/Signals/NavierStokes/Compressible.lean`](https://github.com/westurner/sustainablefactory/blob/9cd1df64b281395c8592d406f7362d0ab779073b/src/signals/Signals/NavierStokes/Compressible.lean)
-- `analysis`: [`src/signals/Signals/NavierStokes/Incompressible.lean`](https://github.com/westurner/sustainablefactory/blob/9cd1df64b281395c8592d406f7362d0ab779073b/src/signals/Signals/NavierStokes/Incompressible.lean)
-- `computer-science-verification`: [`src/signals/Signals/ProtocolZ8.lean`](https://github.com/westurner/sustainablefactory/blob/9cd1df64b281395c8592d406f7362d0ab779073b/src/signals/Signals/ProtocolZ8.lean)
-- `formalized-papers-general`: [`src/signals/Signals.lean`](https://github.com/westurner/sustainablefactory/blob/9cd1df64b281395c8592d406f7362d0ab779073b/src/signals/Signals.lean)
-- `formalized-papers-general`: [`src/signals/Signals/ATSC.lean`](https://github.com/westurner/sustainablefactory/blob/9cd1df64b281395c8592d406f7362d0ab779073b/src/signals/Signals/ATSC.lean)
-- `formalized-papers-general`: [`src/signals/Signals/ATSC/KleinQuadric.lean`](https://github.com/westurner/sustainablefactory/blob/9cd1df64b281395c8592d406f7362d0ab779073b/src/signals/Signals/ATSC/KleinQuadric.lean)
-- `geometry-topology`: [`src/signals/Signals/DissipativeSymplectic.lean`](https://github.com/westurner/sustainablefactory/blob/9cd1df64b281395c8592d406f7362d0ab779073b/src/signals/Signals/DissipativeSymplectic.lean)
-- `hardware-circuits-zk`: [`src/signals/Signals/GrassmannianCircuitSim.lean`](https://github.com/westurner/sustainablefactory/blob/9cd1df64b281395c8592d406f7362d0ab779073b/src/signals/Signals/GrassmannianCircuitSim.lean)
-- `information-game-theory`: [`src/signals/Signals/OptionGame.lean`](https://github.com/westurner/sustainablefactory/blob/9cd1df64b281395c8592d406f7362d0ab779073b/src/signals/Signals/OptionGame.lean)
-- `langlands-automorphic`: [`src/signals/Signals/SatoGrassmannian/AutomorphicGLNWeil.lean`](https://github.com/westurner/sustainablefactory/blob/9cd1df64b281395c8592d406f7362d0ab779073b/src/signals/Signals/SatoGrassmannian/AutomorphicGLNWeil.lean)
-- `number-theory`: [`src/signals/Signals/RiemannSpectral.lean`](https://github.com/westurner/sustainablefactory/blob/9cd1df64b281395c8592d406f7362d0ab779073b/src/signals/Signals/RiemannSpectral.lean)
-- `number-theory`: [`src/signals/Signals/SatoGrassmannian/RiemannSpectralBridge.lean`](https://github.com/westurner/sustainablefactory/blob/9cd1df64b281395c8592d406f7362d0ab779073b/src/signals/Signals/SatoGrassmannian/RiemannSpectralBridge.lean)
-- `optimization-numerical`: [`src/signals/Signals/NashEquilibrium.lean`](https://github.com/westurner/sustainablefactory/blob/9cd1df64b281395c8592d406f7362d0ab779073b/src/signals/Signals/NashEquilibrium.lean)
-- `optimization-numerical`: [`src/signals/Signals/Quadrature.lean`](https://github.com/westurner/sustainablefactory/blob/9cd1df64b281395c8592d406f7362d0ab779073b/src/signals/Signals/Quadrature.lean)
-- `probability-statistics`: [`src/signals/Signals/SatoGrassmannian/WeilGaussianL1.lean`](https://github.com/westurner/sustainablefactory/blob/9cd1df64b281395c8592d406f7362d0ab779073b/src/signals/Signals/SatoGrassmannian/WeilGaussianL1.lean)
+- `algebra`: [`src/signals/Signals/LayerGroups.lean`](https://github.com/westurner/sustainablefactory/blob/541030c338f656c41e15c5d59c29a2e86afc5293/src/signals/Signals/LayerGroups.lean)
+- `algebra`: [`src/signals/Signals/SatoGrassmannian/TraceIdealInstance.lean`](https://github.com/westurner/sustainablefactory/blob/541030c338f656c41e15c5d59c29a2e86afc5293/src/signals/Signals/SatoGrassmannian/TraceIdealInstance.lean)
+- `analysis`: [`src/signals/Signals/NavierStokes.lean`](https://github.com/westurner/sustainablefactory/blob/541030c338f656c41e15c5d59c29a2e86afc5293/src/signals/Signals/NavierStokes.lean)
+- `analysis`: [`src/signals/Signals/NavierStokes/Compressible.lean`](https://github.com/westurner/sustainablefactory/blob/541030c338f656c41e15c5d59c29a2e86afc5293/src/signals/Signals/NavierStokes/Compressible.lean)
+- `analysis`: [`src/signals/Signals/NavierStokes/Incompressible.lean`](https://github.com/westurner/sustainablefactory/blob/541030c338f656c41e15c5d59c29a2e86afc5293/src/signals/Signals/NavierStokes/Incompressible.lean)
+- `computer-science-verification`: [`src/signals/Signals/ProtocolZ8.lean`](https://github.com/westurner/sustainablefactory/blob/541030c338f656c41e15c5d59c29a2e86afc5293/src/signals/Signals/ProtocolZ8.lean)
+- `formalized-papers-general`: [`src/signals/Signals.lean`](https://github.com/westurner/sustainablefactory/blob/541030c338f656c41e15c5d59c29a2e86afc5293/src/signals/Signals.lean)
+- `formalized-papers-general`: [`src/signals/Signals/ATSC.lean`](https://github.com/westurner/sustainablefactory/blob/541030c338f656c41e15c5d59c29a2e86afc5293/src/signals/Signals/ATSC.lean)
+- `formalized-papers-general`: [`src/signals/Signals/ATSC/KleinQuadric.lean`](https://github.com/westurner/sustainablefactory/blob/541030c338f656c41e15c5d59c29a2e86afc5293/src/signals/Signals/ATSC/KleinQuadric.lean)
+- `geometry-topology`: [`src/signals/Signals/DissipativeSymplectic.lean`](https://github.com/westurner/sustainablefactory/blob/541030c338f656c41e15c5d59c29a2e86afc5293/src/signals/Signals/DissipativeSymplectic.lean)
+- `hardware-circuits-zk`: [`src/signals/Signals/GrassmannianCircuitSim.lean`](https://github.com/westurner/sustainablefactory/blob/541030c338f656c41e15c5d59c29a2e86afc5293/src/signals/Signals/GrassmannianCircuitSim.lean)
+- `information-game-theory`: [`src/signals/Signals/OptionGame.lean`](https://github.com/westurner/sustainablefactory/blob/541030c338f656c41e15c5d59c29a2e86afc5293/src/signals/Signals/OptionGame.lean)
+- `langlands-automorphic`: [`src/signals/Signals/SatoGrassmannian/AutomorphicGLNWeil.lean`](https://github.com/westurner/sustainablefactory/blob/541030c338f656c41e15c5d59c29a2e86afc5293/src/signals/Signals/SatoGrassmannian/AutomorphicGLNWeil.lean)
+- `number-theory`: [`src/signals/Signals/RiemannSpectral.lean`](https://github.com/westurner/sustainablefactory/blob/541030c338f656c41e15c5d59c29a2e86afc5293/src/signals/Signals/RiemannSpectral.lean)
+- `number-theory`: [`src/signals/Signals/SatoGrassmannian/RiemannSpectralBridge.lean`](https://github.com/westurner/sustainablefactory/blob/541030c338f656c41e15c5d59c29a2e86afc5293/src/signals/Signals/SatoGrassmannian/RiemannSpectralBridge.lean)
+- `optimization-numerical`: [`src/signals/Signals/NashEquilibrium.lean`](https://github.com/westurner/sustainablefactory/blob/541030c338f656c41e15c5d59c29a2e86afc5293/src/signals/Signals/NashEquilibrium.lean)
+- `optimization-numerical`: [`src/signals/Signals/Quadrature.lean`](https://github.com/westurner/sustainablefactory/blob/541030c338f656c41e15c5d59c29a2e86afc5293/src/signals/Signals/Quadrature.lean)
+- `probability-statistics`: [`src/signals/Signals/SatoGrassmannian/WeilGaussianL1.lean`](https://github.com/westurner/sustainablefactory/blob/541030c338f656c41e15c5d59c29a2e86afc5293/src/signals/Signals/SatoGrassmannian/WeilGaussianL1.lean)

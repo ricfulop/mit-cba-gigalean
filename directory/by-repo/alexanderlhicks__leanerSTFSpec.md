@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3b9900387f62cf18485f86fb5f5ae45f7914d5e5`
 - **Formal Proof Files:** `977` (out of `1,252` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alexanderlhicks__leanerSTFSpec.jsonl.gz` (11.3 KB)
-- **Upstream Git Size:** `16.37 MB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T00:32:24Z`
+- **Upstream Git Size:** `11.89 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T01:43:21Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

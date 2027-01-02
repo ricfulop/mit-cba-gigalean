@@ -2,8 +2,8 @@
 
 Real, complex, functional, harmonic, and PDE analysis.
 
-- **Total Formal Files:** `452,341`
-- **Contributing Repositories:** `1816`
+- **Total Formal Files:** `479,522`
+- **Contributing Repositories:** `1879`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain analysis`
 
 ## Contributing Repositories
@@ -13,10 +13,11 @@ Real, complex, functional, harmonic, and PDE analysis.
 | [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 37,407 | 506,739 | `48482e06` |
 | [`lean-dojo/BlowupZoo`](../by-repo/lean-dojo__BlowupZoo.md) | 22,777 | 25,188 | `df45ed78` |
 | [`randogelist/attack-on-stokes`](../by-repo/randogelist__attack-on-stokes.md) | 18,755 | 43,068 | `974eedf7` |
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 17,059 | 111,225 | `390dc8c5` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 17,254 | 112,816 | `16d63430` |
 | [`Xuanxuan-Zhao/MathGenome`](../by-repo/Xuanxuan-Zhao__MathGenome.md) | 12,763 | 47,895 | `fbaaf5b3` |
 | [`scottnarmstrong/WaveTurbulence-dev`](../by-repo/scottnarmstrong__WaveTurbulence-dev.md) | 12,763 | 13,356 | `139ea3aa` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 10,663 | 125,647 | `174604de` |
+| [`dpwoodru/general-courtade-kumar-lean`](../by-repo/dpwoodru__general-courtade-kumar-lean.md) | 11,811 | 45,510 | `68cd46b4` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 10,686 | 138,695 | `8f925f38` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 9,690 | 43,617 | `8391c739` |
 | [`skydancerosel/polyfold_faithful`](../by-repo/skydancerosel__polyfold_faithful.md) | 8,891 | 9,505 | `4fdaaf6a` |
 | [`MColbrook/lean-spectral-regularisation`](../by-repo/MColbrook__lean-spectral-regularisation.md) | 7,630 | 8,041 | `104ca447` |
@@ -25,20 +26,20 @@ Real, complex, functional, harmonic, and PDE analysis.
 | [`lean-dojo/PDEAtlas`](../by-repo/lean-dojo__PDEAtlas.md) | 6,614 | 6,891 | `20990308` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 6,004 | 175,187 | `7cbf7a0c` |
 | [`MColbrook/weighted-p-calderon-lean`](../by-repo/MColbrook__weighted-p-calderon-lean.md) | 5,406 | 6,892 | `78d7625e` |
+| [`mattrobball/cubic-fourfold`](../by-repo/mattrobball__cubic-fourfold.md) | 5,361 | 38,567 | `64b0d096` |
 | [`savarin/hlawka-schatten`](../by-repo/savarin__hlawka-schatten.md) | 5,094 | 5,432 | `978ac109` |
 | [`qinz1yang/differential-geometry`](../by-repo/qinz1yang__differential-geometry.md) | 4,973 | 27,130 | `260d78bd` |
-| [`Cnoack3/RiemannResearch`](../by-repo/Cnoack3__RiemannResearch.md) | 4,826 | 10,236 | `42e69866` |
-| [`dufeteller/dufetelle-math`](../by-repo/dufeteller__dufetelle-math.md) | 4,821 | 6,217 | `64c22a5a` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `Analysis` | 37,468 |
+| `Analysis` | 38,483 |
 | `lean-eval` | 25,992 |
 | `NavierStokes` | 19,120 |
 | `openai` | 13,282 |
 | `MathGenome` | 12,762 |
 | `paper:TauCeti` | 12,054 |
+| `GeneralCK` | 11,804 |
 | `LeanCutout` | 11,259 |
 | `WaveTurbulence` | 11,167 |
 | `formal-papers` | 9,704 |
@@ -48,11 +49,10 @@ Real, complex, functional, harmonic, and PDE analysis.
 | `PDE` | 6,800 |
 | `reciprocal-fourier-cyclic-roots` | 6,725 |
 | `_ports` | 6,165 |
+| `HodgeAtoms` | 5,361 |
 | `Tengoku` | 5,087 |
 | `HlawkaSchatten` | 5,075 |
 | `DifferentialGeometry` | 4,973 |
-| `RiemannResearch` | 4,826 |
-| `PF_Lean4_Code` | 4,436 |
 
 ## Sample Indexed Modules
 

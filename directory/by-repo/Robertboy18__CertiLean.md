@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `4,704` (out of `4,869` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Robertboy18__CertiLean.jsonl.gz` (50.3 KB)
 - **Upstream Git Size:** `569.56 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-02T00:34:04Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-02T02:00:57Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

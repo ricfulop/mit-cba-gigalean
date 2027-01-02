@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `7542aa90ec0957438b8f50b5b23d30e4ecbbc90d`
 - **Formal Proof Files:** `664` (out of `701` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jonoak__minimal-riemann-hypothesis.jsonl.gz` (9.1 KB)
-- **Upstream Git Size:** `2.55 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `2.55 MB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-01T21:57:55Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

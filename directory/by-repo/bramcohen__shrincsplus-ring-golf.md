@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/bramcohen/shrincsplus-ring-golf
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `416b495376b44de54e21deff413f7bb7cf9d980b`
+- **Pinned Commit (`main`):** `bf00ea734a71bd10f06537a142b034ffcbf9fd78`
 - **Formal Proof Files:** `24,625` (out of `28,429` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bramcohen__shrincsplus-ring-golf.jsonl.gz` (309.3 KB)
-- **Upstream Git Size:** `565.73 MB` | **Stars:** `4` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-02T01:15:58Z`
+- **Upstream Git Size:** `617.88 MB` | **Stars:** `4` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-02T06:00:58Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -61,21 +61,21 @@ python3 scripts/gigalean.py fetch bramcohen/shrincsplus-ring-golf --dest .cache/
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`docs/reduction/scripts/WarmFeeProbe2752.lean`](https://github.com/bramcohen/shrincsplus-ring-golf/blob/416b495376b44de54e21deff413f7bb7cf9d980b/docs/reduction/scripts/WarmFeeProbe2752.lean)
-- `algebra`: [`src/Active.lean`](https://github.com/bramcohen/shrincsplus-ring-golf/blob/416b495376b44de54e21deff413f7bb7cf9d980b/src/Active.lean)
-- `algebra`: [`src/ActiveCells.lean`](https://github.com/bramcohen/shrincsplus-ring-golf/blob/416b495376b44de54e21deff413f7bb7cf9d980b/src/ActiveCells.lean)
-- `algebraic-geometry`: [`src/RootFundScheme.lean`](https://github.com/bramcohen/shrincsplus-ring-golf/blob/416b495376b44de54e21deff413f7bb7cf9d980b/src/RootFundScheme.lean)
-- `algebraic-geometry`: [`src/SignPathModuli.lean`](https://github.com/bramcohen/shrincsplus-ring-golf/blob/416b495376b44de54e21deff413f7bb7cf9d980b/src/SignPathModuli.lean)
-- `algebraic-geometry`: [`src/Uniform2754OrdinaryHistoryProbePickScheme.lean`](https://github.com/bramcohen/shrincsplus-ring-golf/blob/416b495376b44de54e21deff413f7bb7cf9d980b/src/Uniform2754OrdinaryHistoryProbePickScheme.lean)
-- `analysis`: [`src/Alias29ContactsWaveBill.lean`](https://github.com/bramcohen/shrincsplus-ring-golf/blob/416b495376b44de54e21deff413f7bb7cf9d980b/src/Alias29ContactsWaveBill.lean)
-- `analysis`: [`src/Alias29ContactsWaveCases.lean`](https://github.com/bramcohen/shrincsplus-ring-golf/blob/416b495376b44de54e21deff413f7bb7cf9d980b/src/Alias29ContactsWaveCases.lean)
-- `analysis`: [`src/Alias29WaveArea.lean`](https://github.com/bramcohen/shrincsplus-ring-golf/blob/416b495376b44de54e21deff413f7bb7cf9d980b/src/Alias29WaveArea.lean)
-- `combinatorics`: [`src/Uniform2752InteriorBandMatching.lean`](https://github.com/bramcohen/shrincsplus-ring-golf/blob/416b495376b44de54e21deff413f7bb7cf9d980b/src/Uniform2752InteriorBandMatching.lean)
-- `combinatorics`: [`src/Uniform2752JoinRowGraph.lean`](https://github.com/bramcohen/shrincsplus-ring-golf/blob/416b495376b44de54e21deff413f7bb7cf9d980b/src/Uniform2752JoinRowGraph.lean)
-- `combinatorics`: [`src/Uniform2752LargeSweepMatching.lean`](https://github.com/bramcohen/shrincsplus-ring-golf/blob/416b495376b44de54e21deff413f7bb7cf9d980b/src/Uniform2752LargeSweepMatching.lean)
-- `computer-science-verification`: [`src/Alias29ColumnSecurity.lean`](https://github.com/bramcohen/shrincsplus-ring-golf/blob/416b495376b44de54e21deff413f7bb7cf9d980b/src/Alias29ColumnSecurity.lean)
-- `computer-science-verification`: [`src/Alias29RingHash.lean`](https://github.com/bramcohen/shrincsplus-ring-golf/blob/416b495376b44de54e21deff413f7bb7cf9d980b/src/Alias29RingHash.lean)
-- `computer-science-verification`: [`src/Alias29SrHash.lean`](https://github.com/bramcohen/shrincsplus-ring-golf/blob/416b495376b44de54e21deff413f7bb7cf9d980b/src/Alias29SrHash.lean)
-- `geometry-topology`: [`src/FlowKnot.lean`](https://github.com/bramcohen/shrincsplus-ring-golf/blob/416b495376b44de54e21deff413f7bb7cf9d980b/src/FlowKnot.lean)
-- `geometry-topology`: [`src/KnotOrder.lean`](https://github.com/bramcohen/shrincsplus-ring-golf/blob/416b495376b44de54e21deff413f7bb7cf9d980b/src/KnotOrder.lean)
-- `geometry-topology`: [`src/Uniform2754ChainPrefixProofAffine.lean`](https://github.com/bramcohen/shrincsplus-ring-golf/blob/416b495376b44de54e21deff413f7bb7cf9d980b/src/Uniform2754ChainPrefixProofAffine.lean)
+- `algebra`: [`docs/reduction/scripts/WarmFeeProbe2752.lean`](https://github.com/bramcohen/shrincsplus-ring-golf/blob/bf00ea734a71bd10f06537a142b034ffcbf9fd78/docs/reduction/scripts/WarmFeeProbe2752.lean)
+- `algebra`: [`src/Active.lean`](https://github.com/bramcohen/shrincsplus-ring-golf/blob/bf00ea734a71bd10f06537a142b034ffcbf9fd78/src/Active.lean)
+- `algebra`: [`src/ActiveCells.lean`](https://github.com/bramcohen/shrincsplus-ring-golf/blob/bf00ea734a71bd10f06537a142b034ffcbf9fd78/src/ActiveCells.lean)
+- `algebraic-geometry`: [`src/RootFundScheme.lean`](https://github.com/bramcohen/shrincsplus-ring-golf/blob/bf00ea734a71bd10f06537a142b034ffcbf9fd78/src/RootFundScheme.lean)
+- `algebraic-geometry`: [`src/SignPathModuli.lean`](https://github.com/bramcohen/shrincsplus-ring-golf/blob/bf00ea734a71bd10f06537a142b034ffcbf9fd78/src/SignPathModuli.lean)
+- `algebraic-geometry`: [`src/Uniform2754OrdinaryHistoryProbePickScheme.lean`](https://github.com/bramcohen/shrincsplus-ring-golf/blob/bf00ea734a71bd10f06537a142b034ffcbf9fd78/src/Uniform2754OrdinaryHistoryProbePickScheme.lean)
+- `analysis`: [`src/Alias29ContactsWaveBill.lean`](https://github.com/bramcohen/shrincsplus-ring-golf/blob/bf00ea734a71bd10f06537a142b034ffcbf9fd78/src/Alias29ContactsWaveBill.lean)
+- `analysis`: [`src/Alias29ContactsWaveCases.lean`](https://github.com/bramcohen/shrincsplus-ring-golf/blob/bf00ea734a71bd10f06537a142b034ffcbf9fd78/src/Alias29ContactsWaveCases.lean)
+- `analysis`: [`src/Alias29WaveArea.lean`](https://github.com/bramcohen/shrincsplus-ring-golf/blob/bf00ea734a71bd10f06537a142b034ffcbf9fd78/src/Alias29WaveArea.lean)
+- `combinatorics`: [`src/Uniform2752InteriorBandMatching.lean`](https://github.com/bramcohen/shrincsplus-ring-golf/blob/bf00ea734a71bd10f06537a142b034ffcbf9fd78/src/Uniform2752InteriorBandMatching.lean)
+- `combinatorics`: [`src/Uniform2752JoinRowGraph.lean`](https://github.com/bramcohen/shrincsplus-ring-golf/blob/bf00ea734a71bd10f06537a142b034ffcbf9fd78/src/Uniform2752JoinRowGraph.lean)
+- `combinatorics`: [`src/Uniform2752LargeSweepMatching.lean`](https://github.com/bramcohen/shrincsplus-ring-golf/blob/bf00ea734a71bd10f06537a142b034ffcbf9fd78/src/Uniform2752LargeSweepMatching.lean)
+- `computer-science-verification`: [`src/Alias29ColumnSecurity.lean`](https://github.com/bramcohen/shrincsplus-ring-golf/blob/bf00ea734a71bd10f06537a142b034ffcbf9fd78/src/Alias29ColumnSecurity.lean)
+- `computer-science-verification`: [`src/Alias29RingHash.lean`](https://github.com/bramcohen/shrincsplus-ring-golf/blob/bf00ea734a71bd10f06537a142b034ffcbf9fd78/src/Alias29RingHash.lean)
+- `computer-science-verification`: [`src/Alias29SrHash.lean`](https://github.com/bramcohen/shrincsplus-ring-golf/blob/bf00ea734a71bd10f06537a142b034ffcbf9fd78/src/Alias29SrHash.lean)
+- `geometry-topology`: [`src/FlowKnot.lean`](https://github.com/bramcohen/shrincsplus-ring-golf/blob/bf00ea734a71bd10f06537a142b034ffcbf9fd78/src/FlowKnot.lean)
+- `geometry-topology`: [`src/KnotOrder.lean`](https://github.com/bramcohen/shrincsplus-ring-golf/blob/bf00ea734a71bd10f06537a142b034ffcbf9fd78/src/KnotOrder.lean)
+- `geometry-topology`: [`src/Uniform2754ChainPrefixProofAffine.lean`](https://github.com/bramcohen/shrincsplus-ring-golf/blob/bf00ea734a71bd10f06537a142b034ffcbf9fd78/src/Uniform2754ChainPrefixProofAffine.lean)

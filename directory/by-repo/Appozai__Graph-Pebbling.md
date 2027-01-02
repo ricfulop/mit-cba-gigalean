@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Appozai/Graph-Pebbling
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `834ba555884a4e38f516cab622b033887e21a4c6`
+- **Pinned Commit (`main`):** `ff4b74333a112e71efa9d1919c7dcd729fae45da`
 - **Formal Proof Files:** `2,098` (out of `2,497` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Appozai__Graph-Pebbling.jsonl.gz` (22.3 KB)
-- **Upstream Git Size:** `31.91 MB` | **Stars:** `16` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-01T14:06:01Z`
+- **Upstream Git Size:** `31.94 MB` | **Stars:** `16` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-02T03:09:29Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -48,21 +48,21 @@ python3 scripts/gigalean.py fetch Appozai/Graph-Pebbling --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`results/schedules-linear-independence/package/src/PaperY3/PolynomialGrowth.lean`](https://github.com/Appozai/Graph-Pebbling/blob/834ba555884a4e38f516cab622b033887e21a4c6/results/schedules-linear-independence/package/src/PaperY3/PolynomialGrowth.lean)
-- `algebra`: [`results/vertex-transitive-two-pebbling/package/src/PrismGroups.lean`](https://github.com/Appozai/Graph-Pebbling/blob/834ba555884a4e38f516cab622b033887e21a4c6/results/vertex-transitive-two-pebbling/package/src/PrismGroups.lean)
-- `algebra`: [`results/vertex-transitive-two-pebbling/package/src/SevenGroups.lean`](https://github.com/Appozai/Graph-Pebbling/blob/834ba555884a4e38f516cab622b033887e21a4c6/results/vertex-transitive-two-pebbling/package/src/SevenGroups.lean)
-- `analysis`: [`results/laplacian-spectra-products/package/src/PaperB21/Spectral/CartesianLaplacian.lean`](https://github.com/Appozai/Graph-Pebbling/blob/834ba555884a4e38f516cab622b033887e21a4c6/results/laplacian-spectra-products/package/src/PaperB21/Spectral/CartesianLaplacian.lean)
-- `analysis`: [`results/laplacian-spectra-products/package/src/PaperB21/Spectral/CartesianPseudoInverse.lean`](https://github.com/Appozai/Graph-Pebbling/blob/834ba555884a4e38f516cab622b033887e21a4c6/results/laplacian-spectra-products/package/src/PaperB21/Spectral/CartesianPseudoInverse.lean)
-- `analysis`: [`results/laplacian-spectra-products/package/src/PaperB21/Spectral/CartesianPseudoInverseComplete.lean`](https://github.com/Appozai/Graph-Pebbling/blob/834ba555884a4e38f516cab622b033887e21a4c6/results/laplacian-spectra-products/package/src/PaperB21/Spectral/CartesianPseudoInverseComplete.lean)
-- `combinatorics`: [`core/Bridges.lean`](https://github.com/Appozai/Graph-Pebbling/blob/834ba555884a4e38f516cab622b033887e21a4c6/core/Bridges.lean)
-- `combinatorics`: [`core/CheckBridges.lean`](https://github.com/Appozai/Graph-Pebbling/blob/834ba555884a4e38f516cab622b033887e21a4c6/core/CheckBridges.lean)
-- `combinatorics`: [`core/PebblingCore.lean`](https://github.com/Appozai/Graph-Pebbling/blob/834ba555884a4e38f516cab622b033887e21a4c6/core/PebblingCore.lean)
-- `computer-science-verification`: [`results/incidence-squares/verification/CheckAllB.lean`](https://github.com/Appozai/Graph-Pebbling/blob/834ba555884a4e38f516cab622b033887e21a4c6/results/incidence-squares/verification/CheckAllB.lean)
-- `computer-science-verification`: [`results/incidence-squares/verification/CheckAxioms.lean`](https://github.com/Appozai/Graph-Pebbling/blob/834ba555884a4e38f516cab622b033887e21a4c6/results/incidence-squares/verification/CheckAxioms.lean)
-- `computer-science-verification`: [`results/incidence-squares/verification/IncidenceSquare.lean`](https://github.com/Appozai/Graph-Pebbling/blob/834ba555884a4e38f516cab622b033887e21a4c6/results/incidence-squares/verification/IncidenceSquare.lean)
-- `geometry-topology`: [`results/geodesic-rigidity-powers/package/src/CartesianAndCube.lean`](https://github.com/Appozai/Graph-Pebbling/blob/834ba555884a4e38f516cab622b033887e21a4c6/results/geodesic-rigidity-powers/package/src/CartesianAndCube.lean)
-- `geometry-topology`: [`results/geodesic-rigidity-powers/package/src/Core.lean`](https://github.com/Appozai/Graph-Pebbling/blob/834ba555884a4e38f516cab622b033887e21a4c6/results/geodesic-rigidity-powers/package/src/Core.lean)
-- `geometry-topology`: [`results/geodesic-rigidity-powers/package/src/MetricAndDelivery.lean`](https://github.com/Appozai/Graph-Pebbling/blob/834ba555884a4e38f516cab622b033887e21a4c6/results/geodesic-rigidity-powers/package/src/MetricAndDelivery.lean)
-- `information-game-theory`: [`results/restricted-schedules-cylinders-tori/package/src/C5Capacity.lean`](https://github.com/Appozai/Graph-Pebbling/blob/834ba555884a4e38f516cab622b033887e21a4c6/results/restricted-schedules-cylinders-tori/package/src/C5Capacity.lean)
-- `information-game-theory`: [`results/tree-capacities-weight-limits/package/src/PaperR5/FundedCapacity.lean`](https://github.com/Appozai/Graph-Pebbling/blob/834ba555884a4e38f516cab622b033887e21a4c6/results/tree-capacities-weight-limits/package/src/PaperR5/FundedCapacity.lean)
-- `information-game-theory`: [`results/vertex-transitive-two-pebbling/package/src/TwoFarCapacity.lean`](https://github.com/Appozai/Graph-Pebbling/blob/834ba555884a4e38f516cab622b033887e21a4c6/results/vertex-transitive-two-pebbling/package/src/TwoFarCapacity.lean)
+- `algebra`: [`results/schedules-linear-independence/package/src/PaperY3/PolynomialGrowth.lean`](https://github.com/Appozai/Graph-Pebbling/blob/ff4b74333a112e71efa9d1919c7dcd729fae45da/results/schedules-linear-independence/package/src/PaperY3/PolynomialGrowth.lean)
+- `algebra`: [`results/vertex-transitive-two-pebbling/package/src/PrismGroups.lean`](https://github.com/Appozai/Graph-Pebbling/blob/ff4b74333a112e71efa9d1919c7dcd729fae45da/results/vertex-transitive-two-pebbling/package/src/PrismGroups.lean)
+- `algebra`: [`results/vertex-transitive-two-pebbling/package/src/SevenGroups.lean`](https://github.com/Appozai/Graph-Pebbling/blob/ff4b74333a112e71efa9d1919c7dcd729fae45da/results/vertex-transitive-two-pebbling/package/src/SevenGroups.lean)
+- `analysis`: [`results/laplacian-spectra-products/package/src/PaperB21/Spectral/CartesianLaplacian.lean`](https://github.com/Appozai/Graph-Pebbling/blob/ff4b74333a112e71efa9d1919c7dcd729fae45da/results/laplacian-spectra-products/package/src/PaperB21/Spectral/CartesianLaplacian.lean)
+- `analysis`: [`results/laplacian-spectra-products/package/src/PaperB21/Spectral/CartesianPseudoInverse.lean`](https://github.com/Appozai/Graph-Pebbling/blob/ff4b74333a112e71efa9d1919c7dcd729fae45da/results/laplacian-spectra-products/package/src/PaperB21/Spectral/CartesianPseudoInverse.lean)
+- `analysis`: [`results/laplacian-spectra-products/package/src/PaperB21/Spectral/CartesianPseudoInverseComplete.lean`](https://github.com/Appozai/Graph-Pebbling/blob/ff4b74333a112e71efa9d1919c7dcd729fae45da/results/laplacian-spectra-products/package/src/PaperB21/Spectral/CartesianPseudoInverseComplete.lean)
+- `combinatorics`: [`core/Bridges.lean`](https://github.com/Appozai/Graph-Pebbling/blob/ff4b74333a112e71efa9d1919c7dcd729fae45da/core/Bridges.lean)
+- `combinatorics`: [`core/CheckBridges.lean`](https://github.com/Appozai/Graph-Pebbling/blob/ff4b74333a112e71efa9d1919c7dcd729fae45da/core/CheckBridges.lean)
+- `combinatorics`: [`core/PebblingCore.lean`](https://github.com/Appozai/Graph-Pebbling/blob/ff4b74333a112e71efa9d1919c7dcd729fae45da/core/PebblingCore.lean)
+- `computer-science-verification`: [`results/incidence-squares/verification/CheckAllB.lean`](https://github.com/Appozai/Graph-Pebbling/blob/ff4b74333a112e71efa9d1919c7dcd729fae45da/results/incidence-squares/verification/CheckAllB.lean)
+- `computer-science-verification`: [`results/incidence-squares/verification/CheckAxioms.lean`](https://github.com/Appozai/Graph-Pebbling/blob/ff4b74333a112e71efa9d1919c7dcd729fae45da/results/incidence-squares/verification/CheckAxioms.lean)
+- `computer-science-verification`: [`results/incidence-squares/verification/IncidenceSquare.lean`](https://github.com/Appozai/Graph-Pebbling/blob/ff4b74333a112e71efa9d1919c7dcd729fae45da/results/incidence-squares/verification/IncidenceSquare.lean)
+- `geometry-topology`: [`results/geodesic-rigidity-powers/package/src/CartesianAndCube.lean`](https://github.com/Appozai/Graph-Pebbling/blob/ff4b74333a112e71efa9d1919c7dcd729fae45da/results/geodesic-rigidity-powers/package/src/CartesianAndCube.lean)
+- `geometry-topology`: [`results/geodesic-rigidity-powers/package/src/Core.lean`](https://github.com/Appozai/Graph-Pebbling/blob/ff4b74333a112e71efa9d1919c7dcd729fae45da/results/geodesic-rigidity-powers/package/src/Core.lean)
+- `geometry-topology`: [`results/geodesic-rigidity-powers/package/src/MetricAndDelivery.lean`](https://github.com/Appozai/Graph-Pebbling/blob/ff4b74333a112e71efa9d1919c7dcd729fae45da/results/geodesic-rigidity-powers/package/src/MetricAndDelivery.lean)
+- `information-game-theory`: [`results/restricted-schedules-cylinders-tori/package/src/C5Capacity.lean`](https://github.com/Appozai/Graph-Pebbling/blob/ff4b74333a112e71efa9d1919c7dcd729fae45da/results/restricted-schedules-cylinders-tori/package/src/C5Capacity.lean)
+- `information-game-theory`: [`results/tree-capacities-weight-limits/package/src/PaperR5/FundedCapacity.lean`](https://github.com/Appozai/Graph-Pebbling/blob/ff4b74333a112e71efa9d1919c7dcd729fae45da/results/tree-capacities-weight-limits/package/src/PaperR5/FundedCapacity.lean)
+- `information-game-theory`: [`results/vertex-transitive-two-pebbling/package/src/TwoFarCapacity.lean`](https://github.com/Appozai/Graph-Pebbling/blob/ff4b74333a112e71efa9d1919c7dcd729fae45da/results/vertex-transitive-two-pebbling/package/src/TwoFarCapacity.lean)

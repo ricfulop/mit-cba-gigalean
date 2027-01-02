@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3ec054842d25769bfd5d1b3227c1a11a3361c252`
 - **Formal Proof Files:** `986` (out of `5,003` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kitimark__mitos.jsonl.gz` (11.8 KB)
-- **Upstream Git Size:** `24.51 MB` | **Stars:** `2` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T01:16:28Z`
+- **Upstream Git Size:** `24.93 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T06:03:59Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

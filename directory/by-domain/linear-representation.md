@@ -2,18 +2,19 @@
 
 Matrices, spectral theory, Lie/group representations, and quantum groups.
 
-- **Total Formal Files:** `254,671`
-- **Contributing Repositories:** `1610`
+- **Total Formal Files:** `287,132`
+- **Contributing Repositories:** `1661`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain linear-representation`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`primaryhosting/brockian-mathematics`](../by-repo/primaryhosting__brockian-mathematics.md) | 30,511 | 43,150 | `fd774550` |
+| [`HuanHuanHuanFFF/lean-math-lab`](../by-repo/HuanHuanHuanFFF__lean-math-lab.md) | 28,352 | 30,525 | `77440709` |
 | [`formal-math-library/quantum-topology`](../by-repo/formal-math-library__quantum-topology.md) | 16,581 | 356,344 | `cc485809` |
 | [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 16,387 | 506,739 | `48482e06` |
 | [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | 12,746 | 93,940 | `0c663552` |
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 11,514 | 111,225 | `390dc8c5` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 11,794 | 112,816 | `16d63430` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 10,460 | 228,491 | `a41915e0` |
 | [`shencebebetterme/CatLib`](../by-repo/shencebebetterme__CatLib.md) | 7,038 | 25,527 | `6ed4e73d` |
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 6,792 | 337,495 | `aabc7405` |
@@ -22,27 +23,27 @@ Matrices, spectral theory, Lie/group representations, and quantum groups.
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 4,540 | 175,187 | `7cbf7a0c` |
 | [`SwayStar123/Tensor-Engine`](../by-repo/SwayStar123__Tensor-Engine.md) | 3,891 | 4,128 | `0b4ed062` |
 | [`mathlib-initiative/Etingof-RepresentationTheory-draft1`](../by-repo/mathlib-initiative__Etingof-RepresentationTheory-draft1.md) | 3,740 | 3,815 | `9377f63e` |
-| [`math-proof/lemma`](../by-repo/math-proof__lemma.md) | 3,551 | 73,090 | `fb83c279` |
+| [`math-proof/lemma`](../by-repo/math-proof__lemma.md) | 3,564 | 73,165 | `6af39523` |
 | [`grwtsk/math`](../by-repo/grwtsk__math.md) | 3,445 | 78,648 | `6c564e59` |
 | [`benblackthorn/formalizations`](../by-repo/benblackthorn__formalizations.md) | 2,820 | 15,312 | `733d2233` |
 | [`takkyu2/honeycomb-neel-lean`](../by-repo/takkyu2__honeycomb-neel-lean.md) | 2,803 | 26,754 | `d649059d` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 2,565 | 116,469 | `97ec02d0` |
 | [`competemath/tengoku`](../by-repo/competemath__tengoku.md) | 2,419 | 48,770 | `21437882` |
-| [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 2,272 | 60,478 | `6e837e75` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
 | `aristotle` | 29,821 |
+| `research` | 28,755 |
 | `library` | 19,350 |
 | `CFSG` | 11,685 |
 | `Theory` | 11,440 |
-| `LinearAlgebra` | 8,815 |
+| `LinearAlgebra` | 9,294 |
 | `paper:TauCeti` | 7,582 |
+| `RepresentationTheory` | 6,863 |
 | `CatLib` | 6,796 |
-| `RepresentationTheory` | 6,632 |
 | `projects` | 6,051 |
-| `formal` | 5,319 |
+| `formal` | 5,330 |
 | `formalization` | 5,247 |
 | `cfsg` | 4,840 |
 | `_ports` | 4,671 |
@@ -50,9 +51,8 @@ Matrices, spectral theory, Lie/group representations, and quantum groups.
 | `Tengoku` | 2,848 |
 | `Development` | 2,843 |
 | `HoneycombLean` | 2,796 |
-| `vendor` | 2,690 |
+| `vendor` | 2,691 |
 | `paper:openai-math` | 2,195 |
-| `MathGenome` | 2,155 |
 
 ## Sample Indexed Modules
 

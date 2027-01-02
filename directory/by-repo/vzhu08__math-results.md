@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `79892b411cb93c0c549dc6a99dcff78a2116d29b`
 - **Formal Proof Files:** `1,800` (out of `3,593` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/vzhu08__math-results.jsonl.gz` (21.2 KB)
-- **Upstream Git Size:** `82.39 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `85.14 MB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T00:59:47Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
