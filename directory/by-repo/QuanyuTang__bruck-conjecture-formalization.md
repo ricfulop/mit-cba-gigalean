@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/QuanyuTang/bruck-conjecture-formalization
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `098ebb9ce3aae7c3807a045215fc1f34ce75297b`
+- **Pinned Commit (`main`):** `e9143822ce47d6c2e415882e5fd2cb9ebcfbdb0d`
 - **Formal Proof Files:** `29` (out of `44` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/QuanyuTang__bruck-conjecture-formalization.jsonl.gz` (600 B)
 - **Upstream Git Size:** `92.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
@@ -32,8 +32,8 @@ python3 scripts/gigalean.py fetch QuanyuTang/bruck-conjecture-formalization --de
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`verification/Audit.lean`](https://github.com/QuanyuTang/bruck-conjecture-formalization/blob/098ebb9ce3aae7c3807a045215fc1f34ce75297b/verification/Audit.lean)
-- `formalized-papers-general`: [`Bruck.lean`](https://github.com/QuanyuTang/bruck-conjecture-formalization/blob/098ebb9ce3aae7c3807a045215fc1f34ce75297b/Bruck.lean)
-- `formalized-papers-general`: [`Bruck/Classification.lean`](https://github.com/QuanyuTang/bruck-conjecture-formalization/blob/098ebb9ce3aae7c3807a045215fc1f34ce75297b/Bruck/Classification.lean)
-- `formalized-papers-general`: [`Bruck/Contour.lean`](https://github.com/QuanyuTang/bruck-conjecture-formalization/blob/098ebb9ce3aae7c3807a045215fc1f34ce75297b/Bruck/Contour.lean)
-- `probability-statistics`: [`Bruck/PoissonBound.lean`](https://github.com/QuanyuTang/bruck-conjecture-formalization/blob/098ebb9ce3aae7c3807a045215fc1f34ce75297b/Bruck/PoissonBound.lean)
+- `computer-science-verification`: [`verification/Audit.lean`](https://github.com/QuanyuTang/bruck-conjecture-formalization/blob/e9143822ce47d6c2e415882e5fd2cb9ebcfbdb0d/verification/Audit.lean)
+- `formalized-papers-general`: [`Bruck.lean`](https://github.com/QuanyuTang/bruck-conjecture-formalization/blob/e9143822ce47d6c2e415882e5fd2cb9ebcfbdb0d/Bruck.lean)
+- `formalized-papers-general`: [`Bruck/Classification.lean`](https://github.com/QuanyuTang/bruck-conjecture-formalization/blob/e9143822ce47d6c2e415882e5fd2cb9ebcfbdb0d/Bruck/Classification.lean)
+- `formalized-papers-general`: [`Bruck/Contour.lean`](https://github.com/QuanyuTang/bruck-conjecture-formalization/blob/e9143822ce47d6c2e415882e5fd2cb9ebcfbdb0d/Bruck/Contour.lean)
+- `probability-statistics`: [`Bruck/PoissonBound.lean`](https://github.com/QuanyuTang/bruck-conjecture-formalization/blob/e9143822ce47d6c2e415882e5fd2cb9ebcfbdb0d/Bruck/PoissonBound.lean)

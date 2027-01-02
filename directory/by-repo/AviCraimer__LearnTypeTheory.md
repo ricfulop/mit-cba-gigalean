@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5b62a3c053a3e3cbd9ce136ded2a7595c56b16f3`
 - **Formal Proof Files:** `15` (out of `21` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AviCraimer__LearnTypeTheory.jsonl.gz` (406 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.20.0-rc5` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `40.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.20.0-rc5` | **Last Pushed:** `2025-07-13T22:33:37Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

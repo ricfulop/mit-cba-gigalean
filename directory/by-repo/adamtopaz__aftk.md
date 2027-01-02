@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `24390e4b3f3e3cd3dcb17e544bd357bab2f60672`
 - **Formal Proof Files:** `83` (out of `176` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/adamtopaz__aftk.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.51 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-03-24T00:11:14Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

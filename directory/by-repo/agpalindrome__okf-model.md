@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `dbe969c562be1903f4107b0afbe21936548fe3a5`
 - **Formal Proof Files:** `17` (out of `48` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/agpalindrome__okf-model.jsonl.gz` (360 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `273.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-10-26T21:48:25Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

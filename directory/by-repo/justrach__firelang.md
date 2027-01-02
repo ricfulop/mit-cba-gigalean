@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `d7b69150a859ee80786604b7543468ee8126bff5`
 - **Formal Proof Files:** `92` (out of `1,945` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/justrach__firelang.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `255.63 MB` | **Stars:** `146` | **License:** `MIT`
+- **Upstream Git Size:** `255.63 MB` | **Stars:** `147` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-30T17:34:57Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

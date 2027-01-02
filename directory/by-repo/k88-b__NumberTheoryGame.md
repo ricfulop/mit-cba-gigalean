@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/k88-b/NumberTheoryGame
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `cd4aea0e649dfe6baf37417757b7fb56807b6553`
+- **Pinned Commit (`main`):** `380b8606e9abab428b6b9ed0d1d0e0ebd64240a9`
 - **Formal Proof Files:** `83` (out of `103` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/k88-b__NumberTheoryGame.jsonl.gz` (1.2 KB)
 - **Upstream Git Size:** `2.21 MB` | **Stars:** `4` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T19:58:00Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T13:31:48Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -31,9 +31,9 @@ python3 scripts/gigalean.py fetch k88-b/NumberTheoryGame --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `information-game-theory`: [`Game.lean`](https://github.com/k88-b/NumberTheoryGame/blob/cd4aea0e649dfe6baf37417757b7fb56807b6553/Game.lean)
-- `information-game-theory`: [`Game/Doc/Definitions.lean`](https://github.com/k88-b/NumberTheoryGame/blob/cd4aea0e649dfe6baf37417757b7fb56807b6553/Game/Doc/Definitions.lean)
-- `information-game-theory`: [`Game/Doc/Tactics.lean`](https://github.com/k88-b/NumberTheoryGame/blob/cd4aea0e649dfe6baf37417757b7fb56807b6553/Game/Doc/Tactics.lean)
-- `number-theory`: [`Game/Doc/Theorems/Congruence.lean`](https://github.com/k88-b/NumberTheoryGame/blob/cd4aea0e649dfe6baf37417757b7fb56807b6553/Game/Doc/Theorems/Congruence.lean)
-- `number-theory`: [`Game/Levels/Congruence.lean`](https://github.com/k88-b/NumberTheoryGame/blob/cd4aea0e649dfe6baf37417757b7fb56807b6553/Game/Levels/Congruence.lean)
-- `number-theory`: [`Game/Levels/Congruence/L01_concrete.lean`](https://github.com/k88-b/NumberTheoryGame/blob/cd4aea0e649dfe6baf37417757b7fb56807b6553/Game/Levels/Congruence/L01_concrete.lean)
+- `information-game-theory`: [`Game.lean`](https://github.com/k88-b/NumberTheoryGame/blob/380b8606e9abab428b6b9ed0d1d0e0ebd64240a9/Game.lean)
+- `information-game-theory`: [`Game/Doc/Definitions.lean`](https://github.com/k88-b/NumberTheoryGame/blob/380b8606e9abab428b6b9ed0d1d0e0ebd64240a9/Game/Doc/Definitions.lean)
+- `information-game-theory`: [`Game/Doc/Tactics.lean`](https://github.com/k88-b/NumberTheoryGame/blob/380b8606e9abab428b6b9ed0d1d0e0ebd64240a9/Game/Doc/Tactics.lean)
+- `number-theory`: [`Game/Doc/Theorems/Congruence.lean`](https://github.com/k88-b/NumberTheoryGame/blob/380b8606e9abab428b6b9ed0d1d0e0ebd64240a9/Game/Doc/Theorems/Congruence.lean)
+- `number-theory`: [`Game/Levels/Congruence.lean`](https://github.com/k88-b/NumberTheoryGame/blob/380b8606e9abab428b6b9ed0d1d0e0ebd64240a9/Game/Levels/Congruence.lean)
+- `number-theory`: [`Game/Levels/Congruence/L01_concrete.lean`](https://github.com/k88-b/NumberTheoryGame/blob/380b8606e9abab428b6b9ed0d1d0e0ebd64240a9/Game/Levels/Congruence/L01_concrete.lean)

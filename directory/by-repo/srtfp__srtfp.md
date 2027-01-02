@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `444903fa86be300d4acc983bd01183737e3debdc`
 - **Formal Proof Files:** `96` (out of `120` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/srtfp__srtfp.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.68 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-10-22T17:31:57Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `513a41652635c33adfc70088081d28a1a52a5fde`
 - **Formal Proof Files:** `33` (out of `86` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/structural-explainability__se-formal-contract.jsonl.gz` (530 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `185.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-10-31T13:46:57Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

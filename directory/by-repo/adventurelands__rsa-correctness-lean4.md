@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8c5fde6ec8f98c4eaefeed2daced47f6f5bbc5a0`
 - **Formal Proof Files:** `14` (out of `24` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/adventurelands__rsa-correctness-lean4.jsonl.gz` (369 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1023.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-11-13T18:13:48Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

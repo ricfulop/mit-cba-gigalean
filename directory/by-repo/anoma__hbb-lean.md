@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `53bc6a3ddad71d62bdf05a9789a531acc7f24b3e`
 - **Formal Proof Files:** `47` (out of `57` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/anoma__hbb-lean.jsonl.gz` (781 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `4.75 MB` | **Stars:** `1` | **License:** `CC-BY-4.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0-rc1` | **Last Pushed:** `2026-12-13T22:08:56Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

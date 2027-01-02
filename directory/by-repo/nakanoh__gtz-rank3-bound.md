@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3f047fca016bc39e25463db6d5994e5ae1d6ffd3`
 - **Formal Proof Files:** `20` (out of `30` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nakanoh__gtz-rank3-bound.jsonl.gz` (422 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `55.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-27T04:03:16Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Improved inverse-norm bounds for real GTZ at ranks three through six.
 
 ## Agent Commands

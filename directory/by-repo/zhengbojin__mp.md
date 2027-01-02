@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `dce3ddc9ffb2c9707115802875259037cc244a0e`
 - **Formal Proof Files:** `68` (out of `77` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/zhengbojin__mp.jsonl.gz` (817 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `3.50 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `2026-12-28T10:44:14Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

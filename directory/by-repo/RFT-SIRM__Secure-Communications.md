@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `628ba5696680c45b37a89d10b13bc8d7d820b4b6`
 - **Formal Proof Files:** `4` (out of `84` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/RFT-SIRM__Secure-Communications.jsonl.gz` (238 B)
-- **Upstream Git Size:** `643.0 KB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T12:04:49Z`
+- **Upstream Git Size:** `1.71 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T13:52:44Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

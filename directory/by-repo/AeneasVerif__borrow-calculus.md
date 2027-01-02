@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1346d9aa25b08d42a3426abf6144928ce297fd35`
 - **Formal Proof Files:** `2,214` (out of `2,287` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AeneasVerif__borrow-calculus.jsonl.gz` (25.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `50.90 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-23T15:55:54Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

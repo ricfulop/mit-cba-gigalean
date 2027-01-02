@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `03ebbf21078d89562a6c204ee3ef9a31e3cf394d`
 - **Formal Proof Files:** `27` (out of `42` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/vu-logical-verification__logical_verification_2025.jsonl.gz` (536 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.11.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.12 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.11.0` | **Last Pushed:** `2025-10-14T08:32:25Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

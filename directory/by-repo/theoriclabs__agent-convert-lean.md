@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `25714d0f1b5ff78e3daf370dfc1f08f756e77c6a`
 - **Formal Proof Files:** `82` (out of `261` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/theoriclabs__agent-convert-lean.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `10.52 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-06T05:26:06Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

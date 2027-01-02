@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f7619d85534f33309e328ee0da40d90089efcfcd`
 - **Formal Proof Files:** `22` (out of `31` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/theoriclabs__leanws.jsonl.gz` (439 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `95.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-11-24T19:25:08Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

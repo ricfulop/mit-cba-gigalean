@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9192611a86a4c34f6c7ab7d1e4880a7db107d70a`
 - **Formal Proof Files:** `39` (out of `69` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/akkeshavan__lean-m-verify.jsonl.gz` (621 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `3.08 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-07-23T05:18:44Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

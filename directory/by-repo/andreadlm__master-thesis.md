@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9692ea02b0994c5a7b92bfad72bcf44be81bea52`
 - **Formal Proof Files:** `13` (out of `21` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/andreadlm__master-thesis.jsonl.gz` (341 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.11.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `199.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.11.0` | **Last Pushed:** `2024-10-03T07:12:32Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

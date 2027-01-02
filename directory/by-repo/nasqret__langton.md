@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/nasqret/langton
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a39915e0e604bf632da130332091001e5b0a4d99`
-- **Formal Proof Files:** `123` (out of `540` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `ed477aa1d62104c25e6133c9c2e17e84fccd103e`
+- **Formal Proof Files:** `123` (out of `544` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nasqret__langton.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `132.06 MB` | **Stars:** `3` | **License:** `0BSD`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T10:28:54Z`
+- **Upstream Git Size:** `132.71 MB` | **Stars:** `3` | **License:** `0BSD`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T13:12:44Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -31,6 +31,6 @@ python3 scripts/gigalean.py fetch nasqret/langton --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`ask-lean/AntQuestions.lean`](https://github.com/nasqret/langton/blob/a39915e0e604bf632da130332091001e5b0a4d99/ask-lean/AntQuestions.lean)
-- `tactics-meta-infrastructure`: [`ask-lean/AntQuestions/Remainder/Comparison.lean`](https://github.com/nasqret/langton/blob/a39915e0e604bf632da130332091001e5b0a4d99/ask-lean/AntQuestions/Remainder/Comparison.lean)
-- `tactics-meta-infrastructure`: [`ask-lean/AntQuestions/Remainder/Enter.lean`](https://github.com/nasqret/langton/blob/a39915e0e604bf632da130332091001e5b0a4d99/ask-lean/AntQuestions/Remainder/Enter.lean)
+- `tactics-meta-infrastructure`: [`ask-lean/AntQuestions.lean`](https://github.com/nasqret/langton/blob/ed477aa1d62104c25e6133c9c2e17e84fccd103e/ask-lean/AntQuestions.lean)
+- `tactics-meta-infrastructure`: [`ask-lean/AntQuestions/Remainder/Comparison.lean`](https://github.com/nasqret/langton/blob/ed477aa1d62104c25e6133c9c2e17e84fccd103e/ask-lean/AntQuestions/Remainder/Comparison.lean)
+- `tactics-meta-infrastructure`: [`ask-lean/AntQuestions/Remainder/Enter.lean`](https://github.com/nasqret/langton/blob/ed477aa1d62104c25e6133c9c2e17e84fccd103e/ask-lean/AntQuestions/Remainder/Enter.lean)

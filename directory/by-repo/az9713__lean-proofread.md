@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2976d8a7aa19e847410f1b68e1c210f63fbb8af9`
 - **Formal Proof Files:** `18` (out of `33` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/az9713__lean-proofread.jsonl.gz` (434 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `69.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-08-25T16:06:52Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

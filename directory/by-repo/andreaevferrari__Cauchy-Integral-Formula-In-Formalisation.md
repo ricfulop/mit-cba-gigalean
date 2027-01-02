@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `802835cae68d52785af6bb96ba08f9d2f9e5885c`
 - **Formal Proof Files:** `20` (out of `133` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/andreaevferrari__Cauchy-Integral-Formula-In-Formalisation.jsonl.gz` (457 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `495.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `2026-11-13T05:24:05Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

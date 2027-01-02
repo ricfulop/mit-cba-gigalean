@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `cb07143b47d96676ee6b28e1a2152388dd73ad05`
 - **Formal Proof Files:** `732` (out of `932` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/YanbiaoLab__trace-tree-magmas.jsonl.gz` (13.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `12.99 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-10-14T08:00:59Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

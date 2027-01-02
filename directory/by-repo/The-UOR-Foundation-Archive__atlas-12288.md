@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `11` (out of `148` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/The-UOR-Foundation-Archive__atlas-12288.jsonl.gz` (355 B)
 - **Upstream Git Size:** `6.03 MB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:stable` | **Last Pushed:** `2025-10-03T17:26:22Z`
+- **Lean Toolchain:** `leanprover/lean4:stable` | **Last Pushed:** `2026-12-22T00:09:41Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

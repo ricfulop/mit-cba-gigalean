@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3fe549089e276df9418c568f8ce9a5bb8a7e2e53`
 - **Formal Proof Files:** `186` (out of `721` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/natsuzora-dev__tazuna.jsonl.gz` (2.0 KB)
-- **Upstream Git Size:** `26.09 MB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T08:27:51Z`
+- **Upstream Git Size:** `26.10 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T12:49:23Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

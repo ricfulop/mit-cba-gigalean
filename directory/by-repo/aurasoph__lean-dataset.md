@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `08d6f86a1fd7e71082eb0476c188b15892ef348e`
 - **Formal Proof Files:** `490` (out of `510` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/aurasoph__lean-dataset.jsonl.gz` (4.6 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.18.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `243.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.18.0` | **Last Pushed:** `2025-06-06T17:20:09Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

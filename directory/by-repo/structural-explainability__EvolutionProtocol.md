@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `795c3dd8c1cf1015540f519e4c908a76bacb5c31`
 - **Formal Proof Files:** `27` (out of `47` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/structural-explainability__EvolutionProtocol.jsonl.gz` (528 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `66.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-10-31T13:20:14Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `0d522e573184725c078ad1c6634454bd30177296`
 - **Formal Proof Files:** `58` (out of `440` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Larryzpl123__open-problem-runs.jsonl.gz` (817 B)
-- **Upstream Git Size:** `3.60 MB` | **Stars:** `3` | **License:** `MIT`
+- **Upstream Git Size:** `3.62 MB` | **Stars:** `3` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T11:18:40Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

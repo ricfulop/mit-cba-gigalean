@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4da5f3b17a65e5925647848cbffabe03e36c6c17`
 - **Formal Proof Files:** `30` (out of `109` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/0ponn__zkip-stark.jsonl.gz` (616 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.05 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-12-30T17:24:30Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

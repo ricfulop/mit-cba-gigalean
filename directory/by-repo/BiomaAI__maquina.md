@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7d03e7c361b1f0b37b5ff7257d335c6595a735d6`
 - **Formal Proof Files:** `61` (out of `116` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BiomaAI__maquina.jsonl.gz` (979 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `6.90 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-09-07T20:38:42Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4ae6b7d76e2da8c0bfc412f44fa920c52deaac0c`
 - **Formal Proof Files:** `36` (out of `50` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alok__beads-lean4.jsonl.gz` (599 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.26.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `7.22 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.26.0-rc2` | **Last Pushed:** `2026-01-02T00:04:02Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

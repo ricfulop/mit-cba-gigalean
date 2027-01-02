@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `fb4410b643830b44bdd6b834cf2397cc2deda6b2`
 - **Formal Proof Files:** `30` (out of `50` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SteveWmoc__riemann-roch.jsonl.gz` (591 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `231.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-10T15:26:01Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

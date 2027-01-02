@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `107` (out of `1,544` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Volland__credenza.jsonl.gz` (1.4 KB)
 - **Upstream Git Size:** `5.03 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-30T17:16:12Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2027-01-02T14:04:57Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

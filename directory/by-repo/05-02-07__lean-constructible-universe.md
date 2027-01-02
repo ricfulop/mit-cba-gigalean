@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7f5a7d03d63d9769172f17350bbe8303996e5b53`
 - **Formal Proof Files:** `274` (out of `281` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/05-02-07__lean-constructible-universe.jsonl.gz` (3.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `821.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0-rc1` | **Last Pushed:** `2026-07-23T06:59:36Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

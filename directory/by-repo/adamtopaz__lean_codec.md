@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b264be64129c47e0814b39aa2b0dee5ff0bbf15a`
 - **Formal Proof Files:** `17` (out of `25` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/adamtopaz__lean_codec.jsonl.gz` (369 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `20.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-03-01T22:35:48Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

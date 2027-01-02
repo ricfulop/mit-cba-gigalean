@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9ab388892b0014a3b99595650911d7f84e37b825`
 - **Formal Proof Files:** `165` (out of `171` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/123ljh0bot__Merris-Conjecture-in-Dimension-Four.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `11.37 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `2026-08-14T07:29:31Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c2448d8d25a84d25e7705b766788ca1e311bcb9a`
 - **Formal Proof Files:** `41` (out of `205` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/A2DR1__LeanQC_AI.jsonl.gz` (697 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `11.45 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0-rc1` | **Last Pushed:** `2026-03-27T16:16:06Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

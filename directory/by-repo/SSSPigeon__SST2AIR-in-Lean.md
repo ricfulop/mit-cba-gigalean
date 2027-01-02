@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e939579e65643456084cba9ca7c1dc3c81369118`
 - **Formal Proof Files:** `19` (out of `24` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SSSPigeon__SST2AIR-in-Lean.jsonl.gz` (417 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc6` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `185.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc6` | **Last Pushed:** `2026-04-27T22:08:07Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

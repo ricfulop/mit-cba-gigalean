@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `dbca5beed1da77e2ecd1eec207d0451fa57e8aa6`
 - **Formal Proof Files:** `37` (out of `44` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/vaca22__riemann-roch-function-fields.jsonl.gz` (672 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `532.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-07-14T09:54:02Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c8ddfa5978eef078a462d9dc9fd876baa9806e1c`
 - **Formal Proof Files:** `122` (out of `137` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/argotorg__shuffler.lean.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `61.81 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-29T07:02:09Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

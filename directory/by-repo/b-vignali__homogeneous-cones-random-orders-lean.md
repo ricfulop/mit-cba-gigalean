@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/b-vignali/homogeneous-cones-random-orders-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `35a04697032b4ce3a5dd3a462d19ec47becfd347`
+- **Pinned Commit (`main`):** `3338ff604e84320b73f3cf2ee1ee864af8299140`
 - **Formal Proof Files:** `13` (out of `23` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/b-vignali__homogeneous-cones-random-orders-lean.jsonl.gz` (332 B)
 - **Upstream Git Size:** `56.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch b-vignali/homogeneous-cones-random-orders-lean
 
 ## Sample Module Links (Pinned SHA)
 
-- `geometry-topology`: [`Kaneko/Affine.lean`](https://github.com/b-vignali/homogeneous-cones-random-orders-lean/blob/35a04697032b4ce3a5dd3a462d19ec47becfd347/Kaneko/Affine.lean)
-- `theoretical-physics-quantum-gravity`: [`Challenge.lean`](https://github.com/b-vignali/homogeneous-cones-random-orders-lean/blob/35a04697032b4ce3a5dd3a462d19ec47becfd347/Challenge.lean)
-- `theoretical-physics-quantum-gravity`: [`Kaneko.lean`](https://github.com/b-vignali/homogeneous-cones-random-orders-lean/blob/35a04697032b4ce3a5dd3a462d19ec47becfd347/Kaneko.lean)
-- `theoretical-physics-quantum-gravity`: [`Kaneko/Cone.lean`](https://github.com/b-vignali/homogeneous-cones-random-orders-lean/blob/35a04697032b4ce3a5dd3a462d19ec47becfd347/Kaneko/Cone.lean)
+- `geometry-topology`: [`Kaneko/Affine.lean`](https://github.com/b-vignali/homogeneous-cones-random-orders-lean/blob/3338ff604e84320b73f3cf2ee1ee864af8299140/Kaneko/Affine.lean)
+- `theoretical-physics-quantum-gravity`: [`Challenge.lean`](https://github.com/b-vignali/homogeneous-cones-random-orders-lean/blob/3338ff604e84320b73f3cf2ee1ee864af8299140/Challenge.lean)
+- `theoretical-physics-quantum-gravity`: [`Kaneko.lean`](https://github.com/b-vignali/homogeneous-cones-random-orders-lean/blob/3338ff604e84320b73f3cf2ee1ee864af8299140/Kaneko.lean)
+- `theoretical-physics-quantum-gravity`: [`Kaneko/Cone.lean`](https://github.com/b-vignali/homogeneous-cones-random-orders-lean/blob/3338ff604e84320b73f3cf2ee1ee864af8299140/Kaneko/Cone.lean)

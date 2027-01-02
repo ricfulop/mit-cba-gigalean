@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `bc12757ccd661aabc75f0e6ec0528089585a0af3`
 - **Formal Proof Files:** `1,346` (out of `5,329` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kokuyouwind__spinelean.jsonl.gz` (13.1 KB)
-- **Upstream Git Size:** `38.25 MB` | **Stars:** `4` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T11:31:07Z`
+- **Upstream Git Size:** `38.48 MB` | **Stars:** `4` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T13:53:14Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

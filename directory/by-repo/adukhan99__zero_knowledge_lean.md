@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `35da0ff07b30d92473191ce573df9f6b50d20490`
 - **Formal Proof Files:** `18` (out of `32` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/adukhan99__zero_knowledge_lean.jsonl.gz` (439 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `156.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-11-26T10:05:44Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6c4efcbeb7848a122f23e9c60e653cf026b01a37`
 - **Formal Proof Files:** `21` (out of `33` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/vporton__atgt.jsonl.gz` (447 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `412.0 KB` | **Stars:** `2` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0-rc1` | **Last Pushed:** `2026-12-02T15:27:46Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

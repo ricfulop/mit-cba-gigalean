@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0615b6d0e52e5f3de64705d429f1cea9a51adf97`
 - **Formal Proof Files:** `14` (out of `34` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dionyziuz__quantum-tensor-entropy-palomar.jsonl.gz` (320 B)
-- **Upstream Git Size:** `3.32 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-23T09:31:30Z`
+- **Upstream Git Size:** `3.33 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2027-01-02T12:26:15Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Quantum Tensor Entropy: Regularized Crofton Entanglement, Geometric Superadditivity, and Finite Holographic Bounds.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `01ab6bbbf1befbe2b46d837021efd1dd2bdfef22`
 - **Formal Proof Files:** `23` (out of `30` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TPColor__bastien-khormali-conjecture.jsonl.gz` (398 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.27.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `48.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.27.0` | **Last Pushed:** `2026-12-01T10:08:39Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

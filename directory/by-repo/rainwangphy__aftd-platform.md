@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `825ed81aa02236706a78e44090c37e86f6aca8c7`
 - **Formal Proof Files:** `32,497` (out of `49,528` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rainwangphy__aftd-platform__part01.jsonl.gz`, `index/repos/rainwangphy__aftd-platform__part02.jsonl.gz` (422.5 KB)
-- **Upstream Git Size:** `4.92 GB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-02T12:00:13Z`
+- **Upstream Git Size:** `5.11 GB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-02T14:00:13Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/kent-tokyo/chematic
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b7ec89464cc528ab4bc21bdb897b0ba1fcb627af`
+- **Pinned Commit (`main`):** `ba46fac8d818a0a23b88278f12f9e83b3371a784`
 - **Formal Proof Files:** `55` (out of `21,243` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kent-tokyo__chematic.jsonl.gz` (794 B)
-- **Upstream Git Size:** `849.44 MB` | **Stars:** `46` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2027-01-02T11:50:23Z`
+- **Upstream Git Size:** `849.60 MB` | **Stars:** `46` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2027-01-02T13:49:31Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch kent-tokyo/chematic --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`formal/audit/Audit.lean`](https://github.com/kent-tokyo/chematic/blob/b7ec89464cc528ab4bc21bdb897b0ba1fcb627af/formal/audit/Audit.lean)
-- `tactics-meta-infrastructure`: [`formal/fp/lean/Challenges/Check.lean`](https://github.com/kent-tokyo/chematic/blob/b7ec89464cc528ab4bc21bdb897b0ba1fcb627af/formal/fp/lean/Challenges/Check.lean)
-- `tactics-meta-infrastructure`: [`formal/fp/lean/Challenges/Statements.lean`](https://github.com/kent-tokyo/chematic/blob/b7ec89464cc528ab4bc21bdb897b0ba1fcb627af/formal/fp/lean/Challenges/Statements.lean)
-- `tactics-meta-infrastructure`: [`formal/fp/lean/Fp.lean`](https://github.com/kent-tokyo/chematic/blob/b7ec89464cc528ab4bc21bdb897b0ba1fcb627af/formal/fp/lean/Fp.lean)
+- `formalized-papers-general`: [`formal/audit/Audit.lean`](https://github.com/kent-tokyo/chematic/blob/ba46fac8d818a0a23b88278f12f9e83b3371a784/formal/audit/Audit.lean)
+- `tactics-meta-infrastructure`: [`formal/fp/lean/Challenges/Check.lean`](https://github.com/kent-tokyo/chematic/blob/ba46fac8d818a0a23b88278f12f9e83b3371a784/formal/fp/lean/Challenges/Check.lean)
+- `tactics-meta-infrastructure`: [`formal/fp/lean/Challenges/Statements.lean`](https://github.com/kent-tokyo/chematic/blob/ba46fac8d818a0a23b88278f12f9e83b3371a784/formal/fp/lean/Challenges/Statements.lean)
+- `tactics-meta-infrastructure`: [`formal/fp/lean/Fp.lean`](https://github.com/kent-tokyo/chematic/blob/ba46fac8d818a0a23b88278f12f9e83b3371a784/formal/fp/lean/Fp.lean)

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `857f1a060210b0f274a423d55bbf614becb90a0f`
 - **Formal Proof Files:** `14` (out of `26` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/UyNewNas__chen-theorem-lean.jsonl.gz` (398 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `579.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0-rc1` | **Last Pushed:** `2026-09-16T15:46:09Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

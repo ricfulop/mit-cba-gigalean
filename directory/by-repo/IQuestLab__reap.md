@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/IQuestLab/reap
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d9e4ea812f05c4c7f5a6208dad86d58906269fa2`
+- **Pinned Commit (`main`):** `0dd3efa1df821d76f99474dca3a96901e838e6b0`
 - **Formal Proof Files:** `20` (out of `29` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/IQuestLab__reap.jsonl.gz` (424 B)
 - **Upstream Git Size:** `6.97 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0-rc1` | **Last Pushed:** `2027-01-02T11:05:32Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0-rc1` | **Last Pushed:** `2027-01-02T13:05:40Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -30,9 +30,9 @@ python3 scripts/gigalean.py fetch IQuestLab/reap --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`Reap.lean`](https://github.com/IQuestLab/reap/blob/d9e4ea812f05c4c7f5a6208dad86d58906269fa2/Reap.lean)
-- `formalized-papers-general`: [`Reap/Basic.lean`](https://github.com/IQuestLab/reap/blob/d9e4ea812f05c4c7f5a6208dad86d58906269fa2/Reap/Basic.lean)
-- `formalized-papers-general`: [`Reap/Options.lean`](https://github.com/IQuestLab/reap/blob/d9e4ea812f05c4c7f5a6208dad86d58906269fa2/Reap/Options.lean)
-- `tactics-meta-infrastructure`: [`Reap/Tactic/BestFirst.lean`](https://github.com/IQuestLab/reap/blob/d9e4ea812f05c4c7f5a6208dad86d58906269fa2/Reap/Tactic/BestFirst.lean)
-- `tactics-meta-infrastructure`: [`Reap/Tactic/Generator.lean`](https://github.com/IQuestLab/reap/blob/d9e4ea812f05c4c7f5a6208dad86d58906269fa2/Reap/Tactic/Generator.lean)
-- `tactics-meta-infrastructure`: [`Reap/Tactic/IndexedTree.lean`](https://github.com/IQuestLab/reap/blob/d9e4ea812f05c4c7f5a6208dad86d58906269fa2/Reap/Tactic/IndexedTree.lean)
+- `formalized-papers-general`: [`Reap.lean`](https://github.com/IQuestLab/reap/blob/0dd3efa1df821d76f99474dca3a96901e838e6b0/Reap.lean)
+- `formalized-papers-general`: [`Reap/Basic.lean`](https://github.com/IQuestLab/reap/blob/0dd3efa1df821d76f99474dca3a96901e838e6b0/Reap/Basic.lean)
+- `formalized-papers-general`: [`Reap/Options.lean`](https://github.com/IQuestLab/reap/blob/0dd3efa1df821d76f99474dca3a96901e838e6b0/Reap/Options.lean)
+- `tactics-meta-infrastructure`: [`Reap/Tactic/BestFirst.lean`](https://github.com/IQuestLab/reap/blob/0dd3efa1df821d76f99474dca3a96901e838e6b0/Reap/Tactic/BestFirst.lean)
+- `tactics-meta-infrastructure`: [`Reap/Tactic/Generator.lean`](https://github.com/IQuestLab/reap/blob/0dd3efa1df821d76f99474dca3a96901e838e6b0/Reap/Tactic/Generator.lean)
+- `tactics-meta-infrastructure`: [`Reap/Tactic/IndexedTree.lean`](https://github.com/IQuestLab/reap/blob/0dd3efa1df821d76f99474dca3a96901e838e6b0/Reap/Tactic/IndexedTree.lean)

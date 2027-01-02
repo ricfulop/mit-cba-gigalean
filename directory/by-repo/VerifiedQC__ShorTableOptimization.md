@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9dd52092229c0a97a57571645b64ce9a691aadf9`
 - **Formal Proof Files:** `48` (out of `82` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/VerifiedQC__ShorTableOptimization.jsonl.gz` (886 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.01 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc1` | **Last Pushed:** `2026-12-16T06:26:13Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

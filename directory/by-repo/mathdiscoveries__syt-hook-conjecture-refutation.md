@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/syt-hook-conjecture-refutation
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `6b17507f44ec028d99fd05e3f8139cfee846053a`
+- **Pinned Commit (`main`):** `35b47eee9d6d0e2c4556df4eb37247c6a1301cbe`
 - **Formal Proof Files:** `66` (out of `111` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__syt-hook-conjecture-refutation.jsonl.gz` (741 B)
 - **Upstream Git Size:** `1.00 MB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/syt-hook-conjecture-refutation
 
 ## Sample Module Links (Pinned SHA)
 
-- `tensors-ml-gpu`: [`Challenge.lean`](https://github.com/mathdiscoveries/syt-hook-conjecture-refutation/blob/6b17507f44ec028d99fd05e3f8139cfee846053a/Challenge.lean)
-- `tensors-ml-gpu`: [`Solution.lean`](https://github.com/mathdiscoveries/syt-hook-conjecture-refutation/blob/6b17507f44ec028d99fd05e3f8139cfee846053a/Solution.lean)
-- `tensors-ml-gpu`: [`SytHookConjectureRefutation.lean`](https://github.com/mathdiscoveries/syt-hook-conjecture-refutation/blob/6b17507f44ec028d99fd05e3f8139cfee846053a/SytHookConjectureRefutation.lean)
+- `tensors-ml-gpu`: [`Challenge.lean`](https://github.com/mathdiscoveries/syt-hook-conjecture-refutation/blob/35b47eee9d6d0e2c4556df4eb37247c6a1301cbe/Challenge.lean)
+- `tensors-ml-gpu`: [`Solution.lean`](https://github.com/mathdiscoveries/syt-hook-conjecture-refutation/blob/35b47eee9d6d0e2c4556df4eb37247c6a1301cbe/Solution.lean)
+- `tensors-ml-gpu`: [`SytHookConjectureRefutation.lean`](https://github.com/mathdiscoveries/syt-hook-conjecture-refutation/blob/35b47eee9d6d0e2c4556df4eb37247c6a1301cbe/SytHookConjectureRefutation.lean)

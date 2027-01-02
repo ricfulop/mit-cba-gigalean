@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `12` (out of `23` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/wvhulle__ennreal-arith.jsonl.gz` (332 B)
 - **Upstream Git Size:** `122.0 KB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.22.0-rc3` | **Last Pushed:** `2025-09-09T09:23:07Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.22.0-rc3` | **Last Pushed:** `2026-01-12T17:23:07Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

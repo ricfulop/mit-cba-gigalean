@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9312d469bc910909fa1884d47f96651476b43768`
 - **Formal Proof Files:** `39` (out of `759` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/weiyangzen__raisin.jsonl.gz` (678 B)
-- **Upstream Git Size:** `6.61 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2027-01-02T10:42:49Z`
+- **Upstream Git Size:** `6.84 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2027-01-02T12:42:22Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

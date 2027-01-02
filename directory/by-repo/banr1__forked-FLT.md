@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `493083204f3e3b6badd1c6e7f460ef73f7c5a31d`
 - **Formal Proof Files:** `142` (out of `219` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/banr1__forked-FLT.jsonl.gz` (2.4 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `32.69 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0-rc1` | **Last Pushed:** `2026-01-26T06:11:42Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `997922aa07e69f22f65dd8970f75f6d7f04165bf`
 - **Formal Proof Files:** `2,469` (out of `2,842` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/aniimura__ABC.jsonl.gz` (26.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `33.18 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-09-09T07:14:57Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

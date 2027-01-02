@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c483082a60603f0f9dbe62ca99a4a253a493ff63`
 - **Formal Proof Files:** `51` (out of `169` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leandrerutz__math-preprints.jsonl.gz` (726 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.8.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `5.05 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.8.0` | **Last Pushed:** `2027-01-01T21:08:16Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Bermond's conjecture on Hamilton decompositions of Cartesian products.
 
 ## Agent Commands

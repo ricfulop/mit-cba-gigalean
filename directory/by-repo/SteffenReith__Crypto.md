@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5b16c5ee4464bcabc8e7108c6e40892f54205e90`
 - **Formal Proof Files:** `21` (out of `27` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SteffenReith__Crypto.jsonl.gz` (437 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `57.0 KB` | **Stars:** `2` | **License:** `GPL-3.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-04-27T12:01:55Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

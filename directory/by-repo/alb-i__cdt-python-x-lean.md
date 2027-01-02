@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `332ff980d201bfbc9f3861b11b5f846de36168b1`
 - **Formal Proof Files:** `112` (out of `73,444` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alb-i__cdt-python-x-lean.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `29.85 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-09-09T19:16:35Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

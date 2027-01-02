@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `11` (out of `28` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Oscario0__LeanBisection.jsonl.gz` (331 B)
 - **Upstream Git Size:** `65.0 KB` | **Stars:** `3` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `2026-05-07T19:30:46Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `2026-05-07T19:31:29Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

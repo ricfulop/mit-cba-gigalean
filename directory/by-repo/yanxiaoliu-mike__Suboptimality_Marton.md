@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c95ce003749c2c3fa47fbcb5d0a44b95106e5f55`
 - **Formal Proof Files:** `21` (out of `29` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yanxiaoliu-mike__Suboptimality_Marton.jsonl.gz` (516 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `230.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-04T04:56:02Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

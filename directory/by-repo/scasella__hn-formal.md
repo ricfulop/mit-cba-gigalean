@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `fb623401668c3f1298361f2b7105b6c5f0f4f25c`
 - **Formal Proof Files:** `100` (out of `865` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/scasella__hn-formal.jsonl.gz` (1.8 KB)
-- **Upstream Git Size:** `76.45 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-02T12:02:57Z`
+- **Upstream Git Size:** `76.46 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-02T13:58:23Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

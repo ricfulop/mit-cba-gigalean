@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `245657ac40d8efac55e813cca70ce95c184147f4`
 - **Formal Proof Files:** `2,159` (out of `2,502` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ls-lorenzo97__lean-italian-law.jsonl.gz` (17.6 KB)
-- **Upstream Git Size:** `582.33 MB` | **Stars:** `72` | **License:** `MIT`
+- **Upstream Git Size:** `582.33 MB` | **Stars:** `71` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T15:06:30Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

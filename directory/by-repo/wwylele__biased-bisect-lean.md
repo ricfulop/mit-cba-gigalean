@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2e44cf4a01f3e44313b4cda6997145769bfbb396`
 - **Formal Proof Files:** `15` (out of `25` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/wwylele__biased-bisect-lean.jsonl.gz` (377 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `320.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-16T01:05:12Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

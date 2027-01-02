@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/gpartin/LeanDiracDerivation
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e9790fb49bdc4075f1af374918e24476be59d853`
+- **Pinned Commit (`main`):** `49e97c28ed121359bfa89af73fa08d9b95c75902`
 - **Formal Proof Files:** `105` (out of `139` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gpartin__LeanDiracDerivation.jsonl.gz` (1.6 KB)
 - **Upstream Git Size:** `23.03 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-01T16:21:38Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-02T14:05:07Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -30,8 +30,8 @@ python3 scripts/gigalean.py fetch gpartin/LeanDiracDerivation --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`FieldBridge.lean`](https://github.com/gpartin/LeanDiracDerivation/blob/e9790fb49bdc4075f1af374918e24476be59d853/FieldBridge.lean)
-- `algebra`: [`FieldBridgeAudit.lean`](https://github.com/gpartin/LeanDiracDerivation/blob/e9790fb49bdc4075f1af374918e24476be59d853/FieldBridgeAudit.lean)
-- `theoretical-physics-quantum-gravity`: [`LeanDirac.lean`](https://github.com/gpartin/LeanDiracDerivation/blob/e9790fb49bdc4075f1af374918e24476be59d853/LeanDirac.lean)
-- `theoretical-physics-quantum-gravity`: [`LeanDirac/AntiparticleResidueClosure.lean`](https://github.com/gpartin/LeanDiracDerivation/blob/e9790fb49bdc4075f1af374918e24476be59d853/LeanDirac/AntiparticleResidueClosure.lean)
-- `theoretical-physics-quantum-gravity`: [`LeanDirac/BilinearCliffordClosure.lean`](https://github.com/gpartin/LeanDiracDerivation/blob/e9790fb49bdc4075f1af374918e24476be59d853/LeanDirac/BilinearCliffordClosure.lean)
+- `algebra`: [`FieldBridge.lean`](https://github.com/gpartin/LeanDiracDerivation/blob/49e97c28ed121359bfa89af73fa08d9b95c75902/FieldBridge.lean)
+- `algebra`: [`FieldBridgeAudit.lean`](https://github.com/gpartin/LeanDiracDerivation/blob/49e97c28ed121359bfa89af73fa08d9b95c75902/FieldBridgeAudit.lean)
+- `theoretical-physics-quantum-gravity`: [`LeanDirac.lean`](https://github.com/gpartin/LeanDiracDerivation/blob/49e97c28ed121359bfa89af73fa08d9b95c75902/LeanDirac.lean)
+- `theoretical-physics-quantum-gravity`: [`LeanDirac/AntiparticleResidueClosure.lean`](https://github.com/gpartin/LeanDiracDerivation/blob/49e97c28ed121359bfa89af73fa08d9b95c75902/LeanDirac/AntiparticleResidueClosure.lean)
+- `theoretical-physics-quantum-gravity`: [`LeanDirac/BilinearCliffordClosure.lean`](https://github.com/gpartin/LeanDiracDerivation/blob/49e97c28ed121359bfa89af73fa08d9b95c75902/LeanDirac/BilinearCliffordClosure.lean)

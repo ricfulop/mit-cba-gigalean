@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4e3566a2ddbe91a8ad7b107faf8368ae4fe1590f`
 - **Formal Proof Files:** `7` (out of `290` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Sudo-RR__Socrates.jsonl.gz` (288 B)
-- **Upstream Git Size:** `2.04 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T11:35:52Z`
+- **Upstream Git Size:** `2.23 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T12:20:23Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

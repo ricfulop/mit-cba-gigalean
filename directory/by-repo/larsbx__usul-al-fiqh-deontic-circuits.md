@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `200` (out of `1,207` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/larsbx__usul-al-fiqh-deontic-circuits.jsonl.gz` (2.2 KB)
 - **Upstream Git Size:** `20.22 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-26T16:34:05Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-02T12:19:22Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

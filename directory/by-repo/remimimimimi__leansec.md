@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `12` (out of `18` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/remimimimimi__leansec.jsonl.gz` (326 B)
 - **Upstream Git Size:** `44.0 KB` | **Stars:** `11` | **License:** `AGPL-3.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.20.0-rc5` | **Last Pushed:** `2025-05-10T00:32:59Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.20.0-rc5` | **Last Pushed:** `2026-11-06T07:56:33Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

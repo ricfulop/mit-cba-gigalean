@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/lychrel-base10-4run
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d34702f3574e4b2183015a99ebfa9b8bad72c3ce`
+- **Pinned Commit (`main`):** `0f2d8c2c6963d2501220ad0b1a31e840d4d7ad00`
 - **Formal Proof Files:** `11` (out of `41` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__lychrel-base10-4run.jsonl.gz` (320 B)
 - **Upstream Git Size:** `823.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/lychrel-base10-4run --dest .ca
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`Challenge.lean`](https://github.com/mathdiscoveries/lychrel-base10-4run/blob/d34702f3574e4b2183015a99ebfa9b8bad72c3ce/Challenge.lean)
-- `tactics-meta-infrastructure`: [`LychrelBase10NoGo.lean`](https://github.com/mathdiscoveries/lychrel-base10-4run/blob/d34702f3574e4b2183015a99ebfa9b8bad72c3ce/LychrelBase10NoGo.lean)
-- `tactics-meta-infrastructure`: [`LychrelBase10NoGo/AllWidthObstruction.lean`](https://github.com/mathdiscoveries/lychrel-base10-4run/blob/d34702f3574e4b2183015a99ebfa9b8bad72c3ce/LychrelBase10NoGo/AllWidthObstruction.lean)
+- `tactics-meta-infrastructure`: [`Challenge.lean`](https://github.com/mathdiscoveries/lychrel-base10-4run/blob/0f2d8c2c6963d2501220ad0b1a31e840d4d7ad00/Challenge.lean)
+- `tactics-meta-infrastructure`: [`LychrelBase10NoGo.lean`](https://github.com/mathdiscoveries/lychrel-base10-4run/blob/0f2d8c2c6963d2501220ad0b1a31e840d4d7ad00/LychrelBase10NoGo.lean)
+- `tactics-meta-infrastructure`: [`LychrelBase10NoGo/AllWidthObstruction.lean`](https://github.com/mathdiscoveries/lychrel-base10-4run/blob/0f2d8c2c6963d2501220ad0b1a31e840d4d7ad00/LychrelBase10NoGo/AllWidthObstruction.lean)

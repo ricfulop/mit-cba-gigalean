@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6ae7c950600519f7a94bf3cc2c297c3b8670d9b2`
 - **Formal Proof Files:** `31` (out of `86` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Solvency-Labs__SoLean.jsonl.gz` (610 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.15.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.30 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.15.0` | **Last Pushed:** `2026-05-31T22:18:40Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `34` (out of `3,367` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/metask-ai__metacodes.jsonl.gz` (653 B)
 - **Upstream Git Size:** `149.11 MB` | **Stars:** `17` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.14.0` | **Last Pushed:** `2027-01-02T11:43:00Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.14.0` | **Last Pushed:** `2027-01-02T14:04:43Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

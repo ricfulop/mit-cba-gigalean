@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `921e1d70f757832e887475c585f0cc471ee60acc`
 - **Formal Proof Files:** `37` (out of `46` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/adomasbaliuka__formal-universal-hashing.jsonl.gz` (702 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `514.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-10-07T15:06:04Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

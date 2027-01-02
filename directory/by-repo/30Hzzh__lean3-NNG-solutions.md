@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3ed00f906b163eb727903c386ac780d11ec0d901`
 - **Formal Proof Files:** `89` (out of `91` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/30Hzzh__lean3-NNG-solutions.jsonl.gz` (926 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `14.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2024-01-11T07:06:37Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

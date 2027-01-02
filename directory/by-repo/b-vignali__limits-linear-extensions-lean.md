@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/b-vignali/limits-linear-extensions-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `7de19a077ffeefa8f0d80e3da8ba57cef6ba9f48`
+- **Pinned Commit (`main`):** `f6d76a3f3bdbb223bddc8f6e07bae39524d01783`
 - **Formal Proof Files:** `26` (out of `36` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/b-vignali__limits-linear-extensions-lean.jsonl.gz` (442 B)
 - **Upstream Git Size:** `120.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -31,7 +31,7 @@ python3 scripts/gigalean.py fetch b-vignali/limits-linear-extensions-lean --dest
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`BL/Lattice.lean`](https://github.com/b-vignali/limits-linear-extensions-lean/blob/7de19a077ffeefa8f0d80e3da8ba57cef6ba9f48/BL/Lattice.lean)
-- `formalized-papers-general`: [`BL.lean`](https://github.com/b-vignali/limits-linear-extensions-lean/blob/7de19a077ffeefa8f0d80e3da8ba57cef6ba9f48/BL.lean)
-- `formalized-papers-general`: [`BL/Bridge.lean`](https://github.com/b-vignali/limits-linear-extensions-lean/blob/7de19a077ffeefa8f0d80e3da8ba57cef6ba9f48/BL/Bridge.lean)
-- `formalized-papers-general`: [`BL/Closed.lean`](https://github.com/b-vignali/limits-linear-extensions-lean/blob/7de19a077ffeefa8f0d80e3da8ba57cef6ba9f48/BL/Closed.lean)
+- `combinatorics`: [`BL/Lattice.lean`](https://github.com/b-vignali/limits-linear-extensions-lean/blob/f6d76a3f3bdbb223bddc8f6e07bae39524d01783/BL/Lattice.lean)
+- `formalized-papers-general`: [`BL.lean`](https://github.com/b-vignali/limits-linear-extensions-lean/blob/f6d76a3f3bdbb223bddc8f6e07bae39524d01783/BL.lean)
+- `formalized-papers-general`: [`BL/Bridge.lean`](https://github.com/b-vignali/limits-linear-extensions-lean/blob/f6d76a3f3bdbb223bddc8f6e07bae39524d01783/BL/Bridge.lean)
+- `formalized-papers-general`: [`BL/Closed.lean`](https://github.com/b-vignali/limits-linear-extensions-lean/blob/f6d76a3f3bdbb223bddc8f6e07bae39524d01783/BL/Closed.lean)

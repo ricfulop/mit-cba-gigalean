@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/sidra-lang/sidra.sdr
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `0a9993d827262c951d7ce0be953e40bbfd2d12f1`
+- **Pinned Commit (`main`):** `0deb3c337f80fcc1398731edd847a9f1a77ee243`
 - **Formal Proof Files:** `27` (out of `2,556` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sidra-lang__sidra.sdr.jsonl.gz` (495 B)
-- **Upstream Git Size:** `134.38 MB` | **Stars:** `7` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T10:38:28Z`
+- **Upstream Git Size:** `134.82 MB` | **Stars:** `7` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T13:47:37Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch sidra-lang/sidra.sdr --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`formal/CoreSidra/Parser.lean`](https://github.com/sidra-lang/sidra.sdr/blob/0a9993d827262c951d7ce0be953e40bbfd2d12f1/formal/CoreSidra/Parser.lean)
-- `formalized-papers-general`: [`formal/CoreSidra.lean`](https://github.com/sidra-lang/sidra.sdr/blob/0a9993d827262c951d7ce0be953e40bbfd2d12f1/formal/CoreSidra.lean)
-- `formalized-papers-general`: [`formal/CoreSidra/Checker.lean`](https://github.com/sidra-lang/sidra.sdr/blob/0a9993d827262c951d7ce0be953e40bbfd2d12f1/formal/CoreSidra/Checker.lean)
-- `formalized-papers-general`: [`formal/CoreSidra/Concurrency.lean`](https://github.com/sidra-lang/sidra.sdr/blob/0a9993d827262c951d7ce0be953e40bbfd2d12f1/formal/CoreSidra/Concurrency.lean)
+- `computer-science-verification`: [`formal/CoreSidra/Parser.lean`](https://github.com/sidra-lang/sidra.sdr/blob/0deb3c337f80fcc1398731edd847a9f1a77ee243/formal/CoreSidra/Parser.lean)
+- `formalized-papers-general`: [`formal/CoreSidra.lean`](https://github.com/sidra-lang/sidra.sdr/blob/0deb3c337f80fcc1398731edd847a9f1a77ee243/formal/CoreSidra.lean)
+- `formalized-papers-general`: [`formal/CoreSidra/Checker.lean`](https://github.com/sidra-lang/sidra.sdr/blob/0deb3c337f80fcc1398731edd847a9f1a77ee243/formal/CoreSidra/Checker.lean)
+- `formalized-papers-general`: [`formal/CoreSidra/Concurrency.lean`](https://github.com/sidra-lang/sidra.sdr/blob/0deb3c337f80fcc1398731edd847a9f1a77ee243/formal/CoreSidra/Concurrency.lean)

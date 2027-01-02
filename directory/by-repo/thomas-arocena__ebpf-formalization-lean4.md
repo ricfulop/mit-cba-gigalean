@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4cee0d208689636b1652e5ab01cbbfa800c1019e`
 - **Formal Proof Files:** `29` (out of `42` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/thomas-arocena__ebpf-formalization-lean4.jsonl.gz` (528 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.12.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `4.61 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.12.0` | **Last Pushed:** `2026-02-21T20:34:19Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

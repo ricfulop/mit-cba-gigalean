@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `fc0619af542cc501fd1d669c6db3c2ae1d635f37`
 - **Formal Proof Files:** `20` (out of `180` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/timfewi__jit-blood.jsonl.gz` (373 B)
-- **Upstream Git Size:** `784.0 KB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T12:02:52Z`
+- **Upstream Git Size:** `808.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T12:13:13Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

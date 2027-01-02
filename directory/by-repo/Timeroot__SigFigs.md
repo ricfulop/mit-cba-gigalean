@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b7d5949838b6ee2d585dd0aa50ffe85b0d76c2b2`
 - **Formal Proof Files:** `13` (out of `18` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Timeroot__SigFigs.jsonl.gz` (337 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.23.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `91.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.23.0-rc2` | **Last Pushed:** `2025-08-29T15:56:48Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

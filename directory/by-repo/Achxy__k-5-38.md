@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4330f0513173258259f0585d1c1b8a624fda59d2`
 - **Formal Proof Files:** `27` (out of `35` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Achxy__k-5-38.jsonl.gz` (505 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `47.0 KB` | **Stars:** `1` | **License:** `CC0-1.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-09-15T19:32:01Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

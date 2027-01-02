@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `28ff7fae569094f21185c3259467d428561f5d57`
 - **Formal Proof Files:** `65` (out of `101` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/amirsh__SDQL-Compiler.jsonl.gz` (881 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `799.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-01-28T17:04:37Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

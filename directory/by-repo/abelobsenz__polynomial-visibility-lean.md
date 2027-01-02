@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6f83b9e899f2527898601fc3e028e2c016459ae5`
 - **Formal Proof Files:** `18` (out of `27` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/abelobsenz__polynomial-visibility-lean.jsonl.gz` (393 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `240.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-09-05T22:31:18Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

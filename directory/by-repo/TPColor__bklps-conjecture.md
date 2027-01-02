@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9d6b3ff590286fc90b8709d868181daa4285c3f1`
 - **Formal Proof Files:** `114` (out of `119` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TPColor__bklps-conjecture.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.27.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `188.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.27.0` | **Last Pushed:** `2026-10-17T15:34:24Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

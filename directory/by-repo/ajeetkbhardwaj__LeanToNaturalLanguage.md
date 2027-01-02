@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3514f5fc1e8493bdd4d234f3cc8fa8dbd5b5ced0`
 - **Formal Proof Files:** `30` (out of `44` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ajeetkbhardwaj__LeanToNaturalLanguage.jsonl.gz` (667 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc8` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `44.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc8` | **Last Pushed:** `2026-08-23T10:49:26Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a26bdc9d50f8d85689b2c6bcbe8bbc714bdcb996`
 - **Formal Proof Files:** `21` (out of `32` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/amarmaduke__lean-sysf.jsonl.gz` (404 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `63.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `2026-02-12T17:13:56Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

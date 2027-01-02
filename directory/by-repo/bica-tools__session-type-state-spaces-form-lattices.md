@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f74c6f1c5d16e71017f853f34e93eab2a9535f65`
 - **Formal Proof Files:** `23` (out of `47` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bica-tools__session-type-state-spaces-form-lattices.jsonl.gz` (511 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `215.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc2` | **Last Pushed:** `2026-07-20T05:49:29Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

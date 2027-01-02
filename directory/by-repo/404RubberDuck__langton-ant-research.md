@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `d108ef749b25ebdfd2146bea285767db4f1909ae`
 - **Formal Proof Files:** `84` (out of `128` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/404RubberDuck__langton-ant-research.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `9.93 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `10.00 MB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2027-01-02T11:51:09Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

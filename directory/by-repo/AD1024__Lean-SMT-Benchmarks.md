@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `cda392a8cac1bd700c6569e981a55c7bc6f6977f`
 - **Formal Proof Files:** `23` (out of `28` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AD1024__Lean-SMT-Benchmarks.jsonl.gz` (527 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `17.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `2026-12-01T20:41:03Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

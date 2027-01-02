@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7ee61c417c9c876ef7475eb38b6c05accf586d01`
 - **Formal Proof Files:** `27` (out of `659` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/teddyjfpender__qsb-research.jsonl.gz` (511 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `3.72 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-10-27T13:51:47Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

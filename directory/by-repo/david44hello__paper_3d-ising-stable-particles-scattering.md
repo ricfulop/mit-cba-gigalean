@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `114` (out of `157` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_3d-ising-stable-particles-scattering.jsonl.gz` (2.0 KB)
 - **Upstream Git Size:** `5.03 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T03:58:50Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T13:22:12Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Stable particles and scattering states in the 3D Ising scaling limit, from cited results.
 
 ## Agent Commands

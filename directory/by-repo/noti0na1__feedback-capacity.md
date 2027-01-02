@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `19def054c27a00be27ddeca2cd32ceda7b5f1fa5`
 - **Formal Proof Files:** `18` (out of `33` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/noti0na1__feedback-capacity.jsonl.gz` (367 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `382.0 KB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T11:17:33Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

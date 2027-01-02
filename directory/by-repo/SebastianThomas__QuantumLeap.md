@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6a8cc112534c3336cf2453fd525083761751967b`
 - **Formal Proof Files:** `16` (out of `31` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SebastianThomas__QuantumLeap.jsonl.gz` (399 B)
-- **Upstream Git Size:** `97.0 KB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T20:30:08Z`
+- **Upstream Git Size:** `98.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T12:32:05Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

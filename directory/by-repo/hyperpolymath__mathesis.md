@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `15` (out of `732` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hyperpolymath__mathesis.jsonl.gz` (411 B)
 - **Upstream Git Size:** `3.21 MB` | **Stars:** `2` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2027-01-01T23:22:37Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2027-01-02T13:59:16Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

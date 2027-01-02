@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/cubic-gonality-gap-4-5
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `2defb2197e4ed7ffd84828da0f61437e13eb610c`
+- **Pinned Commit (`main`):** `9556ebe51b986d9b2aeda8055c140fb9ba040e29`
 - **Formal Proof Files:** `13` (out of `39` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__cubic-gonality-gap-4-5.jsonl.gz` (308 B)
 - **Upstream Git Size:** `352.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/cubic-gonality-gap-4-5 --dest 
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/cubic-gonality-gap-4-5/blob/2defb2197e4ed7ffd84828da0f61437e13eb610c/Challenge.lean)
-- `combinatorics`: [`CubicGonalityGap45.lean`](https://github.com/mathdiscoveries/cubic-gonality-gap-4-5/blob/2defb2197e4ed7ffd84828da0f61437e13eb610c/CubicGonalityGap45.lean)
-- `combinatorics`: [`CubicGonalityGap45/ChainLower.lean`](https://github.com/mathdiscoveries/cubic-gonality-gap-4-5/blob/2defb2197e4ed7ffd84828da0f61437e13eb610c/CubicGonalityGap45/ChainLower.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/cubic-gonality-gap-4-5/blob/9556ebe51b986d9b2aeda8055c140fb9ba040e29/Challenge.lean)
+- `combinatorics`: [`CubicGonalityGap45.lean`](https://github.com/mathdiscoveries/cubic-gonality-gap-4-5/blob/9556ebe51b986d9b2aeda8055c140fb9ba040e29/CubicGonalityGap45.lean)
+- `combinatorics`: [`CubicGonalityGap45/ChainLower.lean`](https://github.com/mathdiscoveries/cubic-gonality-gap-4-5/blob/9556ebe51b986d9b2aeda8055c140fb9ba040e29/CubicGonalityGap45/ChainLower.lean)

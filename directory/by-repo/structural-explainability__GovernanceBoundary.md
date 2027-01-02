@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `fc5734d1cdeaadea2e5a1098ac0864c0b7b6433b`
 - **Formal Proof Files:** `15` (out of `35` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/structural-explainability__GovernanceBoundary.jsonl.gz` (413 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `39.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-10-31T13:20:38Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
