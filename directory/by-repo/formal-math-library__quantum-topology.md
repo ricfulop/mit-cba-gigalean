@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `cc485809f807bea82f0257f8a2a760ba5eb57f79`
 - **Formal Proof Files:** `356,344` (out of `372,929` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/formal-math-library__quantum-topology__part01.jsonl.gz`, `index/repos/formal-math-library__quantum-topology__part02.jsonl.gz`, `index/repos/formal-math-library__quantum-topology__part03.jsonl.gz`, `index/repos/formal-math-library__quantum-topology__part04.jsonl.gz`, `index/repos/formal-math-library__quantum-topology__part05.jsonl.gz`, `index/repos/formal-math-library__quantum-topology__part06.jsonl.gz`, `index/repos/formal-math-library__quantum-topology__part07.jsonl.gz`, `index/repos/formal-math-library__quantum-topology__part08.jsonl.gz`, `index/repos/formal-math-library__quantum-topology__part09.jsonl.gz`, `index/repos/formal-math-library__quantum-topology__part10.jsonl.gz`, `index/repos/formal-math-library__quantum-topology__part11.jsonl.gz`, `index/repos/formal-math-library__quantum-topology__part12.jsonl.gz`, `index/repos/formal-math-library__quantum-topology__part13.jsonl.gz`, `index/repos/formal-math-library__quantum-topology__part14.jsonl.gz`, `index/repos/formal-math-library__quantum-topology__part15.jsonl.gz` (4.16 MB)
-- **Upstream Git Size:** `1.28 GB` | **Stars:** `154` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.28 GB` | **Stars:** `156` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-30T13:41:33Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
