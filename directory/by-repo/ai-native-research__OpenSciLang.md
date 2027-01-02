@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ai-native-research/OpenSciLang
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `84ad46819398360ebfadf28f00d44caf726aa455`
-- **Formal Proof Files:** `382` (out of `22,460` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `1282572968a571875eb87f3e21b43f1fefa33703`
+- **Formal Proof Files:** `382` (out of `22,478` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ai-native-research__OpenSciLang.jsonl.gz` (4.1 KB)
-- **Upstream Git Size:** `275.55 MB` | **Stars:** `8` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-01T15:25:04Z`
+- **Upstream Git Size:** `276.10 MB` | **Stars:** `9` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T03:43:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -35,15 +35,15 @@ python3 scripts/gigalean.py fetch ai-native-research/OpenSciLang --dest .cache/c
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`problems/crystals/files/20261226-143022-gavinnull-94e5/lean/LJCeiling/Analytic.lean`](https://github.com/ai-native-research/OpenSciLang/blob/84ad46819398360ebfadf28f00d44caf726aa455/problems/crystals/files/20261226-143022-gavinnull-94e5/lean/LJCeiling/Analytic.lean)
-- `analysis`: [`problems/crystals/files/20261226-143022-gavinnull-94e5/lean/LJCeiling/AnalyticA.lean`](https://github.com/ai-native-research/OpenSciLang/blob/84ad46819398360ebfadf28f00d44caf726aa455/problems/crystals/files/20261226-143022-gavinnull-94e5/lean/LJCeiling/AnalyticA.lean)
-- `analysis`: [`problems/crystals/files/20261226-143022-gavinnull-94e5/lean/LJCeiling/AnalyticB.lean`](https://github.com/ai-native-research/OpenSciLang/blob/84ad46819398360ebfadf28f00d44caf726aa455/problems/crystals/files/20261226-143022-gavinnull-94e5/lean/LJCeiling/AnalyticB.lean)
-- `combinatorics`: [`problems/crystals/files/20261226-151820-uknownperson-5100/LJLean/Graph/All.lean`](https://github.com/ai-native-research/OpenSciLang/blob/84ad46819398360ebfadf28f00d44caf726aa455/problems/crystals/files/20261226-151820-uknownperson-5100/LJLean/Graph/All.lean)
-- `combinatorics`: [`problems/crystals/files/20261226-151820-uknownperson-5100/LJLean/Graph/Lists.lean`](https://github.com/ai-native-research/OpenSciLang/blob/84ad46819398360ebfadf28f00d44caf726aa455/problems/crystals/files/20261226-151820-uknownperson-5100/LJLean/Graph/Lists.lean)
-- `combinatorics`: [`problems/crystals/files/20261226-151820-uknownperson-5100/LJLean/Graph/S0.lean`](https://github.com/ai-native-research/OpenSciLang/blob/84ad46819398360ebfadf28f00d44caf726aa455/problems/crystals/files/20261226-151820-uknownperson-5100/LJLean/Graph/S0.lean)
-- `formalized-papers-general`: [`problems/crystals/files/20261226-125349-gavinnull-633b/LJWitness.lean`](https://github.com/ai-native-research/OpenSciLang/blob/84ad46819398360ebfadf28f00d44caf726aa455/problems/crystals/files/20261226-125349-gavinnull-633b/LJWitness.lean)
-- `formalized-papers-general`: [`problems/crystals/files/20261226-125349-gavinnull-633b/Neg.lean`](https://github.com/ai-native-research/OpenSciLang/blob/84ad46819398360ebfadf28f00d44caf726aa455/problems/crystals/files/20261226-125349-gavinnull-633b/Neg.lean)
-- `formalized-papers-general`: [`problems/crystals/files/20261226-125349-gavinnull-633b/gen_tables.lean`](https://github.com/ai-native-research/OpenSciLang/blob/84ad46819398360ebfadf28f00d44caf726aa455/problems/crystals/files/20261226-125349-gavinnull-633b/gen_tables.lean)
-- `geometry-topology`: [`problems/crystals/files/lj-lean-weighted/WeightedCW.lean`](https://github.com/ai-native-research/OpenSciLang/blob/84ad46819398360ebfadf28f00d44caf726aa455/problems/crystals/files/lj-lean-weighted/WeightedCW.lean)
-- `linear-representation`: [`problems/crystals/files/20261226-151820-uknownperson-5100/LJLean/Gram.lean`](https://github.com/ai-native-research/OpenSciLang/blob/84ad46819398360ebfadf28f00d44caf726aa455/problems/crystals/files/20261226-151820-uknownperson-5100/LJLean/Gram.lean)
-- `linear-representation`: [`problems/crystals/files/20261226-151820-uknownperson-5100/LJLean/Tensor.lean`](https://github.com/ai-native-research/OpenSciLang/blob/84ad46819398360ebfadf28f00d44caf726aa455/problems/crystals/files/20261226-151820-uknownperson-5100/LJLean/Tensor.lean)
+- `analysis`: [`problems/crystals/files/20261226-143022-gavinnull-94e5/lean/LJCeiling/Analytic.lean`](https://github.com/ai-native-research/OpenSciLang/blob/1282572968a571875eb87f3e21b43f1fefa33703/problems/crystals/files/20261226-143022-gavinnull-94e5/lean/LJCeiling/Analytic.lean)
+- `analysis`: [`problems/crystals/files/20261226-143022-gavinnull-94e5/lean/LJCeiling/AnalyticA.lean`](https://github.com/ai-native-research/OpenSciLang/blob/1282572968a571875eb87f3e21b43f1fefa33703/problems/crystals/files/20261226-143022-gavinnull-94e5/lean/LJCeiling/AnalyticA.lean)
+- `analysis`: [`problems/crystals/files/20261226-143022-gavinnull-94e5/lean/LJCeiling/AnalyticB.lean`](https://github.com/ai-native-research/OpenSciLang/blob/1282572968a571875eb87f3e21b43f1fefa33703/problems/crystals/files/20261226-143022-gavinnull-94e5/lean/LJCeiling/AnalyticB.lean)
+- `combinatorics`: [`problems/crystals/files/20261226-151820-uknownperson-5100/LJLean/Graph/All.lean`](https://github.com/ai-native-research/OpenSciLang/blob/1282572968a571875eb87f3e21b43f1fefa33703/problems/crystals/files/20261226-151820-uknownperson-5100/LJLean/Graph/All.lean)
+- `combinatorics`: [`problems/crystals/files/20261226-151820-uknownperson-5100/LJLean/Graph/Lists.lean`](https://github.com/ai-native-research/OpenSciLang/blob/1282572968a571875eb87f3e21b43f1fefa33703/problems/crystals/files/20261226-151820-uknownperson-5100/LJLean/Graph/Lists.lean)
+- `combinatorics`: [`problems/crystals/files/20261226-151820-uknownperson-5100/LJLean/Graph/S0.lean`](https://github.com/ai-native-research/OpenSciLang/blob/1282572968a571875eb87f3e21b43f1fefa33703/problems/crystals/files/20261226-151820-uknownperson-5100/LJLean/Graph/S0.lean)
+- `formalized-papers-general`: [`problems/crystals/files/20261226-125349-gavinnull-633b/LJWitness.lean`](https://github.com/ai-native-research/OpenSciLang/blob/1282572968a571875eb87f3e21b43f1fefa33703/problems/crystals/files/20261226-125349-gavinnull-633b/LJWitness.lean)
+- `formalized-papers-general`: [`problems/crystals/files/20261226-125349-gavinnull-633b/Neg.lean`](https://github.com/ai-native-research/OpenSciLang/blob/1282572968a571875eb87f3e21b43f1fefa33703/problems/crystals/files/20261226-125349-gavinnull-633b/Neg.lean)
+- `formalized-papers-general`: [`problems/crystals/files/20261226-125349-gavinnull-633b/gen_tables.lean`](https://github.com/ai-native-research/OpenSciLang/blob/1282572968a571875eb87f3e21b43f1fefa33703/problems/crystals/files/20261226-125349-gavinnull-633b/gen_tables.lean)
+- `geometry-topology`: [`problems/crystals/files/lj-lean-weighted/WeightedCW.lean`](https://github.com/ai-native-research/OpenSciLang/blob/1282572968a571875eb87f3e21b43f1fefa33703/problems/crystals/files/lj-lean-weighted/WeightedCW.lean)
+- `linear-representation`: [`problems/crystals/files/20261226-151820-uknownperson-5100/LJLean/Gram.lean`](https://github.com/ai-native-research/OpenSciLang/blob/1282572968a571875eb87f3e21b43f1fefa33703/problems/crystals/files/20261226-151820-uknownperson-5100/LJLean/Gram.lean)
+- `linear-representation`: [`problems/crystals/files/20261226-151820-uknownperson-5100/LJLean/Tensor.lean`](https://github.com/ai-native-research/OpenSciLang/blob/1282572968a571875eb87f3e21b43f1fefa33703/problems/crystals/files/20261226-151820-uknownperson-5100/LJLean/Tensor.lean)
