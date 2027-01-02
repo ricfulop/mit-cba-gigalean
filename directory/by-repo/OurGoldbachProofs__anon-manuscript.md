@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d77d60b201e291e8a314218253531eb0eccf61e4`
 - **Formal Proof Files:** `11,050` (out of `11,705` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/OurGoldbachProofs__anon-manuscript.jsonl.gz` (143.3 KB)
-- **Upstream Git Size:** `125.64 MB` | **Stars:** `17` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T08:37:51Z`
+- **Upstream Git Size:** `127.34 MB` | **Stars:** `17` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T09:15:05Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -57,7 +57,6 @@ python3 scripts/gigalean.py fetch OurGoldbachProofs/anon-manuscript --dest .cach
 | `tactics-meta-infrastructure` | `12-fouvry-iwaniec-bombieri-vinogradov-and-artin` | 108 |
 | `tactics-meta-infrastructure` | `18-thin-prime-and-fixed-q-goldbach-exceptional-sets` | 97 |
 | `algebra` | `00-all-scales-eps-elliott` | 77 |
-| `tactics-meta-infrastructure` | `27-kaplansky-char-zero-group-rings` | 54 |
 
 ## Sample Module Links (Pinned SHA)
 
