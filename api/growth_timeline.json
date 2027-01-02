@@ -1,28 +1,28 @@
 {
-  "generated_at_utc": "2027-01-02T02:14:40Z",
+  "generated_at_utc": "2027-01-02T06:48:20Z",
   "snapshot_date": "2027-01-02",
-  "total_lean4_repos": 7782,
-  "total_lean4_files": 13057478,
+  "total_lean4_repos": 8039,
+  "total_lean4_files": 13608827,
   "exact_git_repos_count": 47,
   "exact_git_files_covered": 6691442,
-  "exact_git_coverage_pct": 51.2,
+  "exact_git_coverage_pct": 49.2,
   "summary_metrics": {
-    "growth_2022_to_now_x": 580.4,
-    "growth_2026_ytd_x": 45.5,
+    "growth_2022_to_now_x": 604.9,
+    "growth_2026_ytd_x": 47.4,
     "cagr_2022_to_2026_jan_pct": 89.0,
-    "added_since_2026_09_01": 12077785,
+    "added_since_2026_09_01": 12629134,
     "days_since_2026_09_01": 123,
-    "added_since_2026_11_01": 10176729,
-    "added_since_2026_12_01": 8144000,
-    "doubling_time_30d_days": 23.0,
-    "doubling_time_14d_days": 30.6,
-    "q4_2026_doubling_time_days": 28.8,
-    "sep_2026_doubling_time_days": 32.9,
-    "repos_added_in_2026": 6342,
+    "added_since_2026_11_01": 10728078,
+    "added_since_2026_12_01": 8695349,
+    "doubling_time_30d_days": 22.0,
+    "doubling_time_14d_days": 27.0,
+    "q4_2026_doubling_time_days": 28.3,
+    "sep_2026_doubling_time_days": 32.4,
+    "repos_added_in_2026": 6600,
     "cohort_shares_pct": {
-      "frontier": 16.8,
-      "papers": 2.0,
-      "community": 80.8,
+      "frontier": 16.2,
+      "papers": 1.9,
+      "community": 81.5,
       "core": 0.4
     }
   },
@@ -128,11 +128,11 @@
     },
     {
       "date": "2027-01-02",
-      "total_files": 13057478,
-      "repo_count": 7781,
-      "core": 52180,
-      "community": 10553186,
-      "frontier": 2193328,
+      "total_files": 13608827,
+      "repo_count": 8039,
+      "core": 52423,
+      "community": 11087987,
+      "frontier": 2209633,
       "papers": 258784
     }
   ],
@@ -148,7 +148,7 @@
     },
     {
       "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
-      "formal_files": 506738,
+      "formal_files": 506739,
       "launch_date": "2026-12-04",
       "cohort": "community",
       "primary_domain": "tactics-meta-infrastructure",
@@ -157,7 +157,7 @@
     },
     {
       "repo": "dbccpage/omega_codex",
-      "formal_files": 360008,
+      "formal_files": 360047,
       "launch_date": "2026-10-31",
       "cohort": "community",
       "primary_domain": "tactics-meta-infrastructure",
@@ -170,21 +170,21 @@
       "launch_date": "2026-12-23",
       "cohort": "community",
       "primary_domain": "theoretical-physics-quantum-gravity",
-      "stars": 154,
+      "stars": 156,
       "exact_git_history": true
     },
     {
       "repo": "openai/math",
-      "formal_files": 350085,
+      "formal_files": 350086,
       "launch_date": "2026-10-06",
       "cohort": "frontier",
       "primary_domain": "tactics-meta-infrastructure",
-      "stars": 22961,
+      "stars": 23019,
       "exact_git_history": true
     },
     {
       "repo": "humanfia/math",
-      "formal_files": 337101,
+      "formal_files": 337495,
       "launch_date": "2026-12-03",
       "cohort": "community",
       "primary_domain": "algebraic-geometry",
@@ -202,7 +202,7 @@
     },
     {
       "repo": "eth-sri/leanlean-october",
-      "formal_files": 245501,
+      "formal_files": 245521,
       "launch_date": "2026-11-06",
       "cohort": "community",
       "primary_domain": "number-theory",
@@ -220,7 +220,7 @@
     },
     {
       "repo": "mizar/openai-math",
-      "formal_files": 211641,
+      "formal_files": 211642,
       "launch_date": "2026-10-06",
       "cohort": "community",
       "primary_domain": "tactics-meta-infrastructure",
@@ -229,7 +229,7 @@
     },
     {
       "repo": "CocoSgt/riemann-hypothesis-lean",
-      "formal_files": 174793,
+      "formal_files": 175187,
       "launch_date": "2026-11-20",
       "cohort": "frontier",
       "primary_domain": "algebraic-geometry",
@@ -242,7 +242,7 @@
       "launch_date": "2026-11-22",
       "cohort": "frontier",
       "primary_domain": "tactics-meta-infrastructure",
-      "stars": 435,
+      "stars": 434,
       "exact_git_history": false
     }
   ],
@@ -1167,11 +1167,11 @@
     },
     {
       "date": "2027-01-02",
-      "total_files": 13057478,
-      "repo_count": 7781,
-      "core": 52180,
-      "community": 10553186,
-      "frontier": 2193328,
+      "total_files": 13608827,
+      "repo_count": 8039,
+      "core": 52423,
+      "community": 11087987,
+      "frontier": 2209633,
       "papers": 258784
     }
   ]
