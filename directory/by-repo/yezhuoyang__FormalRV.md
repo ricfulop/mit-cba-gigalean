@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/yezhuoyang/FormalRV
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9fe36e48ab549ae0b01cf03dee00164b81c2cbbf`
-- **Formal Proof Files:** `4,797` (out of `21,275` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `2854932a49aaa277da713c580246c5f7586ef5f3`
+- **Formal Proof Files:** `4,797` (out of `21,320` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yezhuoyang__FormalRV.jsonl.gz` (60.9 KB)
-- **Upstream Git Size:** `288.81 MB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T07:47:37Z`
+- **Upstream Git Size:** `288.93 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T09:05:04Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -61,21 +61,21 @@ python3 scripts/gigalean.py fetch yezhuoyang/FormalRV --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`FormalRV/Audit/Gidney2025/Semantic/Bindings/HoareSourceFields.lean`](https://github.com/yezhuoyang/FormalRV/blob/9fe36e48ab549ae0b01cf03dee00164b81c2cbbf/FormalRV/Audit/Gidney2025/Semantic/Bindings/HoareSourceFields.lean)
-- `algebra`: [`FormalRV/Audit/Gidney2025/Semantic/Composition/Success/IdealWord.lean`](https://github.com/yezhuoyang/FormalRV/blob/9fe36e48ab549ae0b01cf03dee00164b81c2cbbf/FormalRV/Audit/Gidney2025/Semantic/Composition/Success/IdealWord.lean)
-- `algebra`: [`FormalRV/Audit/Gidney2025/Semantic/Loops/Loop3/Composition/HoareLoop3WriterAlgebra.lean`](https://github.com/yezhuoyang/FormalRV/blob/9fe36e48ab549ae0b01cf03dee00164b81c2cbbf/FormalRV/Audit/Gidney2025/Semantic/Loops/Loop3/Composition/HoareLoop3WriterAlgebra.lean)
-- `analysis`: [`FormalRV/Audit/CainXu2026/Semantic/Readout/Fourier/HoareFourierReference.lean`](https://github.com/yezhuoyang/FormalRV/blob/9fe36e48ab549ae0b01cf03dee00164b81c2cbbf/FormalRV/Audit/CainXu2026/Semantic/Readout/Fourier/HoareFourierReference.lean)
-- `analysis`: [`FormalRV/Audit/CainXu2026/Semantic/Readout/Fourier/HoareIQFT.lean`](https://github.com/yezhuoyang/FormalRV/blob/9fe36e48ab549ae0b01cf03dee00164b81c2cbbf/FormalRV/Audit/CainXu2026/Semantic/Readout/Fourier/HoareIQFT.lean)
-- `analysis`: [`FormalRV/Audit/CainXu2026/Semantic/Readout/Fourier/HoareIQFTAdmission.lean`](https://github.com/yezhuoyang/FormalRV/blob/9fe36e48ab549ae0b01cf03dee00164b81c2cbbf/FormalRV/Audit/CainXu2026/Semantic/Readout/Fourier/HoareIQFTAdmission.lean)
-- `combinatorics`: [`FormalRV/Audit/Gidney2025/Semantic/Loops/Loop1/Readout/HoareLoop1ReadoutGraph.lean`](https://github.com/yezhuoyang/FormalRV/blob/9fe36e48ab549ae0b01cf03dee00164b81c2cbbf/FormalRV/Audit/Gidney2025/Semantic/Loops/Loop1/Readout/HoareLoop1ReadoutGraph.lean)
-- `combinatorics`: [`FormalRV/Audit/Gidney2025/Semantic/Loops/Loop4/Readout/HoareLoop4ConditionalGraphRows.lean`](https://github.com/yezhuoyang/FormalRV/blob/9fe36e48ab549ae0b01cf03dee00164b81c2cbbf/FormalRV/Audit/Gidney2025/Semantic/Loops/Loop4/Readout/HoareLoop4ConditionalGraphRows.lean)
-- `combinatorics`: [`FormalRV/Audit/Gidney2025/Semantic/Loops/Loop4/Readout/HoareLoop4FirstReadoutGraph.lean`](https://github.com/yezhuoyang/FormalRV/blob/9fe36e48ab549ae0b01cf03dee00164b81c2cbbf/FormalRV/Audit/Gidney2025/Semantic/Loops/Loop4/Readout/HoareLoop4FirstReadoutGraph.lean)
-- `computer-science-verification`: [`FormalRV/Compile/Lowering/Calls/FramedProtocol.lean`](https://github.com/yezhuoyang/FormalRV/blob/9fe36e48ab549ae0b01cf03dee00164b81c2cbbf/FormalRV/Compile/Lowering/Calls/FramedProtocol.lean)
-- `computer-science-verification`: [`FormalRV/Compile/Lowering/Calls/FramedProtocolPrefix.lean`](https://github.com/yezhuoyang/FormalRV/blob/9fe36e48ab549ae0b01cf03dee00164b81c2cbbf/FormalRV/Compile/Lowering/Calls/FramedProtocolPrefix.lean)
-- `computer-science-verification`: [`FormalRV/Compile/Lowering/RecordCompiler/Call/CallBodyConstruction.lean`](https://github.com/yezhuoyang/FormalRV/blob/9fe36e48ab549ae0b01cf03dee00164b81c2cbbf/FormalRV/Compile/Lowering/RecordCompiler/Call/CallBodyConstruction.lean)
-- `formalized-papers-general`: [`FormalRV/Examples/CallRecords/Audit.lean`](https://github.com/yezhuoyang/FormalRV/blob/9fe36e48ab549ae0b01cf03dee00164b81c2cbbf/FormalRV/Examples/CallRecords/Audit.lean)
-- `formalized-papers-general`: [`FormalRV/Examples/CallRecords/Generated.lean`](https://github.com/yezhuoyang/FormalRV/blob/9fe36e48ab549ae0b01cf03dee00164b81c2cbbf/FormalRV/Examples/CallRecords/Generated.lean)
-- `formalized-papers-general`: [`FormalRV/Examples/CallSummaries/Compact.lean`](https://github.com/yezhuoyang/FormalRV/blob/9fe36e48ab549ae0b01cf03dee00164b81c2cbbf/FormalRV/Examples/CallSummaries/Compact.lean)
-- `geometry-topology`: [`FormalRV/Audit/IonQ/Semantic/Compilation/Admission/Affine.lean`](https://github.com/yezhuoyang/FormalRV/blob/9fe36e48ab549ae0b01cf03dee00164b81c2cbbf/FormalRV/Audit/IonQ/Semantic/Compilation/Admission/Affine.lean)
-- `geometry-topology`: [`FormalRV/Audit/IonQ/Semantic/Compilation/Control/Affine.lean`](https://github.com/yezhuoyang/FormalRV/blob/9fe36e48ab549ae0b01cf03dee00164b81c2cbbf/FormalRV/Audit/IonQ/Semantic/Compilation/Control/Affine.lean)
-- `geometry-topology`: [`FormalRV/Audit/IonQ/Semantic/Compilation/Run/Affine.lean`](https://github.com/yezhuoyang/FormalRV/blob/9fe36e48ab549ae0b01cf03dee00164b81c2cbbf/FormalRV/Audit/IonQ/Semantic/Compilation/Run/Affine.lean)
+- `algebra`: [`FormalRV/Audit/Gidney2025/Semantic/Bindings/HoareSourceFields.lean`](https://github.com/yezhuoyang/FormalRV/blob/2854932a49aaa277da713c580246c5f7586ef5f3/FormalRV/Audit/Gidney2025/Semantic/Bindings/HoareSourceFields.lean)
+- `algebra`: [`FormalRV/Audit/Gidney2025/Semantic/Composition/Success/IdealWord.lean`](https://github.com/yezhuoyang/FormalRV/blob/2854932a49aaa277da713c580246c5f7586ef5f3/FormalRV/Audit/Gidney2025/Semantic/Composition/Success/IdealWord.lean)
+- `algebra`: [`FormalRV/Audit/Gidney2025/Semantic/Loops/Loop3/Composition/HoareLoop3WriterAlgebra.lean`](https://github.com/yezhuoyang/FormalRV/blob/2854932a49aaa277da713c580246c5f7586ef5f3/FormalRV/Audit/Gidney2025/Semantic/Loops/Loop3/Composition/HoareLoop3WriterAlgebra.lean)
+- `analysis`: [`FormalRV/Audit/CainXu2026/Semantic/Readout/Fourier/HoareFourierReference.lean`](https://github.com/yezhuoyang/FormalRV/blob/2854932a49aaa277da713c580246c5f7586ef5f3/FormalRV/Audit/CainXu2026/Semantic/Readout/Fourier/HoareFourierReference.lean)
+- `analysis`: [`FormalRV/Audit/CainXu2026/Semantic/Readout/Fourier/HoareIQFT.lean`](https://github.com/yezhuoyang/FormalRV/blob/2854932a49aaa277da713c580246c5f7586ef5f3/FormalRV/Audit/CainXu2026/Semantic/Readout/Fourier/HoareIQFT.lean)
+- `analysis`: [`FormalRV/Audit/CainXu2026/Semantic/Readout/Fourier/HoareIQFTAdmission.lean`](https://github.com/yezhuoyang/FormalRV/blob/2854932a49aaa277da713c580246c5f7586ef5f3/FormalRV/Audit/CainXu2026/Semantic/Readout/Fourier/HoareIQFTAdmission.lean)
+- `combinatorics`: [`FormalRV/Audit/Gidney2025/Semantic/Loops/Loop1/Readout/HoareLoop1ReadoutGraph.lean`](https://github.com/yezhuoyang/FormalRV/blob/2854932a49aaa277da713c580246c5f7586ef5f3/FormalRV/Audit/Gidney2025/Semantic/Loops/Loop1/Readout/HoareLoop1ReadoutGraph.lean)
+- `combinatorics`: [`FormalRV/Audit/Gidney2025/Semantic/Loops/Loop4/Readout/HoareLoop4ConditionalGraphRows.lean`](https://github.com/yezhuoyang/FormalRV/blob/2854932a49aaa277da713c580246c5f7586ef5f3/FormalRV/Audit/Gidney2025/Semantic/Loops/Loop4/Readout/HoareLoop4ConditionalGraphRows.lean)
+- `combinatorics`: [`FormalRV/Audit/Gidney2025/Semantic/Loops/Loop4/Readout/HoareLoop4FirstReadoutGraph.lean`](https://github.com/yezhuoyang/FormalRV/blob/2854932a49aaa277da713c580246c5f7586ef5f3/FormalRV/Audit/Gidney2025/Semantic/Loops/Loop4/Readout/HoareLoop4FirstReadoutGraph.lean)
+- `computer-science-verification`: [`FormalRV/Compile/Lowering/Calls/FramedProtocol.lean`](https://github.com/yezhuoyang/FormalRV/blob/2854932a49aaa277da713c580246c5f7586ef5f3/FormalRV/Compile/Lowering/Calls/FramedProtocol.lean)
+- `computer-science-verification`: [`FormalRV/Compile/Lowering/Calls/FramedProtocolPrefix.lean`](https://github.com/yezhuoyang/FormalRV/blob/2854932a49aaa277da713c580246c5f7586ef5f3/FormalRV/Compile/Lowering/Calls/FramedProtocolPrefix.lean)
+- `computer-science-verification`: [`FormalRV/Compile/Lowering/RecordCompiler/Call/CallBodyConstruction.lean`](https://github.com/yezhuoyang/FormalRV/blob/2854932a49aaa277da713c580246c5f7586ef5f3/FormalRV/Compile/Lowering/RecordCompiler/Call/CallBodyConstruction.lean)
+- `formalized-papers-general`: [`FormalRV/Examples/CallRecords/Audit.lean`](https://github.com/yezhuoyang/FormalRV/blob/2854932a49aaa277da713c580246c5f7586ef5f3/FormalRV/Examples/CallRecords/Audit.lean)
+- `formalized-papers-general`: [`FormalRV/Examples/CallRecords/Generated.lean`](https://github.com/yezhuoyang/FormalRV/blob/2854932a49aaa277da713c580246c5f7586ef5f3/FormalRV/Examples/CallRecords/Generated.lean)
+- `formalized-papers-general`: [`FormalRV/Examples/CallSummaries/Compact.lean`](https://github.com/yezhuoyang/FormalRV/blob/2854932a49aaa277da713c580246c5f7586ef5f3/FormalRV/Examples/CallSummaries/Compact.lean)
+- `geometry-topology`: [`FormalRV/Audit/IonQ/Semantic/Compilation/Admission/Affine.lean`](https://github.com/yezhuoyang/FormalRV/blob/2854932a49aaa277da713c580246c5f7586ef5f3/FormalRV/Audit/IonQ/Semantic/Compilation/Admission/Affine.lean)
+- `geometry-topology`: [`FormalRV/Audit/IonQ/Semantic/Compilation/Control/Affine.lean`](https://github.com/yezhuoyang/FormalRV/blob/2854932a49aaa277da713c580246c5f7586ef5f3/FormalRV/Audit/IonQ/Semantic/Compilation/Control/Affine.lean)
+- `geometry-topology`: [`FormalRV/Audit/IonQ/Semantic/Compilation/Run/Affine.lean`](https://github.com/yezhuoyang/FormalRV/blob/2854932a49aaa277da713c580246c5f7586ef5f3/FormalRV/Audit/IonQ/Semantic/Compilation/Run/Affine.lean)

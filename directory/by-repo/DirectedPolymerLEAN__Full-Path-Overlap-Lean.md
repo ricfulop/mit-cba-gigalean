@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7cbccb2454a459570405b253eb7c128d1a401e0a`
 - **Formal Proof Files:** `822` (out of `845` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DirectedPolymerLEAN__Full-Path-Overlap-Lean.jsonl.gz` (11.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.16 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T12:17:14Z`
 - **Notes:** Auto-discovered from arXiv:2612.47175 — Full-path overlap for directed polymers in strong disorder
 
 ## Agent Commands

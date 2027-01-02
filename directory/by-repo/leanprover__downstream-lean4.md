@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `12,521` (out of `18,318` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__downstream-lean4.jsonl.gz` (150.0 KB)
 - **Upstream Git Size:** `439.99 MB` | **Stars:** `7` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:nightly-2027-01-01` | **Last Pushed:** `2027-01-02T04:42:05Z`
+- **Lean Toolchain:** `leanprover/lean4:nightly-2027-01-01` | **Last Pushed:** `2027-01-02T08:42:20Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

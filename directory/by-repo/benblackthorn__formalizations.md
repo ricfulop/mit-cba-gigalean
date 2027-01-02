@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/benblackthorn/formalizations
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `733d2233260fddcca0141156f6588b416f7ec5cb`
+- **Pinned Commit (`main`):** `0d3d856ecec6da10b0300c06819ba2e9ee4b41be`
 - **Formal Proof Files:** `15,312` (out of `15,500` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/benblackthorn__formalizations.jsonl.gz` (159.7 KB)
 - **Upstream Git Size:** `21.65 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-01T05:44:57Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T09:08:11Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (3 entries) — Integral complements of cyclic ternary Legendre words.
 
 ## Agent Commands
@@ -61,21 +61,21 @@ python3 scripts/gigalean.py fetch benblackthorn/formalizations --dest .cache/che
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`butson-fixed-level-defects/formal/BHP6MarkedPolynomialUniqueness.lean`](https://github.com/benblackthorn/formalizations/blob/733d2233260fddcca0141156f6588b416f7ec5cb/butson-fixed-level-defects/formal/BHP6MarkedPolynomialUniqueness.lean)
-- `algebra`: [`butson-fixed-level-defects/formal/BHP8ClockFields.lean`](https://github.com/benblackthorn/formalizations/blob/733d2233260fddcca0141156f6588b416f7ec5cb/butson-fixed-level-defects/formal/BHP8ClockFields.lean)
-- `algebra`: [`butson-fixed-level-defects/formal/BHT1CompactGroups.lean`](https://github.com/benblackthorn/formalizations/blob/733d2233260fddcca0141156f6588b416f7ec5cb/butson-fixed-level-defects/formal/BHT1CompactGroups.lean)
-- `algebraic-geometry`: [`butson-fixed-level-defects/formal/BHT11DirectSpikeDivisor.lean`](https://github.com/benblackthorn/formalizations/blob/733d2233260fddcca0141156f6588b416f7ec5cb/butson-fixed-level-defects/formal/BHT11DirectSpikeDivisor.lean)
-- `algebraic-geometry`: [`polylogarithmic-extractors/OAISharedZariskiCurve.lean`](https://github.com/benblackthorn/formalizations/blob/733d2233260fddcca0141156f6588b416f7ec5cb/polylogarithmic-extractors/OAISharedZariskiCurve.lean)
-- `analysis`: [`butson-fixed-level-defects/formal/BHC5FourierLetter.lean`](https://github.com/benblackthorn/formalizations/blob/733d2233260fddcca0141156f6588b416f7ec5cb/butson-fixed-level-defects/formal/BHC5FourierLetter.lean)
-- `analysis`: [`butson-fixed-level-defects/formal/BHC5FourierShift.lean`](https://github.com/benblackthorn/formalizations/blob/733d2233260fddcca0141156f6588b416f7ec5cb/butson-fixed-level-defects/formal/BHC5FourierShift.lean)
-- `analysis`: [`butson-fixed-level-defects/formal/BHC5PartialFourier.lean`](https://github.com/benblackthorn/formalizations/blob/733d2233260fddcca0141156f6588b416f7ec5cb/butson-fixed-level-defects/formal/BHC5PartialFourier.lean)
-- `combinatorics`: [`butson-fixed-level-defects/formal/BHC5GraphChart.lean`](https://github.com/benblackthorn/formalizations/blob/733d2233260fddcca0141156f6588b416f7ec5cb/butson-fixed-level-defects/formal/BHC5GraphChart.lean)
-- `combinatorics`: [`butson-fixed-level-defects/formal/BHC5RowIncidence.lean`](https://github.com/benblackthorn/formalizations/blob/733d2233260fddcca0141156f6588b416f7ec5cb/butson-fixed-level-defects/formal/BHC5RowIncidence.lean)
-- `combinatorics`: [`butson-fixed-level-defects/formal/BHP2BeamGraph.lean`](https://github.com/benblackthorn/formalizations/blob/733d2233260fddcca0141156f6588b416f7ec5cb/butson-fixed-level-defects/formal/BHP2BeamGraph.lean)
-- `computer-science-verification`: [`hadamard-counting/HadamardCount/Listing/Program/RankCompression.lean`](https://github.com/benblackthorn/formalizations/blob/733d2233260fddcca0141156f6588b416f7ec5cb/hadamard-counting/HadamardCount/Listing/Program/RankCompression.lean)
-- `computer-science-verification`: [`polylogarithmic-extractors/PECodecHash.lean`](https://github.com/benblackthorn/formalizations/blob/733d2233260fddcca0141156f6588b416f7ec5cb/polylogarithmic-extractors/PECodecHash.lean)
-- `computer-science-verification`: [`polylogarithmic-extractors/PEDenseHashEstimate.lean`](https://github.com/benblackthorn/formalizations/blob/733d2233260fddcca0141156f6588b416f7ec5cb/polylogarithmic-extractors/PEDenseHashEstimate.lean)
-- `geometry-topology`: [`butson-fixed-level-defects/formal/BHFifthAffine.lean`](https://github.com/benblackthorn/formalizations/blob/733d2233260fddcca0141156f6588b416f7ec5cb/butson-fixed-level-defects/formal/BHFifthAffine.lean)
-- `geometry-topology`: [`hadamard-counting/HadamardCount/PartialHadamard/Survival/NearEuclidean.lean`](https://github.com/benblackthorn/formalizations/blob/733d2233260fddcca0141156f6588b416f7ec5cb/hadamard-counting/HadamardCount/PartialHadamard/Survival/NearEuclidean.lean)
-- `geometry-topology`: [`order-25-fifth-root-census/formal/Order25CrossedAffineData.lean`](https://github.com/benblackthorn/formalizations/blob/733d2233260fddcca0141156f6588b416f7ec5cb/order-25-fifth-root-census/formal/Order25CrossedAffineData.lean)
-- `hardware-circuits-zk`: [`butson-fixed-level-defects/formal/BHP8PanelLookup.lean`](https://github.com/benblackthorn/formalizations/blob/733d2233260fddcca0141156f6588b416f7ec5cb/butson-fixed-level-defects/formal/BHP8PanelLookup.lean)
+- `algebra`: [`butson-fixed-level-defects/formal/BHP6MarkedPolynomialUniqueness.lean`](https://github.com/benblackthorn/formalizations/blob/0d3d856ecec6da10b0300c06819ba2e9ee4b41be/butson-fixed-level-defects/formal/BHP6MarkedPolynomialUniqueness.lean)
+- `algebra`: [`butson-fixed-level-defects/formal/BHP8ClockFields.lean`](https://github.com/benblackthorn/formalizations/blob/0d3d856ecec6da10b0300c06819ba2e9ee4b41be/butson-fixed-level-defects/formal/BHP8ClockFields.lean)
+- `algebra`: [`butson-fixed-level-defects/formal/BHT1CompactGroups.lean`](https://github.com/benblackthorn/formalizations/blob/0d3d856ecec6da10b0300c06819ba2e9ee4b41be/butson-fixed-level-defects/formal/BHT1CompactGroups.lean)
+- `algebraic-geometry`: [`butson-fixed-level-defects/formal/BHT11DirectSpikeDivisor.lean`](https://github.com/benblackthorn/formalizations/blob/0d3d856ecec6da10b0300c06819ba2e9ee4b41be/butson-fixed-level-defects/formal/BHT11DirectSpikeDivisor.lean)
+- `algebraic-geometry`: [`polylogarithmic-extractors/OAISharedZariskiCurve.lean`](https://github.com/benblackthorn/formalizations/blob/0d3d856ecec6da10b0300c06819ba2e9ee4b41be/polylogarithmic-extractors/OAISharedZariskiCurve.lean)
+- `analysis`: [`butson-fixed-level-defects/formal/BHC5FourierLetter.lean`](https://github.com/benblackthorn/formalizations/blob/0d3d856ecec6da10b0300c06819ba2e9ee4b41be/butson-fixed-level-defects/formal/BHC5FourierLetter.lean)
+- `analysis`: [`butson-fixed-level-defects/formal/BHC5FourierShift.lean`](https://github.com/benblackthorn/formalizations/blob/0d3d856ecec6da10b0300c06819ba2e9ee4b41be/butson-fixed-level-defects/formal/BHC5FourierShift.lean)
+- `analysis`: [`butson-fixed-level-defects/formal/BHC5PartialFourier.lean`](https://github.com/benblackthorn/formalizations/blob/0d3d856ecec6da10b0300c06819ba2e9ee4b41be/butson-fixed-level-defects/formal/BHC5PartialFourier.lean)
+- `combinatorics`: [`butson-fixed-level-defects/formal/BHC5GraphChart.lean`](https://github.com/benblackthorn/formalizations/blob/0d3d856ecec6da10b0300c06819ba2e9ee4b41be/butson-fixed-level-defects/formal/BHC5GraphChart.lean)
+- `combinatorics`: [`butson-fixed-level-defects/formal/BHC5RowIncidence.lean`](https://github.com/benblackthorn/formalizations/blob/0d3d856ecec6da10b0300c06819ba2e9ee4b41be/butson-fixed-level-defects/formal/BHC5RowIncidence.lean)
+- `combinatorics`: [`butson-fixed-level-defects/formal/BHP2BeamGraph.lean`](https://github.com/benblackthorn/formalizations/blob/0d3d856ecec6da10b0300c06819ba2e9ee4b41be/butson-fixed-level-defects/formal/BHP2BeamGraph.lean)
+- `computer-science-verification`: [`hadamard-counting/HadamardCount/Listing/Program/RankCompression.lean`](https://github.com/benblackthorn/formalizations/blob/0d3d856ecec6da10b0300c06819ba2e9ee4b41be/hadamard-counting/HadamardCount/Listing/Program/RankCompression.lean)
+- `computer-science-verification`: [`polylogarithmic-extractors/PECodecHash.lean`](https://github.com/benblackthorn/formalizations/blob/0d3d856ecec6da10b0300c06819ba2e9ee4b41be/polylogarithmic-extractors/PECodecHash.lean)
+- `computer-science-verification`: [`polylogarithmic-extractors/PEDenseHashEstimate.lean`](https://github.com/benblackthorn/formalizations/blob/0d3d856ecec6da10b0300c06819ba2e9ee4b41be/polylogarithmic-extractors/PEDenseHashEstimate.lean)
+- `geometry-topology`: [`butson-fixed-level-defects/formal/BHFifthAffine.lean`](https://github.com/benblackthorn/formalizations/blob/0d3d856ecec6da10b0300c06819ba2e9ee4b41be/butson-fixed-level-defects/formal/BHFifthAffine.lean)
+- `geometry-topology`: [`hadamard-counting/HadamardCount/PartialHadamard/Survival/NearEuclidean.lean`](https://github.com/benblackthorn/formalizations/blob/0d3d856ecec6da10b0300c06819ba2e9ee4b41be/hadamard-counting/HadamardCount/PartialHadamard/Survival/NearEuclidean.lean)
+- `geometry-topology`: [`order-25-fifth-root-census/formal/Order25CrossedAffineData.lean`](https://github.com/benblackthorn/formalizations/blob/0d3d856ecec6da10b0300c06819ba2e9ee4b41be/order-25-fifth-root-census/formal/Order25CrossedAffineData.lean)
+- `hardware-circuits-zk`: [`butson-fixed-level-defects/formal/BHP8PanelLookup.lean`](https://github.com/benblackthorn/formalizations/blob/0d3d856ecec6da10b0300c06819ba2e9ee4b41be/butson-fixed-level-defects/formal/BHP8PanelLookup.lean)

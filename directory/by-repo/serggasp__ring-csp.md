@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f0cfcdac2e89258fff2ed99b6be261f789739988`
 - **Formal Proof Files:** `2,877` (out of `2,967` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/serggasp__ring-csp.jsonl.gz` (29.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `10.23 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T00:16:56Z`
 - **Notes:** Auto-discovered from arXiv:2612.51118 — Counting Connected and Acyclic Sets in Subexponential Time via Ring CSPs
 
 ## Agent Commands

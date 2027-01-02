@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `78c49e652fd87ab6e944ccb91b7f32924d6f978c`
 - **Formal Proof Files:** `130` (out of `665` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/randynlinda4ever-dot__homogeneous-profile-geometry.jsonl.gz` (2.2 KB)
-- **Upstream Git Size:** `1.18 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `5.39 MB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.22.0` | **Last Pushed:** `2027-01-02T06:43:55Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

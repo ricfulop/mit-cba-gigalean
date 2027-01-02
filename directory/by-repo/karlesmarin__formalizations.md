@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `47f01352579455742a41d7214e13f3a03c0e72cf`
 - **Formal Proof Files:** `1,276` (out of `1,903` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/karlesmarin__formalizations.jsonl.gz` (16.2 KB)
-- **Upstream Git Size:** `24.97 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T07:52:38Z`
+- **Upstream Git Size:** `25.06 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T08:12:20Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

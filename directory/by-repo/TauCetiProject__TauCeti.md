@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `16d634309de641b138e0d1edf56c20e1435d608a`
 - **Formal Proof Files:** `112,816` (out of `112,933` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TauCetiProject__TauCeti__part01.jsonl.gz`, `index/repos/TauCetiProject__TauCeti__part02.jsonl.gz`, `index/repos/TauCetiProject__TauCeti__part03.jsonl.gz`, `index/repos/TauCetiProject__TauCeti__part04.jsonl.gz`, `index/repos/TauCetiProject__TauCeti__part05.jsonl.gz` (1.33 MB)
-- **Upstream Git Size:** `2.20 GB` | **Stars:** `440` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2027-01-02T07:54:13Z`
+- **Upstream Git Size:** `2.20 GB` | **Stars:** `441` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2027-01-02T09:04:36Z`
 - **Notes:** AI-authored and AI-reviewed Lean 4 mathematical library downstream of Mathlib.
 
 ## Agent Commands

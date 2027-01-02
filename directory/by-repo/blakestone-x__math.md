@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/blakestone-x/math
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`polyglot_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `78438ca5fdf4b2370c32d6e7c5b08c27d85b33f0`
-- **Formal Proof Files:** `6,195` (out of `90,745` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/blakestone-x__math.jsonl.gz` (128.5 KB)
-- **Upstream Git Size:** `1.60 GB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2027-01-02T07:56:43Z`
+- **Pinned Commit (`main`):** `ac3bc1aa8715a0ea7b9b29824c646387229f94b3`
+- **Formal Proof Files:** `6,221` (out of `91,006` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/blakestone-x__math.jsonl.gz` (128.9 KB)
+- **Upstream Git Size:** `1.61 GB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2027-01-02T09:06:48Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:lakefile.lean mathlib).
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch blakestone-x/math --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`combinatorics`](../by-domain/combinatorics.md) | 1,378 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 1,404 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 801 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 720 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 709 |
@@ -44,8 +44,8 @@ python3 scripts/gigalean.py fetch blakestone-x/math --dest .cache/checkouts
 | `combinatorics` | `Combinatorics` | 471 |
 | `number-theory` | `Number-Theory` | 466 |
 | `probability-statistics` | `Probability` | 453 |
+| `combinatorics` | `Graph-Theory` | 368 |
 | `computer-science-verification` | `Verification` | 348 |
-| `combinatorics` | `Graph-Theory` | 342 |
 | `algebra` | `Algebra` | 280 |
 | `combinatorics` | `Graph-Algorithms` | 227 |
 | `tactics-meta-infrastructure` | `Graph-Theory` | 217 |
@@ -63,21 +63,21 @@ python3 scripts/gigalean.py fetch blakestone-x/math --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`201-avoiding-ascent-sequences/PolynomialDerivation.lean`](https://github.com/blakestone-x/math/blob/78438ca5fdf4b2370c32d6e7c5b08c27d85b33f0/201-avoiding-ascent-sequences/PolynomialDerivation.lean)
-- `algebra`: [`201-avoiding-ascent-sequences/PolynomialFamily.lean`](https://github.com/blakestone-x/math/blob/78438ca5fdf4b2370c32d6e7c5b08c27d85b33f0/201-avoiding-ascent-sequences/PolynomialFamily.lean)
-- `algebra`: [`201-avoiding-ascent-sequences/PolynomialJets.lean`](https://github.com/blakestone-x/math/blob/78438ca5fdf4b2370c32d6e7c5b08c27d85b33f0/201-avoiding-ascent-sequences/PolynomialJets.lean)
-- `algebraic-geometry`: [`A220018/DivisorGrid.lean`](https://github.com/blakestone-x/math/blob/78438ca5fdf4b2370c32d6e7c5b08c27d85b33f0/A220018/DivisorGrid.lean)
-- `algebraic-geometry`: [`A300984/DivisorFormulas.lean`](https://github.com/blakestone-x/math/blob/78438ca5fdf4b2370c32d6e7c5b08c27d85b33f0/A300984/DivisorFormulas.lean)
-- `algebraic-geometry`: [`Algebraic-Geometry/Amendola-Ranestad-Sturmfels-Bivariate-Gaussian-Conjecture-2-20261226/Lean-Exceptional-Gaussian-Jacobians/Check.lean`](https://github.com/blakestone-x/math/blob/78438ca5fdf4b2370c32d6e7c5b08c27d85b33f0/Algebraic-Geometry/Amendola-Ranestad-Sturmfels-Bivariate-Gaussian-Conjecture-2-20261226/Lean-Exceptional-Gaussian-Jacobians/Check.lean)
-- `analysis`: [`A073642/Asymptotic.lean`](https://github.com/blakestone-x/math/blob/78438ca5fdf4b2370c32d6e7c5b08c27d85b33f0/A073642/Asymptotic.lean)
-- `analysis`: [`A294413/Analytic.lean`](https://github.com/blakestone-x/math/blob/78438ca5fdf4b2370c32d6e7c5b08c27d85b33f0/A294413/Analytic.lean)
-- `analysis`: [`A294532/Analytic.lean`](https://github.com/blakestone-x/math/blob/78438ca5fdf4b2370c32d6e7c5b08c27d85b33f0/A294532/Analytic.lean)
-- `combinatorics`: [`A084481/formal/BoardLattice.lean`](https://github.com/blakestone-x/math/blob/78438ca5fdf4b2370c32d6e7c5b08c27d85b33f0/A084481/formal/BoardLattice.lean)
-- `combinatorics`: [`A084481/formal/CompleteTiling.lean`](https://github.com/blakestone-x/math/blob/78438ca5fdf4b2370c32d6e7c5b08c27d85b33f0/A084481/formal/CompleteTiling.lean)
-- `combinatorics`: [`A084481/formal/TilingCover.lean`](https://github.com/blakestone-x/math/blob/78438ca5fdf4b2370c32d6e7c5b08c27d85b33f0/A084481/formal/TilingCover.lean)
-- `computer-science-verification`: [`A060318/LTS/oeis-a060318.R2.H1.lean`](https://github.com/blakestone-x/math/blob/78438ca5fdf4b2370c32d6e7c5b08c27d85b33f0/A060318/LTS/oeis-a060318.R2.H1.lean)
-- `computer-science-verification`: [`Algorithms/Bonnet-Hamiltonian-Cycle-Path-Sidestep-Linear-Edit-Radius-20261228/RobustDomination-Lean/Check.lean`](https://github.com/blakestone-x/math/blob/78438ca5fdf4b2370c32d6e7c5b08c27d85b33f0/Algorithms/Bonnet-Hamiltonian-Cycle-Path-Sidestep-Linear-Edit-Radius-20261228/RobustDomination-Lean/Check.lean)
-- `computer-science-verification`: [`Algorithms/Bonnet-Hamiltonian-Cycle-Path-Sidestep-Linear-Edit-Radius-20261228/RobustDomination-Lean/RobustDomination.lean`](https://github.com/blakestone-x/math/blob/78438ca5fdf4b2370c32d6e7c5b08c27d85b33f0/Algorithms/Bonnet-Hamiltonian-Cycle-Path-Sidestep-Linear-Edit-Radius-20261228/RobustDomination-Lean/RobustDomination.lean)
-- `formalized-papers-general`: [`201-avoiding-ascent-sequences/AlgebraicBranch.lean`](https://github.com/blakestone-x/math/blob/78438ca5fdf4b2370c32d6e7c5b08c27d85b33f0/201-avoiding-ascent-sequences/AlgebraicBranch.lean)
-- `formalized-papers-general`: [`201-avoiding-ascent-sequences/BivariateCert.lean`](https://github.com/blakestone-x/math/blob/78438ca5fdf4b2370c32d6e7c5b08c27d85b33f0/201-avoiding-ascent-sequences/BivariateCert.lean)
-- `formalized-papers-general`: [`201-avoiding-ascent-sequences/BivariateJets.lean`](https://github.com/blakestone-x/math/blob/78438ca5fdf4b2370c32d6e7c5b08c27d85b33f0/201-avoiding-ascent-sequences/BivariateJets.lean)
+- `algebra`: [`201-avoiding-ascent-sequences/PolynomialDerivation.lean`](https://github.com/blakestone-x/math/blob/ac3bc1aa8715a0ea7b9b29824c646387229f94b3/201-avoiding-ascent-sequences/PolynomialDerivation.lean)
+- `algebra`: [`201-avoiding-ascent-sequences/PolynomialFamily.lean`](https://github.com/blakestone-x/math/blob/ac3bc1aa8715a0ea7b9b29824c646387229f94b3/201-avoiding-ascent-sequences/PolynomialFamily.lean)
+- `algebra`: [`201-avoiding-ascent-sequences/PolynomialJets.lean`](https://github.com/blakestone-x/math/blob/ac3bc1aa8715a0ea7b9b29824c646387229f94b3/201-avoiding-ascent-sequences/PolynomialJets.lean)
+- `algebraic-geometry`: [`A220018/DivisorGrid.lean`](https://github.com/blakestone-x/math/blob/ac3bc1aa8715a0ea7b9b29824c646387229f94b3/A220018/DivisorGrid.lean)
+- `algebraic-geometry`: [`A300984/DivisorFormulas.lean`](https://github.com/blakestone-x/math/blob/ac3bc1aa8715a0ea7b9b29824c646387229f94b3/A300984/DivisorFormulas.lean)
+- `algebraic-geometry`: [`Algebraic-Geometry/Amendola-Ranestad-Sturmfels-Bivariate-Gaussian-Conjecture-2-20261226/Lean-Exceptional-Gaussian-Jacobians/Check.lean`](https://github.com/blakestone-x/math/blob/ac3bc1aa8715a0ea7b9b29824c646387229f94b3/Algebraic-Geometry/Amendola-Ranestad-Sturmfels-Bivariate-Gaussian-Conjecture-2-20261226/Lean-Exceptional-Gaussian-Jacobians/Check.lean)
+- `analysis`: [`A073642/Asymptotic.lean`](https://github.com/blakestone-x/math/blob/ac3bc1aa8715a0ea7b9b29824c646387229f94b3/A073642/Asymptotic.lean)
+- `analysis`: [`A294413/Analytic.lean`](https://github.com/blakestone-x/math/blob/ac3bc1aa8715a0ea7b9b29824c646387229f94b3/A294413/Analytic.lean)
+- `analysis`: [`A294532/Analytic.lean`](https://github.com/blakestone-x/math/blob/ac3bc1aa8715a0ea7b9b29824c646387229f94b3/A294532/Analytic.lean)
+- `combinatorics`: [`A084481/formal/BoardLattice.lean`](https://github.com/blakestone-x/math/blob/ac3bc1aa8715a0ea7b9b29824c646387229f94b3/A084481/formal/BoardLattice.lean)
+- `combinatorics`: [`A084481/formal/CompleteTiling.lean`](https://github.com/blakestone-x/math/blob/ac3bc1aa8715a0ea7b9b29824c646387229f94b3/A084481/formal/CompleteTiling.lean)
+- `combinatorics`: [`A084481/formal/TilingCover.lean`](https://github.com/blakestone-x/math/blob/ac3bc1aa8715a0ea7b9b29824c646387229f94b3/A084481/formal/TilingCover.lean)
+- `computer-science-verification`: [`A060318/LTS/oeis-a060318.R2.H1.lean`](https://github.com/blakestone-x/math/blob/ac3bc1aa8715a0ea7b9b29824c646387229f94b3/A060318/LTS/oeis-a060318.R2.H1.lean)
+- `computer-science-verification`: [`Algorithms/Bonnet-Hamiltonian-Cycle-Path-Sidestep-Linear-Edit-Radius-20261228/RobustDomination-Lean/Check.lean`](https://github.com/blakestone-x/math/blob/ac3bc1aa8715a0ea7b9b29824c646387229f94b3/Algorithms/Bonnet-Hamiltonian-Cycle-Path-Sidestep-Linear-Edit-Radius-20261228/RobustDomination-Lean/Check.lean)
+- `computer-science-verification`: [`Algorithms/Bonnet-Hamiltonian-Cycle-Path-Sidestep-Linear-Edit-Radius-20261228/RobustDomination-Lean/RobustDomination.lean`](https://github.com/blakestone-x/math/blob/ac3bc1aa8715a0ea7b9b29824c646387229f94b3/Algorithms/Bonnet-Hamiltonian-Cycle-Path-Sidestep-Linear-Edit-Radius-20261228/RobustDomination-Lean/RobustDomination.lean)
+- `formalized-papers-general`: [`201-avoiding-ascent-sequences/AlgebraicBranch.lean`](https://github.com/blakestone-x/math/blob/ac3bc1aa8715a0ea7b9b29824c646387229f94b3/201-avoiding-ascent-sequences/AlgebraicBranch.lean)
+- `formalized-papers-general`: [`201-avoiding-ascent-sequences/BivariateCert.lean`](https://github.com/blakestone-x/math/blob/ac3bc1aa8715a0ea7b9b29824c646387229f94b3/201-avoiding-ascent-sequences/BivariateCert.lean)
+- `formalized-papers-general`: [`201-avoiding-ascent-sequences/BivariateJets.lean`](https://github.com/blakestone-x/math/blob/ac3bc1aa8715a0ea7b9b29824c646387229f94b3/201-avoiding-ascent-sequences/BivariateJets.lean)

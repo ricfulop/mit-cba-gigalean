@@ -2,8 +2,8 @@
 
 - **Upstream URL:** https://github.com/New-Beginning-Universe-Research-Group/CSQIT
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`csqit-main`):** `45a0cb2a312475a6563074b0b5283394a1fb8905`
-- **Formal Proof Files:** `206` (out of `308` total files; `truncated: false`)
+- **Pinned Commit (`csqit-main`):** `88735c7449a4c4ab62d16fc74885d573c736390c`
+- **Formal Proof Files:** `208` (out of `312` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/New-Beginning-Universe-Research-Group__CSQIT.jsonl.gz` (3.5 KB)
 - **Upstream Git Size:** `9.73 MB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc6` | **Last Pushed:** `2027-01-02T06:40:39Z`
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch New-Beginning-Universe-Research-Group/CSQIT --
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 152 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 154 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 34 |
 | [`information-game-theory`](../by-domain/information-game-theory.md) | 6 |
 | [`algebra`](../by-domain/algebra.md) | 3 |
@@ -52,26 +52,26 @@ python3 scripts/gigalean.py fetch New-Beginning-Universe-Research-Group/CSQIT --
 | `formalized-papers-general` | `CSQIT_CosmicTime` | 2 |
 | `formalized-papers-general` | `CSQIT_Falsification` | 2 |
 | `formalized-papers-general` | `CSQIT_GCDRestate` | 2 |
+| `formalized-papers-general` | `CSQIT_LayerStrictify` | 2 |
 | `formalized-papers-general` | `CSQIT_NetDiff` | 2 |
-| `formalized-papers-general` | `CSQIT_Observation` | 2 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`CSQIT_W1/GroupTheoreticOrigin.lean`](https://github.com/New-Beginning-Universe-Research-Group/CSQIT/blob/45a0cb2a312475a6563074b0b5283394a1fb8905/CSQIT_W1/GroupTheoreticOrigin.lean)
-- `algebra`: [`Core/W1/ThreeGroupHierarchy.lean`](https://github.com/New-Beginning-Universe-Research-Group/CSQIT/blob/45a0cb2a312475a6563074b0b5283394a1fb8905/Core/W1/ThreeGroupHierarchy.lean)
-- `algebra`: [`DerivedLaws/Chemistry/IdealGas.lean`](https://github.com/New-Beginning-Universe-Research-Group/CSQIT/blob/45a0cb2a312475a6563074b0b5283394a1fb8905/DerivedLaws/Chemistry/IdealGas.lean)
-- `algebraic-geometry`: [`CSQIT_TowerVariety/TowerVariety.lean`](https://github.com/New-Beginning-Universe-Research-Group/CSQIT/blob/45a0cb2a312475a6563074b0b5283394a1fb8905/CSQIT_TowerVariety/TowerVariety.lean)
-- `analysis`: [`CSQIT_Bridge/AmplitudeSemigroup.lean`](https://github.com/New-Beginning-Universe-Research-Group/CSQIT/blob/45a0cb2a312475a6563074b0b5283394a1fb8905/CSQIT_Bridge/AmplitudeSemigroup.lean)
-- `category-theory`: [`CSQIT_V1Bridge/ColoredOperadNoGo.lean`](https://github.com/New-Beginning-Universe-Research-Group/CSQIT/blob/45a0cb2a312475a6563074b0b5283394a1fb8905/CSQIT_V1Bridge/ColoredOperadNoGo.lean)
-- `category-theory`: [`CSQIT_V1Bridge/OperadImpossibility.lean`](https://github.com/New-Beginning-Universe-Research-Group/CSQIT/blob/45a0cb2a312475a6563074b0b5283394a1fb8905/CSQIT_V1Bridge/OperadImpossibility.lean)
-- `computer-science-verification`: [`CSQIT_W1/CompilerAxioms.lean`](https://github.com/New-Beginning-Universe-Research-Group/CSQIT/blob/45a0cb2a312475a6563074b0b5283394a1fb8905/CSQIT_W1/CompilerAxioms.lean)
-- `computer-science-verification`: [`Unified/Constants/LambdaCDM.lean`](https://github.com/New-Beginning-Universe-Research-Group/CSQIT/blob/45a0cb2a312475a6563074b0b5283394a1fb8905/Unified/Constants/LambdaCDM.lean)
-- `formalized-papers-general`: [`Appendices/AppendixA/Uniqueness.lean`](https://github.com/New-Beginning-Universe-Research-Group/CSQIT/blob/45a0cb2a312475a6563074b0b5283394a1fb8905/Appendices/AppendixA/Uniqueness.lean)
-- `formalized-papers-general`: [`Appendices/AppendixD/BlackHoleThermo.lean`](https://github.com/New-Beginning-Universe-Research-Group/CSQIT/blob/45a0cb2a312475a6563074b0b5283394a1fb8905/Appendices/AppendixD/BlackHoleThermo.lean)
-- `formalized-papers-general`: [`Appendices/AppendixE/Mathematics.lean`](https://github.com/New-Beginning-Universe-Research-Group/CSQIT/blob/45a0cb2a312475a6563074b0b5283394a1fb8905/Appendices/AppendixE/Mathematics.lean)
-- `geometry-topology`: [`CSQIT_W1/CurvatureEnergyRefutation.lean`](https://github.com/New-Beginning-Universe-Research-Group/CSQIT/blob/45a0cb2a312475a6563074b0b5283394a1fb8905/CSQIT_W1/CurvatureEnergyRefutation.lean)
-- `information-game-theory`: [`CSQIT_EntropyEnergy/EntropyEnergy.lean`](https://github.com/New-Beginning-Universe-Research-Group/CSQIT/blob/45a0cb2a312475a6563074b0b5283394a1fb8905/CSQIT_EntropyEnergy/EntropyEnergy.lean)
-- `information-game-theory`: [`CSQIT_Observation/ObservationChannel.lean`](https://github.com/New-Beginning-Universe-Research-Group/CSQIT/blob/45a0cb2a312475a6563074b0b5283394a1fb8905/CSQIT_Observation/ObservationChannel.lean)
-- `information-game-theory`: [`CSQIT_ScaleEntropy/ScaleEntropy.lean`](https://github.com/New-Beginning-Universe-Research-Group/CSQIT/blob/45a0cb2a312475a6563074b0b5283394a1fb8905/CSQIT_ScaleEntropy/ScaleEntropy.lean)
-- `linear-representation`: [`Core/W2/GroupRepresentationData.lean`](https://github.com/New-Beginning-Universe-Research-Group/CSQIT/blob/45a0cb2a312475a6563074b0b5283394a1fb8905/Core/W2/GroupRepresentationData.lean)
-- `measure-dynamics`: [`CSQIT_TimeScale/Flow.lean`](https://github.com/New-Beginning-Universe-Research-Group/CSQIT/blob/45a0cb2a312475a6563074b0b5283394a1fb8905/CSQIT_TimeScale/Flow.lean)
+- `algebra`: [`CSQIT_W1/GroupTheoreticOrigin.lean`](https://github.com/New-Beginning-Universe-Research-Group/CSQIT/blob/88735c7449a4c4ab62d16fc74885d573c736390c/CSQIT_W1/GroupTheoreticOrigin.lean)
+- `algebra`: [`Core/W1/ThreeGroupHierarchy.lean`](https://github.com/New-Beginning-Universe-Research-Group/CSQIT/blob/88735c7449a4c4ab62d16fc74885d573c736390c/Core/W1/ThreeGroupHierarchy.lean)
+- `algebra`: [`DerivedLaws/Chemistry/IdealGas.lean`](https://github.com/New-Beginning-Universe-Research-Group/CSQIT/blob/88735c7449a4c4ab62d16fc74885d573c736390c/DerivedLaws/Chemistry/IdealGas.lean)
+- `algebraic-geometry`: [`CSQIT_TowerVariety/TowerVariety.lean`](https://github.com/New-Beginning-Universe-Research-Group/CSQIT/blob/88735c7449a4c4ab62d16fc74885d573c736390c/CSQIT_TowerVariety/TowerVariety.lean)
+- `analysis`: [`CSQIT_Bridge/AmplitudeSemigroup.lean`](https://github.com/New-Beginning-Universe-Research-Group/CSQIT/blob/88735c7449a4c4ab62d16fc74885d573c736390c/CSQIT_Bridge/AmplitudeSemigroup.lean)
+- `category-theory`: [`CSQIT_V1Bridge/ColoredOperadNoGo.lean`](https://github.com/New-Beginning-Universe-Research-Group/CSQIT/blob/88735c7449a4c4ab62d16fc74885d573c736390c/CSQIT_V1Bridge/ColoredOperadNoGo.lean)
+- `category-theory`: [`CSQIT_V1Bridge/OperadImpossibility.lean`](https://github.com/New-Beginning-Universe-Research-Group/CSQIT/blob/88735c7449a4c4ab62d16fc74885d573c736390c/CSQIT_V1Bridge/OperadImpossibility.lean)
+- `computer-science-verification`: [`CSQIT_W1/CompilerAxioms.lean`](https://github.com/New-Beginning-Universe-Research-Group/CSQIT/blob/88735c7449a4c4ab62d16fc74885d573c736390c/CSQIT_W1/CompilerAxioms.lean)
+- `computer-science-verification`: [`Unified/Constants/LambdaCDM.lean`](https://github.com/New-Beginning-Universe-Research-Group/CSQIT/blob/88735c7449a4c4ab62d16fc74885d573c736390c/Unified/Constants/LambdaCDM.lean)
+- `formalized-papers-general`: [`Appendices/AppendixA/Uniqueness.lean`](https://github.com/New-Beginning-Universe-Research-Group/CSQIT/blob/88735c7449a4c4ab62d16fc74885d573c736390c/Appendices/AppendixA/Uniqueness.lean)
+- `formalized-papers-general`: [`Appendices/AppendixD/BlackHoleThermo.lean`](https://github.com/New-Beginning-Universe-Research-Group/CSQIT/blob/88735c7449a4c4ab62d16fc74885d573c736390c/Appendices/AppendixD/BlackHoleThermo.lean)
+- `formalized-papers-general`: [`Appendices/AppendixE/Mathematics.lean`](https://github.com/New-Beginning-Universe-Research-Group/CSQIT/blob/88735c7449a4c4ab62d16fc74885d573c736390c/Appendices/AppendixE/Mathematics.lean)
+- `geometry-topology`: [`CSQIT_W1/CurvatureEnergyRefutation.lean`](https://github.com/New-Beginning-Universe-Research-Group/CSQIT/blob/88735c7449a4c4ab62d16fc74885d573c736390c/CSQIT_W1/CurvatureEnergyRefutation.lean)
+- `information-game-theory`: [`CSQIT_EntropyEnergy/EntropyEnergy.lean`](https://github.com/New-Beginning-Universe-Research-Group/CSQIT/blob/88735c7449a4c4ab62d16fc74885d573c736390c/CSQIT_EntropyEnergy/EntropyEnergy.lean)
+- `information-game-theory`: [`CSQIT_Observation/ObservationChannel.lean`](https://github.com/New-Beginning-Universe-Research-Group/CSQIT/blob/88735c7449a4c4ab62d16fc74885d573c736390c/CSQIT_Observation/ObservationChannel.lean)
+- `information-game-theory`: [`CSQIT_ScaleEntropy/ScaleEntropy.lean`](https://github.com/New-Beginning-Universe-Research-Group/CSQIT/blob/88735c7449a4c4ab62d16fc74885d573c736390c/CSQIT_ScaleEntropy/ScaleEntropy.lean)
+- `linear-representation`: [`Core/W2/GroupRepresentationData.lean`](https://github.com/New-Beginning-Universe-Research-Group/CSQIT/blob/88735c7449a4c4ab62d16fc74885d573c736390c/Core/W2/GroupRepresentationData.lean)
+- `measure-dynamics`: [`CSQIT_TimeScale/Flow.lean`](https://github.com/New-Beginning-Universe-Research-Group/CSQIT/blob/88735c7449a4c4ab62d16fc74885d573c736390c/CSQIT_TimeScale/Flow.lean)

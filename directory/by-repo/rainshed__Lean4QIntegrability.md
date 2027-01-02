@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `988` (out of `3,235` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rainshed__Lean4QIntegrability.jsonl.gz` (13.3 KB)
 - **Upstream Git Size:** `9.99 MB` | **Stars:** `7` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T02:28:54Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T08:00:45Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

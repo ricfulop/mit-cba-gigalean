@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `58028a4a4a9d7d64c6521f1abc86fd18af6bc9d6`
 - **Formal Proof Files:** `10,445` (out of `10,494` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mccorvie__arithmetic-deformations-masullo.jsonl.gz` (108.8 KB)
-- **Upstream Git Size:** `35.47 MB` | **Stars:** `9` | **License:** `Unknown`
+- **Upstream Git Size:** `45.36 MB` | **Stars:** `9` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2027-01-02T07:42:33Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
