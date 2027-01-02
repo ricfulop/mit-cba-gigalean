@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a4ae9192fa75b7ffc6909ed018a712510062378b`
 - **Formal Proof Files:** `254` (out of `89,340` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dualverse-ai__station_data_v2.jsonl.gz` (3.4 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.26.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.45 GB` | **Stars:** `6` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.26.0-rc2` | **Last Pushed:** `2026-09-03T03:21:35Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

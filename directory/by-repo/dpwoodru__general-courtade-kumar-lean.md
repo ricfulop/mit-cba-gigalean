@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `68cd46b433a1003f06a5c3ee39df2af1a4a314e1`
 - **Formal Proof Files:** `45,510` (out of `45,577` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dpwoodru__general-courtade-kumar-lean__part01.jsonl.gz`, `index/repos/dpwoodru__general-courtade-kumar-lean__part02.jsonl.gz` (295.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `647.49 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-10-15T12:47:43Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

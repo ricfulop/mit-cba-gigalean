@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a91633e387e32fb32640761ab3ece7081528c752`
 - **Formal Proof Files:** `218` (out of `259` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Hilbert-beinghappy__lean-descriptive-set-theory.jsonl.gz` (2.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `881.0 KB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-07-22T10:19:28Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

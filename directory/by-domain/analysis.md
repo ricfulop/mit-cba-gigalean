@@ -2,8 +2,8 @@
 
 Real, complex, functional, harmonic, and PDE analysis.
 
-- **Total Formal Files:** `479,684`
-- **Contributing Repositories:** `1890`
+- **Total Formal Files:** `516,972`
+- **Contributing Repositories:** `1996`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain analysis`
 
 ## Contributing Repositories
@@ -11,6 +11,7 @@ Real, complex, functional, harmonic, and PDE analysis.
 |---|---:|---:|---|
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 48,412 | 337,495 | `aabc7405` |
 | [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 37,407 | 506,739 | `48482e06` |
+| [`LehengChen/PoincareConjecture`](../by-repo/LehengChen__PoincareConjecture.md) | 23,455 | 27,240 | `60de1a94` |
 | [`lean-dojo/BlowupZoo`](../by-repo/lean-dojo__BlowupZoo.md) | 22,777 | 25,188 | `df45ed78` |
 | [`randogelist/attack-on-stokes`](../by-repo/randogelist__attack-on-stokes.md) | 18,755 | 43,068 | `974eedf7` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 17,254 | 112,816 | `16d63430` |
@@ -28,13 +29,13 @@ Real, complex, functional, harmonic, and PDE analysis.
 | [`MColbrook/weighted-p-calderon-lean`](../by-repo/MColbrook__weighted-p-calderon-lean.md) | 5,406 | 6,892 | `78d7625e` |
 | [`mattrobball/cubic-fourfold`](../by-repo/mattrobball__cubic-fourfold.md) | 5,361 | 38,567 | `64b0d096` |
 | [`savarin/hlawka-schatten`](../by-repo/savarin__hlawka-schatten.md) | 5,094 | 5,432 | `978ac109` |
-| [`qinz1yang/differential-geometry`](../by-repo/qinz1yang__differential-geometry.md) | 4,973 | 27,130 | `260d78bd` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
 | `Analysis` | 38,483 |
 | `lean-eval` | 25,992 |
+| `PoincareMT` | 23,451 |
 | `NavierStokes` | 19,120 |
 | `openai` | 13,282 |
 | `MathGenome` | 12,762 |
@@ -52,7 +53,6 @@ Real, complex, functional, harmonic, and PDE analysis.
 | `HodgeAtoms` | 5,361 |
 | `Tengoku` | 5,087 |
 | `HlawkaSchatten` | 5,075 |
-| `DifferentialGeometry` | 4,973 |
 
 ## Sample Indexed Modules
 

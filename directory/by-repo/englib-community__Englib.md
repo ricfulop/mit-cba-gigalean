@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `2,411` (out of `6,809` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/englib-community__Englib.jsonl.gz` (26.7 KB)
 - **Upstream Git Size:** `29.41 MB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T06:13:49Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T07:04:06Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

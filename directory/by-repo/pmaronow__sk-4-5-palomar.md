@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9daf796927f8bb98826d0b8d90cec07ff9088483`
 - **Formal Proof Files:** `5,189` (out of `5,195` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pmaronow__sk-4-5-palomar.jsonl.gz` (58.5 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `12.69 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-28T22:36:03Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Sharp N^(-4/5) Bounds for the Finite-Size Bias of the Sherrington–Kirkpatrick Free Energy.
 
 ## Agent Commands

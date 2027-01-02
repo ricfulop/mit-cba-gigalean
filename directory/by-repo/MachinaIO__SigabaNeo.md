@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `1,163` (out of `1,303` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/MachinaIO__SigabaNeo.jsonl.gz` (12.6 KB)
 - **Upstream Git Size:** `30.24 MB` | **Stars:** `3` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `2027-01-01T17:39:18Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `2027-01-02T07:19:26Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

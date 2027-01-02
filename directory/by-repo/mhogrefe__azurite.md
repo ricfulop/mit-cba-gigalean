@@ -2,8 +2,8 @@
 
 - **Upstream URL:** https://github.com/mhogrefe/azurite
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `99789653dbe01d6ff338e7a6dbffbd1d2d5c8406`
-- **Formal Proof Files:** `7,911` (out of `8,077` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `ba53eeef03a7578bf059477320ea4f7ce7e978bb`
+- **Formal Proof Files:** `7,913` (out of `8,080` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mhogrefe__azurite.jsonl.gz` (84.3 KB)
 - **Upstream Git Size:** `40.67 MB` | **Stars:** `3` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-01T11:45:23Z`
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch mhogrefe/azurite --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 5,206 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 5,208 |
 | [`number-theory`](../by-domain/number-theory.md) | 1,006 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 455 |
 | [`algebra`](../by-domain/algebra.md) | 395 |
@@ -42,7 +42,7 @@ python3 scripts/gigalean.py fetch mhogrefe/azurite --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `Azurite` | 5,198 |
+| `formalized-papers-general` | `Azurite` | 5,200 |
 | `number-theory` | `Azurite` | 1,006 |
 | `combinatorics` | `Azurite` | 455 |
 | `algebra` | `Azurite` | 395 |
@@ -65,21 +65,21 @@ python3 scripts/gigalean.py fetch mhogrefe/azurite --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Azurite/Algorithm/RingUnits.lean`](https://github.com/mhogrefe/azurite/blob/99789653dbe01d6ff338e7a6dbffbd1d2d5c8406/Azurite/Algorithm/RingUnits.lean)
-- `algebra`: [`Azurite/AzInt/Equiv/RingEquiv.lean`](https://github.com/mhogrefe/azurite/blob/99789653dbe01d6ff338e7a6dbffbd1d2d5c8406/Azurite/AzInt/Equiv/RingEquiv.lean)
-- `algebra`: [`Azurite/AzMvPolynomial/Add.lean`](https://github.com/mhogrefe/azurite/blob/99789653dbe01d6ff338e7a6dbffbd1d2d5c8406/Azurite/AzMvPolynomial/Add.lean)
-- `algebraic-geometry`: [`Azurite/AzNat/Equiv/Factor/DivisorSigma.lean`](https://github.com/mhogrefe/azurite/blob/99789653dbe01d6ff338e7a6dbffbd1d2d5c8406/Azurite/AzNat/Equiv/Factor/DivisorSigma.lean)
-- `algebraic-geometry`: [`Azurite/AzNat/Factor/DivisorSigma.lean`](https://github.com/mhogrefe/azurite/blob/99789653dbe01d6ff338e7a6dbffbd1d2d5c8406/Azurite/AzNat/Factor/DivisorSigma.lean)
-- `algebraic-geometry`: [`Azurite/AzNat/Tests/Factor/DivisorSigma.lean`](https://github.com/mhogrefe/azurite/blob/99789653dbe01d6ff338e7a6dbffbd1d2d5c8406/Azurite/AzNat/Tests/Factor/DivisorSigma.lean)
-- `analysis`: [`Azurite/AzPolynomial/CauchyIndex.lean`](https://github.com/mhogrefe/azurite/blob/99789653dbe01d6ff338e7a6dbffbd1d2d5c8406/Azurite/AzPolynomial/CauchyIndex.lean)
-- `analysis`: [`Azurite/AzPolynomial/Equiv/CauchyIndex.lean`](https://github.com/mhogrefe/azurite/blob/99789653dbe01d6ff338e7a6dbffbd1d2d5c8406/Azurite/AzPolynomial/Equiv/CauchyIndex.lean)
-- `analysis`: [`Azurite/AzPolynomial/Equiv/CauchyIndexBridges.lean`](https://github.com/mhogrefe/azurite/blob/99789653dbe01d6ff338e7a6dbffbd1d2d5c8406/Azurite/AzPolynomial/Equiv/CauchyIndexBridges.lean)
-- `category-theory`: [`Azurite/Texts/BasuPollackRoy/Chapter2/Section2_6/PuiseuxFunctor.lean`](https://github.com/mhogrefe/azurite/blob/99789653dbe01d6ff338e7a6dbffbd1d2d5c8406/Azurite/Texts/BasuPollackRoy/Chapter2/Section2_6/PuiseuxFunctor.lean)
-- `category-theory`: [`Azurite/Theory/GammaValues/Geo/Point/LocalYoneda.lean`](https://github.com/mhogrefe/azurite/blob/99789653dbe01d6ff338e7a6dbffbd1d2d5c8406/Azurite/Theory/GammaValues/Geo/Point/LocalYoneda.lean)
-- `category-theory`: [`Azurite/Theory/GammaValues/Geo/Topos/SiteTower.lean`](https://github.com/mhogrefe/azurite/blob/99789653dbe01d6ff338e7a6dbffbd1d2d5c8406/Azurite/Theory/GammaValues/Geo/Topos/SiteTower.lean)
-- `combinatorics`: [`Azurite/AzBigExpFloat/Catalan.lean`](https://github.com/mhogrefe/azurite/blob/99789653dbe01d6ff338e7a6dbffbd1d2d5c8406/Azurite/AzBigExpFloat/Catalan.lean)
-- `combinatorics`: [`Azurite/AzBigExpFloat/CatalanBracket.lean`](https://github.com/mhogrefe/azurite/blob/99789653dbe01d6ff338e7a6dbffbd1d2d5c8406/Azurite/AzBigExpFloat/CatalanBracket.lean)
-- `combinatorics`: [`Azurite/AzBigExpFloat/Equiv/Catalan.lean`](https://github.com/mhogrefe/azurite/blob/99789653dbe01d6ff338e7a6dbffbd1d2d5c8406/Azurite/AzBigExpFloat/Equiv/Catalan.lean)
-- `computer-science-verification`: [`Azurite/Texts/DLMF/Chapter2/Section7NumSat.lean`](https://github.com/mhogrefe/azurite/blob/99789653dbe01d6ff338e7a6dbffbd1d2d5c8406/Azurite/Texts/DLMF/Chapter2/Section7NumSat.lean)
-- `computer-science-verification`: [`Azurite/Texts/DLMF/Chapter2/Section7NumSatPair.lean`](https://github.com/mhogrefe/azurite/blob/99789653dbe01d6ff338e7a6dbffbd1d2d5c8406/Azurite/Texts/DLMF/Chapter2/Section7NumSatPair.lean)
-- `computer-science-verification`: [`Azurite/Texts/DLMF/Chapter8/Section11Lambda.lean`](https://github.com/mhogrefe/azurite/blob/99789653dbe01d6ff338e7a6dbffbd1d2d5c8406/Azurite/Texts/DLMF/Chapter8/Section11Lambda.lean)
+- `algebra`: [`Azurite/Algorithm/RingUnits.lean`](https://github.com/mhogrefe/azurite/blob/ba53eeef03a7578bf059477320ea4f7ce7e978bb/Azurite/Algorithm/RingUnits.lean)
+- `algebra`: [`Azurite/AzInt/Equiv/RingEquiv.lean`](https://github.com/mhogrefe/azurite/blob/ba53eeef03a7578bf059477320ea4f7ce7e978bb/Azurite/AzInt/Equiv/RingEquiv.lean)
+- `algebra`: [`Azurite/AzMvPolynomial/Add.lean`](https://github.com/mhogrefe/azurite/blob/ba53eeef03a7578bf059477320ea4f7ce7e978bb/Azurite/AzMvPolynomial/Add.lean)
+- `algebraic-geometry`: [`Azurite/AzNat/Equiv/Factor/DivisorSigma.lean`](https://github.com/mhogrefe/azurite/blob/ba53eeef03a7578bf059477320ea4f7ce7e978bb/Azurite/AzNat/Equiv/Factor/DivisorSigma.lean)
+- `algebraic-geometry`: [`Azurite/AzNat/Factor/DivisorSigma.lean`](https://github.com/mhogrefe/azurite/blob/ba53eeef03a7578bf059477320ea4f7ce7e978bb/Azurite/AzNat/Factor/DivisorSigma.lean)
+- `algebraic-geometry`: [`Azurite/AzNat/Tests/Factor/DivisorSigma.lean`](https://github.com/mhogrefe/azurite/blob/ba53eeef03a7578bf059477320ea4f7ce7e978bb/Azurite/AzNat/Tests/Factor/DivisorSigma.lean)
+- `analysis`: [`Azurite/AzPolynomial/CauchyIndex.lean`](https://github.com/mhogrefe/azurite/blob/ba53eeef03a7578bf059477320ea4f7ce7e978bb/Azurite/AzPolynomial/CauchyIndex.lean)
+- `analysis`: [`Azurite/AzPolynomial/Equiv/CauchyIndex.lean`](https://github.com/mhogrefe/azurite/blob/ba53eeef03a7578bf059477320ea4f7ce7e978bb/Azurite/AzPolynomial/Equiv/CauchyIndex.lean)
+- `analysis`: [`Azurite/AzPolynomial/Equiv/CauchyIndexBridges.lean`](https://github.com/mhogrefe/azurite/blob/ba53eeef03a7578bf059477320ea4f7ce7e978bb/Azurite/AzPolynomial/Equiv/CauchyIndexBridges.lean)
+- `category-theory`: [`Azurite/Texts/BasuPollackRoy/Chapter2/Section2_6/PuiseuxFunctor.lean`](https://github.com/mhogrefe/azurite/blob/ba53eeef03a7578bf059477320ea4f7ce7e978bb/Azurite/Texts/BasuPollackRoy/Chapter2/Section2_6/PuiseuxFunctor.lean)
+- `category-theory`: [`Azurite/Theory/GammaValues/Geo/Point/LocalYoneda.lean`](https://github.com/mhogrefe/azurite/blob/ba53eeef03a7578bf059477320ea4f7ce7e978bb/Azurite/Theory/GammaValues/Geo/Point/LocalYoneda.lean)
+- `category-theory`: [`Azurite/Theory/GammaValues/Geo/Topos/SiteTower.lean`](https://github.com/mhogrefe/azurite/blob/ba53eeef03a7578bf059477320ea4f7ce7e978bb/Azurite/Theory/GammaValues/Geo/Topos/SiteTower.lean)
+- `combinatorics`: [`Azurite/AzBigExpFloat/Catalan.lean`](https://github.com/mhogrefe/azurite/blob/ba53eeef03a7578bf059477320ea4f7ce7e978bb/Azurite/AzBigExpFloat/Catalan.lean)
+- `combinatorics`: [`Azurite/AzBigExpFloat/CatalanBracket.lean`](https://github.com/mhogrefe/azurite/blob/ba53eeef03a7578bf059477320ea4f7ce7e978bb/Azurite/AzBigExpFloat/CatalanBracket.lean)
+- `combinatorics`: [`Azurite/AzBigExpFloat/Equiv/Catalan.lean`](https://github.com/mhogrefe/azurite/blob/ba53eeef03a7578bf059477320ea4f7ce7e978bb/Azurite/AzBigExpFloat/Equiv/Catalan.lean)
+- `computer-science-verification`: [`Azurite/Texts/DLMF/Chapter2/Section7NumSat.lean`](https://github.com/mhogrefe/azurite/blob/ba53eeef03a7578bf059477320ea4f7ce7e978bb/Azurite/Texts/DLMF/Chapter2/Section7NumSat.lean)
+- `computer-science-verification`: [`Azurite/Texts/DLMF/Chapter2/Section7NumSatPair.lean`](https://github.com/mhogrefe/azurite/blob/ba53eeef03a7578bf059477320ea4f7ce7e978bb/Azurite/Texts/DLMF/Chapter2/Section7NumSatPair.lean)
+- `computer-science-verification`: [`Azurite/Texts/DLMF/Chapter8/Section11Lambda.lean`](https://github.com/mhogrefe/azurite/blob/ba53eeef03a7578bf059477320ea4f7ce7e978bb/Azurite/Texts/DLMF/Chapter8/Section11Lambda.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/SimonRJ/SimonRJ.github.io
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `7374fd4c452e73da5c1d005620c0aaa80b893960`
+- **Pinned Commit (`main`):** `662b61c3c7108f72bae23a840514735bba411207`
 - **Formal Proof Files:** `2,887` (out of `5,637` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SimonRJ__SimonRJ.github.io.jsonl.gz` (27.9 KB)
-- **Upstream Git Size:** `896.18 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T06:59:27Z`
+- **Upstream Git Size:** `900.57 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T07:49:23Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -51,21 +51,21 @@ python3 scripts/gigalean.py fetch SimonRJ/SimonRJ.github.io --dest .cache/checko
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`research/opac-001/solution/construction/anc/grid/Groups.lean`](https://github.com/SimonRJ/SimonRJ.github.io/blob/7374fd4c452e73da5c1d005620c0aaa80b893960/research/opac-001/solution/construction/anc/grid/Groups.lean)
-- `algebra`: [`research/opac-001/solution/construction/anc/signed/Groups.lean`](https://github.com/SimonRJ/SimonRJ.github.io/blob/7374fd4c452e73da5c1d005620c0aaa80b893960/research/opac-001/solution/construction/anc/signed/Groups.lean)
-- `algebra`: [`research/other-03/Hopkins/Boolean.lean`](https://github.com/SimonRJ/SimonRJ.github.io/blob/7374fd4c452e73da5c1d005620c0aaa80b893960/research/other-03/Hopkins/Boolean.lean)
-- `algebraic-geometry`: [`research/other-20/SignLaws/DivisorRate.lean`](https://github.com/SimonRJ/SimonRJ.github.io/blob/7374fd4c452e73da5c1d005620c0aaa80b893960/research/other-20/SignLaws/DivisorRate.lean)
-- `analysis`: [`research/other-04/Contour/AnalyticHeights.lean`](https://github.com/SimonRJ/SimonRJ.github.io/blob/7374fd4c452e73da5c1d005620c0aaa80b893960/research/other-04/Contour/AnalyticHeights.lean)
-- `analysis`: [`research/other-04/Contour/ShiftWave.lean`](https://github.com/SimonRJ/SimonRJ.github.io/blob/7374fd4c452e73da5c1d005620c0aaa80b893960/research/other-04/Contour/ShiftWave.lean)
-- `combinatorics`: [`research/opac-001/CheckAll.lean`](https://github.com/SimonRJ/SimonRJ.github.io/blob/7374fd4c452e73da5c1d005620c0aaa80b893960/research/opac-001/CheckAll.lean)
-- `combinatorics`: [`research/opac-001/OPAC-001/progress/Current.lean`](https://github.com/SimonRJ/SimonRJ.github.io/blob/7374fd4c452e73da5c1d005620c0aaa80b893960/research/opac-001/OPAC-001/progress/Current.lean)
-- `combinatorics`: [`research/opac-001/OPAC-001/progress/Progress8908.lean`](https://github.com/SimonRJ/SimonRJ.github.io/blob/7374fd4c452e73da5c1d005620c0aaa80b893960/research/opac-001/OPAC-001/progress/Progress8908.lean)
-- `geometry-topology`: [`research/other-03/Hopkins/AffineLoop.lean`](https://github.com/SimonRJ/SimonRJ.github.io/blob/7374fd4c452e73da5c1d005620c0aaa80b893960/research/other-03/Hopkins/AffineLoop.lean)
-- `geometry-topology`: [`research/other-04/Contour/QuantRateCurvature.lean`](https://github.com/SimonRJ/SimonRJ.github.io/blob/7374fd4c452e73da5c1d005620c0aaa80b893960/research/other-04/Contour/QuantRateCurvature.lean)
-- `geometry-topology`: [`research/other-04/Contour/QuantRateCurvatureCore.lean`](https://github.com/SimonRJ/SimonRJ.github.io/blob/7374fd4c452e73da5c1d005620c0aaa80b893960/research/other-04/Contour/QuantRateCurvatureCore.lean)
-- `linear-representation`: [`research/other-03/Hopkins/TailSchurWeyl.lean`](https://github.com/SimonRJ/SimonRJ.github.io/blob/7374fd4c452e73da5c1d005620c0aaa80b893960/research/other-03/Hopkins/TailSchurWeyl.lean)
-- `linear-representation`: [`research/other-04/Contour/QuantRateRestoreWeyl.lean`](https://github.com/SimonRJ/SimonRJ.github.io/blob/7374fd4c452e73da5c1d005620c0aaa80b893960/research/other-04/Contour/QuantRateRestoreWeyl.lean)
-- `linear-representation`: [`research/other-04/Contour/ShiftWeyl.lean`](https://github.com/SimonRJ/SimonRJ.github.io/blob/7374fd4c452e73da5c1d005620c0aaa80b893960/research/other-04/Contour/ShiftWeyl.lean)
-- `measure-dynamics`: [`research/opac-001/solution/construction/anc/Measure.lean`](https://github.com/SimonRJ/SimonRJ.github.io/blob/7374fd4c452e73da5c1d005620c0aaa80b893960/research/opac-001/solution/construction/anc/Measure.lean)
-- `measure-dynamics`: [`research/opac-022/GreeneKleitman/Flow.lean`](https://github.com/SimonRJ/SimonRJ.github.io/blob/7374fd4c452e73da5c1d005620c0aaa80b893960/research/opac-022/GreeneKleitman/Flow.lean)
-- `number-theory`: [`research/opac-001/OPAC001/HeckeFE.lean`](https://github.com/SimonRJ/SimonRJ.github.io/blob/7374fd4c452e73da5c1d005620c0aaa80b893960/research/opac-001/OPAC001/HeckeFE.lean)
+- `algebra`: [`research/opac-001/solution/construction/anc/grid/Groups.lean`](https://github.com/SimonRJ/SimonRJ.github.io/blob/662b61c3c7108f72bae23a840514735bba411207/research/opac-001/solution/construction/anc/grid/Groups.lean)
+- `algebra`: [`research/opac-001/solution/construction/anc/signed/Groups.lean`](https://github.com/SimonRJ/SimonRJ.github.io/blob/662b61c3c7108f72bae23a840514735bba411207/research/opac-001/solution/construction/anc/signed/Groups.lean)
+- `algebra`: [`research/other-03/Hopkins/Boolean.lean`](https://github.com/SimonRJ/SimonRJ.github.io/blob/662b61c3c7108f72bae23a840514735bba411207/research/other-03/Hopkins/Boolean.lean)
+- `algebraic-geometry`: [`research/other-20/SignLaws/DivisorRate.lean`](https://github.com/SimonRJ/SimonRJ.github.io/blob/662b61c3c7108f72bae23a840514735bba411207/research/other-20/SignLaws/DivisorRate.lean)
+- `analysis`: [`research/other-04/Contour/AnalyticHeights.lean`](https://github.com/SimonRJ/SimonRJ.github.io/blob/662b61c3c7108f72bae23a840514735bba411207/research/other-04/Contour/AnalyticHeights.lean)
+- `analysis`: [`research/other-04/Contour/ShiftWave.lean`](https://github.com/SimonRJ/SimonRJ.github.io/blob/662b61c3c7108f72bae23a840514735bba411207/research/other-04/Contour/ShiftWave.lean)
+- `combinatorics`: [`research/opac-001/CheckAll.lean`](https://github.com/SimonRJ/SimonRJ.github.io/blob/662b61c3c7108f72bae23a840514735bba411207/research/opac-001/CheckAll.lean)
+- `combinatorics`: [`research/opac-001/OPAC-001/progress/Current.lean`](https://github.com/SimonRJ/SimonRJ.github.io/blob/662b61c3c7108f72bae23a840514735bba411207/research/opac-001/OPAC-001/progress/Current.lean)
+- `combinatorics`: [`research/opac-001/OPAC-001/progress/Progress8908.lean`](https://github.com/SimonRJ/SimonRJ.github.io/blob/662b61c3c7108f72bae23a840514735bba411207/research/opac-001/OPAC-001/progress/Progress8908.lean)
+- `geometry-topology`: [`research/other-03/Hopkins/AffineLoop.lean`](https://github.com/SimonRJ/SimonRJ.github.io/blob/662b61c3c7108f72bae23a840514735bba411207/research/other-03/Hopkins/AffineLoop.lean)
+- `geometry-topology`: [`research/other-04/Contour/QuantRateCurvature.lean`](https://github.com/SimonRJ/SimonRJ.github.io/blob/662b61c3c7108f72bae23a840514735bba411207/research/other-04/Contour/QuantRateCurvature.lean)
+- `geometry-topology`: [`research/other-04/Contour/QuantRateCurvatureCore.lean`](https://github.com/SimonRJ/SimonRJ.github.io/blob/662b61c3c7108f72bae23a840514735bba411207/research/other-04/Contour/QuantRateCurvatureCore.lean)
+- `linear-representation`: [`research/other-03/Hopkins/TailSchurWeyl.lean`](https://github.com/SimonRJ/SimonRJ.github.io/blob/662b61c3c7108f72bae23a840514735bba411207/research/other-03/Hopkins/TailSchurWeyl.lean)
+- `linear-representation`: [`research/other-04/Contour/QuantRateRestoreWeyl.lean`](https://github.com/SimonRJ/SimonRJ.github.io/blob/662b61c3c7108f72bae23a840514735bba411207/research/other-04/Contour/QuantRateRestoreWeyl.lean)
+- `linear-representation`: [`research/other-04/Contour/ShiftWeyl.lean`](https://github.com/SimonRJ/SimonRJ.github.io/blob/662b61c3c7108f72bae23a840514735bba411207/research/other-04/Contour/ShiftWeyl.lean)
+- `measure-dynamics`: [`research/opac-001/solution/construction/anc/Measure.lean`](https://github.com/SimonRJ/SimonRJ.github.io/blob/662b61c3c7108f72bae23a840514735bba411207/research/opac-001/solution/construction/anc/Measure.lean)
+- `measure-dynamics`: [`research/opac-022/GreeneKleitman/Flow.lean`](https://github.com/SimonRJ/SimonRJ.github.io/blob/662b61c3c7108f72bae23a840514735bba411207/research/opac-022/GreeneKleitman/Flow.lean)
+- `number-theory`: [`research/opac-001/OPAC001/HeckeFE.lean`](https://github.com/SimonRJ/SimonRJ.github.io/blob/662b61c3c7108f72bae23a840514735bba411207/research/opac-001/OPAC001/HeckeFE.lean)

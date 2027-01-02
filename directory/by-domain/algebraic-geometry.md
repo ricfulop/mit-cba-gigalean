@@ -2,8 +2,8 @@
 
 Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomology.
 
-- **Total Formal Files:** `413,865`
-- **Contributing Repositories:** `676`
+- **Total Formal Files:** `417,524`
+- **Contributing Repositories:** `709`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain algebraic-geometry`
 
 ## Contributing Repositories
@@ -16,7 +16,7 @@ Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomo
 | [`formal-arithmetic-geometry/weil-conjectures`](../by-repo/formal-arithmetic-geometry__weil-conjectures.md) | 16,529 | 28,129 | `87f502c3` |
 | [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 12,715 | 506,739 | `48482e06` |
 | [`AxelHu/math-research`](../by-repo/AxelHu__math-research.md) | 8,969 | 14,287 | `de090d0e` |
-| [`latticedefect/rh-lean`](../by-repo/latticedefect__rh-lean.md) | 8,836 | 138,550 | `d8b4d619` |
+| [`latticedefect/rh-lean`](../by-repo/latticedefect__rh-lean.md) | 8,836 | 138,583 | `5e358c18` |
 | [`lankp/Formalization-Project`](../by-repo/lankp__Formalization-Project.md) | 8,766 | 15,373 | `5891dc18` |
 | [`birationalclass/shengmeng`](../by-repo/birationalclass__shengmeng.md) | 8,672 | 49,931 | `f0bb0282` |
 | [`alpha-squared-labs/Lean-Dimension-Growth`](../by-repo/alpha-squared-labs__Lean-Dimension-Growth.md) | 7,439 | 30,964 | `801ca897` |
@@ -25,7 +25,7 @@ Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomo
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 6,934 | 112,816 | `16d63430` |
 | [`mattrobball/cubic-fourfold`](../by-repo/mattrobball__cubic-fourfold.md) | 6,871 | 38,567 | `64b0d096` |
 | [`n-yamaguchi-0729/NYLL`](../by-repo/n-yamaguchi-0729__NYLL.md) | 6,114 | 21,963 | `5e626201` |
-| [`dan-blank/gln-compact`](../by-repo/dan-blank__gln-compact.md) | 5,077 | 87,467 | `5e84f115` |
+| [`dan-blank/gln-compact`](../by-repo/dan-blank__gln-compact.md) | 5,077 | 87,467 | `c122afba` |
 | [`alizeisnotalice/Lean-Formalizations`](../by-repo/alizeisnotalice__Lean-Formalizations.md) | 4,685 | 17,915 | `6e6b2dee` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 4,384 | 116,469 | `97ec02d0` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 3,919 | 60,478 | `6e837e75` |
@@ -40,8 +40,8 @@ Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomo
 | `Desingularization` | 19,910 |
 | `WeilConjectures` | 16,529 |
 | `AlgebraicGeometry` | 11,006 |
-| `formalization` | 8,833 |
-| `formal` | 8,576 |
+| `formalization` | 8,843 |
+| `formal` | 8,577 |
 | `Nyll` | 7,807 |
 | `Ports` | 7,626 |
 | `DimensionGrowth` | 7,439 |

@@ -2,8 +2,8 @@
 
 Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integration.
 
-- **Total Formal Files:** `99,973`
-- **Contributing Repositories:** `1212`
+- **Total Formal Files:** `107,491`
+- **Contributing Repositories:** `1260`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain measure-dynamics`
 
 ## Contributing Repositories
@@ -15,6 +15,7 @@ Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integrati
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 6,164 | 337,495 | `aabc7405` |
 | [`mahdi-jfri/MinCostFlowAlmostLinear`](../by-repo/mahdi-jfri__MinCostFlowAlmostLinear.md) | 4,645 | 4,794 | `f9954ce0` |
 | [`grwtsk/math`](../by-repo/grwtsk__math.md) | 4,622 | 78,648 | `6c564e59` |
+| [`SkidanovAlex/leaneval-deepseek`](../by-repo/SkidanovAlex__leaneval-deepseek.md) | 4,378 | 107,041 | `896822d0` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 3,776 | 112,816 | `16d63430` |
 | [`MichaelDevine/Alpoge-Anonymous-Claude`](../by-repo/MichaelDevine__Alpoge-Anonymous-Claude.md) | 2,632 | 100,481 | `26fd7862` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 2,409 | 138,695 | `8f925f38` |
@@ -24,11 +25,10 @@ Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integrati
 | [`formal-math-library/quantum-topology`](../by-repo/formal-math-library__quantum-topology.md) | 1,396 | 356,344 | `cc485809` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 1,385 | 116,469 | `97ec02d0` |
 | [`alizeisnotalice/Lean-Formalizations`](../by-repo/alizeisnotalice__Lean-Formalizations.md) | 1,319 | 17,915 | `6e6b2dee` |
+| [`Sequential-Intelligence-Lab/MathlibLemma`](../by-repo/Sequential-Intelligence-Lab__MathlibLemma.md) | 1,179 | 33,991 | `d5ffad4d` |
+| [`Anchen-AI4Math/prove2me_workspace`](../by-repo/Anchen-AI4Math__prove2me_workspace.md) | 1,063 | 12,511 | `f8c09f56` |
 | [`mlc-ai/tx-verify`](../by-repo/mlc-ai__tx-verify.md) | 995 | 8,118 | `399dad55` |
 | [`ealdent/quantum-clock-networks`](../by-repo/ealdent__quantum-clock-networks.md) | 976 | 18,778 | `b4c6f510` |
-| [`competemath/tengoku`](../by-repo/competemath__tengoku.md) | 955 | 48,770 | `21437882` |
-| [`mattrobball/cubic-fourfold`](../by-repo/mattrobball__cubic-fourfold.md) | 912 | 38,567 | `64b0d096` |
-| [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | 829 | 93,940 | `0c663552` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -41,6 +41,7 @@ Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integrati
 | `geometrization` | 3,195 |
 | `library` | 2,790 |
 | `Arithmetic` | 2,632 |
+| `annals_pointwise_ergodic_theorems` | 2,631 |
 | `Dynamics` | 2,441 |
 | `paper:TauCeti` | 2,397 |
 | `lean-eval` | 2,093 |
@@ -51,8 +52,7 @@ Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integrati
 | `paper:LeanPool/DynamicalPhi43` | 1,208 |
 | `paper:parabolic-hausdorff-dimension-of-caloric-measure` | 1,147 |
 | `P06-hypoelliptic-aleksandrov` | 1,106 |
-| `Root` | 1,005 |
-| `studies` | 972 |
+| `missions` | 1,063 |
 
 ## Sample Indexed Modules
 

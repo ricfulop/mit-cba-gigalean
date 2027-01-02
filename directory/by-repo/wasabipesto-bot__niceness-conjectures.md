@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `aa6f16a87be88518bee5bd5961e9eb6f8ed7a0b7`
 - **Formal Proof Files:** `3,419` (out of `23,649` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/wasabipesto-bot__niceness-conjectures.jsonl.gz` (32.9 KB)
-- **Upstream Git Size:** `98.57 MB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `99.84 MB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T06:46:55Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

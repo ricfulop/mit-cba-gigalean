@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `66af8383b1dbc53e21ceefc917a503b9bd88df51`
 - **Formal Proof Files:** `4,319` (out of `6,129` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/altyni86__ten-proofs.jsonl.gz` (33.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `71.62 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-08-01T07:42:46Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

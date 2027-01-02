@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b3699d1342bfd3344b69d5299bf4b905c1e40afb`
 - **Formal Proof Files:** `1,207` (out of `1,219` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/JarodAlper__stacks-and-moduli.jsonl.gz` (16.6 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `3.72 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc1` | **Last Pushed:** `2026-09-23T13:24:12Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

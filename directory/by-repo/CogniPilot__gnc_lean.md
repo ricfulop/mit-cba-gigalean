@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0c01537b94677d38c0547a72c1dc12a7e87db234`
 - **Formal Proof Files:** `1,699` (out of `1,735` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/CogniPilot__gnc_lean.jsonl.gz` (18.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `16.42 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-10-08T14:16:38Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

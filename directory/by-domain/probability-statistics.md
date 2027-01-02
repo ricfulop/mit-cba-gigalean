@@ -2,8 +2,8 @@
 
 Stochastic processes, martingales, Markov diffusions, concentration, and statistical theory.
 
-- **Total Formal Files:** `288,700`
-- **Contributing Repositories:** `1571`
+- **Total Formal Files:** `297,172`
+- **Contributing Repositories:** `1640`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain probability-statistics`
 
 ## Contributing Repositories
@@ -13,7 +13,7 @@ Stochastic processes, martingales, Markov diffusions, concentration, and statist
 | [`leobon12/lean-formalizations`](../by-repo/leobon12__lean-formalizations.md) | 24,099 | 29,888 | `bd7b80b5` |
 | [`StochasticHeatEquation/geometric-criterion-for-pathwise-uniqueness-lean`](../by-repo/StochasticHeatEquation__geometric-criterion-for-pathwise-uniqueness-lean.md) | 16,600 | 17,465 | `e7049453` |
 | [`dch-and-Elara/math`](../by-repo/dch-and-Elara__math.md) | 14,315 | 21,406 | `5671282a` |
-| [`dan-blank/gln-compact`](../by-repo/dan-blank__gln-compact.md) | 12,303 | 87,467 | `5e84f115` |
+| [`dan-blank/gln-compact`](../by-repo/dan-blank__gln-compact.md) | 12,303 | 87,467 | `c122afba` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 8,938 | 116,469 | `97ec02d0` |
 | [`AndrewVSutherland/alpoge-anon-claude`](../by-repo/AndrewVSutherland__alpoge-anon-claude.md) | 7,421 | 100,752 | `d4095ece` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 6,723 | 138,695 | `8f925f38` |
@@ -24,11 +24,11 @@ Stochastic processes, martingales, Markov diffusions, concentration, and statist
 | [`nitromannitol/subdiffusive-process`](../by-repo/nitromannitol__subdiffusive-process.md) | 3,747 | 5,930 | `d3d7268c` |
 | [`cenozoic-works/rhone-theory`](../by-repo/cenozoic-works__rhone-theory.md) | 3,720 | 4,675 | `65eb9e0a` |
 | [`int-y1/proofs`](../by-repo/int-y1__proofs.md) | 2,913 | 2,915 | `a730c63b` |
+| [`Sequential-Intelligence-Lab/MathlibLemma`](../by-repo/Sequential-Intelligence-Lab__MathlibLemma.md) | 2,875 | 33,991 | `d5ffad4d` |
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 2,650 | 337,495 | `aabc7405` |
 | [`sarveshkapre/discoveries`](../by-repo/sarveshkapre__discoveries.md) | 2,619 | 3,371 | `9f62b513` |
 | [`zijie123123/PottsContinuity-lean`](../by-repo/zijie123123__PottsContinuity-lean.md) | 2,429 | 3,144 | `f458b198` |
 | [`graviterra/reconstruction-proofs`](../by-repo/graviterra__reconstruction-proofs.md) | 2,289 | 2,518 | `0eacf966` |
-| [`crowdsharp/slices`](../by-repo/crowdsharp__slices.md) | 2,232 | 95,637 | `9a9dc14e` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -42,7 +42,7 @@ Stochastic processes, martingales, Markov diffusions, concentration, and statist
 | `InteractingSLE` | 8,014 |
 | `paper-vii` | 5,477 |
 | `formal-papers` | 4,464 |
-| `vendor` | 4,334 |
+| `vendor` | 4,344 |
 | `SubdiffusiveProcess` | 3,738 |
 | `Rhone` | 3,617 |
 | `P05-DOZZ` | 3,434 |
@@ -51,7 +51,7 @@ Stochastic processes, martingales, Markov diffusions, concentration, and statist
 | `BBfLean` | 2,872 |
 | `eth-sharp-upper-bounds` | 2,855 |
 | `pinn` | 2,670 |
-| `formalization` | 2,398 |
+| `formalization` | 2,585 |
 | `PottsContinuity` | 2,321 |
 
 ## Sample Indexed Modules

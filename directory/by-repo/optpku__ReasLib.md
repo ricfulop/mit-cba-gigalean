@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7d0275b6f9776fcddb5d68ae33490c9f3ec5f109`
 - **Formal Proof Files:** `14,955` (out of `14,971` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/optpku__ReasLib.jsonl.gz` (187.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `370.87 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-24T02:05:24Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Project announcements).
 
 ## Agent Commands

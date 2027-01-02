@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9e0154f7de8c7d2bf61d4f553100fdb191f869ba`
 - **Formal Proof Files:** `1,414` (out of `1,940` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lfglabs-dev__lean-native.jsonl.gz` (16.5 KB)
-- **Upstream Git Size:** `31.41 MB` | **Stars:** `40` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T06:59:49Z`
+- **Upstream Git Size:** `31.79 MB` | **Stars:** `40` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T07:43:19Z`
 - **Notes:** Formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR -> LLVM IR, parallel loop splitting, and opt-in GPU/MCU targets).
 
 ## Agent Commands

@@ -2,8 +2,8 @@
 
 Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebraic topology.
 
-- **Total Formal Files:** `364,873`
-- **Contributing Repositories:** `1460`
+- **Total Formal Files:** `379,089`
+- **Contributing Repositories:** `1541`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain geometry-topology`
 
 ## Contributing Repositories
@@ -16,6 +16,7 @@ Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebr
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 21,803 | 112,816 | `16d63430` |
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 19,757 | 337,495 | `aabc7405` |
 | [`birationalclass/shengmeng`](../by-repo/birationalclass__shengmeng.md) | 12,129 | 49,931 | `f0bb0282` |
+| [`SkidanovAlex/leaneval-deepseek`](../by-repo/SkidanovAlex__leaneval-deepseek.md) | 8,216 | 107,041 | `896822d0` |
 | [`mattrobball/cubic-fourfold`](../by-repo/mattrobball__cubic-fourfold.md) | 5,225 | 38,567 | `64b0d096` |
 | [`manolesc/ExoticFourSphere`](../by-repo/manolesc__ExoticFourSphere.md) | 4,985 | 6,421 | `5845c7a2` |
 | [`shuxuezhuyi/lean-low-dimensional-topology`](../by-repo/shuxuezhuyi__lean-low-dimensional-topology.md) | 4,951 | 5,846 | `32410dd4` |
@@ -23,12 +24,11 @@ Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebr
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 4,587 | 138,695 | `8f925f38` |
 | [`Xuanxuan-Zhao/MathGenome`](../by-repo/Xuanxuan-Zhao__MathGenome.md) | 4,514 | 47,895 | `fbaaf5b3` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 4,512 | 175,187 | `7cbf7a0c` |
-| [`FormalCommons/symplectic-geometry`](../by-repo/FormalCommons__symplectic-geometry.md) | 4,057 | 5,311 | `e3de50b3` |
+| [`FormalCommons/symplectic-geometry`](../by-repo/FormalCommons__symplectic-geometry.md) | 4,063 | 5,321 | `b35d24e8` |
 | [`Florian-Fr/Lean`](../by-repo/Florian-Fr__Lean.md) | 4,031 | 23,942 | `dadcb347` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 3,986 | 43,617 | `8391c739` |
 | [`rdlnmrn/purelib`](../by-repo/rdlnmrn__purelib.md) | 3,825 | 15,640 | `086d057b` |
-| [`latticedefect/rh-lean`](../by-repo/latticedefect__rh-lean.md) | 3,686 | 138,550 | `d8b4d619` |
-| [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | 3,495 | 93,940 | `0c663552` |
+| [`latticedefect/rh-lean`](../by-repo/latticedefect__rh-lean.md) | 3,687 | 138,583 | `5e358c18` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -36,9 +36,9 @@ Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebr
 | `library` | 57,736 |
 | `PoincareLib` | 23,004 |
 | `DifferentialGeometry` | 21,854 |
-| `Geometry` | 17,538 |
+| `Geometry` | 17,540 |
 | `paper:TauCeti` | 15,248 |
-| `formalization` | 12,913 |
+| `formalization` | 12,918 |
 | `Topology` | 10,593 |
 | `lean-eval` | 8,358 |
 | `HodgeAtoms` | 5,225 |
@@ -49,7 +49,7 @@ Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebr
 | `MonopoleEquations` | 4,524 |
 | `MathGenome` | 4,465 |
 | `AlgebraicTopology` | 4,184 |
-| `SymplecticGeometry` | 4,060 |
+| `SymplecticGeometry` | 4,066 |
 | `formal-papers` | 3,986 |
 | `DimensionGrowth` | 3,442 |
 | `Purelib` | 3,425 |

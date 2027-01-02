@@ -2,8 +2,8 @@
 
 Analytic and algebraic number theory, primes, zeta functions, and Diophantine geometry.
 
-- **Total Formal Files:** `1,240,048`
-- **Contributing Repositories:** `2463`
+- **Total Formal Files:** `1,298,275`
+- **Contributing Repositories:** `2589`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain number-theory`
 
 ## Contributing Repositories
@@ -17,42 +17,42 @@ Analytic and algebraic number theory, primes, zeta functions, and Diophantine ge
 | [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 46,961 | 506,739 | `48482e06` |
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 41,739 | 337,495 | `aabc7405` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 39,061 | 60,478 | `6e837e75` |
+| [`smccolm/Lean`](../by-repo/smccolm__Lean.md) | 30,835 | 31,018 | `d69c98c9` |
 | [`AndrewVSutherland/alpoge-anon-claude`](../by-repo/AndrewVSutherland__alpoge-anon-claude.md) | 27,016 | 100,752 | `d4095ece` |
-| [`levkropp/peanlib`](../by-repo/levkropp__peanlib.md) | 25,417 | 31,584 | `52b95513` |
-| [`latticedefect/rh-lean`](../by-repo/latticedefect__rh-lean.md) | 22,167 | 138,550 | `d8b4d619` |
+| [`levkropp/peanlib`](../by-repo/levkropp__peanlib.md) | 25,435 | 31,607 | `954dd3d4` |
+| [`latticedefect/rh-lean`](../by-repo/latticedefect__rh-lean.md) | 22,168 | 138,583 | `5e358c18` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 21,811 | 138,695 | `8f925f38` |
 | [`grwtsk/math`](../by-repo/grwtsk__math.md) | 17,578 | 78,648 | `6c564e59` |
 | [`gersh/ternary-goldbach-lean`](../by-repo/gersh__ternary-goldbach-lean.md) | 15,601 | 16,267 | `27df23af` |
 | [`1337isnot1337/alpoge-lean-deobfuscated`](../by-repo/1337isnot1337__alpoge-lean-deobfuscated.md) | 14,239 | 45,455 | `68903657` |
 | [`Arnav-M10/conjectures`](../by-repo/Arnav-M10__conjectures.md) | 13,503 | 13,506 | `473808c2` |
-| [`1337isnot1337/bsd-further`](../by-repo/1337isnot1337__bsd-further.md) | 13,278 | 31,402 | `8100d0a7` |
+| [`1337isnot1337/bsd-further`](../by-repo/1337isnot1337__bsd-further.md) | 13,278 | 31,402 | `2e559894` |
 | [`visvirial/collatz-conjecture-lean`](../by-repo/visvirial__collatz-conjecture-lean.md) | 11,947 | 11,957 | `c7d1eb39` |
-| [`dan-blank/gln-compact`](../by-repo/dan-blank__gln-compact.md) | 11,709 | 87,467 | `5e84f115` |
-| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 11,117 | 116,469 | `97ec02d0` |
+| [`SkidanovAlex/leaneval-deepseek`](../by-repo/SkidanovAlex__leaneval-deepseek.md) | 11,818 | 107,041 | `896822d0` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
 | `Arithmetic` | 184,011 |
-| `formal` | 70,998 |
+| `formal` | 71,134 |
 | `OAI` | 57,564 |
 | `P01-DedekindZetaZeroFree` | 51,905 |
 | `P02-zeta-density-39-over-17-lean` | 41,781 |
 | `Development` | 35,757 |
 | `_ports` | 32,174 |
+| `Riemann Zeta` | 30,795 |
 | `P03-erdos-408` | 30,248 |
 | `projects` | 30,154 |
-| `survey` | 24,325 |
-| `vendor` | 23,277 |
+| `survey` | 24,343 |
+| `vendor` | 23,846 |
 | `paper:fermats-last-theorem` | 21,593 |
-| `Theorems` | 20,739 |
+| `Theorems` | 20,892 |
 | `P2M` | 19,007 |
 | `GRWTSK` | 17,578 |
 | `library` | 17,047 |
 | `Edition` | 14,187 |
-| `research` | 13,568 |
+| `research` | 13,815 |
 | `Zelinsky` | 13,500 |
-| `NumberTheory` | 13,237 |
 
 ## Sample Indexed Modules
 

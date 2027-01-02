@@ -2,8 +2,8 @@
 
 Categories, functors, monads, topoi, infinity-categories, and noncommutative geometry.
 
-- **Total Formal Files:** `113,939`
-- **Contributing Repositories:** `573`
+- **Total Formal Files:** `116,897`
+- **Contributing Repositories:** `604`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain category-theory`
 
 ## Contributing Repositories
@@ -26,7 +26,7 @@ Categories, functors, monads, topoi, infinity-categories, and noncommutative geo
 | [`optpku/ReasLib`](../by-repo/optpku__ReasLib.md) | 1,783 | 14,955 | `7d0275b6` |
 | [`competemath/tengoku`](../by-repo/competemath__tengoku.md) | 1,736 | 48,770 | `21437882` |
 | [`lankp/Formalization-Project`](../by-repo/lankp__Formalization-Project.md) | 1,722 | 15,373 | `5891dc18` |
-| [`latticedefect/rh-lean`](../by-repo/latticedefect__rh-lean.md) | 1,669 | 138,550 | `d8b4d619` |
+| [`latticedefect/rh-lean`](../by-repo/latticedefect__rh-lean.md) | 1,669 | 138,583 | `5e358c18` |
 | [`alpha-squared-labs/Lean-Dimension-Growth`](../by-repo/alpha-squared-labs__Lean-Dimension-Growth.md) | 1,634 | 30,964 | `801ca897` |
 | [`1337isnot1337/alpoge-lean-deobfuscated`](../by-repo/1337isnot1337__alpoge-lean-deobfuscated.md) | 1,625 | 45,455 | `68903657` |
 

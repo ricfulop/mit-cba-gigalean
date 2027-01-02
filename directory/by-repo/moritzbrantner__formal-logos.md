@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `997f16e4d5339b69ff5d03322bfc7fa12604a935`
 - **Formal Proof Files:** `4,878` (out of `40,769` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/moritzbrantner__formal-logos.jsonl.gz` (63.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `128.74 MB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-01T08:49:23Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

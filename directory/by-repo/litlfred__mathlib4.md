@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a09966b80359c5ea3b147e517f87889898101f17`
 - **Formal Proof Files:** `13,749` (out of `27,655` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/litlfred__mathlib4.jsonl.gz` (186.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `793.82 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2027-01-01T18:56:25Z`
 - **Notes:** Transitive Lake/submodule dependency discovered via litlfred/qou.
 
 ## Agent Commands

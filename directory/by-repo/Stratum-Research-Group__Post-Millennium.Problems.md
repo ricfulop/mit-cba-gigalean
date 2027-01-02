@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `7e639fda0e67c386c1d89e3a2fc611f54b3f9308`
 - **Formal Proof Files:** `34` (out of `65` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Stratum-Research-Group__Post-Millennium.Problems.jsonl.gz` (887 B)
-- **Upstream Git Size:** `11.65 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `11.66 MB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2027-01-02T06:47:29Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

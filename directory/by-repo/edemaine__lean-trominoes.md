@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `96661a4d0aec857da619478f5f6ac0e3b4011f9c`
 - **Formal Proof Files:** `10,119` (out of `10,177` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/edemaine__lean-trominoes.jsonl.gz` (117.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `34.74 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-20T04:03:51Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

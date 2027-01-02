@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `cab333cee4c62352398609829d9116fbd4ba1157`
 - **Formal Proof Files:** `549` (out of `648` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/FormalChem__chemlib.jsonl.gz` (8.9 KB)
-- **Upstream Git Size:** `46.86 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T06:40:00Z`
+- **Upstream Git Size:** `53.34 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T07:15:17Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/daniel-munro/leaps-in-bounds
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1afabf8183a179ed177548ddb8bd91b08de285b0`
-- **Formal Proof Files:** `4,883` (out of `16,580` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `d6863db00630ad39448b1eab257a191ecbea13fe`
+- **Formal Proof Files:** `4,883` (out of `16,588` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/daniel-munro__leaps-in-bounds.jsonl.gz` (42.6 KB)
 - **Upstream Git Size:** `86.16 MB` | **Stars:** `11` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T05:25:59Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T07:45:26Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -50,21 +50,21 @@ python3 scripts/gigalean.py fetch daniel-munro/leaps-in-bounds --dest .cache/che
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`formal/LeapsInBounds/Proofs/A21L45/Groups.lean`](https://github.com/daniel-munro/leaps-in-bounds/blob/1afabf8183a179ed177548ddb8bd91b08de285b0/formal/LeapsInBounds/Proofs/A21L45/Groups.lean)
-- `algebra`: [`formal/LeapsInBounds/Proofs/C1584/Fields.lean`](https://github.com/daniel-munro/leaps-in-bounds/blob/1afabf8183a179ed177548ddb8bd91b08de285b0/formal/LeapsInBounds/Proofs/C1584/Fields.lean)
-- `algebra`: [`formal/LeapsInBounds/Proofs/DiskCoveringRing.lean`](https://github.com/daniel-munro/leaps-in-bounds/blob/1afabf8183a179ed177548ddb8bd91b08de285b0/formal/LeapsInBounds/Proofs/DiskCoveringRing.lean)
-- `analysis`: [`formal/LeapsInBounds/Proofs/B410/Spectral.lean`](https://github.com/daniel-munro/leaps-in-bounds/blob/1afabf8183a179ed177548ddb8bd91b08de285b0/formal/LeapsInBounds/Proofs/B410/Spectral.lean)
-- `analysis`: [`formal/LeapsInBounds/Proofs/CoilEdgeLP.lean`](https://github.com/daniel-munro/leaps-in-bounds/blob/1afabf8183a179ed177548ddb8bd91b08de285b0/formal/LeapsInBounds/Proofs/CoilEdgeLP.lean)
-- `analysis`: [`formal/LeapsInBounds/Proofs/DegreeDiameterDamerellSpectral.lean`](https://github.com/daniel-munro/leaps-in-bounds/blob/1afabf8183a179ed177548ddb8bd91b08de285b0/formal/LeapsInBounds/Proofs/DegreeDiameterDamerellSpectral.lean)
-- `combinatorics`: [`formal/LeapsInBounds.lean`](https://github.com/daniel-munro/leaps-in-bounds/blob/1afabf8183a179ed177548ddb8bd91b08de285b0/formal/LeapsInBounds.lean)
-- `combinatorics`: [`formal/LeapsInBounds/Proofs/A21L45/CellEnergy.lean`](https://github.com/daniel-munro/leaps-in-bounds/blob/1afabf8183a179ed177548ddb8bd91b08de285b0/formal/LeapsInBounds/Proofs/A21L45/CellEnergy.lean)
-- `combinatorics`: [`formal/LeapsInBounds/Proofs/A21L45/Cells.lean`](https://github.com/daniel-munro/leaps-in-bounds/blob/1afabf8183a179ed177548ddb8bd91b08de285b0/formal/LeapsInBounds/Proofs/A21L45/Cells.lean)
-- `computer-science-verification`: [`formal/LeapsInBounds/Proofs/SatSolve.lean`](https://github.com/daniel-munro/leaps-in-bounds/blob/1afabf8183a179ed177548ddb8bd91b08de285b0/formal/LeapsInBounds/Proofs/SatSolve.lean)
-- `computer-science-verification`: [`formal/LeapsInBounds/Proofs/SatSolveMany.lean`](https://github.com/daniel-munro/leaps-in-bounds/blob/1afabf8183a179ed177548ddb8bd91b08de285b0/formal/LeapsInBounds/Proofs/SatSolveMany.lean)
-- `computer-science-verification`: [`formal/LeapsInBounds/Proofs/SortingNetworkDepthSmall/Lower3.lean`](https://github.com/daniel-munro/leaps-in-bounds/blob/1afabf8183a179ed177548ddb8bd91b08de285b0/formal/LeapsInBounds/Proofs/SortingNetworkDepthSmall/Lower3.lean)
-- `geometry-topology`: [`formal/LeapsInBounds/Proofs/AffineGeneralFive.lean`](https://github.com/daniel-munro/leaps-in-bounds/blob/1afabf8183a179ed177548ddb8bd91b08de285b0/formal/LeapsInBounds/Proofs/AffineGeneralFive.lean)
-- `geometry-topology`: [`formal/LeapsInBounds/Proofs/AffineGeneralFive/Cases.lean`](https://github.com/daniel-munro/leaps-in-bounds/blob/1afabf8183a179ed177548ddb8bd91b08de285b0/formal/LeapsInBounds/Proofs/AffineGeneralFive/Cases.lean)
-- `geometry-topology`: [`formal/LeapsInBounds/Proofs/AffineGeneralFive/Packets.lean`](https://github.com/daniel-munro/leaps-in-bounds/blob/1afabf8183a179ed177548ddb8bd91b08de285b0/formal/LeapsInBounds/Proofs/AffineGeneralFive/Packets.lean)
-- `information-game-theory`: [`formal/LeapsInBounds/Proofs/BinaryCodeShortenedHamming.lean`](https://github.com/daniel-munro/leaps-in-bounds/blob/1afabf8183a179ed177548ddb8bd91b08de285b0/formal/LeapsInBounds/Proofs/BinaryCodeShortenedHamming.lean)
-- `information-game-theory`: [`formal/LeapsInBounds/Proofs/C1584/Capacity.lean`](https://github.com/daniel-munro/leaps-in-bounds/blob/1afabf8183a179ed177548ddb8bd91b08de285b0/formal/LeapsInBounds/Proofs/C1584/Capacity.lean)
-- `information-game-theory`: [`formal/LeapsInBounds/Proofs/QaryCoveringGame.lean`](https://github.com/daniel-munro/leaps-in-bounds/blob/1afabf8183a179ed177548ddb8bd91b08de285b0/formal/LeapsInBounds/Proofs/QaryCoveringGame.lean)
+- `algebra`: [`formal/LeapsInBounds/Proofs/A21L45/Groups.lean`](https://github.com/daniel-munro/leaps-in-bounds/blob/d6863db00630ad39448b1eab257a191ecbea13fe/formal/LeapsInBounds/Proofs/A21L45/Groups.lean)
+- `algebra`: [`formal/LeapsInBounds/Proofs/C1584/Fields.lean`](https://github.com/daniel-munro/leaps-in-bounds/blob/d6863db00630ad39448b1eab257a191ecbea13fe/formal/LeapsInBounds/Proofs/C1584/Fields.lean)
+- `algebra`: [`formal/LeapsInBounds/Proofs/DiskCoveringRing.lean`](https://github.com/daniel-munro/leaps-in-bounds/blob/d6863db00630ad39448b1eab257a191ecbea13fe/formal/LeapsInBounds/Proofs/DiskCoveringRing.lean)
+- `analysis`: [`formal/LeapsInBounds/Proofs/B410/Spectral.lean`](https://github.com/daniel-munro/leaps-in-bounds/blob/d6863db00630ad39448b1eab257a191ecbea13fe/formal/LeapsInBounds/Proofs/B410/Spectral.lean)
+- `analysis`: [`formal/LeapsInBounds/Proofs/CoilEdgeLP.lean`](https://github.com/daniel-munro/leaps-in-bounds/blob/d6863db00630ad39448b1eab257a191ecbea13fe/formal/LeapsInBounds/Proofs/CoilEdgeLP.lean)
+- `analysis`: [`formal/LeapsInBounds/Proofs/DegreeDiameterDamerellSpectral.lean`](https://github.com/daniel-munro/leaps-in-bounds/blob/d6863db00630ad39448b1eab257a191ecbea13fe/formal/LeapsInBounds/Proofs/DegreeDiameterDamerellSpectral.lean)
+- `combinatorics`: [`formal/LeapsInBounds.lean`](https://github.com/daniel-munro/leaps-in-bounds/blob/d6863db00630ad39448b1eab257a191ecbea13fe/formal/LeapsInBounds.lean)
+- `combinatorics`: [`formal/LeapsInBounds/Proofs/A21L45/CellEnergy.lean`](https://github.com/daniel-munro/leaps-in-bounds/blob/d6863db00630ad39448b1eab257a191ecbea13fe/formal/LeapsInBounds/Proofs/A21L45/CellEnergy.lean)
+- `combinatorics`: [`formal/LeapsInBounds/Proofs/A21L45/Cells.lean`](https://github.com/daniel-munro/leaps-in-bounds/blob/d6863db00630ad39448b1eab257a191ecbea13fe/formal/LeapsInBounds/Proofs/A21L45/Cells.lean)
+- `computer-science-verification`: [`formal/LeapsInBounds/Proofs/SatSolve.lean`](https://github.com/daniel-munro/leaps-in-bounds/blob/d6863db00630ad39448b1eab257a191ecbea13fe/formal/LeapsInBounds/Proofs/SatSolve.lean)
+- `computer-science-verification`: [`formal/LeapsInBounds/Proofs/SatSolveMany.lean`](https://github.com/daniel-munro/leaps-in-bounds/blob/d6863db00630ad39448b1eab257a191ecbea13fe/formal/LeapsInBounds/Proofs/SatSolveMany.lean)
+- `computer-science-verification`: [`formal/LeapsInBounds/Proofs/SortingNetworkDepthSmall/Lower3.lean`](https://github.com/daniel-munro/leaps-in-bounds/blob/d6863db00630ad39448b1eab257a191ecbea13fe/formal/LeapsInBounds/Proofs/SortingNetworkDepthSmall/Lower3.lean)
+- `geometry-topology`: [`formal/LeapsInBounds/Proofs/AffineGeneralFive.lean`](https://github.com/daniel-munro/leaps-in-bounds/blob/d6863db00630ad39448b1eab257a191ecbea13fe/formal/LeapsInBounds/Proofs/AffineGeneralFive.lean)
+- `geometry-topology`: [`formal/LeapsInBounds/Proofs/AffineGeneralFive/Cases.lean`](https://github.com/daniel-munro/leaps-in-bounds/blob/d6863db00630ad39448b1eab257a191ecbea13fe/formal/LeapsInBounds/Proofs/AffineGeneralFive/Cases.lean)
+- `geometry-topology`: [`formal/LeapsInBounds/Proofs/AffineGeneralFive/Packets.lean`](https://github.com/daniel-munro/leaps-in-bounds/blob/d6863db00630ad39448b1eab257a191ecbea13fe/formal/LeapsInBounds/Proofs/AffineGeneralFive/Packets.lean)
+- `information-game-theory`: [`formal/LeapsInBounds/Proofs/BinaryCodeShortenedHamming.lean`](https://github.com/daniel-munro/leaps-in-bounds/blob/d6863db00630ad39448b1eab257a191ecbea13fe/formal/LeapsInBounds/Proofs/BinaryCodeShortenedHamming.lean)
+- `information-game-theory`: [`formal/LeapsInBounds/Proofs/C1584/Capacity.lean`](https://github.com/daniel-munro/leaps-in-bounds/blob/d6863db00630ad39448b1eab257a191ecbea13fe/formal/LeapsInBounds/Proofs/C1584/Capacity.lean)
+- `information-game-theory`: [`formal/LeapsInBounds/Proofs/QaryCoveringGame.lean`](https://github.com/daniel-munro/leaps-in-bounds/blob/d6863db00630ad39448b1eab257a191ecbea13fe/formal/LeapsInBounds/Proofs/QaryCoveringGame.lean)

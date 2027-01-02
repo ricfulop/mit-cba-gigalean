@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mensch72/lean_safe_agent_design
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `2c147ca156f1729d6c52aa219663fd0fc8f83806`
-- **Formal Proof Files:** `3,954` (out of `4,111` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/mensch72__lean_safe_agent_design.jsonl.gz` (41.8 KB)
+- **Pinned Commit (`main`):** `8bd32e827b26cc997f198846158e6310ca125460`
+- **Formal Proof Files:** `4,003` (out of `4,160` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/mensch72__lean_safe_agent_design.jsonl.gz` (42.5 KB)
 - **Upstream Git Size:** `724.85 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T06:55:11Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T07:48:55Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch mensch72/lean_safe_agent_design --dest .cache/
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 3,726 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 3,775 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 44 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 43 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 40 |
@@ -38,7 +38,7 @@ python3 scripts/gigalean.py fetch mensch72/lean_safe_agent_design --dest .cache/
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `Trial` | 2,729 |
+| `formalized-papers-general` | `Trial` | 2,778 |
 | `formalized-papers-general` | `SafeAgents` | 639 |
 | `formalized-papers-general` | `Responsibility` | 337 |
 | `geometry-topology` | `Trial` | 35 |
@@ -61,21 +61,21 @@ python3 scripts/gigalean.py fetch mensch72/lean_safe_agent_design --dest .cache/
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Responsibility/Results/Open2Group.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/2c147ca156f1729d6c52aa219663fd0fc8f83806/Responsibility/Results/Open2Group.lean)
-- `algebra`: [`SafeAgents/Power/Axioms/TickZ2Algebra.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/2c147ca156f1729d6c52aa219663fd0fc8f83806/SafeAgents/Power/Axioms/TickZ2Algebra.lean)
-- `algebra`: [`SafeAgents/Power/Axioms/WeightField.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/2c147ca156f1729d6c52aa219663fd0fc8f83806/SafeAgents/Power/Axioms/WeightField.lean)
-- `algebraic-geometry`: [`Trial/Power/BirthsCountedAggTimeDivisor.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/2c147ca156f1729d6c52aa219663fd0fc8f83806/Trial/Power/BirthsCountedAggTimeDivisor.lean)
-- `algebraic-geometry`: [`Trial/Power/BirthsCountedDivisorClassification.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/2c147ca156f1729d6c52aa219663fd0fc8f83806/Trial/Power/BirthsCountedDivisorClassification.lean)
-- `algebraic-geometry`: [`Trial/Power/BirthsCountedDivisorScale.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/2c147ca156f1729d6c52aa219663fd0fc8f83806/Trial/Power/BirthsCountedDivisorScale.lean)
-- `analysis`: [`RevealingGoals/Analytic.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/2c147ca156f1729d6c52aa219663fd0fc8f83806/RevealingGoals/Analytic.lean)
-- `analysis`: [`SafeAgents/Measurable/ProofsLaplace.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/2c147ca156f1729d6c52aa219663fd0fc8f83806/SafeAgents/Measurable/ProofsLaplace.lean)
-- `analysis`: [`SafeAgents/Power/EmbeddingLP.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/2c147ca156f1729d6c52aa219663fd0fc8f83806/SafeAgents/Power/EmbeddingLP.lean)
-- `combinatorics`: [`SafeAgents/Power/Axioms/CountGraph.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/2c147ca156f1729d6c52aa219663fd0fc8f83806/SafeAgents/Power/Axioms/CountGraph.lean)
-- `combinatorics`: [`SafeAgents/Power/Axioms/CountGraphB4.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/2c147ca156f1729d6c52aa219663fd0fc8f83806/SafeAgents/Power/Axioms/CountGraphB4.lean)
-- `combinatorics`: [`Trial/Power/OwnReference/StockOwnFilledGraph.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/2c147ca156f1729d6c52aa219663fd0fc8f83806/Trial/Power/OwnReference/StockOwnFilledGraph.lean)
-- `computer-science-verification`: [`RevealingGoals/SatFloor.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/2c147ca156f1729d6c52aa219663fd0fc8f83806/RevealingGoals/SatFloor.lean)
-- `computer-science-verification`: [`SafeAgents/Power/Axioms/LevelCEndSat.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/2c147ca156f1729d6c52aa219663fd0fc8f83806/SafeAgents/Power/Axioms/LevelCEndSat.lean)
-- `computer-science-verification`: [`SafeAgents/Power/Axioms/P5aExpSat.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/2c147ca156f1729d6c52aa219663fd0fc8f83806/SafeAgents/Power/Axioms/P5aExpSat.lean)
-- `formalized-papers-general`: [`Audit/Axioms.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/2c147ca156f1729d6c52aa219663fd0fc8f83806/Audit/Axioms.lean)
-- `formalized-papers-general`: [`Audit/Responsibility.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/2c147ca156f1729d6c52aa219663fd0fc8f83806/Audit/Responsibility.lean)
-- `formalized-papers-general`: [`Audit/RevealingGoals.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/2c147ca156f1729d6c52aa219663fd0fc8f83806/Audit/RevealingGoals.lean)
+- `algebra`: [`Responsibility/Results/Open2Group.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/8bd32e827b26cc997f198846158e6310ca125460/Responsibility/Results/Open2Group.lean)
+- `algebra`: [`SafeAgents/Power/Axioms/TickZ2Algebra.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/8bd32e827b26cc997f198846158e6310ca125460/SafeAgents/Power/Axioms/TickZ2Algebra.lean)
+- `algebra`: [`SafeAgents/Power/Axioms/WeightField.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/8bd32e827b26cc997f198846158e6310ca125460/SafeAgents/Power/Axioms/WeightField.lean)
+- `algebraic-geometry`: [`Trial/Power/BirthsCountedAggTimeDivisor.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/8bd32e827b26cc997f198846158e6310ca125460/Trial/Power/BirthsCountedAggTimeDivisor.lean)
+- `algebraic-geometry`: [`Trial/Power/BirthsCountedDivisorClassification.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/8bd32e827b26cc997f198846158e6310ca125460/Trial/Power/BirthsCountedDivisorClassification.lean)
+- `algebraic-geometry`: [`Trial/Power/BirthsCountedDivisorScale.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/8bd32e827b26cc997f198846158e6310ca125460/Trial/Power/BirthsCountedDivisorScale.lean)
+- `analysis`: [`RevealingGoals/Analytic.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/8bd32e827b26cc997f198846158e6310ca125460/RevealingGoals/Analytic.lean)
+- `analysis`: [`SafeAgents/Measurable/ProofsLaplace.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/8bd32e827b26cc997f198846158e6310ca125460/SafeAgents/Measurable/ProofsLaplace.lean)
+- `analysis`: [`SafeAgents/Power/EmbeddingLP.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/8bd32e827b26cc997f198846158e6310ca125460/SafeAgents/Power/EmbeddingLP.lean)
+- `combinatorics`: [`SafeAgents/Power/Axioms/CountGraph.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/8bd32e827b26cc997f198846158e6310ca125460/SafeAgents/Power/Axioms/CountGraph.lean)
+- `combinatorics`: [`SafeAgents/Power/Axioms/CountGraphB4.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/8bd32e827b26cc997f198846158e6310ca125460/SafeAgents/Power/Axioms/CountGraphB4.lean)
+- `combinatorics`: [`Trial/Power/OwnReference/StockOwnFilledGraph.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/8bd32e827b26cc997f198846158e6310ca125460/Trial/Power/OwnReference/StockOwnFilledGraph.lean)
+- `computer-science-verification`: [`RevealingGoals/SatFloor.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/8bd32e827b26cc997f198846158e6310ca125460/RevealingGoals/SatFloor.lean)
+- `computer-science-verification`: [`SafeAgents/Power/Axioms/LevelCEndSat.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/8bd32e827b26cc997f198846158e6310ca125460/SafeAgents/Power/Axioms/LevelCEndSat.lean)
+- `computer-science-verification`: [`SafeAgents/Power/Axioms/P5aExpSat.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/8bd32e827b26cc997f198846158e6310ca125460/SafeAgents/Power/Axioms/P5aExpSat.lean)
+- `formalized-papers-general`: [`Audit/Axioms.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/8bd32e827b26cc997f198846158e6310ca125460/Audit/Axioms.lean)
+- `formalized-papers-general`: [`Audit/Responsibility.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/8bd32e827b26cc997f198846158e6310ca125460/Audit/Responsibility.lean)
+- `formalized-papers-general`: [`Audit/RevealingGoals.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/8bd32e827b26cc997f198846158e6310ca125460/Audit/RevealingGoals.lean)
