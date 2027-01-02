@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Layr-Labs/shrincs.golf
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `82250d4070443ef2fab70a9fd550095edd83919c`
-- **Formal Proof Files:** `828` (out of `856` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/Layr-Labs__shrincs.golf.jsonl.gz` (9.2 KB)
-- **Upstream Git Size:** `256.75 MB` | **Stars:** `7` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-02T11:40:09Z`
+- **Pinned Commit (`master`):** `8d5080483695055ca6e6ae370b6b9a8bdaf152c8`
+- **Formal Proof Files:** `825` (out of `853` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/Layr-Labs__shrincs.golf.jsonl.gz` (9.1 KB)
+- **Upstream Git Size:** `256.85 MB` | **Stars:** `7` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-02T13:55:09Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch Layr-Labs/shrincs.golf --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 605 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 602 |
 | [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 158 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 48 |
 | [`algebra`](../by-domain/algebra.md) | 6 |
@@ -32,7 +32,7 @@ python3 scripts/gigalean.py fetch Layr-Labs/shrincs.golf --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `theoretical-physics-quantum-gravity` | `submission` | 597 |
+| `theoretical-physics-quantum-gravity` | `submission` | 594 |
 | `algebraic-geometry` | `submission` | 158 |
 | `computer-science-verification` | `submission` | 46 |
 | `algebra` | `submission` | 6 |
@@ -49,21 +49,21 @@ python3 scripts/gigalean.py fetch Layr-Labs/shrincs.golf --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`submission/ShrincsGolfCandidate/CamusA156/Aggregate/Theory/RingEnvelope.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/82250d4070443ef2fab70a9fd550095edd83919c/submission/ShrincsGolfCandidate/CamusA156/Aggregate/Theory/RingEnvelope.lean)
-- `algebra`: [`submission/ShrincsGolfCandidate/CamusA156/Aggregate/Theory/RingPayment.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/82250d4070443ef2fab70a9fd550095edd83919c/submission/ShrincsGolfCandidate/CamusA156/Aggregate/Theory/RingPayment.lean)
-- `algebra`: [`submission/ShrincsGolfCandidate/CamusA156/Aggregate/Theory/RingStrong.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/82250d4070443ef2fab70a9fd550095edd83919c/submission/ShrincsGolfCandidate/CamusA156/Aggregate/Theory/RingStrong.lean)
-- `algebraic-geometry`: [`submission/ShrincsGolfCandidate/CamusA156/Scheme/ClipBridge/CrownParcel.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/82250d4070443ef2fab70a9fd550095edd83919c/submission/ShrincsGolfCandidate/CamusA156/Scheme/ClipBridge/CrownParcel.lean)
-- `algebraic-geometry`: [`submission/ShrincsGolfCandidate/CamusA156/Scheme/ClipBridge/CrownSumsLow.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/82250d4070443ef2fab70a9fd550095edd83919c/submission/ShrincsGolfCandidate/CamusA156/Scheme/ClipBridge/CrownSumsLow.lean)
-- `algebraic-geometry`: [`submission/ShrincsGolfCandidate/CamusA156/Scheme/ClipBridge/CrownSumsMid.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/82250d4070443ef2fab70a9fd550095edd83919c/submission/ShrincsGolfCandidate/CamusA156/Scheme/ClipBridge/CrownSumsMid.lean)
-- `computer-science-verification`: [`ShrincsGolf/Riscv.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/82250d4070443ef2fab70a9fd550095edd83919c/ShrincsGolf/Riscv.lean)
-- `computer-science-verification`: [`ShrincsGolf/Security.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/82250d4070443ef2fab70a9fd550095edd83919c/ShrincsGolf/Security.lean)
-- `computer-science-verification`: [`submission/ShrincsGolfCandidate/CamusA156/Scheme/Security/Assembly.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/82250d4070443ef2fab70a9fd550095edd83919c/submission/ShrincsGolfCandidate/CamusA156/Scheme/Security/Assembly.lean)
-- `hardware-circuits-zk`: [`submission/ShrincsGolfCandidate/CamusA156/Clip/Refund/Air.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/82250d4070443ef2fab70a9fd550095edd83919c/submission/ShrincsGolfCandidate/CamusA156/Clip/Refund/Air.lean)
-- `hardware-circuits-zk`: [`submission/ShrincsGolfCandidate/CamusA156/Rows/VecLookup.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/82250d4070443ef2fab70a9fd550095edd83919c/submission/ShrincsGolfCandidate/CamusA156/Rows/VecLookup.lean)
-- `hardware-circuits-zk`: [`submission/ShrincsGolfCandidate/CamusA156/Scheme/Keygen/LookupMerge.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/82250d4070443ef2fab70a9fd550095edd83919c/submission/ShrincsGolfCandidate/CamusA156/Scheme/Keygen/LookupMerge.lean)
-- `information-game-theory`: [`submission/ShrincsGolfCandidate/CamusA156/Signer/Game.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/82250d4070443ef2fab70a9fd550095edd83919c/submission/ShrincsGolfCandidate/CamusA156/Signer/Game.lean)
-- `measure-dynamics`: [`submission/ShrincsGolfCandidate/CamusA156/Aggregate/Theory/FlowDays.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/82250d4070443ef2fab70a9fd550095edd83919c/submission/ShrincsGolfCandidate/CamusA156/Aggregate/Theory/FlowDays.lean)
-- `measure-dynamics`: [`submission/ShrincsGolfCandidate/CamusA156/Aggregate/Theory/FlowSplit.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/82250d4070443ef2fab70a9fd550095edd83919c/submission/ShrincsGolfCandidate/CamusA156/Aggregate/Theory/FlowSplit.lean)
-- `number-theory`: [`submission/ShrincsGolfCandidate/CamusA156/Scheme/Prob/TailFiniteSieve.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/82250d4070443ef2fab70a9fd550095edd83919c/submission/ShrincsGolfCandidate/CamusA156/Scheme/Prob/TailFiniteSieve.lean)
-- `optimization-numerical`: [`submission/ShrincsGolfCandidate/CamusA156/Sheet/ChainInterpolation.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/82250d4070443ef2fab70a9fd550095edd83919c/submission/ShrincsGolfCandidate/CamusA156/Sheet/ChainInterpolation.lean)
-- `tensors-ml-gpu`: [`submission/ShrincsGolfCandidate/CamusA156/Aggregate/Theory/ChangeKernel.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/82250d4070443ef2fab70a9fd550095edd83919c/submission/ShrincsGolfCandidate/CamusA156/Aggregate/Theory/ChangeKernel.lean)
+- `algebra`: [`submission/ShrincsGolfCandidate/CamusA156/Aggregate/Theory/RingEnvelope.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/8d5080483695055ca6e6ae370b6b9a8bdaf152c8/submission/ShrincsGolfCandidate/CamusA156/Aggregate/Theory/RingEnvelope.lean)
+- `algebra`: [`submission/ShrincsGolfCandidate/CamusA156/Aggregate/Theory/RingPayment.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/8d5080483695055ca6e6ae370b6b9a8bdaf152c8/submission/ShrincsGolfCandidate/CamusA156/Aggregate/Theory/RingPayment.lean)
+- `algebra`: [`submission/ShrincsGolfCandidate/CamusA156/Aggregate/Theory/RingStrong.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/8d5080483695055ca6e6ae370b6b9a8bdaf152c8/submission/ShrincsGolfCandidate/CamusA156/Aggregate/Theory/RingStrong.lean)
+- `algebraic-geometry`: [`submission/ShrincsGolfCandidate/CamusA156/Scheme/ClipBridge/CrownParcel.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/8d5080483695055ca6e6ae370b6b9a8bdaf152c8/submission/ShrincsGolfCandidate/CamusA156/Scheme/ClipBridge/CrownParcel.lean)
+- `algebraic-geometry`: [`submission/ShrincsGolfCandidate/CamusA156/Scheme/ClipBridge/CrownSumsLow.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/8d5080483695055ca6e6ae370b6b9a8bdaf152c8/submission/ShrincsGolfCandidate/CamusA156/Scheme/ClipBridge/CrownSumsLow.lean)
+- `algebraic-geometry`: [`submission/ShrincsGolfCandidate/CamusA156/Scheme/ClipBridge/CrownSumsMid.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/8d5080483695055ca6e6ae370b6b9a8bdaf152c8/submission/ShrincsGolfCandidate/CamusA156/Scheme/ClipBridge/CrownSumsMid.lean)
+- `computer-science-verification`: [`ShrincsGolf/Riscv.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/8d5080483695055ca6e6ae370b6b9a8bdaf152c8/ShrincsGolf/Riscv.lean)
+- `computer-science-verification`: [`ShrincsGolf/Security.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/8d5080483695055ca6e6ae370b6b9a8bdaf152c8/ShrincsGolf/Security.lean)
+- `computer-science-verification`: [`submission/ShrincsGolfCandidate/CamusA156/Scheme/Security/Assembly.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/8d5080483695055ca6e6ae370b6b9a8bdaf152c8/submission/ShrincsGolfCandidate/CamusA156/Scheme/Security/Assembly.lean)
+- `hardware-circuits-zk`: [`submission/ShrincsGolfCandidate/CamusA156/Clip/Refund/Air.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/8d5080483695055ca6e6ae370b6b9a8bdaf152c8/submission/ShrincsGolfCandidate/CamusA156/Clip/Refund/Air.lean)
+- `hardware-circuits-zk`: [`submission/ShrincsGolfCandidate/CamusA156/Rows/VecLookup.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/8d5080483695055ca6e6ae370b6b9a8bdaf152c8/submission/ShrincsGolfCandidate/CamusA156/Rows/VecLookup.lean)
+- `hardware-circuits-zk`: [`submission/ShrincsGolfCandidate/CamusA156/Scheme/Keygen/LookupMerge.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/8d5080483695055ca6e6ae370b6b9a8bdaf152c8/submission/ShrincsGolfCandidate/CamusA156/Scheme/Keygen/LookupMerge.lean)
+- `information-game-theory`: [`submission/ShrincsGolfCandidate/CamusA156/Signer/Game.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/8d5080483695055ca6e6ae370b6b9a8bdaf152c8/submission/ShrincsGolfCandidate/CamusA156/Signer/Game.lean)
+- `measure-dynamics`: [`submission/ShrincsGolfCandidate/CamusA156/Aggregate/Theory/FlowDays.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/8d5080483695055ca6e6ae370b6b9a8bdaf152c8/submission/ShrincsGolfCandidate/CamusA156/Aggregate/Theory/FlowDays.lean)
+- `measure-dynamics`: [`submission/ShrincsGolfCandidate/CamusA156/Aggregate/Theory/FlowSplit.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/8d5080483695055ca6e6ae370b6b9a8bdaf152c8/submission/ShrincsGolfCandidate/CamusA156/Aggregate/Theory/FlowSplit.lean)
+- `number-theory`: [`submission/ShrincsGolfCandidate/CamusA156/Scheme/Prob/TailFiniteSieve.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/8d5080483695055ca6e6ae370b6b9a8bdaf152c8/submission/ShrincsGolfCandidate/CamusA156/Scheme/Prob/TailFiniteSieve.lean)
+- `optimization-numerical`: [`submission/ShrincsGolfCandidate/CamusA156/Sheet/ChainInterpolation.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/8d5080483695055ca6e6ae370b6b9a8bdaf152c8/submission/ShrincsGolfCandidate/CamusA156/Sheet/ChainInterpolation.lean)
+- `tensors-ml-gpu`: [`submission/ShrincsGolfCandidate/CamusA156/Aggregate/Theory/ChangeKernel.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/8d5080483695055ca6e6ae370b6b9a8bdaf152c8/submission/ShrincsGolfCandidate/CamusA156/Aggregate/Theory/ChangeKernel.lean)

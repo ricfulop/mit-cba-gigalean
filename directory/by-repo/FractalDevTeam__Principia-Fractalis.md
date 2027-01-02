@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `66c7b461f5baff8f5d4438f2c699c798766b2f5b`
 - **Formal Proof Files:** `11,206` (out of `13,836` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/FractalDevTeam__Principia-Fractalis.jsonl.gz` (97.6 KB)
-- **Upstream Git Size:** `487.84 MB` | **Stars:** `7` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0-rc1` | **Last Pushed:** `2027-01-02T05:11:01Z`
+- **Upstream Git Size:** `488.46 MB` | **Stars:** `7` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0-rc1` | **Last Pushed:** `2027-01-02T12:31:14Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c0734ef936c7818a6c58b57125f811db89006f7d`
 - **Formal Proof Files:** `470` (out of `2,935` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/YIMENGLAOSHI__PFE.jsonl.gz` (7.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `117.59 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-12-25T14:14:46Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

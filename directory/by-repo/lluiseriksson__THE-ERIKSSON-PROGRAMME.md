@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `925d0c212e2ba25e6d2cbfbd2388d21cce6b47d8`
 - **Formal Proof Files:** `4,758` (out of `17,301` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lluiseriksson__THE-ERIKSSON-PROGRAMME.jsonl.gz` (81.9 KB)
-- **Upstream Git Size:** `340.88 MB` | **Stars:** `6` | **License:** `AGPL-3.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc6` | **Last Pushed:** `2027-01-02T11:46:48Z`
+- **Upstream Git Size:** `341.52 MB` | **Stars:** `6` | **License:** `AGPL-3.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc6` | **Last Pushed:** `2027-01-02T12:13:21Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

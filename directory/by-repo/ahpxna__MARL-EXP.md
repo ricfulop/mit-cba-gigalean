@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `92f58967ad260a7c5bbd87ea3b03b4c61f7bb3e0`
 - **Formal Proof Files:** `6,166` (out of `114,466` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ahpxna__MARL-EXP.jsonl.gz` (69.6 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `5.37 GB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-11-19T00:21:07Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

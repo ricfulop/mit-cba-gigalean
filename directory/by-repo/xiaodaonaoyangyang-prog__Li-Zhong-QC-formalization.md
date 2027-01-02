@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `83cec765e1e18fc0d435e0f5535460c683ebc7a5`
 - **Formal Proof Files:** `1,262` (out of `1,296` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/xiaodaonaoyangyang-prog__Li-Zhong-QC-formalization.jsonl.gz` (20.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `11.62 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `2026-11-01T13:05:52Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

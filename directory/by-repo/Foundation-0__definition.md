@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5da6e8568052a4e3eada8a317079d00c57ab04b6`
 - **Formal Proof Files:** `414` (out of `1,154` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Foundation-0__definition.jsonl.gz` (6.0 KB)
-- **Upstream Git Size:** `24.35 MB` | **Stars:** `2` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T12:06:37Z`
+- **Upstream Git Size:** `24.00 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T14:03:05Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

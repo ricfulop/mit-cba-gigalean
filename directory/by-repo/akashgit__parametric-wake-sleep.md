@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8a39161aac07ed1f4b47a177efdd044b33edb1cd`
 - **Formal Proof Files:** `471` (out of `3,288` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/akashgit__parametric-wake-sleep.jsonl.gz` (6.4 KB)
-- **Upstream Git Size:** `220.63 MB` | **Stars:** `3` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T12:07:33Z`
+- **Upstream Git Size:** `220.67 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T13:26:22Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Arthur742Ramos/ComputationalPathsLean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3795f695aa4192ac00cd7832aab166bedcec1bec`
-- **Formal Proof Files:** `1,057` (out of `1,135` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `dde73891461105aaf5ab634a83e3ad1f1ced1bc2`
+- **Formal Proof Files:** `1,057` (out of `1,141` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Arthur742Ramos__ComputationalPathsLean.jsonl.gz` (13.3 KB)
-- **Upstream Git Size:** `49.25 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2027-01-02T12:07:25Z`
+- **Upstream Git Size:** `49.26 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T13:32:13Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -60,21 +60,21 @@ python3 scripts/gigalean.py fetch Arthur742Ramos/ComputationalPathsLean --dest .
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`ComputationalPaths/Path/Algebra.lean`](https://github.com/Arthur742Ramos/ComputationalPathsLean/blob/3795f695aa4192ac00cd7832aab166bedcec1bec/ComputationalPaths/Path/Algebra.lean)
-- `algebra`: [`ComputationalPaths/Path/Algebra/AInfinityAlgebra.lean`](https://github.com/Arthur742Ramos/ComputationalPathsLean/blob/3795f695aa4192ac00cd7832aab166bedcec1bec/ComputationalPaths/Path/Algebra/AInfinityAlgebra.lean)
-- `algebra`: [`ComputationalPaths/Path/Algebra/AbelianCategoryPaths.lean`](https://github.com/Arthur742Ramos/ComputationalPathsLean/blob/3795f695aa4192ac00cd7832aab166bedcec1bec/ComputationalPaths/Path/Algebra/AbelianCategoryPaths.lean)
-- `algebraic-geometry`: [`ComputationalPaths/AlgebraicGeometry/AffineSchemePaths.lean`](https://github.com/Arthur742Ramos/ComputationalPathsLean/blob/3795f695aa4192ac00cd7832aab166bedcec1bec/ComputationalPaths/AlgebraicGeometry/AffineSchemePaths.lean)
-- `algebraic-geometry`: [`ComputationalPaths/AlgebraicGeometry/CechDescent.lean`](https://github.com/Arthur742Ramos/ComputationalPathsLean/blob/3795f695aa4192ac00cd7832aab166bedcec1bec/ComputationalPaths/AlgebraicGeometry/CechDescent.lean)
-- `algebraic-geometry`: [`ComputationalPaths/AlgebraicGeometry/ChowRingsPaths.lean`](https://github.com/Arthur742Ramos/ComputationalPathsLean/blob/3795f695aa4192ac00cd7832aab166bedcec1bec/ComputationalPaths/AlgebraicGeometry/ChowRingsPaths.lean)
-- `analysis`: [`ComputationalPaths/HomotopyTheory/SpectralSequence/Convergence.lean`](https://github.com/Arthur742Ramos/ComputationalPathsLean/blob/3795f695aa4192ac00cd7832aab166bedcec1bec/ComputationalPaths/HomotopyTheory/SpectralSequence/Convergence.lean)
-- `analysis`: [`ComputationalPaths/HomotopyTheory/SpectralSequence/Differentials.lean`](https://github.com/Arthur742Ramos/ComputationalPathsLean/blob/3795f695aa4192ac00cd7832aab166bedcec1bec/ComputationalPaths/HomotopyTheory/SpectralSequence/Differentials.lean)
-- `analysis`: [`ComputationalPaths/HomotopyTheory/SpectralSequence/Pages.lean`](https://github.com/Arthur742Ramos/ComputationalPathsLean/blob/3795f695aa4192ac00cd7832aab166bedcec1bec/ComputationalPaths/HomotopyTheory/SpectralSequence/Pages.lean)
-- `category-theory`: [`ComputationalPaths/HigherCategory.lean`](https://github.com/Arthur742Ramos/ComputationalPathsLean/blob/3795f695aa4192ac00cd7832aab166bedcec1bec/ComputationalPaths/HigherCategory.lean)
-- `category-theory`: [`ComputationalPaths/HigherCategory/Bicategory.lean`](https://github.com/Arthur742Ramos/ComputationalPathsLean/blob/3795f695aa4192ac00cd7832aab166bedcec1bec/ComputationalPaths/HigherCategory/Bicategory.lean)
-- `category-theory`: [`ComputationalPaths/HigherCategory/GrayCategory.lean`](https://github.com/Arthur742Ramos/ComputationalPathsLean/blob/3795f695aa4192ac00cd7832aab166bedcec1bec/ComputationalPaths/HigherCategory/GrayCategory.lean)
-- `combinatorics`: [`ComputationalPaths/Path/Homotopy/CombinatorialSpectra.lean`](https://github.com/Arthur742Ramos/ComputationalPathsLean/blob/3795f695aa4192ac00cd7832aab166bedcec1bec/ComputationalPaths/Path/Homotopy/CombinatorialSpectra.lean)
-- `combinatorics`: [`ComputationalPaths/Path/Homotopy/GraphCoverings.lean`](https://github.com/Arthur742Ramos/ComputationalPathsLean/blob/3795f695aa4192ac00cd7832aab166bedcec1bec/ComputationalPaths/Path/Homotopy/GraphCoverings.lean)
-- `computer-science-verification`: [`ComputationalPaths/Path/CompPath/LambdaCalculusPaths.lean`](https://github.com/Arthur742Ramos/ComputationalPathsLean/blob/3795f695aa4192ac00cd7832aab166bedcec1bec/ComputationalPaths/Path/CompPath/LambdaCalculusPaths.lean)
-- `computer-science-verification`: [`ComputationalPaths/Path/Computation/AutomataPaths.lean`](https://github.com/Arthur742Ramos/ComputationalPathsLean/blob/3795f695aa4192ac00cd7832aab166bedcec1bec/ComputationalPaths/Path/Computation/AutomataPaths.lean)
-- `computer-science-verification`: [`ComputationalPaths/Path/Computation/CompilerPaths.lean`](https://github.com/Arthur742Ramos/ComputationalPathsLean/blob/3795f695aa4192ac00cd7832aab166bedcec1bec/ComputationalPaths/Path/Computation/CompilerPaths.lean)
-- `formalized-papers-general`: [`Challenge.lean`](https://github.com/Arthur742Ramos/ComputationalPathsLean/blob/3795f695aa4192ac00cd7832aab166bedcec1bec/Challenge.lean)
+- `algebra`: [`ComputationalPaths/Path/Algebra.lean`](https://github.com/Arthur742Ramos/ComputationalPathsLean/blob/dde73891461105aaf5ab634a83e3ad1f1ced1bc2/ComputationalPaths/Path/Algebra.lean)
+- `algebra`: [`ComputationalPaths/Path/Algebra/AInfinityAlgebra.lean`](https://github.com/Arthur742Ramos/ComputationalPathsLean/blob/dde73891461105aaf5ab634a83e3ad1f1ced1bc2/ComputationalPaths/Path/Algebra/AInfinityAlgebra.lean)
+- `algebra`: [`ComputationalPaths/Path/Algebra/AbelianCategoryPaths.lean`](https://github.com/Arthur742Ramos/ComputationalPathsLean/blob/dde73891461105aaf5ab634a83e3ad1f1ced1bc2/ComputationalPaths/Path/Algebra/AbelianCategoryPaths.lean)
+- `algebraic-geometry`: [`ComputationalPaths/AlgebraicGeometry/AffineSchemePaths.lean`](https://github.com/Arthur742Ramos/ComputationalPathsLean/blob/dde73891461105aaf5ab634a83e3ad1f1ced1bc2/ComputationalPaths/AlgebraicGeometry/AffineSchemePaths.lean)
+- `algebraic-geometry`: [`ComputationalPaths/AlgebraicGeometry/CechDescent.lean`](https://github.com/Arthur742Ramos/ComputationalPathsLean/blob/dde73891461105aaf5ab634a83e3ad1f1ced1bc2/ComputationalPaths/AlgebraicGeometry/CechDescent.lean)
+- `algebraic-geometry`: [`ComputationalPaths/AlgebraicGeometry/ChowRingsPaths.lean`](https://github.com/Arthur742Ramos/ComputationalPathsLean/blob/dde73891461105aaf5ab634a83e3ad1f1ced1bc2/ComputationalPaths/AlgebraicGeometry/ChowRingsPaths.lean)
+- `analysis`: [`ComputationalPaths/HomotopyTheory/SpectralSequence/Convergence.lean`](https://github.com/Arthur742Ramos/ComputationalPathsLean/blob/dde73891461105aaf5ab634a83e3ad1f1ced1bc2/ComputationalPaths/HomotopyTheory/SpectralSequence/Convergence.lean)
+- `analysis`: [`ComputationalPaths/HomotopyTheory/SpectralSequence/Differentials.lean`](https://github.com/Arthur742Ramos/ComputationalPathsLean/blob/dde73891461105aaf5ab634a83e3ad1f1ced1bc2/ComputationalPaths/HomotopyTheory/SpectralSequence/Differentials.lean)
+- `analysis`: [`ComputationalPaths/HomotopyTheory/SpectralSequence/Pages.lean`](https://github.com/Arthur742Ramos/ComputationalPathsLean/blob/dde73891461105aaf5ab634a83e3ad1f1ced1bc2/ComputationalPaths/HomotopyTheory/SpectralSequence/Pages.lean)
+- `category-theory`: [`ComputationalPaths/HigherCategory.lean`](https://github.com/Arthur742Ramos/ComputationalPathsLean/blob/dde73891461105aaf5ab634a83e3ad1f1ced1bc2/ComputationalPaths/HigherCategory.lean)
+- `category-theory`: [`ComputationalPaths/HigherCategory/Bicategory.lean`](https://github.com/Arthur742Ramos/ComputationalPathsLean/blob/dde73891461105aaf5ab634a83e3ad1f1ced1bc2/ComputationalPaths/HigherCategory/Bicategory.lean)
+- `category-theory`: [`ComputationalPaths/HigherCategory/GrayCategory.lean`](https://github.com/Arthur742Ramos/ComputationalPathsLean/blob/dde73891461105aaf5ab634a83e3ad1f1ced1bc2/ComputationalPaths/HigherCategory/GrayCategory.lean)
+- `combinatorics`: [`ComputationalPaths/Path/Homotopy/CombinatorialSpectra.lean`](https://github.com/Arthur742Ramos/ComputationalPathsLean/blob/dde73891461105aaf5ab634a83e3ad1f1ced1bc2/ComputationalPaths/Path/Homotopy/CombinatorialSpectra.lean)
+- `combinatorics`: [`ComputationalPaths/Path/Homotopy/GraphCoverings.lean`](https://github.com/Arthur742Ramos/ComputationalPathsLean/blob/dde73891461105aaf5ab634a83e3ad1f1ced1bc2/ComputationalPaths/Path/Homotopy/GraphCoverings.lean)
+- `computer-science-verification`: [`ComputationalPaths/Path/CompPath/LambdaCalculusPaths.lean`](https://github.com/Arthur742Ramos/ComputationalPathsLean/blob/dde73891461105aaf5ab634a83e3ad1f1ced1bc2/ComputationalPaths/Path/CompPath/LambdaCalculusPaths.lean)
+- `computer-science-verification`: [`ComputationalPaths/Path/Computation/AutomataPaths.lean`](https://github.com/Arthur742Ramos/ComputationalPathsLean/blob/dde73891461105aaf5ab634a83e3ad1f1ced1bc2/ComputationalPaths/Path/Computation/AutomataPaths.lean)
+- `computer-science-verification`: [`ComputationalPaths/Path/Computation/CompilerPaths.lean`](https://github.com/Arthur742Ramos/ComputationalPathsLean/blob/dde73891461105aaf5ab634a83e3ad1f1ced1bc2/ComputationalPaths/Path/Computation/CompilerPaths.lean)
+- `formalized-papers-general`: [`Challenge.lean`](https://github.com/Arthur742Ramos/ComputationalPathsLean/blob/dde73891461105aaf5ab634a83e3ad1f1ced1bc2/Challenge.lean)

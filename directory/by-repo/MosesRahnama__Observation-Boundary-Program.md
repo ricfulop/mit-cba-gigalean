@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a778fba44b40130d40a688500fd6b52c37d05384`
 - **Formal Proof Files:** `1,904` (out of `3,848` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/MosesRahnama__Observation-Boundary-Program.jsonl.gz` (26.9 KB)
-- **Upstream Git Size:** `24.62 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `26.27 MB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.22.0-rc4` | **Last Pushed:** `2027-01-02T12:03:48Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `527c006d6c23a30e0511379ac45d7d4c0adbdc5d`
 - **Formal Proof Files:** `2,359` (out of `3,806` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Infinilux__xiaoti-kuangzuo.jsonl.gz` (35.2 KB)
-- **Upstream Git Size:** `41.06 MB` | **Stars:** `4` | **License:** `Unknown`
+- **Upstream Git Size:** `41.20 MB` | **Stars:** `4` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T11:07:01Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

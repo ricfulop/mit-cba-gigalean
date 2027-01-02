@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c36cd47df887b6e0517ef8e0bf6e6ef4c346d277`
 - **Formal Proof Files:** `1,567` (out of `7,562` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TauCetiProject__TauCetiRoadmap.jsonl.gz` (33.7 KB)
-- **Upstream Git Size:** `336.57 MB` | **Stars:** `74` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2027-01-02T10:28:01Z`
+- **Upstream Git Size:** `336.49 MB` | **Stars:** `74` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2027-01-02T12:50:41Z`
 - **Notes:** Human-steered target theorem roadmaps for TauCeti.
 
 ## Agent Commands

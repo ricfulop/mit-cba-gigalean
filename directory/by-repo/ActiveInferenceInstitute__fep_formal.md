@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ActiveInferenceInstitute/fep_formal
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `fb395fc4c3b14057bb5201825d3182a0d6861c92`
+- **Pinned Commit (`main`):** `307b0aa405b1b24438f83ea24b3d64c28a96b4f9`
 - **Formal Proof Files:** `593` (out of `3,281` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ActiveInferenceInstitute__fep_formal.jsonl.gz` (8.5 KB)
-- **Upstream Git Size:** `50.59 MB` | **Stars:** `6` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T11:08:41Z`
+- **Upstream Git Size:** `42.38 MB` | **Stars:** `6` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T13:51:39Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -52,21 +52,21 @@ python3 scripts/gigalean.py fetch ActiveInferenceInstitute/fep_formal --dest .ca
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`specs/comprehensive-next-steps/spikes/exact-information-20261020/fair-boolean-consumer.lean`](https://github.com/ActiveInferenceInstitute/fep_formal/blob/fb395fc4c3b14057bb5201825d3182a0d6861c92/specs/comprehensive-next-steps/spikes/exact-information-20261020/fair-boolean-consumer.lean)
-- `algebra`: [`specs/comprehensive-next-steps/spikes/exact-information-20261020/reject-fair-boolean-zero-multiplier.lean`](https://github.com/ActiveInferenceInstitute/fep_formal/blob/fb395fc4c3b14057bb5201825d3182a0d6861c92/specs/comprehensive-next-steps/spikes/exact-information-20261020/reject-fair-boolean-zero-multiplier.lean)
-- `computer-science-verification`: [`tests/fixtures/fep103_temporal_consensus_controls.lean`](https://github.com/ActiveInferenceInstitute/fep_formal/blob/fb395fc4c3b14057bb5201825d3182a0d6861c92/tests/fixtures/fep103_temporal_consensus_controls.lean)
-- `formalized-papers-general`: [`specs/filter-actions/examples/ActiveSeries.lean`](https://github.com/ActiveInferenceInstitute/fep_formal/blob/fb395fc4c3b14057bb5201825d3182a0d6861c92/specs/filter-actions/examples/ActiveSeries.lean)
-- `formalized-papers-general`: [`specs/filter-actions/examples/BeliefTable.lean`](https://github.com/ActiveInferenceInstitute/fep_formal/blob/fb395fc4c3b14057bb5201825d3182a0d6861c92/specs/filter-actions/examples/BeliefTable.lean)
-- `formalized-papers-general`: [`specs/filter-actions/examples/ContinuingSensor.lean`](https://github.com/ActiveInferenceInstitute/fep_formal/blob/fb395fc4c3b14057bb5201825d3182a0d6861c92/specs/filter-actions/examples/ContinuingSensor.lean)
-- `information-game-theory`: [`specs/finite-map-information/BinaryChannelOrder.lean`](https://github.com/ActiveInferenceInstitute/fep_formal/blob/fb395fc4c3b14057bb5201825d3182a0d6861c92/specs/finite-map-information/BinaryChannelOrder.lean)
-- `information-game-theory`: [`specs/finite-map-information/ChannelComparison.lean`](https://github.com/ActiveInferenceInstitute/fep_formal/blob/fb395fc4c3b14057bb5201825d3182a0d6861c92/specs/finite-map-information/ChannelComparison.lean)
-- `information-game-theory`: [`specs/finite-map-information/ChannelComposition.lean`](https://github.com/ActiveInferenceInstitute/fep_formal/blob/fb395fc4c3b14057bb5201825d3182a0d6861c92/specs/finite-map-information/ChannelComposition.lean)
-- `measure-dynamics`: [`src/fep_formal/formal/compositions/measure_variational.lean`](https://github.com/ActiveInferenceInstitute/fep_formal/blob/fb395fc4c3b14057bb5201825d3182a0d6861c92/src/fep_formal/formal/compositions/measure_variational.lean)
-- `measure-dynamics`: [`src/fep_formal/formal/ness_flow.lean`](https://github.com/ActiveInferenceInstitute/fep_formal/blob/fb395fc4c3b14057bb5201825d3182a0d6861c92/src/fep_formal/formal/ness_flow.lean)
-- `number-theory`: [`specs/comprehensive-next-steps/spikes/dirichlet-counts-20261020/AvailableAPIs.lean`](https://github.com/ActiveInferenceInstitute/fep_formal/blob/fb395fc4c3b14057bb5201825d3182a0d6861c92/specs/comprehensive-next-steps/spikes/dirichlet-counts-20261020/AvailableAPIs.lean)
-- `number-theory`: [`specs/comprehensive-next-steps/spikes/dirichlet-counts-20261020/CountLevelConsumers.lean`](https://github.com/ActiveInferenceInstitute/fep_formal/blob/fb395fc4c3b14057bb5201825d3182a0d6861c92/specs/comprehensive-next-steps/spikes/dirichlet-counts-20261020/CountLevelConsumers.lean)
-- `number-theory`: [`specs/comprehensive-next-steps/spikes/dirichlet-counts-20261020/RejectZeroShape.lean`](https://github.com/ActiveInferenceInstitute/fep_formal/blob/fb395fc4c3b14057bb5201825d3182a0d6861c92/specs/comprehensive-next-steps/spikes/dirichlet-counts-20261020/RejectZeroShape.lean)
-- `optimization-numerical`: [`specs/finite-map-information/ChannelRegret.lean`](https://github.com/ActiveInferenceInstitute/fep_formal/blob/fb395fc4c3b14057bb5201825d3182a0d6861c92/specs/finite-map-information/ChannelRegret.lean)
-- `optimization-numerical`: [`specs/mathematical-foundations/ChannelDescent.lean`](https://github.com/ActiveInferenceInstitute/fep_formal/blob/fb395fc4c3b14057bb5201825d3182a0d6861c92/specs/mathematical-foundations/ChannelDescent.lean)
-- `optimization-numerical`: [`specs/mathematical-foundations/PathDescent.lean`](https://github.com/ActiveInferenceInstitute/fep_formal/blob/fb395fc4c3b14057bb5201825d3182a0d6861c92/specs/mathematical-foundations/PathDescent.lean)
-- `probability-statistics`: [`specs/cascadia-experiments/DiagnosticBounds.lean`](https://github.com/ActiveInferenceInstitute/fep_formal/blob/fb395fc4c3b14057bb5201825d3182a0d6861c92/specs/cascadia-experiments/DiagnosticBounds.lean)
+- `algebra`: [`specs/comprehensive-next-steps/spikes/exact-information-20261020/fair-boolean-consumer.lean`](https://github.com/ActiveInferenceInstitute/fep_formal/blob/307b0aa405b1b24438f83ea24b3d64c28a96b4f9/specs/comprehensive-next-steps/spikes/exact-information-20261020/fair-boolean-consumer.lean)
+- `algebra`: [`specs/comprehensive-next-steps/spikes/exact-information-20261020/reject-fair-boolean-zero-multiplier.lean`](https://github.com/ActiveInferenceInstitute/fep_formal/blob/307b0aa405b1b24438f83ea24b3d64c28a96b4f9/specs/comprehensive-next-steps/spikes/exact-information-20261020/reject-fair-boolean-zero-multiplier.lean)
+- `computer-science-verification`: [`tests/fixtures/fep103_temporal_consensus_controls.lean`](https://github.com/ActiveInferenceInstitute/fep_formal/blob/307b0aa405b1b24438f83ea24b3d64c28a96b4f9/tests/fixtures/fep103_temporal_consensus_controls.lean)
+- `formalized-papers-general`: [`specs/filter-actions/examples/ActiveSeries.lean`](https://github.com/ActiveInferenceInstitute/fep_formal/blob/307b0aa405b1b24438f83ea24b3d64c28a96b4f9/specs/filter-actions/examples/ActiveSeries.lean)
+- `formalized-papers-general`: [`specs/filter-actions/examples/BeliefTable.lean`](https://github.com/ActiveInferenceInstitute/fep_formal/blob/307b0aa405b1b24438f83ea24b3d64c28a96b4f9/specs/filter-actions/examples/BeliefTable.lean)
+- `formalized-papers-general`: [`specs/filter-actions/examples/ContinuingSensor.lean`](https://github.com/ActiveInferenceInstitute/fep_formal/blob/307b0aa405b1b24438f83ea24b3d64c28a96b4f9/specs/filter-actions/examples/ContinuingSensor.lean)
+- `information-game-theory`: [`specs/finite-map-information/BinaryChannelOrder.lean`](https://github.com/ActiveInferenceInstitute/fep_formal/blob/307b0aa405b1b24438f83ea24b3d64c28a96b4f9/specs/finite-map-information/BinaryChannelOrder.lean)
+- `information-game-theory`: [`specs/finite-map-information/ChannelComparison.lean`](https://github.com/ActiveInferenceInstitute/fep_formal/blob/307b0aa405b1b24438f83ea24b3d64c28a96b4f9/specs/finite-map-information/ChannelComparison.lean)
+- `information-game-theory`: [`specs/finite-map-information/ChannelComposition.lean`](https://github.com/ActiveInferenceInstitute/fep_formal/blob/307b0aa405b1b24438f83ea24b3d64c28a96b4f9/specs/finite-map-information/ChannelComposition.lean)
+- `measure-dynamics`: [`src/fep_formal/formal/compositions/measure_variational.lean`](https://github.com/ActiveInferenceInstitute/fep_formal/blob/307b0aa405b1b24438f83ea24b3d64c28a96b4f9/src/fep_formal/formal/compositions/measure_variational.lean)
+- `measure-dynamics`: [`src/fep_formal/formal/ness_flow.lean`](https://github.com/ActiveInferenceInstitute/fep_formal/blob/307b0aa405b1b24438f83ea24b3d64c28a96b4f9/src/fep_formal/formal/ness_flow.lean)
+- `number-theory`: [`specs/comprehensive-next-steps/spikes/dirichlet-counts-20261020/AvailableAPIs.lean`](https://github.com/ActiveInferenceInstitute/fep_formal/blob/307b0aa405b1b24438f83ea24b3d64c28a96b4f9/specs/comprehensive-next-steps/spikes/dirichlet-counts-20261020/AvailableAPIs.lean)
+- `number-theory`: [`specs/comprehensive-next-steps/spikes/dirichlet-counts-20261020/CountLevelConsumers.lean`](https://github.com/ActiveInferenceInstitute/fep_formal/blob/307b0aa405b1b24438f83ea24b3d64c28a96b4f9/specs/comprehensive-next-steps/spikes/dirichlet-counts-20261020/CountLevelConsumers.lean)
+- `number-theory`: [`specs/comprehensive-next-steps/spikes/dirichlet-counts-20261020/RejectZeroShape.lean`](https://github.com/ActiveInferenceInstitute/fep_formal/blob/307b0aa405b1b24438f83ea24b3d64c28a96b4f9/specs/comprehensive-next-steps/spikes/dirichlet-counts-20261020/RejectZeroShape.lean)
+- `optimization-numerical`: [`specs/finite-map-information/ChannelRegret.lean`](https://github.com/ActiveInferenceInstitute/fep_formal/blob/307b0aa405b1b24438f83ea24b3d64c28a96b4f9/specs/finite-map-information/ChannelRegret.lean)
+- `optimization-numerical`: [`specs/mathematical-foundations/ChannelDescent.lean`](https://github.com/ActiveInferenceInstitute/fep_formal/blob/307b0aa405b1b24438f83ea24b3d64c28a96b4f9/specs/mathematical-foundations/ChannelDescent.lean)
+- `optimization-numerical`: [`specs/mathematical-foundations/PathDescent.lean`](https://github.com/ActiveInferenceInstitute/fep_formal/blob/307b0aa405b1b24438f83ea24b3d64c28a96b4f9/specs/mathematical-foundations/PathDescent.lean)
+- `probability-statistics`: [`specs/cascadia-experiments/DiagnosticBounds.lean`](https://github.com/ActiveInferenceInstitute/fep_formal/blob/307b0aa405b1b24438f83ea24b3d64c28a96b4f9/specs/cascadia-experiments/DiagnosticBounds.lean)

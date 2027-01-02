@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `05857c6542b02a013c912e6abaa746d5c848e324`
 - **Formal Proof Files:** `2,239` (out of `5,490` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DirectedPolymerLEAN__DirectedPolymer-SHF-KPZ-Lean.jsonl.gz` (30.1 KB)
-- **Upstream Git Size:** `22.92 MB` | **Stars:** `0` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-30T08:22:01Z`
+- **Upstream Git Size:** `22.93 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T12:51:41Z`
 - **Notes:** Auto-discovered from arXiv:2612.47175 — Full-path overlap for directed polymers in strong disorder
 
 ## Agent Commands

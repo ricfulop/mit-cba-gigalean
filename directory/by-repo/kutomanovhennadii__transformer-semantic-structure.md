@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `821` (out of `884` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kutomanovhennadii__transformer-semantic-structure.jsonl.gz` (10.2 KB)
 - **Upstream Git Size:** `13.06 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2027-01-02T10:16:09Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2027-01-02T12:23:02Z`
 - **Notes:** Auto-discovered from arXiv:2612.41131 — How Transformers Learn the Semantic Structure of Language: Compositionality and Invariants of Internal Representations
 
 ## Agent Commands

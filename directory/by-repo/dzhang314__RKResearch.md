@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `829be6dd32fd13c4a86dd639e96aa87b1f1308dc`
 - **Formal Proof Files:** `17,782` (out of `73,064` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dzhang314__RKResearch.jsonl.gz` (211.8 KB)
-- **Upstream Git Size:** `261.24 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T11:33:28Z`
+- **Upstream Git Size:** `261.93 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T12:33:38Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands

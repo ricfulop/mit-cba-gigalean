@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3eb5c13494885c5857c21cf6f30a1127fefe48b5`
 - **Formal Proof Files:** `30,570` (out of `107,919` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/HuanHuanHuanFFF__lean-math-lab__part01.jsonl.gz`, `index/repos/HuanHuanHuanFFF__lean-math-lab__part02.jsonl.gz` (271.6 KB)
-- **Upstream Git Size:** `502.86 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `503.15 MB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-02T12:00:01Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

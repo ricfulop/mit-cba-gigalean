@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/AnabLab/section-conjecture
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `fb43ef331ac296bec1e572068692109338c7b3c7`
-- **Formal Proof Files:** `10,191` (out of `10,459` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `d9a1c3d8bd9401a6a073311c837f444ad9867af3`
+- **Formal Proof Files:** `10,194` (out of `10,462` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AnabLab__section-conjecture.jsonl.gz` (112.8 KB)
-- **Upstream Git Size:** `40.80 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-02T12:04:30Z`
+- **Upstream Git Size:** `40.83 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-02T13:55:17Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch AnabLab/section-conjecture --dest .cache/check
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`algebra`](../by-domain/algebra.md) | 8,922 |
+| [`algebra`](../by-domain/algebra.md) | 8,925 |
 | [`category-theory`](../by-domain/category-theory.md) | 224 |
 | [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 201 |
 | [`number-theory`](../by-domain/number-theory.md) | 195 |
@@ -41,7 +41,7 @@ python3 scripts/gigalean.py fetch AnabLab/section-conjecture --dest .cache/check
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `algebra` | `SectionConjecture` | 8,918 |
+| `algebra` | `SectionConjecture` | 8,921 |
 | `category-theory` | `SectionConjecture` | 224 |
 | `algebraic-geometry` | `SectionConjecture` | 201 |
 | `number-theory` | `SectionConjecture` | 195 |
@@ -64,21 +64,21 @@ python3 scripts/gigalean.py fetch AnabLab/section-conjecture --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`SectionConjecture.lean`](https://github.com/AnabLab/section-conjecture/blob/fb43ef331ac296bec1e572068692109338c7b3c7/SectionConjecture.lean)
-- `algebra`: [`SectionConjecture/Curves/BelyiPlaces.lean`](https://github.com/AnabLab/section-conjecture/blob/fb43ef331ac296bec1e572068692109338c7b3c7/SectionConjecture/Curves/BelyiPlaces.lean)
-- `algebra`: [`SectionConjecture/Curves/BranchPlaces.lean`](https://github.com/AnabLab/section-conjecture/blob/fb43ef331ac296bec1e572068692109338c7b3c7/SectionConjecture/Curves/BranchPlaces.lean)
-- `algebraic-geometry`: [`SectionConjecture/AbelianVarieties/AffineTorsion.lean`](https://github.com/AnabLab/section-conjecture/blob/fb43ef331ac296bec1e572068692109338c7b3c7/SectionConjecture/AbelianVarieties/AffineTorsion.lean)
-- `algebraic-geometry`: [`SectionConjecture/AbelianVarieties/ApproxDivision.lean`](https://github.com/AnabLab/section-conjecture/blob/fb43ef331ac296bec1e572068692109338c7b3c7/SectionConjecture/AbelianVarieties/ApproxDivision.lean)
-- `algebraic-geometry`: [`SectionConjecture/AbelianVarieties/AtlasLine.lean`](https://github.com/AnabLab/section-conjecture/blob/fb43ef331ac296bec1e572068692109338c7b3c7/SectionConjecture/AbelianVarieties/AtlasLine.lean)
-- `analysis`: [`SectionConjecture/AbelianVarieties/Local/Cauchy.lean`](https://github.com/AnabLab/section-conjecture/blob/fb43ef331ac296bec1e572068692109338c7b3c7/SectionConjecture/AbelianVarieties/Local/Cauchy.lean)
-- `analysis`: [`SectionConjecture/AbelianVarieties/PoincareBundle.lean`](https://github.com/AnabLab/section-conjecture/blob/fb43ef331ac296bec1e572068692109338c7b3c7/SectionConjecture/AbelianVarieties/PoincareBundle.lean)
-- `analysis`: [`SectionConjecture/AbelianVarieties/PoincareParameter.lean`](https://github.com/AnabLab/section-conjecture/blob/fb43ef331ac296bec1e572068692109338c7b3c7/SectionConjecture/AbelianVarieties/PoincareParameter.lean)
-- `category-theory`: [`SectionConjecture/Foundations/AbelianImage.lean`](https://github.com/AnabLab/section-conjecture/blob/fb43ef331ac296bec1e572068692109338c7b3c7/SectionConjecture/Foundations/AbelianImage.lean)
-- `category-theory`: [`SectionConjecture/Inputs/AbelianZP.lean`](https://github.com/AnabLab/section-conjecture/blob/fb43ef331ac296bec1e572068692109338c7b3c7/SectionConjecture/Inputs/AbelianZP.lean)
-- `category-theory`: [`SectionConjecture/LogBound/AbelianPanel.lean`](https://github.com/AnabLab/section-conjecture/blob/fb43ef331ac296bec1e572068692109338c7b3c7/SectionConjecture/LogBound/AbelianPanel.lean)
-- `combinatorics`: [`SectionConjecture/LogBound/AbelianPanel/LogLatticeExistence.lean`](https://github.com/AnabLab/section-conjecture/blob/fb43ef331ac296bec1e572068692109338c7b3c7/SectionConjecture/LogBound/AbelianPanel/LogLatticeExistence.lean)
-- `combinatorics`: [`SectionConjecture/LogBound/AbelianPanel/Matching.lean`](https://github.com/AnabLab/section-conjecture/blob/fb43ef331ac296bec1e572068692109338c7b3c7/SectionConjecture/LogBound/AbelianPanel/Matching.lean)
-- `combinatorics`: [`SectionConjecture/LogBound/AffinePackets/Graph.lean`](https://github.com/AnabLab/section-conjecture/blob/fb43ef331ac296bec1e572068692109338c7b3c7/SectionConjecture/LogBound/AffinePackets/Graph.lean)
-- `computer-science-verification`: [`SectionConjecture/LogBound/Complexity/Archimedean.lean`](https://github.com/AnabLab/section-conjecture/blob/fb43ef331ac296bec1e572068692109338c7b3c7/SectionConjecture/LogBound/Complexity/Archimedean.lean)
-- `computer-science-verification`: [`SectionConjecture/LogBound/Complexity/Common.lean`](https://github.com/AnabLab/section-conjecture/blob/fb43ef331ac296bec1e572068692109338c7b3c7/SectionConjecture/LogBound/Complexity/Common.lean)
-- `computer-science-verification`: [`SectionConjecture/LogBound/Complexity/Degrees.lean`](https://github.com/AnabLab/section-conjecture/blob/fb43ef331ac296bec1e572068692109338c7b3c7/SectionConjecture/LogBound/Complexity/Degrees.lean)
+- `algebra`: [`SectionConjecture.lean`](https://github.com/AnabLab/section-conjecture/blob/d9a1c3d8bd9401a6a073311c837f444ad9867af3/SectionConjecture.lean)
+- `algebra`: [`SectionConjecture/Curves/BelyiPlaces.lean`](https://github.com/AnabLab/section-conjecture/blob/d9a1c3d8bd9401a6a073311c837f444ad9867af3/SectionConjecture/Curves/BelyiPlaces.lean)
+- `algebra`: [`SectionConjecture/Curves/BranchPlaces.lean`](https://github.com/AnabLab/section-conjecture/blob/d9a1c3d8bd9401a6a073311c837f444ad9867af3/SectionConjecture/Curves/BranchPlaces.lean)
+- `algebraic-geometry`: [`SectionConjecture/AbelianVarieties/AffineTorsion.lean`](https://github.com/AnabLab/section-conjecture/blob/d9a1c3d8bd9401a6a073311c837f444ad9867af3/SectionConjecture/AbelianVarieties/AffineTorsion.lean)
+- `algebraic-geometry`: [`SectionConjecture/AbelianVarieties/ApproxDivision.lean`](https://github.com/AnabLab/section-conjecture/blob/d9a1c3d8bd9401a6a073311c837f444ad9867af3/SectionConjecture/AbelianVarieties/ApproxDivision.lean)
+- `algebraic-geometry`: [`SectionConjecture/AbelianVarieties/AtlasLine.lean`](https://github.com/AnabLab/section-conjecture/blob/d9a1c3d8bd9401a6a073311c837f444ad9867af3/SectionConjecture/AbelianVarieties/AtlasLine.lean)
+- `analysis`: [`SectionConjecture/AbelianVarieties/Local/Cauchy.lean`](https://github.com/AnabLab/section-conjecture/blob/d9a1c3d8bd9401a6a073311c837f444ad9867af3/SectionConjecture/AbelianVarieties/Local/Cauchy.lean)
+- `analysis`: [`SectionConjecture/AbelianVarieties/PoincareBundle.lean`](https://github.com/AnabLab/section-conjecture/blob/d9a1c3d8bd9401a6a073311c837f444ad9867af3/SectionConjecture/AbelianVarieties/PoincareBundle.lean)
+- `analysis`: [`SectionConjecture/AbelianVarieties/PoincareParameter.lean`](https://github.com/AnabLab/section-conjecture/blob/d9a1c3d8bd9401a6a073311c837f444ad9867af3/SectionConjecture/AbelianVarieties/PoincareParameter.lean)
+- `category-theory`: [`SectionConjecture/Foundations/AbelianImage.lean`](https://github.com/AnabLab/section-conjecture/blob/d9a1c3d8bd9401a6a073311c837f444ad9867af3/SectionConjecture/Foundations/AbelianImage.lean)
+- `category-theory`: [`SectionConjecture/Inputs/AbelianZP.lean`](https://github.com/AnabLab/section-conjecture/blob/d9a1c3d8bd9401a6a073311c837f444ad9867af3/SectionConjecture/Inputs/AbelianZP.lean)
+- `category-theory`: [`SectionConjecture/LogBound/AbelianPanel.lean`](https://github.com/AnabLab/section-conjecture/blob/d9a1c3d8bd9401a6a073311c837f444ad9867af3/SectionConjecture/LogBound/AbelianPanel.lean)
+- `combinatorics`: [`SectionConjecture/LogBound/AbelianPanel/LogLatticeExistence.lean`](https://github.com/AnabLab/section-conjecture/blob/d9a1c3d8bd9401a6a073311c837f444ad9867af3/SectionConjecture/LogBound/AbelianPanel/LogLatticeExistence.lean)
+- `combinatorics`: [`SectionConjecture/LogBound/AbelianPanel/Matching.lean`](https://github.com/AnabLab/section-conjecture/blob/d9a1c3d8bd9401a6a073311c837f444ad9867af3/SectionConjecture/LogBound/AbelianPanel/Matching.lean)
+- `combinatorics`: [`SectionConjecture/LogBound/AffinePackets/Graph.lean`](https://github.com/AnabLab/section-conjecture/blob/d9a1c3d8bd9401a6a073311c837f444ad9867af3/SectionConjecture/LogBound/AffinePackets/Graph.lean)
+- `computer-science-verification`: [`SectionConjecture/LogBound/Complexity/Archimedean.lean`](https://github.com/AnabLab/section-conjecture/blob/d9a1c3d8bd9401a6a073311c837f444ad9867af3/SectionConjecture/LogBound/Complexity/Archimedean.lean)
+- `computer-science-verification`: [`SectionConjecture/LogBound/Complexity/Common.lean`](https://github.com/AnabLab/section-conjecture/blob/d9a1c3d8bd9401a6a073311c837f444ad9867af3/SectionConjecture/LogBound/Complexity/Common.lean)
+- `computer-science-verification`: [`SectionConjecture/LogBound/Complexity/Degrees.lean`](https://github.com/AnabLab/section-conjecture/blob/d9a1c3d8bd9401a6a073311c837f444ad9867af3/SectionConjecture/LogBound/Complexity/Degrees.lean)

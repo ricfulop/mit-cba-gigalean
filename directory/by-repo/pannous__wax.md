@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/pannous/wax
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `2c2328d70ee6d8eb6661b24cdd8cdcae68e74407`
+- **Pinned Commit (`main`):** `351b335f3e4d3d585f44d1a547e02088ab0ef3f4`
 - **Formal Proof Files:** `473` (out of `2,708` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pannous__wax.jsonl.gz` (4.6 KB)
 - **Upstream Git Size:** `6.23 GB` | **Stars:** `1` | **License:** `AGPL-3.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2027-01-02T11:18:08Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2027-01-02T13:57:26Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -38,17 +38,17 @@ python3 scripts/gigalean.py fetch pannous/wax --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`wax/proofs/consistency/licensed_fields.lean`](https://github.com/pannous/wax/blob/2c2328d70ee6d8eb6661b24cdd8cdcae68e74407/wax/proofs/consistency/licensed_fields.lean)
-- `algebra`: [`wax/proofs/consistency/named_fields.lean`](https://github.com/pannous/wax/blob/2c2328d70ee6d8eb6661b24cdd8cdcae68e74407/wax/proofs/consistency/named_fields.lean)
-- `algebra`: [`wax/proofs/language/checker/field_hypotheses.lean`](https://github.com/pannous/wax/blob/2c2328d70ee6d8eb6661b24cdd8cdcae68e74407/wax/proofs/language/checker/field_hypotheses.lean)
-- `algebraic-geometry`: [`wax/proofs/language/checker/motives.lean`](https://github.com/pannous/wax/blob/2c2328d70ee6d8eb6661b24cdd8cdcae68e74407/wax/proofs/language/checker/motives.lean)
-- `combinatorics`: [`wax/proofs/language/checker/matching.lean`](https://github.com/pannous/wax/blob/2c2328d70ee6d8eb6661b24cdd8cdcae68e74407/wax/proofs/language/checker/matching.lean)
-- `combinatorics`: [`wax/proofs/language/checker/spanning.lean`](https://github.com/pannous/wax/blob/2c2328d70ee6d8eb6661b24cdd8cdcae68e74407/wax/proofs/language/checker/spanning.lean)
-- `computer-science-verification`: [`samples/proofs/root_two.lean`](https://github.com/pannous/wax/blob/2c2328d70ee6d8eb6661b24cdd8cdcae68e74407/samples/proofs/root_two.lean)
-- `computer-science-verification`: [`wax/proofs/consistency/applied.lean`](https://github.com/pannous/wax/blob/2c2328d70ee6d8eb6661b24cdd8cdcae68e74407/wax/proofs/consistency/applied.lean)
-- `computer-science-verification`: [`wax/proofs/consistency/arranged.lean`](https://github.com/pannous/wax/blob/2c2328d70ee6d8eb6661b24cdd8cdcae68e74407/wax/proofs/consistency/arranged.lean)
-- `logic-foundations`: [`wax/proofs/language/checker/logic_made.lean`](https://github.com/pannous/wax/blob/2c2328d70ee6d8eb6661b24cdd8cdcae68e74407/wax/proofs/language/checker/logic_made.lean)
-- `logic-foundations`: [`wax/proofs/language/checker/logic_run.lean`](https://github.com/pannous/wax/blob/2c2328d70ee6d8eb6661b24cdd8cdcae68e74407/wax/proofs/language/checker/logic_run.lean)
-- `tensors-ml-gpu`: [`wax/proofs/language/kernel/addition.lean`](https://github.com/pannous/wax/blob/2c2328d70ee6d8eb6661b24cdd8cdcae68e74407/wax/proofs/language/kernel/addition.lean)
-- `tensors-ml-gpu`: [`wax/proofs/language/kernel/arms.lean`](https://github.com/pannous/wax/blob/2c2328d70ee6d8eb6661b24cdd8cdcae68e74407/wax/proofs/language/kernel/arms.lean)
-- `tensors-ml-gpu`: [`wax/proofs/language/kernel/bigs.lean`](https://github.com/pannous/wax/blob/2c2328d70ee6d8eb6661b24cdd8cdcae68e74407/wax/proofs/language/kernel/bigs.lean)
+- `algebra`: [`wax/proofs/consistency/licensed_fields.lean`](https://github.com/pannous/wax/blob/351b335f3e4d3d585f44d1a547e02088ab0ef3f4/wax/proofs/consistency/licensed_fields.lean)
+- `algebra`: [`wax/proofs/consistency/named_fields.lean`](https://github.com/pannous/wax/blob/351b335f3e4d3d585f44d1a547e02088ab0ef3f4/wax/proofs/consistency/named_fields.lean)
+- `algebra`: [`wax/proofs/language/checker/field_hypotheses.lean`](https://github.com/pannous/wax/blob/351b335f3e4d3d585f44d1a547e02088ab0ef3f4/wax/proofs/language/checker/field_hypotheses.lean)
+- `algebraic-geometry`: [`wax/proofs/language/checker/motives.lean`](https://github.com/pannous/wax/blob/351b335f3e4d3d585f44d1a547e02088ab0ef3f4/wax/proofs/language/checker/motives.lean)
+- `combinatorics`: [`wax/proofs/language/checker/matching.lean`](https://github.com/pannous/wax/blob/351b335f3e4d3d585f44d1a547e02088ab0ef3f4/wax/proofs/language/checker/matching.lean)
+- `combinatorics`: [`wax/proofs/language/checker/spanning.lean`](https://github.com/pannous/wax/blob/351b335f3e4d3d585f44d1a547e02088ab0ef3f4/wax/proofs/language/checker/spanning.lean)
+- `computer-science-verification`: [`samples/proofs/root_two.lean`](https://github.com/pannous/wax/blob/351b335f3e4d3d585f44d1a547e02088ab0ef3f4/samples/proofs/root_two.lean)
+- `computer-science-verification`: [`wax/proofs/consistency/applied.lean`](https://github.com/pannous/wax/blob/351b335f3e4d3d585f44d1a547e02088ab0ef3f4/wax/proofs/consistency/applied.lean)
+- `computer-science-verification`: [`wax/proofs/consistency/arranged.lean`](https://github.com/pannous/wax/blob/351b335f3e4d3d585f44d1a547e02088ab0ef3f4/wax/proofs/consistency/arranged.lean)
+- `logic-foundations`: [`wax/proofs/language/checker/logic_made.lean`](https://github.com/pannous/wax/blob/351b335f3e4d3d585f44d1a547e02088ab0ef3f4/wax/proofs/language/checker/logic_made.lean)
+- `logic-foundations`: [`wax/proofs/language/checker/logic_run.lean`](https://github.com/pannous/wax/blob/351b335f3e4d3d585f44d1a547e02088ab0ef3f4/wax/proofs/language/checker/logic_run.lean)
+- `tensors-ml-gpu`: [`wax/proofs/language/kernel/addition.lean`](https://github.com/pannous/wax/blob/351b335f3e4d3d585f44d1a547e02088ab0ef3f4/wax/proofs/language/kernel/addition.lean)
+- `tensors-ml-gpu`: [`wax/proofs/language/kernel/arms.lean`](https://github.com/pannous/wax/blob/351b335f3e4d3d585f44d1a547e02088ab0ef3f4/wax/proofs/language/kernel/arms.lean)
+- `tensors-ml-gpu`: [`wax/proofs/language/kernel/bigs.lean`](https://github.com/pannous/wax/blob/351b335f3e4d3d585f44d1a547e02088ab0ef3f4/wax/proofs/language/kernel/bigs.lean)

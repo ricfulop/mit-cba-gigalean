@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7f3a401470d04f70013d293db4253b088ec8a0ae`
 - **Formal Proof Files:** `366` (out of `878` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/aurasoph__lean-refactor.jsonl.gz` (4.9 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.25.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `16.31 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.25.0` | **Last Pushed:** `2026-09-23T23:49:00Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

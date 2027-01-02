@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3b2289b0e5877d2ce77468be713c965f81be4460`
 - **Formal Proof Files:** `21,963` (out of `22,084` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/n-yamaguchi-0729__NYLL.jsonl.gz` (282.0 KB)
-- **Upstream Git Size:** `80.54 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `80.56 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-02T11:40:55Z`
 - **Notes:** Transitive Lake/submodule dependency discovered via shencebebetterme/CatLib.
 
