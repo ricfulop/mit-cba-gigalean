@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a81c1a69fb22e05eef1814ccf7b6a2ace576283f`
 - **Formal Proof Files:** `1,416` (out of `1,659` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/IlPreteRosso__RadiiPolynomial.jsonl.gz` (16.8 KB)
-- **Upstream Git Size:** `46.66 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-01T20:09:14Z`
+- **Upstream Git Size:** `46.67 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T01:47:07Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
