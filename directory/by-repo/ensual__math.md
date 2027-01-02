@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0435d5f07a29bc0d795530593fde193a8e3092f2`
 - **Formal Proof Files:** `1` (out of `15` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ensual__math.jsonl.gz` (197 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `57.0 KB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-31T07:16:59Z`
 - **Notes:** Auto-discovered from arXiv:2612.48356 — A non-recursive bijection for $(102,0001,0010,0^k)$-avoiding inversion sequences
 
 ## Agent Commands

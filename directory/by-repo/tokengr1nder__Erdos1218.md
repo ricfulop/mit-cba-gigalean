@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ff9e009aad735ac2d501f5f24bcc73c38cf14235`
 - **Formal Proof Files:** `2` (out of `18` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tokengr1nder__Erdos1218.jsonl.gz` (165 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `91.0 KB` | **Stars:** `1` | **License:** `GPL-3.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T08:37:08Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős 1218 under GCH — A countable colouring of triples.
 
 ## Agent Commands

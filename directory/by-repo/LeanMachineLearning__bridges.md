@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a6240db605e47555e86d2863e10fb5a82ea133be`
 - **Formal Proof Files:** `1` (out of `9` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LeanMachineLearning__bridges.jsonl.gz` (156 B)
-- **Upstream Git Size:** `84.0 KB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2027-01-01T07:34:30Z`
+- **Upstream Git Size:** `87.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2027-01-02T07:26:52Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
