@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `64b0d0962a53150ea2c1b551ef93e6086f38285f`
 - **Formal Proof Files:** `38,567` (out of `38,576` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mattrobball__cubic-fourfold__part01.jsonl.gz`, `index/repos/mattrobball__cubic-fourfold__part02.jsonl.gz` (570.4 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `86.64 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-31T20:00:44Z`
 - **Notes:** Auto-discovered via Lean Zulip (#AI authored projects).
 
 ## Agent Commands
