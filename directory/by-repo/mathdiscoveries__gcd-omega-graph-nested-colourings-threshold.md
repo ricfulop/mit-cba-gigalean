@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ce108f8ae6b19edc0f2aa23b0dcd3c5bfab3fbfb`
 - **Formal Proof Files:** `11` (out of `42` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__gcd-omega-graph-nested-colourings-threshold.jsonl.gz` (325 B)
-- **Upstream Git Size:** `155.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T16:09:37Z`
+- **Upstream Git Size:** `232.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-31T04:59:22Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — For k >= 1, a deadline-bounded prefix-nested colouring of the gcd-Omega graph exists exactly for N < 35 * 2^k.
 
 ## Agent Commands

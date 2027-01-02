@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `11bb7ccd2cea78d233e5e173a3eee131d42cde1e`
 - **Formal Proof Files:** `10` (out of `96` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/catskillsresearch__rahimi-eftekhari-2014.jsonl.gz` (301 B)
-- **Upstream Git Size:** `24.36 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `2026-12-26T16:55:13Z`
+- **Upstream Git Size:** `11.14 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `2027-01-01T17:07:48Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Robustness Extensions to the Preana Bargaining Model and Their Effect on Its Predictions.
 
 ## Agent Commands

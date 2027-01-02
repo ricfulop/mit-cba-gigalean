@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `12` (out of `26` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/siddhartha-gadgil__LeanAideTools.jsonl.gz` (308 B)
 - **Upstream Git Size:** `1.10 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2025-08-27T11:32:32Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2025-08-27T11:32:29Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

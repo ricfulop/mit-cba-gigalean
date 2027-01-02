@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ce2d013d6b540b0eb1dc466199044d942ee3a18e`
 - **Formal Proof Files:** `11` (out of `95` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BenFrohman__DerivedCategories.jsonl.gz` (341 B)
-- **Upstream Git Size:** `609.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-29T06:10:46Z`
+- **Upstream Git Size:** `610.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2027-01-01T07:15:03Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d46c546a961f9c1be6ba63d11f7bc503498afda2`
 - **Formal Proof Files:** `13` (out of `35` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__badkobeh-ochem-word-b5.jsonl.gz` (350 B)
-- **Upstream Git Size:** `788.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T07:02:40Z`
+- **Upstream Git Size:** `942.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T01:19:42Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Badkobeh and Ochem's Word b5: Interval-Exchange Coding, Factor Complexity 4n + 1, Projections, and Critical Exponent.
 
 ## Agent Commands

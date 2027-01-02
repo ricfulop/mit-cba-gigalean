@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `a5c81d083a8779d0425eacd1ec8f01cacffae13a`
 - **Formal Proof Files:** `10` (out of `186` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/catid__wirehair.jsonl.gz` (351 B)
-- **Upstream Git Size:** `127.34 MB` | **Stars:** `400` | **License:** `BSD-3-Clause`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-29T20:56:08Z`
+- **Upstream Git Size:** `113.16 MB` | **Stars:** `400` | **License:** `BSD-3-Clause`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2027-01-01T17:50:52Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — WirehairV3Bounds.
 
 ## Agent Commands

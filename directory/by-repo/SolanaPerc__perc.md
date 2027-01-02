@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/SolanaPerc/perc
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `eb11142c0743cce954ab28d09549fb79db59d166`
-- **Formal Proof Files:** `68` (out of `393` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `71dfe783afc5903a54570e11383ed17f533e9631`
+- **Formal Proof Files:** `68` (out of `400` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SolanaPerc__perc.jsonl.gz` (982 B)
-- **Upstream Git Size:** `1.35 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T17:35:19Z`
+- **Upstream Git Size:** `1.45 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T03:57:22Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -31,9 +31,9 @@ python3 scripts/gigalean.py fetch SolanaPerc/perc --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`programs/perc-farm/PercFarm.lean`](https://github.com/SolanaPerc/perc/blob/eb11142c0743cce954ab28d09549fb79db59d166/programs/perc-farm/PercFarm.lean)
-- `formalized-papers-general`: [`programs/perc-farm/PercFarm/History.lean`](https://github.com/SolanaPerc/perc/blob/eb11142c0743cce954ab28d09549fb79db59d166/programs/perc-farm/PercFarm/History.lean)
-- `formalized-papers-general`: [`programs/perc-farm/PercFarm/Rewards.lean`](https://github.com/SolanaPerc/perc/blob/eb11142c0743cce954ab28d09549fb79db59d166/programs/perc-farm/PercFarm/Rewards.lean)
-- `geometry-topology`: [`programs/perc-oracle/PercOracle/Metric.lean`](https://github.com/SolanaPerc/perc/blob/eb11142c0743cce954ab28d09549fb79db59d166/programs/perc-oracle/PercOracle/Metric.lean)
-- `geometry-topology`: [`programs/perc-oracle/PercOracle/MetricProofs.lean`](https://github.com/SolanaPerc/perc/blob/eb11142c0743cce954ab28d09549fb79db59d166/programs/perc-oracle/PercOracle/MetricProofs.lean)
-- `probability-statistics`: [`programs/perc-governance/scripts/ReadBoundsRegression.lean`](https://github.com/SolanaPerc/perc/blob/eb11142c0743cce954ab28d09549fb79db59d166/programs/perc-governance/scripts/ReadBoundsRegression.lean)
+- `formalized-papers-general`: [`programs/perc-farm/PercFarm.lean`](https://github.com/SolanaPerc/perc/blob/71dfe783afc5903a54570e11383ed17f533e9631/programs/perc-farm/PercFarm.lean)
+- `formalized-papers-general`: [`programs/perc-farm/PercFarm/History.lean`](https://github.com/SolanaPerc/perc/blob/71dfe783afc5903a54570e11383ed17f533e9631/programs/perc-farm/PercFarm/History.lean)
+- `formalized-papers-general`: [`programs/perc-farm/PercFarm/Rewards.lean`](https://github.com/SolanaPerc/perc/blob/71dfe783afc5903a54570e11383ed17f533e9631/programs/perc-farm/PercFarm/Rewards.lean)
+- `geometry-topology`: [`programs/perc-oracle/PercOracle/Metric.lean`](https://github.com/SolanaPerc/perc/blob/71dfe783afc5903a54570e11383ed17f533e9631/programs/perc-oracle/PercOracle/Metric.lean)
+- `geometry-topology`: [`programs/perc-oracle/PercOracle/MetricProofs.lean`](https://github.com/SolanaPerc/perc/blob/71dfe783afc5903a54570e11383ed17f533e9631/programs/perc-oracle/PercOracle/MetricProofs.lean)
+- `probability-statistics`: [`programs/perc-governance/scripts/ReadBoundsRegression.lean`](https://github.com/SolanaPerc/perc/blob/71dfe783afc5903a54570e11383ed17f533e9631/programs/perc-governance/scripts/ReadBoundsRegression.lean)

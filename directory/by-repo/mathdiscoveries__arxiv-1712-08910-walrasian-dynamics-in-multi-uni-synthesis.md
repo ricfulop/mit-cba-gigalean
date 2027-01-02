@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `88a9979da9cd79aaf472bf0b9e10b0856be85f3d`
 - **Formal Proof Files:** `11` (out of `34` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__arxiv-1712-08910-walrasian-dynamics-in-multi-uni-synthesis.jsonl.gz` (355 B)
-- **Upstream Git Size:** `159.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T20:58:47Z`
+- **Upstream Git Size:** `164.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-31T02:12:01Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Sharp Price-Crossing Bounds for All-or-Nothing Dynamics in Multi-Unit Markets.
 
 ## Agent Commands

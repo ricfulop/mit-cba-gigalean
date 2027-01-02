@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `13` (out of `29` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tunaovul__f2-ramsey-2-5-palomar.jsonl.gz` (311 B)
 - **Upstream Git Size:** `51.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-21T04:21:34Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-01T01:17:37Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The binary subspace Ramsey number R(2,5) = 8.
 
 ## Agent Commands

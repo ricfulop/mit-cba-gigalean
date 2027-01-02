@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `bfacf581f7e0a9cb6fc981c3f152d0eff2bdc86f`
 - **Formal Proof Files:** `11` (out of `33` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__arxiv-1711-04292-cyclic-deficiency-graphs.jsonl.gz` (341 B)
-- **Upstream Git Size:** `208.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T18:10:15Z`
+- **Upstream Git Size:** `220.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-31T02:01:25Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Disproof of the Cyclic Deficiency Bound def_c(G) <= |V(G)| (arXiv:1711.04292v1 Conjecture 5.4).
 
 ## Agent Commands

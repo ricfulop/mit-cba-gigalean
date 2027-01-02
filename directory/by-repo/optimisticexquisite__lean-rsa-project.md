@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `10` (out of `16` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/optimisticexquisite__lean-rsa-project.jsonl.gz` (318 B)
 - **Upstream Git Size:** `154.0 KB` | **Stars:** `3` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:nightly-2023-04-11` | **Last Pushed:** `2024-05-16T03:42:47Z`
+- **Lean Toolchain:** `leanprover/lean4:nightly-2023-04-11` | **Last Pushed:** `2023-04-25T14:21:19Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

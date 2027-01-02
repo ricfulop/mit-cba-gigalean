@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `5` (out of `53` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/wellecks__ntptutorial.jsonl.gz` (266 B)
 - **Upstream Git Size:** `4.33 MB` | **Stars:** `180` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:nightly-2023-06-10` | **Last Pushed:** `2024-01-05T22:45:53Z`
+- **Lean Toolchain:** `leanprover/lean4:nightly-2023-06-10` | **Last Pushed:** `2026-11-15T13:31:16Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

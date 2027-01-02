@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `37a167d56574dd381aa1b8455f5740428e4e78e0`
 - **Formal Proof Files:** `13` (out of `29` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/k1ngmang__ixion-verifier.jsonl.gz` (376 B)
-- **Upstream Git Size:** `487.0 KB` | **Stars:** `2` | **License:** `GPL-3.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-29T16:36:56Z`
+- **Upstream Git Size:** `493.0 KB` | **Stars:** `0` | **License:** `GPL-3.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2027-01-01T01:54:23Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

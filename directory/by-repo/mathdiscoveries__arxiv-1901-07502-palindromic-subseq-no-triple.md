@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ca4fa13d682ab85ac0d6b93d8d40ecfc16d18a57`
 - **Formal Proof Files:** `9` (out of `30` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__arxiv-1901-07502-palindromic-subseq-no-triple.jsonl.gz` (294 B)
-- **Upstream Git Size:** `54.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T05:03:45Z`
+- **Upstream Git Size:** `61.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-30T16:11:45Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A 36-letter counterexample to a palindromic-subsequence conjecture of Müllner and Ryzhikov.
 
 ## Agent Commands

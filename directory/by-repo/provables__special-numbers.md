@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `7` (out of `22` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/provables__special-numbers.jsonl.gz` (265 B)
 - **Upstream Git Size:** `32.17 MB` | **Stars:** `3` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.15.0` | **Last Pushed:** `2025-01-20T19:35:45Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.15.0` | **Last Pushed:** `2025-06-10T18:20:12Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `8` (out of `23` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/zblore__fc-jacobian-poisson.jsonl.gz` (286 B)
 - **Upstream Git Size:** `33.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-11-03T08:29:41Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-11-03T22:16:35Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

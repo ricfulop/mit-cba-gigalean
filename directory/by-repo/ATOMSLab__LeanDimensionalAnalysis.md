@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `7` (out of `77` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ATOMSLab__LeanDimensionalAnalysis.jsonl.gz` (281 B)
 - **Upstream Git Size:** `3.00 MB` | **Stars:** `5` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.23.0-rc2` | **Last Pushed:** `2025-09-12T01:55:14Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.23.0-rc2` | **Last Pushed:** `2025-10-15T11:02:16Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

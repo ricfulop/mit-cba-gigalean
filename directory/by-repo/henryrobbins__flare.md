@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `3` (out of `188` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/henryrobbins__flare.jsonl.gz` (231 B)
 - **Upstream Git Size:** `16.27 MB` | **Stars:** `18` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-12-15T00:16:20Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-12-24T17:54:23Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

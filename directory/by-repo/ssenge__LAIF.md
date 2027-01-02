@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ssenge/LAIF
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `fe7081fb8236843c3a80eee41ba8604cc9384703`
-- **Formal Proof Files:** `3,632` (out of `9,227` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `3924fc3e69e13f55a22138be1233a22cbf3bb451`
+- **Formal Proof Files:** `3,632` (out of `9,273` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ssenge__LAIF.jsonl.gz` (40.7 KB)
-- **Upstream Git Size:** `71.90 MB` | **Stars:** `5` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc1` | **Last Pushed:** `2027-01-02T01:08:09Z`
+- **Upstream Git Size:** `72.81 MB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc1` | **Last Pushed:** `2027-01-02T05:47:26Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,9 +29,9 @@ python3 scripts/gigalean.py fetch ssenge/LAIF --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`laif/minimum-dominating-set-on-planar-graphs/op4/lean/Axioms.lean`](https://github.com/ssenge/LAIF/blob/fe7081fb8236843c3a80eee41ba8604cc9384703/laif/minimum-dominating-set-on-planar-graphs/op4/lean/Axioms.lean)
-- `combinatorics`: [`laif/minimum-dominating-set-on-planar-graphs/op4/lean/Op4.lean`](https://github.com/ssenge/LAIF/blob/fe7081fb8236843c3a80eee41ba8604cc9384703/laif/minimum-dominating-set-on-planar-graphs/op4/lean/Op4.lean)
-- `combinatorics`: [`laif/minimum-dominating-set-on-planar-graphs/op4/lean/Op4/Apollonian.lean`](https://github.com/ssenge/LAIF/blob/fe7081fb8236843c3a80eee41ba8604cc9384703/laif/minimum-dominating-set-on-planar-graphs/op4/lean/Op4/Apollonian.lean)
-- `tactics-meta-infrastructure`: [`laif/adaptive-depolarizing-channel-certification/lean/ChanCert.lean`](https://github.com/ssenge/LAIF/blob/fe7081fb8236843c3a80eee41ba8604cc9384703/laif/adaptive-depolarizing-channel-certification/lean/ChanCert.lean)
-- `tactics-meta-infrastructure`: [`laif/adaptive-depolarizing-channel-certification/lean/ChanCert/Axioms.lean`](https://github.com/ssenge/LAIF/blob/fe7081fb8236843c3a80eee41ba8604cc9384703/laif/adaptive-depolarizing-channel-certification/lean/ChanCert/Axioms.lean)
-- `tactics-meta-infrastructure`: [`laif/adaptive-depolarizing-channel-certification/lean/ChanCert/Basic.lean`](https://github.com/ssenge/LAIF/blob/fe7081fb8236843c3a80eee41ba8604cc9384703/laif/adaptive-depolarizing-channel-certification/lean/ChanCert/Basic.lean)
+- `combinatorics`: [`laif/minimum-dominating-set-on-planar-graphs/op4/lean/Axioms.lean`](https://github.com/ssenge/LAIF/blob/3924fc3e69e13f55a22138be1233a22cbf3bb451/laif/minimum-dominating-set-on-planar-graphs/op4/lean/Axioms.lean)
+- `combinatorics`: [`laif/minimum-dominating-set-on-planar-graphs/op4/lean/Op4.lean`](https://github.com/ssenge/LAIF/blob/3924fc3e69e13f55a22138be1233a22cbf3bb451/laif/minimum-dominating-set-on-planar-graphs/op4/lean/Op4.lean)
+- `combinatorics`: [`laif/minimum-dominating-set-on-planar-graphs/op4/lean/Op4/Apollonian.lean`](https://github.com/ssenge/LAIF/blob/3924fc3e69e13f55a22138be1233a22cbf3bb451/laif/minimum-dominating-set-on-planar-graphs/op4/lean/Op4/Apollonian.lean)
+- `tactics-meta-infrastructure`: [`laif/adaptive-depolarizing-channel-certification/lean/ChanCert.lean`](https://github.com/ssenge/LAIF/blob/3924fc3e69e13f55a22138be1233a22cbf3bb451/laif/adaptive-depolarizing-channel-certification/lean/ChanCert.lean)
+- `tactics-meta-infrastructure`: [`laif/adaptive-depolarizing-channel-certification/lean/ChanCert/Axioms.lean`](https://github.com/ssenge/LAIF/blob/3924fc3e69e13f55a22138be1233a22cbf3bb451/laif/adaptive-depolarizing-channel-certification/lean/ChanCert/Axioms.lean)
+- `tactics-meta-infrastructure`: [`laif/adaptive-depolarizing-channel-certification/lean/ChanCert/Basic.lean`](https://github.com/ssenge/LAIF/blob/3924fc3e69e13f55a22138be1233a22cbf3bb451/laif/adaptive-depolarizing-channel-certification/lean/ChanCert/Basic.lean)

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `11` (out of `37` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/zblore__fc-ame-12-5.jsonl.gz` (309 B)
 - **Upstream Git Size:** `107.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-11-02T15:59:41Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-11-02T10:36:58Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

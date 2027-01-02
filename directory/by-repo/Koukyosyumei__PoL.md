@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `11` (out of `18` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Koukyosyumei__PoL.jsonl.gz` (324 B)
 - **Upstream Git Size:** `70.0 KB` | **Stars:** `6` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.22.0-rc3` | **Last Pushed:** `2026-11-19T03:59:30Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.22.0-rc3` | **Last Pushed:** `2025-08-26T16:04:24Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0b6a7db3278edd04d52b4a5d6dacdf88ac0dcacf`
 - **Formal Proof Files:** `13` (out of `40` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__lovasz-vt-hamiltonian.jsonl.gz` (341 B)
-- **Upstream Git Size:** `623.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T08:16:06Z`
+- **Upstream Git Size:** `979.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-31T12:41:21Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Universal Finite-n Circumference Bounds, Exact Cubic Truncation Laws, and Clique-Replacement Healing for Vertex-Transiti.
 
 ## Agent Commands

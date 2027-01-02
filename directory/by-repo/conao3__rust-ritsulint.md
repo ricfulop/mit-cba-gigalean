@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `5bcc8c11791b7b8f99ec892de5a27cce8cc266d3`
 - **Formal Proof Files:** `10` (out of `114` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/conao3__rust-ritsulint.jsonl.gz` (301 B)
-- **Upstream Git Size:** `6.46 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-29T02:04:36Z`
+- **Upstream Git Size:** `6.48 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-30T18:32:50Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/CoyStan/lean-mexican-law
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `57818fc157dbee1a6266ecd77cbc4fab073c0082`
+- **Pinned Commit (`main`):** `cbb0fa65f05848e5221a2a57f80e5eab2bad52f1`
 - **Formal Proof Files:** `888` (out of `1,084` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/CoyStan__lean-mexican-law.jsonl.gz` (13.2 KB)
-- **Upstream Git Size:** `34.56 MB` | **Stars:** `100` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T05:52:23Z`
+- **Upstream Git Size:** `36.50 MB` | **Stars:** `100` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T04:15:25Z`
 - **Notes:** Mexican statutory law structure and extracted citations in Lean 4.
 
 ## Agent Commands
@@ -32,6 +32,6 @@ python3 scripts/gigalean.py fetch CoyStan/lean-mexican-law --dest .cache/checkou
 
 ## Sample Module Links (Pinned SHA)
 
-- `law-policy-compliance`: [`Audit.lean`](https://github.com/CoyStan/lean-mexican-law/blob/57818fc157dbee1a6266ecd77cbc4fab073c0082/Audit.lean)
-- `law-policy-compliance`: [`AuditCases.lean`](https://github.com/CoyStan/lean-mexican-law/blob/57818fc157dbee1a6266ecd77cbc4fab073c0082/AuditCases.lean)
-- `law-policy-compliance`: [`AuditIniciativas.lean`](https://github.com/CoyStan/lean-mexican-law/blob/57818fc157dbee1a6266ecd77cbc4fab073c0082/AuditIniciativas.lean)
+- `law-policy-compliance`: [`Audit.lean`](https://github.com/CoyStan/lean-mexican-law/blob/cbb0fa65f05848e5221a2a57f80e5eab2bad52f1/Audit.lean)
+- `law-policy-compliance`: [`AuditCases.lean`](https://github.com/CoyStan/lean-mexican-law/blob/cbb0fa65f05848e5221a2a57f80e5eab2bad52f1/AuditCases.lean)
+- `law-policy-compliance`: [`AuditIniciativas.lean`](https://github.com/CoyStan/lean-mexican-law/blob/cbb0fa65f05848e5221a2a57f80e5eab2bad52f1/AuditIniciativas.lean)

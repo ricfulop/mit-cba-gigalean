@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `9` (out of `81` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BenFrohman__eth-conflict-clause-lattice.jsonl.gz` (324 B)
 - **Upstream Git Size:** `1.67 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `2026-12-29T04:02:48Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `2027-01-01T07:15:14Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

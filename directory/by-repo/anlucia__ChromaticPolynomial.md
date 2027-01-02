@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `6` (out of `11` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/anlucia__ChromaticPolynomial.jsonl.gz` (253 B)
 - **Upstream Git Size:** `17.0 KB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.11.0-rc1` | **Last Pushed:** `2024-08-25T15:25:19Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.11.0-rc1` | **Last Pushed:** `2025-03-24T15:26:18Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3cd7ef9420273dde3acc8369a464e9565c190d1a`
 - **Formal Proof Files:** `12,949` (out of `13,551` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ChanTinPing__QRS.jsonl.gz` (138.5 KB)
-- **Upstream Git Size:** `248.21 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T15:44:26Z`
+- **Upstream Git Size:** `248.22 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T02:52:56Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The terminal size of the random greedy sum-free process on an even cyclic group.
 
 ## Agent Commands

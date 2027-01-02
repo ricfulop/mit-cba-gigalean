@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `55668d52f66f480c57e179150358222893cee333`
 - **Formal Proof Files:** `13` (out of `35` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__second-numerical-index-c-k-l2-and-its-dual.jsonl.gz` (363 B)
-- **Upstream Git Size:** `249.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T23:00:29Z`
+- **Upstream Git Size:** `255.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-31T01:16:46Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Second Numerical Index of C(K, l2^d) and Its Dual.
 
 ## Agent Commands

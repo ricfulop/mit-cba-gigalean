@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `7` (out of `14` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lua-vr__pointwise-birkhoff.jsonl.gz` (284 B)
 - **Upstream Git Size:** `79.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.20.0-rc5` | **Last Pushed:** `2025-06-20T05:06:42Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.20.0-rc5` | **Last Pushed:** `2026-10-03T16:50:41Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

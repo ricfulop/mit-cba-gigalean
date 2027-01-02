@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `14` (out of `24` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/paulcadman__lean-effects.jsonl.gz` (333 B)
 - **Upstream Git Size:** `1.32 MB` | **Stars:** `6` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-07-13T03:35:44Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-04-04T10:53:12Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

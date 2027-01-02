@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c537025f69511110108acc9608dc1cdb19025057`
 - **Formal Proof Files:** `201` (out of `255` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/schildep__verified-3d-mesh-intersection.jsonl.gz` (2.0 KB)
-- **Upstream Git Size:** `3.46 MB` | **Stars:** `110` | **License:** `MIT`
+- **Upstream Git Size:** `3.46 MB` | **Stars:** `111` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.15.0` | **Last Pushed:** `2026-08-01T13:39:33Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d2c701fe04e1d5a8a0b9a8e31cd2c3f64c362d82`
 - **Formal Proof Files:** `10` (out of `51` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pCwOrM__general-divisor-theorem.jsonl.gz` (292 B)
-- **Upstream Git Size:** `3.96 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.21.0` | **Last Pushed:** `2027-01-01T21:45:56Z`
+- **Upstream Git Size:** `3.95 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.21.0` | **Last Pushed:** `2027-01-02T01:29:36Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

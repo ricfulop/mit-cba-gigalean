@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ac4864a6f02c06e5d32469bcf8002a60bdca3647`
 - **Formal Proof Files:** `11` (out of `34` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__arxiv-1612-09045-krishnapur-sarkar-anticoncentration.jsonl.gz` (352 B)
-- **Upstream Git Size:** `206.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T21:49:15Z`
+- **Upstream Git Size:** `220.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-30T11:37:08Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Exact Moment Characterization for Relative Anti-Concentration and Obstruction to Krishnapur-Sarkar Conjecture (1).
 
 ## Agent Commands

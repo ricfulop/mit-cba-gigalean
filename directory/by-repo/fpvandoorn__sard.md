@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `9` (out of `17` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fpvandoorn__sard.jsonl.gz` (305 B)
 - **Upstream Git Size:** `533.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.12.0` | **Last Pushed:** `2024-10-07T13:51:37Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.12.0` | **Last Pushed:** `2024-10-07T13:51:33Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

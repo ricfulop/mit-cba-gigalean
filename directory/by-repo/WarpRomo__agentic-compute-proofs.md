@@ -2,9 +2,9 @@
 
 - **Upstream URL:** https://github.com/WarpRomo/agentic-compute-proofs
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `6d4673173b8560fefffcce3d21fd60a8467e16d6`
-- **Formal Proof Files:** `79` (out of `170` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/WarpRomo__agentic-compute-proofs.jsonl.gz` (1.1 KB)
+- **Pinned Commit (`main`):** `9c4e215dfce959710e420cbb473ebac66e48d8af`
+- **Formal Proof Files:** `92` (out of `222` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/WarpRomo__agentic-compute-proofs.jsonl.gz` (1.2 KB)
 - **Upstream Git Size:** `464.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-01T22:27:56Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
@@ -18,14 +18,14 @@ python3 scripts/gigalean.py fetch WarpRomo/agentic-compute-proofs --dest .cache/
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 79 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 92 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tensors-ml-gpu` | `claims` | 42 |
-| `tensors-ml-gpu` | `Model` | 16 |
-| `tensors-ml-gpu` | `tests` | 7 |
+| `tensors-ml-gpu` | `claims` | 47 |
+| `tensors-ml-gpu` | `Model` | 19 |
+| `tensors-ml-gpu` | `tests` | 12 |
 | `tensors-ml-gpu` | `ComputeProofs` | 6 |
 | `tensors-ml-gpu` | `Root` | 2 |
 | `tensors-ml-gpu` | `bridge` | 2 |
@@ -34,6 +34,6 @@ python3 scripts/gigalean.py fetch WarpRomo/agentic-compute-proofs --dest .cache/
 
 ## Sample Module Links (Pinned SHA)
 
-- `tensors-ml-gpu`: [`ComputeProofs.lean`](https://github.com/WarpRomo/agentic-compute-proofs/blob/6d4673173b8560fefffcce3d21fd60a8467e16d6/ComputeProofs.lean)
-- `tensors-ml-gpu`: [`ComputeProofs/AgenticAttention/EvenSizes.lean`](https://github.com/WarpRomo/agentic-compute-proofs/blob/6d4673173b8560fefffcce3d21fd60a8467e16d6/ComputeProofs/AgenticAttention/EvenSizes.lean)
-- `tensors-ml-gpu`: [`ComputeProofs/AgenticAttention/SmallChanges.lean`](https://github.com/WarpRomo/agentic-compute-proofs/blob/6d4673173b8560fefffcce3d21fd60a8467e16d6/ComputeProofs/AgenticAttention/SmallChanges.lean)
+- `tensors-ml-gpu`: [`ComputeProofs.lean`](https://github.com/WarpRomo/agentic-compute-proofs/blob/9c4e215dfce959710e420cbb473ebac66e48d8af/ComputeProofs.lean)
+- `tensors-ml-gpu`: [`ComputeProofs/AgenticAttention/EvenSizes.lean`](https://github.com/WarpRomo/agentic-compute-proofs/blob/9c4e215dfce959710e420cbb473ebac66e48d8af/ComputeProofs/AgenticAttention/EvenSizes.lean)
+- `tensors-ml-gpu`: [`ComputeProofs/AgenticAttention/SmallChanges.lean`](https://github.com/WarpRomo/agentic-compute-proofs/blob/9c4e215dfce959710e420cbb473ebac66e48d8af/ComputeProofs/AgenticAttention/SmallChanges.lean)

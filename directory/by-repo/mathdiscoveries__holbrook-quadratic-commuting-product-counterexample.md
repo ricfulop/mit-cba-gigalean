@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `4f61d1d1c20f42f7991a206d3e4f761a14575752`
 - **Formal Proof Files:** `7` (out of `31` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__holbrook-quadratic-commuting-product-counterexample.jsonl.gz` (283 B)
-- **Upstream Git Size:** `96.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `110.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T01:07:19Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Counterexample to Holbrook's Commuting-Product Inequality for Quadratic Operators.
 

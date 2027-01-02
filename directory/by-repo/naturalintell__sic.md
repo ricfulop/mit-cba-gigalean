@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `62775b0f15bf6971e294aadfe99ace3e31565c2e`
 - **Formal Proof Files:** `11` (out of `232` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/naturalintell__sic.jsonl.gz` (295 B)
-- **Upstream Git Size:** `2.84 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-29T02:32:29Z`
+- **Upstream Git Size:** `4.16 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-30T04:33:30Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

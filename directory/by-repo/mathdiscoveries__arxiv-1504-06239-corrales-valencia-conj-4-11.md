@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5dfeb512040aaebd31ada2d3f0fef21081f5fb6c`
 - **Formal Proof Files:** `10` (out of `35` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__arxiv-1504-06239-corrales-valencia-conj-4-11.jsonl.gz` (309 B)
-- **Upstream Git Size:** `174.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T11:09:01Z`
+- **Upstream Git Size:** `192.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-31T04:59:06Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Proof of Conjecture 4.11 on Reduced Universal Gröbner Bases of Critical Ideals of Trees.
 
 ## Agent Commands

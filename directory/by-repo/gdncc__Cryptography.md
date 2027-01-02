@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `9` (out of `35` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gdncc__Cryptography.jsonl.gz` (302 B)
 - **Upstream Git Size:** `4.75 MB` | **Stars:** `11` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.27.0` | **Last Pushed:** `2026-11-06T08:00:48Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.27.0` | **Last Pushed:** `2026-02-09T17:06:25Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

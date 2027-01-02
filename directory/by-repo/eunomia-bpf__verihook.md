@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/eunomia-bpf/verihook
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4aae12eb8cc398aa4236911bf07c9873fa3e6706`
-- **Formal Proof Files:** `43` (out of `181` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `87b28395afaf3a08e8ed9aec41849eb687a2aafb`
+- **Formal Proof Files:** `43` (out of `182` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/eunomia-bpf__verihook.jsonl.gz` (685 B)
 - **Upstream Git Size:** `1.77 MB` | **Stars:** `16` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T23:53:53Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T05:40:38Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch eunomia-bpf/verihook --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`verification/InlineHookCore.lean`](https://github.com/eunomia-bpf/verihook/blob/4aae12eb8cc398aa4236911bf07c9873fa3e6706/verification/InlineHookCore.lean)
-- `computer-science-verification`: [`verification/InlineHookCore/Assumptions/FunsExternal.lean`](https://github.com/eunomia-bpf/verihook/blob/4aae12eb8cc398aa4236911bf07c9873fa3e6706/verification/InlineHookCore/Assumptions/FunsExternal.lean)
-- `computer-science-verification`: [`verification/InlineHookCore/Assumptions/TypesExternal.lean`](https://github.com/eunomia-bpf/verihook/blob/4aae12eb8cc398aa4236911bf07c9873fa3e6706/verification/InlineHookCore/Assumptions/TypesExternal.lean)
+- `computer-science-verification`: [`verification/InlineHookCore.lean`](https://github.com/eunomia-bpf/verihook/blob/87b28395afaf3a08e8ed9aec41849eb687a2aafb/verification/InlineHookCore.lean)
+- `computer-science-verification`: [`verification/InlineHookCore/Assumptions/FunsExternal.lean`](https://github.com/eunomia-bpf/verihook/blob/87b28395afaf3a08e8ed9aec41849eb687a2aafb/verification/InlineHookCore/Assumptions/FunsExternal.lean)
+- `computer-science-verification`: [`verification/InlineHookCore/Assumptions/TypesExternal.lean`](https://github.com/eunomia-bpf/verihook/blob/87b28395afaf3a08e8ed9aec41849eb687a2aafb/verification/InlineHookCore/Assumptions/TypesExternal.lean)

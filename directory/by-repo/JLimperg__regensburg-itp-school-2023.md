@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `13` (out of `18` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/JLimperg__regensburg-itp-school-2023.jsonl.gz` (364 B)
 - **Upstream Git Size:** `56.0 KB` | **Stars:** `8` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.0.0` | **Last Pushed:** `2026-08-06T09:45:17Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.0.0` | **Last Pushed:** `2023-09-29T07:33:32Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b05f4e8df806fb7c2510f0259a117e9f428a77dd`
 - **Formal Proof Files:** `11` (out of `30` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__arxiv-2102-04417-identifiability-of-linear-compa-prove.jsonl.gz` (332 B)
-- **Upstream Git Size:** `213.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T06:10:02Z`
+- **Upstream Git Size:** `222.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-30T16:07:55Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Counterexamples to the Dividing-Edge Conjecture for Linear Compartmental Models.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d4b48d76f82469de6c64787279076ee5b1062999`
 - **Formal Proof Files:** `57` (out of `101` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ejgallego__rosetta.jsonl.gz` (908 B)
-- **Upstream Git Size:** `1.49 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2027-01-02T00:18:25Z`
+- **Upstream Git Size:** `1.04 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2027-01-02T02:29:15Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

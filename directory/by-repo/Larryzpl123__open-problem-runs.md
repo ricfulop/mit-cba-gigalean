@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Larryzpl123/open-problem-runs
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `faf9e61a4368306b86a175e6f91f65d83de396a1`
-- **Formal Proof Files:** `58` (out of `415` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `89de9eae4cab256a7c325427452a963728d32d32`
+- **Formal Proof Files:** `58` (out of `428` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Larryzpl123__open-problem-runs.jsonl.gz` (817 B)
-- **Upstream Git Size:** `4.02 MB` | **Stars:** `3` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-01T20:19:09Z`
+- **Upstream Git Size:** `4.12 MB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T05:38:04Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch Larryzpl123/open-problem-runs --dest .cache/ch
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`problems/CTLN-threshold/lean/Axioms.lean`](https://github.com/Larryzpl123/open-problem-runs/blob/faf9e61a4368306b86a175e6f91f65d83de396a1/problems/CTLN-threshold/lean/Axioms.lean)
-- `tactics-meta-infrastructure`: [`problems/CTLN-threshold/lean/Ctln/Assemble.lean`](https://github.com/Larryzpl123/open-problem-runs/blob/faf9e61a4368306b86a175e6f91f65d83de396a1/problems/CTLN-threshold/lean/Ctln/Assemble.lean)
-- `tactics-meta-infrastructure`: [`problems/CTLN-threshold/lean/Ctln/Bounded.lean`](https://github.com/Larryzpl123/open-problem-runs/blob/faf9e61a4368306b86a175e6f91f65d83de396a1/problems/CTLN-threshold/lean/Ctln/Bounded.lean)
+- `tactics-meta-infrastructure`: [`problems/CTLN-threshold/lean/Axioms.lean`](https://github.com/Larryzpl123/open-problem-runs/blob/89de9eae4cab256a7c325427452a963728d32d32/problems/CTLN-threshold/lean/Axioms.lean)
+- `tactics-meta-infrastructure`: [`problems/CTLN-threshold/lean/Ctln/Assemble.lean`](https://github.com/Larryzpl123/open-problem-runs/blob/89de9eae4cab256a7c325427452a963728d32d32/problems/CTLN-threshold/lean/Ctln/Assemble.lean)
+- `tactics-meta-infrastructure`: [`problems/CTLN-threshold/lean/Ctln/Bounded.lean`](https://github.com/Larryzpl123/open-problem-runs/blob/89de9eae4cab256a7c325427452a963728d32d32/problems/CTLN-threshold/lean/Ctln/Bounded.lean)

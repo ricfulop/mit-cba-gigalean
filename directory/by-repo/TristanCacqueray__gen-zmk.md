@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `7` (out of `15` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TristanCacqueray__gen-zmk.jsonl.gz` (270 B)
 - **Upstream Git Size:** `61.0 KB` | **Stars:** `3` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:4.9.0` | **Last Pushed:** `2026-07-11T13:53:47Z`
+- **Lean Toolchain:** `leanprover/lean4:4.9.0` | **Last Pushed:** `2026-07-11T13:54:15Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

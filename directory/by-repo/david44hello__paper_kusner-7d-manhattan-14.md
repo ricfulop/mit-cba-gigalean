@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `99a10e7305fed3a60a453e647d7cf0a07c5a8619`
 - **Formal Proof Files:** `12` (out of `39` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_kusner-7d-manhattan-14.jsonl.gz` (349 B)
-- **Upstream Git Size:** `1.65 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-20T16:44:06Z`
+- **Upstream Git Size:** `2.37 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-31T03:35:43Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Dimension-free payment inequality and sharp nested-rounding polytope.
 
 ## Agent Commands

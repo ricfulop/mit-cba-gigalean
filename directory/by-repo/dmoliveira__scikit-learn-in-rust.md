@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `dfd686d759997ba9e4b8a61eba1c59232d912d91`
 - **Formal Proof Files:** `6` (out of `2,527` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dmoliveira__scikit-learn-in-rust.jsonl.gz` (257 B)
-- **Upstream Git Size:** `50.84 MB` | **Stars:** `111` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T23:39:44Z`
+- **Upstream Git Size:** `50.91 MB` | **Stars:** `111` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T01:27:06Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

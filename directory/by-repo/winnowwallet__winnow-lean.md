@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `b4cb212a9a0150e5b5b232aac1c40c53d6931575`
 - **Formal Proof Files:** `238` (out of `361` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/winnowwallet__winnow-lean.jsonl.gz` (2.7 KB)
-- **Upstream Git Size:** `9.38 MB` | **Stars:** `3` | **License:** `AGPL-3.0`
+- **Upstream Git Size:** `9.53 MB` | **Stars:** `3` | **License:** `AGPL-3.0`
 - **Lean Toolchain:** `leanplusplus/lean4:v4.38.0-lnpp.4` | **Last Pushed:** `2027-01-02T00:32:39Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

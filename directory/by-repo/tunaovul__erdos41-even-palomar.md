@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9acedd09ed08a1cd6d5ac76f7cf599600599500b`
 - **Formal Proof Files:** `9` (out of `25` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tunaovul__erdos41-even-palomar.jsonl.gz` (281 B)
-- **Upstream Git Size:** `44.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-21T03:55:45Z`
+- **Upstream Git Size:** `45.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-01T17:49:58Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem 41 for even h: infinite B_{2k} sets are thin (Chen's theorem).
 
 ## Agent Commands

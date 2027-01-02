@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d2d3c279d09e2e829dca56b8350856ea25a9f254`
 - **Formal Proof Files:** `10` (out of `31` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/josh-hurst__wowii372-additive-lean.jsonl.gz` (296 B)
-- **Upstream Git Size:** `64.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-01T12:07:20Z`
+- **Upstream Git Size:** `63.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2027-01-01T12:02:40Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Written on the Wall II Conjecture 372: Sharp Additive Tree Bound in Lean 4.
 
 ## Agent Commands

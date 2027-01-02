@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `24ec6839f9856d78cb7f519c9749423ed2efab2f`
 - **Formal Proof Files:** `12` (out of `82` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/innov8ion__upper-bounds-chromatic-numbers.jsonl.gz` (364 B)
-- **Upstream Git Size:** `351.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-14T23:18:57Z`
+- **Upstream Git Size:** `357.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2027-01-01T20:03:19Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — New upper bounds for the chromatic numbers of Euclidean spaces.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5d7de8da452dff798147cc5e0424d5015a5796d2`
 - **Formal Proof Files:** `9` (out of `19` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/abdulrahimiqbal__jsp-000755-erdos910.jsonl.gz` (279 B)
-- **Upstream Git Size:** `124.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T16:41:12Z`
+- **Upstream Git Size:** `129.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-31T16:51:08Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem 910 — M. E. Rudin (1958) Theorem under CH (JSP-000755).
 
 ## Agent Commands

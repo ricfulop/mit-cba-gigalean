@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/pragyaangaur/discrete-geometry
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c47514c50f8f4b3203a68a184c844156e84ab25a`
-- **Formal Proof Files:** `352` (out of `1,400` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `40abe020654f31cfece723e5c1db6a3ca36d8be3`
+- **Formal Proof Files:** `352` (out of `1,405` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pragyaangaur__discrete-geometry.jsonl.gz` (3.7 KB)
-- **Upstream Git Size:** `81.97 MB` | **Stars:** `4` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T21:10:05Z`
+- **Upstream Git Size:** `81.99 MB` | **Stars:** `4` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T04:26:04Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch pragyaangaur/discrete-geometry --dest .cache/c
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/DiscreteGeometry/Axioms.lean`](https://github.com/pragyaangaur/discrete-geometry/blob/c47514c50f8f4b3203a68a184c844156e84ab25a/lean/DiscreteGeometry/Axioms.lean)
-- `tactics-meta-infrastructure`: [`lean/DiscreteGeometry/CurveSupplement.lean`](https://github.com/pragyaangaur/discrete-geometry/blob/c47514c50f8f4b3203a68a184c844156e84ab25a/lean/DiscreteGeometry/CurveSupplement.lean)
-- `tactics-meta-infrastructure`: [`lean/DiscreteGeometry/DiscreteGeometry.lean`](https://github.com/pragyaangaur/discrete-geometry/blob/c47514c50f8f4b3203a68a184c844156e84ab25a/lean/DiscreteGeometry/DiscreteGeometry.lean)
+- `tactics-meta-infrastructure`: [`lean/DiscreteGeometry/Axioms.lean`](https://github.com/pragyaangaur/discrete-geometry/blob/40abe020654f31cfece723e5c1db6a3ca36d8be3/lean/DiscreteGeometry/Axioms.lean)
+- `tactics-meta-infrastructure`: [`lean/DiscreteGeometry/CurveSupplement.lean`](https://github.com/pragyaangaur/discrete-geometry/blob/40abe020654f31cfece723e5c1db6a3ca36d8be3/lean/DiscreteGeometry/CurveSupplement.lean)
+- `tactics-meta-infrastructure`: [`lean/DiscreteGeometry/DiscreteGeometry.lean`](https://github.com/pragyaangaur/discrete-geometry/blob/40abe020654f31cfece723e5c1db6a3ca36d8be3/lean/DiscreteGeometry/DiscreteGeometry.lean)

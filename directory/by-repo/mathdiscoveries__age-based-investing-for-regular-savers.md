@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/age-based-investing-for-regular-savers
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b2af00c4ed28487f4097d8e727585b273f45eed4`
+- **Pinned Commit (`main`):** `9a16189d523cb2f4c9450726ef24531589197631`
 - **Formal Proof Files:** `22` (out of `49` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__age-based-investing-for-regular-savers.jsonl.gz` (488 B)
-- **Upstream Git Size:** `150.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-26T17:18:14Z`
+- **Upstream Git Size:** `167.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T03:30:53Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Exact classification of undominated age-based stock allocations for a regular saver.
 
 ## Agent Commands
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch mathdiscoveries/age-based-investing-for-regula
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`AgeBasedAllocationDominatedRegularSaver.lean`](https://github.com/mathdiscoveries/age-based-investing-for-regular-savers/blob/b2af00c4ed28487f4097d8e727585b273f45eed4/AgeBasedAllocationDominatedRegularSaver.lean)
-- `formalized-papers-general`: [`AgeBasedAllocationDominatedRegularSaver/ActiveShift.lean`](https://github.com/mathdiscoveries/age-based-investing-for-regular-savers/blob/b2af00c4ed28487f4097d8e727585b273f45eed4/AgeBasedAllocationDominatedRegularSaver/ActiveShift.lean)
-- `formalized-papers-general`: [`AgeBasedAllocationDominatedRegularSaver/CashStock.lean`](https://github.com/mathdiscoveries/age-based-investing-for-regular-savers/blob/b2af00c4ed28487f4097d8e727585b273f45eed4/AgeBasedAllocationDominatedRegularSaver/CashStock.lean)
-- `probability-statistics`: [`AgeBasedAllocationDominatedRegularSaver/Variance.lean`](https://github.com/mathdiscoveries/age-based-investing-for-regular-savers/blob/b2af00c4ed28487f4097d8e727585b273f45eed4/AgeBasedAllocationDominatedRegularSaver/Variance.lean)
+- `formalized-papers-general`: [`AgeBasedAllocationDominatedRegularSaver.lean`](https://github.com/mathdiscoveries/age-based-investing-for-regular-savers/blob/9a16189d523cb2f4c9450726ef24531589197631/AgeBasedAllocationDominatedRegularSaver.lean)
+- `formalized-papers-general`: [`AgeBasedAllocationDominatedRegularSaver/ActiveShift.lean`](https://github.com/mathdiscoveries/age-based-investing-for-regular-savers/blob/9a16189d523cb2f4c9450726ef24531589197631/AgeBasedAllocationDominatedRegularSaver/ActiveShift.lean)
+- `formalized-papers-general`: [`AgeBasedAllocationDominatedRegularSaver/CashStock.lean`](https://github.com/mathdiscoveries/age-based-investing-for-regular-savers/blob/9a16189d523cb2f4c9450726ef24531589197631/AgeBasedAllocationDominatedRegularSaver/CashStock.lean)
+- `probability-statistics`: [`AgeBasedAllocationDominatedRegularSaver/Variance.lean`](https://github.com/mathdiscoveries/age-based-investing-for-regular-savers/blob/9a16189d523cb2f4c9450726ef24531589197631/AgeBasedAllocationDominatedRegularSaver/Variance.lean)

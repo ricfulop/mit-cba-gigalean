@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `13` (out of `36` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/NaveenMaurya749__VerifiedVersionControl.jsonl.gz` (351 B)
 - **Upstream Git Size:** `375.0 KB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-06-04T04:18:04Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-06-04T04:18:00Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

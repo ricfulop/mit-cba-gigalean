@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `13` (out of `18` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/argumentcomputer__Nova.lean.jsonl.gz` (339 B)
 - **Upstream Git Size:** `103.0 KB` | **Stars:** `3` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:nightly-2023-01-10` | **Last Pushed:** `2025-07-01T18:42:16Z`
+- **Lean Toolchain:** `leanprover/lean4:nightly-2023-01-10` | **Last Pushed:** `2023-12-13T21:22:32Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

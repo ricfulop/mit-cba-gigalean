@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `6` (out of `14` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SchrodingerZhu__hashbrown4lean.jsonl.gz` (250 B)
 - **Upstream Git Size:** `56.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2023-09-17T20:56:55Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2023-11-15T13:21:27Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `10` (out of `19` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lecopivo__lean4-karray.jsonl.gz` (308 B)
 - **Upstream Git Size:** `320.0 KB` | **Stars:** `13` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:nightly-2022-01-19` | **Last Pushed:** `2025-01-11T19:18:28Z`
+- **Lean Toolchain:** `leanprover/lean4:nightly-2022-01-19` | **Last Pushed:** `2022-01-23T03:26:54Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

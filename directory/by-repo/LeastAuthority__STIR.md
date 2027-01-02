@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `13` (out of `48` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LeastAuthority__STIR.jsonl.gz` (345 B)
 - **Upstream Git Size:** `278.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.19.0-rc3` | **Last Pushed:** `2025-05-05T10:21:53Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.19.0-rc3` | **Last Pushed:** `2025-04-28T22:25:40Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

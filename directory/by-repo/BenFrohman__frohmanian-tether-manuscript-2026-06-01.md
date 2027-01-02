@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `10` (out of `44` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BenFrohman__frohmanian-tether-manuscript-2026-06-01.jsonl.gz` (332 B)
 - **Upstream Git Size:** `3.50 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T08:44:44Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-01T07:15:02Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

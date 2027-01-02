@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6c9fce7d30f3fd5416afb0c83cbcd71982434ed6`
 - **Formal Proof Files:** `54` (out of `93` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gpartin__LeanLorentzInvariance.jsonl.gz` (854 B)
-- **Upstream Git Size:** `671.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-01T16:32:20Z`
+- **Upstream Git Size:** `674.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-02T01:46:55Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

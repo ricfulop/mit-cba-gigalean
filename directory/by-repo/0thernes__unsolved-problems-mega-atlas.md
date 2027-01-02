@@ -2,8 +2,8 @@
 
 - **Upstream URL:** https://github.com/0thernes/unsolved-problems-mega-atlas
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `bf7cb969163fa1b626f91076335869e0cf4b977b`
-- **Formal Proof Files:** `14` (out of `337` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `6e2fa892579b3e748c4b854609af505441848cf8`
+- **Formal Proof Files:** `14` (out of `338` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/0thernes__unsolved-problems-mega-atlas.jsonl.gz` (381 B)
 - **Upstream Git Size:** `219.19 MB` | **Stars:** `3` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-31T06:23:46Z`
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch 0thernes/unsolved-problems-mega-atlas --dest .
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/Challenge.lean`](https://github.com/0thernes/unsolved-problems-mega-atlas/blob/bf7cb969163fa1b626f91076335869e0cf4b977b/lean/Challenge.lean)
-- `tactics-meta-infrastructure`: [`lean/MegaAtlasProofs.lean`](https://github.com/0thernes/unsolved-problems-mega-atlas/blob/bf7cb969163fa1b626f91076335869e0cf4b977b/lean/MegaAtlasProofs.lean)
-- `tactics-meta-infrastructure`: [`lean/MegaAtlasProofs/AdversarialTests.lean`](https://github.com/0thernes/unsolved-problems-mega-atlas/blob/bf7cb969163fa1b626f91076335869e0cf4b977b/lean/MegaAtlasProofs/AdversarialTests.lean)
+- `tactics-meta-infrastructure`: [`lean/Challenge.lean`](https://github.com/0thernes/unsolved-problems-mega-atlas/blob/6e2fa892579b3e748c4b854609af505441848cf8/lean/Challenge.lean)
+- `tactics-meta-infrastructure`: [`lean/MegaAtlasProofs.lean`](https://github.com/0thernes/unsolved-problems-mega-atlas/blob/6e2fa892579b3e748c4b854609af505441848cf8/lean/MegaAtlasProofs.lean)
+- `tactics-meta-infrastructure`: [`lean/MegaAtlasProofs/AdversarialTests.lean`](https://github.com/0thernes/unsolved-problems-mega-atlas/blob/6e2fa892579b3e748c4b854609af505441848cf8/lean/MegaAtlasProofs/AdversarialTests.lean)

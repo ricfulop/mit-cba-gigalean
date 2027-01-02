@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `53bb2e5c332eb2bd72d897bd4f41486b2fad74a0`
 - **Formal Proof Files:** `13` (out of `62` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/structural-explainability__se-theory-structural-explainability.jsonl.gz` (357 B)
-- **Upstream Git Size:** `444.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-29T23:12:50Z`
+- **Upstream Git Size:** `478.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-31T07:08:07Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

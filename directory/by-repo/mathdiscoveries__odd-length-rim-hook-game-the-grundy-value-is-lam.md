@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `81d0cad6d359627e631af7a40fa571837cda87d5`
 - **Formal Proof Files:** `10` (out of `35` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__odd-length-rim-hook-game-the-grundy-value-is-lam.jsonl.gz` (328 B)
-- **Upstream Git Size:** `119.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T20:28:46Z`
+- **Upstream Git Size:** `154.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-31T20:37:36Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Odd-length rim-hook game: the Grundy value is |λ| mod 2 plus twice the parity of the t-weight.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a6bf7f349fe0cf191d5d5031f4427ded5d942e0b`
 - **Formal Proof Files:** `10` (out of `24` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/abdulrahimiqbal__vizing-bound.jsonl.gz` (309 B)
-- **Upstream Git Size:** `208.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T12:28:41Z`
+- **Upstream Git Size:** `212.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-31T17:50:06Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Breaking the Two-Thirds Barrier for Vizing's Conjecture via Randomized Two-Packing Decomposition.
 
 ## Agent Commands

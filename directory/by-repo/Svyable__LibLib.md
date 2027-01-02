@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Svyable/LibLib
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `671ba8833008dc8da03eb3b90aa739d7b525b486`
+- **Pinned Commit (`main`):** `e99857bdf4a33047cafb0a6cb5ceef66e0d463a3`
 - **Formal Proof Files:** `56` (out of `863` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Svyable__LibLib.jsonl.gz` (907 B)
-- **Upstream Git Size:** `29.76 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T00:57:03Z`
+- **Upstream Git Size:** `29.84 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T05:54:35Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -35,8 +35,8 @@ python3 scripts/gigalean.py fetch Svyable/LibLib --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `information-game-theory`: [`checks/cones/Mutual.lean`](https://github.com/Svyable/LibLib/blob/671ba8833008dc8da03eb3b90aa739d7b525b486/checks/cones/Mutual.lean)
-- `optimization-numerical`: [`LibLib/LockRegret.lean`](https://github.com/Svyable/LibLib/blob/671ba8833008dc8da03eb3b90aa739d7b525b486/LibLib/LockRegret.lean)
-- `tactics-meta-infrastructure`: [`LibLib.lean`](https://github.com/Svyable/LibLib/blob/671ba8833008dc8da03eb3b90aa739d7b525b486/LibLib.lean)
-- `tactics-meta-infrastructure`: [`LibLib/Antichain.lean`](https://github.com/Svyable/LibLib/blob/671ba8833008dc8da03eb3b90aa739d7b525b486/LibLib/Antichain.lean)
-- `tactics-meta-infrastructure`: [`LibLib/Batch.lean`](https://github.com/Svyable/LibLib/blob/671ba8833008dc8da03eb3b90aa739d7b525b486/LibLib/Batch.lean)
+- `information-game-theory`: [`checks/cones/Mutual.lean`](https://github.com/Svyable/LibLib/blob/e99857bdf4a33047cafb0a6cb5ceef66e0d463a3/checks/cones/Mutual.lean)
+- `optimization-numerical`: [`LibLib/LockRegret.lean`](https://github.com/Svyable/LibLib/blob/e99857bdf4a33047cafb0a6cb5ceef66e0d463a3/LibLib/LockRegret.lean)
+- `tactics-meta-infrastructure`: [`LibLib.lean`](https://github.com/Svyable/LibLib/blob/e99857bdf4a33047cafb0a6cb5ceef66e0d463a3/LibLib.lean)
+- `tactics-meta-infrastructure`: [`LibLib/Antichain.lean`](https://github.com/Svyable/LibLib/blob/e99857bdf4a33047cafb0a6cb5ceef66e0d463a3/LibLib/Antichain.lean)
+- `tactics-meta-infrastructure`: [`LibLib/Batch.lean`](https://github.com/Svyable/LibLib/blob/e99857bdf4a33047cafb0a6cb5ceef66e0d463a3/LibLib/Batch.lean)

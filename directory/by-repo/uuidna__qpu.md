@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `55106192e47bb03dbea11d2377daa6fd28a79d00`
 - **Formal Proof Files:** `247` (out of `3,098` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/uuidna__qpu.jsonl.gz` (3.1 KB)
-- **Upstream Git Size:** `163.61 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2027-01-02T00:45:12Z`
+- **Upstream Git Size:** `165.50 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2027-01-02T01:43:00Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `98d69dbec0a2af7fa88a9fc7d4c41bea3a08c96a`
 - **Formal Proof Files:** `16` (out of `304` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Liangebra__leanduet.jsonl.gz` (478 B)
-- **Upstream Git Size:** `6.43 MB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2027-01-01T10:25:14Z`
+- **Upstream Git Size:** `6.44 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2027-01-02T02:02:18Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

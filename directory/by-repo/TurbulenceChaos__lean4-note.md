@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1c3d9c9f50abcee14bb3486c55da01a5145af31d`
 - **Formal Proof Files:** `11` (out of `20` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TurbulenceChaos__lean4-note.jsonl.gz` (283 B)
-- **Upstream Git Size:** `142.0 KB` | **Stars:** `1` | **License:** `GPL-3.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-29T09:46:57Z`
+- **Upstream Git Size:** `144.0 KB` | **Stars:** `1` | **License:** `GPL-3.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-30T07:11:26Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

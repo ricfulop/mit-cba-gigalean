@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `6` (out of `11` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ammkrn__printiest.jsonl.gz` (234 B)
 - **Upstream Git Size:** `37.0 KB` | **Stars:** `10` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2023-03-18T05:38:25Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-10-04T07:54:02Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

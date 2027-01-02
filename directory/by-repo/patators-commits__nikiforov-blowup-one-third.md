@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f88c10399f122d64ef9bb9a561ab393351b3dff8`
 - **Formal Proof Files:** `9` (out of `31` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/patators-commits__nikiforov-blowup-one-third.jsonl.gz` (284 B)
-- **Upstream Git Size:** `111.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-25T20:21:47Z`
+- **Upstream Git Size:** `117.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-01T19:06:24Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Breaking the gamma^{1/2} Graph-Blowup Lower-Bound Barrier: Explicit gamma^{1/3 + o(1)} Lower Bounds for Triangles and 3-.
 
 ## Agent Commands

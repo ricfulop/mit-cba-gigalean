@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `96f3e918e02cf157de01e98490de0dbfaf4c0814`
 - **Formal Proof Files:** `62` (out of `362` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jawest__langlands-atg.jsonl.gz` (970 B)
-- **Upstream Git Size:** `21.87 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2027-01-02T01:09:27Z`
+- **Upstream Git Size:** `23.74 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2027-01-02T06:03:43Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `14` (out of `28` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/zblore__boxworld-composites-lean.jsonl.gz` (351 B)
 - **Upstream Git Size:** `58.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-12-08T21:22:47Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-12-07T12:04:31Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Reversible maps of composites of two-outcome boxworld systems (towards Open Quantum Problem 42).
 
 ## Agent Commands

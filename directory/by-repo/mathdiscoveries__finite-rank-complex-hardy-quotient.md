@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `bb37f342cb98669f607fdf3e674d6f3d0bc9a009`
 - **Formal Proof Files:** `12` (out of `34` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__finite-rank-complex-hardy-quotient.jsonl.gz` (317 B)
-- **Upstream Git Size:** `126.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T03:52:52Z`
+- **Upstream Git Size:** `129.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-30T16:59:37Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Norm-Attaining Operators from Complex L¹(𝕋)/H¹₀ into Strictly Convex Spaces Have Rank at Most One.
 
 ## Agent Commands

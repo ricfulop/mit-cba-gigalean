@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `43d97ad5e775a744bdb993bed5052874aabaf75e`
 - **Formal Proof Files:** `156` (out of `198` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__capped-red-and-black.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `3.27 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `3.28 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T00:18:19Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Obstructions, Two Closed-Form Cassini Families, Wilkins Optimality, Measure-Zero Dichotomy, and Complete Phase Diagram t.
 

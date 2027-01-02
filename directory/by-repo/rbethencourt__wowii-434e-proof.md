@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6f2cb101655617b28e373558d15154c7e07db7c8`
 - **Formal Proof Files:** `10` (out of `30` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rbethencourt__wowii-434e-proof.jsonl.gz` (280 B)
-- **Upstream Git Size:** `54.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-12T21:21:20Z`
+- **Upstream Git Size:** `56.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-30T13:40:21Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Proof of Written on the Wall II, Conjecture 434e.
 
 ## Agent Commands

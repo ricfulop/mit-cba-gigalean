@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2defb2197e4ed7ffd84828da0f61437e13eb610c`
 - **Formal Proof Files:** `13` (out of `39` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__cubic-gonality-gap-4-5.jsonl.gz` (308 B)
-- **Upstream Git Size:** `283.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T03:34:30Z`
+- **Upstream Git Size:** `352.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-31T02:52:18Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Simple Cubic Graphs with Divisorial Gonality 4 and Multiplicity-Free Gonality 5: Complete Order Characterization.
 
 ## Agent Commands

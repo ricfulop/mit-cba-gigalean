@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `9` (out of `15` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/NethermindEth__sp1-fv-poc.jsonl.gz` (293 B)
 - **Upstream Git Size:** `20.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.18.0` | **Last Pushed:** `2026-11-06T08:13:34Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.18.0` | **Last Pushed:** `2025-06-27T18:02:59Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a4240d4d3f5b113ade3c985a682a354d375683d4`
 - **Formal Proof Files:** `11` (out of `21` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/abdulrahimiqbal__erdos338-bounded-by-order.jsonl.gz` (311 B)
-- **Upstream Git Size:** `122.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T16:41:11Z`
+- **Upstream Git Size:** `127.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-31T16:51:05Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem 338 (bounded_by_order), HHP (2007) Conjecture 1, and Explicit Lower Bounds f(3) >= 7, f(4) >= 16.
 
 ## Agent Commands

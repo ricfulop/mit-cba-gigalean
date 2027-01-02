@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/doc-quantum-channels-envelope-ppt-squared
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `5572ce6963a2a48345b5c95e77719a4579fac45e`
+- **Pinned Commit (`main`):** `6575c37376aa5dba2cfd3c497a3438fc84091ea9`
 - **Formal Proof Files:** `10` (out of `34` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__doc-quantum-channels-envelope-ppt-squared.jsonl.gz` (337 B)
-- **Upstream Git Size:** `386.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-01T19:47:25Z`
+- **Upstream Git Size:** `464.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T03:18:45Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch mathdiscoveries/doc-quantum-channels-envelope-
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`DOCQuantumChannels/ChoiAlgebra.lean`](https://github.com/mathdiscoveries/doc-quantum-channels-envelope-ppt-squared/blob/5572ce6963a2a48345b5c95e77719a4579fac45e/DOCQuantumChannels/ChoiAlgebra.lean)
-- `theoretical-physics-quantum-gravity`: [`Challenge.lean`](https://github.com/mathdiscoveries/doc-quantum-channels-envelope-ppt-squared/blob/5572ce6963a2a48345b5c95e77719a4579fac45e/Challenge.lean)
-- `theoretical-physics-quantum-gravity`: [`DOCQuantumChannels.lean`](https://github.com/mathdiscoveries/doc-quantum-channels-envelope-ppt-squared/blob/5572ce6963a2a48345b5c95e77719a4579fac45e/DOCQuantumChannels.lean)
-- `theoretical-physics-quantum-gravity`: [`DOCQuantumChannels/DOCEmbedding.lean`](https://github.com/mathdiscoveries/doc-quantum-channels-envelope-ppt-squared/blob/5572ce6963a2a48345b5c95e77719a4579fac45e/DOCQuantumChannels/DOCEmbedding.lean)
+- `algebra`: [`DOCQuantumChannels/ChoiAlgebra.lean`](https://github.com/mathdiscoveries/doc-quantum-channels-envelope-ppt-squared/blob/6575c37376aa5dba2cfd3c497a3438fc84091ea9/DOCQuantumChannels/ChoiAlgebra.lean)
+- `theoretical-physics-quantum-gravity`: [`Challenge.lean`](https://github.com/mathdiscoveries/doc-quantum-channels-envelope-ppt-squared/blob/6575c37376aa5dba2cfd3c497a3438fc84091ea9/Challenge.lean)
+- `theoretical-physics-quantum-gravity`: [`DOCQuantumChannels.lean`](https://github.com/mathdiscoveries/doc-quantum-channels-envelope-ppt-squared/blob/6575c37376aa5dba2cfd3c497a3438fc84091ea9/DOCQuantumChannels.lean)
+- `theoretical-physics-quantum-gravity`: [`DOCQuantumChannels/DOCEmbedding.lean`](https://github.com/mathdiscoveries/doc-quantum-channels-envelope-ppt-squared/blob/6575c37376aa5dba2cfd3c497a3438fc84091ea9/DOCQuantumChannels/DOCEmbedding.lean)

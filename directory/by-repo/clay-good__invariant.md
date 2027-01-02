@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `8` (out of `553` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/clay-good__invariant.jsonl.gz` (274 B)
 - **Upstream Git Size:** `67.94 MB` | **Stars:** `5` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.8.0` | **Last Pushed:** `2027-01-01T21:24:11Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.8.0` | **Last Pushed:** `2027-01-02T01:46:04Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `6` (out of `81` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ivankobe__FactorizationSystems.jsonl.gz` (239 B)
 - **Upstream Git Size:** `5.92 MB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.14.0-rc2` | **Last Pushed:** `2025-01-19T13:39:01Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.14.0-rc2` | **Last Pushed:** `2025-01-21T15:11:57Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

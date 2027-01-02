@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1e2113e6724c53baea111d40722548353409a647`
 - **Formal Proof Files:** `4,928` (out of `5,758` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/JeremyRubin__regscript.jsonl.gz` (43.3 KB)
-- **Upstream Git Size:** `33.81 MB` | **Stars:** `5` | **License:** `BSD-3-Clause`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-02T00:40:01Z`
+- **Upstream Git Size:** `35.88 MB` | **Stars:** `5` | **License:** `BSD-3-Clause`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-02T02:40:40Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

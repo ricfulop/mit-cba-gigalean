@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `6` (out of `35` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/RemyDegenne__CLT.jsonl.gz` (252 B)
 - **Upstream Git Size:** `332.0 KB` | **Stars:** `14` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc3` | **Last Pushed:** `2026-05-06T10:51:14Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc3` | **Last Pushed:** `2026-11-09T12:24:10Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b2cbd98d74b133651339094aac0ec5fab55bb099`
 - **Formal Proof Files:** `10` (out of `251` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/docxology__ActiveInferenceSynthetic.jsonl.gz` (320 B)
-- **Upstream Git Size:** `53.45 MB` | **Stars:** `4` | **License:** `CC-BY-4.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T22:55:21Z`
+- **Upstream Git Size:** `53.47 MB` | **Stars:** `4` | **License:** `CC-BY-4.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-31T23:10:03Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

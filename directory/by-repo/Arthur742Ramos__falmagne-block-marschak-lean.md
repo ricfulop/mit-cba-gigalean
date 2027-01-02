@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ddd07e83b6a2ca93c0a0e4f0b47764c0763ab919`
 - **Formal Proof Files:** `13` (out of `56` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Arthur742Ramos__falmagne-block-marschak-lean.jsonl.gz` (356 B)
-- **Upstream Git Size:** `56.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-10-03T16:58:08Z`
+- **Upstream Git Size:** `69.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T16:46:13Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Falmagne–Block–Marschak Random-Utility Characterization.
 
 ## Agent Commands

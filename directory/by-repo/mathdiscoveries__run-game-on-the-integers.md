@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `41272dc3afd53df1c8e6505dfac9d3e2dcaab483`
 - **Formal Proof Files:** `735` (out of `791` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__run-game-on-the-integers.jsonl.gz` (5.1 KB)
-- **Upstream Git Size:** `11.46 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `11.62 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T00:55:18Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A Card Game That Changes on the Integers: Monotonic Sequence Games on N and Z.
 

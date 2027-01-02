@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `f30a7d23ce6f9c3f0b7a92e2e2e57de68ba10f56`
 - **Formal Proof Files:** `11` (out of `82` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/conao3__rust-cljsound.jsonl.gz` (329 B)
-- **Upstream Git Size:** `1.61 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.61 MB` | **Stars:** `5` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T06:01:16Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

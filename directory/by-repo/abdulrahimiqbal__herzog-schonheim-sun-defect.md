@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `10` (out of `24` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/abdulrahimiqbal__herzog-schonheim-sun-defect.jsonl.gz` (337 B)
 - **Upstream Git Size:** `2.06 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T12:41:59Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-31T16:51:22Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Sun Defect Submultiplicativity, Non-Solvable Menon Engines, and the Herzog–Schönheim Conjecture.
 
 ## Agent Commands

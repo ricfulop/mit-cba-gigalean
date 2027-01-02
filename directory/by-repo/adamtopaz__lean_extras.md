@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `7` (out of `13` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/adamtopaz__lean_extras.jsonl.gz` (262 B)
 - **Upstream Git Size:** `32.0 KB` | **Stars:** `3` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.17.0-rc1` | **Last Pushed:** `2025-02-14T17:37:55Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.17.0-rc1` | **Last Pushed:** `2025-02-14T17:37:59Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

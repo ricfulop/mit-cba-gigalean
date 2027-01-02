@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `10` (out of `27` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alpalbayrak91-boop__erdos395-palomar.jsonl.gz` (283 B)
 - **Upstream Git Size:** `70.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-06T03:25:05Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2027-01-01T10:44:17Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem 395: Reverse Littlewood-Offord at Radius sqrt(2) and Sharpness.
 
 ## Agent Commands

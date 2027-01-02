@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7d6825918ac6378f8595cecd1612c5290cf0531d`
 - **Formal Proof Files:** `12` (out of `542` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hyperpolymath__jtv-lang.jsonl.gz` (333 B)
-- **Upstream Git Size:** `2.51 MB` | **Stars:** `3` | **License:** `MPL-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.12.0` | **Last Pushed:** `2026-12-30T00:49:10Z`
+- **Upstream Git Size:** `2.37 MB` | **Stars:** `3` | **License:** `MPL-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.12.0` | **Last Pushed:** `2027-01-02T03:30:18Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

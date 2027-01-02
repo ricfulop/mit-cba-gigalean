@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1b9a14cc24fdda13414ed4f7c8e903910b6158bb`
 - **Formal Proof Files:** `12` (out of `142` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/structural-explainability__se-identity-ops.jsonl.gz` (325 B)
-- **Upstream Git Size:** `887.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-29T23:12:49Z`
+- **Upstream Git Size:** `892.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-31T07:08:04Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

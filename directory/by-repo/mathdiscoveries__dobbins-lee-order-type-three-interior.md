@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `11ad435ff7de0286120fd9f29c9775c8c6d26313`
 - **Formal Proof Files:** `10` (out of `36` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__dobbins-lee-order-type-three-interior.jsonl.gz` (306 B)
-- **Upstream Git Size:** `131.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T14:35:42Z`
+- **Upstream Git Size:** `197.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-30T21:00:55Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Negative Resolution of Dobbins-Lee Question 4.5: A 12-Point Non-Realizable Simple Abstract Order Type with Exactly 3 Int.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `33528453c1441eab9bf841d78cf315a4cee20bd4`
 - **Formal Proof Files:** `14` (out of `37` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__indefinite-symmetric-rlct.jsonl.gz` (372 B)
-- **Upstream Git Size:** `351.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T13:14:26Z`
+- **Upstream Git Size:** `377.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-31T03:07:22Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Exact RLCT, Rank-Stratum Multiplicity, and Signature Transitions in Indefinite Symmetric Matrix Factorization.
 
 ## Agent Commands

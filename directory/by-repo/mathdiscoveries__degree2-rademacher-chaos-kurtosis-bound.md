@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/degree2-rademacher-chaos-kurtosis-bound
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `72843be1e69cd676c1ffa3d2a857250c70f75c0b`
-- **Formal Proof Files:** `11` (out of `34` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `601151d73d4ce2c650abc210c961d054c6c55e03`
+- **Formal Proof Files:** `11` (out of `37` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__degree2-rademacher-chaos-kurtosis-bound.jsonl.gz` (339 B)
-- **Upstream Git Size:** `1.46 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T13:30:31Z`
+- **Upstream Git Size:** `1.49 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T02:58:46Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Sharp (15n^2 - 63n + 68) / (n(n - 1)) Finite-Dimensional Kurtosis Bound for Degree-2 Rademacher Chaos.
 
 ## Agent Commands
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch mathdiscoveries/degree2-rademacher-chaos-kurto
 
 ## Sample Module Links (Pinned SHA)
 
-- `linear-representation`: [`Degree2RademacherChaos/MatrixBounds.lean`](https://github.com/mathdiscoveries/degree2-rademacher-chaos-kurtosis-bound/blob/72843be1e69cd676c1ffa3d2a857250c70f75c0b/Degree2RademacherChaos/MatrixBounds.lean)
-- `tensors-ml-gpu`: [`Challenge.lean`](https://github.com/mathdiscoveries/degree2-rademacher-chaos-kurtosis-bound/blob/72843be1e69cd676c1ffa3d2a857250c70f75c0b/Challenge.lean)
-- `tensors-ml-gpu`: [`Degree2RademacherChaos.lean`](https://github.com/mathdiscoveries/degree2-rademacher-chaos-kurtosis-bound/blob/72843be1e69cd676c1ffa3d2a857250c70f75c0b/Degree2RademacherChaos.lean)
-- `tensors-ml-gpu`: [`Degree2RademacherChaos/CubeOrthogonality.lean`](https://github.com/mathdiscoveries/degree2-rademacher-chaos-kurtosis-bound/blob/72843be1e69cd676c1ffa3d2a857250c70f75c0b/Degree2RademacherChaos/CubeOrthogonality.lean)
+- `linear-representation`: [`Degree2RademacherChaos/MatrixBounds.lean`](https://github.com/mathdiscoveries/degree2-rademacher-chaos-kurtosis-bound/blob/601151d73d4ce2c650abc210c961d054c6c55e03/Degree2RademacherChaos/MatrixBounds.lean)
+- `tensors-ml-gpu`: [`Challenge.lean`](https://github.com/mathdiscoveries/degree2-rademacher-chaos-kurtosis-bound/blob/601151d73d4ce2c650abc210c961d054c6c55e03/Challenge.lean)
+- `tensors-ml-gpu`: [`Degree2RademacherChaos.lean`](https://github.com/mathdiscoveries/degree2-rademacher-chaos-kurtosis-bound/blob/601151d73d4ce2c650abc210c961d054c6c55e03/Degree2RademacherChaos.lean)
+- `tensors-ml-gpu`: [`Degree2RademacherChaos/CubeOrthogonality.lean`](https://github.com/mathdiscoveries/degree2-rademacher-chaos-kurtosis-bound/blob/601151d73d4ce2c650abc210c961d054c6c55e03/Degree2RademacherChaos/CubeOrthogonality.lean)

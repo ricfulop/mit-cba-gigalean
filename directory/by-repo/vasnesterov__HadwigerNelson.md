@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `9` (out of `18` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/vasnesterov__HadwigerNelson.jsonl.gz` (294 B)
 - **Upstream Git Size:** `84.0 KB` | **Stars:** `9` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:nightly-2024-07-11` | **Last Pushed:** `2026-10-10T00:29:30Z`
+- **Lean Toolchain:** `leanprover/lean4:nightly-2024-07-11` | **Last Pushed:** `2024-09-02T06:19:22Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

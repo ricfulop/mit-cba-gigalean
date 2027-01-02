@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `0b2880fd940195e2d822cdfc1f4f63890c232aa4`
 - **Formal Proof Files:** `12` (out of `39` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/prove2me__prove2me_workspace.jsonl.gz` (425 B)
-- **Upstream Git Size:** `2.65 MB` | **Stars:** `125` | **License:** `Unknown`
+- **Upstream Git Size:** `2.66 MB` | **Stars:** `125` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T00:49:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

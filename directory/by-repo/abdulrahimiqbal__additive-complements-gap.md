@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `10` (out of `24` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/abdulrahimiqbal__additive-complements-gap.jsonl.gz` (324 B)
 - **Upstream Git Size:** `1.09 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T12:28:47Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-31T16:51:13Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Spectral Gap and Exact Structural Rigidity for Almost Perfect Additive Complements.
 
 ## Agent Commands

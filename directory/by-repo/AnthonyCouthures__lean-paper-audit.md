@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `2b8d9008cc3b688484549a9f977e3c95ba9753ac`
 - **Formal Proof Files:** `5` (out of `49` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AnthonyCouthures__lean-paper-audit.jsonl.gz` (263 B)
-- **Upstream Git Size:** `211.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `213.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T01:04:42Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
