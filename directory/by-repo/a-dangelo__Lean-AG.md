@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `3` (out of `44` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/a-dangelo__Lean-AG.jsonl.gz` (202 B)
 - **Upstream Git Size:** `717.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-01-19T20:37:56Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-11-25T09:23:03Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

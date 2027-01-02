@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `2` (out of `6` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pnwamk__lean4-assert-command.jsonl.gz` (171 B)
 - **Upstream Git Size:** `125.0 KB` | **Stars:** `10` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2023-09-18T16:08:22Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-02-06T18:01:54Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `11` (out of `186` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/paulcadman__flappy.jsonl.gz` (276 B)
 - **Upstream Git Size:** `2.34 MB` | **Stars:** `6` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-06-26T13:17:51Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-04-21T15:27:19Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

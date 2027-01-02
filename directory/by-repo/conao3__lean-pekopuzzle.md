@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `8f10522ab2696db43ff6558b4ba56b80c9a7fd62`
 - **Formal Proof Files:** `12` (out of `103` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/conao3__lean-pekopuzzle.jsonl.gz` (299 B)
-- **Upstream Git Size:** `11.81 MB` | **Stars:** `8` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `11.81 MB` | **Stars:** `9` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-29T01:17:06Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

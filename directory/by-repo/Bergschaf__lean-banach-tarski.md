@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `6` (out of `51` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Bergschaf__lean-banach-tarski.jsonl.gz` (242 B)
 - **Upstream Git Size:** `707.0 KB` | **Stars:** `6` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.25.0-rc2` | **Last Pushed:** `2025-12-05T11:02:49Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.25.0-rc2` | **Last Pushed:** `2026-12-04T10:00:03Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

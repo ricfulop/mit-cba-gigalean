@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e980372af40145f5c4f99be6bb3dbcc16e73350a`
 - **Formal Proof Files:** `12` (out of `40` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__hypercube-edge-bounds.jsonl.gz` (294 B)
-- **Upstream Git Size:** `274.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T16:14:09Z`
+- **Upstream Git Size:** `372.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-31T00:56:02Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Lower Bounds on Diameter-Preserving Spanning Subgraphs of the Hypercube.
 
 ## Agent Commands

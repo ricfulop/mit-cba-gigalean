@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `13` (out of `19` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jamesj64__lean-modal-logic.jsonl.gz` (323 B)
 - **Upstream Git Size:** `47.0 KB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.7.0-rc2` | **Last Pushed:** `2026-05-02T02:27:31Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.7.0-rc2` | **Last Pushed:** `2026-05-02T02:27:28Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

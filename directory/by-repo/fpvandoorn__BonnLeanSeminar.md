@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `7` (out of `13` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fpvandoorn__BonnLeanSeminar.jsonl.gz` (255 B)
 - **Upstream Git Size:** `49.0 KB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.13.0-rc3` | **Last Pushed:** `2025-07-21T15:45:10Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.13.0-rc3` | **Last Pushed:** `2025-07-21T15:45:13Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

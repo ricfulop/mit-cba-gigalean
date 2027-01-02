@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1134350391f51edde119b067497149c811cd71ed`
 - **Formal Proof Files:** `12` (out of `24` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/n1ghtr1der365__partitions_e3.jsonl.gz` (309 B)
-- **Upstream Git Size:** `203.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-26T12:15:58Z`
+- **Upstream Git Size:** `205.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2027-01-01T09:39:27Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Partitions and Elementary Symmetric Polynomials: o_3(n) >= d_3(n) (arXiv:2408.13346).
 
 ## Agent Commands

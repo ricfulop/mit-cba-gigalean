@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `cd797d21a74ca6f774fb6c13e32e5014046cc7a6`
 - **Formal Proof Files:** `18` (out of `46` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__moore-graph-57.jsonl.gz` (390 B)
-- **Upstream Git Size:** `1.94 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-01T00:23:49Z`
+- **Upstream Git Size:** `2.11 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T01:52:46Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Structural, Spectral, Imprimitivity, and Automorphism Obstructions for a Moore Graph of Degree 57.
 
 ## Agent Commands

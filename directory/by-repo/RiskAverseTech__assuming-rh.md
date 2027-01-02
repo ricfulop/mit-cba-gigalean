@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `96adafcc50da3ecdd19bdef8fae7fa7984a31500`
 - **Formal Proof Files:** `11` (out of `777` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/RiskAverseTech__assuming-rh.jsonl.gz` (288 B)
-- **Upstream Git Size:** `1.77 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T18:38:04Z`
+- **Upstream Git Size:** `1.82 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-30T02:11:33Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

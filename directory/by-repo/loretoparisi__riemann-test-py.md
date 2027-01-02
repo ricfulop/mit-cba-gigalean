@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8e0b610aba05371fac21536451255dca31da8ae0`
 - **Formal Proof Files:** `852` (out of `1,284` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/loretoparisi__riemann-test-py.jsonl.gz` (6.3 KB)
-- **Upstream Git Size:** `16.18 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T23:28:32Z`
+- **Upstream Git Size:** `16.73 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T05:20:41Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

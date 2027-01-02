@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `4` (out of `9` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AdrienChampion__loadTerms.lean.jsonl.gz` (196 B)
 - **Upstream Git Size:** `6.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `stable` | **Last Pushed:** `2023-12-12T10:21:07Z`
+- **Lean Toolchain:** `stable` | **Last Pushed:** `2026-11-08T21:47:19Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

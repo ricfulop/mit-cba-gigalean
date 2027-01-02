@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `7` (out of `13` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/arthurpaulino__viper.jsonl.gz` (239 B)
 - **Upstream Git Size:** `46.0 KB` | **Stars:** `11` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-06-22T20:55:56Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-11-25T13:51:18Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

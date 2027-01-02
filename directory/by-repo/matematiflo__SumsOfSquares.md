@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `11` (out of `92` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/matematiflo__SumsOfSquares.jsonl.gz` (269 B)
 - **Upstream Git Size:** `24.75 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.10.0-rc2` | **Last Pushed:** `2025-10-24T15:57:11Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.10.0-rc2` | **Last Pushed:** `2025-10-24T15:57:07Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

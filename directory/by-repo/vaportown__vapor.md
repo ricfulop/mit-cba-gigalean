@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/vaportown/vapor
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ee41947802b3c807c9046e9c21ba7502503afeef`
-- **Formal Proof Files:** `8` (out of `1,541` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `6a487a6bc0aa953dfaf8cfd647f23f4cb33ba095`
+- **Formal Proof Files:** `8` (out of `1,560` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/vaportown__vapor.jsonl.gz` (246 B)
-- **Upstream Git Size:** `44.95 MB` | **Stars:** `31` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2027-01-02T00:35:52Z`
+- **Upstream Git Size:** `45.64 MB` | **Stars:** `31` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2027-01-02T06:01:12Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch vaportown/vapor --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`proofs/Main.lean`](https://github.com/vaportown/vapor/blob/ee41947802b3c807c9046e9c21ba7502503afeef/proofs/Main.lean)
-- `formalized-papers-general`: [`proofs/VaporProofs.lean`](https://github.com/vaportown/vapor/blob/ee41947802b3c807c9046e9c21ba7502503afeef/proofs/VaporProofs.lean)
-- `formalized-papers-general`: [`proofs/VaporProofs/Audit.lean`](https://github.com/vaportown/vapor/blob/ee41947802b3c807c9046e9c21ba7502503afeef/proofs/VaporProofs/Audit.lean)
+- `formalized-papers-general`: [`proofs/Main.lean`](https://github.com/vaportown/vapor/blob/6a487a6bc0aa953dfaf8cfd647f23f4cb33ba095/proofs/Main.lean)
+- `formalized-papers-general`: [`proofs/VaporProofs.lean`](https://github.com/vaportown/vapor/blob/6a487a6bc0aa953dfaf8cfd647f23f4cb33ba095/proofs/VaporProofs.lean)
+- `formalized-papers-general`: [`proofs/VaporProofs/Audit.lean`](https://github.com/vaportown/vapor/blob/6a487a6bc0aa953dfaf8cfd647f23f4cb33ba095/proofs/VaporProofs/Audit.lean)

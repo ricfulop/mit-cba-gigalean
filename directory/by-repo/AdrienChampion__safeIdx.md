@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `11` (out of `17` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AdrienChampion__safeIdx.jsonl.gz` (268 B)
 - **Upstream Git Size:** `71.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2025-11-30T09:53:05Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2025-11-30T09:53:02Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `9` (out of `13` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nomeata__lean4-memo-nat.jsonl.gz` (232 B)
 - **Upstream Git Size:** `35.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.2.0-rc3` | **Last Pushed:** `2025-01-24T13:45:41Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.2.0-rc3` | **Last Pushed:** `2024-01-05T16:19:34Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

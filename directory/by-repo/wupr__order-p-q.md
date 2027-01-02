@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `9` (out of `16` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/wupr__order-p-q.jsonl.gz` (271 B)
 - **Upstream Git Size:** `68.0 KB` | **Stars:** `6` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.15.0` | **Last Pushed:** `2026-05-18T15:03:28Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.15.0` | **Last Pushed:** `2026-01-19T21:24:35Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

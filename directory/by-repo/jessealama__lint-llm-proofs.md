@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `13` (out of `20` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jessealama__lint-llm-proofs.jsonl.gz` (321 B)
 - **Upstream Git Size:** `33.0 KB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `2026-02-19T20:23:20Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `2026-01-08T13:37:29Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

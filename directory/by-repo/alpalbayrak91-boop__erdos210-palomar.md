@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `13` (out of `30` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alpalbayrak91-boop__erdos210-palomar.jsonl.gz` (315 B)
 - **Upstream Git Size:** `99.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-08T21:13:01Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2027-01-01T21:50:46Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem 210: Kelly-Moser 3n/7 Ordinary-Line Bound, Divergence, Linear Growth, and f(7) = 3.
 
 ## Agent Commands

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `6` (out of `13` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/T-Brick__Numbers.jsonl.gz` (215 B)
 - **Upstream Git Size:** `100.0 KB` | **Stars:** `5` | **License:** `GPL-3.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-02T18:03:44Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-12T00:12:13Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

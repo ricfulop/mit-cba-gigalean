@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `7` (out of `35` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alok__HexLuthor.jsonl.gz` (219 B)
 - **Upstream Git Size:** `374.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.26.0-rc2` | **Last Pushed:** `2025-12-22T07:52:50Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.26.0-rc2` | **Last Pushed:** `2026-12-02T06:40:18Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

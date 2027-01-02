@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `5` (out of `10` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jtristan__lffi.jsonl.gz` (217 B)
 - **Upstream Git Size:** `28.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.10.0-rc2` | **Last Pushed:** `2024-07-16T15:31:16Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.10.0-rc2` | **Last Pushed:** `2024-07-16T15:31:20Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `766ee09b7db39078ef8397dd09eb18767256358c`
 - **Formal Proof Files:** `3` (out of `387` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mvsoliveira__SNpy.jsonl.gz` (220 B)
-- **Upstream Git Size:** `119.11 MB` | **Stars:** `0` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T19:12:05Z`
+- **Upstream Git Size:** `119.12 MB` | **Stars:** `0` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T02:17:16Z`
 - **Notes:** Auto-discovered from arXiv:2612.27521 — A three-comparator step for selection networks and the optimality of the median networks on 10, 11 and 12 inputs
 
 ## Agent Commands

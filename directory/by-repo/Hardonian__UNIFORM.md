@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Hardonian/UNIFORM
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d925d63de2cd1495063e4a0beade6e3ed83c48a9`
-- **Formal Proof Files:** `149` (out of `514` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `fa5358a37d8a1e4b38988b96bdc09abb42b9f5fe`
+- **Formal Proof Files:** `149` (out of `525` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Hardonian__UNIFORM.jsonl.gz` (1.9 KB)
-- **Upstream Git Size:** `3.24 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T00:34:27Z`
+- **Upstream Git Size:** `3.46 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T04:25:10Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch Hardonian/UNIFORM --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/Uniform.lean`](https://github.com/Hardonian/UNIFORM/blob/d925d63de2cd1495063e4a0beade6e3ed83c48a9/lean/Uniform.lean)
-- `tactics-meta-infrastructure`: [`lean/Uniform/AdversarialCandidate46876.lean`](https://github.com/Hardonian/UNIFORM/blob/d925d63de2cd1495063e4a0beade6e3ed83c48a9/lean/Uniform/AdversarialCandidate46876.lean)
-- `tactics-meta-infrastructure`: [`lean/Uniform/Audit/Interface.lean`](https://github.com/Hardonian/UNIFORM/blob/d925d63de2cd1495063e4a0beade6e3ed83c48a9/lean/Uniform/Audit/Interface.lean)
+- `tactics-meta-infrastructure`: [`lean/Uniform.lean`](https://github.com/Hardonian/UNIFORM/blob/fa5358a37d8a1e4b38988b96bdc09abb42b9f5fe/lean/Uniform.lean)
+- `tactics-meta-infrastructure`: [`lean/Uniform/AdversarialCandidate46876.lean`](https://github.com/Hardonian/UNIFORM/blob/fa5358a37d8a1e4b38988b96bdc09abb42b9f5fe/lean/Uniform/AdversarialCandidate46876.lean)
+- `tactics-meta-infrastructure`: [`lean/Uniform/Audit/Interface.lean`](https://github.com/Hardonian/UNIFORM/blob/fa5358a37d8a1e4b38988b96bdc09abb42b9f5fe/lean/Uniform/Audit/Interface.lean)

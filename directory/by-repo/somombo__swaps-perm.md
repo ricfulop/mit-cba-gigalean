@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `3` (out of `9` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/somombo__swaps-perm.jsonl.gz` (177 B)
 - **Upstream Git Size:** `14.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.7.0` | **Last Pushed:** `2024-05-11T20:30:18Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.7.0` | **Last Pushed:** `2024-05-28T19:00:41Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

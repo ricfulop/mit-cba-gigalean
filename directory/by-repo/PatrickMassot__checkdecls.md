@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `2` (out of `6` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/PatrickMassot__checkdecls.jsonl.gz` (168 B)
 - **Upstream Git Size:** `16.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.18.0` | **Last Pushed:** `2025-04-02T19:25:52Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.18.0` | **Last Pushed:** `2025-04-07T01:45:07Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

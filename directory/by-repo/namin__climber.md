@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `14` (out of `21` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/namin__climber.jsonl.gz` (292 B)
 - **Upstream Git Size:** `66.0 KB` | **Stars:** `3` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-06-19T04:38:07Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-06-19T04:38:04Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

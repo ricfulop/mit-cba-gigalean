@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `6` (out of `14` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/0art0__kimina.jsonl.gz` (211 B)
 - **Upstream Git Size:** `44.0 KB` | **Stars:** `10` | **License:** `GPL-3.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.18.0` | **Last Pushed:** `2025-05-02T07:03:08Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.18.0` | **Last Pushed:** `2026-12-22T19:32:28Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

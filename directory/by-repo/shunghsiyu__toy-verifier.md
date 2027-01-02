@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `9` (out of `16` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/shunghsiyu__toy-verifier.jsonl.gz` (251 B)
 - **Upstream Git Size:** `36.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.25.0` | **Last Pushed:** `2026-02-01T16:30:32Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.25.0` | **Last Pushed:** `2025-12-05T06:20:51Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

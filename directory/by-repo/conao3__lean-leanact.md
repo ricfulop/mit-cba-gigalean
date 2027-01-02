@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `b3450ca5926e9c47dd4f5f427021638d5de9ef14`
 - **Formal Proof Files:** `10` (out of `50` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/conao3__lean-leanact.jsonl.gz` (276 B)
-- **Upstream Git Size:** `482.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-28T10:45:26Z`
+- **Upstream Git Size:** `2.07 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-30T02:57:12Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

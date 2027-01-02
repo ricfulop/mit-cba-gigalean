@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `071cea8863a98b3718bf8596c19afc237542cf72`
 - **Formal Proof Files:** `16` (out of `685` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/taut-lang__kova.jsonl.gz` (409 B)
-- **Upstream Git Size:** `8.69 MB` | **Stars:** `2` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-29T22:17:01Z`
+- **Upstream Git Size:** `10.21 MB` | **Stars:** `2` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-31T12:20:23Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

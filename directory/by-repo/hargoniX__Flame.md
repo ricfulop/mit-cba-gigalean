@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `6` (out of `11` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hargoniX__Flame.jsonl.gz` (219 B)
 - **Upstream Git Size:** `198.0 KB` | **Stars:** `10` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:nightly-2023-02-12` | **Last Pushed:** `2023-05-11T20:19:32Z`
+- **Lean Toolchain:** `leanprover/lean4:nightly-2023-02-12` | **Last Pushed:** `2025-10-09T22:40:16Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

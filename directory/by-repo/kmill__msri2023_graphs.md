@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `9` (out of `16` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kmill__msri2023_graphs.jsonl.gz` (271 B)
 - **Upstream Git Size:** `131.0 KB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:nightly-2023-06-10` | **Last Pushed:** `2026-07-11T06:42:40Z`
+- **Lean Toolchain:** `leanprover/lean4:nightly-2023-06-10` | **Last Pushed:** `2023-07-07T06:41:36Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

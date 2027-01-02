@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `4` (out of `14` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/etheorem__LeanSha256.jsonl.gz` (203 B)
 - **Upstream Git Size:** `617.0 KB` | **Stars:** `5` | **License:** `LGPL-3.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-11-25T08:37:48Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-11T05:25:16Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

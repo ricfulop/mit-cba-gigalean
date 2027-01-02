@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3447f7e65c48e687ccc71a0dcb8ff8ef76236f86`
 - **Formal Proof Files:** `13` (out of `22` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__hex-matrix-mathlib.jsonl.gz` (297 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `213.0 KB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-17T18:20:17Z`
 - **Notes:** Transitive Lake/submodule dependency discovered via AnabLab/section-conjecture.
 
 ## Agent Commands

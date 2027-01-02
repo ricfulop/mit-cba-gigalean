@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `7` (out of `13` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/keilambda__ttfpi.jsonl.gz` (238 B)
 - **Upstream Git Size:** `240.0 KB` | **Stars:** `9` | **License:** `BSD-3-Clause`
-- **Lean Toolchain:** `leanprover/lean4:v4.13.0` | **Last Pushed:** `2025-08-26T04:05:40Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.13.0` | **Last Pushed:** `2026-07-14T01:52:37Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

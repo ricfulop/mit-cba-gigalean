@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `9` (out of `14` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Izzimach__EffSpec-lean.jsonl.gz` (249 B)
 - **Upstream Git Size:** `23.0 KB` | **Stars:** `12` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.3.0` | **Last Pushed:** `2026-07-11T23:23:47Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.3.0` | **Last Pushed:** `2024-02-18T16:34:31Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `7` (out of `52` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/riccardobrasca__Numbers.jsonl.gz` (222 B)
 - **Upstream Git Size:** `1.86 MB` | **Stars:** `13` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-07-21T09:09:56Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-07-21T09:11:04Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `afc3568c2494cb54202baacd28e6bdfab34ebd27`
 - **Formal Proof Files:** `12` (out of `21` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kim-em__lean-zip-common.jsonl.gz` (307 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `47.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-19T02:13:15Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

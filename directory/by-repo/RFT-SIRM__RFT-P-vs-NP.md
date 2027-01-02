@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c2420af9e31aad038bd4b9e4221f8a1ce357a3cb`
 - **Formal Proof Files:** `11` (out of `46` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/RFT-SIRM__RFT-P-vs-NP.jsonl.gz` (303 B)
-- **Upstream Git Size:** `4.85 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-29T23:13:20Z`
+- **Upstream Git Size:** `8.08 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-01T14:08:52Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

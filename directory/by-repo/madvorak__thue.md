@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `14` (out of `18` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/madvorak__thue.jsonl.gz` (336 B)
 - **Upstream Git Size:** `68.0 KB` | **Stars:** `2` | **License:** `BSD-2-Clause`
-- **Lean Toolchain:** `leanprover/lean4:nightly-2023-07-12` | **Last Pushed:** `2024-10-21T09:40:40Z`
+- **Lean Toolchain:** `leanprover/lean4:nightly-2023-07-12` | **Last Pushed:** `2023-09-27T11:01:46Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

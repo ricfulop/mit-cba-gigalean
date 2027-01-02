@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `6` (out of `11` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/frenzymath__metalib.jsonl.gz` (217 B)
 - **Upstream Git Size:** `15.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-04-10T07:50:27Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-08-14T13:26:01Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

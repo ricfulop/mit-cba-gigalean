@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `7` (out of `16` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/linhaowei1__sum-diff-proof.jsonl.gz` (257 B)
 - **Upstream Git Size:** `448.0 KB` | **Stars:** `17` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.1` | **Last Pushed:** `2026-07-30T01:21:38Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.1` | **Last Pushed:** `2026-11-30T12:57:48Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

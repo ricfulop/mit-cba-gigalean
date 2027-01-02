@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `49b0682fb8bfa70e83a10bf52c5a1b1523a42c21`
 - **Formal Proof Files:** `13` (out of `229` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/obartra__proof-reducer.jsonl.gz` (361 B)
-- **Upstream Git Size:** `135.90 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-30T00:36:29Z`
+- **Upstream Git Size:** `141.70 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-31T16:23:16Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

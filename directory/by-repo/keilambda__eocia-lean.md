@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `11` (out of `15` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/keilambda__eocia-lean.jsonl.gz` (266 B)
 - **Upstream Git Size:** `102.0 KB` | **Stars:** `6` | **License:** `BSD-3-Clause`
-- **Lean Toolchain:** `leanprover/lean4:4.16.0-rc2` | **Last Pushed:** `2026-12-26T10:00:54Z`
+- **Lean Toolchain:** `leanprover/lean4:4.16.0-rc2` | **Last Pushed:** `2025-01-20T03:15:46Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

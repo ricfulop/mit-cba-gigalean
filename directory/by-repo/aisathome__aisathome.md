@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `4be784ebdcbe54c5ec8dfecd9521650dd5946bef`
 - **Formal Proof Files:** `1` (out of `1,148` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/aisathome__aisathome.jsonl.gz` (165 B)
-- **Upstream Git Size:** `14.94 MB` | **Stars:** `10` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `14.89 MB` | **Stars:** `10` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-02T01:14:05Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

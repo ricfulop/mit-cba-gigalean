@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `13` (out of `33` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Deducteam__lean2dk.jsonl.gz` (302 B)
 - **Upstream Git Size:** `217.0 KB` | **Stars:** `13` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.22.0-rc4` | **Last Pushed:** `2026-11-24T09:40:25Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.22.0-rc4` | **Last Pushed:** `2026-06-15T15:35:07Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

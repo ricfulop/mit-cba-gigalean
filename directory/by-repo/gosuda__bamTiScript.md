@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `12` (out of `1,718` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gosuda__bamTiScript.jsonl.gz` (309 B)
 - **Upstream Git Size:** `33.88 MB` | **Stars:** `6` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T13:12:09Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-01T10:25:17Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

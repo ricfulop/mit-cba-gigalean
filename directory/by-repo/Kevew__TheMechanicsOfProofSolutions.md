@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `395094e2c99464c9e4efe113f3d13f7b4665375f`
 - **Formal Proof Files:** `33` (out of `38` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Kevew__TheMechanicsOfProofSolutions.jsonl.gz` (406 B)
-- **Upstream Git Size:** `58.0 KB` | **Stars:** `3` | **License:** `MIT`
+- **Upstream Git Size:** `58.0 KB` | **Stars:** `2` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.16.0-rc1` | **Last Pushed:** `2025-06-05T00:57:22Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 

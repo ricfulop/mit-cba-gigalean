@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `5` (out of `14` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/girving__bottcher.jsonl.gz` (205 B)
 - **Upstream Git Size:** `54.0 KB` | **Stars:** `6` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-29T03:07:08Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-30T16:06:49Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

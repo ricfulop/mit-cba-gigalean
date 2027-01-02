@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `12` (out of `19` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TristanCacqueray__advent-of-lean.jsonl.gz` (267 B)
 - **Upstream Git Size:** `31.0 KB` | **Stars:** `5` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.3.0` | **Last Pushed:** `2026-06-24T00:04:31Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.3.0` | **Last Pushed:** `2023-12-08T19:26:43Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

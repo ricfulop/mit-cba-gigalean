@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `436f240ef863ce651e888e5aba061b31f7b95645`
 - **Formal Proof Files:** `12` (out of `404` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/s-JoL__FlashProve-Serve.jsonl.gz` (314 B)
-- **Upstream Git Size:** `466.27 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-28T13:16:36Z`
+- **Upstream Git Size:** `466.28 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-30T17:32:58Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

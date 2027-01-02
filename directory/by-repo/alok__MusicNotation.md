@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `7` (out of `19` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alok__MusicNotation.jsonl.gz` (229 B)
 - **Upstream Git Size:** `27.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4-nightly:nightly-2025-03-30` | **Last Pushed:** `2026-01-02T00:04:20Z`
+- **Lean Toolchain:** `leanprover/lean4-nightly:nightly-2025-03-30` | **Last Pushed:** `2026-12-02T06:39:33Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

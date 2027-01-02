@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `23ce2446c34d72656515890cb99656d6d7788754`
 - **Formal Proof Files:** `6` (out of `55` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/vitaut__zmij.jsonl.gz` (202 B)
-- **Upstream Git Size:** `4.27 MB` | **Stars:** `486` | **License:** `MIT`
+- **Upstream Git Size:** `3.96 MB` | **Stars:** `486` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T01:02:20Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

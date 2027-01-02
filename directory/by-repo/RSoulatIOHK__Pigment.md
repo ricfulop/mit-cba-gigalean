@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `6` (out of `13` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/RSoulatIOHK__Pigment.jsonl.gz` (219 B)
 - **Upstream Git Size:** `15.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `2026-01-29T11:11:40Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `2026-01-29T20:21:21Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `2` (out of `10` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Julian__generatingfunctionology.lean.jsonl.gz` (183 B)
 - **Upstream Git Size:** `43.0 KB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.14.0-rc2` | **Last Pushed:** `2024-11-08T01:12:07Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.14.0-rc2` | **Last Pushed:** `2025-10-24T16:13:31Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

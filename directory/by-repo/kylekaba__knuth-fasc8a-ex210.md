@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `6` (out of `57` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kylekaba__knuth-fasc8a-ex210.jsonl.gz` (252 B)
 - **Upstream Git Size:** `20.89 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-07-06T15:30:56Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-07-07T16:39:43Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

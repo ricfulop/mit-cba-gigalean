@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `10` (out of `26` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/zblore__kochen-specker-lean.jsonl.gz` (286 B)
 - **Upstream Git Size:** `43.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-11-25T13:41:12Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-11-24T12:57:29Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

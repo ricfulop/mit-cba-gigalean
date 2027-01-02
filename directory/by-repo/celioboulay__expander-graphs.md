@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `7` (out of `32` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/celioboulay__expander-graphs.jsonl.gz` (229 B)
 - **Upstream Git Size:** `90.0 KB` | **Stars:** `6` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0-rc1` | **Last Pushed:** `2026-09-06T15:18:59Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0-rc1` | **Last Pushed:** `2026-09-06T15:19:03Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

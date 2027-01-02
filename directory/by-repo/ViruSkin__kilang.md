@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ViruSkin/kilang
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f1ebe12c357534cb014f1c13133e8d7506298df2`
-- **Formal Proof Files:** `114` (out of `241` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `91ef8f9eb5dbc79baf1cf3965ed2895999c1424e`
+- **Formal Proof Files:** `114` (out of `243` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ViruSkin__kilang.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `6.06 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T00:52:17Z`
+- **Upstream Git Size:** `6.47 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T04:30:49Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch ViruSkin/kilang --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`proof/Ki.lean`](https://github.com/ViruSkin/kilang/blob/f1ebe12c357534cb014f1c13133e8d7506298df2/proof/Ki.lean)
-- `computer-science-verification`: [`proof/Ki/Check.lean`](https://github.com/ViruSkin/kilang/blob/f1ebe12c357534cb014f1c13133e8d7506298df2/proof/Ki/Check.lean)
-- `computer-science-verification`: [`proof/Ki/Code/Arm.lean`](https://github.com/ViruSkin/kilang/blob/f1ebe12c357534cb014f1c13133e8d7506298df2/proof/Ki/Code/Arm.lean)
+- `computer-science-verification`: [`proof/Ki.lean`](https://github.com/ViruSkin/kilang/blob/91ef8f9eb5dbc79baf1cf3965ed2895999c1424e/proof/Ki.lean)
+- `computer-science-verification`: [`proof/Ki/Check.lean`](https://github.com/ViruSkin/kilang/blob/91ef8f9eb5dbc79baf1cf3965ed2895999c1424e/proof/Ki/Check.lean)
+- `computer-science-verification`: [`proof/Ki/Code/Arm.lean`](https://github.com/ViruSkin/kilang/blob/91ef8f9eb5dbc79baf1cf3965ed2895999c1424e/proof/Ki/Code/Arm.lean)

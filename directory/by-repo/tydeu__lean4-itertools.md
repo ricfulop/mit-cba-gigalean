@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `8` (out of `14` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tydeu__lean4-itertools.jsonl.gz` (254 B)
 - **Upstream Git Size:** `13.0 KB` | **Stars:** `15` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:4.3.0` | **Last Pushed:** `2023-12-10T21:24:22Z`
+- **Lean Toolchain:** `leanprover/lean4:4.3.0` | **Last Pushed:** `2026-04-01T08:42:46Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

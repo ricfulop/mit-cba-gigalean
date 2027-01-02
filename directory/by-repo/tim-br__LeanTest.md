@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `9` (out of `17` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tim-br__LeanTest.jsonl.gz` (276 B)
 - **Upstream Git Size:** `24.0 KB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.25.2` | **Last Pushed:** `2026-07-24T13:58:49Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.25.2` | **Last Pushed:** `2026-01-03T16:47:44Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

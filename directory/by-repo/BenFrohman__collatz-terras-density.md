@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `8` (out of `45` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BenFrohman__collatz-terras-density.jsonl.gz` (251 B)
 - **Upstream Git Size:** `162.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-29T05:50:49Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2027-01-01T07:15:05Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

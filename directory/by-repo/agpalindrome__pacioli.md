@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `6` (out of `35` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/agpalindrome__pacioli.jsonl.gz` (227 B)
 - **Upstream Git Size:** `136.0 KB` | **Stars:** `7` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-08-20T03:12:22Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-11-17T19:38:41Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

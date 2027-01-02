@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `13` (out of `25` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Shreyas4991__DGAlgorithms.jsonl.gz` (360 B)
 - **Upstream Git Size:** `303.0 KB` | **Stars:** `7` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-08-10T15:25:58Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-07-01T21:47:01Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

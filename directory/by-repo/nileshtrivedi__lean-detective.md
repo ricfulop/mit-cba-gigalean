@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `6` (out of `13` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nileshtrivedi__lean-detective.jsonl.gz` (224 B)
 - **Upstream Git Size:** `11.0 KB` | **Stars:** `10` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-05-21T05:28:23Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-11-17T15:27:26Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `12` (out of `32` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ianchan16384-ship-it__PalomarLeanKrzyz.jsonl.gz` (330 B)
 - **Upstream Git Size:** `817.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-12T19:48:59Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2027-01-01T16:13:27Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A Proof of the Krzyz conjecture's coefficient bound.
 
 ## Agent Commands

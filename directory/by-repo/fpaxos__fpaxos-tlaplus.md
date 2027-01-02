@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ca5e524b7942c8d5db2cb713e8c9b68ddd049e47`
 - **Formal Proof Files:** `3` (out of `22` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fpaxos__fpaxos-tlaplus.jsonl.gz` (176 B)
-- **Upstream Git Size:** `68.0 KB` | **Stars:** `45` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `68.0 KB` | **Stars:** `46` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-10-14T09:30:13Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

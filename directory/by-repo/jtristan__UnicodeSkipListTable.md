@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `11` (out of `15` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jtristan__UnicodeSkipListTable.jsonl.gz` (290 B)
 - **Upstream Git Size:** `27.0 KB` | **Stars:** `6` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.10.0-rc2` | **Last Pushed:** `2024-07-29T20:47:01Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.10.0-rc2` | **Last Pushed:** `2024-07-26T16:30:21Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

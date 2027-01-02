@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/PolloXDDD/linear-pequalnp-finder
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f9f639c8529256f51c14f5cd4382657b14bf46eb`
+- **Pinned Commit (`main`):** `9876991e5dc49fda6aee832731abcfb23e16a831`
 - **Formal Proof Files:** `5` (out of `36` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/PolloXDDD__linear-pequalnp-finder.jsonl.gz` (227 B)
 - **Upstream Git Size:** `344.84 MB` | **Stars:** `1` | **License:** `Unknown`
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch PolloXDDD/linear-pequalnp-finder --dest .cache
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`Checker.lean`](https://github.com/PolloXDDD/linear-pequalnp-finder/blob/f9f639c8529256f51c14f5cd4382657b14bf46eb/Checker.lean)
-- `formalized-papers-general`: [`Explorer.lean`](https://github.com/PolloXDDD/linear-pequalnp-finder/blob/f9f639c8529256f51c14f5cd4382657b14bf46eb/Explorer.lean)
-- `formalized-papers-general`: [`Model.lean`](https://github.com/PolloXDDD/linear-pequalnp-finder/blob/f9f639c8529256f51c14f5cd4382657b14bf46eb/Model.lean)
+- `formalized-papers-general`: [`Checker.lean`](https://github.com/PolloXDDD/linear-pequalnp-finder/blob/9876991e5dc49fda6aee832731abcfb23e16a831/Checker.lean)
+- `formalized-papers-general`: [`Explorer.lean`](https://github.com/PolloXDDD/linear-pequalnp-finder/blob/9876991e5dc49fda6aee832731abcfb23e16a831/Explorer.lean)
+- `formalized-papers-general`: [`Model.lean`](https://github.com/PolloXDDD/linear-pequalnp-finder/blob/9876991e5dc49fda6aee832731abcfb23e16a831/Model.lean)

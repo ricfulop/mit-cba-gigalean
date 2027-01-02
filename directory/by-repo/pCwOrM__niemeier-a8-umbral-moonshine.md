@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `1` (out of `30` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pCwOrM__niemeier-a8-umbral-moonshine.jsonl.gz` (163 B)
 - **Upstream Git Size:** `1.87 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.21.0` | **Last Pushed:** `2027-01-01T21:45:11Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.21.0` | **Last Pushed:** `2027-01-02T01:29:30Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

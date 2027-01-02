@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `9` (out of `15` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/madvorak__vcsp.jsonl.gz` (272 B)
 - **Upstream Git Size:** `1.17 MB` | **Stars:** `10` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.18.0` | **Last Pushed:** `2026-05-19T09:11:51Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.18.0` | **Last Pushed:** `2026-02-26T12:41:17Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
