@@ -1,564 +1,658 @@
 {
   "is_baseline": false,
-  "checked_at_utc": "2027-01-02T07:37:50Z",
-  "lean4_files_delta": 518482,
-  "grand_total_delta": 518482,
-  "repos_delta": 277,
-  "papers_delta": 65,
+  "checked_at_utc": "2027-01-02T08:48:18Z",
+  "lean4_files_delta": 657517,
+  "grand_total_delta": 657517,
+  "repos_delta": 483,
+  "papers_delta": 43,
   "megatheorem_decl_delta": 0,
   "megatheorem_corollary_delta": 0,
   "added_repos": [
-    "1theone1-web/AXIOM",
-    "2048g1780029441554576/groups-of-order-2048",
-    "4waan/Wide-Trail-formal-verification",
-    "7pocheR/Pierce-Birkhoff",
-    "8b-is/claimshift",
+    "123ljh0bot/Dittert_Conjecture_in_Dimension_4",
+    "6functors/RigidLocalSystems",
+    "AEjonanonymous/Beal-Conjecture",
+    "AEjonanonymous/Hodge-Conjecture",
+    "AEjonanonymous/Hyperspherical-Proximity-Soundness",
+    "AEjonanonymous/Navier-Stokes",
+    "AEjonanonymous/Orbit-Sum-Origami",
+    "AEjonanonymous/Riemann-Minimal-Entropy-Collapse",
+    "AEjonanonymous/The-Ghost-In-Yalls-Machine",
+    "AEjonanonymous/Union-Closed-Sets-Conjecture",
+    "AFK-surf/erlean",
+    "AIQ-Kitware/aiq-dkps-formalization",
+    "ANR-FALSE/PadicAnalysis",
     "ANRGUSC/restless-matchings",
-    "ARA-Labs/Lara",
-    "Accident-Master/FisherLab",
-    "Achxy/k-17-124",
-    "ActiveInferenceInstitute/FEP_Evolution",
-    "Agience/entroptics-mass-gap",
-    "Alex-Sanchez-666/singular-monge-ampere-lean",
-    "Amey-Thakur/SAIR-LEAN-KERNEL-CHALLENGE",
-    "AnonymousSubmit-6kcy3dfe9/CryptoFrontierAtlas",
-    "Antoine2718/LeanTorch-Cert",
-    "AtomGraph/First-Principles-of-the-Web",
-    "AxiomMath/BerkovichUncu",
-    "AxiomMath/HJO",
-    "BasisResearch/lean.rs",
-    "BenFrohman/EllipticCurve_y2_x3_x2_12",
-    "BenFrohman/Test-Practice-Repo",
-    "BenFrohman/four-frontiers-boundary-markers",
-    "BenFrohman/frohmanian-symplectic-tether-may-form",
-    "BenFrohman/frohmanian-tether-verified",
-    "BenFrohman/metriplectic-world-model",
-    "BenFrohman/periodic-navier-stokes-smooth-uniqueness",
-    "BenFrohman/tether-scaling-grid-lean",
-    "BorisTheBrave/invsqrt",
-    "CaptainSude/Liouville-Goldbach-Multiples-of-Four",
-    "CaptainSude/normality-of-prime-gap-constant",
-    "ChanYuxu/domain-theory-book-formalization",
-    "ChaseFranz/trading-places",
-    "CogniPilot/gnc_lean",
-    "CogniPilot/rumoca_lean",
+    "Alektronnik/M4TH",
+    "AlexeyMilovanov/LogicKolmogorov",
+    "AlexeyMilovanov/lean-keccak-unrolled",
+    "Anchen-AI4Math/prove2me_workspace",
+    "Athan13/formal-godel",
+    "AxiomMath/QBinomialTrace",
+    "AxiomMath/QSeriesLib",
+    "AxiomMath/RogersRamanujan-artifacts",
+    "AxiomMath/andrews_dhar_problem",
+    "AxiomMath/paucity",
+    "BGray-wrl/superperm6",
+    "BLL4/RamseyB8B10",
+    "BOLT-Association/b017",
+    "Barnadrot/CRRG",
+    "BhorisDhanjal/KeplersLawsLean",
+    "BobDyLean/bobdylean-paper-artifact",
+    "BrownCS1715/fpv2026",
+    "BuildCoherence/axiom-lib",
+    "CaptainSude/erdos-borwein-disjunctivity",
+    "Carson-9/QuantSem",
     "Craciun-Alexandru/CL-proofs",
-    "DannyExperiments/a211420-fixed-divisor",
-    "Deicyde/alternating-analytic-counterexample",
+    "CuteSurtr/Iwasawa_Decomposition",
+    "DLorell/stoch_to_det",
+    "DamienHarry/entanglement-without-a-maximum",
+    "DaviRain-Su/ProofForge",
+    "DavidFox998/beal-conjecture",
+    "DeASI-INTERFACE/QTI-token",
+    "DeASI-INTERFACE/x402-solana-extension",
+    "Deicyde/QFT",
+    "Deicyde/hartshorne",
+    "Deicyde/wikifunctions",
+    "Dharmavati213/SlopdeGeometrieAlgebrique",
     "Dicoangelo/seamforge",
     "DirectedPolymerLEAN/DirectedPolymer-SHF-KPZ-Lean",
     "DirectedPolymerLEAN/Full-Path-Overlap-Lean",
+    "DomTheDeveloper/math",
+    "DongzheZheng/Kiraly-Tanigawa-Body-Pin-Rigidity-Conjecture",
+    "DrMurphyIsIn/Arda",
+    "Dragonfly323/Y323LeanProject",
+    "Dronmong/Formalizing-Pick-s-Theorem-in-Lean",
     "Droptops/sharper-block-permutation-codes",
-    "EngineeringSoftware/mgql",
-    "ErVinuelas/AeneasArklib",
-    "FormalizedFormalLogic/goodstein-independence",
-    "FujiHaruka/lean2js",
-    "Giulio2002/fv-ai-collections",
-    "GreyStaw/collatz-plunge-ballot",
-    "Hilbert-beinghappy/lean-descriptive-set-theory",
-    "HuanHuanHuanFFF/lean-math-lab",
+    "EgoFakeFantasy/IBLP-Wellfoundedness",
+    "Entkenntnis/tiny-grind",
+    "Eval-stack/siam-06-006",
+    "Eval-stack/the-average-in-devos-ordered-label-conjecture",
+    "FabioArnez/sigreg-vfe-correspondence-lean",
+    "FormalFrontier/general-linear-groups",
+    "FragileTech/hypostructure",
+    "G-course/char-p-NAhodge-formalization",
+    "GZGavinZhao/LeanMenhir",
+    "GhostDriftTheory/adic-lean-proof-replay",
+    "Ghostintheshell-iuseArchbtw/-CRT-Theta-Lifts-and-Toric-Resolvents-for-Cyclotomic-Mock-Theta-Values",
+    "Ghostintheshell-iuseArchbtw/A-Cyclotomic-Quadrichotomy-for-Ramanujan-s-Mock-Theta-Functions",
+    "Gitbert33/schulze-voting-lean",
+    "Grativy6/PAL-Lean-Audit",
+    "HZDF-2026/cdd-kakeya-lean4",
+    "Hanziwww/erdos260",
+    "Haptism89/medvedev-lean",
+    "HuangLinBUPT/ckks-noise-lean-model",
+    "Hydrodynamical/Vlasov_Meanfield_Formalization",
     "Inaccessible-Aleph/erdos-245-freiman-proofs",
-    "Infinitespacemechanic/WaterSheet.lean",
+    "Infinitespacemechanic/3-is-magic",
+    "Infinitespacemechanic/3-machine",
+    "Infinitespacemechanic/AsymmetricalScience",
+    "Infinitespacemechanic/Finescaling",
+    "Infinitespacemechanic/One",
+    "Infinitespacemechanic/Pi-project",
+    "Infinitespacemechanic/Plasmapower",
+    "Infinitespacemechanic/The-illusion-of-symetry-",
+    "Infinitespacemechanic/UPT",
+    "Infinitespacemechanic/Zero",
     "IniquitousAi/lean-proofs",
-    "JarodAlper/stacks-and-moduli",
-    "JokerXin2025/ProofScript",
-    "KristjanSolvi/quaternary-legendre-pairs",
-    "Layr-Labs/sig.golf",
-    "LeanEconomics/EconomicGrowth",
+    "JamesLee-Jones/specref",
+    "JamesSquires0/Abramsky_Coecke_Lean",
+    "JeremyKalfus/AutoMath",
+    "JesseComer/whiel",
+    "JokerXin2025/Proof-Script.Demo20260901",
+    "JoshuaAN/one-fast-two-slow-conjecture",
+    "Julian-Kuelshammer/IntroductionUppsala2026",
+    "KeShih/coupling-independence-implies-zero-freeness",
+    "KitaKen1/fernandes-conjecture-1-lean",
+    "KitaKen1/jacobian-conjecture-counterexample-lean",
+    "KitaKen1/lean-eval-conway-schneeberger-fifteen",
+    "KitaKen1/mo507128-lean",
+    "KosmoNexus/KTLean",
+    "Kripner/ProofNet",
+    "Layr-Labs/sig.golf-dev",
+    "Lean4CStheory/Lean4CStheory-Exercises",
+    "LeanEconomics/InternationalEconomics",
+    "LeanLoad/ElfLoader",
+    "LehengChen/PoincareConjecture",
+    "LimitEpsilon/IMP.lean",
     "LinKunJun/BitScale",
     "LinKunJun/KleinSwap",
-    "LoiaLabsLLC/LoiaLabsLLC.github.io",
-    "MechMath/IMO2026",
-    "MechMath/MechGeoBench",
-    "Mira-acc/cvp",
-    "Misaka10862/K124-Lean",
-    "Nimblesite/perception",
+    "LogicEnj/lean4_verification_pipeline",
+    "LorenzoLuccioli/qtLearning",
+    "LumaKernel/lean4-arrows-impossibility",
+    "M1ngXU/PL-Accelerated-Nesterov-Lean",
+    "MColbrook/Pompeiu_Schiffer",
+    "MERCorg/merc-verified",
+    "Mal-Pat/Go-Lean",
+    "MassimoMarruso/MV-Algebras",
+    "MaxWellApexLab/OrdinalAnalysis",
+    "MechMath/MechMath-v1",
+    "Meowcolm024/Pizza",
+    "Meowcolm024/optparse-lean",
+    "MerLeanProver/ACMaxConjecture",
+    "MichaelStollBayreuth/EllipticCurves",
+    "MichaelStollBayreuth/QuadraticIterates",
+    "Millennights/quantum-computing-in-Lean4",
+    "MingchenXia/pshd-lean",
+    "Mintpath/kw-games-lean",
+    "Mnehmos/mathcorpus",
+    "MoL-Lean-Club/BML",
+    "MrBrain295/AperiodicMonotile",
+    "Mrc-Smn/QWF_lean",
+    "Mshazavr/lean_rag_demo",
+    "MurphyHoops/UEOT",
+    "N0zoM1z0/touhou-formal",
+    "NYULean26/NYULean26.github.io",
+    "NethermindEth/LeanZKCircuit",
+    "Neuron-Group/LeanTopology",
+    "New-Beginning-Universe-Research-Group/CSQIT",
     "Njakasoa/finite-causal-lab",
-    "OathTech/lean-ux-proto",
-    "OctantFoundry/erdos-931-lean",
-    "PierreSenellart/result-graph",
-    "Plonky3/Plonky3-lean",
+    "Notoh/quasiborelspace-lean",
+    "NyxFoundation/cl-asm",
+    "NyxFoundation/consensus-sim",
+    "NyxFoundation/eth-total-supply-safety",
+    "NyxFoundation/leanSSZ",
+    "NyxFoundation/simplex-fv",
+    "Oringa/graffiti-counterexamples",
+    "Oxelra-AI/Qiushi-Engine-Matmul-Research",
+    "Parthkh28/lean4-workshop",
+    "Paul-Passeron/LeanExprEvaluator",
+    "PeterQJD/AbstractAlgebraGame",
+    "Pinnacle-Quantum-Group/FTC",
+    "Polarnova/FABL",
+    "QuantumTradingInfinity/x402-ethereum-extension",
+    "QuantumTradingInfinity/x402-zksync-extension",
+    "QuanyuTang-alt/connected-ds-lower-bound-lean",
+    "Qulinecier/KS_SAT",
+    "RCMBF/Horizontal-Compression",
+    "RFT-SIRM/Evgeny-Theorem",
+    "RFT-SIRM/Phi-Genesis",
     "RWTHAnalysisApplications/PhaseRetrieval",
-    "RuochengYan20/A273568-Lean",
-    "SIDECHANNEL1/birkin",
-    "SalienceCassandra/palomar-elastic-cube-9",
-    "SalienceCassandra/palomar-elastic-downgrading",
-    "SecPriv/leandy",
-    "Shuvomoy/AutoOPT",
-    "Sodelin/Research-Commons",
+    "RemyDegenne/e-values",
+    "RemyDegenne/meaning-graph",
+    "RileyBetts/erdos-straus",
+    "RobinPetit/CaroWeiType",
+    "RuifengCao/sofa-formal",
+    "SEIL-ISR/rcllean",
+    "SHoltzen/lean-sf",
+    "SNAPKITTYWEST/axiom-kernel",
+    "SNAPKITTYWEST/sedona-spine",
+    "SaiCharanMarrivada/Reintroduction-to-proofs",
+    "SakuraEntropia/Googology-Lean",
+    "SamuelSchlesinger/tcp-lean",
+    "Sapientropic/H0mework",
+    "Seasawher/ConcreteSemantics.lean",
+    "Seasawher/ToySat.lean",
+    "SentinelOps-CI/runtime-safety-kernels",
+    "Sequential-Intelligence-Lab/MathlibLemma",
+    "SkidanovAlex/leaneval-deepseek",
+    "Skyelabz210/qmnf-lean-coq-security-proofs",
+    "Stavan-Jain/lean-exercises",
     "StevenRayan/HitchinLanglands",
-    "StochasticHeatEquation/geometric-criterion-for-pathwise-uniqueness-lean",
-    "Stratum-Research-Group/Post-Millennium.Problems",
-    "Timeroot/lean-mumi",
-    "TomasOrtega/CapacityAtlas",
-    "Varifold-Lab/LeanMFG",
-    "Vedwan/EconLib",
+    "SurmountSystems/beastdb",
+    "Timeroot/InverseGaloisProblem",
+    "UCLA-StarAI/ddnnf-negation",
+    "Vilin97/homotopy-groups-lean",
     "VladimirDav/efx-po-personalized",
-    "Vvauted/Complexity",
+    "YanbiaoLab/Order5-Austin-Law-Proofs",
     "YangQ411/polar-volumes-lean",
-    "a9lim/blam",
-    "acemoglu/crans-4tas-dichotomy-lean4",
-    "acemoglu/dhtt-tricategories-lean4",
-    "aidanmaney/ramify-lean4",
-    "akkeshavan/lean4-tutorial",
-    "alerad/alpoge-lean",
-    "alislille/alemetria-cicalese-rossi",
-    "alozanoroble/godel-ontological-lean",
-    "altyni86/ten-proofs",
+    "adas1236/KaltonPeck",
+    "affine-plank/theorem-3-planks-on-triangle",
+    "aguevara22/gluon-knot-lean",
+    "aimir/erdos-128-sparse-halves",
+    "aisknab/pnp",
+    "alexanderlhicks/lean-eq-rust",
+    "alik-eth/lean-longfellow",
+    "allenhaozhu/LTFP-Lean",
+    "alok/LeanDataStructures",
+    "alok/freerange-lean",
+    "alpalbayrak91-boop/erdos283-alekseyev-palomar",
     "amacgregor/lean-payroll-ca",
-    "andregrahl/leanplan",
-    "anish-lakkapragada/bbfm-conjectures",
     "antonlipin96/compactness-resolvability",
-    "aouxwoux/lean64",
-    "asymmetric-research/lean-mlir",
-    "ayhon/wander",
-    "b-wagn/fv-pq-da",
-    "baragona/loom",
+    "arterialist/proofs",
+    "ayrtonporto/taller_lean_nodo_serrano",
+    "azolotko/ihex",
+    "bbeatrix/unit-distance-graph-independence-ratio",
+    "benkeks/eq-checking-abstract-interpretation-lean",
+    "benreynwar/silean",
+    "bharathsrivats/fisher-lorentz-formalization",
+    "bhatti/automated-reasoning",
+    "bio-ontology-research-group/lean-sroiq-sdd",
+    "bjbraams/lean-DLMF",
+    "bjoernkjoshanssen/actlib",
+    "bmorphism/paraoptic",
+    "bokuweb/lawean",
+    "boonsuan/queens",
+    "bpfverif/ebpf-domains-intersection",
+    "bridgekat/tracker",
+    "bsubercaseaux/HighSchoolAlgebraSAT",
+    "buare/CubeToSU3Lean_QCDDynamics",
     "buildoak/gaussian-moat-cuda",
-    "cbnnexus/bibd-block-size-eight-higher-index-lean",
-    "cbnnexus/dbibd-block-size-seven-index-one-lean",
-    "cbnnexus/self-orthogonal-latin-squares-symmetric-mate-lean",
-    "chansuke/pathos",
-    "clambro/erdos-270-transcendence",
-    "colsephiroth/leanlean",
-    "corykacal/All-Potential-Puzzles",
-    "cristianoc/ohearn-riecke-full-abstraction-lean",
-    "danlyng/Econlib",
-    "danrobinson/evm-interaction",
-    "davidwilliam/proof_forge",
-    "dbsanfte/RiemannGaussian",
-    "dollspace-gay/polisci",
-    "domino14/zeta5",
-    "dpwoodru/general-courtade-kumar-lean",
-    "dualverse-ai/station_data_v2",
-    "edemaine/lean-trominoes",
-    "edemaine/mean",
-    "ehsanmok/blog",
-    "elefthei/lean-wsln",
+    "cavit99/hadwiger-k7",
+    "chakrit/kue",
+    "chen1088/dict_lean",
+    "ckkogler/odlyzko-poonen-lean",
+    "conjectures-io/conjectures-tasks",
+    "corvidagent/math",
+    "cryspen/rust-core-models",
+    "cub-fp-2026/student",
+    "daizisheng/erdos-786",
+    "danbri/diddums",
+    "danbri/factoidal-core",
+    "danromik/zeta5-irrationality",
+    "davorrunje/neural-network-proofs",
+    "dawidmtrela-dotcom/GerverSofaLean",
+    "dhsorens/riscv-decomp",
+    "dicipler-pixel/what-russell-saw-lean",
+    "dltdojo/rp2350-yi26",
+    "dolev765/Formalized-in-Lean-Every-Affine-Scheme-as-an-Affine-Linear-Section-of-a-Smooth-Nilpotent-Orbit-",
+    "duckki/chebyshev-ephemeris",
+    "dvanhorn/verified-compiler-notes",
+    "dylgre/gaussian-product-inequality",
+    "dzoba/venn17",
+    "eigenergy/quantum-power-flow-limits",
+    "eigensoup/pftop",
     "elegancemath/spectrum-lean",
-    "emap-lean/book",
-    "emberian/dragons-net",
-    "endomorphosis/ipfs_accelerate_py",
+    "elmismisimoxhunca/YangMillsCathedral",
+    "empath-nirvana/borrow-core",
     "ensual/math",
-    "esploro-group/carveout",
-    "evand/square-packing",
-    "flamingoponderado/stateless-pancaketh",
-    "floatshadow/ai4math26",
-    "franklinbaldo/leandro",
-    "frenzymath/LaverTable",
-    "gersh/leancompcert",
-    "gersh/ternary-goldbach-lean",
-    "gexahedron/faithful-unit-distance-lean",
-    "ghuntley/hegel-lean",
-    "gleaner-project/gleaner",
-    "gotrevor/tao-collatz",
-    "guanyangwang/ktv-swap-lean",
-    "hanzoai/proofs",
-    "hardekbc/cs292-lean",
-    "helix-aero/proj-rs",
-    "higher-category-formalization/higher-algebra",
-    "hlxr89/SemantEq",
+    "enuminous/Monlithic_EFMW_102_Lean4",
+    "epfl-lara/AutoformalizedProjects",
+    "ept/lean-datalog",
+    "erenyenigul/fhe-playground",
+    "eth-act/clifv",
+    "eth-act/zisk-fv",
+    "evaristebernhard/Stokes",
+    "factoreminv/bdc",
+    "falseywinchnet/zeta",
+    "fcescob/bf-c20",
+    "fradamt/verified-fast-confirmation",
+    "gamayos/finite-ring-space",
+    "gedankenadvancedconcepts/Topos-Quantum-Gravity",
+    "gersh/attested-compute",
+    "gihanmarasingha/mth2010_2026_27",
+    "gleachkr/Quip",
+    "gopalkgoel/sparse-majority-dynamics-lean",
+    "halfblood12312300-cell/logarithmic-morris-lean",
+    "heartpunk/lean-otel",
+    "henryrobbins/formulation-bench",
     "hlzonWang/autoquant-lics27",
-    "huanglibo389/bandelt-dress-quartet-lean",
-    "hustrenfei/FR_Collatz",
-    "huwngtran/thomson-n7-lean",
-    "hyperpolymath/ideas-to-alphas",
-    "ilovemiku520/futago-carbon-check",
-    "imbrem/nucleus",
+    "hobby-eng/mhfe-spec",
+    "hongjin-he/erdos-lean",
+    "hongseok-yang/neural-combinatorics",
+    "hxrdxkxvxd/octonion-rank",
+    "i2y/connect-lean",
+    "idolum-ai/riemann-venue",
+    "imathwy/check_recall_tag",
+    "imbrem/thesis",
+    "intgrah/domain-semantics-lean",
     "ipodlipnova/nonlinear-saddle-lean",
-    "isobe-tech/lean4-handbook-code",
-    "j2d9w5xtjn-png/GrothendieckRankP2",
+    "isnowx17/Lean4-Riemann-Axiomatic-Framework",
+    "itakura-hidetoshi/4d-mass-gap",
     "janhubicka/lean-boring-milliken",
+    "janmasrovira/lean-lens",
     "jason003355/LeanSprint",
     "jbaggett/bounded-compositions-lean",
+    "jeremydigard/spectral_max_plus",
+    "jessealama/flops2026",
+    "jianhaoma/gd-lower-bound-lean",
+    "jihadalaasmi-svg/AlAsmi-Zeta-Theorem",
+    "jihadalaasmi-svg/CPU-Consciousness",
+    "jihadalaasmi-svg/Cinematic-Pixel-Universe",
+    "jinzi-2026/vibe-math",
     "jjjhenriksen/interactive-proof",
-    "johnjanik/M23",
-    "kent-tokyo/harumi",
-    "kz99/rs-ld-mca",
-    "ledger/ledger-semantics",
-    "leodemoura/Marktoberdorf2026",
-    "levkropp/peanlib",
-    "lihuanlz/Neither-substitutable-for-the-other",
-    "lintonde/Lean-Proof-Narrator",
-    "litlfred/mathlib4",
-    "liuhua3251/green-89-majority-lower-bound",
+    "jlebar/superperm7-ge-5898",
+    "joachimneu/distinct-reciprocal-subset-sums",
+    "joelriou/excision",
+    "joulook/Mazurkiewicz",
+    "jrcjrcc/skills",
+    "jstoobysmith/Thomson-N-8-Warrant",
+    "jt496/Sophie",
+    "junk-values/junk-value-linter",
+    "junwei-lu/Komlos",
+    "junwenwaynepeng/Cryptography",
+    "junwenwaynepeng/LinearAlgebra",
+    "jzuiddam/matrix-mult-exponent",
+    "kaplan196883/QIQT-H",
+    "keithadler/xlsx-lean",
+    "kimihiro64/bombieri-vinogradov",
+    "kkytola/FormalMathIntro2026",
+    "kmrasmussen/leanix",
+    "koly777/GeometricGroupTheoryLean",
+    "kondylidou/Krympa",
+    "kondylidou/Taelja",
+    "korrektness/kotlin-uniqueness",
+    "koteitan/bms-elem-pattern",
+    "kotobami/oeis-a374140-lean",
+    "ktynski/ParsimoniousFlow",
+    "kuyanov/lemmatheca",
+    "l-whitfield/LiesTheorem",
+    "larsbx/usul-al-fiqh-deontic-circuits",
+    "lean-ja/lean-problems",
+    "lean-statistics/linear-model-lean",
+    "lean-summer-research/finalized",
+    "lean-summer-research/lean-semigroup",
+    "leanprover/fplll",
+    "leanprover/hex-gfq-field",
+    "leanprover/lp-verify",
+    "leanprover/vetss2025",
+    "leansolving/lrat-catcher",
+    "leansolving/pb-catcher",
+    "leodemoura/Commute",
     "liuhua3251/green-90-construction",
-    "liuhua3251/green-90-obstruction",
-    "lixiang90/chen_theorem",
-    "lixiang90/smallgroups",
-    "ljaniec/verified-agentic-lean4-workshop",
+    "liuyao12/computable-analysis",
+    "lixiang90/math-challenge-millennium",
+    "lixiang90/p3group",
+    "lluiseriksson/lean-2d-yang-mills",
+    "loamjad/lean-geometric-group-theory",
     "lobpcg/math",
-    "logos-42/Hibs-Physics",
-    "luisagreda-aidev/pwtp",
-    "lukasliehr/Grad-Conjecture",
-    "madvorak/lean4-soundness",
-    "maitria-coalition/qtsl",
-    "marcusm117/ProofNet-Verified",
-    "marpaia/grn-lean",
-    "math-ai-org/IMO2026",
-    "math-fournity/ZFC-Failure",
-    "mathzhuonichi/blowup_density",
-    "matt4tch/drp-spring-2026",
-    "mattrobball/cubic-fourfold",
-    "meelgroup/arlib",
-    "meta-introspector/aok",
-    "microsoft/FrodoKEM_on_Rust",
-    "midas-intelligence/IMO2026",
-    "mindofcharles/Van-Aubel-Extensions",
-    "moritzbrantner/formal-logos",
-    "mrsoarer-rgb/c37a-deg19-transitive-lean4",
-    "mrsoarer-rgb/c4c-behrend-lean4",
-    "mrsoarer-rgb/erdos-1111",
-    "mrsoarer-rgb/erdos-142-4c",
-    "mrsoarer-rgb/erdos1111-odd-girth7-lean4",
-    "muzafferkal/circuitprover-sv",
-    "nate-math/paper-a306211",
-    "ndpvt-web/claude-dag-skill",
-    "nocompiler-dev/h5i-app-bench",
-    "ofirpress/sqleanite",
+    "logical-intelligence/CertiPlonk",
+    "logical-intelligence/LeanCollisionRank",
+    "lpw25/modality-inference",
+    "lsmeng/liouville-sign-patterns",
+    "lukasliehr/Energy-Minimization-8-Points",
+    "luxiant/crisis_framework",
+    "mariainesdff/HassePrinciple",
+    "markusdemedeiros/agar",
+    "markusdemedeiros/coqdep_graph",
+    "marsxiang5902/semi-streaming-matching-lean",
+    "math-xmum/MathBazaar",
+    "mathlib-initiative/aftk",
+    "matteonerini/formalizing-analog-computing",
+    "matthunz/clean",
+    "mattrobball/HodgeConjecture",
+    "mattrobball/lean-stan",
+    "maxinelevesque/sdd-lean",
+    "mbty-hi/combinatorial_species",
+    "meishijin10086/jsp-000496-lean",
+    "mepuka/foldlab",
+    "metareflection/dolev-yao",
+    "michel-steuwer/microlegg",
+    "milostatarevic/ramsey-increment-theorem",
+    "minustwo/chanlun",
+    "mjpreigh/lean-pbn",
+    "mjschwenne/pollux",
+    "mlinegar/FormalProbability",
+    "mmcqinyong-github/STOG-lean4-v2",
+    "mniip/aoc2024",
+    "mripr-institute/intrinsic-uniqueness-reconstruction",
+    "mrmartin/On-Formally-Undecidable-Propositions-of-NP",
+    "mrvanish97/archiscript",
+    "namin/lean-eureka",
+    "namin/lean-loeb",
+    "ndbroadbent/lean_experiment",
+    "nfurfaro/lean-evm",
+    "nick-kuhn/erdos-619",
+    "nimarasekh/Formalization-SoSe26",
+    "niotie/logique-preuve-assistee",
+    "nitromannitol/Lattice-Probability",
+    "nitromannitol/Manhattan-Transience",
+    "norbsvr/BrauerInduction",
+    "noumenal-ai/audit-compression-progress",
+    "ohno/hello-lean",
+    "okezue/DirectedEnvelopes",
     "openmaterials-ai/openmaterials-ai",
-    "optpku/ReasLib",
-    "pandaman64/CCtx",
-    "paulbutcher/lean-routing",
-    "paulbutcher/lean-telemetry",
-    "paulbutcher/leanpostgres",
-    "pelicanhere/LeanReach",
-    "pengzhang91/generation-in-the-limit-lib",
-    "pengzhang91/learn-to-lean",
-    "philnguyen/lean-compose-ui",
-    "philnguyen/lean-sdl3",
-    "pmaronow/sk-4-5-palomar",
-    "pokrc/jsp_claim",
-    "powdr-labs/evm-semantics",
-    "powdr-labs/yul-compiler",
-    "powdr-labs/yul-semantics",
-    "pramaana-labs/imo2026-lean",
-    "qft98romanov-hash/burnside-191",
-    "randogelist/ISING_CRITICALITY",
-    "randogelist/Methboke",
-    "randynlinda4ever-dot/homogeneous-profile-geometry",
-    "rfielding/leanFM",
-    "rinard/Axon",
-    "rinard/Nexis",
-    "rishigajjala/erdos-796-lean",
-    "rolottr/mathoverflow-506281-primitive-weird-cube",
-    "rolottr/mathoverflow-506664-cantor-circle",
-    "runtimeverification/kernel-rust-verification-spike",
-    "saltiniroberto/decoupled-consensus-lean",
-    "saltiniroberto/lean-sts",
+    "osiire/tsunagi",
+    "oskar2517/spl-compiler-lean",
+    "pachterlab/P_2026_2",
+    "pachterlab/P_2026_Bandelt-Dress",
+    "paradigma-inc/xi-log-concavity-lean",
+    "partylikeits1983/veiled-flock",
+    "paulbutcher/lean-authentication",
+    "paulbutcher/lean-html",
+    "paulbutcher/lean-htmx",
+    "paulbutcher/lean-llmclient",
+    "paulbutcher/lean-mcp",
+    "paulbutcher/lean-middleware",
+    "paulbutcher/lean-todomvc",
+    "paulbutcher/lean-webapp",
+    "pauldavidrowe/OrderTheory",
+    "pb64-lean/pg-lean",
+    "pdelabraserrano/vamos-like-matroids",
+    "pepamontero/tfg-topologia-lean4",
+    "peter941221/Connes-Weil-RH-Lean",
+    "phasetr/lattice-system",
+    "phiferd/lean-assurance-lab",
+    "phystools/ChronoLogic",
+    "pitmonticone/Kourovka",
+    "pmatos/z3-to-lean",
+    "pointlander/lemma",
+    "powdr-labs/eip8200-challenges",
+    "pranavramesh2003/CS_Exebit_Lean_Workshop",
+    "predictable-machines/meirei",
+    "primaryhosting/zeta-two-thirds-verification",
+    "privatedick/evoecos-formal",
+    "pudumagico/LeanASP",
+    "pure-algebra/lean4-whatwg",
+    "pxwu24/superadditivity-of-classical-communication",
+    "pyxis-roc/fp-decision-tree-lean",
+    "qualgebra/LDatalog",
+    "qucker135/Lean_Game_Server_answers",
+    "ramlaf/lean-LieGroups",
+    "raymyers/verified-coding-agent-lean",
+    "reggaesharkk/physics-v1-dynamical-sector",
+    "reggi/text-caret-behavior-specification",
+    "reilabs/freigen",
+    "reinerp/luffs",
+    "rfranquiz/Mini-curso_Lean_UFLA_2026",
+    "rinard/AxonTestAndRepair",
+    "rioffe/gpu-quicksort-revisited",
+    "riyazahuja/proofTrees",
+    "rn9801/strong-coupling-lattice-yang-mills",
+    "robert-samal/lean-class",
+    "robertylewis/aub-guest-lecture",
+    "rodrigogribeiro/pcc116-2024-1",
+    "roos-j/lean-in-lowell",
+    "rootkiller6788/mini-abstract-algebra-galois",
+    "runbikeswim/lean-numerals",
+    "runtimeverification/kernel-c-to-rust-spike",
+    "ruobingzuo66/NSPI",
+    "rvazdev-ex/quartet_distance_bandelt_dress",
+    "ryanncode/nf-sketches",
+    "s-taiga/reference-manual-ja",
+    "sadasant/organon",
     "samuelBB/MRCN_lean",
-    "satnam6502/escher-fish",
-    "savarin/NLA-SP-08-rank-two-spread-maximizers",
-    "scorpsj77/ResourceAwareLean",
+    "samyama-ai/gw-speed-certificate",
+    "sashakolpakov/StickNumbers",
+    "saviorand/lean-compose",
+    "scholzhannah/Geometry",
+    "secondcart/Robo_wayaku",
+    "septract/adler-proofs",
+    "septract/claudes-cycles-lean",
+    "seqra/formal-spec",
     "serggasp/ring-csp",
-    "sheilman77/one_third_two_thirds_formalv2",
-    "shmcg/lifting",
+    "shakkiturtana/Formalised-Paris-Harrington",
+    "shawnjason/Hamiltonian-Microscope",
+    "shawnjason/Recursive-Language",
+    "shnarazk/DDiL",
+    "shnarazk/LubySequence",
+    "shnarazk/lean4-winnow",
+    "shosonoda/pontryagin",
+    "sidprasad/spytial-lean-formalization",
     "simeonhellerman1-coder/emb-formal-verification",
-    "sorrachai/FAA2026",
-    "sragavan99/lean-ePrint-2026-1591-refutation",
-    "startigerjln/CenterforTopologicalPhysics",
-    "strata-org/Strata-Solidity",
-    "sxtj/troth",
-    "tadamcz/koethe",
-    "tejasvi/surface-code-threshold-bounds",
-    "themakinaci/math-physics",
-    "theoriclabs/leanapi",
-    "thiagopatzdorf/james-theorems",
-    "timfewi/jit-blood",
+    "skyguy-me/EE546_EC_GN_FP",
+    "slashbade/pointless_scheme",
+    "slavanaprienko/influence-sensitivity",
+    "slink/LeanLevy",
+    "smccolm/Lean",
+    "tadamcz/crouzeix",
+    "testimonyproject/testimony",
+    "theoriclabs/t-grad",
+    "thinkthoughts/general-divisor-theorem",
+    "thinkthoughts/lean-gioia",
+    "thinkthoughts/lean-perovskite",
+    "tobias-sproete-ai/limex",
     "tokengr1nder/Erdos1218",
-    "twinantney/ACI",
-    "typednotes/lode",
+    "tunnellm/lean-ieee754",
     "umdsid/collatz-paper2-lean",
-    "urikol/QuantumOptimization",
-    "user470750/lexgen",
-    "weiyangzen/raisin",
-    "wkshum/ProbabilityTheory",
-    "x1xhlol/collatz-two-coordinate-obstruction",
-    "xgenereux/certifying-lmfdb-data",
-    "xiyan-621/triadic-threshold",
-    "xukai92/mcmc-lean",
-    "yidiq7/ProbMethodCombinatorics",
-    "yiwenxx/ai4math-coursework-pathweaver",
-    "yongkahfai/lean-classical-number-theory",
-    "zhouxiangxin1998/GapEntropy",
-    "zkcompiler/zkc",
-    "zksecurity/caliper",
-    "zksecurity/clean-orchard",
-    "zksecurity/just-lean"
+    "velvetmonkey/crdt-lean",
+    "vfukala/matmul-tensor-rank-lb",
+    "willmfeldman/parabolic-basic-theory",
+    "wvhulle/heron",
+    "xaviercallens/AutoevolveAI",
+    "yawara/odd-order-submission",
+    "yuanchenyang/nonconvex_sos_landscape"
   ],
   "updated_repos": [
     {
-      "repo": "0thernes/unsolved-problems-mega-atlas",
-      "prev_sha": "bf7cb96916",
-      "curr_sha": "6e2fa89257",
+      "repo": "0thernes/unsolved-mathematics",
+      "prev_sha": "11b412d252",
+      "curr_sha": "2ca435eeb7",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:22:15Z"
-    },
-    {
-      "repo": "1-13rm0d/sublemma",
-      "prev_sha": "83080f5a68",
-      "curr_sha": "cafb28924b",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T02:04:26Z"
+      "pushed_at": "2027-01-02T07:44:45Z"
     },
     {
       "repo": "1337isnot1337/bsd-further",
-      "prev_sha": "1b85127efa",
-      "curr_sha": "8100d0a705",
+      "prev_sha": "8100d0a705",
+      "curr_sha": "2e55989462",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T04:25:44Z"
+      "pushed_at": "2027-01-02T07:35:29Z"
     },
     {
       "repo": "1337isnot1337/solved-conjectures",
-      "prev_sha": "97c834940b",
-      "curr_sha": "b0ba12ca7c",
-      "file_delta": 160,
-      "pushed_at": "2027-01-02T06:20:14Z"
+      "prev_sha": "b0ba12ca7c",
+      "curr_sha": "7154fc12ea",
+      "file_delta": 76,
+      "pushed_at": "2027-01-02T07:19:24Z"
     },
     {
       "repo": "6/clank-lab",
-      "prev_sha": "1c6bddfff7",
-      "curr_sha": "a90398b4f8",
-      "file_delta": 82,
+      "prev_sha": "a90398b4f8",
+      "curr_sha": "1bfeb167ae",
+      "file_delta": 233,
       "pushed_at": "2027-01-02T05:40:12Z"
     },
     {
       "repo": "73is37backwards/loose-ends",
-      "prev_sha": "ca89043962",
-      "curr_sha": "0d4a3524d9",
-      "file_delta": 66,
-      "pushed_at": "2027-01-02T06:38:24Z"
+      "prev_sha": "4e242eba9f",
+      "curr_sha": "f534eeb6c5",
+      "file_delta": 6,
+      "pushed_at": "2027-01-02T07:16:08Z"
     },
     {
       "repo": "9vhwud-max/ternary-double-covers",
-      "prev_sha": "a9b4e4a175",
+      "prev_sha": "0a83cc5393",
       "curr_sha": "59b35e4818",
-      "file_delta": 886,
-      "pushed_at": "2027-01-02T06:56:19Z"
+      "file_delta": 248,
+      "pushed_at": "2027-01-02T07:25:58Z"
     },
     {
       "repo": "AFK-surf/beamc",
-      "prev_sha": "46bf78edcb",
-      "curr_sha": "0c0ccf3585",
-      "file_delta": 9,
-      "pushed_at": "2027-01-02T06:58:59Z"
+      "prev_sha": "0c0ccf3585",
+      "curr_sha": "0206266d8b",
+      "file_delta": 0,
+      "pushed_at": "2027-01-02T07:54:20Z"
     },
     {
-      "repo": "AHMADALIPARR/sovereign-finance",
-      "prev_sha": "03b49174e9",
-      "curr_sha": "a58f8caecb",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T04:20:22Z"
-    },
-    {
-      "repo": "ActiveInferenceInstitute/fep_formal",
-      "prev_sha": "f01baca56e",
-      "curr_sha": "fb395fc4c3",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T05:57:06Z"
+      "repo": "AnabLab/section-conjecture",
+      "prev_sha": "01923e9363",
+      "curr_sha": "a919203740",
+      "file_delta": 2,
+      "pushed_at": "2027-01-02T07:39:27Z"
     },
     {
       "repo": "AndrewVSutherland2/FLTspeedrun",
-      "prev_sha": "29df55633c",
-      "curr_sha": "7eae8990df",
-      "file_delta": 4,
+      "prev_sha": "7eae8990df",
+      "curr_sha": "14ae8134ad",
+      "file_delta": 0,
       "pushed_at": "2027-01-02T05:14:11Z"
     },
     {
-      "repo": "Appozai/Graph-Pebbling",
-      "prev_sha": "834ba55588",
-      "curr_sha": "ff4b74333a",
+      "repo": "BoringQuantSystems/nanobook",
+      "prev_sha": "93cadbb223",
+      "curr_sha": "37846b5368",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T03:09:29Z"
-    },
-    {
-      "repo": "AxelHu/math-research",
-      "prev_sha": "03cdba074c",
-      "curr_sha": "de090d0e4f",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T04:15:55Z"
-    },
-    {
-      "repo": "BIOSxDELIRIUM/records-and-proofs",
-      "prev_sha": "b97e37f596",
-      "curr_sha": "4d0ca101f8",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T04:03:30Z"
-    },
-    {
-      "repo": "BenFrohman/hodge-diagnostic",
-      "prev_sha": "365a4a86b9",
-      "curr_sha": "ec6b07494f",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T03:15:27Z"
-    },
-    {
-      "repo": "BenFrohman/periodic-ns-classical-continuation",
-      "prev_sha": "93b3d8222c",
-      "curr_sha": "a266df8e50",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T03:51:54Z"
-    },
-    {
-      "repo": "BenFrohman/r3-biot-savart-stream",
-      "prev_sha": "f6a9021400",
-      "curr_sha": "c1ff6059b9",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T05:08:23Z"
+      "pushed_at": "2027-01-01T18:58:48Z"
     },
     {
       "repo": "BoundlessResearch/OpenProblems",
-      "prev_sha": "b9703ba597",
-      "curr_sha": "b1a8fe3c5b",
-      "file_delta": 10,
-      "pushed_at": "2027-01-02T06:53:41Z"
+      "prev_sha": "983f7a8b18",
+      "curr_sha": "8b990a46df",
+      "file_delta": 0,
+      "pushed_at": "2027-01-02T07:49:46Z"
     },
     {
       "repo": "BrennanRPope/reality-check",
-      "prev_sha": "2b8009845e",
+      "prev_sha": "49233fcd28",
       "curr_sha": "895afd47c7",
-      "file_delta": -2,
+      "file_delta": -10,
       "pushed_at": "2027-01-02T06:56:14Z"
     },
     {
       "repo": "BrennanRPope/root-composition",
-      "prev_sha": "572caa6ed3",
-      "curr_sha": "3609991409",
-      "file_delta": 19,
-      "pushed_at": "2027-01-02T06:52:14Z"
+      "prev_sha": "547d74e9ba",
+      "curr_sha": "c87b1be60b",
+      "file_delta": 17,
+      "pushed_at": "2027-01-02T07:43:21Z"
     },
     {
       "repo": "Broyojo/python-formalization",
-      "prev_sha": "1ef8fc59a8",
+      "prev_sha": "e8a061c6d6",
       "curr_sha": "d3d954b606",
-      "file_delta": 162,
-      "pushed_at": "2027-01-02T05:44:48Z"
-    },
-    {
-      "repo": "CIRISAI/CIRISHolon",
-      "prev_sha": "867c546494",
-      "curr_sha": "d28f20850b",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T06:41:00Z"
+      "file_delta": 50,
+      "pushed_at": "2027-01-02T07:30:32Z"
     },
     {
       "repo": "CODEPhylo/phylolean",
-      "prev_sha": "2aa07c7a2e",
-      "curr_sha": "990f4a6403",
-      "file_delta": 20,
-      "pushed_at": "2027-01-02T05:58:52Z"
+      "prev_sha": "23ab50225e",
+      "curr_sha": "1d38e39d6e",
+      "file_delta": 5,
+      "pushed_at": "2027-01-02T07:30:30Z"
     },
     {
       "repo": "CathedralOS/Proofs",
-      "prev_sha": "4a7df1291a",
-      "curr_sha": "25d41a1585",
+      "prev_sha": "0b78b4c466",
+      "curr_sha": "109fd86997",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:53:50Z"
-    },
-    {
-      "repo": "ChristianFranchi/Brahman",
-      "prev_sha": "fab73e995c",
-      "curr_sha": "108ffe75f0",
-      "file_delta": 0,
-      "pushed_at": "2027-01-01T19:54:32Z"
-    },
-    {
-      "repo": "Cnoack3/RiemannResearch",
-      "prev_sha": "42e6986648",
-      "curr_sha": "69c78f94bc",
-      "file_delta": 1,
-      "pushed_at": "2027-01-02T01:57:57Z"
+      "pushed_at": "2027-01-02T07:51:25Z"
     },
     {
       "repo": "Commutator-IO/EulerArchivesProofs",
-      "prev_sha": "86565b4e0d",
-      "curr_sha": "6d445f35c5",
+      "prev_sha": "3e014adfb5",
+      "curr_sha": "8894c73373",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:48:10Z"
-    },
-    {
-      "repo": "Commutator-IO/GrothendieckArchivesProofs",
-      "prev_sha": "a61c83f565",
-      "curr_sha": "1e17e3ebc5",
-      "file_delta": 1,
-      "pushed_at": "2027-01-02T06:57:25Z"
-    },
-    {
-      "repo": "Commutator-IO/grothendieck-project",
-      "prev_sha": "c05df06c18",
-      "curr_sha": "47d5736103",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T05:31:13Z"
-    },
-    {
-      "repo": "CoyStan/lean-mexican-law",
-      "prev_sha": "57818fc157",
-      "curr_sha": "cbb0fa65f0",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T04:15:25Z"
-    },
-    {
-      "repo": "Cyphrme/factoring-trust",
-      "prev_sha": "538f2ef3bf",
-      "curr_sha": "09af7ebe57",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T03:38:34Z"
+      "pushed_at": "2027-01-02T07:59:53Z"
     },
     {
       "repo": "DRMacIver/topology-by-example",
-      "prev_sha": "ddd8cffef6",
-      "curr_sha": "37cea7abf1",
-      "file_delta": 1255,
-      "pushed_at": "2027-01-02T06:27:23Z"
-    },
-    {
-      "repo": "Deicyde/WikiLean",
-      "prev_sha": "86f95c26a6",
-      "curr_sha": "576328ee98",
+      "prev_sha": "37cea7abf1",
+      "curr_sha": "97f9684e66",
       "file_delta": 0,
-      "pushed_at": "2027-01-01T14:47:25Z"
-    },
-    {
-      "repo": "DlHemmila/infinite-burnside-groups",
-      "prev_sha": "ff11d63354",
-      "curr_sha": "7ea880fa8b",
-      "file_delta": 46,
-      "pushed_at": "2027-01-02T06:27:27Z"
+      "pushed_at": "2027-01-02T07:45:03Z"
     },
     {
       "repo": "Dugongue/MathProofs",
-      "prev_sha": "4605722b72",
+      "prev_sha": "61cbec29db",
       "curr_sha": "a37f71ad43",
       "file_delta": 0,
       "pushed_at": "2027-01-02T06:44:33Z"
     },
     {
       "repo": "EvanDashRust/Conjecture-Killers",
-      "prev_sha": "8e85bca697",
-      "curr_sha": "8f512f8709",
+      "prev_sha": "db209add6f",
+      "curr_sha": "8167c42482",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:56:40Z"
+      "pushed_at": "2027-01-02T07:54:36Z"
     },
     {
-      "repo": "Felpix-Studios/math",
-      "prev_sha": "414b6e9102",
-      "curr_sha": "919cc87a22",
-      "file_delta": 444,
-      "pushed_at": "2027-01-02T04:32:25Z"
+      "repo": "Everaldtah/P-equals-NP-daily-agent-",
+      "prev_sha": "bce75277df",
+      "curr_sha": "883c984b48",
+      "file_delta": 0,
+      "pushed_at": "2027-01-02T08:00:16Z"
     },
     {
       "repo": "FloatingPragma/observer-patch-holography",
-      "prev_sha": "e0f96d8cb7",
-      "curr_sha": "17c8bbae81",
+      "prev_sha": "dccbfed458",
+      "curr_sha": "458617917e",
       "file_delta": 2,
-      "pushed_at": "2027-01-02T06:58:24Z"
+      "pushed_at": "2027-01-02T07:53:53Z"
     },
     {
-      "repo": "Florian-Fr/Lean",
-      "prev_sha": "cb15590a2c",
-      "curr_sha": "dadcb34756",
-      "file_delta": 729,
-      "pushed_at": "2027-01-02T05:36:51Z"
+      "repo": "FormalChem/chemlib",
+      "prev_sha": "e9b7882a40",
+      "curr_sha": "cab333cee4",
+      "file_delta": 0,
+      "pushed_at": "2027-01-02T07:15:17Z"
     },
     {
       "repo": "FormalChem/chemlib",
@@ -569,31 +663,24 @@
     },
     {
       "repo": "FormalCommons/symplectic-geometry",
-      "prev_sha": "a039862a7b",
-      "curr_sha": "e3de50b393",
-      "file_delta": 39,
-      "pushed_at": "2027-01-02T06:59:41Z"
+      "prev_sha": "6f69680d3e",
+      "curr_sha": "b35d24e8b3",
+      "file_delta": 15,
+      "pushed_at": "2027-01-02T07:54:39Z"
     },
     {
       "repo": "FormalizedFormalLogic/AlphaCentauri",
-      "prev_sha": "6eac566cda",
-      "curr_sha": "7a3fc90526",
-      "file_delta": 20,
-      "pushed_at": "2027-01-02T06:59:50Z"
-    },
-    {
-      "repo": "FractalDevTeam/Principia-Fractalis",
-      "prev_sha": "96b009b3e5",
-      "curr_sha": "ca25f32386",
-      "file_delta": 1,
-      "pushed_at": "2027-01-02T05:11:01Z"
+      "prev_sha": "be9f1ecd1b",
+      "curr_sha": "e5ce74c6cd",
+      "file_delta": 4,
+      "pushed_at": "2027-01-02T07:02:40Z"
     },
     {
       "repo": "GoldenPhysicsProject/GPPVerify",
-      "prev_sha": "e20aee0ff2",
-      "curr_sha": "7743ddd9a1",
-      "file_delta": 5,
-      "pushed_at": "2027-01-02T06:32:42Z"
+      "prev_sha": "7743ddd9a1",
+      "curr_sha": "cee4101b26",
+      "file_delta": 1,
+      "pushed_at": "2027-01-02T07:41:26Z"
     },
     {
       "repo": "GurdjieffTrader/lean-aportes",
@@ -603,60 +690,25 @@
       "pushed_at": "2027-01-02T06:59:08Z"
     },
     {
-      "repo": "HIIMHEY/erdos-410",
-      "prev_sha": "2c0afc11d9",
-      "curr_sha": "9a226bfd3b",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T05:08:05Z"
-    },
-    {
-      "repo": "HardMax71/vowfox",
-      "prev_sha": "f82c7cceed",
-      "curr_sha": "1618ee327f",
-      "file_delta": 1,
-      "pushed_at": "2027-01-02T03:21:33Z"
-    },
-    {
-      "repo": "Hardonian/UNIFORM",
-      "prev_sha": "d925d63de2",
-      "curr_sha": "fa5358a37d",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T04:25:10Z"
-    },
-    {
-      "repo": "HuggingMath/TheoremOS",
-      "prev_sha": "b98fcaa0a6",
-      "curr_sha": "6ac36a85a7",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T05:42:19Z"
+      "repo": "HuanHuanHuanFFF/lean-math-lab",
+      "prev_sha": "7744070927",
+      "curr_sha": "df815b439a",
+      "file_delta": 15,
+      "pushed_at": "2027-01-02T07:54:29Z"
     },
     {
       "repo": "IQuestLab/reap",
-      "prev_sha": "7731c7aeda",
-      "curr_sha": "2aeb645fa4",
+      "prev_sha": "5cbc369922",
+      "curr_sha": "526e86d245",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:10:29Z"
+      "pushed_at": "2027-01-02T07:06:40Z"
     },
     {
-      "repo": "JamesKane/Vestra",
-      "prev_sha": "1eddb165f3",
-      "curr_sha": "a18464b106",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T03:59:36Z"
-    },
-    {
-      "repo": "Jayyhk/erdos-lean",
-      "prev_sha": "75dec73faa",
-      "curr_sha": "62f42a1baa",
-      "file_delta": 5,
-      "pushed_at": "2027-01-02T04:53:16Z"
-    },
-    {
-      "repo": "JonasMoss/univariateML",
-      "prev_sha": "b91f8c7a29",
-      "curr_sha": "440997e3cd",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T02:18:54Z"
+      "repo": "Jorge-Alda/leanhep",
+      "prev_sha": "d39900123e",
+      "curr_sha": "076c38c708",
+      "file_delta": 1,
+      "pushed_at": "2027-01-02T07:40:04Z"
     },
     {
       "repo": "Jorge-Alda/leanhep",
@@ -667,38 +719,38 @@
     },
     {
       "repo": "JosiahPark/steklov-lean",
-      "prev_sha": "60bccb5fc9",
-      "curr_sha": "1cf5144f09",
-      "file_delta": 2,
-      "pushed_at": "2027-01-02T06:33:24Z"
+      "prev_sha": "2bdb9c3db9",
+      "curr_sha": "4d4518c409",
+      "file_delta": 1,
+      "pushed_at": "2027-01-02T07:09:46Z"
+    },
+    {
+      "repo": "Justus42/matmul-rank-n2m",
+      "prev_sha": "1b40159cfd",
+      "curr_sha": "8f76411024",
+      "file_delta": 0,
+      "pushed_at": "2027-01-02T07:56:12Z"
     },
     {
       "repo": "LBrunswic/MathAtlas",
       "prev_sha": "76e0e81b45",
-      "curr_sha": "6f551a1e41",
+      "curr_sha": "6d3be90a1a",
       "file_delta": 68,
-      "pushed_at": "2027-01-01T14:25:17Z"
+      "pushed_at": "2027-01-02T07:26:11Z"
     },
     {
-      "repo": "LING-6150/whitescroll",
-      "prev_sha": "4fb86d5ad1",
-      "curr_sha": "aaf7007264",
+      "repo": "LX8/tupa-epistemic-verifier",
+      "prev_sha": "e551d1124f",
+      "curr_sha": "addca633a9",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T05:27:07Z"
-    },
-    {
-      "repo": "LakshitSinghBishtTM/xLaDe",
-      "prev_sha": "5f59c2679e",
-      "curr_sha": "74fc6b71a7",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T02:57:22Z"
+      "pushed_at": "2027-01-02T07:36:15Z"
     },
     {
       "repo": "Larryzpl123/open-problem-runs",
-      "prev_sha": "faf9e61a43",
-      "curr_sha": "89de9eae4c",
+      "prev_sha": "89de9eae4c",
+      "curr_sha": "ec478e8177",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:12:45Z"
+      "pushed_at": "2027-01-02T07:48:07Z"
     },
     {
       "repo": "Layr-Labs/commit.golf",
@@ -708,13 +760,6 @@
       "pushed_at": "2027-01-02T06:44:23Z"
     },
     {
-      "repo": "Layr-Labs/shrincs.golf",
-      "prev_sha": "54275dc5a4",
-      "curr_sha": "0e0f8627fe",
-      "file_delta": 42,
-      "pushed_at": "2027-01-02T06:39:09Z"
-    },
-    {
       "repo": "LeanMachineLearning/bridges",
       "prev_sha": "f2f164070e",
       "curr_sha": "a6240db605",
@@ -722,298 +767,207 @@
       "pushed_at": "2027-01-01T07:34:30Z"
     },
     {
-      "repo": "LeanPool/lean-pool",
-      "prev_sha": "174604ded8",
-      "curr_sha": "8f925f38de",
-      "file_delta": 13048,
-      "pushed_at": "2027-01-02T05:33:26Z"
-    },
-    {
       "repo": "LionSR/LGTLean",
       "prev_sha": "6493d84e25",
-      "curr_sha": "d87d5727aa",
-      "file_delta": 0,
+      "curr_sha": "4aa820acd4",
+      "file_delta": 28,
       "pushed_at": "2027-01-02T06:47:59Z"
     },
     {
-      "repo": "LionSR/TNLean",
-      "prev_sha": "ba1aab9607",
-      "curr_sha": "4ad7bda79d",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T06:27:30Z"
-    },
-    {
-      "repo": "MGYamada/Vastitas",
-      "prev_sha": "769564b3c9",
-      "curr_sha": "24745e1e25",
-      "file_delta": 2,
-      "pushed_at": "2027-01-02T05:07:58Z"
-    },
-    {
-      "repo": "MarkoKarbevski/skips_fix_gauges",
-      "prev_sha": "adb02e52f1",
-      "curr_sha": "b9402dd8df",
-      "file_delta": 37,
-      "pushed_at": "2027-01-02T04:54:30Z"
-    },
-    {
       "repo": "MathePhysics/4D_Wilson_Loop_RG",
-      "prev_sha": "87862b6e39",
-      "curr_sha": "5e030afc18",
-      "file_delta": 49,
-      "pushed_at": "2027-01-02T06:58:45Z"
-    },
-    {
-      "repo": "MilesCranmer/julia2lean",
-      "prev_sha": "5e30aa4c5b",
-      "curr_sha": "e8b2f39433",
-      "file_delta": 98,
-      "pushed_at": "2027-01-02T05:43:56Z"
+      "prev_sha": "f79e572357",
+      "curr_sha": "6f5f9de25b",
+      "file_delta": 11,
+      "pushed_at": "2027-01-02T07:31:18Z"
     },
     {
       "repo": "Ming-Research/Whitefoot",
-      "prev_sha": "7b91214f75",
+      "prev_sha": "33cfd979e9",
       "curr_sha": "f7302262a6",
-      "file_delta": 145,
-      "pushed_at": "2027-01-02T06:59:26Z"
-    },
-    {
-      "repo": "MosesRahnama/Observation-Boundary-Program",
-      "prev_sha": "528076d429",
-      "curr_sha": "6c42e9359c",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T05:22:11Z"
+      "file_delta": 14,
+      "pushed_at": "2027-01-02T07:53:36Z"
     },
     {
       "repo": "NON-OS/microkernel",
-      "prev_sha": "9e6293941e",
+      "prev_sha": "9c78126ebb",
       "curr_sha": "6cd3d700fc",
       "file_delta": 0,
       "pushed_at": "2027-01-02T06:53:21Z"
     },
     {
-      "repo": "NethermindEth/LeanCIL",
-      "prev_sha": "dabd980132",
-      "curr_sha": "0e9e5bed4f",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T03:42:56Z"
+      "repo": "Nimblesite/perception",
+      "prev_sha": "d4ee108c8b",
+      "curr_sha": "7d458d81de",
+      "file_delta": 1,
+      "pushed_at": "2027-01-02T07:37:07Z"
     },
     {
       "repo": "Numenomics/pudding",
-      "prev_sha": "3a688dabd6",
-      "curr_sha": "9e06b892e5",
-      "file_delta": 8,
-      "pushed_at": "2027-01-02T06:41:59Z"
+      "prev_sha": "632998fa11",
+      "curr_sha": "5206b0850d",
+      "file_delta": 4,
+      "pushed_at": "2027-01-02T07:26:12Z"
+    },
+    {
+      "repo": "OperatorPhoenix/lean4-standalone-proofs",
+      "prev_sha": "3944cb26d6",
+      "curr_sha": "f32d4df004",
+      "file_delta": 1,
+      "pushed_at": "2027-01-02T07:46:16Z"
+    },
+    {
+      "repo": "OurGoldbachProofs/anon-manuscript",
+      "prev_sha": "879325d1f3",
+      "curr_sha": "d21b2fa3b7",
+      "file_delta": 42,
+      "pushed_at": "2026-12-28T14:12:31Z"
     },
     {
       "repo": "PolloXDDD/P-vs-NP",
-      "prev_sha": "af442f908d",
-      "curr_sha": "33d2d073d9",
-      "file_delta": 35,
-      "pushed_at": "2027-01-02T06:53:59Z"
+      "prev_sha": "f80c6ec79f",
+      "curr_sha": "f7aae6e2ed",
+      "file_delta": 10,
+      "pushed_at": "2027-01-02T07:49:59Z"
     },
     {
       "repo": "PolloXDDD/linear-pequalnp-finder",
-      "prev_sha": "f9f639c852",
-      "curr_sha": "9876991e5d",
+      "prev_sha": "9876991e5d",
+      "curr_sha": "dc1f069a06",
       "file_delta": 0,
       "pushed_at": "2027-01-02T01:25:15Z"
-    },
-    {
-      "repo": "ProjectDXAI/math",
-      "prev_sha": "8aa25ae769",
-      "curr_sha": "516f610e5a",
-      "file_delta": 12,
-      "pushed_at": "2027-01-02T05:30:54Z"
-    },
-    {
-      "repo": "Protonk/a-pulso",
-      "prev_sha": "cbea3bc42c",
-      "curr_sha": "d57bae86ad",
-      "file_delta": 15,
-      "pushed_at": "2027-01-02T05:45:39Z"
-    },
-    {
-      "repo": "Qedium/lean-init-ide",
-      "prev_sha": "f1b4172e7f",
-      "curr_sha": "ddcbfa14e7",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T06:33:05Z"
-    },
-    {
-      "repo": "Qedium/lean-techcore",
-      "prev_sha": "2d561aa482",
-      "curr_sha": "64cf9d3570",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T05:22:00Z"
     },
     {
       "repo": "RFT-SIRM/RFT-P-vs-NP",
       "prev_sha": "c2420af9e3",
       "curr_sha": "18aa436146",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T07:03:58Z"
+      "pushed_at": "2027-01-02T07:24:03Z"
     },
     {
-      "repo": "Runitupshawty/matchmark",
-      "prev_sha": "bd92fe2731",
-      "curr_sha": "9e7bf6e657",
+      "repo": "RFT-SIRM/Secure-Communications",
+      "prev_sha": "803b2eb229",
+      "curr_sha": "009fda82c6",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T02:12:22Z"
-    },
-    {
-      "repo": "RutaTang/Clew",
-      "prev_sha": "fc6b5ff6e2",
-      "curr_sha": "16e61a512f",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T03:19:27Z"
-    },
-    {
-      "repo": "Saleh1967/Mashru",
-      "prev_sha": "1a1bb2cd58",
-      "curr_sha": "aa8525a390",
-      "file_delta": 1,
-      "pushed_at": "2027-01-02T06:06:14Z"
-    },
-    {
-      "repo": "SauersML/group-approximation",
-      "prev_sha": "fbb075779f",
-      "curr_sha": "1e3f867c88",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T06:58:40Z"
+      "pushed_at": "2027-01-02T07:54:30Z"
     },
     {
       "repo": "ShintoKosei/xpu-cc",
       "prev_sha": "b5ffdf9a85",
       "curr_sha": "4e6a1d0c1d",
       "file_delta": 10,
-      "pushed_at": "2027-01-01T18:18:57Z"
+      "pushed_at": "2027-01-02T07:15:42Z"
     },
     {
       "repo": "ShmidtS/primes",
-      "prev_sha": "c7881c9022",
-      "curr_sha": "aa2bf65881",
-      "file_delta": 2,
-      "pushed_at": "2027-01-02T06:53:23Z"
+      "prev_sha": "ac7cca8104",
+      "curr_sha": "4d4a4ce202",
+      "file_delta": 0,
+      "pushed_at": "2027-01-02T07:39:34Z"
     },
     {
       "repo": "SimonRJ/SimonRJ.github.io",
-      "prev_sha": "127c17dfb4",
-      "curr_sha": "7374fd4c45",
-      "file_delta": 5,
-      "pushed_at": "2027-01-02T06:59:27Z"
+      "prev_sha": "065ca4d44e",
+      "curr_sha": "662b61c3c7",
+      "file_delta": 0,
+      "pushed_at": "2027-01-02T07:49:23Z"
     },
     {
-      "repo": "SolanaPerc/perc",
-      "prev_sha": "eb11142c07",
-      "curr_sha": "71dfe783af",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T03:57:22Z"
+      "repo": "Sodelin/Research-Commons",
+      "prev_sha": "cc7d68bafb",
+      "curr_sha": "d7dc5363ed",
+      "file_delta": 1,
+      "pushed_at": "2027-01-02T03:27:17Z"
     },
     {
       "repo": "SolidiKeY/solidity-lean",
-      "prev_sha": "d4a2694e63",
-      "curr_sha": "ef947f75c2",
-      "file_delta": 17,
-      "pushed_at": "2027-01-02T06:59:26Z"
+      "prev_sha": "5e35fb5ea6",
+      "curr_sha": "78216a04bb",
+      "file_delta": 5,
+      "pushed_at": "2027-01-02T07:29:13Z"
     },
     {
-      "repo": "Sounio-lang/sounio",
-      "prev_sha": "cd9b1aba2e",
-      "curr_sha": "e6cfd2e8ed",
-      "file_delta": 1,
-      "pushed_at": "2027-01-02T06:39:00Z"
-    },
-    {
-      "repo": "Svyable/EnergyLib",
-      "prev_sha": "6ecde3a876",
-      "curr_sha": "7113398a85",
-      "file_delta": 4,
-      "pushed_at": "2027-01-02T06:54:24Z"
-    },
-    {
-      "repo": "Svyable/FraudLib",
-      "prev_sha": "4d01c494a0",
-      "curr_sha": "82e84b1f91",
-      "file_delta": 1,
-      "pushed_at": "2027-01-02T06:20:16Z"
-    },
-    {
-      "repo": "Svyable/LibLib",
-      "prev_sha": "671ba88330",
-      "curr_sha": "e99857bdf4",
+      "repo": "Stratum-Research-Group/Post-Millennium.Problems",
+      "prev_sha": "0da02d7857",
+      "curr_sha": "7e639fda0e",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:10:54Z"
-    },
-    {
-      "repo": "Svyable/lightcone",
-      "prev_sha": "75385e5183",
-      "curr_sha": "d46e74759e",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T06:18:43Z"
-    },
-    {
-      "repo": "TGSATE/The-ORION-Project-",
-      "prev_sha": "3d2845d7eb",
-      "curr_sha": "011aeee1ca",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T04:52:54Z"
-    },
-    {
-      "repo": "TPColor/categorical-local-langlands-conjecture",
-      "prev_sha": "b354be21a3",
-      "curr_sha": "03d758368f",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T04:18:37Z"
-    },
-    {
-      "repo": "TSGut/LeanFun",
-      "prev_sha": "2d3fa7d0f0",
-      "curr_sha": "fa7213fbba",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T02:01:01Z"
-    },
-    {
-      "repo": "TauCetiProject/TauCeti",
-      "prev_sha": "390dc8c59e",
-      "curr_sha": "16d634309d",
-      "file_delta": 1591,
-      "pushed_at": "2027-01-02T06:58:17Z"
+      "pushed_at": "2027-01-02T06:47:29Z"
     },
     {
       "repo": "TauCetiProject/TauCetiRoadmapJobs",
-      "prev_sha": "e492573125",
-      "curr_sha": "06966c5c38",
+      "prev_sha": "d862efdd8d",
+      "curr_sha": "9d86ea2c3d",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:57:04Z"
+      "pushed_at": "2027-01-02T07:54:31Z"
     },
     {
-      "repo": "TheBenMeadows/packing-records",
-      "prev_sha": "f42d082e4f",
-      "curr_sha": "eaaf83c268",
+      "repo": "TomasOrtega/CapacityAtlas",
+      "prev_sha": "d8ce2e249d",
+      "curr_sha": "3cc60913a7",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T04:05:41Z"
-    },
-    {
-      "repo": "TomaszHoogendijk/lean-proofs",
-      "prev_sha": "e61c0181a3",
-      "curr_sha": "1e61f476ab",
-      "file_delta": 238,
-      "pushed_at": "2027-01-02T04:26:23Z"
+      "pushed_at": "2027-01-02T06:59:35Z"
     },
     {
       "repo": "UnboundedViewstampedReplication/uvr-core",
       "prev_sha": "a2e06b5a59",
-      "curr_sha": "e8ee2fef9a",
+      "curr_sha": "43950f1785",
       "file_delta": 0,
-      "pushed_at": "2027-01-01T09:33:29Z"
+      "pushed_at": "2027-01-02T07:22:51Z"
     },
     {
-      "repo": "University-of-Wild-Chicken/SQLeanParser",
-      "prev_sha": "459c69bbb3",
-      "curr_sha": "6e5e26c83b",
-      "file_delta": 6,
-      "pushed_at": "2027-01-02T05:29:54Z"
+      "repo": "ValentinStrach/hexagon-half-size-covers",
+      "prev_sha": "6a779f7905",
+      "curr_sha": "583bae0ce5",
+      "file_delta": 0,
+      "pushed_at": "2026-12-28T08:37:37Z"
+    },
+    {
+      "repo": "ValentinStrach/inverting-distances",
+      "prev_sha": "a416b5befb",
+      "curr_sha": "70d0e75896",
+      "file_delta": 0,
+      "pushed_at": "2027-01-01T19:47:28Z"
+    },
+    {
+      "repo": "ValentinStrach/latin-transversals-covers",
+      "prev_sha": "cd3eba8550",
+      "curr_sha": "55144d0aad",
+      "file_delta": 0,
+      "pushed_at": "2027-01-01T19:50:54Z"
+    },
+    {
+      "repo": "ValentinStrach/plain-groups",
+      "prev_sha": "388c7197e4",
+      "curr_sha": "5e4a232329",
+      "file_delta": 0,
+      "pushed_at": "2027-01-01T19:49:26Z"
+    },
+    {
+      "repo": "ValentinStrach/rainbow-rectangles",
+      "prev_sha": "b7ac09f9fb",
+      "curr_sha": "9e8214e216",
+      "file_delta": 0,
+      "pushed_at": "2027-01-01T21:32:18Z"
+    },
+    {
+      "repo": "ValentinStrach/self-power-sums",
+      "prev_sha": "369fc3177f",
+      "curr_sha": "279107fd00",
+      "file_delta": 0,
+      "pushed_at": "2027-01-01T21:32:22Z"
+    },
+    {
+      "repo": "Verified-zkEVM/ArkLib",
+      "prev_sha": "96ac399475",
+      "curr_sha": "06a19ccdc1",
+      "file_delta": -35,
+      "pushed_at": "2027-01-02T07:52:07Z"
+    },
+    {
+      "repo": "Verilean/sparkle",
+      "prev_sha": "529348b1da",
+      "curr_sha": "259637df83",
+      "file_delta": 5,
+      "pushed_at": "2027-01-02T07:16:36Z"
     },
     {
       "repo": "Verified-zkEVM/ArkLib",
@@ -1031,248 +985,192 @@
     },
     {
       "repo": "ViruSkin/kilang",
-      "prev_sha": "f1ebe12c35",
-      "curr_sha": "91ef8f9eb5",
+      "prev_sha": "91ef8f9eb5",
+      "curr_sha": "5779dd97ca",
       "file_delta": 0,
       "pushed_at": "2027-01-02T04:30:49Z"
     },
     {
       "repo": "WarpRomo/agentic-compute-proofs",
-      "prev_sha": "6d4673173b",
+      "prev_sha": "9c4e215dfc",
       "curr_sha": "43be27c8d9",
-      "file_delta": 13,
-      "pushed_at": "2027-01-02T06:21:44Z"
-    },
-    {
-      "repo": "WolframInstitute/Rule30PrizeKit",
-      "prev_sha": "f7f9ebb418",
-      "curr_sha": "e93d9af5a0",
-      "file_delta": 12,
-      "pushed_at": "2027-01-02T06:17:44Z"
+      "file_delta": 0,
+      "pushed_at": "2027-01-02T07:11:14Z"
     },
     {
       "repo": "a16z/binary-jolt",
       "prev_sha": "e8084f9c69",
-      "curr_sha": "a0afb1f485",
+      "curr_sha": "9776096b4a",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:57:44Z"
+      "pushed_at": "2027-01-02T07:47:57Z"
     },
     {
       "repo": "aeyakovenko/lean-svm",
-      "prev_sha": "cc01982287",
-      "curr_sha": "bd48122b6c",
-      "file_delta": 1,
-      "pushed_at": "2027-01-02T06:29:29Z"
-    },
-    {
-      "repo": "aeyakovenko/percolator-lean",
-      "prev_sha": "6caf145ebb",
-      "curr_sha": "430196c460",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T06:55:18Z"
+      "prev_sha": "bd48122b6c",
+      "curr_sha": "9fc5f7a2b7",
+      "file_delta": 2,
+      "pushed_at": "2027-01-02T07:48:05Z"
     },
     {
       "repo": "ai-native-research/OpenSciLang",
-      "prev_sha": "84ad468193",
+      "prev_sha": "1282572968",
       "curr_sha": "357fa206df",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T03:43:27Z"
+      "pushed_at": "2027-01-02T07:18:45Z"
     },
     {
       "repo": "ajdnik/deco-core",
-      "prev_sha": "3a145c7cc3",
+      "prev_sha": "4c48160306",
       "curr_sha": "d981bc9c3e",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:43:05Z"
+      "pushed_at": "2027-01-02T07:24:15Z"
+    },
+    {
+      "repo": "ajt60gaibb/OpenProblemsInNLA",
+      "prev_sha": "b4b7493cf8",
+      "curr_sha": "997cf18176",
+      "file_delta": 0,
+      "pushed_at": "2027-01-02T07:35:57Z"
     },
     {
       "repo": "aleksejmohov647-hub/boundary-inversion-lean4",
-      "prev_sha": "22b17db94b",
-      "curr_sha": "b74c104ffe",
+      "prev_sha": "699dc51a15",
+      "curr_sha": "c68aafe66a",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:48:41Z"
+      "pushed_at": "2027-01-02T07:39:25Z"
     },
     {
-      "repo": "allwinlucious/verified-trajectories",
-      "prev_sha": "ef40d31f3c",
-      "curr_sha": "8c7ef6e751",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T06:04:41Z"
-    },
-    {
-      "repo": "alpalbayrak91-boop/erdos-kucuk-degerler",
-      "prev_sha": "6da7deb8ec",
-      "curr_sha": "9d556674fa",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T05:46:41Z"
+      "repo": "alislille/alemetria-cicalese-rossi",
+      "prev_sha": "51d3c70a04",
+      "curr_sha": "882f617c00",
+      "file_delta": 599,
+      "pushed_at": "2027-01-02T04:37:30Z"
     },
     {
       "repo": "amlalabs/fictionet-sdk",
-      "prev_sha": "3ac7cf99f4",
-      "curr_sha": "325563b92a",
-      "file_delta": 98,
+      "prev_sha": "38f7396adc",
+      "curr_sha": "745fd71374",
+      "file_delta": 7,
       "pushed_at": "2027-01-02T06:36:08Z"
     },
     {
-      "repo": "awkronos/navier",
-      "prev_sha": "2f6c2fae0a",
-      "curr_sha": "af3054627c",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T06:02:46Z"
+      "repo": "arthurpetron/ym_mass_gap_sheaf",
+      "prev_sha": "44974922c9",
+      "curr_sha": "38f72d84ea",
+      "file_delta": 5,
+      "pushed_at": "2027-01-02T07:45:35Z"
     },
     {
       "repo": "beautyofhelin/percolator-watch",
       "prev_sha": "91f74d7c43",
       "curr_sha": "22f4abad8e",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:37:33Z"
+      "pushed_at": "2027-01-02T07:07:10Z"
     },
     {
       "repo": "bfxh/trit",
-      "prev_sha": "f6b26cea40",
-      "curr_sha": "bd9d5e3782",
+      "prev_sha": "bd9d5e3782",
+      "curr_sha": "b35ca1ea0e",
       "file_delta": 0,
       "pushed_at": "2027-01-02T05:42:20Z"
     },
     {
       "repo": "bigdegenenergy/solves",
-      "prev_sha": "16013834da",
-      "curr_sha": "6cb1fdf964",
-      "file_delta": 270,
-      "pushed_at": "2027-01-02T06:55:32Z"
+      "prev_sha": "900055c11d",
+      "curr_sha": "b2e2e180d2",
+      "file_delta": 107,
+      "pushed_at": "2027-01-02T07:45:19Z"
     },
     {
-      "repo": "birationalclass/shengmeng",
-      "prev_sha": "591c55e29e",
-      "curr_sha": "f0bb028214",
+      "repo": "bigospeedrun/verifier",
+      "prev_sha": "63a3fdabe7",
+      "curr_sha": "ac36a9986a",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T03:15:08Z"
+      "pushed_at": "2027-01-02T07:47:54Z"
     },
     {
       "repo": "birbprophet/proofseam",
-      "prev_sha": "5c93334b28",
-      "curr_sha": "db42bb730c",
+      "prev_sha": "db42bb730c",
+      "curr_sha": "32389de099",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:48:47Z"
+      "pushed_at": "2027-01-02T07:52:36Z"
     },
     {
-      "repo": "bitminetech/asm-crypto",
-      "prev_sha": "d6534d7f54",
-      "curr_sha": "37cbe7df0f",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T04:33:16Z"
+      "repo": "bjbraams/lean-plasma",
+      "prev_sha": "aef1c13a0c",
+      "curr_sha": "e1743875d5",
+      "file_delta": 8,
+      "pushed_at": "2027-01-01T12:15:40Z"
     },
     {
       "repo": "blakestone-x/math",
-      "prev_sha": "8d18d01908",
-      "curr_sha": "748cdeae50",
-      "file_delta": 138,
-      "pushed_at": "2027-01-02T06:59:13Z"
+      "prev_sha": "c3c4a0e800",
+      "curr_sha": "78438ca5fd",
+      "file_delta": 32,
+      "pushed_at": "2027-01-02T07:56:43Z"
+    },
+    {
+      "repo": "boryspaulewicz/odkrywanie_metod_teoretycznych_psychologii",
+      "prev_sha": "894e8113bf",
+      "curr_sha": "2ba47a40f0",
+      "file_delta": 0,
+      "pushed_at": "2027-01-01T20:57:17Z"
     },
     {
       "repo": "bramcohen/shrincsplus-ring-golf",
-      "prev_sha": "416b495376",
-      "curr_sha": "a060b8c3bd",
+      "prev_sha": "bf00ea734a",
+      "curr_sha": "e724194aff",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:59:41Z"
-    },
-    {
-      "repo": "brielms/Directed-Arithmetic-Tensor-Geometry",
-      "prev_sha": "ba909756ee",
-      "curr_sha": "520e8dcd54",
-      "file_delta": 10,
-      "pushed_at": "2027-01-02T06:32:36Z"
-    },
-    {
-      "repo": "bshevchenko/neolution-ontology",
-      "prev_sha": "1d692e4dde",
-      "curr_sha": "51686ee031",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T05:01:08Z"
+      "pushed_at": "2027-01-02T07:54:41Z"
     },
     {
       "repo": "c4milo/chapulin",
-      "prev_sha": "19864bd8ff",
+      "prev_sha": "08b238ba8f",
       "curr_sha": "9d77178f71",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:28:02Z"
-    },
-    {
-      "repo": "c4milo/cocuyo",
-      "prev_sha": "3afd6e0e13",
-      "curr_sha": "f9bc180b68",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T05:06:32Z"
-    },
-    {
-      "repo": "c4milo/colibri",
-      "prev_sha": "af403e041b",
-      "curr_sha": "36f1c4b612",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T04:49:34Z"
-    },
-    {
-      "repo": "caspiano/sorcery-engine",
-      "prev_sha": "2b911cb402",
-      "curr_sha": "df717ce959",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T03:56:53Z"
-    },
-    {
-      "repo": "casxi-lab/krepi",
-      "prev_sha": "e26730e983",
-      "curr_sha": "b824040ca0",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T04:58:09Z"
-    },
-    {
-      "repo": "catid/cheetah",
-      "prev_sha": "94bf9be048",
-      "curr_sha": "dc6d99ee1d",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T03:56:39Z"
+      "pushed_at": "2027-01-02T07:07:36Z"
     },
     {
       "repo": "catskillsresearch/MizarCCL",
       "prev_sha": "410fe583f6",
       "curr_sha": "ca45d34be9",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:54:22Z"
-    },
-    {
-      "repo": "chrisflav/orchestra",
-      "prev_sha": "308b32ed59",
-      "curr_sha": "5df21ddede",
-      "file_delta": 3,
-      "pushed_at": "2027-01-02T03:00:56Z"
-    },
-    {
-      "repo": "cleverlang/cleverlang",
-      "prev_sha": "6b99d0fdf4",
-      "curr_sha": "e5adcdbc45",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T05:34:53Z"
+      "pushed_at": "2027-01-02T07:01:49Z"
     },
     {
       "repo": "cluesurf/fate",
-      "prev_sha": "2623c8ffa5",
-      "curr_sha": "1990d37e54",
+      "prev_sha": "ebf3ba85a3",
+      "curr_sha": "d04564dc65",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:26:46Z"
+      "pushed_at": "2027-01-02T07:53:35Z"
+    },
+    {
+      "repo": "colsephiroth/leanlean",
+      "prev_sha": "c44fd531a5",
+      "curr_sha": "cf27af7e4c",
+      "file_delta": -3,
+      "pushed_at": "2027-01-02T07:51:18Z"
     },
     {
       "repo": "contatofilipevono-rgb/hrsbf-bent-verification",
-      "prev_sha": "73bcc494fd",
+      "prev_sha": "e804c9b39d",
       "curr_sha": "259acbcf53",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T05:29:49Z"
+      "pushed_at": "2027-01-02T07:04:27Z"
     },
     {
-      "repo": "copull-ai/proofs",
-      "prev_sha": "da712ac640",
-      "curr_sha": "d0c4589bce",
-      "file_delta": 3,
-      "pushed_at": "2027-01-02T03:31:13Z"
+      "repo": "corykacal/All-Potential-Puzzles",
+      "prev_sha": "775e8f1706",
+      "curr_sha": "6b45cef6d0",
+      "file_delta": 43,
+      "pushed_at": "2027-01-02T06:57:11Z"
+    },
+    {
+      "repo": "cristianoc/TScert",
+      "prev_sha": "090ec01683",
+      "curr_sha": "7ade79d87e",
+      "file_delta": 0,
+      "pushed_at": "2027-01-02T07:07:08Z"
     },
     {
       "repo": "cristianoc/TScert",
@@ -1283,80 +1181,73 @@
     },
     {
       "repo": "cslib-community/cslib-frontier",
-      "prev_sha": "3e3b2c8890",
-      "curr_sha": "e7c286baa3",
-      "file_delta": 280,
-      "pushed_at": "2027-01-02T06:59:05Z"
+      "prev_sha": "1b71da1ada",
+      "curr_sha": "98d67325e8",
+      "file_delta": 111,
+      "pushed_at": "2027-01-02T07:53:52Z"
     },
     {
-      "repo": "d3lefts/d3lefts",
-      "prev_sha": "0d031097d3",
-      "curr_sha": "4213afa5f7",
+      "repo": "dan-blank/gln-compact",
+      "prev_sha": "5e84f115b9",
+      "curr_sha": "c122afba0f",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:53:51Z"
+      "pushed_at": "2027-01-02T07:50:51Z"
     },
     {
       "repo": "daniel-munro/leaps-in-bounds",
-      "prev_sha": "61c20705a7",
-      "curr_sha": "1afabf8183",
-      "file_delta": 438,
-      "pushed_at": "2027-01-02T05:25:59Z"
+      "prev_sha": "86954ad193",
+      "curr_sha": "d6863db006",
+      "file_delta": 0,
+      "pushed_at": "2027-01-02T07:45:26Z"
     },
     {
       "repo": "davidlueng986-alt/math-open-to-closed-compute",
-      "prev_sha": "1557becb60",
-      "curr_sha": "fdae15b006",
+      "prev_sha": "fdae15b006",
+      "curr_sha": "4d5fc908e7",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T05:47:49Z"
+      "pushed_at": "2027-01-02T07:47:07Z"
     },
     {
       "repo": "dbccpage/omega_codex",
-      "prev_sha": "7c5829a8a6",
-      "curr_sha": "dbbd4d48bd",
-      "file_delta": 94,
-      "pushed_at": "2027-01-02T06:47:35Z"
+      "prev_sha": "6f7054f2b5",
+      "curr_sha": "155317c336",
+      "file_delta": 5,
+      "pushed_at": "2027-01-02T07:40:33Z"
     },
     {
       "repo": "dcgrosi/GroTeckMathe",
-      "prev_sha": "14826da94f",
-      "curr_sha": "fbbbf57b44",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T02:06:02Z"
+      "prev_sha": "fbbbf57b44",
+      "curr_sha": "77dc90c6b4",
+      "file_delta": 1,
+      "pushed_at": "2027-01-02T07:54:49Z"
     },
     {
       "repo": "ddanila/lefttosolve",
-      "prev_sha": "d1e465fdb5",
-      "curr_sha": "2b43f55dbb",
-      "file_delta": 58,
-      "pushed_at": "2027-01-02T06:22:53Z"
-    },
-    {
-      "repo": "digitable-lol/flang",
-      "prev_sha": "eca3b6425c",
-      "curr_sha": "b5a4736fc3",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T05:17:23Z"
-    },
-    {
-      "repo": "douglaz/btc-policy-spec",
-      "prev_sha": "12ba6e639c",
-      "curr_sha": "95948d6b0b",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T05:05:22Z"
+      "prev_sha": "9776c2f7a3",
+      "curr_sha": "fcbd2ae290",
+      "file_delta": 18,
+      "pushed_at": "2027-01-02T07:50:06Z"
     },
     {
       "repo": "dtq1997/regular-polygons-in-four",
-      "prev_sha": "263af70e95",
-      "curr_sha": "c2715dfa91",
+      "prev_sha": "41e5943851",
+      "curr_sha": "33cdcdacb3",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:53:34Z"
+      "pushed_at": "2027-01-02T07:46:35Z"
     },
     {
       "repo": "duyvt6663/collatz",
-      "prev_sha": "c76901ecb2",
-      "curr_sha": "d70b7b31c2",
-      "file_delta": 8,
-      "pushed_at": "2027-01-02T03:08:02Z"
+      "prev_sha": "d70b7b31c2",
+      "curr_sha": "62bb929912",
+      "file_delta": 7,
+      "pushed_at": "2027-01-02T07:43:42Z"
+    },
+    {
+      "repo": "dzackgarza/ai",
+      "prev_sha": "c8e1dbc05b",
+      "curr_sha": "6207515dd0",
+      "file_delta": 0,
+      "pushed_at": "2027-01-02T07:59:47Z"
     },
     {
       "repo": "dzackgarza/ai",
@@ -1367,10 +1258,10 @@
     },
     {
       "repo": "dzhang314/RKResearch",
-      "prev_sha": "b8756ce42e",
-      "curr_sha": "42df8f7f65",
-      "file_delta": 6,
-      "pushed_at": "2027-01-02T06:32:53Z"
+      "prev_sha": "a0fc1e995e",
+      "curr_sha": "3f4efd888c",
+      "file_delta": 2,
+      "pushed_at": "2027-01-02T07:33:30Z"
     },
     {
       "repo": "egilburg/aimath",
@@ -1380,130 +1271,74 @@
       "pushed_at": "2027-01-02T06:57:42Z"
     },
     {
-      "repo": "ehwan/RustyLR",
-      "prev_sha": "faf045e7ad",
-      "curr_sha": "9ddd8eac5b",
-      "file_delta": 41,
-      "pushed_at": "2027-01-02T06:25:31Z"
-    },
-    {
       "repo": "eic/EpsilonEridani",
-      "prev_sha": "6ad4aa9748",
+      "prev_sha": "844e1ff1c9",
       "curr_sha": "0866378167",
-      "file_delta": 3,
-      "pushed_at": "2027-01-02T06:02:31Z"
+      "file_delta": 1,
+      "pushed_at": "2027-01-02T07:50:25Z"
     },
     {
       "repo": "ejgallego/lean-fir",
-      "prev_sha": "3310ed23c3",
-      "curr_sha": "fd6feb0df0",
-      "file_delta": 116,
+      "prev_sha": "50ce6ba1a5",
+      "curr_sha": "3fbb9b7323",
+      "file_delta": 4,
       "pushed_at": "2027-01-02T06:54:27Z"
     },
     {
       "repo": "emad-ii/physics",
-      "prev_sha": "09ff338d7b",
+      "prev_sha": "963a01927b",
       "curr_sha": "3a9cdd6fac",
-      "file_delta": 15,
-      "pushed_at": "2027-01-02T06:56:27Z"
+      "file_delta": 1,
+      "pushed_at": "2027-01-02T07:19:43Z"
     },
     {
-      "repo": "emberian/sinter",
-      "prev_sha": "00bcb36b15",
-      "curr_sha": "9f7b2e891d",
-      "file_delta": 4,
-      "pushed_at": "2027-01-02T02:32:19Z"
+      "repo": "endomorphosis/ipfs_datasets_py",
+      "prev_sha": "db002bf545",
+      "curr_sha": "d23bc0960b",
+      "file_delta": 8,
+      "pushed_at": "2027-01-02T07:51:46Z"
     },
     {
       "repo": "englib-community/Englib",
-      "prev_sha": "86c1ffbfd9",
+      "prev_sha": "6b47d05e1f",
       "curr_sha": "f33b0d24e2",
-      "file_delta": 11,
-      "pushed_at": "2027-01-02T06:13:49Z"
-    },
-    {
-      "repo": "esploro-group/lexcore",
-      "prev_sha": "48eabe0b67",
-      "curr_sha": "d9ce1bf799",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T02:05:42Z"
+      "file_delta": 3,
+      "pushed_at": "2027-01-02T07:04:06Z"
     },
     {
       "repo": "eunomia-bpf/bash-lean",
-      "prev_sha": "ad2d2dd1f4",
-      "curr_sha": "d9dbcdd672",
-      "file_delta": 20,
-      "pushed_at": "2027-01-02T06:57:46Z"
-    },
-    {
-      "repo": "eunomia-bpf/bpftime",
-      "prev_sha": "3b33a41165",
-      "curr_sha": "20c3350e58",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T06:34:47Z"
+      "prev_sha": "c474e462e4",
+      "curr_sha": "69d10113cd",
+      "file_delta": 5,
+      "pushed_at": "2027-01-02T07:54:34Z"
     },
     {
       "repo": "eunomia-bpf/leancc",
-      "prev_sha": "549596b328",
-      "curr_sha": "0f9481c3f0",
-      "file_delta": -106,
-      "pushed_at": "2027-01-02T06:58:57Z"
-    },
-    {
-      "repo": "eunomia-bpf/llvmbpf",
-      "prev_sha": "1e92d018f9",
-      "curr_sha": "3d7e8632f4",
+      "prev_sha": "f9296d861f",
+      "curr_sha": "5230516afc",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T02:19:01Z"
-    },
-    {
-      "repo": "eunomia-bpf/rupti",
-      "prev_sha": "6347919f58",
-      "curr_sha": "c50cc1a735",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T04:19:20Z"
+      "pushed_at": "2027-01-02T07:54:22Z"
     },
     {
       "repo": "eunomia-bpf/verihook",
-      "prev_sha": "4aae12eb8c",
-      "curr_sha": "87b28395af",
+      "prev_sha": "87b28395af",
+      "curr_sha": "0036e75a6c",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T05:40:38Z"
-    },
-    {
-      "repo": "evmts/zevm",
-      "prev_sha": "0164b1e32b",
-      "curr_sha": "3eed812d28",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T04:57:14Z"
-    },
-    {
-      "repo": "fderuiter/quasiperfect",
-      "prev_sha": "b8580ff9b3",
-      "curr_sha": "b5b6ffa2a6",
-      "file_delta": 303,
-      "pushed_at": "2027-01-02T06:25:27Z"
-    },
-    {
-      "repo": "fermix-lang/fermix-formal",
-      "prev_sha": "3de5d600cb",
-      "curr_sha": "b0ca336a55",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T03:44:49Z"
+      "pushed_at": "2027-01-02T07:35:50Z"
     },
     {
       "repo": "fgdorais/batteries-blas",
       "prev_sha": "dcb0cd5d77",
       "curr_sha": "180d9fc7f6",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:55:56Z"
+      "pushed_at": "2027-01-02T07:26:37Z"
     },
     {
       "repo": "fgdorais/batteries-complex-float",
       "prev_sha": "1fc4fef6d2",
       "curr_sha": "71b8bf0fad",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T07:00:55Z"
+      "pushed_at": "2027-01-02T07:59:22Z"
     },
     {
       "repo": "fgdorais/batteries-finite-streams",
@@ -1517,280 +1352,154 @@
       "prev_sha": "f8f10aac56",
       "curr_sha": "6cb016568e",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T07:00:47Z"
-    },
-    {
-      "repo": "fgdorais/lean4-mpn",
-      "prev_sha": "f6980882c2",
-      "curr_sha": "6dab1400f5",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T03:24:31Z"
-    },
-    {
-      "repo": "formal-applied-math/formal-mathfin",
-      "prev_sha": "b8baf06df4",
-      "curr_sha": "d3e38c603e",
-      "file_delta": 28,
-      "pushed_at": "2027-01-02T03:54:26Z"
+      "pushed_at": "2027-01-02T08:00:12Z"
     },
     {
       "repo": "fritzo/hstar-lean",
-      "prev_sha": "300db6061a",
+      "prev_sha": "a2c0ad5dbd",
       "curr_sha": "0cca78a22a",
-      "file_delta": 6,
-      "pushed_at": "2027-01-02T05:59:54Z"
+      "file_delta": 0,
+      "pushed_at": "2027-01-02T07:08:54Z"
+    },
+    {
+      "repo": "frstrtr/fv-harness",
+      "prev_sha": "1a0ba3bcad",
+      "curr_sha": "8cac5c10f3",
+      "file_delta": 0,
+      "pushed_at": "2027-01-01T14:39:11Z"
     },
     {
       "repo": "futurepaul/mallow",
-      "prev_sha": "b15a633a69",
-      "curr_sha": "7b9bf95aac",
-      "file_delta": 42,
-      "pushed_at": "2027-01-02T04:28:25Z"
+      "prev_sha": "99484e7f8f",
+      "curr_sha": "339119a891",
+      "file_delta": 9,
+      "pushed_at": "2027-01-02T07:37:22Z"
     },
     {
       "repo": "fxeqxmulfx/transformer",
-      "prev_sha": "bbcdab8f02",
-      "curr_sha": "95392c4412",
-      "file_delta": 32,
-      "pushed_at": "2027-01-02T06:49:41Z"
-    },
-    {
-      "repo": "gijzelaerr/s7commplus-lean",
-      "prev_sha": "68dacdb249",
-      "curr_sha": "97ef4e9d45",
-      "file_delta": 9,
-      "pushed_at": "2027-01-02T06:20:14Z"
+      "prev_sha": "2db7286186",
+      "curr_sha": "46348c3651",
+      "file_delta": 13,
+      "pushed_at": "2027-01-02T07:47:16Z"
     },
     {
       "repo": "glenzli/math-library",
-      "prev_sha": "9be8e2b3c2",
-      "curr_sha": "72b233dbcd",
-      "file_delta": 12,
-      "pushed_at": "2027-01-02T06:58:33Z"
+      "prev_sha": "d438330fcc",
+      "curr_sha": "e040f7a99c",
+      "file_delta": 0,
+      "pushed_at": "2027-01-02T07:53:37Z"
     },
     {
       "repo": "gogoymh/meta-ontology-lean",
-      "prev_sha": "1f95ad1e70",
-      "curr_sha": "985e1a1b80",
+      "prev_sha": "639d155bfc",
+      "curr_sha": "c4982d0525",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:31:51Z"
+      "pushed_at": "2027-01-02T07:38:02Z"
     },
     {
-      "repo": "goldbach-proofs-resources/goldbach-grh-circle-toolkit",
-      "prev_sha": "a6e8e18ca0",
-      "curr_sha": "c6f7d95c15",
-      "file_delta": 2,
-      "pushed_at": "2027-01-02T02:58:49Z"
-    },
-    {
-      "repo": "google/lean-virtio",
-      "prev_sha": "2f6b22f07c",
-      "curr_sha": "3e1e5d20d0",
+      "repo": "grok-rs/draughts",
+      "prev_sha": "b62b90c7a2",
+      "curr_sha": "cce656b6d4",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T02:24:59Z"
-    },
-    {
-      "repo": "gormb/www.aigap.no",
-      "prev_sha": "39cb4da3e2",
-      "curr_sha": "1488234179",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T04:01:09Z"
+      "pushed_at": "2027-01-02T07:46:13Z"
     },
     {
       "repo": "haraldschilly/austrian-law-lean",
-      "prev_sha": "6c4620b58e",
-      "curr_sha": "5288044c1a",
-      "file_delta": 160,
-      "pushed_at": "2027-01-02T06:45:53Z"
+      "prev_sha": "2c2f83ce7e",
+      "curr_sha": "a48c4539c9",
+      "file_delta": 75,
+      "pushed_at": "2027-01-02T07:51:25Z"
     },
     {
       "repo": "hatter6822/seLe4n",
-      "prev_sha": "8487ad3148",
+      "prev_sha": "a7d0b1eaf7",
       "curr_sha": "1475114be4",
-      "file_delta": 4,
-      "pushed_at": "2027-01-02T06:55:55Z"
-    },
-    {
-      "repo": "himkt/cafleet",
-      "prev_sha": "fea04a9411",
-      "curr_sha": "8ba6d8e47a",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T03:54:01Z"
-    },
-    {
-      "repo": "hra687261/diva",
-      "prev_sha": "b8d2011f7a",
-      "curr_sha": "6a9154f059",
-      "file_delta": 7,
-      "pushed_at": "2027-01-02T02:51:00Z"
-    },
-    {
-      "repo": "htzh/flt_for_human",
-      "prev_sha": "ba466f08f6",
-      "curr_sha": "934908ef8a",
-      "file_delta": 8,
-      "pushed_at": "2027-01-02T06:20:16Z"
-    },
-    {
-      "repo": "hyperpolymath/marches",
-      "prev_sha": "e3e70fc185",
-      "curr_sha": "a1e95822fb",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T03:22:42Z"
-    },
-    {
-      "repo": "iQua/days",
-      "prev_sha": "2f4e2482a0",
-      "curr_sha": "fdf9f73bd1",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T03:55:02Z"
-    },
-    {
-      "repo": "ilakkmanoharan/LemmaPilot-evidence",
-      "prev_sha": "fe66feadfc",
-      "curr_sha": "21ad34b9b4",
-      "file_delta": 1,
-      "pushed_at": "2027-01-02T02:15:31Z"
-    },
-    {
-      "repo": "imjasonh/playground",
-      "prev_sha": "bc672e96e3",
-      "curr_sha": "dd08fe6ac4",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T06:56:13Z"
-    },
-    {
-      "repo": "inaciovasquez2020/poincare-new-derivation",
-      "prev_sha": "ab79bf9459",
-      "curr_sha": "4bf2d65b22",
-      "file_delta": 1,
-      "pushed_at": "2027-01-02T05:40:07Z"
+      "file_delta": 3,
+      "pushed_at": "2027-01-02T07:12:09Z"
     },
     {
       "repo": "irinayar/MyPseudotopology-Lean",
-      "prev_sha": "044a15a208",
-      "curr_sha": "701b138a86",
+      "prev_sha": "4a905b7160",
+      "curr_sha": "9cef5b062c",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T05:52:33Z"
+      "pushed_at": "2027-01-02T07:41:57Z"
     },
     {
       "repo": "ishanpakuwal/open-math-proofs",
-      "prev_sha": "d9a20d263c",
-      "curr_sha": "8133fb04f7",
-      "file_delta": 819,
-      "pushed_at": "2027-01-02T06:48:22Z"
-    },
-    {
-      "repo": "isitsolved/journal",
-      "prev_sha": "0386fac347",
-      "curr_sha": "677be0dee9",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T03:30:10Z"
-    },
-    {
-      "repo": "iso-h/proofs",
-      "prev_sha": "1dde5da310",
-      "curr_sha": "4191f6a2d8",
-      "file_delta": 7,
-      "pushed_at": "2027-01-02T04:48:35Z"
+      "prev_sha": "7e70d16699",
+      "curr_sha": "6f96c63ebc",
+      "file_delta": 43,
+      "pushed_at": "2027-01-02T07:23:27Z"
     },
     {
       "repo": "itakura-hidetoshi/KuuOS",
-      "prev_sha": "2be4523dc2",
-      "curr_sha": "e58aca9e9f",
-      "file_delta": 18,
-      "pushed_at": "2027-01-02T06:59:23Z"
+      "prev_sha": "a8258f4db1",
+      "curr_sha": "ab8f3bf1f5",
+      "file_delta": 5,
+      "pushed_at": "2027-01-02T07:53:28Z"
     },
     {
       "repo": "jayyswan/ppt-lean",
-      "prev_sha": "c2d0683b65",
+      "prev_sha": "cf5bf5e3d6",
       "curr_sha": "9fa7f31d63",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:44:30Z"
-    },
-    {
-      "repo": "jdhart81/ecolib",
-      "prev_sha": "22bb580d1f",
-      "curr_sha": "af99385065",
-      "file_delta": 1,
-      "pushed_at": "2027-01-02T03:04:18Z"
-    },
-    {
-      "repo": "jdhart81/viridis-canon",
-      "prev_sha": "dc2920d760",
-      "curr_sha": "13496c2d9f",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T06:11:37Z"
-    },
-    {
-      "repo": "jdhart81/viridis-research",
-      "prev_sha": "948d847853",
-      "curr_sha": "371c75ab47",
-      "file_delta": 3,
-      "pushed_at": "2027-01-02T03:52:52Z"
-    },
-    {
-      "repo": "jdmarlow86/relatics",
-      "prev_sha": "3c7d9f2485",
-      "curr_sha": "d145361578",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T03:43:52Z"
-    },
-    {
-      "repo": "jeffgurd888/thet-logos",
-      "prev_sha": "afa94bea0d",
-      "curr_sha": "e895162abc",
-      "file_delta": 1,
-      "pushed_at": "2027-01-02T04:22:58Z"
+      "pushed_at": "2027-01-02T07:10:25Z"
     },
     {
       "repo": "jiajunma/unipotentrepn",
-      "prev_sha": "da53606feb",
-      "curr_sha": "0dc1b865d8",
-      "file_delta": 224,
-      "pushed_at": "2027-01-02T06:59:01Z"
+      "prev_sha": "1c0ac039d8",
+      "curr_sha": "68daa708c0",
+      "file_delta": 101,
+      "pushed_at": "2027-01-02T07:47:44Z"
     },
     {
-      "repo": "jkfarland-bot/FailingModel",
-      "prev_sha": "b4f6a63342",
-      "curr_sha": "c0375edb86",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T06:21:27Z"
+      "repo": "johnjanik/M23",
+      "prev_sha": "ddae1e0eaa",
+      "curr_sha": "206ef7aa99",
+      "file_delta": 206,
+      "pushed_at": "2027-01-02T07:23:27Z"
     },
     {
       "repo": "jonwashburn/recognition-physics",
-      "prev_sha": "cf9e1edb10",
+      "prev_sha": "151906ce19",
       "curr_sha": "8dd021322f",
-      "file_delta": 166,
-      "pushed_at": "2027-01-02T06:25:30Z"
-    },
-    {
-      "repo": "josusanmartin/riemann",
-      "prev_sha": "b89904df7c",
-      "curr_sha": "d118b72331",
-      "file_delta": 4,
-      "pushed_at": "2027-01-02T06:33:59Z"
+      "file_delta": 7,
+      "pushed_at": "2027-01-02T07:31:29Z"
     },
     {
       "repo": "jsboige/CoursIA",
-      "prev_sha": "861c6c28d3",
-      "curr_sha": "9709076bff",
+      "prev_sha": "9709076bff",
+      "curr_sha": "57b96f3045",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:56:45Z"
+      "pushed_at": "2027-01-02T07:54:48Z"
     },
     {
       "repo": "jtauber/collatz",
-      "prev_sha": "589480f976",
-      "curr_sha": "6b43fb3c0d",
+      "prev_sha": "8c5eb4a983",
+      "curr_sha": "671839f901",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:58:58Z"
+      "pushed_at": "2027-01-02T07:53:38Z"
     },
     {
-      "repo": "jvvk/mathematics",
-      "prev_sha": "49efdf449b",
-      "curr_sha": "e5d2d95ac5",
-      "file_delta": 21,
-      "pushed_at": "2027-01-02T02:16:14Z"
+      "repo": "junhoyeo/loeb",
+      "prev_sha": "dbd02957d6",
+      "curr_sha": "527183e90b",
+      "file_delta": 5,
+      "pushed_at": "2027-01-01T18:50:39Z"
+    },
+    {
+      "repo": "jzalev/OperatorAlgebraicQuantumFrames",
+      "prev_sha": "8163c65dca",
+      "curr_sha": "2812dc8a8f",
+      "file_delta": 0,
+      "pushed_at": "2027-01-01T04:34:42Z"
+    },
+    {
+      "repo": "karlesmarin/formalizations",
+      "prev_sha": "69a53de278",
+      "curr_sha": "47f0135257",
+      "file_delta": 11,
+      "pushed_at": "2027-01-02T07:52:38Z"
     },
     {
       "repo": "karlesmarin/formalizations",
@@ -1801,24 +1510,24 @@
     },
     {
       "repo": "katopz/katgpt-rs",
-      "prev_sha": "e1f9658cb5",
-      "curr_sha": "ada32e128b",
+      "prev_sha": "4f0dab6a75",
+      "curr_sha": "dd4bc04345",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T03:45:03Z"
+      "pushed_at": "2027-01-02T07:57:34Z"
     },
     {
-      "repo": "kazah-png/athanor",
-      "prev_sha": "fe6e7a0977",
-      "curr_sha": "340ccf74b5",
+      "repo": "kazah-png/aegis-vmm",
+      "prev_sha": "a76d82bad3",
+      "curr_sha": "5bbadfadfc",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T02:21:12Z"
+      "pushed_at": "2027-01-01T06:21:29Z"
     },
     {
-      "repo": "kent-tokyo/acorde",
-      "prev_sha": "51c25b8b24",
-      "curr_sha": "9842e77d64",
+      "repo": "kent-tokyo/chematic",
+      "prev_sha": "2033edd052",
+      "curr_sha": "dd69809976",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T05:25:56Z"
+      "pushed_at": "2027-01-02T07:25:55Z"
     },
     {
       "repo": "kent-tokyo/chematic",
@@ -1829,94 +1538,80 @@
     },
     {
       "repo": "kent-tokyo/chemilva",
-      "prev_sha": "e3cc2e3e71",
+      "prev_sha": "6e5b711c75",
       "curr_sha": "97277730ed",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:55:57Z"
-    },
-    {
-      "repo": "kent-tokyo/hoppin",
-      "prev_sha": "722bf20b2e",
-      "curr_sha": "f60b286ebd",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T06:31:37Z"
+      "pushed_at": "2027-01-02T07:20:09Z"
     },
     {
       "repo": "kent-tokyo/sekirei",
-      "prev_sha": "0db9e01222",
+      "prev_sha": "e1571bcbcd",
       "curr_sha": "26cace461a",
       "file_delta": 0,
       "pushed_at": "2027-01-02T06:54:28Z"
     },
     {
       "repo": "kevinheavey/bald",
-      "prev_sha": "3bfd5a4a64",
+      "prev_sha": "b85e2c9aaf",
       "curr_sha": "a212052174",
-      "file_delta": 4,
+      "file_delta": 0,
       "pushed_at": "2027-01-02T06:46:42Z"
     },
     {
       "repo": "kimjooyoon/blood-lean",
-      "prev_sha": "fbde9813a9",
-      "curr_sha": "d594a7b643",
-      "file_delta": 13,
-      "pushed_at": "2027-01-02T06:54:12Z"
+      "prev_sha": "7543ab73bf",
+      "curr_sha": "b992b39dc2",
+      "file_delta": 5,
+      "pushed_at": "2027-01-02T07:58:01Z"
     },
     {
       "repo": "kitproj/go2lean",
-      "prev_sha": "d9c03e5555",
-      "curr_sha": "0fa51fa26f",
-      "file_delta": 42,
-      "pushed_at": "2027-01-02T06:58:52Z"
+      "prev_sha": "53715bbe19",
+      "curr_sha": "dfd2a0a138",
+      "file_delta": 8,
+      "pushed_at": "2027-01-02T07:51:47Z"
     },
     {
       "repo": "kixel-ai/rind",
-      "prev_sha": "ec9595ecae",
-      "curr_sha": "28f8a453d1",
+      "prev_sha": "699cd05dfc",
+      "curr_sha": "7942a1479c",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:54:50Z"
-    },
-    {
-      "repo": "kmehltretter82/minimal_logic",
-      "prev_sha": "6991c6c482",
-      "curr_sha": "f78df4f3d7",
-      "file_delta": 38,
-      "pushed_at": "2027-01-02T03:46:34Z"
+      "pushed_at": "2027-01-02T07:52:44Z"
     },
     {
       "repo": "kokuyouwind/spinelean",
-      "prev_sha": "7290bc961d",
-      "curr_sha": "1df816d105",
+      "prev_sha": "1df816d105",
+      "curr_sha": "43783a6e42",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:35:32Z"
+      "pushed_at": "2027-01-02T07:34:58Z"
     },
     {
       "repo": "kortana78/axiom",
-      "prev_sha": "ccabe95a62",
-      "curr_sha": "d4e94a43ef",
+      "prev_sha": "ad1c9149ed",
+      "curr_sha": "ad1c68127b",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:50:10Z"
-    },
-    {
-      "repo": "ksepehr/math",
-      "prev_sha": "2e28c1f657",
-      "curr_sha": "14aa5b4b7a",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T04:29:38Z"
+      "pushed_at": "2027-01-02T07:38:41Z"
     },
     {
       "repo": "kumori-ai/sparebrains",
-      "prev_sha": "23c3668a30",
-      "curr_sha": "2542dec3fd",
-      "file_delta": 1,
-      "pushed_at": "2027-01-02T06:24:00Z"
+      "prev_sha": "cae36f2856",
+      "curr_sha": "46b8e9dcd8",
+      "file_delta": 0,
+      "pushed_at": "2027-01-02T07:53:18Z"
     },
     {
-      "repo": "kzhang66/witsenhausen-palomar",
-      "prev_sha": "349d8f2b4b",
-      "curr_sha": "760651abff",
+      "repo": "l4rp7/vexil",
+      "prev_sha": "36f166de68",
+      "curr_sha": "6ca61f1b59",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T04:55:51Z"
+      "pushed_at": "2027-01-01T21:20:25Z"
+    },
+    {
+      "repo": "lakatos-ts/thales",
+      "prev_sha": "7946b0ac89",
+      "curr_sha": "3eb5e3c416",
+      "file_delta": 3,
+      "pushed_at": "2027-01-02T07:15:16Z"
     },
     {
       "repo": "lakatos-ts/thales",
@@ -1927,290 +1622,171 @@
     },
     {
       "repo": "lana-agents/iut",
-      "prev_sha": "22117d6ce9",
-      "curr_sha": "479811c25c",
-      "file_delta": 2,
+      "prev_sha": "479811c25c",
+      "curr_sha": "01fd09b5da",
+      "file_delta": 3,
       "pushed_at": "2027-01-02T06:59:27Z"
     },
     {
-      "repo": "lankp/Formalization-Project",
-      "prev_sha": "e6858ccc29",
-      "curr_sha": "5891dc18b1",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T05:30:36Z"
-    },
-    {
       "repo": "latticedefect/rh-lean",
-      "prev_sha": "d73f1510cc",
-      "curr_sha": "d8b4d619b3",
-      "file_delta": 126,
-      "pushed_at": "2027-01-02T06:51:27Z"
+      "prev_sha": "026f01088a",
+      "curr_sha": "5e358c1813",
+      "file_delta": 83,
+      "pushed_at": "2027-01-02T07:59:22Z"
     },
     {
       "repo": "lazabanma123/accord",
       "prev_sha": "524b89e91d",
       "curr_sha": "dfd4d6c0fb",
       "file_delta": 6,
-      "pushed_at": "2026-12-31T16:02:28Z"
+      "pushed_at": "2027-01-02T07:06:31Z"
     },
     {
       "repo": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
-      "prev_sha": "e914e4b33c",
-      "curr_sha": "3bb2a6dbb2",
-      "file_delta": 1127,
-      "pushed_at": "2027-01-02T06:58:08Z"
+      "prev_sha": "3bb2a6dbb2",
+      "curr_sha": "794fd7320f",
+      "file_delta": 48,
+      "pushed_at": "2027-01-02T07:54:18Z"
     },
     {
-      "repo": "ldallolio/crosscheck",
-      "prev_sha": "173c3e99db",
-      "curr_sha": "0a68b985ed",
+      "repo": "lcww1/turmite-lean-interop",
+      "prev_sha": "0b89618bae",
+      "curr_sha": "fc6f977391",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:03:44Z"
+      "pushed_at": "2027-01-01T23:25:14Z"
     },
     {
       "repo": "leaderiop/tslean",
-      "prev_sha": "4cf142065a",
-      "curr_sha": "ebc305651e",
-      "file_delta": 2,
-      "pushed_at": "2027-01-02T06:25:05Z"
-    },
-    {
-      "repo": "lean-cn-law/lean-cn-law",
-      "prev_sha": "7f5046a61a",
-      "curr_sha": "f6f488f1d3",
-      "file_delta": 50,
-      "pushed_at": "2027-01-02T06:29:29Z"
-    },
-    {
-      "repo": "leanEthereum/leanPCS",
-      "prev_sha": "d8737ba78f",
-      "curr_sha": "86327a2b8f",
-      "file_delta": -133,
-      "pushed_at": "2027-01-02T05:56:09Z"
-    },
-    {
-      "repo": "leanprover-community/batteries",
-      "prev_sha": "2aa3f12d30",
-      "curr_sha": "28280b3eb6",
+      "prev_sha": "07528d2d58",
+      "curr_sha": "5645a3f06b",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T04:40:26Z"
-    },
-    {
-      "repo": "leanprover-community/mathlib-changelog",
-      "prev_sha": "b2b78a2e21",
-      "curr_sha": "0fffc7102b",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T03:40:42Z"
+      "pushed_at": "2027-01-02T07:51:34Z"
     },
     {
       "repo": "leanprover-community/mathlib4",
-      "prev_sha": "02e140ba6e",
-      "curr_sha": "d398ba78e0",
+      "prev_sha": "d398ba78e0",
+      "curr_sha": "3128ace931",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T03:28:47Z"
+      "pushed_at": "2027-01-02T07:53:45Z"
     },
     {
       "repo": "leanprover/downstream-lean4",
-      "prev_sha": "87eb351d32",
-      "curr_sha": "2877897e5a",
-      "file_delta": 6,
+      "prev_sha": "2877897e5a",
+      "curr_sha": "4ca5df610f",
+      "file_delta": 0,
       "pushed_at": "2027-01-02T04:42:05Z"
     },
     {
       "repo": "leanprover/lean-eval",
-      "prev_sha": "1850acb0b5",
-      "curr_sha": "eff2f2014a",
-      "file_delta": 16,
+      "prev_sha": "250b136b28",
+      "curr_sha": "46a4a86c4d",
+      "file_delta": 201,
       "pushed_at": "2027-01-02T06:43:30Z"
     },
     {
       "repo": "leanprover/lean4",
-      "prev_sha": "38f271c392",
-      "curr_sha": "b0a109a972",
-      "file_delta": 3,
-      "pushed_at": "2027-01-02T05:38:43Z"
-    },
-    {
-      "repo": "leanprover/verso-blueprint",
-      "prev_sha": "a8d6a4bc30",
-      "curr_sha": "b460c427d5",
+      "prev_sha": "b0a109a972",
+      "curr_sha": "e7db8b7659",
       "file_delta": 1,
-      "pushed_at": "2027-01-02T02:32:07Z"
+      "pushed_at": "2027-01-02T07:48:30Z"
     },
     {
-      "repo": "lfglabs-dev/lean-infer",
-      "prev_sha": "80f5e4019c",
-      "curr_sha": "8adc566c02",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T06:16:18Z"
+      "repo": "levkropp/peanlib",
+      "prev_sha": "52b95513f0",
+      "curr_sha": "954dd3d43c",
+      "file_delta": 23,
+      "pushed_at": "2027-01-02T06:13:22Z"
     },
     {
       "repo": "lfglabs-dev/lean-native",
-      "prev_sha": "d0c26cacdb",
+      "prev_sha": "323bf2d128",
       "curr_sha": "9e0154f7de",
-      "file_delta": 21,
-      "pushed_at": "2027-01-02T06:59:49Z"
+      "file_delta": 15,
+      "pushed_at": "2027-01-02T07:43:19Z"
     },
     {
       "repo": "lfglabs-dev/verity",
-      "prev_sha": "38f87e2ad1",
+      "prev_sha": "42ecdcf72a",
       "curr_sha": "d16a2a965b",
-      "file_delta": 2,
-      "pushed_at": "2027-01-02T06:48:01Z"
+      "file_delta": 1,
+      "pushed_at": "2027-01-02T07:10:46Z"
     },
     {
       "repo": "lialan/lean-gmir",
-      "prev_sha": "224d61fc9e",
+      "prev_sha": "5c3d5f4365",
       "curr_sha": "63bec6b984",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:43:51Z"
+      "pushed_at": "2027-01-02T07:24:17Z"
     },
     {
       "repo": "libdither/disp",
-      "prev_sha": "6d2c3fd18d",
+      "prev_sha": "9930bd26de",
       "curr_sha": "77dcba8194",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T05:21:46Z"
-    },
-    {
-      "repo": "linmuidanya/even-forest-lean",
-      "prev_sha": "f76a59cd86",
-      "curr_sha": "0abd089d1d",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T05:34:18Z"
-    },
-    {
-      "repo": "lispc/kepler-lean4",
-      "prev_sha": "5c439c27cf",
-      "curr_sha": "d1c3b0ca4e",
-      "file_delta": 381,
-      "pushed_at": "2027-01-02T06:27:30Z"
-    },
-    {
-      "repo": "litlfred/qou",
-      "prev_sha": "7c1bd76dba",
-      "curr_sha": "426d0cd4fe",
-      "file_delta": 29,
-      "pushed_at": "2027-01-02T06:57:44Z"
+      "pushed_at": "2027-01-02T07:31:49Z"
     },
     {
       "repo": "lizaixi01/paper-audit-desk",
-      "prev_sha": "ccc3fdec71",
-      "curr_sha": "67f8e7e650",
-      "file_delta": 39,
-      "pushed_at": "2027-01-02T06:55:58Z"
+      "prev_sha": "ce7d9f8dfd",
+      "curr_sha": "387060346c",
+      "file_delta": 31,
+      "pushed_at": "2027-01-02T07:53:52Z"
     },
     {
-      "repo": "lluiseriksson/THE-ERIKSSON-PROGRAMME",
-      "prev_sha": "e40e551840",
-      "curr_sha": "e3660da1cb",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T06:13:07Z"
-    },
-    {
-      "repo": "lluiseriksson/frontier-knowledge-hub",
-      "prev_sha": "8f7b24d5ff",
-      "curr_sha": "a03972447a",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T06:13:15Z"
+      "repo": "logos-42/Hibs-Physics",
+      "prev_sha": "6f5f484caf",
+      "curr_sha": "23b321730e",
+      "file_delta": 1,
+      "pushed_at": "2027-01-02T07:12:18Z"
     },
     {
       "repo": "luisagreda-aidev/cytocortex",
-      "prev_sha": "4430ff563f",
+      "prev_sha": "ef6698afae",
       "curr_sha": "ec8d877a85",
       "file_delta": 1,
-      "pushed_at": "2027-01-02T04:43:08Z"
+      "pushed_at": "2027-01-02T07:26:23Z"
+    },
+    {
+      "repo": "luisagreda-aidev/pwtp",
+      "prev_sha": "9163882ea7",
+      "curr_sha": "ab0d439015",
+      "file_delta": 0,
+      "pushed_at": "2027-01-02T06:51:40Z"
     },
     {
       "repo": "lukstafi/invargent",
-      "prev_sha": "e14f880e10",
+      "prev_sha": "f1146b7169",
       "curr_sha": "c3694f86dd",
       "file_delta": 0,
       "pushed_at": "2027-01-02T06:35:05Z"
     },
     {
-      "repo": "manman4/OEIS_04",
-      "prev_sha": "3a7ac4b671",
-      "curr_sha": "dc77f567a0",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T03:19:07Z"
-    },
-    {
-      "repo": "math-optimization-problems/c108a-granville-lumley-constant",
-      "prev_sha": "9c777fa4dc",
-      "curr_sha": "7beec2a82f",
-      "file_delta": 24,
-      "pushed_at": "2027-01-02T05:30:26Z"
-    },
-    {
-      "repo": "math-proof/lemma",
-      "prev_sha": "fb83c279e0",
-      "curr_sha": "6af395231f",
-      "file_delta": 75,
-      "pushed_at": "2027-01-02T03:44:58Z"
+      "repo": "math-optimization-problems/c10b-complex-grothendieck-constant",
+      "prev_sha": "c692aeb2bd",
+      "curr_sha": "b3c3159f38",
+      "file_delta": 134,
+      "pushed_at": "2026-12-22T05:38:27Z"
     },
     {
       "repo": "math-yiluo/Langlands-lib",
-      "prev_sha": "ef69e241c9",
-      "curr_sha": "658feaf113",
-      "file_delta": 382,
-      "pushed_at": "2027-01-02T03:04:19Z"
-    },
-    {
-      "repo": "mathdiscoveries/age-based-investing-for-regular-savers",
-      "prev_sha": "b2af00c4ed",
-      "curr_sha": "9a16189d52",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T03:30:53Z"
-    },
-    {
-      "repo": "mathdiscoveries/calibrated-pvg-refinement-paradox",
-      "prev_sha": "b7a1adb509",
-      "curr_sha": "4b71568880",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T03:16:01Z"
-    },
-    {
-      "repo": "mathdiscoveries/chow-robbins-coin-game",
-      "prev_sha": "9190aa7164",
-      "curr_sha": "7dc0b12349",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T03:16:09Z"
-    },
-    {
-      "repo": "mathdiscoveries/degree2-rademacher-chaos-kurtosis-bound",
-      "prev_sha": "72843be1e6",
-      "curr_sha": "601151d73d",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T02:58:46Z"
-    },
-    {
-      "repo": "mathdiscoveries/doc-quantum-channels-envelope-ppt-squared",
-      "prev_sha": "5572ce6963",
-      "curr_sha": "6575c37376",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T03:18:45Z"
+      "prev_sha": "4823fa06fd",
+      "curr_sha": "821f6b28b8",
+      "file_delta": 258,
+      "pushed_at": "2027-01-02T07:04:36Z"
     },
     {
       "repo": "mathdiscoveries/gcd-omega-graph-nested-colourings-threshold",
       "prev_sha": "ce108f8ae6",
       "curr_sha": "73bc8ce9a5",
       "file_delta": 0,
-      "pushed_at": "2026-12-31T04:59:22Z"
+      "pushed_at": "2027-01-02T07:13:48Z"
     },
     {
-      "repo": "mathdiscoveries/lychrel-base10-4run",
-      "prev_sha": "923a9a1488",
-      "curr_sha": "d34702f357",
+      "repo": "mathdiscoveries/second-numerical-index-hilbert-function-spaces",
+      "prev_sha": "e6dfff5db6",
+      "curr_sha": "4c60cb3e85",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T02:45:21Z"
-    },
-    {
-      "repo": "mathdiscoveries/multi-species-lattice-gas-zero-free-polydisk",
-      "prev_sha": "a4758c078e",
-      "curr_sha": "02c62aa23f",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T03:52:09Z"
+      "pushed_at": "2027-01-02T07:25:14Z"
     },
     {
       "repo": "mathdiscoveries/second-numerical-index-hilbert-function-spaces",
@@ -2221,198 +1797,149 @@
     },
     {
       "repo": "mathdiscoveries/sharp-shrinkage-threshold-against-re-entry",
-      "prev_sha": "3d39143bc7",
+      "prev_sha": "69497ce474",
       "curr_sha": "54d2b671f1",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:11:58Z"
-    },
-    {
-      "repo": "mathdiscoveries/the-ouroboros-conjecture",
-      "prev_sha": "4fdc9b3c3a",
-      "curr_sha": "1c0b01331a",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T05:12:23Z"
-    },
-    {
-      "repo": "matheconlib/matheconlib",
-      "prev_sha": "830ae6b911",
-      "curr_sha": "b7a7d7bbba",
-      "file_delta": 2,
-      "pushed_at": "2027-01-02T06:21:28Z"
+      "pushed_at": "2027-01-02T07:12:54Z"
     },
     {
       "repo": "matthiasgoergens/linear-matroid",
-      "prev_sha": "5b656a387a",
-      "curr_sha": "65fda0c701",
-      "file_delta": 43,
-      "pushed_at": "2027-01-02T06:56:33Z"
+      "prev_sha": "54943dca20",
+      "curr_sha": "c72164e339",
+      "file_delta": 18,
+      "pushed_at": "2027-01-02T07:54:15Z"
+    },
+    {
+      "repo": "mccorvie/arithmetic-deformations-masullo",
+      "prev_sha": "6737fd83f1",
+      "curr_sha": "58028a4a4a",
+      "file_delta": 4481,
+      "pushed_at": "2027-01-02T07:42:33Z"
     },
     {
       "repo": "meganemura/sigfactory",
-      "prev_sha": "91b0d38b21",
+      "prev_sha": "d0d926f230",
       "curr_sha": "a930b4e303",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:50:11Z"
+      "pushed_at": "2027-01-02T07:42:21Z"
     },
     {
       "repo": "mensch72/lean_safe_agent_design",
-      "prev_sha": "f1c52860a5",
-      "curr_sha": "2c147ca156",
-      "file_delta": 154,
-      "pushed_at": "2027-01-02T06:55:11Z"
+      "prev_sha": "312d784fba",
+      "curr_sha": "8bd32e827b",
+      "file_delta": 89,
+      "pushed_at": "2027-01-02T07:48:55Z"
     },
     {
       "repo": "metask-ai/metacodes",
-      "prev_sha": "ce5b7fc4dc",
+      "prev_sha": "d86c44e9ed",
       "curr_sha": "a415ffb99f",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:38:27Z"
+      "pushed_at": "2027-01-02T07:53:42Z"
+    },
+    {
+      "repo": "mhogrefe/azurite",
+      "prev_sha": "99789653db",
+      "curr_sha": "ba53eeef03",
+      "file_delta": 2,
+      "pushed_at": "2027-01-01T11:45:23Z"
     },
     {
       "repo": "michaelreaton/Diesis",
-      "prev_sha": "5c5b029691",
-      "curr_sha": "89a6bb82b9",
+      "prev_sha": "7d3792bf8b",
+      "curr_sha": "b30ebe3f70",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:48:02Z"
-    },
-    {
-      "repo": "midspiral/LemmaScript",
-      "prev_sha": "21d2979d68",
-      "curr_sha": "5102f484c7",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T05:02:26Z"
-    },
-    {
-      "repo": "miolini/tlean",
-      "prev_sha": "31eebad4b8",
-      "curr_sha": "c3bc312590",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T05:39:54Z"
+      "pushed_at": "2027-01-02T07:52:23Z"
     },
     {
       "repo": "mischa-thisness/PhysProof",
-      "prev_sha": "c80d251510",
-      "curr_sha": "90de640560",
-      "file_delta": 6,
-      "pushed_at": "2027-01-02T06:05:23Z"
+      "prev_sha": "90de640560",
+      "curr_sha": "ae4ccf17b4",
+      "file_delta": 2,
+      "pushed_at": "2027-01-02T07:37:52Z"
     },
     {
       "repo": "mischa-thisness/physproof-forge",
-      "prev_sha": "28e88a8efe",
+      "prev_sha": "7ff78308b4",
       "curr_sha": "1c7b8a1aa4",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:54:05Z"
-    },
-    {
-      "repo": "mischa-thisness/physproof-system",
-      "prev_sha": "b9595194de",
-      "curr_sha": "538d94a0a5",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T03:55:33Z"
+      "pushed_at": "2027-01-02T07:30:04Z"
     },
     {
       "repo": "momota1029/yulang",
-      "prev_sha": "cd2dca9ddb",
-      "curr_sha": "41bf56bc22",
-      "file_delta": 17,
-      "pushed_at": "2027-01-02T06:43:02Z"
+      "prev_sha": "23b938ce0a",
+      "curr_sha": "0a496c64ac",
+      "file_delta": 6,
+      "pushed_at": "2027-01-02T07:35:56Z"
     },
     {
       "repo": "murbard/RischTragerBronstein",
-      "prev_sha": "ccee076350",
-      "curr_sha": "13fdeb94c7",
-      "file_delta": 13,
+      "prev_sha": "13fdeb94c7",
+      "curr_sha": "030df8d706",
+      "file_delta": 5,
       "pushed_at": "2027-01-02T06:28:43Z"
     },
     {
       "repo": "mxym/math",
-      "prev_sha": "df03536644",
-      "curr_sha": "a7cee1dcf3",
+      "prev_sha": "37526b87da",
+      "curr_sha": "8af2163795",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:55:07Z"
+      "pushed_at": "2027-01-02T07:42:37Z"
     },
     {
-      "repo": "nahatav/nontheorems",
-      "prev_sha": "be558e40ee",
-      "curr_sha": "31f32a3977",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T03:21:04Z"
+      "repo": "nagisanzenin/nagi-quant",
+      "prev_sha": "702c1c15c2",
+      "curr_sha": "c02e3c11dd",
+      "file_delta": 1,
+      "pushed_at": "2026-12-31T13:43:11Z"
     },
     {
       "repo": "naoki-cpp/LeanCondensedMatter",
-      "prev_sha": "47459f51b2",
-      "curr_sha": "d786c48288",
-      "file_delta": 1,
-      "pushed_at": "2027-01-02T06:58:35Z"
+      "prev_sha": "bf5284972a",
+      "curr_sha": "c39dbc9a46",
+      "file_delta": 0,
+      "pushed_at": "2027-01-02T07:45:41Z"
     },
     {
       "repo": "narumiruna/optimlib",
-      "prev_sha": "aef088a0c2",
-      "curr_sha": "eebaf6f5e5",
-      "file_delta": 36,
+      "prev_sha": "eebaf6f5e5",
+      "curr_sha": "576914a016",
+      "file_delta": 170,
       "pushed_at": "2027-01-02T03:11:55Z"
     },
     {
-      "repo": "nasqret/langton",
-      "prev_sha": "141e003102",
-      "curr_sha": "244b6bae62",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T04:31:19Z"
-    },
-    {
       "repo": "natsuzora-dev/tazuna",
-      "prev_sha": "44c293b582",
-      "curr_sha": "7f13e640f8",
-      "file_delta": 1,
-      "pushed_at": "2027-01-02T03:32:51Z"
-    },
-    {
-      "repo": "nazeeh111/LIGHTCONE",
-      "prev_sha": "e9f9f79c83",
-      "curr_sha": "9c5d085f4d",
-      "file_delta": 2,
-      "pushed_at": "2027-01-02T02:56:30Z"
-    },
-    {
-      "repo": "nazeeh111/open-physics",
-      "prev_sha": "b5bce2c039",
-      "curr_sha": "2dafdc09d3",
-      "file_delta": 48,
-      "pushed_at": "2027-01-02T02:59:59Z"
-    },
-    {
-      "repo": "nemonuri/nm-study-formal-verification",
-      "prev_sha": "b361bd82c9",
-      "curr_sha": "a348b786dc",
-      "file_delta": 1,
-      "pushed_at": "2027-01-02T02:38:40Z"
+      "prev_sha": "7f13e640f8",
+      "curr_sha": "cba281c64d",
+      "file_delta": 0,
+      "pushed_at": "2027-01-02T07:50:37Z"
     },
     {
       "repo": "nicholaskouns-create/Identity",
-      "prev_sha": "ebaebcf6c2",
-      "curr_sha": "96f1df8917",
+      "prev_sha": "3ff0728d22",
+      "curr_sha": "0c3c22f7e8",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:44:58Z"
+      "pushed_at": "2027-01-02T07:44:32Z"
     },
     {
       "repo": "nickethier/vergo",
-      "prev_sha": "97116fa099",
-      "curr_sha": "40058e5da5",
+      "prev_sha": "9da56dc00c",
+      "curr_sha": "ff6c1c0724",
       "file_delta": 2,
-      "pushed_at": "2027-01-02T06:46:09Z"
+      "pushed_at": "2027-01-02T07:51:43Z"
     },
     {
       "repo": "nik190799/math-proofs",
-      "prev_sha": "de3f2ccfae",
-      "curr_sha": "4caa081707",
+      "prev_sha": "4caa081707",
+      "curr_sha": "e69b2b0caa",
       "file_delta": 0,
       "pushed_at": "2027-01-02T05:33:46Z"
     },
     {
       "repo": "nmoinvaz/multidouble",
-      "prev_sha": "c9b370b12f",
+      "prev_sha": "88478146d1",
       "curr_sha": "ebceb6f38c",
-      "file_delta": 4,
+      "file_delta": 0,
       "pushed_at": "2027-01-02T06:59:19Z"
     },
     {
@@ -2424,122 +1951,66 @@
     },
     {
       "repo": "op15066212/josephus-collatz-bridge",
-      "prev_sha": "8c4ec93641",
-      "curr_sha": "401ef5cb7e",
+      "prev_sha": "fb0aa0e5d9",
+      "curr_sha": "dafa98862a",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:36:50Z"
+      "pushed_at": "2027-01-02T07:54:26Z"
     },
     {
       "repo": "pannous/wax",
-      "prev_sha": "29a6721524",
-      "curr_sha": "2944a1f0cf",
-      "file_delta": 4,
-      "pushed_at": "2027-01-02T06:59:40Z"
-    },
-    {
-      "repo": "patrickkelava1994-bot/rationalhodge",
-      "prev_sha": "25494e2037",
-      "curr_sha": "7540b3eaeb",
-      "file_delta": 44,
-      "pushed_at": "2027-01-02T03:32:20Z"
+      "prev_sha": "36d2787af6",
+      "curr_sha": "dbf6b5ab6f",
+      "file_delta": 0,
+      "pushed_at": "2027-01-02T07:30:29Z"
     },
     {
       "repo": "phase-theory/phase-theory-draft",
-      "prev_sha": "5adb42f305",
-      "curr_sha": "ba2db43478",
+      "prev_sha": "ba2db43478",
+      "curr_sha": "c5c8faa817",
       "file_delta": 0,
       "pushed_at": "2027-01-02T05:21:16Z"
     },
     {
       "repo": "physicslib/physicslib4",
-      "prev_sha": "c0e4cf559b",
-      "curr_sha": "fdf3577ed2",
-      "file_delta": 2,
-      "pushed_at": "2027-01-02T06:48:36Z"
-    },
-    {
-      "repo": "physlib-community/PhyslibFrontier_mirror",
-      "prev_sha": "ae54875938",
-      "curr_sha": "ee85ffc182",
-      "file_delta": 10,
-      "pushed_at": "2027-01-02T05:53:21Z"
+      "prev_sha": "fdf3577ed2",
+      "curr_sha": "8a3396e2fc",
+      "file_delta": 0,
+      "pushed_at": "2027-01-02T07:33:11Z"
     },
     {
       "repo": "pmatos/mojo-grimoire",
-      "prev_sha": "02af49d893",
-      "curr_sha": "4565f856aa",
-      "file_delta": 49,
-      "pushed_at": "2027-01-02T06:58:26Z"
-    },
-    {
-      "repo": "pragyaangaur/discrete-geometry",
-      "prev_sha": "c47514c50f",
-      "curr_sha": "40abe02065",
+      "prev_sha": "4565f856aa",
+      "curr_sha": "4628c00c2f",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T04:26:04Z"
+      "pushed_at": "2027-01-02T07:49:13Z"
     },
     {
       "repo": "prevostad/Incognita",
-      "prev_sha": "a04ee04933",
-      "curr_sha": "784571e140",
-      "file_delta": 41,
-      "pushed_at": "2027-01-02T06:32:20Z"
-    },
-    {
-      "repo": "proximity-prize/proximity-prize",
-      "prev_sha": "63f8869e26",
-      "curr_sha": "47ff1311cc",
-      "file_delta": -300,
-      "pushed_at": "2027-01-02T03:32:52Z"
-    },
-    {
-      "repo": "psinary-sketch/SIDE-explicit-formula",
-      "prev_sha": "e3c0ed3925",
-      "curr_sha": "0f6485686f",
-      "file_delta": 4,
-      "pushed_at": "2027-01-02T06:31:09Z"
-    },
-    {
-      "repo": "qedcheck/qedcheck",
-      "prev_sha": "8e6b95f8f7",
-      "curr_sha": "653a8f6896",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T02:30:05Z"
-    },
-    {
-      "repo": "qpwimblik/stackC",
-      "prev_sha": "a95486bb22",
-      "curr_sha": "3f649b5091",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T05:16:57Z"
+      "prev_sha": "c881f53542",
+      "curr_sha": "695436790d",
+      "file_delta": 8,
+      "pushed_at": "2027-01-02T07:35:18Z"
     },
     {
       "repo": "rainshed/Lean4QIntegrability",
-      "prev_sha": "bb2ebc78a6",
-      "curr_sha": "b5e772ef7a",
-      "file_delta": 0,
+      "prev_sha": "b5e772ef7a",
+      "curr_sha": "2b10ea446c",
+      "file_delta": 101,
       "pushed_at": "2027-01-02T02:28:54Z"
     },
     {
-      "repo": "rickyjreyes/math",
-      "prev_sha": "1a33c0330e",
-      "curr_sha": "8c205b8ba4",
-      "file_delta": 59,
-      "pushed_at": "2027-01-02T06:26:01Z"
-    },
-    {
-      "repo": "rkirov/linear-algebra-done-right-lean",
-      "prev_sha": "14737fd0c5",
-      "curr_sha": "24bb0099f8",
+      "repo": "rajveersinh-is-dev/ProofGen",
+      "prev_sha": "aa1129fce3",
+      "curr_sha": "4c236f5168",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T02:02:47Z"
+      "pushed_at": "2027-01-02T07:41:53Z"
     },
     {
-      "repo": "sam-lippert/arest",
-      "prev_sha": "6761f4f37e",
-      "curr_sha": "072bed3388",
-      "file_delta": 2,
-      "pushed_at": "2027-01-02T03:06:19Z"
+      "repo": "sarveshkapre/discoveries",
+      "prev_sha": "2188ae1084",
+      "curr_sha": "9f62b513f8",
+      "file_delta": 216,
+      "pushed_at": "2027-01-02T06:37:23Z"
     },
     {
       "repo": "sarveshkapre/discoveries",
@@ -2550,143 +2021,87 @@
     },
     {
       "repo": "schlafly1/realfp",
-      "prev_sha": "787c92b02d",
+      "prev_sha": "f2e19c6a34",
       "curr_sha": "8e2ddacc22",
-      "file_delta": 11,
+      "file_delta": 4,
       "pushed_at": "2027-01-02T06:43:26Z"
     },
     {
-      "repo": "schlafly1/sphere-packing",
-      "prev_sha": "52c2e04b21",
-      "curr_sha": "a0934f16c3",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T02:30:39Z"
+      "repo": "sebthedoc/the-price-of-being-right",
+      "prev_sha": "12c24ff560",
+      "curr_sha": "764d2790be",
+      "file_delta": 501,
+      "pushed_at": "2026-12-31T12:30:19Z"
     },
     {
       "repo": "shihangw/tolean",
-      "prev_sha": "6e1163fe23",
-      "curr_sha": "9054fc79ab",
-      "file_delta": 3,
-      "pushed_at": "2027-01-02T06:47:14Z"
-    },
-    {
-      "repo": "shivam88-lean/MPCClean",
-      "prev_sha": "ccb1a6412a",
-      "curr_sha": "5ef968832b",
-      "file_delta": 1,
-      "pushed_at": "2027-01-02T02:37:20Z"
-    },
-    {
-      "repo": "shkvik/typezero",
-      "prev_sha": "e465cc569d",
-      "curr_sha": "3891c00cf9",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T03:34:40Z"
-    },
-    {
-      "repo": "sic-lang/sic",
-      "prev_sha": "ca2204a948",
-      "curr_sha": "fbb760e258",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T03:36:27Z"
+      "prev_sha": "cf0e48f526",
+      "curr_sha": "0c1a01cf96",
+      "file_delta": 2,
+      "pushed_at": "2027-01-02T07:43:06Z"
     },
     {
       "repo": "sidra-lang/sidra.sdr",
-      "prev_sha": "2a0f1dc689",
-      "curr_sha": "78da1b8867",
+      "prev_sha": "78da1b8867",
+      "curr_sha": "ac2cc0a72c",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:39:41Z"
+      "pushed_at": "2027-01-02T07:38:14Z"
     },
     {
       "repo": "sigilante/lean-ski",
-      "prev_sha": "840b9ab0ea",
-      "curr_sha": "c3bae4c822",
+      "prev_sha": "c3bae4c822",
+      "curr_sha": "264f5afacd",
       "file_delta": 2,
-      "pushed_at": "2027-01-02T05:13:27Z"
-    },
-    {
-      "repo": "slitsey/catalan-irrationality-measure",
-      "prev_sha": "becdc4ad4d",
-      "curr_sha": "eacc6a71d9",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T04:09:00Z"
-    },
-    {
-      "repo": "sqla-native/queryspy-proofs",
-      "prev_sha": "0fb4803641",
-      "curr_sha": "c30519fc5b",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T02:01:25Z"
+      "pushed_at": "2027-01-02T07:44:10Z"
     },
     {
       "repo": "ssenge/LAIF",
-      "prev_sha": "fe7081fb82",
-      "curr_sha": "3924fc3e69",
+      "prev_sha": "3924fc3e69",
+      "curr_sha": "7d8c5cdaed",
       "file_delta": 0,
       "pushed_at": "2027-01-02T06:17:23Z"
     },
     {
-      "repo": "stefanpenner/git-mq",
-      "prev_sha": "cb69e14af8",
-      "curr_sha": "9718d5ba19",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T06:31:02Z"
-    },
-    {
       "repo": "sthubbar/lean-lab-ci",
-      "prev_sha": "96d2ee7810",
+      "prev_sha": "6f245c0d10",
       "curr_sha": "b42e9e7b59",
-      "file_delta": 22,
-      "pushed_at": "2027-01-02T06:43:51Z"
-    },
-    {
-      "repo": "stockedge/RubyLemma",
-      "prev_sha": "415f583d81",
-      "curr_sha": "e25c42aa60",
-      "file_delta": 4,
-      "pushed_at": "2027-01-02T03:12:51Z"
-    },
-    {
-      "repo": "substratum-labs/harmonia",
-      "prev_sha": "69b357656d",
-      "curr_sha": "45d8280332",
-      "file_delta": 24,
-      "pushed_at": "2027-01-02T04:10:52Z"
-    },
-    {
-      "repo": "suns1232023/HTSIE-Research-Program",
-      "prev_sha": "11450da486",
-      "curr_sha": "58bbe3811c",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T04:59:01Z"
-    },
-    {
-      "repo": "sw1sh/vibe-proof",
-      "prev_sha": "8c339fbf1b",
-      "curr_sha": "acca2d1ba4",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T06:17:50Z"
+      "file_delta": 9,
+      "pushed_at": "2027-01-02T07:54:40Z"
     },
     {
       "repo": "taco-jpg/p196-algorithm",
-      "prev_sha": "c23a604e16",
-      "curr_sha": "c4987cf5a1",
-      "file_delta": 560,
-      "pushed_at": "2027-01-02T07:02:26Z"
+      "prev_sha": "3f3a52be1f",
+      "curr_sha": "889bc118bd",
+      "file_delta": 158,
+      "pushed_at": "2027-01-02T07:58:51Z"
+    },
+    {
+      "repo": "taecoshida/lean-proofs",
+      "prev_sha": "98f62ba729",
+      "curr_sha": "3aa05a6ae8",
+      "file_delta": 0,
+      "pushed_at": "2027-01-02T07:46:06Z"
     },
     {
       "repo": "taut-lang/taut",
-      "prev_sha": "26ac0f9eee",
-      "curr_sha": "96ffb83da9",
+      "prev_sha": "a2b038ecb7",
+      "curr_sha": "d36671ce05",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:50:33Z"
+      "pushed_at": "2027-01-02T07:48:12Z"
+    },
+    {
+      "repo": "the-omega-institute/omegamath",
+      "prev_sha": "b401d97d8a",
+      "curr_sha": "06498cd7f2",
+      "file_delta": 0,
+      "pushed_at": "2027-01-02T00:57:21Z"
     },
     {
       "repo": "the-omega-institute/trureturing",
-      "prev_sha": "707c29a298",
-      "curr_sha": "1018750143",
-      "file_delta": 61,
-      "pushed_at": "2027-01-02T06:49:47Z"
+      "prev_sha": "d1069cca8c",
+      "curr_sha": "018c240a4a",
+      "file_delta": 19,
+      "pushed_at": "2027-01-02T07:42:12Z"
     },
     {
       "repo": "theironchef/cads-last-stand",
@@ -2697,164 +2112,108 @@
     },
     {
       "repo": "thepok/PI",
-      "prev_sha": "d79d8913ea",
-      "curr_sha": "3f2e7b6cfc",
+      "prev_sha": "3f2e7b6cfc",
+      "curr_sha": "9ec3e4bb01",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T04:52:47Z"
+      "pushed_at": "2027-01-02T07:53:46Z"
     },
     {
-      "repo": "thomasnormal/proglib",
-      "prev_sha": "ebf3aaa47c",
-      "curr_sha": "fed7dfbb87",
-      "file_delta": 1,
-      "pushed_at": "2027-01-02T02:15:26Z"
-    },
-    {
-      "repo": "tomato414941/truth-mines",
-      "prev_sha": "6a257152b6",
-      "curr_sha": "6ed849ae0c",
-      "file_delta": 65,
-      "pushed_at": "2027-01-02T06:01:41Z"
-    },
-    {
-      "repo": "tonyfettes/open-problems",
-      "prev_sha": "d32ff86d06",
-      "curr_sha": "5b3b421ef5",
+      "repo": "timfewi/jit-blood",
+      "prev_sha": "b07e9312e6",
+      "curr_sha": "7907482c87",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T05:28:38Z"
+      "pushed_at": "2027-01-02T07:03:10Z"
     },
     {
-      "repo": "twinheterodox/lambert-series-and-recurrences",
-      "prev_sha": "32d1dc6f8f",
-      "curr_sha": "781f20013f",
-      "file_delta": 24,
-      "pushed_at": "2027-01-02T02:41:09Z"
-    },
-    {
-      "repo": "useverdict/verdict-conformance",
-      "prev_sha": "22cc6aab1b",
-      "curr_sha": "e75b951a53",
-      "file_delta": 1,
-      "pushed_at": "2027-01-02T03:41:03Z"
+      "repo": "troytsv/project-lemma",
+      "prev_sha": "73347fd84f",
+      "curr_sha": "69074706e4",
+      "file_delta": 13,
+      "pushed_at": "2027-01-02T07:53:08Z"
     },
     {
       "repo": "vaportown/vapor",
-      "prev_sha": "ee41947802",
-      "curr_sha": "02d888a4c6",
+      "prev_sha": "6a487a6bc0",
+      "curr_sha": "890b1f3e9d",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:59:04Z"
+      "pushed_at": "2027-01-02T07:53:33Z"
     },
     {
       "repo": "verse-lab/tamalean",
-      "prev_sha": "3fef0047ce",
-      "curr_sha": "e6f2cc9228",
-      "file_delta": 10,
-      "pushed_at": "2027-01-02T06:48:06Z"
+      "prev_sha": "1fb5dcc95e",
+      "curr_sha": "a34f92cc9f",
+      "file_delta": 1,
+      "pushed_at": "2027-01-02T07:34:02Z"
     },
     {
       "repo": "vexpaer/justsomepaper",
-      "prev_sha": "aec477177e",
-      "curr_sha": "d045d263fb",
-      "file_delta": 3,
-      "pushed_at": "2027-01-02T06:59:01Z"
-    },
-    {
-      "repo": "vihdzp/combinatorial-games",
-      "prev_sha": "173aa0eb70",
-      "curr_sha": "7e3c85f4f6",
-      "file_delta": 1,
-      "pushed_at": "2027-01-02T03:56:50Z"
+      "prev_sha": "19c5c404ad",
+      "curr_sha": "709a4713fd",
+      "file_delta": 4,
+      "pushed_at": "2027-01-02T07:45:58Z"
     },
     {
       "repo": "virtualsecureplatform/FormalProof4FHE",
-      "prev_sha": "1495c2ccd1",
-      "curr_sha": "700cd33bc8",
-      "file_delta": 190,
-      "pushed_at": "2027-01-02T06:53:02Z"
+      "prev_sha": "d4d1956c82",
+      "curr_sha": "c9b39ca51e",
+      "file_delta": 99,
+      "pushed_at": "2027-01-02T07:48:41Z"
     },
     {
       "repo": "vjeux/lean-web",
-      "prev_sha": "134d88b01b",
-      "curr_sha": "1f794d0d91",
-      "file_delta": 98,
-      "pushed_at": "2027-01-02T06:48:01Z"
+      "prev_sha": "5f946a4b31",
+      "curr_sha": "68302c811f",
+      "file_delta": 31,
+      "pushed_at": "2027-01-02T07:45:25Z"
     },
     {
       "repo": "vjeux/slean",
-      "prev_sha": "6d857ab23f",
-      "curr_sha": "585fd802f6",
-      "file_delta": 11,
-      "pushed_at": "2027-01-02T06:53:48Z"
-    },
-    {
-      "repo": "vwulf/ettuge",
-      "prev_sha": "7999d91dc7",
-      "curr_sha": "91de0122f6",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T06:55:08Z"
+      "prev_sha": "0ebdb81008",
+      "curr_sha": "8bdabdec6f",
+      "file_delta": 2,
+      "pushed_at": "2027-01-02T07:42:39Z"
     },
     {
       "repo": "wasabipesto-bot/niceness-conjectures",
-      "prev_sha": "5a99e0e905",
+      "prev_sha": "e5bc580919",
       "curr_sha": "aa6f16a87b",
-      "file_delta": 68,
+      "file_delta": 10,
       "pushed_at": "2027-01-02T06:46:55Z"
     },
     {
       "repo": "weir-lang/weir",
-      "prev_sha": "d9978e4342",
+      "prev_sha": "0c51105959",
       "curr_sha": "acb0a1f088",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:58:52Z"
+      "pushed_at": "2027-01-02T07:21:55Z"
     },
     {
-      "repo": "westurner/sustainablefactory",
-      "prev_sha": "9cd1df64b2",
-      "curr_sha": "541030c338",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T04:49:05Z"
-    },
-    {
-      "repo": "witt3rd/prospecta",
-      "prev_sha": "c67d549073",
-      "curr_sha": "0a9e33977c",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T03:36:57Z"
-    },
-    {
-      "repo": "witt3rd/vbm",
-      "prev_sha": "9dd238fcb6",
-      "curr_sha": "7741fe0c8c",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T03:51:55Z"
-    },
-    {
-      "repo": "wonderben-code/convergence-codex",
-      "prev_sha": "3b27978958",
-      "curr_sha": "68261ce245",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T04:38:00Z"
+      "repo": "willmcginnis/principia-mathematica-lean",
+      "prev_sha": "75b708345d",
+      "curr_sha": "b547d8084c",
+      "file_delta": 2016,
+      "pushed_at": "2026-12-31T23:29:20Z"
     },
     {
       "repo": "wooloo26/Ril",
-      "prev_sha": "3633256a7a",
-      "curr_sha": "756c0dd154",
+      "prev_sha": "124dc16022",
+      "curr_sha": "22af9f5508",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:51:20Z"
+      "pushed_at": "2027-01-02T07:26:54Z"
     },
     {
       "repo": "wwwourstudio/QuantumTrussSpacetime",
-      "prev_sha": "1d7092c602",
-      "curr_sha": "142ff04812",
-      "file_delta": 16,
-      "pushed_at": "2027-01-02T06:16:58Z"
+      "prev_sha": "142ff04812",
+      "curr_sha": "43030451ea",
+      "file_delta": 0,
+      "pushed_at": "2027-01-02T07:39:46Z"
     },
     {
-      "repo": "xingsixue123/Group-Evolution",
-      "prev_sha": "6f0098f873",
-      "curr_sha": "1c579ecbbe",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T03:56:35Z"
+      "repo": "xinutec/health",
+      "prev_sha": "3e618eb013",
+      "curr_sha": "b1841a554b",
+      "file_delta": 1,
+      "pushed_at": "2027-01-02T07:01:44Z"
     },
     {
       "repo": "xinutec/health",
@@ -2865,45 +2224,31 @@
     },
     {
       "repo": "xphage-lang/XPhage",
-      "prev_sha": "819b63c26a",
-      "curr_sha": "82c0479388",
+      "prev_sha": "f3ddca2253",
+      "curr_sha": "44794f3661",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:18:49Z"
+      "pushed_at": "2027-01-02T07:48:19Z"
     },
     {
       "repo": "yezhuoyang/FormalRV",
-      "prev_sha": "b050f4913f",
-      "curr_sha": "320dad218b",
+      "prev_sha": "9e3ef2a030",
+      "curr_sha": "9fe36e48ab",
       "file_delta": 0,
-      "pushed_at": "2027-01-02T06:50:09Z"
+      "pushed_at": "2027-01-02T07:47:37Z"
     },
     {
-      "repo": "ymontenegro/formal-conjectures-palomar",
-      "prev_sha": "9bbb4e0c65",
-      "curr_sha": "eefeff1277",
-      "file_delta": 20,
-      "pushed_at": "2027-01-02T03:18:56Z"
-    },
-    {
-      "repo": "yuxuanfuego/formal-refutations",
-      "prev_sha": "25e066f038",
-      "curr_sha": "bdde4bfe52",
-      "file_delta": 0,
-      "pushed_at": "2027-01-02T06:00:19Z"
-    },
-    {
-      "repo": "yxchen-leo/completed-group-ring-torsion",
-      "prev_sha": "ad2e43b66a",
-      "curr_sha": "0d310924d5",
-      "file_delta": 277,
-      "pushed_at": "2027-01-02T05:33:44Z"
+      "repo": "yongkahfai/lean-classical-number-theory",
+      "prev_sha": "db151a2e39",
+      "curr_sha": "06fa969913",
+      "file_delta": 7,
+      "pushed_at": "2027-01-02T03:33:22Z"
     },
     {
       "repo": "zksecurity/leap",
-      "prev_sha": "4a50725b99",
-      "curr_sha": "a13338e4a2",
-      "file_delta": 17,
-      "pushed_at": "2027-01-02T06:54:18Z"
+      "prev_sha": "3fb27a3581",
+      "curr_sha": "6500a7df11",
+      "file_delta": 0,
+      "pushed_at": "2027-01-02T07:53:35Z"
     }
   ],
   "has_material_change": true
