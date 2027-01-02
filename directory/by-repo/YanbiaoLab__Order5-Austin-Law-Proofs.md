@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1db9879b46f480e618e98338bb5e307fe4f254e0`
 - **Formal Proof Files:** `1,254` (out of `5,150` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/YanbiaoLab__Order5-Austin-Law-Proofs.jsonl.gz` (12.9 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `4.10 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-09-17T03:34:34Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
