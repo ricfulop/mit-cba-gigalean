@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `8,505` (out of `8,868` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/caiusdfolkerts__research.jsonl.gz` (117.6 KB)
 - **Upstream Git Size:** `937.26 MB` | **Stars:** `3` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T11:27:16Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T12:43:30Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Heine–Shephard problem.
 
 ## Agent Commands

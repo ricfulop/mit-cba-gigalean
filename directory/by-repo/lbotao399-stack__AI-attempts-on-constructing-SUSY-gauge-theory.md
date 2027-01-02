@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a1b98bb2af954dff7efb25247c1a5ea5a4e39a2a`
-- **Formal Proof Files:** `32,382` (out of `74,951` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/lbotao399-stack__AI-attempts-on-constructing-SUSY-gauge-theory__part01.jsonl.gz`, `index/repos/lbotao399-stack__AI-attempts-on-constructing-SUSY-gauge-theory__part02.jsonl.gz` (509.3 KB)
-- **Upstream Git Size:** `378.36 MB` | **Stars:** `3` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2027-01-02T12:05:02Z`
+- **Pinned Commit (`main`):** `2d0bc3413a71ada1820893f7fc55c0708c844158`
+- **Formal Proof Files:** `32,563` (out of `75,468` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/lbotao399-stack__AI-attempts-on-constructing-SUSY-gauge-theory__part01.jsonl.gz`, `index/repos/lbotao399-stack__AI-attempts-on-constructing-SUSY-gauge-theory__part02.jsonl.gz` (513.3 KB)
+- **Upstream Git Size:** `390.29 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2027-01-02T14:04:44Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,20 +18,20 @@ python3 scripts/gigalean.py fetch lbotao399-stack/AI-attempts-on-constructing-SU
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 23,293 |
-| [`algebra`](../by-domain/algebra.md) | 2,064 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 23,442 |
+| [`algebra`](../by-domain/algebra.md) | 2,067 |
 | [`analysis`](../by-domain/analysis.md) | 1,527 |
-| [`linear-representation`](../by-domain/linear-representation.md) | 1,503 |
-| [`combinatorics`](../by-domain/combinatorics.md) | 1,075 |
+| [`linear-representation`](../by-domain/linear-representation.md) | 1,514 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 1,079 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 711 |
-| [`geometry-topology`](../by-domain/geometry-topology.md) | 576 |
-| [`measure-dynamics`](../by-domain/measure-dynamics.md) | 567 |
+| [`geometry-topology`](../by-domain/geometry-topology.md) | 578 |
+| [`measure-dynamics`](../by-domain/measure-dynamics.md) | 570 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 353 |
 | [`number-theory`](../by-domain/number-theory.md) | 174 |
 | [`quantum-computation-info`](../by-domain/quantum-computation-info.md) | 169 |
-| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 132 |
+| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 135 |
 | [`information-game-theory`](../by-domain/information-game-theory.md) | 90 |
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 83 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 89 |
 | [`category-theory`](../by-domain/category-theory.md) | 37 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 21 |
 | [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 4 |
@@ -40,20 +40,20 @@ python3 scripts/gigalean.py fetch lbotao399-stack/AI-attempts-on-constructing-SU
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `theoretical-physics-quantum-gravity` | `n1` | 23,278 |
-| `algebra` | `n1` | 2,064 |
+| `theoretical-physics-quantum-gravity` | `n1` | 23,427 |
+| `algebra` | `n1` | 2,067 |
 | `analysis` | `n1` | 1,527 |
-| `linear-representation` | `n1` | 1,503 |
-| `combinatorics` | `n1` | 1,075 |
+| `linear-representation` | `n1` | 1,514 |
+| `combinatorics` | `n1` | 1,079 |
 | `probability-statistics` | `n1` | 711 |
-| `geometry-topology` | `n1` | 575 |
-| `measure-dynamics` | `n1` | 567 |
+| `geometry-topology` | `n1` | 577 |
+| `measure-dynamics` | `n1` | 570 |
 | `tensors-ml-gpu` | `n1` | 353 |
 | `number-theory` | `n1` | 174 |
 | `quantum-computation-info` | `n1` | 169 |
-| `optimization-numerical` | `n1` | 132 |
+| `optimization-numerical` | `n1` | 135 |
 | `information-game-theory` | `n1` | 90 |
-| `computer-science-verification` | `n1` | 83 |
+| `computer-science-verification` | `n1` | 89 |
 | `category-theory` | `n1` | 37 |
 | `tactics-meta-infrastructure` | `lean` | 21 |
 | `theoretical-physics-quantum-gravity` | `research` | 15 |
@@ -63,21 +63,21 @@ python3 scripts/gigalean.py fetch lbotao399-stack/AI-attempts-on-constructing-SU
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`n1/research/actual_literal_local_seed_and_physical_contour_20270102/Step05ActualPacket243/Step05ActualNativePhysicalDiagonalPolynomialReceiver432.lean`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a1b98bb2af954dff7efb25247c1a5ea5a4e39a2a/n1/research/actual_literal_local_seed_and_physical_contour_20270102/Step05ActualPacket243/Step05ActualNativePhysicalDiagonalPolynomialReceiver432.lean)
-- `algebra`: [`n1/research/actual_native_owner_dq_signed_reader_20270102/B1ActualPrimitiveRead178/B1Strict/ActualOldNativeCanonicalRatioFieldValueLocal432.lean`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a1b98bb2af954dff7efb25247c1a5ea5a4e39a2a/n1/research/actual_native_owner_dq_signed_reader_20270102/B1ActualPrimitiveRead178/B1Strict/ActualOldNativeCanonicalRatioFieldValueLocal432.lean)
-- `algebra`: [`n1/research/actual_original_stage_and_additive_law_20270102/B1ActualPhysicalRootCover171/B1Strict/ActualOldNativeRatioCoverPolynomialReserve432.lean`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a1b98bb2af954dff7efb25247c1a5ea5a4e39a2a/n1/research/actual_original_stage_and_additive_law_20270102/B1ActualPhysicalRootCover171/B1Strict/ActualOldNativeRatioCoverPolynomialReserve432.lean)
-- `algebraic-geometry`: [`n1/research/mass_gap_u05_common_schwartz_selection_20261229/CommonScheme.lean`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a1b98bb2af954dff7efb25247c1a5ea5a4e39a2a/n1/research/mass_gap_u05_common_schwartz_selection_20261229/CommonScheme.lean)
-- `algebraic-geometry`: [`n1/research/overlap_d01_measured_energy_20261231/SeaMeasured/Divisor.lean`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a1b98bb2af954dff7efb25247c1a5ea5a4e39a2a/n1/research/overlap_d01_measured_energy_20261231/SeaMeasured/Divisor.lean)
-- `algebraic-geometry`: [`n1/research/overlap_d01_retained_pairs_20261231/SeaChiral/Divisor.lean`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a1b98bb2af954dff7efb25247c1a5ea5a4e39a2a/n1/research/overlap_d01_retained_pairs_20261231/SeaChiral/Divisor.lean)
-- `analysis`: [`n1/research/actual_affected_count_pre_and_physical_paths_20270102/ColdActualPacked260/ActualPortHeatPackedAnalyticMassReader432.lean`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a1b98bb2af954dff7efb25247c1a5ea5a4e39a2a/n1/research/actual_affected_count_pre_and_physical_paths_20270102/ColdActualPacked260/ActualPortHeatPackedAnalyticMassReader432.lean)
-- `analysis`: [`n1/research/actual_affected_count_pre_and_physical_paths_20270102/ColdActualPacked260/ActualPortPackedMassAnalyticPhase432.lean`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a1b98bb2af954dff7efb25247c1a5ea5a4e39a2a/n1/research/actual_affected_count_pre_and_physical_paths_20270102/ColdActualPacked260/ActualPortPackedMassAnalyticPhase432.lean)
-- `analysis`: [`n1/research/actual_affected_count_pre_and_physical_paths_20270102/ColdActualPacked261/ActualPortOriginalPackedMassAnalyticRebind432.lean`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a1b98bb2af954dff7efb25247c1a5ea5a4e39a2a/n1/research/actual_affected_count_pre_and_physical_paths_20270102/ColdActualPacked261/ActualPortOriginalPackedMassAnalyticRebind432.lean)
-- `category-theory`: [`n1/research/mass_gap_u10_actual_common_central_diagonal_20261229/ActualGroundCornerDirectAbelian.lean`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a1b98bb2af954dff7efb25247c1a5ea5a4e39a2a/n1/research/mass_gap_u10_actual_common_central_diagonal_20261229/ActualGroundCornerDirectAbelian.lean)
-- `category-theory`: [`n1/research/mass_gap_u10_actual_concrete_center_PVM_and_cyclic_simple_dec29/ActualClosedAbelianCStar.lean`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a1b98bb2af954dff7efb25247c1a5ea5a4e39a2a/n1/research/mass_gap_u10_actual_concrete_center_PVM_and_cyclic_simple_dec29/ActualClosedAbelianCStar.lean)
-- `category-theory`: [`n1/research/mass_gap_u10_actual_concrete_center_PVM_and_cyclic_simple_dec29/source-blocks/ActualCenterPVMFromClosedAbelian.lean`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a1b98bb2af954dff7efb25247c1a5ea5a4e39a2a/n1/research/mass_gap_u10_actual_concrete_center_PVM_and_cyclic_simple_dec29/source-blocks/ActualCenterPVMFromClosedAbelian.lean)
-- `combinatorics`: [`n1/research/actual_owner_box_and_ordered_sources_20270102/U13ActualStartup343/ActualOldOrdinaryNonprincipalGraphAxisPrice432.lean`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a1b98bb2af954dff7efb25247c1a5ea5a4e39a2a/n1/research/actual_owner_box_and_ordered_sources_20270102/U13ActualStartup343/ActualOldOrdinaryNonprincipalGraphAxisPrice432.lean)
-- `combinatorics`: [`n1/research/actual_weak_rows_delayed_and_chosen_20270102/RootActualChosenFlagSameSites/ActualOldNativeInnerChosenFlagIncidenceSameSites432.lean`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a1b98bb2af954dff7efb25247c1a5ea5a4e39a2a/n1/research/actual_weak_rows_delayed_and_chosen_20270102/RootActualChosenFlagSameSites/ActualOldNativeInnerChosenFlagIncidenceSameSites432.lean)
-- `combinatorics`: [`n1/research/actual_weak_rows_delayed_and_chosen_20270102/RootActualFlagSameSites/ActualOldNativeSignedFlagIncidenceOwnSameSites432.lean`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a1b98bb2af954dff7efb25247c1a5ea5a4e39a2a/n1/research/actual_weak_rows_delayed_and_chosen_20270102/RootActualFlagSameSites/ActualOldNativeSignedFlagIncidenceOwnSameSites432.lean)
-- `computer-science-verification`: [`n1/research/actual_canonical_ancillary_held_current_kt_mark_20270102/U13ActualRetainedWeakPair449d/ActualOldOrdinaryOriginalCompressionShapes432.lean`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a1b98bb2af954dff7efb25247c1a5ea5a4e39a2a/n1/research/actual_canonical_ancillary_held_current_kt_mark_20270102/U13ActualRetainedWeakPair449d/ActualOldOrdinaryOriginalCompressionShapes432.lean)
-- `computer-science-verification`: [`n1/research/actual_literal_local_seed_and_physical_contour_20270102/U13ActualRetainedWeakPair409/ActualOldOrdinaryGramCompressionComplexDFT432.lean`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a1b98bb2af954dff7efb25247c1a5ea5a4e39a2a/n1/research/actual_literal_local_seed_and_physical_contour_20270102/U13ActualRetainedWeakPair409/ActualOldOrdinaryGramCompressionComplexDFT432.lean)
-- `computer-science-verification`: [`n1/research/actual_native_common_tree_and_empty_bank_20261231/OriginalActualMixedCompressionDifference851.lean`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a1b98bb2af954dff7efb25247c1a5ea5a4e39a2a/n1/research/actual_native_common_tree_and_empty_bank_20261231/OriginalActualMixedCompressionDifference851.lean)
+- `algebra`: [`n1/research/actual_literal_local_seed_and_physical_contour_20270102/Step05ActualPacket243/Step05ActualNativePhysicalDiagonalPolynomialReceiver432.lean`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2d0bc3413a71ada1820893f7fc55c0708c844158/n1/research/actual_literal_local_seed_and_physical_contour_20270102/Step05ActualPacket243/Step05ActualNativePhysicalDiagonalPolynomialReceiver432.lean)
+- `algebra`: [`n1/research/actual_native_owner_dq_signed_reader_20270102/B1ActualPrimitiveRead178/B1Strict/ActualOldNativeCanonicalRatioFieldValueLocal432.lean`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2d0bc3413a71ada1820893f7fc55c0708c844158/n1/research/actual_native_owner_dq_signed_reader_20270102/B1ActualPrimitiveRead178/B1Strict/ActualOldNativeCanonicalRatioFieldValueLocal432.lean)
+- `algebra`: [`n1/research/actual_original_stage_and_additive_law_20270102/B1ActualPhysicalRootCover171/B1Strict/ActualOldNativeRatioCoverPolynomialReserve432.lean`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2d0bc3413a71ada1820893f7fc55c0708c844158/n1/research/actual_original_stage_and_additive_law_20270102/B1ActualPhysicalRootCover171/B1Strict/ActualOldNativeRatioCoverPolynomialReserve432.lean)
+- `algebraic-geometry`: [`n1/research/mass_gap_u05_common_schwartz_selection_20261229/CommonScheme.lean`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2d0bc3413a71ada1820893f7fc55c0708c844158/n1/research/mass_gap_u05_common_schwartz_selection_20261229/CommonScheme.lean)
+- `algebraic-geometry`: [`n1/research/overlap_d01_measured_energy_20261231/SeaMeasured/Divisor.lean`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2d0bc3413a71ada1820893f7fc55c0708c844158/n1/research/overlap_d01_measured_energy_20261231/SeaMeasured/Divisor.lean)
+- `algebraic-geometry`: [`n1/research/overlap_d01_retained_pairs_20261231/SeaChiral/Divisor.lean`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2d0bc3413a71ada1820893f7fc55c0708c844158/n1/research/overlap_d01_retained_pairs_20261231/SeaChiral/Divisor.lean)
+- `analysis`: [`n1/research/actual_affected_count_pre_and_physical_paths_20270102/ColdActualPacked260/ActualPortHeatPackedAnalyticMassReader432.lean`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2d0bc3413a71ada1820893f7fc55c0708c844158/n1/research/actual_affected_count_pre_and_physical_paths_20270102/ColdActualPacked260/ActualPortHeatPackedAnalyticMassReader432.lean)
+- `analysis`: [`n1/research/actual_affected_count_pre_and_physical_paths_20270102/ColdActualPacked260/ActualPortPackedMassAnalyticPhase432.lean`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2d0bc3413a71ada1820893f7fc55c0708c844158/n1/research/actual_affected_count_pre_and_physical_paths_20270102/ColdActualPacked260/ActualPortPackedMassAnalyticPhase432.lean)
+- `analysis`: [`n1/research/actual_affected_count_pre_and_physical_paths_20270102/ColdActualPacked261/ActualPortOriginalPackedMassAnalyticRebind432.lean`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2d0bc3413a71ada1820893f7fc55c0708c844158/n1/research/actual_affected_count_pre_and_physical_paths_20270102/ColdActualPacked261/ActualPortOriginalPackedMassAnalyticRebind432.lean)
+- `category-theory`: [`n1/research/mass_gap_u10_actual_common_central_diagonal_20261229/ActualGroundCornerDirectAbelian.lean`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2d0bc3413a71ada1820893f7fc55c0708c844158/n1/research/mass_gap_u10_actual_common_central_diagonal_20261229/ActualGroundCornerDirectAbelian.lean)
+- `category-theory`: [`n1/research/mass_gap_u10_actual_concrete_center_PVM_and_cyclic_simple_dec29/ActualClosedAbelianCStar.lean`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2d0bc3413a71ada1820893f7fc55c0708c844158/n1/research/mass_gap_u10_actual_concrete_center_PVM_and_cyclic_simple_dec29/ActualClosedAbelianCStar.lean)
+- `category-theory`: [`n1/research/mass_gap_u10_actual_concrete_center_PVM_and_cyclic_simple_dec29/source-blocks/ActualCenterPVMFromClosedAbelian.lean`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2d0bc3413a71ada1820893f7fc55c0708c844158/n1/research/mass_gap_u10_actual_concrete_center_PVM_and_cyclic_simple_dec29/source-blocks/ActualCenterPVMFromClosedAbelian.lean)
+- `combinatorics`: [`n1/research/actual_owner_box_and_ordered_sources_20270102/U13ActualStartup343/ActualOldOrdinaryNonprincipalGraphAxisPrice432.lean`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2d0bc3413a71ada1820893f7fc55c0708c844158/n1/research/actual_owner_box_and_ordered_sources_20270102/U13ActualStartup343/ActualOldOrdinaryNonprincipalGraphAxisPrice432.lean)
+- `combinatorics`: [`n1/research/actual_weak_rows_delayed_and_chosen_20270102/RootActualChosenFlagSameSites/ActualOldNativeInnerChosenFlagIncidenceSameSites432.lean`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2d0bc3413a71ada1820893f7fc55c0708c844158/n1/research/actual_weak_rows_delayed_and_chosen_20270102/RootActualChosenFlagSameSites/ActualOldNativeInnerChosenFlagIncidenceSameSites432.lean)
+- `combinatorics`: [`n1/research/actual_weak_rows_delayed_and_chosen_20270102/RootActualFlagSameSites/ActualOldNativeSignedFlagIncidenceOwnSameSites432.lean`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2d0bc3413a71ada1820893f7fc55c0708c844158/n1/research/actual_weak_rows_delayed_and_chosen_20270102/RootActualFlagSameSites/ActualOldNativeSignedFlagIncidenceOwnSameSites432.lean)
+- `computer-science-verification`: [`n1/research/actual_canonical_ancillary_held_current_kt_mark_20270102/U13ActualRetainedWeakPair449d/ActualOldOrdinaryOriginalCompressionShapes432.lean`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2d0bc3413a71ada1820893f7fc55c0708c844158/n1/research/actual_canonical_ancillary_held_current_kt_mark_20270102/U13ActualRetainedWeakPair449d/ActualOldOrdinaryOriginalCompressionShapes432.lean)
+- `computer-science-verification`: [`n1/research/actual_literal_local_seed_and_physical_contour_20270102/U13ActualRetainedWeakPair409/ActualOldOrdinaryGramCompressionComplexDFT432.lean`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2d0bc3413a71ada1820893f7fc55c0708c844158/n1/research/actual_literal_local_seed_and_physical_contour_20270102/U13ActualRetainedWeakPair409/ActualOldOrdinaryGramCompressionComplexDFT432.lean)
+- `computer-science-verification`: [`n1/research/actual_native_common_tree_and_empty_bank_20261231/OriginalActualMixedCompressionDifference851.lean`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2d0bc3413a71ada1820893f7fc55c0708c844158/n1/research/actual_native_common_tree_and_empty_bank_20261231/OriginalActualMixedCompressionDifference851.lean)

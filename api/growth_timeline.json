@@ -1,28 +1,28 @@
 {
-  "generated_at_utc": "2027-01-02T13:23:40Z",
+  "generated_at_utc": "2027-01-02T15:24:45Z",
   "snapshot_date": "2027-01-02",
-  "total_lean4_repos": 8938,
-  "total_lean4_files": 14421027,
+  "total_lean4_repos": 9275,
+  "total_lean4_files": 14505023,
   "exact_git_repos_count": 47,
   "exact_git_files_covered": 6691442,
-  "exact_git_coverage_pct": 46.4,
+  "exact_git_coverage_pct": 46.1,
   "summary_metrics": {
-    "growth_2022_to_now_x": 641.0,
-    "growth_2026_ytd_x": 50.3,
+    "growth_2022_to_now_x": 644.7,
+    "growth_2026_ytd_x": 50.6,
     "cagr_2022_to_2026_jan_pct": 89.0,
-    "added_since_2026_09_01": 13441334,
+    "added_since_2026_09_01": 13525330,
     "days_since_2026_09_01": 123,
-    "added_since_2026_11_01": 11540278,
-    "added_since_2026_12_01": 9507549,
-    "doubling_time_30d_days": 20.8,
-    "doubling_time_14d_days": 23.3,
-    "q4_2026_doubling_time_days": 27.6,
-    "sep_2026_doubling_time_days": 31.7,
-    "repos_added_in_2026": 7499,
+    "added_since_2026_11_01": 11624274,
+    "added_since_2026_12_01": 9591545,
+    "doubling_time_30d_days": 20.6,
+    "doubling_time_14d_days": 23.0,
+    "q4_2026_doubling_time_days": 27.5,
+    "sep_2026_doubling_time_days": 31.6,
+    "repos_added_in_2026": 7836,
     "cohort_shares_pct": {
-      "frontier": 15.4,
+      "frontier": 15.3,
       "papers": 1.8,
-      "community": 82.5,
+      "community": 82.6,
       "core": 0.4
     }
   },
@@ -128,11 +128,11 @@
     },
     {
       "date": "2027-01-02",
-      "total_files": 14421027,
-      "repo_count": 8938,
-      "core": 52776,
-      "community": 11894405,
-      "frontier": 2215062,
+      "total_files": 14505023,
+      "repo_count": 9275,
+      "core": 52885,
+      "community": 11978017,
+      "frontier": 2215337,
       "papers": 258784
     }
   ],
@@ -179,7 +179,7 @@
       "launch_date": "2026-10-06",
       "cohort": "frontier",
       "primary_domain": "tactics-meta-infrastructure",
-      "stars": 23100,
+      "stars": 23173,
       "exact_git_history": true
     },
     {
@@ -1167,11 +1167,11 @@
     },
     {
       "date": "2027-01-02",
-      "total_files": 14421027,
-      "repo_count": 8938,
-      "core": 52776,
-      "community": 11894405,
-      "frontier": 2215062,
+      "total_files": 14505023,
+      "repo_count": 9275,
+      "core": 52885,
+      "community": 11978017,
+      "frontier": 2215337,
       "papers": 258784
     }
   ]

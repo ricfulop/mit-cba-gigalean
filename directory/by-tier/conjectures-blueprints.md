@@ -2,14 +2,14 @@
 
 Open problem corpora, formal physics libraries, and large collaborative proof blueprints.
 
-- **Repositories:** `88` | **Total Formal Files:** `1,307,097`
+- **Repositories:** `88` | **Total Formal Files:** `1,307,212`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
 | [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | `lean4` | `curated` | 259,793 | `open-conjectures` | `36de99f0b1` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | `lean4` | `curated` | 228,491 | `algebra` | `a41915e0ff` |
 | [`open-goat/pequalnp-proofs`](../by-repo/open-goat__pequalnp-proofs.md) | `lean4` | `curated` | 148,626 | `tactics-meta-infrastructure` | `4db4bf9514` |
-| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | `lean4` | `curated` | 139,193 | `langlands-automorphic` | `23a7ac1a94` |
+| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | `lean4` | `curated` | 139,304 | `langlands-automorphic` | `9c269bdb8a` |
 | [`constantterm/gln`](../by-repo/constantterm__gln.md) | `lean4` | `curated` | 129,497 | `langlands-automorphic` | `9924a353b7` |
 | [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | `lean4` | `curated` | 93,940 | `algebra` | `0c6635528a` |
 | [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | `lean4` | `curated` | 64,216 | `algebraic-geometry` | `d759079eeb` |
@@ -31,7 +31,7 @@ Open problem corpora, formal physics libraries, and large collaborative proof bl
 | [`openai/NavierStokesAndEuler`](../by-repo/openai__NavierStokesAndEuler.md) | `lean4` | `curated` | 2,659 | `analysis` | `f9e8bc5b38` |
 | [`wcook04/plectis-erdos`](../by-repo/wcook04__plectis-erdos.md) | `lean4` | `curated` | 2,374 | `tactics-meta-infrastructure` | `0fc0e21671` |
 | [`DavetheSlayer/3d-ising-formalization-evidence`](../by-repo/DavetheSlayer__3d-ising-formalization-evidence.md) | `lean4` | `curated` | 2,058 | `theoretical-physics-quantum-gravity` | `b030395337` |
-| [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | `lean4` | `curated` | 2,027 | `theoretical-physics-quantum-gravity` | `40ede53a10` |
+| [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | `lean4` | `curated` | 2,031 | `theoretical-physics-quantum-gravity` | `68b933b6fb` |
 | [`project-89/Foundation`](../by-repo/project-89__Foundation.md) | `lean4` | `curated` | 1,542 | `theoretical-physics-quantum-gravity` | `1ff5d9e265` |
 | [`WolframInstitute/Rule30PrizeKit`](../by-repo/WolframInstitute__Rule30PrizeKit.md) | `lean4` | `curated` | 1,478 | `tactics-meta-infrastructure` | `a2dbf4de87` |
 | [`deancureton/MovingSofa`](../by-repo/deancureton__MovingSofa.md) | `lean4` | `curated` | 1,425 | `tensors-ml-gpu` | `4d55691319` |
