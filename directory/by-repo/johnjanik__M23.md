@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5508eb130a44d4cae7f1ad80fdea499f2389bf4f`
 - **Formal Proof Files:** `445` (out of `615` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/johnjanik__M23.jsonl.gz` (4.3 KB)
-- **Upstream Git Size:** `6.23 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T09:04:26Z`
+- **Upstream Git Size:** `6.48 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T09:32:40Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

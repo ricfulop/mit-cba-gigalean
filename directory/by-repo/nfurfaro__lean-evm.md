@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `28697ca92c74a67dbdd987c4233120b43bc6abf5`
 - **Formal Proof Files:** `40` (out of `54` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nfurfaro__lean-evm.jsonl.gz` (644 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `77.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc1` | **Last Pushed:** `2026-06-13T13:15:38Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

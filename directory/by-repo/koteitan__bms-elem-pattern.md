@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9e293e00a99649a63c348a707662fee2137b7a96`
 - **Formal Proof Files:** `20` (out of `75` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/koteitan__bms-elem-pattern.jsonl.gz` (352 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `412.0 KB` | **Stars:** `2` | **License:** `CC-BY-SA-4.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-12-29T14:37:50Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

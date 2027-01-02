@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `10b14c37d178e53fccab03341d9256c8e72e0191`
 - **Formal Proof Files:** `32` (out of `37` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mniip__aoc2024.jsonl.gz` (419 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `stable` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `72.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `stable` | **Last Pushed:** `2024-12-30T10:42:33Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

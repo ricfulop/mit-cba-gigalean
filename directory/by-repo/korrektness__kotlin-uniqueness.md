@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `dbf54ae886232ec29a4fe74f398c9660a2631e74`
 - **Formal Proof Files:** `19` (out of `41` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/korrektness__kotlin-uniqueness.jsonl.gz` (417 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `463.0 KB` | **Stars:** `2` | **License:** `BSD-3-Clause`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-05-28T11:02:23Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

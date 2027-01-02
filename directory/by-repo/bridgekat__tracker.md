@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6411530a23f692a480833fb5f33aeb8eb5c10d2a`
 - **Formal Proof Files:** `13` (out of `28` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bridgekat__tracker.jsonl.gz` (322 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `334.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-29T19:12:28Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

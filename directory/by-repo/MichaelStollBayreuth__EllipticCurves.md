@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a1dcf002a60644a4397ff2eea14d23d4b5798597`
 - **Formal Proof Files:** `46` (out of `71` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/MichaelStollBayreuth__EllipticCurves.jsonl.gz` (795 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `3.25 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-28T00:44:40Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

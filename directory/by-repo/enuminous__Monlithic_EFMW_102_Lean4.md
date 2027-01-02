@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `dd7ce0628ece1169c7a42675b3ad051ee4ba7744`
 - **Formal Proof Files:** `109` (out of `121` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/enuminous__Monlithic_EFMW_102_Lean4.jsonl.gz` (866 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `193.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2026-10-27T23:13:38Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

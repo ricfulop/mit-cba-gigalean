@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `031fdd9b54eb82d1b0e5d3fa36fa5a4ba75de248`
 - **Formal Proof Files:** `16` (out of `39` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lean-ja__lean-problems.jsonl.gz` (396 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.17.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `229.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.17.0-rc1` | **Last Pushed:** `2025-02-14T05:01:20Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

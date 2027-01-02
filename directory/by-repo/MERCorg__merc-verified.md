@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4d492874f7a6da34e615b00e8e5f0590a8a6290c`
 - **Formal Proof Files:** `295` (out of `336` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/MERCorg__merc-verified.jsonl.gz` (3.6 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `3.23 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-16T20:22:36Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

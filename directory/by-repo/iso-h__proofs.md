@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `32` (out of `66` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/iso-h__proofs.jsonl.gz` (556 B)
 - **Upstream Git Size:** `1.86 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2027-01-02T04:48:35Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2027-01-02T09:56:33Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

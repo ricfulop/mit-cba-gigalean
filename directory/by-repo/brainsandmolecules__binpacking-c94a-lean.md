@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `45a7752f8e6a3302c4425a2577456ee9465f5735`
 - **Formal Proof Files:** `426` (out of `439` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/brainsandmolecules__binpacking-c94a-lean.jsonl.gz` (3.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.41 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-29T13:03:05Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Upper Bound on Deterministic Online Bin Packing (C_94a <= 313791 / 200000).
 
 ## Agent Commands

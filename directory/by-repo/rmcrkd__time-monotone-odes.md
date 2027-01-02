@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b8b2479729e7dad3535cc98f98b5d095d638a6e8`
 - **Formal Proof Files:** `64` (out of `130` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rmcrkd__time-monotone-odes.jsonl.gz` (961 B)
-- **Upstream Git Size:** `4.18 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-01T02:57:48Z`
+- **Upstream Git Size:** `4.58 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T09:20:02Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

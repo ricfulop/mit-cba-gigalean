@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9f24be4f6eeaf2c1daf81efe29b640c5ea612be1`
 - **Formal Proof Files:** `19` (out of `105` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SurmountSystems__beastdb.jsonl.gz` (378 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `877.0 KB` | **Stars:** `3` | **License:** `Unlicense`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-07-19T00:51:55Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

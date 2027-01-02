@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `11` (out of `19` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mrdouglasny__spectral-positivity.jsonl.gz` (338 B)
 - **Upstream Git Size:** `89.0 KB` | **Stars:** `5` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-06-05T22:26:49Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-12-11T05:03:51Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

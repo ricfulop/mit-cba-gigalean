@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `279107fd004eff776d518aa0118489da5bd5f7cf`
 - **Formal Proof Files:** `4` (out of `19` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ValentinStrach__self-power-sums.jsonl.gz` (211 B)
-- **Upstream Git Size:** `22.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `25.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T08:26:24Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Sums of self-powers: the exact numbers of terms.
 

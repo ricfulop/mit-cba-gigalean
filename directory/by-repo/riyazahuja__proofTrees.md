@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `79465a8bf1a0f242b5d5fa111b14236faa482906`
 - **Formal Proof Files:** `15` (out of `21` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/riyazahuja__proofTrees.jsonl.gz` (407 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.19.0-rc3` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `34.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.19.0-rc3` | **Last Pushed:** `2025-05-24T00:42:22Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

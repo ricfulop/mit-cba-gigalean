@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4089a9a27b8f5fb8137a7b0c8ee494a83ce5befa`
 - **Formal Proof Files:** `22` (out of `44` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alok__LeanDataStructures.jsonl.gz` (410 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `115.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.1` | **Last Pushed:** `2026-07-28T11:59:50Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

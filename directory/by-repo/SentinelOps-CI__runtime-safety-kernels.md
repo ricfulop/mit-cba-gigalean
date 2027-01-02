@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6305292662dd930351f3246c228dba0c210686ef`
 - **Formal Proof Files:** `42` (out of `65` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SentinelOps-CI__runtime-safety-kernels.jsonl.gz` (654 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.8.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `227.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.8.0` | **Last Pushed:** `2026-07-16T10:04:32Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

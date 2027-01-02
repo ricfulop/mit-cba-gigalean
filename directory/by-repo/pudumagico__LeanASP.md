@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0a94fa9240f92027de5a1b71a0a95cbcb5145a49`
 - **Formal Proof Files:** `21` (out of `48` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pudumagico__LeanASP.jsonl.gz` (410 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.14.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.12 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.14.0` | **Last Pushed:** `2026-12-09T16:26:23Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

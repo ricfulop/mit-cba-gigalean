@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9a21ec98f985b7e421028c911d01fb4e9b5c7285`
 - **Formal Proof Files:** `17` (out of `19` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/RCMBF__Horizontal-Compression.jsonl.gz` (401 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `134.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-03-17T15:14:16Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `fb055707250c5fd9e7c4d8096b28c44091480011`
 - **Formal Proof Files:** `12` (out of `20` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/MassimoMarruso__MV-Algebras.jsonl.gz` (318 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `148.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `2026-07-24T16:05:25Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

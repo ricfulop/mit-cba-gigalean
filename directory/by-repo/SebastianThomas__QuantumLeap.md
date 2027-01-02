@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/SebastianThomas/QuantumLeap
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `0fc30e0973c0b893644f3bfe6156a90bad76ed36`
+- **Pinned Commit (`main`):** `6a8cc112534c3336cf2453fd525083761751967b`
 - **Formal Proof Files:** `16` (out of `31` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SebastianThomas__QuantumLeap.jsonl.gz` (399 B)
 - **Upstream Git Size:** `97.0 KB` | **Stars:** `1` | **License:** `Unknown`
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch SebastianThomas/QuantumLeap --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `tensors-ml-gpu`: [`QuantumLeap/Model/Tensor.lean`](https://github.com/SebastianThomas/QuantumLeap/blob/0fc30e0973c0b893644f3bfe6156a90bad76ed36/QuantumLeap/Model/Tensor.lean)
-- `theoretical-physics-quantum-gravity`: [`QuantumLeap.lean`](https://github.com/SebastianThomas/QuantumLeap/blob/0fc30e0973c0b893644f3bfe6156a90bad76ed36/QuantumLeap.lean)
-- `theoretical-physics-quantum-gravity`: [`QuantumLeap/Grover/Defs.lean`](https://github.com/SebastianThomas/QuantumLeap/blob/0fc30e0973c0b893644f3bfe6156a90bad76ed36/QuantumLeap/Grover/Defs.lean)
-- `theoretical-physics-quantum-gravity`: [`QuantumLeap/Grover/Theorems.lean`](https://github.com/SebastianThomas/QuantumLeap/blob/0fc30e0973c0b893644f3bfe6156a90bad76ed36/QuantumLeap/Grover/Theorems.lean)
+- `tensors-ml-gpu`: [`QuantumLeap/Model/Tensor.lean`](https://github.com/SebastianThomas/QuantumLeap/blob/6a8cc112534c3336cf2453fd525083761751967b/QuantumLeap/Model/Tensor.lean)
+- `theoretical-physics-quantum-gravity`: [`QuantumLeap.lean`](https://github.com/SebastianThomas/QuantumLeap/blob/6a8cc112534c3336cf2453fd525083761751967b/QuantumLeap.lean)
+- `theoretical-physics-quantum-gravity`: [`QuantumLeap/Grover/Defs.lean`](https://github.com/SebastianThomas/QuantumLeap/blob/6a8cc112534c3336cf2453fd525083761751967b/QuantumLeap/Grover/Defs.lean)
+- `theoretical-physics-quantum-gravity`: [`QuantumLeap/Grover/Theorems.lean`](https://github.com/SebastianThomas/QuantumLeap/blob/6a8cc112534c3336cf2453fd525083761751967b/QuantumLeap/Grover/Theorems.lean)

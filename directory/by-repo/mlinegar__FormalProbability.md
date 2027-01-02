@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `78a33a20ae15dc1fdbc9b8957c4aa4d56e6581d2`
 - **Formal Proof Files:** `65` (out of `78` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mlinegar__FormalProbability.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `785.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `2026-10-19T02:57:47Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

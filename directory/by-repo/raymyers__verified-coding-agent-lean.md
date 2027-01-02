@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d429ed4669f843d4b42904738e66a41efea34302`
 - **Formal Proof Files:** `25` (out of `60` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/raymyers__verified-coding-agent-lean.jsonl.gz` (453 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.27.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `535.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.27.0` | **Last Pushed:** `2026-04-28T02:09:51Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

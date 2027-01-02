@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f75dd8adff073149ce02c3bebc65ee2a899fc88a`
 - **Formal Proof Files:** `54` (out of `62` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/predictable-machines__meirei.jsonl.gz` (926 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `183.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-12-18T10:54:47Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

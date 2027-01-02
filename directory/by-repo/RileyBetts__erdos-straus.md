@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2e26e28b726d22b78bffbade7a1330e02ae80b42`
 - **Formal Proof Files:** `14` (out of `106` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/RileyBetts__erdos-straus.jsonl.gz` (355 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.49 MB` | **Stars:** `2` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc1` | **Last Pushed:** `2026-08-22T17:42:44Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

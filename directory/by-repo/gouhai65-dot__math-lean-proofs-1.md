@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6c433043aa4189730e6dbe8ab882ff23a36442a9`
 - **Formal Proof Files:** `208` (out of `382` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gouhai65-dot__math-lean-proofs-1.jsonl.gz` (2.3 KB)
-- **Upstream Git Size:** `10.69 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T09:07:59Z`
+- **Upstream Git Size:** `13.50 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T11:12:07Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

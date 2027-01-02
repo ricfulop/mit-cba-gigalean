@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `910caa92584adfe4f209cf3fd182d1187b710345`
 - **Formal Proof Files:** `37` (out of `67` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fcescob__bf-c20.jsonl.gz` (553 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `3.53 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-09-04T22:19:33Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

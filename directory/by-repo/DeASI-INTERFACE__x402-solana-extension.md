@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2a9d82acea9e4f03aba66ba764894421ea52a2d0`
 - **Formal Proof Files:** `20` (out of `35` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DeASI-INTERFACE__x402-solana-extension.jsonl.gz` (468 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.14.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `34.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.14.0` | **Last Pushed:** `2026-07-09T21:34:17Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

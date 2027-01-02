@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e7c10caaffec51ddadb3a15b5f2719874bb98ed9`
 - **Formal Proof Files:** `16` (out of `27` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ktynski__ParsimoniousFlow.jsonl.gz` (463 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `26.83 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `2026-03-03T18:45:45Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

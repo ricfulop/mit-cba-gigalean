@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a3f8c55db82a74ba6aa68c174295299aa884b4da`
 - **Formal Proof Files:** `21` (out of `24` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rodrigogribeiro__pcc116-2024-1.jsonl.gz` (336 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.7.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `93.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.7.0` | **Last Pushed:** `2024-09-25T19:33:01Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

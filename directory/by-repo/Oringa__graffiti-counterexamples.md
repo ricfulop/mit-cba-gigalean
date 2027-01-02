@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e29dc3aa7c8371a38d96eb5031026789b0fde46c`
 - **Formal Proof Files:** `14` (out of `40` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Oringa__graffiti-counterexamples.jsonl.gz` (345 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `58.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-07-23T07:29:35Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

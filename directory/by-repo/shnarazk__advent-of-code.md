@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/shnarazk/advent-of-code
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e18f7f131f9c47ed548fc20a0700c121f39c46c4`
-- **Formal Proof Files:** `74` (out of `894` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `8d52f45f8c9247685aebf1cef5e6bea595dc1887`
+- **Formal Proof Files:** `74` (out of `892` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/shnarazk__advent-of-code.jsonl.gz` (800 B)
-- **Upstream Git Size:** `7.53 MB` | **Stars:** `5` | **License:** `CC0-1.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2027-01-02T08:23:52Z`
+- **Upstream Git Size:** `7.54 MB` | **Stars:** `5` | **License:** `CC0-1.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2027-01-02T11:29:03Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -37,6 +37,6 @@ python3 scripts/gigalean.py fetch shnarazk/advent-of-code --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`AoC.lean`](https://github.com/shnarazk/advent-of-code/blob/e18f7f131f9c47ed548fc20a0700c121f39c46c4/AoC.lean)
-- `formalized-papers-general`: [`src/Lean4-lib/AoCLib/Basic.lean`](https://github.com/shnarazk/advent-of-code/blob/e18f7f131f9c47ed548fc20a0700c121f39c46c4/src/Lean4-lib/AoCLib/Basic.lean)
-- `formalized-papers-general`: [`src/Lean4-lib/AoCLib/Color.lean`](https://github.com/shnarazk/advent-of-code/blob/e18f7f131f9c47ed548fc20a0700c121f39c46c4/src/Lean4-lib/AoCLib/Color.lean)
+- `formalized-papers-general`: [`AoC.lean`](https://github.com/shnarazk/advent-of-code/blob/8d52f45f8c9247685aebf1cef5e6bea595dc1887/AoC.lean)
+- `formalized-papers-general`: [`src/Lean4-lib/AoCLib/Basic.lean`](https://github.com/shnarazk/advent-of-code/blob/8d52f45f8c9247685aebf1cef5e6bea595dc1887/src/Lean4-lib/AoCLib/Basic.lean)
+- `formalized-papers-general`: [`src/Lean4-lib/AoCLib/Color.lean`](https://github.com/shnarazk/advent-of-code/blob/8d52f45f8c9247685aebf1cef5e6bea595dc1887/src/Lean4-lib/AoCLib/Color.lean)

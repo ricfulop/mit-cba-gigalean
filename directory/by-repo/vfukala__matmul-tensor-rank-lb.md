@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0905c17d884fd026c292f929f263dbc270db22f0`
 - **Formal Proof Files:** `23` (out of `36` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/vfukala__matmul-tensor-rank-lb.jsonl.gz` (424 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `39.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-29T17:21:50Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A 3n² − 3n + 1 Lower Bound on the Tensor Rank of Matrix Multiplication over Arbitrary Fields.
 
 ## Agent Commands

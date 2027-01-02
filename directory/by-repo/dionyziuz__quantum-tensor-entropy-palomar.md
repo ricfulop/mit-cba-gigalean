@@ -2,8 +2,8 @@
 
 - **Upstream URL:** https://github.com/dionyziuz/quantum-tensor-entropy-palomar
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `de163f2593325ae6d62fc316086f943b9d69679f`
-- **Formal Proof Files:** `14` (out of `33` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `0615b6d0e52e5f3de64705d429f1cea9a51adf97`
+- **Formal Proof Files:** `14` (out of `34` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dionyziuz__quantum-tensor-entropy-palomar.jsonl.gz` (320 B)
 - **Upstream Git Size:** `3.32 MB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-23T09:31:30Z`
@@ -29,6 +29,6 @@ python3 scripts/gigalean.py fetch dionyziuz/quantum-tensor-entropy-palomar --des
 
 ## Sample Module Links (Pinned SHA)
 
-- `theoretical-physics-quantum-gravity`: [`Challenge.lean`](https://github.com/dionyziuz/quantum-tensor-entropy-palomar/blob/de163f2593325ae6d62fc316086f943b9d69679f/Challenge.lean)
-- `theoretical-physics-quantum-gravity`: [`Solution.lean`](https://github.com/dionyziuz/quantum-tensor-entropy-palomar/blob/de163f2593325ae6d62fc316086f943b9d69679f/Solution.lean)
-- `theoretical-physics-quantum-gravity`: [`Solution/Defs.lean`](https://github.com/dionyziuz/quantum-tensor-entropy-palomar/blob/de163f2593325ae6d62fc316086f943b9d69679f/Solution/Defs.lean)
+- `theoretical-physics-quantum-gravity`: [`Challenge.lean`](https://github.com/dionyziuz/quantum-tensor-entropy-palomar/blob/0615b6d0e52e5f3de64705d429f1cea9a51adf97/Challenge.lean)
+- `theoretical-physics-quantum-gravity`: [`Solution.lean`](https://github.com/dionyziuz/quantum-tensor-entropy-palomar/blob/0615b6d0e52e5f3de64705d429f1cea9a51adf97/Solution.lean)
+- `theoretical-physics-quantum-gravity`: [`Solution/Defs.lean`](https://github.com/dionyziuz/quantum-tensor-entropy-palomar/blob/0615b6d0e52e5f3de64705d429f1cea9a51adf97/Solution/Defs.lean)

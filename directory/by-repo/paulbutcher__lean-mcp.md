@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `fc9b6c2fb1f663a196eca37d5423f02df629ffe4`
 - **Formal Proof Files:** `21` (out of `36` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/paulbutcher__lean-mcp.jsonl.gz` (415 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `81.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-21T13:51:15Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

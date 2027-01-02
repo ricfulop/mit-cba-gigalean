@@ -2,8 +2,8 @@
 
 - **Upstream URL:** https://github.com/amacgregor/lean-payroll-ca
 - **Tier:** [`formalized-papers`](../by-tier/formalized-papers.md) | **Trust:** `community` (`arxiv_paper`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `41d3b090232239707ae15c91c2ec0b858c7b5617`
-- **Formal Proof Files:** `66` (out of `286` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `d3756dbce226960a22201d00cc8547e613800375`
+- **Formal Proof Files:** `66` (out of `287` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/amacgregor__lean-payroll-ca.jsonl.gz` (864 B)
 - **Upstream Git Size:** `2.91 MB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-31T17:22:29Z`
@@ -29,6 +29,6 @@ python3 scripts/gigalean.py fetch amacgregor/lean-payroll-ca --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `hardware-circuits-zk`: [`Oracle.lean`](https://github.com/amacgregor/lean-payroll-ca/blob/41d3b090232239707ae15c91c2ec0b858c7b5617/Oracle.lean)
-- `hardware-circuits-zk`: [`TaxLean.lean`](https://github.com/amacgregor/lean-payroll-ca/blob/41d3b090232239707ae15c91c2ec0b858c7b5617/TaxLean.lean)
-- `hardware-circuits-zk`: [`TaxLean/Basic.lean`](https://github.com/amacgregor/lean-payroll-ca/blob/41d3b090232239707ae15c91c2ec0b858c7b5617/TaxLean/Basic.lean)
+- `hardware-circuits-zk`: [`Oracle.lean`](https://github.com/amacgregor/lean-payroll-ca/blob/d3756dbce226960a22201d00cc8547e613800375/Oracle.lean)
+- `hardware-circuits-zk`: [`TaxLean.lean`](https://github.com/amacgregor/lean-payroll-ca/blob/d3756dbce226960a22201d00cc8547e613800375/TaxLean.lean)
+- `hardware-circuits-zk`: [`TaxLean/Basic.lean`](https://github.com/amacgregor/lean-payroll-ca/blob/d3756dbce226960a22201d00cc8547e613800375/TaxLean/Basic.lean)

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6f37a71e6251b11599ef42869e4268882985a8a7`
 - **Formal Proof Files:** `175` (out of `665` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/henryrobbins__formulation-bench.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.99 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-08-27T17:33:16Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

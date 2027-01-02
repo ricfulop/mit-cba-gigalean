@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `053b9ddee2084332e0a7b25800bca9d4f56ffa8d`
 - **Formal Proof Files:** `58` (out of `66` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AlexeyMilovanov__lean-keccak-unrolled.jsonl.gz` (617 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `87.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-04-19T19:03:22Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6a05b9cbe364e0655945d293680fcd5cfa044b71`
 - **Formal Proof Files:** `31` (out of `89` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/junk-values__junk-value-linter.jsonl.gz` (484 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `678.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-08-14T18:31:05Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

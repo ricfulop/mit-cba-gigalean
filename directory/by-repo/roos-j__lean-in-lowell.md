@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f98adf1871589db382fa4442812cb3b4b884b826`
 - **Formal Proof Files:** `31` (out of `38` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/roos-j__lean-in-lowell.jsonl.gz` (433 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.17.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `94.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.17.0-rc1` | **Last Pushed:** `2026-05-10T13:03:21Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

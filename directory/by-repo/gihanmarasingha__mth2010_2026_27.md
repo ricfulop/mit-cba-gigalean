@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `78a99fe04ee126322b61febdb0e4a63f3d5688b7`
 - **Formal Proof Files:** `19` (out of `26` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gihanmarasingha__mth2010_2026_27.jsonl.gz` (370 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `40.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-10-23T13:48:04Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `42ad42f4750ca0baa3194c8ddb034f74395388ec`
 - **Formal Proof Files:** `19` (out of `46` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pranavramesh2003__CS_Exebit_Lean_Workshop.jsonl.gz` (438 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `4.28 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-04-02T08:23:36Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

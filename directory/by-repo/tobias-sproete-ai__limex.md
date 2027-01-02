@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `433ff0199ca6f6a40634ed7c71222e5d4e232bb2`
 - **Formal Proof Files:** `636` (out of `735` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tobias-sproete-ai__limex.jsonl.gz` (11.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.53 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-11-07T18:51:35Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

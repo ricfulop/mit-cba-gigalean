@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6b2ca633bc8fbcab350144440401db5e08a5df0f`
 - **Formal Proof Files:** `20` (out of `27` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/junwenwaynepeng__LinearAlgebra.jsonl.gz` (384 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `165.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-11-19T05:35:44Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

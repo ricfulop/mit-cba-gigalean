@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ece52261a9f5efc0d14b5fd385a8b18e53817791`
 - **Formal Proof Files:** `16` (out of `25` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BuildCoherence__axiom-lib.jsonl.gz` (376 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `82.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-11-04T20:02:34Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

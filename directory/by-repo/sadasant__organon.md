@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `59719a353bb0152466a828acb307a59dc1051e62`
 - **Formal Proof Files:** `33` (out of `432` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sadasant__organon.jsonl.gz` (694 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `4.23 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-10-18T05:34:01Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

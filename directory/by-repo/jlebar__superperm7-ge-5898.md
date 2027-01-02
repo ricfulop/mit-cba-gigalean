@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f516e19b232079947027698c1447009f929ed28c`
 - **Formal Proof Files:** `374` (out of `393` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jlebar__superperm7-ge-5898.jsonl.gz` (3.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `265.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-08-13T03:35:38Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

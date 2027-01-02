@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e1763d1b39e44247b285be057b0a87e51e62aac9`
 - **Formal Proof Files:** `31` (out of `194` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/minustwo__chanlun.jsonl.gz` (624 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.14.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `874.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.14.0` | **Last Pushed:** `2026-07-04T22:24:19Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

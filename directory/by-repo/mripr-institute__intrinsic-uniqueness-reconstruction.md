@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f36b7a8a915a3145df05dbf75e088924ed5391f6`
 - **Formal Proof Files:** `496` (out of `652` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mripr-institute__intrinsic-uniqueness-reconstruction.jsonl.gz` (5.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.14.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `7.43 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.14.0` | **Last Pushed:** `2026-09-30T12:40:41Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `10` (out of `18` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/parabamoghv__DashedMonoids.jsonl.gz` (317 B)
 - **Upstream Git Size:** `4.05 MB` | **Stars:** `4` | **License:** `GPL-3.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.7.0` | **Last Pushed:** `2026-01-30T05:18:31Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.7.0` | **Last Pushed:** `2026-02-01T19:04:47Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

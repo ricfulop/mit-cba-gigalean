@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/TomasOrtega/CapacityAtlas
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3cc60913a71c3d9ca521450d7c2f7a86c815bb10`
+- **Pinned Commit (`main`):** `4e63349da2214436198123e88eca463aaf97a914`
 - **Formal Proof Files:** `409` (out of `552` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TomasOrtega__CapacityAtlas.jsonl.gz` (5.1 KB)
 - **Upstream Git Size:** `1.60 MB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch TomasOrtega/CapacityAtlas --dest .cache/checko
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/CapacityAtlas.lean`](https://github.com/TomasOrtega/CapacityAtlas/blob/3cc60913a71c3d9ca521450d7c2f7a86c815bb10/lean/CapacityAtlas.lean)
-- `tactics-meta-infrastructure`: [`lean/CapacityAtlas/Channels/AdditiveNoise.lean`](https://github.com/TomasOrtega/CapacityAtlas/blob/3cc60913a71c3d9ca521450d7c2f7a86c815bb10/lean/CapacityAtlas/Channels/AdditiveNoise.lean)
-- `tactics-meta-infrastructure`: [`lean/CapacityAtlas/Channels/Binary.lean`](https://github.com/TomasOrtega/CapacityAtlas/blob/3cc60913a71c3d9ca521450d7c2f7a86c815bb10/lean/CapacityAtlas/Channels/Binary.lean)
+- `tactics-meta-infrastructure`: [`lean/CapacityAtlas.lean`](https://github.com/TomasOrtega/CapacityAtlas/blob/4e63349da2214436198123e88eca463aaf97a914/lean/CapacityAtlas.lean)
+- `tactics-meta-infrastructure`: [`lean/CapacityAtlas/Channels/AdditiveNoise.lean`](https://github.com/TomasOrtega/CapacityAtlas/blob/4e63349da2214436198123e88eca463aaf97a914/lean/CapacityAtlas/Channels/AdditiveNoise.lean)
+- `tactics-meta-infrastructure`: [`lean/CapacityAtlas/Channels/Binary.lean`](https://github.com/TomasOrtega/CapacityAtlas/blob/4e63349da2214436198123e88eca463aaf97a914/lean/CapacityAtlas/Channels/Binary.lean)

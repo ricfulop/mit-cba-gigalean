@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `245a3a053aa99fece53f037ccc25aa8459f787f3`
 - **Formal Proof Files:** `16` (out of `41` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/paulbutcher__lean-llmclient.jsonl.gz` (348 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `162.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-21T14:05:32Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a109443c6c3485dd2dd29209bffa37e664f39037`
 - **Formal Proof Files:** `31` (out of `39` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/niotie__logique-preuve-assistee.jsonl.gz` (610 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:4.27.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `414.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:4.27.0` | **Last Pushed:** `2026-12-20T19:01:33Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

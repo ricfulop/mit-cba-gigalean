@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `78` (out of `870` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/CreadevOrg__theorums.jsonl.gz` (835 B)
 - **Upstream Git Size:** `1.43 MB` | **Stars:** `2` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T09:02:28Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T12:03:07Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

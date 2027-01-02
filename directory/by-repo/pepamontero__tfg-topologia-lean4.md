@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f53da16b29068343bd8aec70a06a648f14ee3c5e`
 - **Formal Proof Files:** `33` (out of `69` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pepamontero__tfg-topologia-lean4.jsonl.gz` (578 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `3.76 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-11-25T12:27:16Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

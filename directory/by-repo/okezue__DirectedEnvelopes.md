@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f5d7761ee0119d5d1b2c74b2258a1cefbdf301e7`
 - **Formal Proof Files:** `12` (out of `17` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/okezue__DirectedEnvelopes.jsonl.gz` (303 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `31.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-03-19T06:04:45Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

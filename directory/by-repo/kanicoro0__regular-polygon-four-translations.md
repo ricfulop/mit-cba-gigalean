@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `78c2bb806cd3a7f0906d1ee198c0c29d89ad4eb8`
 - **Formal Proof Files:** `39` (out of `72` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kanicoro0__regular-polygon-four-translations.jsonl.gz` (608 B)
-- **Upstream Git Size:** `5.75 MB` | **Stars:** `9` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `5.75 MB` | **Stars:** `10` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2026-12-20T11:17:56Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

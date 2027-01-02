@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `62f17656f8788ebc7f244c87af24ed5435e69a5a`
 - **Formal Proof Files:** `12` (out of `18` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bbeatrix__unit-distance-graph-independence-ratio.jsonl.gz` (320 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `349.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `2026-07-11T07:51:23Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

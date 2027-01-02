@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `299c75264b07db05eab8e6d232ef88e0988f4790`
 - **Formal Proof Files:** `27` (out of `33` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DLorell__stoch_to_det.jsonl.gz` (453 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `261.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0-rc2` | **Last Pushed:** `2026-08-11T05:49:56Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

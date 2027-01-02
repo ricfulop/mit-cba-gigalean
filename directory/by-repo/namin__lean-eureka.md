@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3b8232272765684f94797d43301817884bdd86c7`
 - **Formal Proof Files:** `62` (out of `90` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/namin__lean-eureka.jsonl.gz` (775 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `339.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-07-26T17:02:49Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

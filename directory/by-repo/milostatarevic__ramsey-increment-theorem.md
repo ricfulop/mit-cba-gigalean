@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `36c15eca0c601be7b7f33e30ee6890f395d2e1ea`
 - **Formal Proof Files:** `46` (out of `76` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/milostatarevic__ramsey-increment-theorem.jsonl.gz` (700 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `699.0 KB` | **Stars:** `4` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.1` | **Last Pushed:** `2026-08-10T01:25:06Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

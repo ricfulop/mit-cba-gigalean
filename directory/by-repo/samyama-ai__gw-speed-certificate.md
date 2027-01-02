@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7723b63334e8211e82e9eca586c9d4c235dcdccc`
 - **Formal Proof Files:** `21` (out of `49` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/samyama-ai__gw-speed-certificate.jsonl.gz` (371 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `161.0 KB` | **Stars:** `2` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-11T10:55:15Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

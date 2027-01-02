@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `56` (out of `1,774` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/allwinlucious__verified-trajectories.jsonl.gz` (752 B)
 - **Upstream Git Size:** `1.59 GB` | **Stars:** `2` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T06:04:41Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T12:01:45Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

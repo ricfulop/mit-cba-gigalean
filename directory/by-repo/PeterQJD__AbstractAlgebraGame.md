@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `00482712ccb03f639ffe8193fd21fc464b91aa41`
 - **Formal Proof Files:** `60` (out of `77` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/PeterQJD__AbstractAlgebraGame.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `318.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-06T15:04:26Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

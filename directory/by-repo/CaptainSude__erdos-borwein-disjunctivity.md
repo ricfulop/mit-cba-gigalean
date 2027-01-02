@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `bd98789a177470cc4b3e33e6769e859f6144c906`
 - **Formal Proof Files:** `20` (out of `30` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/CaptainSude__erdos-borwein-disjunctivity.jsonl.gz` (375 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `299.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-09-07T15:29:33Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

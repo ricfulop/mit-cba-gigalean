@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lfglabs-dev/lean-sys
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3dcf765e91aa838edf1d1c7ae640ebcecfd2ac82`
+- **Pinned Commit (`main`):** `f0862801161476c5781fcff8fa3760d95984e1cd`
 - **Formal Proof Files:** `28` (out of `55` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lfglabs-dev__lean-sys.jsonl.gz` (448 B)
 - **Upstream Git Size:** `594.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-29T09:36:19Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T11:14:34Z`
 - **Notes:** Standalone verified systems and wire runtime for Lean 4 (POSIX, WAL/CAS/LSM storage, ShmRing IPC, HTTP/1.1, Landlock).
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch lfglabs-dev/lean-sys --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`LeanSys.lean`](https://github.com/lfglabs-dev/lean-sys/blob/3dcf765e91aa838edf1d1c7ae640ebcecfd2ac82/LeanSys.lean)
-- `computer-science-verification`: [`LeanSys/Auth.lean`](https://github.com/lfglabs-dev/lean-sys/blob/3dcf765e91aa838edf1d1c7ae640ebcecfd2ac82/LeanSys/Auth.lean)
-- `computer-science-verification`: [`LeanSys/Codec.lean`](https://github.com/lfglabs-dev/lean-sys/blob/3dcf765e91aa838edf1d1c7ae640ebcecfd2ac82/LeanSys/Codec.lean)
+- `computer-science-verification`: [`LeanSys.lean`](https://github.com/lfglabs-dev/lean-sys/blob/f0862801161476c5781fcff8fa3760d95984e1cd/LeanSys.lean)
+- `computer-science-verification`: [`LeanSys/Auth.lean`](https://github.com/lfglabs-dev/lean-sys/blob/f0862801161476c5781fcff8fa3760d95984e1cd/LeanSys/Auth.lean)
+- `computer-science-verification`: [`LeanSys/Codec.lean`](https://github.com/lfglabs-dev/lean-sys/blob/f0862801161476c5781fcff8fa3760d95984e1cd/LeanSys/Codec.lean)

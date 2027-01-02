@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e3af53aa492d04c0cbe0353f74d941ff9aaf1429`
 - **Formal Proof Files:** `92` (out of `291` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/August-Alm__optimal.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `840.0 KB` | **Stars:** `5` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T23:58:44Z`
+- **Upstream Git Size:** `846.0 KB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T09:48:32Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

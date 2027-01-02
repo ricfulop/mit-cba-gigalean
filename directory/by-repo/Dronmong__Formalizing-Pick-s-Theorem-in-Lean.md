@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6fac04041dbcd44a644c9f2afcee85e0499c8fd9`
 - **Formal Proof Files:** `13` (out of `17` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Dronmong__Formalizing-Pick-s-Theorem-in-Lean.jsonl.gz` (325 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `111.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `2026-04-15T19:51:52Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

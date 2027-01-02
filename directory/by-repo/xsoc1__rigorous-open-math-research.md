@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ce971b12c9ee8a6105f538dd1e5ee9236df0f376`
 - **Formal Proof Files:** `6` (out of `1,349` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/xsoc1__rigorous-open-math-research.jsonl.gz` (383 B)
-- **Upstream Git Size:** `7.76 MB` | **Stars:** `5` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2027-01-01T03:21:14Z`
+- **Upstream Git Size:** `7.97 MB` | **Stars:** `5` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2027-01-02T10:16:46Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `af0ffc5089010ff043c4c32078521e377b8dc026`
 - **Formal Proof Files:** `4,567` (out of `5,837` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Dharmavati213__SlopdeGeometrieAlgebrique.jsonl.gz` (50.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `95.04 MB` | **Stars:** `3` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-12-09T18:47:19Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

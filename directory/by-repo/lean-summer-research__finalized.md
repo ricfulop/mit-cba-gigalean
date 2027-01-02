@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ca7363e394f00cbb24c14e1ccb1405cb9e5778dc`
 - **Formal Proof Files:** `13` (out of `91` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lean-summer-research__finalized.jsonl.gz` (360 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.25.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `8.80 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.25.0-rc2` | **Last Pushed:** `2026-04-23T12:32:57Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7cebc7b1db455e911c7845e835857b5cb17393a9`
 - **Formal Proof Files:** `12` (out of `21` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/janmasrovira__lean-lens.jsonl.gz` (299 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `30.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-23T14:25:54Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

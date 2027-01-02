@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `608f72294e53eeebcfebe0ea8a7f79e8219a6cf7`
 - **Formal Proof Files:** `33` (out of `72` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LorenzoLuccioli__qtLearning.jsonl.gz` (553 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `378.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-06-17T15:31:11Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

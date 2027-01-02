@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `24d7e16f0683d93b014afb41773b84e2df8f3364`
 - **Formal Proof Files:** `28` (out of `133` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rioffe__gpu-quicksort-revisited.jsonl.gz` (490 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.40 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-09-26T13:31:03Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

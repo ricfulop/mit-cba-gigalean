@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a0d08c9ace0dcc70a8bc281dcf29c560242075d3`
 - **Formal Proof Files:** `338` (out of `1,007` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Mnehmos__mathcorpus.jsonl.gz` (4.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.03 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `2026-07-23T14:36:31Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

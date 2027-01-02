@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `32729a8344b55217449c87b944f917fe8915b601`
 - **Formal Proof Files:** `13` (out of `39` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/eigensoup__pftop.jsonl.gz` (318 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `44.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-07-26T00:23:34Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `cf5516041d8fca47b664b3f5461a072f78b548ef`
 - **Formal Proof Files:** `23` (out of `103` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cryspen__rust-core-models.jsonl.gz` (446 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `664.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `2026-08-17T13:15:33Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

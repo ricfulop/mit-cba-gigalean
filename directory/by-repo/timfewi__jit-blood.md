@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/timfewi/jit-blood
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `7907482c872f4b3858ea03f83506b3dd0158cd95`
-- **Formal Proof Files:** `20` (out of `179` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `fc0619af542cc501fd1d669c6db3c2ae1d635f37`
+- **Formal Proof Files:** `20` (out of `180` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/timfewi__jit-blood.jsonl.gz` (373 B)
 - **Upstream Git Size:** `784.0 KB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T07:03:10Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T12:02:52Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch timfewi/jit-blood --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`proof/BloodJit/Operator.lean`](https://github.com/timfewi/jit-blood/blob/7907482c872f4b3858ea03f83506b3dd0158cd95/proof/BloodJit/Operator.lean)
-- `computer-science-verification`: [`proof/Audit.lean`](https://github.com/timfewi/jit-blood/blob/7907482c872f4b3858ea03f83506b3dd0158cd95/proof/Audit.lean)
-- `computer-science-verification`: [`proof/BloodJit.lean`](https://github.com/timfewi/jit-blood/blob/7907482c872f4b3858ea03f83506b3dd0158cd95/proof/BloodJit.lean)
-- `computer-science-verification`: [`proof/BloodJit/Calls.lean`](https://github.com/timfewi/jit-blood/blob/7907482c872f4b3858ea03f83506b3dd0158cd95/proof/BloodJit/Calls.lean)
+- `analysis`: [`proof/BloodJit/Operator.lean`](https://github.com/timfewi/jit-blood/blob/fc0619af542cc501fd1d669c6db3c2ae1d635f37/proof/BloodJit/Operator.lean)
+- `computer-science-verification`: [`proof/Audit.lean`](https://github.com/timfewi/jit-blood/blob/fc0619af542cc501fd1d669c6db3c2ae1d635f37/proof/Audit.lean)
+- `computer-science-verification`: [`proof/BloodJit.lean`](https://github.com/timfewi/jit-blood/blob/fc0619af542cc501fd1d669c6db3c2ae1d635f37/proof/BloodJit.lean)
+- `computer-science-verification`: [`proof/BloodJit/Calls.lean`](https://github.com/timfewi/jit-blood/blob/fc0619af542cc501fd1d669c6db3c2ae1d635f37/proof/BloodJit/Calls.lean)

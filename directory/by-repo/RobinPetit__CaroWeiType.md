@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d16232deab73ca9cbfa979d7c04bf10450034ab4`
 - **Formal Proof Files:** `53` (out of `79` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/RobinPetit__CaroWeiType.jsonl.gz` (653 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `530.0 KB` | **Stars:** `2` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-07-03T21:11:19Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

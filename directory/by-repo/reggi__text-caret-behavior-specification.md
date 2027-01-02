@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d2e5f389f0e6edde4e3abfe31a006d16821166ba`
 - **Formal Proof Files:** `21` (out of `53` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/reggi__text-caret-behavior-specification.jsonl.gz` (428 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `87.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-08-23T04:06:36Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

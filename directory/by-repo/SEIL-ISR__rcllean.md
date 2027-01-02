@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f513d30f10cc19589a682718a4faee44525ffae0`
 - **Formal Proof Files:** `42` (out of `89` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SEIL-ISR__rcllean.jsonl.gz` (659 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `121.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-09-17T03:05:02Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

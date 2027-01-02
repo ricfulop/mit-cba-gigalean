@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/hyoseokp/glass-photonic-band-gap
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e31a5034c9d7d3c539339705ff5af59eb01be3c6`
+- **Pinned Commit (`main`):** `d2f78ba94004502322b44791d4f8904738da597b`
 - **Formal Proof Files:** `11` (out of `448` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hyoseokp__glass-photonic-band-gap.jsonl.gz` (303 B)
 - **Upstream Git Size:** `38.01 MB` | **Stars:** `12` | **License:** `MIT`
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch hyoseokp/glass-photonic-band-gap --dest .cache
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/GapBound.lean`](https://github.com/hyoseokp/glass-photonic-band-gap/blob/e31a5034c9d7d3c539339705ff5af59eb01be3c6/lean/GapBound.lean)
-- `tactics-meta-infrastructure`: [`lean/GapBound/Average.lean`](https://github.com/hyoseokp/glass-photonic-band-gap/blob/e31a5034c9d7d3c539339705ff5af59eb01be3c6/lean/GapBound/Average.lean)
-- `tactics-meta-infrastructure`: [`lean/GapBound/Axioms.lean`](https://github.com/hyoseokp/glass-photonic-band-gap/blob/e31a5034c9d7d3c539339705ff5af59eb01be3c6/lean/GapBound/Axioms.lean)
+- `tactics-meta-infrastructure`: [`lean/GapBound.lean`](https://github.com/hyoseokp/glass-photonic-band-gap/blob/d2f78ba94004502322b44791d4f8904738da597b/lean/GapBound.lean)
+- `tactics-meta-infrastructure`: [`lean/GapBound/Average.lean`](https://github.com/hyoseokp/glass-photonic-band-gap/blob/d2f78ba94004502322b44791d4f8904738da597b/lean/GapBound/Average.lean)
+- `tactics-meta-infrastructure`: [`lean/GapBound/Axioms.lean`](https://github.com/hyoseokp/glass-photonic-band-gap/blob/d2f78ba94004502322b44791d4f8904738da597b/lean/GapBound/Axioms.lean)

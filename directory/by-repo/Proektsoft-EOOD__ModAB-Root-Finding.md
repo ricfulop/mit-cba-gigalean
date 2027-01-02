@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a00d378578c1d993c679bbc541dcce9d3df90ded`
 - **Formal Proof Files:** `30` (out of `331` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Proektsoft-EOOD__ModAB-Root-Finding.jsonl.gz` (573 B)
-- **Upstream Git Size:** `27.95 MB` | **Stars:** `5` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-30T09:22:30Z`
+- **Upstream Git Size:** `28.15 MB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2027-01-02T11:23:50Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

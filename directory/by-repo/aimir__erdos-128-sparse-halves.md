@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ba85f319ebb33ec2194ef4c2929a12916329e1e7`
 - **Formal Proof Files:** `683` (out of `695` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/aimir__erdos-128-sparse-halves.jsonl.gz` (5.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `586.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-08-08T00:26:13Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
