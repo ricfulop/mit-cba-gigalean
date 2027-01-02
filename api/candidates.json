@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2027-01-02T08:54:45Z",
+  "checked_at_utc": "2027-01-02T10:18:48Z",
   "lookback_days": 14,
-  "candidate_count": 74,
+  "candidate_count": 78,
   "candidates": [
     {
       "full_name": "yang-mills-group/YM",
@@ -70,7 +70,7 @@
         "status": "review_overlap",
         "default_branch": "main",
         "stars": 54,
-        "pushed_at": "2027-01-01T20:00:46Z",
+        "pushed_at": "2027-01-02T08:31:00Z",
         "formal_files": 11334,
         "distinct_files": 10553,
         "source_files": 10553,
@@ -200,33 +200,6 @@
         "relation": "near_duplicate"
       },
       "head_sha": "77f33c76d9acd8169c3033f65edb323342866af5"
-    },
-    {
-      "full_name": "latticedefect/unified-field-lean",
-      "html_url": "https://github.com/latticedefect/unified-field-lean",
-      "stars": 7,
-      "default_branch": "main",
-      "pushed_at": "2027-01-02T08:39:11Z",
-      "description": "Toward one theory of number theory and physics in kernel-checked Lean 4: RH and GRH (ported proofs, standard axioms), quantum gravity near a singularity, and the Yang–Mills mass gap",
-      "suggested_domain": "theoretical-physics-quantum-gravity",
-      "discovery_source": "github_search",
-      "content_screen": {
-        "full_name": "latticedefect/unified-field-lean",
-        "head_sha": "411a168856b8b9af95156e6d49a8a0d8d2bd85ca",
-        "status": "review_overlap",
-        "default_branch": "main",
-        "stars": 7,
-        "pushed_at": "2027-01-02T07:42:15Z",
-        "formal_files": 138584,
-        "distinct_files": 123288,
-        "source_files": 104682,
-        "overlaps": "latticedefect/rh-lean",
-        "reference_sha": "5e358c18138ed2c778f2a6f75176c69c367fd74a",
-        "estimated_jaccard": 0.999744,
-        "estimated_containment": 0.999872,
-        "relation": "near_duplicate"
-      },
-      "head_sha": "411a168856b8b9af95156e6d49a8a0d8d2bd85ca"
     },
     {
       "full_name": "leanprover/hex-graph-iso",
@@ -406,6 +379,34 @@
       "head_sha": "4b4fb6a58726d40342f03cf479e0e0c49a771e44"
     },
     {
+      "full_name": "BishopWolf/physics",
+      "html_url": "https://github.com/BishopWolf/physics",
+      "stars": 1,
+      "default_branch": "master",
+      "pushed_at": "2026-12-07T05:36:34Z",
+      "description": "",
+      "suggested_domain": "theoretical-physics-quantum-gravity",
+      "discovery_source": "lean_zulip",
+      "zulip_channel": "Physlib",
+      "zulip_topic": "AI paper submissions",
+      "zulip_mentions": 1,
+      "head_sha": "2bb800ba09f69497244fe70e2315c4b04c3b8bba"
+    },
+    {
+      "full_name": "ahmetozer27/HodgeConjecture",
+      "html_url": "https://github.com/ahmetozer27/HodgeConjecture",
+      "stars": 1,
+      "default_branch": "main",
+      "pushed_at": "2027-01-01T11:04:29Z",
+      "description": "Lean 4 Hodge Conjecture formalization (233 files, 0 sorry) + 62 reports: van Geemen-Schutt 2025 §5.9, Weil 8-folds, Fermat d<=64, c_NL=426, kappa=4 VHS",
+      "suggested_domain": "algebraic-geometry",
+      "discovery_source": "lean_zulip",
+      "zulip_channel": "AI authored projects",
+      "zulip_topic": "HodgeConjecture and  solved some problems",
+      "zulip_mentions": 1,
+      "head_sha": "7385e46f70a886b5a5833b2055a2634f06a74929"
+    },
+    {
       "full_name": "LucDuponcheelAtGitHub/formal-conjectures",
       "html_url": "https://github.com/LucDuponcheelAtGitHub/formal-conjectures",
       "default_branch": "main",
@@ -481,34 +482,6 @@
         "estimated_jaccard": 0.875
       },
       "head_sha": "cc4c08cf352415665141ad4763d84bc5c533d69e"
-    },
-    {
-      "full_name": "FractiAI/FractiSI-Frontier-World-Model",
-      "html_url": "https://github.com/FractiAI/FractiSI-Frontier-World-Model",
-      "default_branch": "main",
-      "stars": 1,
-      "pushed_at": "2027-01-01T23:54:42Z",
-      "description": "",
-      "suggested_domain": "formalized-papers-general",
-      "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "FractiAI/FractiSI-Frontier-World-Model",
-        "head_sha": "6be8461789f49ea3f6848404b592c17aa0fcb3c9",
-        "status": "review_overlap",
-        "default_branch": "main",
-        "stars": 1,
-        "pushed_at": "2027-01-01T23:54:42Z",
-        "formal_files": 337,
-        "distinct_files": 337,
-        "source_files": 335,
-        "overlaps": "Stratum-Research-Group/0.LeanMathlibs_proofed",
-        "subset_of": "Stratum-Research-Group/0.LeanMathlibs_proofed",
-        "reference_sha": "48482e064e4e614f3374974c3e1a4e62164d66cc",
-        "estimated_jaccard": 0.000384,
-        "estimated_containment": 0.857143,
-        "relation": "subset_mirror"
-      },
-      "head_sha": "6be8461789f49ea3f6848404b592c17aa0fcb3c9"
     },
     {
       "full_name": "n-yamaguchi-0729/AnabelianGeometry",
@@ -643,8 +616,8 @@
         "source_files": 350,
         "overlaps": "Stratum-Research-Group/0.LeanMathlibs_proofed",
         "subset_of": "Stratum-Research-Group/0.LeanMathlibs_proofed",
-        "reference_sha": "48482e064e4e614f3374974c3e1a4e62164d66cc",
-        "estimated_jaccard": 0.00048,
+        "reference_sha": "b3ff270b4c27ce614f9c0200f2b06a5b97f77ff3",
+        "estimated_jaccard": 0.000472,
         "estimated_containment": 1.0,
         "relation": "subset_mirror"
       },
@@ -676,6 +649,62 @@
         "relation": "near_duplicate"
       },
       "head_sha": "0eb3ce1d055c15eea541a391f406fa951501ddbf"
+    },
+    {
+      "full_name": "p-gourseaud/perfect-number",
+      "html_url": "https://github.com/p-gourseaud/perfect-number",
+      "stars": 0,
+      "default_branch": "main",
+      "pushed_at": "2026-12-31T14:30:21Z",
+      "description": "An attempt at an automated mathematical discovery",
+      "suggested_domain": "number-theory",
+      "discovery_source": "lean_zulip",
+      "zulip_channel": "AI authored projects",
+      "zulip_topic": "perfect-number: Lean 4.37 formalization on odd perfect",
+      "zulip_mentions": 2,
+      "head_sha": "091337677f0d71f5984c8c244f5197b89f1498fb"
+    },
+    {
+      "full_name": "schlafly1/mathsearch",
+      "html_url": "https://github.com/schlafly1/mathsearch",
+      "stars": 0,
+      "default_branch": "master",
+      "pushed_at": "2026-12-12T07:23:39Z",
+      "description": "verdict: is this theorem proved in Lean? Searches PaperLib, Mathlib and formal-papers; reports PROVED / CONDITIONAL / FALSE / UNKNOWN with axiom checks",
+      "suggested_domain": "tactics-meta-infrastructure",
+      "discovery_source": "lean_zulip",
+      "zulip_channel": "Machine Learning for Theorem Proving",
+      "zulip_topic": "tool for searching lean theorems",
+      "zulip_mentions": 1,
+      "head_sha": "436279cad03bbe999408beae88e777c136195779"
+    },
+    {
+      "full_name": "MichaelDevine/mathematics",
+      "html_url": "https://github.com/MichaelDevine/mathematics",
+      "stars": 0,
+      "default_branch": "main",
+      "pushed_at": "2026-12-31T17:43:49Z",
+      "description": "Papers and formally verified proofs by Michael Devine, one directory per paper. Every push requires Michael Devine's explicit permission.",
+      "suggested_domain": "tactics-meta-infrastructure",
+      "discovery_source": "lean_zulip",
+      "zulip_channel": "Machine Learning for Theorem Proving",
+      "zulip_topic": "Erdős–Gyárfás conjecture (Erdős problem #64)",
+      "zulip_mentions": 1,
+      "head_sha": "87db018797dcdee6a06fd894d43e40f3870aa899"
+    },
+    {
+      "full_name": "physlib-community/physlib-website",
+      "html_url": "https://github.com/physlib-community/physlib-website",
+      "stars": 0,
+      "default_branch": "main",
+      "pushed_at": "2027-01-02T09:50:17Z",
+      "description": "A prototype of a new website for Physlib, the library of formalized physics in Lean 4",
+      "suggested_domain": "theoretical-physics-quantum-gravity",
+      "discovery_source": "lean_zulip",
+      "zulip_channel": "Physlib",
+      "zulip_topic": "Physlib website update",
+      "zulip_mentions": 1,
+      "head_sha": "f201c0605af80a114f48c608749aa443f228338f"
     },
     {
       "full_name": "ChironTheCentaur/rh-lab-anisotropic-calderon-log-stability-3d",
@@ -1908,7 +1937,7 @@
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
-      "head_sha": "3fa428e1a32fc5e041fb7fd0b7322d3e788f01e3"
+      "head_sha": "3fff729824564da0231247c9fa434962c1b541bd"
     }
   ]
 }
