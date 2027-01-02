@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Saleh1967/Mashru
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1a1bb2cd589bd592f77d38111386343d7d7af44e`
-- **Formal Proof Files:** `597` (out of `1,669` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `aa8525a3901a03386b50e60f007332f5e85fb473`
+- **Formal Proof Files:** `598` (out of `1,673` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Saleh1967__Mashru.jsonl.gz` (6.0 KB)
 - **Upstream Git Size:** `45.25 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-01T21:20:34Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-02T05:26:10Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch Saleh1967/Mashru --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 583 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 584 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 9 |
 | [`algebra`](../by-domain/algebra.md) | 1 |
 | [`category-theory`](../by-domain/category-theory.md) | 1 |
@@ -32,7 +32,7 @@ python3 scripts/gigalean.py fetch Saleh1967/Mashru --dest .cache/checkouts
 | `formalized-papers-general` | `A116` | 143 |
 | `formalized-papers-general` | `Jisr` | 106 |
 | `formalized-papers-general` | `Nabt` | 79 |
-| `formalized-papers-general` | `Nizam` | 61 |
+| `formalized-papers-general` | `Nizam` | 62 |
 | `formalized-papers-general` | `Awzan` | 42 |
 | `formalized-papers-general` | `Madlul` | 38 |
 | `formalized-papers-general` | `Aql` | 32 |
@@ -51,14 +51,14 @@ python3 scripts/gigalean.py fetch Saleh1967/Mashru --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Nabt/RecursiveLicensedAlgebra.lean`](https://github.com/Saleh1967/Mashru/blob/1a1bb2cd589bd592f77d38111386343d7d7af44e/Nabt/RecursiveLicensedAlgebra.lean)
-- `category-theory`: [`SLGE/Category.lean`](https://github.com/Saleh1967/Mashru/blob/1a1bb2cd589bd592f77d38111386343d7d7af44e/SLGE/Category.lean)
-- `combinatorics`: [`Nabt/LexicalGraph.lean`](https://github.com/Saleh1967/Mashru/blob/1a1bb2cd589bd592f77d38111386343d7d7af44e/Nabt/LexicalGraph.lean)
-- `formalized-papers-general`: [`A116.lean`](https://github.com/Saleh1967/Mashru/blob/1a1bb2cd589bd592f77d38111386343d7d7af44e/A116.lean)
-- `formalized-papers-general`: [`A116/AjnasMukhassas.lean`](https://github.com/Saleh1967/Mashru/blob/1a1bb2cd589bd592f77d38111386343d7d7af44e/A116/AjnasMukhassas.lean)
-- `formalized-papers-general`: [`A116/Alif.lean`](https://github.com/Saleh1967/Mashru/blob/1a1bb2cd589bd592f77d38111386343d7d7af44e/A116/Alif.lean)
-- `information-game-theory`: [`A116/Shannon.lean`](https://github.com/Saleh1967/Mashru/blob/1a1bb2cd589bd592f77d38111386343d7d7af44e/A116/Shannon.lean)
-- `measure-dynamics`: [`A116/Fractal.lean`](https://github.com/Saleh1967/Mashru/blob/1a1bb2cd589bd592f77d38111386343d7d7af44e/A116/Fractal.lean)
-- `measure-dynamics`: [`A116/FractalData.lean`](https://github.com/Saleh1967/Mashru/blob/1a1bb2cd589bd592f77d38111386343d7d7af44e/A116/FractalData.lean)
-- `measure-dynamics`: [`A116/FractalHadd.lean`](https://github.com/Saleh1967/Mashru/blob/1a1bb2cd589bd592f77d38111386343d7d7af44e/A116/FractalHadd.lean)
-- `tensors-ml-gpu`: [`A116/MizanKernel.lean`](https://github.com/Saleh1967/Mashru/blob/1a1bb2cd589bd592f77d38111386343d7d7af44e/A116/MizanKernel.lean)
+- `algebra`: [`Nabt/RecursiveLicensedAlgebra.lean`](https://github.com/Saleh1967/Mashru/blob/aa8525a3901a03386b50e60f007332f5e85fb473/Nabt/RecursiveLicensedAlgebra.lean)
+- `category-theory`: [`SLGE/Category.lean`](https://github.com/Saleh1967/Mashru/blob/aa8525a3901a03386b50e60f007332f5e85fb473/SLGE/Category.lean)
+- `combinatorics`: [`Nabt/LexicalGraph.lean`](https://github.com/Saleh1967/Mashru/blob/aa8525a3901a03386b50e60f007332f5e85fb473/Nabt/LexicalGraph.lean)
+- `formalized-papers-general`: [`A116.lean`](https://github.com/Saleh1967/Mashru/blob/aa8525a3901a03386b50e60f007332f5e85fb473/A116.lean)
+- `formalized-papers-general`: [`A116/AjnasMukhassas.lean`](https://github.com/Saleh1967/Mashru/blob/aa8525a3901a03386b50e60f007332f5e85fb473/A116/AjnasMukhassas.lean)
+- `formalized-papers-general`: [`A116/Alif.lean`](https://github.com/Saleh1967/Mashru/blob/aa8525a3901a03386b50e60f007332f5e85fb473/A116/Alif.lean)
+- `information-game-theory`: [`A116/Shannon.lean`](https://github.com/Saleh1967/Mashru/blob/aa8525a3901a03386b50e60f007332f5e85fb473/A116/Shannon.lean)
+- `measure-dynamics`: [`A116/Fractal.lean`](https://github.com/Saleh1967/Mashru/blob/aa8525a3901a03386b50e60f007332f5e85fb473/A116/Fractal.lean)
+- `measure-dynamics`: [`A116/FractalData.lean`](https://github.com/Saleh1967/Mashru/blob/aa8525a3901a03386b50e60f007332f5e85fb473/A116/FractalData.lean)
+- `measure-dynamics`: [`A116/FractalHadd.lean`](https://github.com/Saleh1967/Mashru/blob/aa8525a3901a03386b50e60f007332f5e85fb473/A116/FractalHadd.lean)
+- `tensors-ml-gpu`: [`A116/MizanKernel.lean`](https://github.com/Saleh1967/Mashru/blob/aa8525a3901a03386b50e60f007332f5e85fb473/A116/MizanKernel.lean)
