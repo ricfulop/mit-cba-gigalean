@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `33182d63471693b11ad54397fab610f4ff86c2dc`
 - **Formal Proof Files:** `298` (out of `307` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rubberduckmaths__octonary-cubic.jsonl.gz` (3.6 KB)
-- **Upstream Git Size:** `884.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `884.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-01T22:09:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

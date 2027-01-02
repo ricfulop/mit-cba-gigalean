@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `1,079` (out of `1,268` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AndrewVSutherland2__FLTspeedrun.jsonl.gz` (13.5 KB)
 - **Upstream Git Size:** `46.32 MB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-02T05:14:11Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-02T08:47:15Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

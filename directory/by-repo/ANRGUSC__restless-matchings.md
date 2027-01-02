@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8a24ddd5542249d67abd888b13a29d00467f1eaf`
 - **Formal Proof Files:** `519` (out of `704` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ANRGUSC__restless-matchings.jsonl.gz` (5.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.27.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `14.55 MB` | **Stars:** `0` | **License:** `BSD-3-Clause`
+- **Lean Toolchain:** `leanprover/lean4:v4.27.0` | **Last Pushed:** `2026-12-30T07:31:05Z`
 - **Notes:** Auto-discovered from arXiv:2612.47885 — Learning Restless Matchings: Dynamic-Oracle Regret and Efficient Approximation
 
 ## Agent Commands

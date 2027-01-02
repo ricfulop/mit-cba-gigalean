@@ -2,8 +2,8 @@
 
 - **Upstream URL:** https://github.com/cleverlang/cleverlang
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e5adcdbc458563b8f8f4d262ab93eceeeba3d831`
-- **Formal Proof Files:** `454` (out of `5,701` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `d5c7f9dc3c2dd6c019ea374691de8d79dcbaa190`
+- **Formal Proof Files:** `454` (out of `5,710` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cleverlang__cleverlang.jsonl.gz` (5.3 KB)
 - **Upstream Git Size:** `35.02 MB` | **Stars:** `113` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2027-01-02T05:34:53Z`
@@ -56,21 +56,21 @@ python3 scripts/gigalean.py fetch cleverlang/cleverlang --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Clever/Tests/LazyFieldConstants.lean`](https://github.com/cleverlang/cleverlang/blob/e5adcdbc458563b8f8f4d262ab93eceeeba3d831/Clever/Tests/LazyFieldConstants.lean)
-- `algebra`: [`Clever/Tests/LazyFieldProofs.lean`](https://github.com/cleverlang/cleverlang/blob/e5adcdbc458563b8f8f4d262ab93eceeeba3d831/Clever/Tests/LazyFieldProofs.lean)
-- `algebra`: [`proofs/curve25519/Ed25519Field.lean`](https://github.com/cleverlang/cleverlang/blob/e5adcdbc458563b8f8f4d262ab93eceeeba3d831/proofs/curve25519/Ed25519Field.lean)
-- `combinatorics`: [`Clever/Flow/CallGraph.lean`](https://github.com/cleverlang/cleverlang/blob/e5adcdbc458563b8f8f4d262ab93eceeeba3d831/Clever/Flow/CallGraph.lean)
-- `computer-science-verification`: [`Clever/Backend/LLVM/Crypto.lean`](https://github.com/cleverlang/cleverlang/blob/e5adcdbc458563b8f8f4d262ab93eceeeba3d831/Clever/Backend/LLVM/Crypto.lean)
-- `computer-science-verification`: [`Clever/Backend/WasmCheck.lean`](https://github.com/cleverlang/cleverlang/blob/e5adcdbc458563b8f8f4d262ab93eceeeba3d831/Clever/Backend/WasmCheck.lean)
-- `computer-science-verification`: [`Clever/Backend/WasmDirect.lean`](https://github.com/cleverlang/cleverlang/blob/e5adcdbc458563b8f8f4d262ab93eceeeba3d831/Clever/Backend/WasmDirect.lean)
-- `formalized-papers-general`: [`Clever.lean`](https://github.com/cleverlang/cleverlang/blob/e5adcdbc458563b8f8f4d262ab93eceeeba3d831/Clever.lean)
-- `formalized-papers-general`: [`Clever/Backend/Js.lean`](https://github.com/cleverlang/cleverlang/blob/e5adcdbc458563b8f8f4d262ab93eceeeba3d831/Clever/Backend/Js.lean)
-- `formalized-papers-general`: [`Clever/Backend/LLVM.lean`](https://github.com/cleverlang/cleverlang/blob/e5adcdbc458563b8f8f4d262ab93eceeeba3d831/Clever/Backend/LLVM.lean)
-- `hardware-circuits-zk`: [`Clever/Backend/C.lean`](https://github.com/cleverlang/cleverlang/blob/e5adcdbc458563b8f8f4d262ab93eceeeba3d831/Clever/Backend/C.lean)
-- `measure-dynamics`: [`Clever/Cli/Measure.lean`](https://github.com/cleverlang/cleverlang/blob/e5adcdbc458563b8f8f4d262ab93eceeeba3d831/Clever/Cli/Measure.lean)
-- `measure-dynamics`: [`Clever/Flow/Atomic.lean`](https://github.com/cleverlang/cleverlang/blob/e5adcdbc458563b8f8f4d262ab93eceeeba3d831/Clever/Flow/Atomic.lean)
-- `measure-dynamics`: [`Clever/Flow/Base.lean`](https://github.com/cleverlang/cleverlang/blob/e5adcdbc458563b8f8f4d262ab93eceeeba3d831/Clever/Flow/Base.lean)
-- `number-theory`: [`proofs/curve25519/PrimeCert.lean`](https://github.com/cleverlang/cleverlang/blob/e5adcdbc458563b8f8f4d262ab93eceeeba3d831/proofs/curve25519/PrimeCert.lean)
-- `optimization-numerical`: [`Clever/Flow/Optimize.lean`](https://github.com/cleverlang/cleverlang/blob/e5adcdbc458563b8f8f4d262ab93eceeeba3d831/Clever/Flow/Optimize.lean)
-- `optimization-numerical`: [`Clever/Tests/Optimize.lean`](https://github.com/cleverlang/cleverlang/blob/e5adcdbc458563b8f8f4d262ab93eceeeba3d831/Clever/Tests/Optimize.lean)
-- `optimization-numerical`: [`Clever/Tests/OptimizeProofs.lean`](https://github.com/cleverlang/cleverlang/blob/e5adcdbc458563b8f8f4d262ab93eceeeba3d831/Clever/Tests/OptimizeProofs.lean)
+- `algebra`: [`Clever/Tests/LazyFieldConstants.lean`](https://github.com/cleverlang/cleverlang/blob/d5c7f9dc3c2dd6c019ea374691de8d79dcbaa190/Clever/Tests/LazyFieldConstants.lean)
+- `algebra`: [`Clever/Tests/LazyFieldProofs.lean`](https://github.com/cleverlang/cleverlang/blob/d5c7f9dc3c2dd6c019ea374691de8d79dcbaa190/Clever/Tests/LazyFieldProofs.lean)
+- `algebra`: [`proofs/curve25519/Ed25519Field.lean`](https://github.com/cleverlang/cleverlang/blob/d5c7f9dc3c2dd6c019ea374691de8d79dcbaa190/proofs/curve25519/Ed25519Field.lean)
+- `combinatorics`: [`Clever/Flow/CallGraph.lean`](https://github.com/cleverlang/cleverlang/blob/d5c7f9dc3c2dd6c019ea374691de8d79dcbaa190/Clever/Flow/CallGraph.lean)
+- `computer-science-verification`: [`Clever/Backend/LLVM/Crypto.lean`](https://github.com/cleverlang/cleverlang/blob/d5c7f9dc3c2dd6c019ea374691de8d79dcbaa190/Clever/Backend/LLVM/Crypto.lean)
+- `computer-science-verification`: [`Clever/Backend/WasmCheck.lean`](https://github.com/cleverlang/cleverlang/blob/d5c7f9dc3c2dd6c019ea374691de8d79dcbaa190/Clever/Backend/WasmCheck.lean)
+- `computer-science-verification`: [`Clever/Backend/WasmDirect.lean`](https://github.com/cleverlang/cleverlang/blob/d5c7f9dc3c2dd6c019ea374691de8d79dcbaa190/Clever/Backend/WasmDirect.lean)
+- `formalized-papers-general`: [`Clever.lean`](https://github.com/cleverlang/cleverlang/blob/d5c7f9dc3c2dd6c019ea374691de8d79dcbaa190/Clever.lean)
+- `formalized-papers-general`: [`Clever/Backend/Js.lean`](https://github.com/cleverlang/cleverlang/blob/d5c7f9dc3c2dd6c019ea374691de8d79dcbaa190/Clever/Backend/Js.lean)
+- `formalized-papers-general`: [`Clever/Backend/LLVM.lean`](https://github.com/cleverlang/cleverlang/blob/d5c7f9dc3c2dd6c019ea374691de8d79dcbaa190/Clever/Backend/LLVM.lean)
+- `hardware-circuits-zk`: [`Clever/Backend/C.lean`](https://github.com/cleverlang/cleverlang/blob/d5c7f9dc3c2dd6c019ea374691de8d79dcbaa190/Clever/Backend/C.lean)
+- `measure-dynamics`: [`Clever/Cli/Measure.lean`](https://github.com/cleverlang/cleverlang/blob/d5c7f9dc3c2dd6c019ea374691de8d79dcbaa190/Clever/Cli/Measure.lean)
+- `measure-dynamics`: [`Clever/Flow/Atomic.lean`](https://github.com/cleverlang/cleverlang/blob/d5c7f9dc3c2dd6c019ea374691de8d79dcbaa190/Clever/Flow/Atomic.lean)
+- `measure-dynamics`: [`Clever/Flow/Base.lean`](https://github.com/cleverlang/cleverlang/blob/d5c7f9dc3c2dd6c019ea374691de8d79dcbaa190/Clever/Flow/Base.lean)
+- `number-theory`: [`proofs/curve25519/PrimeCert.lean`](https://github.com/cleverlang/cleverlang/blob/d5c7f9dc3c2dd6c019ea374691de8d79dcbaa190/proofs/curve25519/PrimeCert.lean)
+- `optimization-numerical`: [`Clever/Flow/Optimize.lean`](https://github.com/cleverlang/cleverlang/blob/d5c7f9dc3c2dd6c019ea374691de8d79dcbaa190/Clever/Flow/Optimize.lean)
+- `optimization-numerical`: [`Clever/Tests/Optimize.lean`](https://github.com/cleverlang/cleverlang/blob/d5c7f9dc3c2dd6c019ea374691de8d79dcbaa190/Clever/Tests/Optimize.lean)
+- `optimization-numerical`: [`Clever/Tests/OptimizeProofs.lean`](https://github.com/cleverlang/cleverlang/blob/d5c7f9dc3c2dd6c019ea374691de8d79dcbaa190/Clever/Tests/OptimizeProofs.lean)

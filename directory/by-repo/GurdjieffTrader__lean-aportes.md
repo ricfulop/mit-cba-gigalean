@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `db1876943925947a9f40daa82d97097209832427`
 - **Formal Proof Files:** `363` (out of `500` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/GurdjieffTrader__lean-aportes.jsonl.gz` (5.1 KB)
-- **Upstream Git Size:** `2.87 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `2.90 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T06:59:08Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (4 entries) — Diameter pairs in the plane (Erdős problem 223, planar case, Hopf and Pannwitz).
 

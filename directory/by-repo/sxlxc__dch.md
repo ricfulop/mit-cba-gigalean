@@ -2,9 +2,9 @@
 
 - **Upstream URL:** https://github.com/sxlxc/dch
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `5d76302261dd6f31db6a94add45b697c32ca15a0`
+- **Pinned Commit (`main`):** `7a5975201ea010981bca389f9121dcb7fc9ce4bb`
 - **Formal Proof Files:** `12,202` (out of `12,225` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/sxlxc__dch.jsonl.gz` (111.9 KB)
+- **Compressed Shard(s):** `index/repos/sxlxc__dch.jsonl.gz` (113.8 KB)
 - **Upstream Git Size:** `25.96 MB` | **Stars:** `1` | **License:** `CC0-1.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T06:00:49Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Dynamic Planar Convex Hull.
@@ -56,21 +56,21 @@ python3 scripts/gigalean.py fetch sxlxc/dch --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`DCH/FingerTree/FieldWrites.lean`](https://github.com/sxlxc/dch/blob/5d76302261dd6f31db6a94add45b697c32ca15a0/DCH/FingerTree/FieldWrites.lean)
-- `algebra`: [`DCH/FingerTree/Groups.lean`](https://github.com/sxlxc/dch/blob/5d76302261dd6f31db6a94add45b697c32ca15a0/DCH/FingerTree/Groups.lean)
-- `algebra`: [`DCH/FingerTree/KeyFields.lean`](https://github.com/sxlxc/dch/blob/5d76302261dd6f31db6a94add45b697c32ca15a0/DCH/FingerTree/KeyFields.lean)
-- `algebraic-geometry`: [`DCH/Lower/PathVariety.lean`](https://github.com/sxlxc/dch/blob/5d76302261dd6f31db6a94add45b697c32ca15a0/DCH/Lower/PathVariety.lean)
-- `algebraic-geometry`: [`DCH/Lower/Variety.lean`](https://github.com/sxlxc/dch/blob/5d76302261dd6f31db6a94add45b697c32ca15a0/DCH/Lower/Variety.lean)
-- `analysis`: [`DCH/Merger/Machine/ScanPivotNativeGlideWave.lean`](https://github.com/sxlxc/dch/blob/5d76302261dd6f31db6a94add45b697c32ca15a0/DCH/Merger/Machine/ScanPivotNativeGlideWave.lean)
-- `category-theory`: [`DCH/Unified/Bootstrap/Functor.lean`](https://github.com/sxlxc/dch/blob/5d76302261dd6f31db6a94add45b697c32ca15a0/DCH/Unified/Bootstrap/Functor.lean)
-- `category-theory`: [`DCH/Unified/Bootstrap/Functor/Account.lean`](https://github.com/sxlxc/dch/blob/5d76302261dd6f31db6a94add45b697c32ca15a0/DCH/Unified/Bootstrap/Functor/Account.lean)
-- `category-theory`: [`DCH/Unified/Bootstrap/Functor/AddMarks.lean`](https://github.com/sxlxc/dch/blob/5d76302261dd6f31db6a94add45b697c32ca15a0/DCH/Unified/Bootstrap/Functor/AddMarks.lean)
-- `combinatorics`: [`Challenge.lean`](https://github.com/sxlxc/dch/blob/5d76302261dd6f31db6a94add45b697c32ca15a0/Challenge.lean)
-- `combinatorics`: [`DCH.lean`](https://github.com/sxlxc/dch/blob/5d76302261dd6f31db6a94add45b697c32ca15a0/DCH.lean)
-- `combinatorics`: [`DCH/Blocks.lean`](https://github.com/sxlxc/dch/blob/5d76302261dd6f31db6a94add45b697c32ca15a0/DCH/Blocks.lean)
-- `computer-science-verification`: [`DCH/Merger/Machine/ScanPivotNativeProtocol.lean`](https://github.com/sxlxc/dch/blob/5d76302261dd6f31db6a94add45b697c32ca15a0/DCH/Merger/Machine/ScanPivotNativeProtocol.lean)
-- `geometry-topology`: [`DCH/Geometry/Chain.lean`](https://github.com/sxlxc/dch/blob/5d76302261dd6f31db6a94add45b697c32ca15a0/DCH/Geometry/Chain.lean)
-- `geometry-topology`: [`DCH/Geometry/Columns.lean`](https://github.com/sxlxc/dch/blob/5d76302261dd6f31db6a94add45b697c32ca15a0/DCH/Geometry/Columns.lean)
-- `geometry-topology`: [`DCH/Geometry/Edges.lean`](https://github.com/sxlxc/dch/blob/5d76302261dd6f31db6a94add45b697c32ca15a0/DCH/Geometry/Edges.lean)
-- `hardware-circuits-zk`: [`DCH/Hull/ChartEpochTicketCircuit.lean`](https://github.com/sxlxc/dch/blob/5d76302261dd6f31db6a94add45b697c32ca15a0/DCH/Hull/ChartEpochTicketCircuit.lean)
-- `hardware-circuits-zk`: [`DCH/Hull/ChartLineLookup.lean`](https://github.com/sxlxc/dch/blob/5d76302261dd6f31db6a94add45b697c32ca15a0/DCH/Hull/ChartLineLookup.lean)
+- `algebra`: [`DCH/FingerTree/FieldWrites.lean`](https://github.com/sxlxc/dch/blob/7a5975201ea010981bca389f9121dcb7fc9ce4bb/DCH/FingerTree/FieldWrites.lean)
+- `algebra`: [`DCH/FingerTree/Groups.lean`](https://github.com/sxlxc/dch/blob/7a5975201ea010981bca389f9121dcb7fc9ce4bb/DCH/FingerTree/Groups.lean)
+- `algebra`: [`DCH/FingerTree/KeyFields.lean`](https://github.com/sxlxc/dch/blob/7a5975201ea010981bca389f9121dcb7fc9ce4bb/DCH/FingerTree/KeyFields.lean)
+- `algebraic-geometry`: [`DCH/Lower/PathVariety.lean`](https://github.com/sxlxc/dch/blob/7a5975201ea010981bca389f9121dcb7fc9ce4bb/DCH/Lower/PathVariety.lean)
+- `algebraic-geometry`: [`DCH/Lower/Variety.lean`](https://github.com/sxlxc/dch/blob/7a5975201ea010981bca389f9121dcb7fc9ce4bb/DCH/Lower/Variety.lean)
+- `analysis`: [`DCH/Merger/Machine/ScanPivotNativeGlideWave.lean`](https://github.com/sxlxc/dch/blob/7a5975201ea010981bca389f9121dcb7fc9ce4bb/DCH/Merger/Machine/ScanPivotNativeGlideWave.lean)
+- `category-theory`: [`DCH/Unified/Bootstrap/Functor.lean`](https://github.com/sxlxc/dch/blob/7a5975201ea010981bca389f9121dcb7fc9ce4bb/DCH/Unified/Bootstrap/Functor.lean)
+- `category-theory`: [`DCH/Unified/Bootstrap/Functor/Account.lean`](https://github.com/sxlxc/dch/blob/7a5975201ea010981bca389f9121dcb7fc9ce4bb/DCH/Unified/Bootstrap/Functor/Account.lean)
+- `category-theory`: [`DCH/Unified/Bootstrap/Functor/AddMarks.lean`](https://github.com/sxlxc/dch/blob/7a5975201ea010981bca389f9121dcb7fc9ce4bb/DCH/Unified/Bootstrap/Functor/AddMarks.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/sxlxc/dch/blob/7a5975201ea010981bca389f9121dcb7fc9ce4bb/Challenge.lean)
+- `combinatorics`: [`DCH.lean`](https://github.com/sxlxc/dch/blob/7a5975201ea010981bca389f9121dcb7fc9ce4bb/DCH.lean)
+- `combinatorics`: [`DCH/Blocks.lean`](https://github.com/sxlxc/dch/blob/7a5975201ea010981bca389f9121dcb7fc9ce4bb/DCH/Blocks.lean)
+- `computer-science-verification`: [`DCH/Merger/Machine/ScanPivotNativeProtocol.lean`](https://github.com/sxlxc/dch/blob/7a5975201ea010981bca389f9121dcb7fc9ce4bb/DCH/Merger/Machine/ScanPivotNativeProtocol.lean)
+- `geometry-topology`: [`DCH/Geometry/Chain.lean`](https://github.com/sxlxc/dch/blob/7a5975201ea010981bca389f9121dcb7fc9ce4bb/DCH/Geometry/Chain.lean)
+- `geometry-topology`: [`DCH/Geometry/Columns.lean`](https://github.com/sxlxc/dch/blob/7a5975201ea010981bca389f9121dcb7fc9ce4bb/DCH/Geometry/Columns.lean)
+- `geometry-topology`: [`DCH/Geometry/Edges.lean`](https://github.com/sxlxc/dch/blob/7a5975201ea010981bca389f9121dcb7fc9ce4bb/DCH/Geometry/Edges.lean)
+- `hardware-circuits-zk`: [`DCH/Hull/ChartEpochTicketCircuit.lean`](https://github.com/sxlxc/dch/blob/7a5975201ea010981bca389f9121dcb7fc9ce4bb/DCH/Hull/ChartEpochTicketCircuit.lean)
+- `hardware-circuits-zk`: [`DCH/Hull/ChartLineLookup.lean`](https://github.com/sxlxc/dch/blob/7a5975201ea010981bca389f9121dcb7fc9ce4bb/DCH/Hull/ChartLineLookup.lean)

@@ -2,8 +2,8 @@
 
 Automata, algorithms, complexity, compilers, cryptography, concurrency, and formal verification.
 
-- **Total Formal Files:** `497,163`
-- **Contributing Repositories:** `1934`
+- **Total Formal Files:** `497,366`
+- **Contributing Repositories:** `1939`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain computer-science-verification`
 
 ## Contributing Repositories
@@ -11,17 +11,17 @@ Automata, algorithms, complexity, compilers, cryptography, concurrency, and form
 |---|---:|---:|---|
 | [`VladimirReshetnikov/ProveIt`](../by-repo/VladimirReshetnikov__ProveIt.md) | 93,226 | 108,508 | `94c980c0` |
 | [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 44,758 | 83,441 | `27113b69` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 31,370 | 31,370 | `98d67325` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 31,415 | 31,415 | `5024e693` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 15,174 | 116,469 | `97ec02d0` |
 | [`anthropics/crypto-notes`](../by-repo/anthropics__crypto-notes.md) | 13,043 | 139,383 | `a9d52cd5` |
 | [`platypii/integer-mult-bounds-lean`](../by-repo/platypii__integer-mult-bounds-lean.md) | 12,957 | 13,585 | `47580a68` |
 | [`mit-pdos/etcd-grove`](../by-repo/mit-pdos__etcd-grove.md) | 10,803 | 41,376 | `aa3e1ad5` |
-| [`kevinheavey/bald`](../by-repo/kevinheavey__bald.md) | 9,144 | 9,145 | `a2120521` |
+| [`kevinheavey/bald`](../by-repo/kevinheavey__bald.md) | 9,144 | 9,145 | `f893e9f7` |
 | [`google-deepmind/code-verification`](../by-repo/google-deepmind__code-verification.md) | 9,105 | 9,463 | `f7d4b32a` |
 | [`flamingoponderado/flapjack`](../by-repo/flamingoponderado__flapjack.md) | 7,526 | 7,747 | `a674ee2a` |
-| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 7,352 | 506,739 | `48482e06` |
+| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 7,385 | 514,770 | `b3ff270b` |
 | [`argumentcomputer/ix`](../by-repo/argumentcomputer__ix.md) | 6,178 | 8,066 | `c160d10a` |
-| [`amlalabs/fictionet-sdk`](../by-repo/amlalabs__fictionet-sdk.md) | 5,908 | 33,103 | `745fd713` |
+| [`amlalabs/fictionet-sdk`](../by-repo/amlalabs__fictionet-sdk.md) | 5,915 | 33,112 | `f1fdcd2b` |
 | [`MettaMazza/SFT-v4-LEAN-VERIFIED`](../by-repo/MettaMazza__SFT-v4-LEAN-VERIFIED.md) | 5,658 | 25,910 | `cf433237` |
 | [`1jehuang/form-lang`](../by-repo/1jehuang__form-lang.md) | 5,153 | 5,588 | `ad866eea` |
 | [`Mira-Cult/math`](../by-repo/Mira-Cult__math.md) | 4,733 | 23,275 | `585965d0` |
@@ -33,23 +33,23 @@ Automata, algorithms, complexity, compilers, cryptography, concurrency, and form
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `Computability` | 105,075 |
+| `Computability` | 105,085 |
 | `Silmaril` | 43,196 |
 | `verification` | 24,076 |
 | `library` | 15,486 |
-| `notes` | 13,437 |
+| `notes` | 13,445 |
 | `IntegerMultBounds` | 12,951 |
 | `formal` | 9,220 |
 | `proofs` | 8,996 |
 | `Flapjack` | 7,514 |
-| `crates` | 5,970 |
+| `crates` | 5,977 |
 | `model` | 5,937 |
 | `paper:openai-math` | 5,246 |
 | `Crypto` | 5,209 |
 | `FormLang` | 5,062 |
-| `tests` | 4,813 |
+| `tests` | 4,818 |
 | `turing-machines` | 4,733 |
-| `Foundations` | 4,526 |
+| `Foundations` | 4,535 |
 | `packages` | 4,038 |
 | `research` | 3,921 |
 | `Perennial` | 3,782 |

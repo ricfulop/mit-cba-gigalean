@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0c1a01cf967c0f728b87278fc35a22042e4404d2`
 - **Formal Proof Files:** `676` (out of `2,911` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/shihangw__tolean.jsonl.gz` (8.2 KB)
-- **Upstream Git Size:** `8.25 MB` | **Stars:** `8` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2027-01-02T07:43:06Z`
+- **Upstream Git Size:** `8.03 MB` | **Stars:** `8` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2027-01-02T09:00:01Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -2,8 +2,8 @@
 
 Quantum circuits, quantum information theory, quantum error correction, and quantum algorithms.
 
-- **Total Formal Files:** `64,807`
-- **Contributing Repositories:** `402`
+- **Total Formal Files:** `64,820`
+- **Contributing Repositories:** `403`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain quantum-computation-info`
 
 ## Contributing Repositories
@@ -13,7 +13,7 @@ Quantum circuits, quantum information theory, quantum error correction, and quan
 | [`QudeLeap/Lean-QuantumAlg`](../by-repo/QudeLeap__Lean-QuantumAlg.md) | 9,026 | 9,026 | `0ba5afae` |
 | [`LionSR/FTQCLean`](../by-repo/LionSR__FTQCLean.md) | 5,690 | 8,460 | `a0dbc0d3` |
 | [`LionSR/QICLean`](../by-repo/LionSR__QICLean.md) | 3,490 | 3,490 | `807eddf2` |
-| [`yezhuoyang/FormalRV`](../by-repo/yezhuoyang__FormalRV.md) | 3,134 | 4,797 | `9fe36e48` |
+| [`yezhuoyang/FormalRV`](../by-repo/yezhuoyang__FormalRV.md) | 3,134 | 4,797 | `2854932a` |
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 1,921 | 337,495 | `aabc7405` |
 | [`VerifiedQC/ForShor`](../by-repo/VerifiedQC__ForShor.md) | 1,789 | 2,071 | `247c2a7d` |
 | [`AmiyaRabbit123/bloch-constant-458`](../by-repo/AmiyaRabbit123__bloch-constant-458.md) | 1,598 | 1,602 | `00f1e918` |
@@ -23,7 +23,7 @@ Quantum circuits, quantum information theory, quantum error correction, and quan
 | [`primaryhosting/brockian-mathematics`](../by-repo/primaryhosting__brockian-mathematics.md) | 815 | 43,150 | `fd774550` |
 | [`xishan2024/lean-formalizations-8`](../by-repo/xishan2024__lean-formalizations-8.md) | 792 | 885 | `727c2d69` |
 | [`yezhuoyang/ScaLERQEC`](../by-repo/yezhuoyang__ScaLERQEC.md) | 734 | 786 | `3782dbd7` |
-| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 718 | 506,739 | `48482e06` |
+| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 730 | 514,770 | `b3ff270b` |
 | [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | 650 | 93,940 | `0c663552` |
 | [`Layr-Labs/shor-ecdlp-lean`](../by-repo/Layr-Labs__shor-ecdlp-lean.md) | 606 | 658 | `8bc71b86` |
 | [`DakeBU/QuantumComputinglib-QuantumComputingBench`](../by-repo/DakeBU__QuantumComputinglib-QuantumComputingBench.md) | 516 | 516 | `287dfb7a` |

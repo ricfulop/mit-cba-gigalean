@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/nickethier/vergo
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ff6c1c0724e4f0abf57f03d45051e06b443b21ba`
-- **Formal Proof Files:** `1,051` (out of `3,969` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `d520cb9a85d3425134365fcc656d535f230b4dd9`
+- **Formal Proof Files:** `1,051` (out of `3,978` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nickethier__vergo.jsonl.gz` (11.5 KB)
-- **Upstream Git Size:** `11.54 MB` | **Stars:** `3` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.22.0` | **Last Pushed:** `2027-01-02T07:51:43Z`
+- **Upstream Git Size:** `11.60 MB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.22.0` | **Last Pushed:** `2027-01-02T08:54:14Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -53,21 +53,21 @@ python3 scripts/gigalean.py fetch nickethier/vergo --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`cmd/vergo/rule_fields.lean`](https://github.com/nickethier/vergo/blob/ff6c1c0724e4f0abf57f03d45051e06b443b21ba/cmd/vergo/rule_fields.lean)
-- `algebra`: [`testdata/conformance/m16_memory/verify/Field.lean`](https://github.com/nickethier/vergo/blob/ff6c1c0724e4f0abf57f03d45051e06b443b21ba/testdata/conformance/m16_memory/verify/Field.lean)
-- `algebra`: [`testdata/conformance/m16_memory/verify/FieldProof.lean`](https://github.com/nickethier/vergo/blob/ff6c1c0724e4f0abf57f03d45051e06b443b21ba/testdata/conformance/m16_memory/verify/FieldProof.lean)
-- `algebraic-geometry`: [`cmd/vergo/rule_address_schemes.lean`](https://github.com/nickethier/vergo/blob/ff6c1c0724e4f0abf57f03d45051e06b443b21ba/cmd/vergo/rule_address_schemes.lean)
-- `algebraic-geometry`: [`testdata/conformance/m90_texts/verify/Scheme.lean`](https://github.com/nickethier/vergo/blob/ff6c1c0724e4f0abf57f03d45051e06b443b21ba/testdata/conformance/m90_texts/verify/Scheme.lean)
-- `algebraic-geometry`: [`testdata/conformance/m90_texts/verify/SchemeProof.lean`](https://github.com/nickethier/vergo/blob/ff6c1c0724e4f0abf57f03d45051e06b443b21ba/testdata/conformance/m90_texts/verify/SchemeProof.lean)
-- `computer-science-verification`: [`stdlib/crypto/sha256/Sums.lean`](https://github.com/nickethier/vergo/blob/ff6c1c0724e4f0abf57f03d45051e06b443b21ba/stdlib/crypto/sha256/Sums.lean)
-- `computer-science-verification`: [`stdlib/crypto/sha256/SumsProof.lean`](https://github.com/nickethier/vergo/blob/ff6c1c0724e4f0abf57f03d45051e06b443b21ba/stdlib/crypto/sha256/SumsProof.lean)
-- `computer-science-verification`: [`testdata/conformance/m104_sorting/verify/Ranking.lean`](https://github.com/nickethier/vergo/blob/ff6c1c0724e4f0abf57f03d45051e06b443b21ba/testdata/conformance/m104_sorting/verify/Ranking.lean)
-- `formalized-papers-general`: [`cmd/vergo/date_facts.lean`](https://github.com/nickethier/vergo/blob/ff6c1c0724e4f0abf57f03d45051e06b443b21ba/cmd/vergo/date_facts.lean)
-- `formalized-papers-general`: [`cmd/vergo/rule_address_links.lean`](https://github.com/nickethier/vergo/blob/ff6c1c0724e4f0abf57f03d45051e06b443b21ba/cmd/vergo/rule_address_links.lean)
-- `formalized-papers-general`: [`cmd/vergo/rule_atoi.lean`](https://github.com/nickethier/vergo/blob/ff6c1c0724e4f0abf57f03d45051e06b443b21ba/cmd/vergo/rule_atoi.lean)
-- `information-game-theory`: [`testdata/conformance/m64_variables/verify/Capacity.lean`](https://github.com/nickethier/vergo/blob/ff6c1c0724e4f0abf57f03d45051e06b443b21ba/testdata/conformance/m64_variables/verify/Capacity.lean)
-- `information-game-theory`: [`testdata/conformance/m64_variables/verify/CapacityProof.lean`](https://github.com/nickethier/vergo/blob/ff6c1c0724e4f0abf57f03d45051e06b443b21ba/testdata/conformance/m64_variables/verify/CapacityProof.lean)
-- `linear-representation`: [`testdata/conformance/m13_control_flow/verify/Spin.lean`](https://github.com/nickethier/vergo/blob/ff6c1c0724e4f0abf57f03d45051e06b443b21ba/testdata/conformance/m13_control_flow/verify/Spin.lean)
-- `linear-representation`: [`testdata/conformance/m13_control_flow/verify/SpinProof.lean`](https://github.com/nickethier/vergo/blob/ff6c1c0724e4f0abf57f03d45051e06b443b21ba/testdata/conformance/m13_control_flow/verify/SpinProof.lean)
-- `linear-representation`: [`testdata/conformance/m98_pieces/verify/Character.lean`](https://github.com/nickethier/vergo/blob/ff6c1c0724e4f0abf57f03d45051e06b443b21ba/testdata/conformance/m98_pieces/verify/Character.lean)
-- `measure-dynamics`: [`testdata/conformance/m13_control_flow/verify/BackEdges.lean`](https://github.com/nickethier/vergo/blob/ff6c1c0724e4f0abf57f03d45051e06b443b21ba/testdata/conformance/m13_control_flow/verify/BackEdges.lean)
+- `algebra`: [`cmd/vergo/rule_fields.lean`](https://github.com/nickethier/vergo/blob/d520cb9a85d3425134365fcc656d535f230b4dd9/cmd/vergo/rule_fields.lean)
+- `algebra`: [`testdata/conformance/m16_memory/verify/Field.lean`](https://github.com/nickethier/vergo/blob/d520cb9a85d3425134365fcc656d535f230b4dd9/testdata/conformance/m16_memory/verify/Field.lean)
+- `algebra`: [`testdata/conformance/m16_memory/verify/FieldProof.lean`](https://github.com/nickethier/vergo/blob/d520cb9a85d3425134365fcc656d535f230b4dd9/testdata/conformance/m16_memory/verify/FieldProof.lean)
+- `algebraic-geometry`: [`cmd/vergo/rule_address_schemes.lean`](https://github.com/nickethier/vergo/blob/d520cb9a85d3425134365fcc656d535f230b4dd9/cmd/vergo/rule_address_schemes.lean)
+- `algebraic-geometry`: [`testdata/conformance/m90_texts/verify/Scheme.lean`](https://github.com/nickethier/vergo/blob/d520cb9a85d3425134365fcc656d535f230b4dd9/testdata/conformance/m90_texts/verify/Scheme.lean)
+- `algebraic-geometry`: [`testdata/conformance/m90_texts/verify/SchemeProof.lean`](https://github.com/nickethier/vergo/blob/d520cb9a85d3425134365fcc656d535f230b4dd9/testdata/conformance/m90_texts/verify/SchemeProof.lean)
+- `computer-science-verification`: [`stdlib/crypto/sha256/Sums.lean`](https://github.com/nickethier/vergo/blob/d520cb9a85d3425134365fcc656d535f230b4dd9/stdlib/crypto/sha256/Sums.lean)
+- `computer-science-verification`: [`stdlib/crypto/sha256/SumsProof.lean`](https://github.com/nickethier/vergo/blob/d520cb9a85d3425134365fcc656d535f230b4dd9/stdlib/crypto/sha256/SumsProof.lean)
+- `computer-science-verification`: [`testdata/conformance/m104_sorting/verify/Ranking.lean`](https://github.com/nickethier/vergo/blob/d520cb9a85d3425134365fcc656d535f230b4dd9/testdata/conformance/m104_sorting/verify/Ranking.lean)
+- `formalized-papers-general`: [`cmd/vergo/date_facts.lean`](https://github.com/nickethier/vergo/blob/d520cb9a85d3425134365fcc656d535f230b4dd9/cmd/vergo/date_facts.lean)
+- `formalized-papers-general`: [`cmd/vergo/rule_address_links.lean`](https://github.com/nickethier/vergo/blob/d520cb9a85d3425134365fcc656d535f230b4dd9/cmd/vergo/rule_address_links.lean)
+- `formalized-papers-general`: [`cmd/vergo/rule_atoi.lean`](https://github.com/nickethier/vergo/blob/d520cb9a85d3425134365fcc656d535f230b4dd9/cmd/vergo/rule_atoi.lean)
+- `information-game-theory`: [`testdata/conformance/m64_variables/verify/Capacity.lean`](https://github.com/nickethier/vergo/blob/d520cb9a85d3425134365fcc656d535f230b4dd9/testdata/conformance/m64_variables/verify/Capacity.lean)
+- `information-game-theory`: [`testdata/conformance/m64_variables/verify/CapacityProof.lean`](https://github.com/nickethier/vergo/blob/d520cb9a85d3425134365fcc656d535f230b4dd9/testdata/conformance/m64_variables/verify/CapacityProof.lean)
+- `linear-representation`: [`testdata/conformance/m13_control_flow/verify/Spin.lean`](https://github.com/nickethier/vergo/blob/d520cb9a85d3425134365fcc656d535f230b4dd9/testdata/conformance/m13_control_flow/verify/Spin.lean)
+- `linear-representation`: [`testdata/conformance/m13_control_flow/verify/SpinProof.lean`](https://github.com/nickethier/vergo/blob/d520cb9a85d3425134365fcc656d535f230b4dd9/testdata/conformance/m13_control_flow/verify/SpinProof.lean)
+- `linear-representation`: [`testdata/conformance/m98_pieces/verify/Character.lean`](https://github.com/nickethier/vergo/blob/d520cb9a85d3425134365fcc656d535f230b4dd9/testdata/conformance/m98_pieces/verify/Character.lean)
+- `measure-dynamics`: [`testdata/conformance/m13_control_flow/verify/BackEdges.lean`](https://github.com/nickethier/vergo/blob/d520cb9a85d3425134365fcc656d535f230b4dd9/testdata/conformance/m13_control_flow/verify/BackEdges.lean)

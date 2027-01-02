@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/junhoyeo/loeb
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `527183e90bea756816decf75cf659db3148fd279`
-- **Formal Proof Files:** `377` (out of `1,562` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `3594dccc6723f913155f7c1b057b719793731fb9`
+- **Formal Proof Files:** `377` (out of `1,565` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/junhoyeo__loeb.jsonl.gz` (5.0 KB)
-- **Upstream Git Size:** `95.77 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-01T18:50:39Z`
+- **Upstream Git Size:** `97.67 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T08:54:47Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -49,21 +49,21 @@ python3 scripts/gigalean.py fetch junhoyeo/loeb --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`bench/elab/features/commands/ModuleProof.lean`](https://github.com/junhoyeo/loeb/blob/527183e90bea756816decf75cf659db3148fd279/bench/elab/features/commands/ModuleProof.lean)
-- `algebra`: [`bench/elab/features/inductive/DuplicateField.lean`](https://github.com/junhoyeo/loeb/blob/527183e90bea756816decf75cf659db3148fd279/bench/elab/features/inductive/DuplicateField.lean)
-- `algebra`: [`bench/elab/features/inductive/UnsafeProofField.lean`](https://github.com/junhoyeo/loeb/blob/527183e90bea756816decf75cf659db3148fd279/bench/elab/features/inductive/UnsafeProofField.lean)
-- `computer-science-verification`: [`bench/elab/features/parser/EscapedName.lean`](https://github.com/junhoyeo/loeb/blob/527183e90bea756816decf75cf659db3148fd279/bench/elab/features/parser/EscapedName.lean)
-- `computer-science-verification`: [`bench/elab/features/parser/Infix.lean`](https://github.com/junhoyeo/loeb/blob/527183e90bea756816decf75cf659db3148fd279/bench/elab/features/parser/Infix.lean)
-- `computer-science-verification`: [`bench/elab/features/parser/LocalNotation.lean`](https://github.com/junhoyeo/loeb/blob/527183e90bea756816decf75cf659db3148fd279/bench/elab/features/parser/LocalNotation.lean)
-- `formalized-papers-general`: [`examples/Apply.lean`](https://github.com/junhoyeo/loeb/blob/527183e90bea756816decf75cf659db3148fd279/examples/Apply.lean)
-- `formalized-papers-general`: [`examples/Dependencies.lean`](https://github.com/junhoyeo/loeb/blob/527183e90bea756816decf75cf659db3148fd279/examples/Dependencies.lean)
-- `formalized-papers-general`: [`examples/Explicit.lean`](https://github.com/junhoyeo/loeb/blob/527183e90bea756816decf75cf659db3148fd279/examples/Explicit.lean)
-- `information-game-theory`: [`bench/elab/features/commands/MutualDefinitions.lean`](https://github.com/junhoyeo/loeb/blob/527183e90bea756816decf75cf659db3148fd279/bench/elab/features/commands/MutualDefinitions.lean)
-- `information-game-theory`: [`bench/elab/features/commands/MutualMixedKinds.lean`](https://github.com/junhoyeo/loeb/blob/527183e90bea756816decf75cf659db3148fd279/bench/elab/features/commands/MutualMixedKinds.lean)
-- `information-game-theory`: [`bench/elab/features/commands/MutualModule.lean`](https://github.com/junhoyeo/loeb/blob/527183e90bea756816decf75cf659db3148fd279/bench/elab/features/commands/MutualModule.lean)
-- `linear-representation`: [`runtime/live/Irreducible.lean`](https://github.com/junhoyeo/loeb/blob/527183e90bea756816decf75cf659db3148fd279/runtime/live/Irreducible.lean)
-- `measure-dynamics`: [`bench/elab/features/match/GuessedMeasure.lean`](https://github.com/junhoyeo/loeb/blob/527183e90bea756816decf75cf659db3148fd279/bench/elab/features/match/GuessedMeasure.lean)
-- `number-theory`: [`bench/elab/features/match/LinearArithmetic.lean`](https://github.com/junhoyeo/loeb/blob/527183e90bea756816decf75cf659db3148fd279/bench/elab/features/match/LinearArithmetic.lean)
-- `number-theory`: [`bench/elab/features/meta/Zeta.lean`](https://github.com/junhoyeo/loeb/blob/527183e90bea756816decf75cf659db3148fd279/bench/elab/features/meta/Zeta.lean)
-- `number-theory`: [`bench/elab/features/tactics/CompiledCongruence.lean`](https://github.com/junhoyeo/loeb/blob/527183e90bea756816decf75cf659db3148fd279/bench/elab/features/tactics/CompiledCongruence.lean)
-- `tactics-meta-infrastructure`: [`bench/lean/Timer.lean`](https://github.com/junhoyeo/loeb/blob/527183e90bea756816decf75cf659db3148fd279/bench/lean/Timer.lean)
+- `algebra`: [`bench/elab/features/commands/ModuleProof.lean`](https://github.com/junhoyeo/loeb/blob/3594dccc6723f913155f7c1b057b719793731fb9/bench/elab/features/commands/ModuleProof.lean)
+- `algebra`: [`bench/elab/features/inductive/DuplicateField.lean`](https://github.com/junhoyeo/loeb/blob/3594dccc6723f913155f7c1b057b719793731fb9/bench/elab/features/inductive/DuplicateField.lean)
+- `algebra`: [`bench/elab/features/inductive/UnsafeProofField.lean`](https://github.com/junhoyeo/loeb/blob/3594dccc6723f913155f7c1b057b719793731fb9/bench/elab/features/inductive/UnsafeProofField.lean)
+- `computer-science-verification`: [`bench/elab/features/parser/EscapedName.lean`](https://github.com/junhoyeo/loeb/blob/3594dccc6723f913155f7c1b057b719793731fb9/bench/elab/features/parser/EscapedName.lean)
+- `computer-science-verification`: [`bench/elab/features/parser/Infix.lean`](https://github.com/junhoyeo/loeb/blob/3594dccc6723f913155f7c1b057b719793731fb9/bench/elab/features/parser/Infix.lean)
+- `computer-science-verification`: [`bench/elab/features/parser/LocalNotation.lean`](https://github.com/junhoyeo/loeb/blob/3594dccc6723f913155f7c1b057b719793731fb9/bench/elab/features/parser/LocalNotation.lean)
+- `formalized-papers-general`: [`examples/Apply.lean`](https://github.com/junhoyeo/loeb/blob/3594dccc6723f913155f7c1b057b719793731fb9/examples/Apply.lean)
+- `formalized-papers-general`: [`examples/Dependencies.lean`](https://github.com/junhoyeo/loeb/blob/3594dccc6723f913155f7c1b057b719793731fb9/examples/Dependencies.lean)
+- `formalized-papers-general`: [`examples/Explicit.lean`](https://github.com/junhoyeo/loeb/blob/3594dccc6723f913155f7c1b057b719793731fb9/examples/Explicit.lean)
+- `information-game-theory`: [`bench/elab/features/commands/MutualDefinitions.lean`](https://github.com/junhoyeo/loeb/blob/3594dccc6723f913155f7c1b057b719793731fb9/bench/elab/features/commands/MutualDefinitions.lean)
+- `information-game-theory`: [`bench/elab/features/commands/MutualMixedKinds.lean`](https://github.com/junhoyeo/loeb/blob/3594dccc6723f913155f7c1b057b719793731fb9/bench/elab/features/commands/MutualMixedKinds.lean)
+- `information-game-theory`: [`bench/elab/features/commands/MutualModule.lean`](https://github.com/junhoyeo/loeb/blob/3594dccc6723f913155f7c1b057b719793731fb9/bench/elab/features/commands/MutualModule.lean)
+- `linear-representation`: [`runtime/live/Irreducible.lean`](https://github.com/junhoyeo/loeb/blob/3594dccc6723f913155f7c1b057b719793731fb9/runtime/live/Irreducible.lean)
+- `measure-dynamics`: [`bench/elab/features/match/GuessedMeasure.lean`](https://github.com/junhoyeo/loeb/blob/3594dccc6723f913155f7c1b057b719793731fb9/bench/elab/features/match/GuessedMeasure.lean)
+- `number-theory`: [`bench/elab/features/match/LinearArithmetic.lean`](https://github.com/junhoyeo/loeb/blob/3594dccc6723f913155f7c1b057b719793731fb9/bench/elab/features/match/LinearArithmetic.lean)
+- `number-theory`: [`bench/elab/features/meta/Zeta.lean`](https://github.com/junhoyeo/loeb/blob/3594dccc6723f913155f7c1b057b719793731fb9/bench/elab/features/meta/Zeta.lean)
+- `number-theory`: [`bench/elab/features/tactics/CompiledCongruence.lean`](https://github.com/junhoyeo/loeb/blob/3594dccc6723f913155f7c1b057b719793731fb9/bench/elab/features/tactics/CompiledCongruence.lean)
+- `tactics-meta-infrastructure`: [`bench/lean/Timer.lean`](https://github.com/junhoyeo/loeb/blob/3594dccc6723f913155f7c1b057b719793731fb9/bench/lean/Timer.lean)

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `1,637` (out of `1,662` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/asterinas__vostd-machcsl.jsonl.gz` (16.1 KB)
 - **Upstream Git Size:** `7.72 MB` | **Stars:** `2` | **License:** `MPL-2.0`
-- **Lean Toolchain:** `leanprover/lean4:stable` | **Last Pushed:** `2027-01-02T02:04:43Z`
+- **Lean Toolchain:** `leanprover/lean4:stable` | **Last Pushed:** `2027-01-02T09:02:23Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

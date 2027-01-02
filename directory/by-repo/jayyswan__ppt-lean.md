@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/jayyswan/ppt-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9fa7f31d639af7b2bcf020cfc26a57977b4aaede`
-- **Formal Proof Files:** `227` (out of `3,773` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `f6d9429b19d7d76754c2fe608f9e90c4f09a2464`
+- **Formal Proof Files:** `227` (out of `3,791` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jayyswan__ppt-lean.jsonl.gz` (3.1 KB)
 - **Upstream Git Size:** `29.20 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2027-01-02T07:10:25Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2027-01-02T09:01:01Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -49,21 +49,21 @@ python3 scripts/gigalean.py fetch jayyswan/ppt-lean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Pptc/Algebraic/Solvable/AbelRuffini.lean`](https://github.com/jayyswan/ppt-lean/blob/9fa7f31d639af7b2bcf020cfc26a57977b4aaede/Pptc/Algebraic/Solvable/AbelRuffini.lean)
-- `algebra`: [`Pptc/Algebraic/Solvable/ComplexNumbers.lean`](https://github.com/jayyswan/ppt-lean/blob/9fa7f31d639af7b2bcf020cfc26a57977b4aaede/Pptc/Algebraic/Solvable/ComplexNumbers.lean)
-- `algebra`: [`Pptc/Algebraic/Solvable/Galois.lean`](https://github.com/jayyswan/ppt-lean/blob/9fa7f31d639af7b2bcf020cfc26a57977b4aaede/Pptc/Algebraic/Solvable/Galois.lean)
-- `analysis`: [`Pptc/Elementary/LaplaceLimit.lean`](https://github.com/jayyswan/ppt-lean/blob/9fa7f31d639af7b2bcf020cfc26a57977b4aaede/Pptc/Elementary/LaplaceLimit.lean)
-- `combinatorics`: [`Pptc/Hypergeometric/Graphs.lean`](https://github.com/jayyswan/ppt-lean/blob/9fa7f31d639af7b2bcf020cfc26a57977b4aaede/Pptc/Hypergeometric/Graphs.lean)
-- `combinatorics`: [`Pptc/Hypergeometric/GraphsClass.lean`](https://github.com/jayyswan/ppt-lean/blob/9fa7f31d639af7b2bcf020cfc26a57977b4aaede/Pptc/Hypergeometric/GraphsClass.lean)
-- `combinatorics`: [`Pptc/Shapes/GraphArcLength.lean`](https://github.com/jayyswan/ppt-lean/blob/9fa7f31d639af7b2bcf020cfc26a57977b4aaede/Pptc/Shapes/GraphArcLength.lean)
-- `formalized-papers-general`: [`Pptc.lean`](https://github.com/jayyswan/ppt-lean/blob/9fa7f31d639af7b2bcf020cfc26a57977b4aaede/Pptc.lean)
-- `formalized-papers-general`: [`Pptc/Algebraic/AllOctics.lean`](https://github.com/jayyswan/ppt-lean/blob/9fa7f31d639af7b2bcf020cfc26a57977b4aaede/Pptc/Algebraic/AllOctics.lean)
-- `formalized-papers-general`: [`Pptc/Algebraic/AllSeptics.lean`](https://github.com/jayyswan/ppt-lean/blob/9fa7f31d639af7b2bcf020cfc26a57977b4aaede/Pptc/Algebraic/AllSeptics.lean)
-- `geometry-topology`: [`Pptc/Geometry/Bezier.lean`](https://github.com/jayyswan/ppt-lean/blob/9fa7f31d639af7b2bcf020cfc26a57977b4aaede/Pptc/Geometry/Bezier.lean)
-- `geometry-topology`: [`Pptc/Geometry/BoundingBox.lean`](https://github.com/jayyswan/ppt-lean/blob/9fa7f31d639af7b2bcf020cfc26a57977b4aaede/Pptc/Geometry/BoundingBox.lean)
-- `geometry-topology`: [`Pptc/Geometry/Coordinates.lean`](https://github.com/jayyswan/ppt-lean/blob/9fa7f31d639af7b2bcf020cfc26a57977b4aaede/Pptc/Geometry/Coordinates.lean)
-- `number-theory`: [`Pptc/Elliptic/ArithmeticGeometricMean.lean`](https://github.com/jayyswan/ppt-lean/blob/9fa7f31d639af7b2bcf020cfc26a57977b4aaede/Pptc/Elliptic/ArithmeticGeometricMean.lean)
-- `number-theory`: [`Pptc/Elliptic/FirstKind.lean`](https://github.com/jayyswan/ppt-lean/blob/9fa7f31d639af7b2bcf020cfc26a57977b4aaede/Pptc/Elliptic/FirstKind.lean)
-- `number-theory`: [`Pptc/Elliptic/Jacobi.lean`](https://github.com/jayyswan/ppt-lean/blob/9fa7f31d639af7b2bcf020cfc26a57977b4aaede/Pptc/Elliptic/Jacobi.lean)
-- `optimization-numerical`: [`Pptc/Algebraic/TotallyReal/Newton.lean`](https://github.com/jayyswan/ppt-lean/blob/9fa7f31d639af7b2bcf020cfc26a57977b4aaede/Pptc/Algebraic/TotallyReal/Newton.lean)
-- `tactics-meta-infrastructure`: [`Pptc/Tactic/Init.lean`](https://github.com/jayyswan/ppt-lean/blob/9fa7f31d639af7b2bcf020cfc26a57977b4aaede/Pptc/Tactic/Init.lean)
+- `algebra`: [`Pptc/Algebraic/Solvable/AbelRuffini.lean`](https://github.com/jayyswan/ppt-lean/blob/f6d9429b19d7d76754c2fe608f9e90c4f09a2464/Pptc/Algebraic/Solvable/AbelRuffini.lean)
+- `algebra`: [`Pptc/Algebraic/Solvable/ComplexNumbers.lean`](https://github.com/jayyswan/ppt-lean/blob/f6d9429b19d7d76754c2fe608f9e90c4f09a2464/Pptc/Algebraic/Solvable/ComplexNumbers.lean)
+- `algebra`: [`Pptc/Algebraic/Solvable/Galois.lean`](https://github.com/jayyswan/ppt-lean/blob/f6d9429b19d7d76754c2fe608f9e90c4f09a2464/Pptc/Algebraic/Solvable/Galois.lean)
+- `analysis`: [`Pptc/Elementary/LaplaceLimit.lean`](https://github.com/jayyswan/ppt-lean/blob/f6d9429b19d7d76754c2fe608f9e90c4f09a2464/Pptc/Elementary/LaplaceLimit.lean)
+- `combinatorics`: [`Pptc/Hypergeometric/Graphs.lean`](https://github.com/jayyswan/ppt-lean/blob/f6d9429b19d7d76754c2fe608f9e90c4f09a2464/Pptc/Hypergeometric/Graphs.lean)
+- `combinatorics`: [`Pptc/Hypergeometric/GraphsClass.lean`](https://github.com/jayyswan/ppt-lean/blob/f6d9429b19d7d76754c2fe608f9e90c4f09a2464/Pptc/Hypergeometric/GraphsClass.lean)
+- `combinatorics`: [`Pptc/Shapes/GraphArcLength.lean`](https://github.com/jayyswan/ppt-lean/blob/f6d9429b19d7d76754c2fe608f9e90c4f09a2464/Pptc/Shapes/GraphArcLength.lean)
+- `formalized-papers-general`: [`Pptc.lean`](https://github.com/jayyswan/ppt-lean/blob/f6d9429b19d7d76754c2fe608f9e90c4f09a2464/Pptc.lean)
+- `formalized-papers-general`: [`Pptc/Algebraic/AllOctics.lean`](https://github.com/jayyswan/ppt-lean/blob/f6d9429b19d7d76754c2fe608f9e90c4f09a2464/Pptc/Algebraic/AllOctics.lean)
+- `formalized-papers-general`: [`Pptc/Algebraic/AllSeptics.lean`](https://github.com/jayyswan/ppt-lean/blob/f6d9429b19d7d76754c2fe608f9e90c4f09a2464/Pptc/Algebraic/AllSeptics.lean)
+- `geometry-topology`: [`Pptc/Geometry/Bezier.lean`](https://github.com/jayyswan/ppt-lean/blob/f6d9429b19d7d76754c2fe608f9e90c4f09a2464/Pptc/Geometry/Bezier.lean)
+- `geometry-topology`: [`Pptc/Geometry/BoundingBox.lean`](https://github.com/jayyswan/ppt-lean/blob/f6d9429b19d7d76754c2fe608f9e90c4f09a2464/Pptc/Geometry/BoundingBox.lean)
+- `geometry-topology`: [`Pptc/Geometry/Coordinates.lean`](https://github.com/jayyswan/ppt-lean/blob/f6d9429b19d7d76754c2fe608f9e90c4f09a2464/Pptc/Geometry/Coordinates.lean)
+- `number-theory`: [`Pptc/Elliptic/ArithmeticGeometricMean.lean`](https://github.com/jayyswan/ppt-lean/blob/f6d9429b19d7d76754c2fe608f9e90c4f09a2464/Pptc/Elliptic/ArithmeticGeometricMean.lean)
+- `number-theory`: [`Pptc/Elliptic/FirstKind.lean`](https://github.com/jayyswan/ppt-lean/blob/f6d9429b19d7d76754c2fe608f9e90c4f09a2464/Pptc/Elliptic/FirstKind.lean)
+- `number-theory`: [`Pptc/Elliptic/Jacobi.lean`](https://github.com/jayyswan/ppt-lean/blob/f6d9429b19d7d76754c2fe608f9e90c4f09a2464/Pptc/Elliptic/Jacobi.lean)
+- `optimization-numerical`: [`Pptc/Algebraic/TotallyReal/Newton.lean`](https://github.com/jayyswan/ppt-lean/blob/f6d9429b19d7d76754c2fe608f9e90c4f09a2464/Pptc/Algebraic/TotallyReal/Newton.lean)
+- `tactics-meta-infrastructure`: [`Pptc/Tactic/Init.lean`](https://github.com/jayyswan/ppt-lean/blob/f6d9429b19d7d76754c2fe608f9e90c4f09a2464/Pptc/Tactic/Init.lean)

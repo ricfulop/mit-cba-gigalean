@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `729e5b31fc6bfb76b86c4f9e692c5403eae3f654`
 - **Formal Proof Files:** `59` (out of `75` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/RWTHAnalysisApplications__PhaseRetrieval.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `671.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T17:54:35Z`
 - **Notes:** Auto-discovered from arXiv:2612.47156 — PhaseRetrieval: a Lean 4 library
 
 ## Agent Commands

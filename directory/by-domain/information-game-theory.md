@@ -2,15 +2,15 @@
 
 Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer duality.
 
-- **Total Formal Files:** `64,622`
-- **Contributing Repositories:** `1266`
+- **Total Formal Files:** `64,718`
+- **Contributing Repositories:** `1270`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain information-game-theory`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 6,240 | 116,469 | `97ec02d0` |
-| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 3,932 | 506,739 | `48482e06` |
+| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 3,991 | 514,770 | `b3ff270b` |
 | [`crowdsharp/slices`](../by-repo/crowdsharp__slices.md) | 3,155 | 95,637 | `9a9dc14e` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 2,318 | 228,491 | `a41915e0` |
 | [`supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies`](../by-repo/supermaxlol__Lean-verified-equilibrium-existence-for-interest-free-ownership-economies.md) | 2,203 | 2,366 | `33a4da36` |
@@ -27,7 +27,7 @@ Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer 
 | [`tomato414941/truth-mines`](../by-repo/tomato414941__truth-mines.md) | 741 | 24,510 | `6ed849ae` |
 | [`mathdiscoveries/run-game-on-the-integers`](../by-repo/mathdiscoveries__run-game-on-the-integers.md) | 730 | 735 | `41272dc3` |
 | [`AxelHu/math-research`](../by-repo/AxelHu__math-research.md) | 672 | 14,287 | `de090d0e` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 623 | 138,695 | `8f925f38` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 623 | 138,702 | `9e00ed6e` |
 | [`tokengr1nder/LevineHatGame`](../by-repo/tokengr1nder__LevineHatGame.md) | 617 | 628 | `5e672526` |
 
 ## Top Auto-Classified Subareas

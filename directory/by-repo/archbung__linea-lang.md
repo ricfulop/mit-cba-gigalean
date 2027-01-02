@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/archbung/linea-lang
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `dffefb4ff0ad9c8830b2da2f4c0eaff2b4455607c8b4d6c9ca6a2939651d0381`
-- **Formal Proof Files:** `447` (out of `593` total files; `truncated: false`)
+- **Pinned Commit (`master`):** `9b00db97716f0b15cdf59016e2b5a6736c34733e53c35342f81e91db0e068a49`
+- **Formal Proof Files:** `447` (out of `606` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/archbung__linea-lang.jsonl.gz` (4.5 KB)
 - **Upstream Git Size:** `2.71 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T01:15:32Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T09:03:29Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -45,21 +45,21 @@ python3 scripts/gigalean.py fetch archbung/linea-lang --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`CoreTests/ModuleLevels.lean`](https://github.com/archbung/linea-lang/blob/dffefb4ff0ad9c8830b2da2f4c0eaff2b4455607c8b4d6c9ca6a2939651d0381/CoreTests/ModuleLevels.lean)
-- `algebra`: [`Linea/Core/BoundedCodes/Fields.lean`](https://github.com/archbung/linea-lang/blob/dffefb4ff0ad9c8830b2da2f4c0eaff2b4455607c8b4d6c9ca6a2939651d0381/Linea/Core/BoundedCodes/Fields.lean)
-- `algebra`: [`Linea/Core/Mixed/MarkFields.lean`](https://github.com/archbung/linea-lang/blob/dffefb4ff0ad9c8830b2da2f4c0eaff2b4455607c8b4d6c9ca6a2939651d0381/Linea/Core/Mixed/MarkFields.lean)
-- `algebraic-geometry`: [`CoreTests/Mixed/SchemeMap.lean`](https://github.com/archbung/linea-lang/blob/dffefb4ff0ad9c8830b2da2f4c0eaff2b4455607c8b4d6c9ca6a2939651d0381/CoreTests/Mixed/SchemeMap.lean)
-- `algebraic-geometry`: [`CoreTests/Mixed/Schemes.lean`](https://github.com/archbung/linea-lang/blob/dffefb4ff0ad9c8830b2da2f4c0eaff2b4455607c8b4d6c9ca6a2939651d0381/CoreTests/Mixed/Schemes.lean)
-- `algebraic-geometry`: [`CoreTests/Schemes.lean`](https://github.com/archbung/linea-lang/blob/dffefb4ff0ad9c8830b2da2f4c0eaff2b4455607c8b4d6c9ca6a2939651d0381/CoreTests/Schemes.lean)
-- `combinatorics`: [`CoreTests/Mixed/MapGraph.lean`](https://github.com/archbung/linea-lang/blob/dffefb4ff0ad9c8830b2da2f4c0eaff2b4455607c8b4d6c9ca6a2939651d0381/CoreTests/Mixed/MapGraph.lean)
-- `combinatorics`: [`CoreTests/SortingPermutation.lean`](https://github.com/archbung/linea-lang/blob/dffefb4ff0ad9c8830b2da2f4c0eaff2b4455607c8b4d6c9ca6a2939651d0381/CoreTests/SortingPermutation.lean)
-- `combinatorics`: [`Linea/Core/Mixed/Graph.lean`](https://github.com/archbung/linea-lang/blob/dffefb4ff0ad9c8830b2da2f4c0eaff2b4455607c8b4d6c9ca6a2939651d0381/Linea/Core/Mixed/Graph.lean)
-- `computer-science-verification`: [`CoreTests/Sorting.lean`](https://github.com/archbung/linea-lang/blob/dffefb4ff0ad9c8830b2da2f4c0eaff2b4455607c8b4d6c9ca6a2939651d0381/CoreTests/Sorting.lean)
-- `computer-science-verification`: [`CoreTests/Sorting/Budgets.lean`](https://github.com/archbung/linea-lang/blob/dffefb4ff0ad9c8830b2da2f4c0eaff2b4455607c8b4d6c9ca6a2939651d0381/CoreTests/Sorting/Budgets.lean)
-- `computer-science-verification`: [`CoreTests/Sorting/Computation.lean`](https://github.com/archbung/linea-lang/blob/dffefb4ff0ad9c8830b2da2f4c0eaff2b4455607c8b4d6c9ca6a2939651d0381/CoreTests/Sorting/Computation.lean)
-- `formalized-papers-general`: [`Audit.lean`](https://github.com/archbung/linea-lang/blob/dffefb4ff0ad9c8830b2da2f4c0eaff2b4455607c8b4d6c9ca6a2939651d0381/Audit.lean)
-- `formalized-papers-general`: [`CliTests.lean`](https://github.com/archbung/linea-lang/blob/dffefb4ff0ad9c8830b2da2f4c0eaff2b4455607c8b4d6c9ca6a2939651d0381/CliTests.lean)
-- `formalized-papers-general`: [`ConsoleMain.lean`](https://github.com/archbung/linea-lang/blob/dffefb4ff0ad9c8830b2da2f4c0eaff2b4455607c8b4d6c9ca6a2939651d0381/ConsoleMain.lean)
-- `hardware-circuits-zk`: [`Linea/Core/Lookup.lean`](https://github.com/archbung/linea-lang/blob/dffefb4ff0ad9c8830b2da2f4c0eaff2b4455607c8b4d6c9ca6a2939651d0381/Linea/Core/Lookup.lean)
-- `hardware-circuits-zk`: [`Linea/Core/Mixed/SpecLookup.lean`](https://github.com/archbung/linea-lang/blob/dffefb4ff0ad9c8830b2da2f4c0eaff2b4455607c8b4d6c9ca6a2939651d0381/Linea/Core/Mixed/SpecLookup.lean)
-- `linear-representation`: [`Linea/Core/Matrix.lean`](https://github.com/archbung/linea-lang/blob/dffefb4ff0ad9c8830b2da2f4c0eaff2b4455607c8b4d6c9ca6a2939651d0381/Linea/Core/Matrix.lean)
+- `algebra`: [`CoreTests/ModuleLevels.lean`](https://github.com/archbung/linea-lang/blob/9b00db97716f0b15cdf59016e2b5a6736c34733e53c35342f81e91db0e068a49/CoreTests/ModuleLevels.lean)
+- `algebra`: [`Linea/Core/BoundedCodes/Fields.lean`](https://github.com/archbung/linea-lang/blob/9b00db97716f0b15cdf59016e2b5a6736c34733e53c35342f81e91db0e068a49/Linea/Core/BoundedCodes/Fields.lean)
+- `algebra`: [`Linea/Core/Mixed/MarkFields.lean`](https://github.com/archbung/linea-lang/blob/9b00db97716f0b15cdf59016e2b5a6736c34733e53c35342f81e91db0e068a49/Linea/Core/Mixed/MarkFields.lean)
+- `algebraic-geometry`: [`CoreTests/Mixed/SchemeMap.lean`](https://github.com/archbung/linea-lang/blob/9b00db97716f0b15cdf59016e2b5a6736c34733e53c35342f81e91db0e068a49/CoreTests/Mixed/SchemeMap.lean)
+- `algebraic-geometry`: [`CoreTests/Mixed/Schemes.lean`](https://github.com/archbung/linea-lang/blob/9b00db97716f0b15cdf59016e2b5a6736c34733e53c35342f81e91db0e068a49/CoreTests/Mixed/Schemes.lean)
+- `algebraic-geometry`: [`CoreTests/Schemes.lean`](https://github.com/archbung/linea-lang/blob/9b00db97716f0b15cdf59016e2b5a6736c34733e53c35342f81e91db0e068a49/CoreTests/Schemes.lean)
+- `combinatorics`: [`CoreTests/Mixed/MapGraph.lean`](https://github.com/archbung/linea-lang/blob/9b00db97716f0b15cdf59016e2b5a6736c34733e53c35342f81e91db0e068a49/CoreTests/Mixed/MapGraph.lean)
+- `combinatorics`: [`CoreTests/SortingPermutation.lean`](https://github.com/archbung/linea-lang/blob/9b00db97716f0b15cdf59016e2b5a6736c34733e53c35342f81e91db0e068a49/CoreTests/SortingPermutation.lean)
+- `combinatorics`: [`Linea/Core/Mixed/Graph.lean`](https://github.com/archbung/linea-lang/blob/9b00db97716f0b15cdf59016e2b5a6736c34733e53c35342f81e91db0e068a49/Linea/Core/Mixed/Graph.lean)
+- `computer-science-verification`: [`CoreTests/Sorting.lean`](https://github.com/archbung/linea-lang/blob/9b00db97716f0b15cdf59016e2b5a6736c34733e53c35342f81e91db0e068a49/CoreTests/Sorting.lean)
+- `computer-science-verification`: [`CoreTests/Sorting/Budgets.lean`](https://github.com/archbung/linea-lang/blob/9b00db97716f0b15cdf59016e2b5a6736c34733e53c35342f81e91db0e068a49/CoreTests/Sorting/Budgets.lean)
+- `computer-science-verification`: [`CoreTests/Sorting/Computation.lean`](https://github.com/archbung/linea-lang/blob/9b00db97716f0b15cdf59016e2b5a6736c34733e53c35342f81e91db0e068a49/CoreTests/Sorting/Computation.lean)
+- `formalized-papers-general`: [`Audit.lean`](https://github.com/archbung/linea-lang/blob/9b00db97716f0b15cdf59016e2b5a6736c34733e53c35342f81e91db0e068a49/Audit.lean)
+- `formalized-papers-general`: [`CliTests.lean`](https://github.com/archbung/linea-lang/blob/9b00db97716f0b15cdf59016e2b5a6736c34733e53c35342f81e91db0e068a49/CliTests.lean)
+- `formalized-papers-general`: [`ConsoleMain.lean`](https://github.com/archbung/linea-lang/blob/9b00db97716f0b15cdf59016e2b5a6736c34733e53c35342f81e91db0e068a49/ConsoleMain.lean)
+- `hardware-circuits-zk`: [`Linea/Core/Lookup.lean`](https://github.com/archbung/linea-lang/blob/9b00db97716f0b15cdf59016e2b5a6736c34733e53c35342f81e91db0e068a49/Linea/Core/Lookup.lean)
+- `hardware-circuits-zk`: [`Linea/Core/Mixed/SpecLookup.lean`](https://github.com/archbung/linea-lang/blob/9b00db97716f0b15cdf59016e2b5a6736c34733e53c35342f81e91db0e068a49/Linea/Core/Mixed/SpecLookup.lean)
+- `linear-representation`: [`Linea/Core/Matrix.lean`](https://github.com/archbung/linea-lang/blob/9b00db97716f0b15cdf59016e2b5a6736c34733e53c35342f81e91db0e068a49/Linea/Core/Matrix.lean)
