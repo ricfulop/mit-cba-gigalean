@@ -32,9 +32,11 @@ import shutil
 import socket
 import sqlite3
 import subprocess
+import sys
 import tempfile
 import threading
 import time
+import tomllib
 from typing import Any, Callable, Iterable
 
 from .common import utcnow_iso
@@ -152,6 +154,9 @@ _LANE1_FALLBACK_MARKERS: tuple[str, ...] = (
     "CI native module build failed",
     "building the proof worker",
     "failed to build proof worker",
+    "Nothing to build",
+    "no targets specified",
+    "No Lean files matched",
 )
 
 # Portable Lean 4 kernel axiom + unsafe auditor executed strictly inside offline bwrap.
@@ -651,6 +656,376 @@ def _locate_built_olean(proj_dir: Path, module_name: str) -> Path | None:
         if cand.is_file():
             return cand
     return None
+
+
+_SAFE_LEAN_OPT_KEY_RE = re.compile(r"^[A-Za-z_][A-Za-z0-9_.]*$")
+_SAFE_LEAN_OPT_STR_RE = re.compile(r"^[A-Za-z0-9_./:+-]{1,128}$")
+_SAFE_DIRECT_MOD_SEG_RE = re.compile(r"^[^/\\\x00]+$")
+
+
+def _extract_lakefile_lean_option_args(proj_dir: Path) -> list[str]:
+    """Safely extract `-D<key>=<val>` compiler flags from declarative `lakefile.toml` `[leanOptions]`."""
+    toml_p = Path(proj_dir) / "lakefile.toml"
+    if not toml_p.is_file():
+        return []
+    try:
+        doc = tomllib.loads(toml_p.read_text(encoding="utf-8", errors="replace"))
+    except Exception:
+        return []
+    raw_opts = doc.get("leanOptions") if isinstance(doc, dict) else None
+    if not isinstance(raw_opts, dict):
+        return []
+
+    args: list[str] = []
+
+    def _walk(prefix: str, obj: dict[str, Any]) -> None:
+        for k, v in obj.items():
+            if len(args) >= 64:
+                return
+            if not isinstance(k, str) or not k:
+                continue
+            full_k = f"{prefix}.{k}" if prefix else k
+            if isinstance(v, dict):
+                _walk(full_k, v)
+                continue
+            if not _SAFE_LEAN_OPT_KEY_RE.fullmatch(full_k):
+                continue
+            if isinstance(v, bool):
+                args.append(f"-D{full_k}={'true' if v else 'false'}")
+            elif isinstance(v, int):
+                args.append(f"-D{full_k}={v}")
+            elif isinstance(v, str) and _SAFE_LEAN_OPT_STR_RE.fullmatch(v):
+                args.append(f"-D{full_k}={v}")
+
+    _walk("", raw_opts)
+    return args
+
+
+def _detect_direct_lean_parallel_jobs(lean_num_threads: int | None) -> int:
+    """Choose RAM-safe parallel `lean` process concurrency for direct `lake env lean` fallback."""
+    env_override = (os.environ.get("GIGALEAN_T0_DIRECT_LEAN_JOBS") or "").strip()
+    if env_override:
+        try:
+            return max(1, min(128, int(env_override)))
+        except ValueError:
+            pass
+    base_jobs = int(lean_num_threads) if (lean_num_threads is not None and int(lean_num_threads) > 0) else int(os.cpu_count() or 4)
+    base_jobs = max(1, min(64, base_jobs))
+    try:
+        page_sz = int(os.sysconf("SC_PAGE_SIZE"))
+        phys_pages = int(os.sysconf("SC_PHYS_PAGES"))
+        total_gib = (page_sz * phys_pages) // (1024**3)
+        if total_gib > 0:
+            ram_cap = max(1, total_gib // 2)
+            base_jobs = min(base_jobs, ram_cap)
+    except (AttributeError, OSError, ValueError):
+        pass
+    return max(1, base_jobs)
+
+
+def _infer_direct_lean_compile_plan(
+    proj_dir: Path,
+    project_root: str,
+    *,
+    all_eligible_files: list[dict[str, Any]],
+    target_files: list[dict[str, Any]],
+    proj_meta: dict[str, Any],
+) -> tuple[list[list[dict[str, Any]]], dict[str, str]]:
+    """Infer per-file `(-R src_root, effective_module_name)` and exact topological waves for direct `lean` compilation.
+
+    Handles:
+      - Declarative `srcDir` projects without `[[lean_lib]]` (e.g. `Goldbach-H1-Lean`'s `srcDir = "src"`),
+      - Undeclared source folders inferred directly from actual file `import` resolution
+        (e.g. `goldbach-lean`'s `src/`, `QRS`'s `Sources/`, `crypto-notes`'s subfolder units),
+      - Stub-`lean_lib` repos where thousands of standalone proofs live in undeclared folders
+        (e.g. `sparebrains`'s `verified/`, `targets/`, `checks/`).
+
+    Returns `(waves, cone_to_eff_mod)` where `waves` is ordered bottom-up so every local
+    dependency's `.olean` is built before any file that imports it, and no two `.lean` files
+    ever map to the same `.olean` output path.
+    """
+    if not target_files:
+        return [], {}
+
+    proj_p = Path(proj_dir).resolve()
+    out_lib = proj_p / ".lake" / "build" / "lib" / "lean"
+    target_cones = {str(f.get("cone_sha256") or "") for f in target_files if f.get("cone_sha256")}
+    target_paths = {str(f.get("path") or "") for f in target_files}
+
+    declared_src_dirs: list[str] = []
+    raw_sd = str(proj_meta.get("src_dir") or "").replace("\\", "/").strip("/")
+    if raw_sd and raw_sd != ".":
+        declared_src_dirs.append(raw_sd)
+    for lsd in (proj_meta.get("lib_src_dirs") or {}).values():
+        s = str(lsd or "").replace("\\", "/").strip("/")
+        if s and s != "." and s not in declared_src_dirs:
+            declared_src_dirs.append(s)
+    declared_src_dirs.sort(key=len, reverse=True)
+    declared_src_set = set(declared_src_dirs)
+
+    # Collect relative paths + imports across all eligible project files so local dependency edges
+    # and inferred source roots work accurately even on partial/incremental runs.
+    raw_entries: list[dict[str, Any]] = []
+    rel_set: set[str] = set()
+    seen_rels: set[str] = set()
+    for f in all_eligible_files:
+        rel = _project_rel_path(str(f.get("path") or ""), project_root)
+        if not rel or not rel.endswith(".lean") or rel in seen_rels:
+            continue
+        src_p = proj_p / rel
+        if not src_p.is_file():
+            continue
+        seen_rels.add(rel)
+        rel_set.add(rel)
+        f_imps = [str(im).strip() for im in (f.get("imports") or []) if str(im).strip()]
+        if not f_imps:
+            f_imps = _extract_imports_from_lean_file(src_p)
+        raw_entries.append(
+            {
+                "file": f,
+                "rel": rel,
+                "src_abs": str(src_p),
+                "imports": f_imps,
+                "is_target": (str(f.get("cone_sha256") or "") in target_cones) or (str(f.get("path") or "") in target_paths),
+            }
+        )
+
+    if not raw_entries:
+        return [], {}
+
+    # Score top-level folders by how many intra-folder imports resolve when stripping that folder
+    # vs keeping the full project-root path.
+    hits_stripped: dict[str, int] = {}
+    hits_full: dict[str, int] = {}
+    for ent in raw_entries:
+        rel = ent["rel"]
+        if "/" not in rel:
+            continue
+        top_dir = rel.split("/", 1)[0]
+        if not top_dir:
+            continue
+        s_cnt = 0
+        f_cnt = 0
+        for im in ent["imports"]:
+            im_rel = im.replace(".", "/") + ".lean"
+            if f"{top_dir}/{im_rel}" in rel_set:
+                s_cnt += 1
+            if im_rel in rel_set:
+                f_cnt += 1
+        if s_cnt:
+            hits_stripped[top_dir] = hits_stripped.get(top_dir, 0) + s_cnt
+        if f_cnt:
+            hits_full[top_dir] = hits_full.get(top_dir, 0) + f_cnt
+
+    stripped_top_dirs: set[str] = set()
+    for top_dir, s_cnt in hits_stripped.items():
+        if s_cnt > 0 and s_cnt > hits_full.get(top_dir, 0):
+            stripped_top_dirs.add(top_dir)
+
+    def _root_priority(src_root_rel: str) -> tuple[int, int, int, int]:
+        if not src_root_rel:
+            return (0, 0, 0, 0)
+        return (
+            1 if src_root_rel in declared_src_set else 0,
+            hits_stripped.get(src_root_rel, 0),
+            1 if src_root_rel.lower() in ("src", "sources") else 0,
+            -len(src_root_rel),
+        )
+
+    def _candidate_root_and_mod(rel: str) -> tuple[str, str]:
+        for d in declared_src_dirs:
+            if rel.startswith(d + "/"):
+                inner = rel[len(d) + 1 :]
+                return d, inner.removesuffix(".lean").replace("/", ".")
+        if "/" in rel:
+            top_dir, rest = rel.split("/", 1)
+            if top_dir in stripped_top_dirs and rest:
+                return top_dir, rest.removesuffix(".lean").replace("/", ".")
+        return "", rel.removesuffix(".lean").replace("/", ".")
+
+    # Assign `(src_root_rel, eff_mod)` ordered by root priority so canonical roots (`src/`, `Sources/`)
+    # win module-name ownership and any duplicate variant (e.g. `history/`) falls back to full path.
+    provisional: list[tuple[tuple[int, int, int, int], str, str, dict[str, Any]]] = []
+    for ent in raw_entries:
+        sr_rel, emod = _candidate_root_and_mod(ent["rel"])
+        provisional.append((_root_priority(sr_rel), sr_rel, emod, ent))
+    provisional.sort(key=lambda x: (x[0], x[3]["rel"]), reverse=True)
+
+    used_eff_mods: set[str] = set()
+    mod_to_entry: dict[str, dict[str, Any]] = {}
+    cone_to_eff_mod: dict[str, str] = {}
+
+    for _prio, sr_rel, emod, ent in provisional:
+        eff_sr = sr_rel
+        eff_mod = emod
+        if eff_mod in used_eff_mods:
+            eff_sr = ""
+            eff_mod = ent["rel"].removesuffix(".lean").replace("/", ".")
+        if eff_mod in used_eff_mods:
+            continue
+        segs = [s for s in eff_mod.split(".") if s]
+        if not segs or any(s in (".", "..") or not _SAFE_DIRECT_MOD_SEG_RE.fullmatch(s) for s in segs):
+            continue
+        used_eff_mods.add(eff_mod)
+        src_root_path = (proj_p / eff_sr) if eff_sr else proj_p
+        out_olean = out_lib.joinpath(*segs).with_suffix(".olean")
+        item = {
+            "file": ent["file"],
+            "rel_in_proj": ent["rel"],
+            "src_abs": ent["src_abs"],
+            "src_root": str(src_root_path),
+            "eff_mod": eff_mod,
+            "out_olean": str(out_olean),
+            "imports": ent["imports"],
+            "is_target": bool(ent["is_target"]),
+        }
+        mod_to_entry[eff_mod] = item
+        csha = str(ent["file"].get("cone_sha256") or "")
+        if csha:
+            cone_to_eff_mod[csha] = eff_mod
+
+    # Include local eligible ancestor closure of all `is_target` modules so already-cached local
+    # dependencies get `.olean`s compiled on disk before their uncached dependents compile.
+    needed_mods: set[str] = set()
+    stack = [m for m, it in mod_to_entry.items() if it["is_target"]]
+    while stack:
+        cur = stack.pop()
+        if cur in needed_mods:
+            continue
+        needed_mods.add(cur)
+        for im in mod_to_entry[cur]["imports"]:
+            if im in mod_to_entry and im not in needed_mods:
+                stack.append(im)
+
+    if not needed_mods:
+        return [], cone_to_eff_mod
+
+    # Kahn's topological sort into exact bottom-up waves.
+    deps: dict[str, set[str]] = {}
+    rdeps: dict[str, list[str]] = {m: [] for m in needed_mods}
+    in_deg: dict[str, int] = {}
+    for m in needed_mods:
+        local_deps = {im for im in mod_to_entry[m]["imports"] if im in needed_mods and im != m}
+        deps[m] = local_deps
+        in_deg[m] = len(local_deps)
+        for d in local_deps:
+            rdeps[d].append(m)
+
+    waves: list[list[dict[str, Any]]] = []
+    ready = sorted(m for m, deg in in_deg.items() if deg == 0)
+    emitted: set[str] = set()
+    while ready:
+        wave_items = [mod_to_entry[m] for m in ready]
+        waves.append(wave_items)
+        emitted.update(ready)
+        next_ready: list[str] = []
+        for m in ready:
+            for nxt in rdeps[m]:
+                in_deg[nxt] -= 1
+                if in_deg[nxt] == 0:
+                    next_ready.append(nxt)
+        ready = sorted(next_ready)
+
+    # Append any cyclic residual modules in a final wave so nothing is silently dropped.
+    remaining = sorted(needed_mods - emitted)
+    if remaining:
+        waves.append([mod_to_entry[m] for m in remaining])
+
+    return waves, cone_to_eff_mod
+
+
+_DIRECT_LEAN_ENV_RUNNER_SCRIPT = """import json, os, shutil, subprocess, sys, time
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from pathlib import Path
+
+def main() -> int:
+    manifest = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
+    out_lib = str(manifest["out_lib"])
+    lean_opts = [str(x) for x in manifest.get("lean_opts") or []]
+    jobs = max(1, int(manifest.get("jobs") or 1))
+    per_file_timeout = max(5.0, float(manifest.get("per_file_timeout_s") or 120.0))
+    batch_budget = max(10.0, float(manifest.get("batch_budget_s") or 300.0))
+    waves = manifest.get("waves") or []
+
+    lean_bin = shutil.which("lean") or "lean"
+    base_env = dict(os.environ)
+    cur_lp = base_env.get("LEAN_PATH", "")
+    lp_parts = [p for p in cur_lp.split(os.pathsep) if p]
+    if not lp_parts or lp_parts[0] != out_lib:
+        base_env["LEAN_PATH"] = os.pathsep.join([out_lib, *[p for p in lp_parts if p != out_lib]])
+
+    deadline = time.monotonic() + batch_budget
+    built = 0
+    failed = 0
+    first_err = ""
+
+    def compile_one(item: dict, threads_per_proc: int) -> tuple[str, bool, str]:
+        out_p = Path(item["out_olean"])
+        if out_p.is_file():
+            return item["eff_mod"], True, ""
+        rem = deadline - time.monotonic()
+        if rem <= 2.0:
+            return item["eff_mod"], False, "batch deadline reached"
+        out_p.parent.mkdir(parents=True, exist_ok=True)
+        env = dict(base_env)
+        env["LEAN_NUM_THREADS"] = str(max(1, threads_per_proc))
+        cmd = [lean_bin, "-R", item["src_root"], "-o", str(out_p), *lean_opts, item["src_abs"]]
+        try:
+            proc = subprocess.run(
+                cmd,
+                env=env,
+                capture_output=True,
+                text=True,
+                timeout=min(per_file_timeout, rem),
+            )
+        except subprocess.TimeoutExpired:
+            try:
+                out_p.unlink(missing_ok=True)
+            except OSError:
+                pass
+            return item["eff_mod"], False, f"timeout compiling {item['eff_mod']}"
+        except OSError as exc:
+            try:
+                out_p.unlink(missing_ok=True)
+            except OSError:
+                pass
+            return item["eff_mod"], False, str(exc)
+        if proc.returncode == 0 and out_p.is_file():
+            return item["eff_mod"], True, ""
+        try:
+            out_p.unlink(missing_ok=True)
+        except OSError:
+            pass
+        err_txt = (proc.stderr or proc.stdout or f"lean exited {proc.returncode}").strip()
+        return item["eff_mod"], False, err_txt[-400:]
+
+    for wave in waves:
+        if time.monotonic() >= deadline - 2.0:
+            break
+        pending = [it for it in wave if not Path(it["out_olean"]).is_file()]
+        if not pending:
+            continue
+        w_jobs = max(1, min(jobs, len(pending)))
+        t_per = 2 if (w_jobs == 1 and jobs >= 2) else 1
+        with ThreadPoolExecutor(max_workers=w_jobs) as pool:
+            futs = [pool.submit(compile_one, it, t_per) for it in pending]
+            for fut in as_completed(futs):
+                mod_name, ok, err_txt = fut.result()
+                if ok:
+                    built += 1
+                else:
+                    failed += 1
+                    if not first_err and err_txt:
+                        first_err = err_txt
+
+    print(f"DIRECT_SUMMARY|built={built}|failed={failed}", flush=True)
+    if first_err and built == 0:
+        print(f"DIRECT_ERR|{first_err.replace(chr(10), ' ')[:400]}", flush=True)
+    return 0 if (built > 0 or failed == 0) else 1
+
+if __name__ == "__main__":
+    raise SystemExit(main())
+"""
 
 
 def _resolve_toolchain_dir(elan_home: str, toolchain: str) -> Path | None:
@@ -4462,6 +4837,8 @@ def verify_lake_project_t0(
             batch_files: list[tuple[dict[str, Any], str, Path]],
             *,
             audited_clean_mods: set[str],
+            extra_proj_mod_names: set[str] | None = None,
+            extra_verified_cached_mods: set[str] | None = None,
         ) -> tuple[list[dict[str, Any]], list[dict[str, Any]], int, int, str, str, bool]:
             """Kernel-audit, Ed25519-sign, and validate a batch of newly built `.olean` files.
 
@@ -4471,6 +4848,13 @@ def verify_lake_project_t0(
             b_mod_names = list(dict.fromkeys(mn for _, mn, _ in batch_files))
             b_audit_results: dict[str, dict[str, Any]] = {}
             b_audit_err = ""
+            eff_all_proj_mods = all_proj_mod_names | extra_proj_mod_names if extra_proj_mod_names else all_proj_mod_names
+            eff_verified_cached = (
+                verified_cached_mods | extra_verified_cached_mods
+                if extra_verified_cached_mods
+                else verified_cached_mods
+            )
+            audit_lean_path_env = {"LEAN_PATH": str(proj_dir / ".lake" / "build" / "lib" / "lean")}
             try:
                 audit_script.write_text(_render_kernel_audit_script(tc_norm), encoding="utf-8")
                 audit_batch_sz = max(1, DEFAULT_LANE2_AUDIT_CHUNK_SIZE)
@@ -4509,6 +4893,7 @@ def verify_lake_project_t0(
                                 lean_num_threads=min(4, int(lean_num_threads)) if lean_num_threads else 4,
                                 timeout_s=init_timeout,
                                 toolchain=tc_norm,
+                                extra_env=audit_lean_path_env,
                                 writable_root=bwrap_writable_root,
                             )
                             parsed = _parse_kernel_audit_output(ap.stdout)
@@ -4576,6 +4961,7 @@ def verify_lake_project_t0(
                             lean_num_threads=lean_num_threads,
                             timeout_s=audit_timeout,
                             toolchain=tc_norm,
+                            extra_env=audit_lean_path_env,
                             writable_root=bwrap_writable_root,
                         )
                         batch_parsed = _parse_kernel_audit_output(audit_proc.stdout)
@@ -4657,8 +5043,8 @@ def verify_lake_project_t0(
                     imps = (b_audit_results.get(mn) or {}).get("imports") or []
                     for imp in imps:
                         if (
-                            imp in all_proj_mod_names
-                            and imp not in verified_cached_mods
+                            imp in eff_all_proj_mods
+                            and imp not in eff_verified_cached
                             and imp not in audited_clean_mods
                             and not b_mod_clean.get(imp)
                         ):
@@ -5537,7 +5923,362 @@ def verify_lake_project_t0(
                     if flush_pool is not None:
                         flush_pool.shutdown(wait=True)
 
+        # Direct `lake env lean -R -o` parallel fallback inside offline bwrap for projects whose
+        # `lakefile` omits `[[lean_lib]]` declarations (e.g. custom build.py / replay.py suites) or
+        # declares only a tiny stub library while thousands of verified files sit in undeclared dirs.
+        direct_extra_proj_mods: set[str] = set()
+        direct_extra_cached_mods: set[str] = set()
+        direct_fallback_err = ""
+
+        def _should_run_direct_fallback_on_zero_built() -> bool:
+            if build_timed_out or wave_fanout_active:
+                return False
+            if stop_event is not None and stop_event.is_set():
+                return False
+            if float(timeout_s) - (time.perf_counter() - t_build_start) <= 25.0:
+                return False
+            raw_out = (
+                ((build_proc.stderr or "") + "\n" + (build_proc.stdout or "")).lower()
+                if build_proc is not None
+                else ""
+            )
+            for fatal_marker in (
+                "not in manifest",
+                "could not resolve host",
+                "failed to load lakefile",
+                "invalid lakefile",
+                "failed to clone",
+            ):
+                if fatal_marker in raw_out:
+                    return False
+            return (
+                (not declared_roots)
+                or ("nothing to build" in raw_out)
+                or ("no targets specified" in raw_out)
+                or ("build completed successfully" in raw_out)
+                or _is_unknown_target_err(raw_out)
+            )
+
+        def _run_direct_lean_env_fallback(
+            fallback_files: list[dict[str, Any]],
+            *,
+            stream_results: bool,
+        ) -> list[tuple[dict[str, Any], str, Path]]:
+            nonlocal build_timed_out, chunked_partial, direct_fallback_err, snap_stats
+            nonlocal stream_any_built, stream_verified_cnt, stream_rejected_cnt
+            nonlocal stream_last_rcpt, stream_last_err, stream_sig_fatal
+            waves, cone_to_eff_mod = _infer_direct_lean_compile_plan(
+                proj_dir,
+                pr_norm,
+                all_eligible_files=eligible_files,
+                target_files=fallback_files,
+                proj_meta=proj_meta,
+            )
+            if not waves:
+                return []
+
+            direct_extra_proj_mods.update(cone_to_eff_mod.values())
+            for f_el in eligible_files:
+                csha_el = str(f_el.get("cone_sha256") or "")
+                if csha_el in already_verified and csha_el in cone_to_eff_mod:
+                    direct_extra_cached_mods.add(cone_to_eff_mod[csha_el])
+
+            out_lib = proj_dir / ".lake" / "build" / "lib" / "lean"
+            lean_opt_args = _extract_lakefile_lean_option_args(proj_dir)
+            direct_jobs = _detect_direct_lean_parallel_jobs(lean_num_threads)
+            direct_batch_cap = max(1, min(eff_chunk_size, 256))
+            audit_reserve_d = min(90.0, max(25.0, float(timeout_s) * 0.2))
+            direct_deadline = t_build_start + max(20.0, float(timeout_s) - audit_reserve_d)
+
+            # Pack wave-ordered batches without ever merging across a wave boundary out of order.
+            batches: list[list[list[dict[str, Any]]]] = []
+            cur_waves: list[list[dict[str, Any]]] = []
+            cur_cnt = 0
+            for wave in waves:
+                if len(wave) > direct_batch_cap:
+                    if cur_waves:
+                        batches.append(cur_waves)
+                        cur_waves = []
+                        cur_cnt = 0
+                    for off in range(0, len(wave), direct_batch_cap):
+                        batches.append([wave[off : off + direct_batch_cap]])
+                    continue
+                if cur_cnt + len(wave) > direct_batch_cap and cur_waves:
+                    batches.append(cur_waves)
+                    cur_waves = []
+                    cur_cnt = 0
+                cur_waves.append(wave)
+                cur_cnt += len(wave)
+            if cur_waves:
+                batches.append(cur_waves)
+
+            collected_built: list[tuple[dict[str, Any], str, Path]] = []
+            use_direct_snaps = bool(active_snapshots)
+            rofs_d_retries = 0
+            zero_prog_batches = 0
+            max_zero_prog = 4 if len(fallback_files) > 500 else 2
+
+            for b_waves in batches:
+                if stop_event is not None and stop_event.is_set():
+                    chunked_partial = True
+                    break
+                if stream_sig_fatal is not None:
+                    break
+                rem_d = direct_deadline - time.perf_counter()
+                if rem_d <= 8.0:
+                    build_timed_out = True
+                    chunked_partial = True
+                    break
+
+                b_items = [it for w in b_waves for it in w]
+                for it in b_items:
+                    orig_mn = str(it["file"].get("module_name") or "").strip()
+                    if orig_mn:
+                        attempted_mods.add(orig_mn)
+                    attempted_mods.add(str(it["eff_mod"]))
+
+                runner_script = proj_dir / f"_gigalean_t0_direct_{os.getpid()}_{threading.get_ident()}.py"
+                manifest_file = proj_dir / f"_gigalean_t0_direct_{os.getpid()}_{threading.get_ident()}.json"
+                manifest_payload = {
+                    "out_lib": str(out_lib),
+                    "lean_opts": lean_opt_args,
+                    "jobs": direct_jobs,
+                    "per_file_timeout_s": min(120.0, max(20.0, rem_d * 0.6)),
+                    "batch_budget_s": max(15.0, rem_d - 5.0),
+                    "waves": [
+                        [
+                            {
+                                "src_abs": it["src_abs"],
+                                "src_root": it["src_root"],
+                                "out_olean": it["out_olean"],
+                                "eff_mod": it["eff_mod"],
+                            }
+                            for it in w
+                        ]
+                        for w in b_waves
+                    ],
+                }
+                d_proc: subprocess.CompletedProcess[str] | None = None
+                try:
+                    runner_script.write_text(_DIRECT_LEAN_ENV_RUNNER_SCRIPT, encoding="utf-8")
+                    manifest_file.write_text(json.dumps(manifest_payload), encoding="utf-8")
+                    d_cmd = ["lake", "env", sys.executable, runner_script.name, manifest_file.name]
+                    d_proc = _run_offline_bwrap_command(
+                        d_cmd,
+                        proj_dir=proj_dir,
+                        bwrap_ok=bwrap_ok,
+                        elan_home=elan_home,
+                        lean_num_threads=lean_num_threads,
+                        timeout_s=max(15.0, rem_d),
+                        toolchain=tc_norm,
+                        header_snapshots=(active_snapshots if use_direct_snaps else None),
+                        snapshot_stats_out=(snap_stats if use_direct_snaps else None),
+                        writable_root=bwrap_writable_root,
+                    )
+                    d_out = (d_proc.stderr or "") + "\n" + (d_proc.stdout or "")
+                    while d_proc.returncode != 0 and _recover_rofs_for_retry(
+                        d_out, retries_used=rofs_d_retries, max_retries=2
+                    ):
+                        rem_retry = direct_deadline - time.perf_counter()
+                        if rem_retry <= 10.0:
+                            break
+                        rofs_d_retries += 1
+                        d_proc = _run_offline_bwrap_command(
+                            d_cmd,
+                            proj_dir=proj_dir,
+                            bwrap_ok=bwrap_ok,
+                            elan_home=elan_home,
+                            lean_num_threads=lean_num_threads,
+                            timeout_s=rem_retry,
+                            toolchain=tc_norm,
+                            header_snapshots=(active_snapshots if use_direct_snaps else None),
+                            snapshot_stats_out=(snap_stats if use_direct_snaps else None),
+                            writable_root=bwrap_writable_root,
+                        )
+                        d_out = (d_proc.stderr or "") + "\n" + (d_proc.stdout or "")
+
+                    if (
+                        use_direct_snaps
+                        and snap_stats.get("hits", 0) > 0
+                        and d_proc.returncode != 0
+                        and (
+                            "incr-load" in d_out.lower()
+                            or "snapshot" in d_out.lower()
+                            or not any(Path(it["out_olean"]).is_file() for it in b_items)
+                        )
+                    ):
+                        use_direct_snaps = False
+                        snap_stats = {"hits": 0, "misses": 0}
+                        rem_retry = direct_deadline - time.perf_counter()
+                        if rem_retry > 10.0:
+                            d_proc = _run_offline_bwrap_command(
+                                d_cmd,
+                                proj_dir=proj_dir,
+                                bwrap_ok=bwrap_ok,
+                                elan_home=elan_home,
+                                lean_num_threads=lean_num_threads,
+                                timeout_s=rem_retry,
+                                toolchain=tc_norm,
+                                header_snapshots=None,
+                                writable_root=bwrap_writable_root,
+                            )
+                            d_out = (d_proc.stderr or "") + "\n" + (d_proc.stdout or "")
+                except subprocess.TimeoutExpired:
+                    build_timed_out = True
+                    chunked_partial = True
+                finally:
+                    for tmp_p in (runner_script, manifest_file):
+                        try:
+                            if tmp_p.is_file():
+                                tmp_p.unlink()
+                        except OSError:
+                            pass
+
+                batch_built: list[tuple[dict[str, Any], str, Path]] = []
+                for it in b_items:
+                    if not it["is_target"]:
+                        continue
+                    ol_p = Path(it["out_olean"])
+                    if ol_p.is_file():
+                        batch_built.append((it["file"], str(it["eff_mod"]), ol_p))
+
+                if batch_built:
+                    zero_prog_batches = 0
+                    if stream_results:
+                        stream_any_built = True
+                        for fm, emod, _ol in batch_built:
+                            orig_mn = str(fm.get("module_name") or "").strip()
+                            if orig_mn:
+                                stream_processed_mods.add(orig_mn)
+                            stream_processed_mods.add(emod)
+                        b_all, b_ver, v_d, r_d, b_rcpt, b_err, sig_fatal = _audit_and_sign_batch(
+                            batch_built,
+                            audited_clean_mods=stream_audited_clean,
+                            extra_proj_mod_names=direct_extra_proj_mods,
+                            extra_verified_cached_mods=direct_extra_cached_mods,
+                        )
+                        if sig_fatal:
+                            stream_sig_fatal = (b_rcpt, b_err)
+                            break
+                        if persist and b_all:
+                            init_t0_receipts_db(t0_db_path)
+                            record_cone_receipts(t0_db_path, b_all)
+                        stream_verified_cnt += v_d
+                        stream_rejected_cnt += r_d
+                        if b_rcpt:
+                            stream_last_rcpt = b_rcpt
+                        if b_err and not stream_last_err:
+                            stream_last_err = b_err
+                        if b_ver and on_chunk_receipts is not None:
+                            try:
+                                on_chunk_receipts(b_ver)
+                            except Exception:
+                                pass
+                    else:
+                        collected_built.extend(batch_built)
+                else:
+                    if d_proc is not None and not direct_fallback_err:
+                        for ln in ((d_proc.stdout or "") + "\n" + (d_proc.stderr or "")).splitlines():
+                            if ln.startswith("DIRECT_ERR|"):
+                                direct_fallback_err = ln.split("|", 1)[1].strip()[:400]
+                                break
+                        if not direct_fallback_err:
+                            direct_fallback_err = _extract_lake_build_error(
+                                d_proc.stdout, d_proc.stderr, max_chars=360
+                            )
+                    if not any(Path(it["out_olean"]).is_file() for it in b_items):
+                        zero_prog_batches += 1
+                        if zero_prog_batches >= max_zero_prog:
+                            break
+                if build_timed_out:
+                    break
+
+            return collected_built
+
+        # When `lake build` ran non-chunked because `declared_roots` had <= eff_chunk_size targets
+        # (e.g. `kumori-ai/sparebrains`: 1-file stub `Sparebrains` + 12,328 undeclared files),
+        # promote to streaming mode if `on_chunk_receipts` is set and the direct fallback spans
+        # > eff_chunk_size files so receipts flush every chunk and survive Spot preemption.
+        if (
+            not streaming_enabled
+            and on_chunk_receipts is not None
+            and len(uncached_eligible) > eff_chunk_size
+            and not build_timed_out
+            and not (stop_event is not None and stop_event.is_set())
+        ):
+            pre_built: list[tuple[dict[str, Any], str, Path]] = []
+            pre_unbuilt: list[dict[str, Any]] = []
+            for f in uncached_eligible:
+                mn = str(f.get("module_name") or "").strip()
+                ol = _locate_built_olean(proj_dir, mn) if mn else None
+                if ol is not None:
+                    pre_built.append((f, mn, ol))
+                else:
+                    pre_unbuilt.append(f)
+            will_stream_direct = not pre_built and _should_run_direct_fallback_on_zero_built()
+            if not will_stream_direct and declared_roots and pre_unbuilt:
+                pre_undec = [
+                    f
+                    for f in pre_unbuilt
+                    if (mn := str(f.get("module_name") or "").strip())
+                    and not any(mn == r or mn.startswith(r + ".") for r in declared_roots)
+                ]
+                will_stream_direct = len(pre_undec) > eff_chunk_size and (
+                    len(pre_undec) >= 20 or (len(pre_undec) >= 3 and len(pre_undec) * 2 > len(uncached_eligible))
+                )
+            if will_stream_direct:
+                streaming_enabled = True
+                if pre_built:
+                    stream_any_built = True
+                    for fm, mn, _ol in pre_built:
+                        stream_processed_mods.add(mn)
+                    b_all, b_ver, v_d, r_d, b_rcpt, b_err, sig_fatal = _audit_and_sign_batch(
+                        pre_built,
+                        audited_clean_mods=stream_audited_clean,
+                    )
+                    if sig_fatal:
+                        stream_sig_fatal = (b_rcpt, b_err)
+                    else:
+                        if persist and b_all:
+                            init_t0_receipts_db(t0_db_path)
+                            record_cone_receipts(t0_db_path, b_all)
+                        stream_verified_cnt += v_d
+                        stream_rejected_cnt += r_d
+                        if b_rcpt:
+                            stream_last_rcpt = b_rcpt
+                        if b_err and not stream_last_err:
+                            stream_last_err = b_err
+                        if b_ver:
+                            try:
+                                on_chunk_receipts(b_ver)
+                            except Exception:
+                                pass
+
         if streaming_enabled:
+            if stream_sig_fatal is None:
+                if not stream_any_built and _should_run_direct_fallback_on_zero_built():
+                    _run_direct_lean_env_fallback(uncached_eligible, stream_results=True)
+                elif (
+                    declared_roots
+                    and not build_timed_out
+                    and not chunked_partial
+                    and not wave_fanout_active
+                    and not (stop_event is not None and stop_event.is_set())
+                    and float(timeout_s) - (time.perf_counter() - t_build_start) > 25.0
+                ):
+                    undeclared_unbuilt = [
+                        f
+                        for f in uncached_eligible
+                        if (mn := str(f.get("module_name") or "").strip())
+                        and mn not in stream_processed_mods
+                        and not any(mn == r or mn.startswith(r + ".") for r in declared_roots)
+                        and _locate_built_olean(proj_dir, mn) is None
+                    ]
+                    if len(undeclared_unbuilt) >= 20 or (
+                        len(undeclared_unbuilt) >= 3 and len(undeclared_unbuilt) * 2 > len(uncached_eligible)
+                    ):
+                        _run_direct_lean_env_fallback(undeclared_unbuilt, stream_results=True)
+
             if stream_sig_fatal is not None:
                 f_rcpt, f_err = stream_sig_fatal
                 return _finish(
@@ -5557,8 +6298,8 @@ def verify_lake_project_t0(
                     err_msg = f"lane2 lake build timed out after {int(timeout_s)}s"
                     fail_st = "t0_timeout"
                 else:
-                    raw_err = ""
-                    if build_proc is not None:
+                    raw_err = direct_fallback_err or ""
+                    if not raw_err and build_proc is not None:
                         raw_err = _extract_lake_build_error(build_proc.stdout, build_proc.stderr, max_chars=520)
                     err_msg = (raw_err or "lane2 lake build produced no .olean outputs")[:600]
                     if fallback_reason and len(err_msg) < 420:
@@ -5603,6 +6344,8 @@ def verify_lake_project_t0(
             build_err_tail = ""
             if build_timed_out:
                 build_err_tail = f"partial timeout after {int(timeout_s)}s"
+            elif direct_fallback_err:
+                build_err_tail = direct_fallback_err[-300:]
             elif build_proc is not None:
                 build_err_tail = (build_proc.stderr.strip() or build_proc.stdout.strip())[-300:]
             skip_unattempted_rows = wave_fanout_active or ((chunked_partial or len(uncached_eligible) > 10000) and stream_verified_cnt > 0)
@@ -5674,6 +6417,35 @@ def verify_lake_project_t0(
             else:
                 unbuilt_files.append(f)
 
+        if not built_files and _should_run_direct_fallback_on_zero_built():
+            direct_built = _run_direct_lean_env_fallback(uncached_eligible, stream_results=False)
+            if direct_built:
+                built_files = direct_built
+                built_paths = {str(fm.get("path") or "") for fm, _, _ in built_files}
+                unbuilt_files = [f for f in uncached_eligible if str(f.get("path") or "") not in built_paths]
+        elif (
+            declared_roots
+            and unbuilt_files
+            and not build_timed_out
+            and not chunked_partial
+            and not (stop_event is not None and stop_event.is_set())
+            and float(timeout_s) - (time.perf_counter() - t_build_start) > 25.0
+        ):
+            undeclared_unbuilt = [
+                f
+                for f in unbuilt_files
+                if (mn := str(f.get("module_name") or "").strip())
+                and not any(mn == r or mn.startswith(r + ".") for r in declared_roots)
+            ]
+            if len(undeclared_unbuilt) >= 20 or (
+                len(undeclared_unbuilt) >= 3 and len(undeclared_unbuilt) * 2 > len(uncached_eligible)
+            ):
+                direct_built = _run_direct_lean_env_fallback(undeclared_unbuilt, stream_results=False)
+                if direct_built:
+                    built_files.extend(direct_built)
+                    built_paths = {str(fm.get("path") or "") for fm, _, _ in built_files}
+                    unbuilt_files = [f for f in uncached_eligible if str(f.get("path") or "") not in built_paths]
+
         now_iso = utcnow_iso()
         elapsed_ms = round((time.perf_counter() - t_start) * 1000.0, 2)
 
@@ -5682,8 +6454,8 @@ def verify_lake_project_t0(
                 err_msg = f"lane2 lake build timed out after {int(timeout_s)}s"
                 fail_st = "t0_timeout"
             else:
-                raw_err = ""
-                if build_proc is not None:
+                raw_err = direct_fallback_err or ""
+                if not raw_err and build_proc is not None:
                     raw_err = _extract_lake_build_error(build_proc.stdout, build_proc.stderr, max_chars=520)
                 err_msg = (raw_err or "lane2 lake build produced no .olean outputs")[:600]
                 if fallback_reason and len(err_msg) < 420:
@@ -5726,6 +6498,8 @@ def verify_lake_project_t0(
         receipts_out, _ver_rows, verified_cnt, rejected_cnt, rcpt_b3, batch_err_sum, sig_fatal = _audit_and_sign_batch(
             built_files,
             audited_clean_mods=set(),
+            extra_proj_mod_names=direct_extra_proj_mods or None,
+            extra_verified_cached_mods=direct_extra_cached_mods or None,
         )
         if sig_fatal:
             return _finish(
