@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1751d740e50c71f7937b6863b82315f274a3191f`
 - **Formal Proof Files:** `19` (out of `42` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Deicyde__wikifunctions.jsonl.gz` (449 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `457.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `2026-07-10T14:43:33Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

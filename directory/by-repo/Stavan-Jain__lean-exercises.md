@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ca59efec0bbd0f614931d4350c43d30c19755f86`
 - **Formal Proof Files:** `15` (out of `26` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Stavan-Jain__lean-exercises.jsonl.gz` (393 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `41.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `2026-09-11T21:51:37Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

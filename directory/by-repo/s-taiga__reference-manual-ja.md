@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `62399c0b3c459f84a60529e26bdf792def6be780`
 - **Formal Proof Files:** `88` (out of `376` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/s-taiga__reference-manual-ja.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.16.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `22.09 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.16.0-rc2` | **Last Pushed:** `2025-03-05T14:29:58Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

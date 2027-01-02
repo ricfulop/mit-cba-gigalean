@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4ac31a720290f807eb6624a116d2cdca405af788`
 - **Formal Proof Files:** `123` (out of `268` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Barnadrot__CRRG.jsonl.gz` (1.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `688.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-12-19T09:27:05Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

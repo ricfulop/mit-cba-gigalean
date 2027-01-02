@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `895dd64b769663091806e2d36ee8573a653c06e8`
 - **Formal Proof Files:** `19` (out of `65` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/RemyDegenne__e-values.jsonl.gz` (450 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `786.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-11-01T09:54:49Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

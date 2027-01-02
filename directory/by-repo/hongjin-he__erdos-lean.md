@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `efede9693a3192e324bc092e5510f16a2aff1804`
 - **Formal Proof Files:** `217` (out of `226` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hongjin-he__erdos-lean.jsonl.gz` (2.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `533.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-09-18T18:57:38Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

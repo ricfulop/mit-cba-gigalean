@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e51bf855d37c97cc66126b98144804c950f86872`
 - **Formal Proof Files:** `75` (out of `96` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/joachimneu__distinct-reciprocal-subset-sums.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `753.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-07-22T16:34:51Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

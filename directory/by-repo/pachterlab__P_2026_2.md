@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7498ad85d7fd5b3624b2204a96d66a5d8c9ac0da`
 - **Formal Proof Files:** `20` (out of `31` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pachterlab__P_2026_2.jsonl.gz` (426 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.41 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `2026-06-06T15:02:40Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

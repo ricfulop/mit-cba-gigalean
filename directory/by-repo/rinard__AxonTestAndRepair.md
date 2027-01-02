@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9c3f072ac36d21bc252d205c0985e1ed8b0db9fa`
 - **Formal Proof Files:** `315` (out of `782` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rinard__AxonTestAndRepair.jsonl.gz` (3.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `10.03 MB` | **Stars:** `3` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-07-30T12:48:50Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

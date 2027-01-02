@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6a8cb6bcec4757390f3bb50a40e863402c71d90b`
 - **Formal Proof Files:** `68` (out of `93` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/paulbutcher__lean-middleware.jsonl.gz` (974 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `318.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-21T14:39:42Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

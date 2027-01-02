@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a1f02d9b57c706c7bec76b64b2f0613faaed641c`
 - **Formal Proof Files:** `382` (out of `390` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/joulook__Mazurkiewicz.jsonl.gz` (3.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.96 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc1` | **Last Pushed:** `2026-12-24T18:30:02Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

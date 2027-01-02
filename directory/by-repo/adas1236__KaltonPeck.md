@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `752dec47b173d05df3eeb579c1cd392335b87b60`
 - **Formal Proof Files:** `23` (out of `62` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/adas1236__KaltonPeck.jsonl.gz` (535 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `200.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-08-22T18:11:13Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

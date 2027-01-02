@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9cbb6c1ba771c9bdc0bad929db55bc70ea2c0c3f`
 - **Formal Proof Files:** `25` (out of `35` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Mal-Pat__Go-Lean.jsonl.gz` (487 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `746.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc1` | **Last Pushed:** `2026-08-26T23:51:44Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

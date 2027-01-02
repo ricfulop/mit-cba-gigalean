@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e708b584c9a3b54857f050d6b7efbecb8a5ea27a`
 - **Formal Proof Files:** `26` (out of `41` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Hanziwww__erdos260.jsonl.gz` (525 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `411.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-08-23T11:52:34Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1609e1b38204b85363a7d2ef9222386596c30a50`
 - **Formal Proof Files:** `12` (out of `55` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sashakolpakov__StickNumbers.jsonl.gz` (372 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `736.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-10-23T20:56:55Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

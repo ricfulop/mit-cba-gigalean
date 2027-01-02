@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a2b6bd06816509493253fe573028483f7590e299`
 - **Formal Proof Files:** `20` (out of `87` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bhatti__automated-reasoning.jsonl.gz` (417 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `3.79 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-03T17:53:10Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

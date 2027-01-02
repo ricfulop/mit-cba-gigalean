@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ae48b8a70300b9c3eddf1cd7cb337d3733087148`
 - **Formal Proof Files:** `31` (out of `98` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/MechMath__MechMath-v1.jsonl.gz` (466 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.19 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-07-11T01:18:24Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

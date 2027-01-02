@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `11449f980fed121aa49c196292dfb4a4e82b9d4a`
 - **Formal Proof Files:** `38` (out of `44` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pdelabraserrano__vamos-like-matroids.jsonl.gz` (656 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.5.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `191.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.5.0` | **Last Pushed:** `2025-04-08T00:11:56Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

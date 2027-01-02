@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `11` (out of `17` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/atrieu__lean-cryptolib.jsonl.gz` (344 B)
 - **Upstream Git Size:** `22.0 KB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.17.0-rc1` | **Last Pushed:** `2025-03-28T14:09:28Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.17.0-rc1` | **Last Pushed:** `2026-11-06T08:00:58Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

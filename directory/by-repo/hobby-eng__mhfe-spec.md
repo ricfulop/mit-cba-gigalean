@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4a5c6adbe3bed6265ef9a4fa34787534bcd78b5d`
 - **Formal Proof Files:** `84` (out of `425` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hobby-eng__mhfe-spec.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `11.67 MB` | **Stars:** `2` | **License:** `CC-BY-4.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-25T22:38:55Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

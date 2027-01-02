@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/Svyable/LibLib
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e99857bdf4a33047cafb0a6cb5ceef66e0d463a3`
+- **Pinned Commit (`main`):** `fe9fac9204284222a282813b528174ec1d179195`
 - **Formal Proof Files:** `56` (out of `863` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Svyable__LibLib.jsonl.gz` (907 B)
 - **Upstream Git Size:** `29.86 MB` | **Stars:** `1` | **License:** `NOASSERTION`
@@ -35,8 +35,8 @@ python3 scripts/gigalean.py fetch Svyable/LibLib --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `information-game-theory`: [`checks/cones/Mutual.lean`](https://github.com/Svyable/LibLib/blob/e99857bdf4a33047cafb0a6cb5ceef66e0d463a3/checks/cones/Mutual.lean)
-- `optimization-numerical`: [`LibLib/LockRegret.lean`](https://github.com/Svyable/LibLib/blob/e99857bdf4a33047cafb0a6cb5ceef66e0d463a3/LibLib/LockRegret.lean)
-- `tactics-meta-infrastructure`: [`LibLib.lean`](https://github.com/Svyable/LibLib/blob/e99857bdf4a33047cafb0a6cb5ceef66e0d463a3/LibLib.lean)
-- `tactics-meta-infrastructure`: [`LibLib/Antichain.lean`](https://github.com/Svyable/LibLib/blob/e99857bdf4a33047cafb0a6cb5ceef66e0d463a3/LibLib/Antichain.lean)
-- `tactics-meta-infrastructure`: [`LibLib/Batch.lean`](https://github.com/Svyable/LibLib/blob/e99857bdf4a33047cafb0a6cb5ceef66e0d463a3/LibLib/Batch.lean)
+- `information-game-theory`: [`checks/cones/Mutual.lean`](https://github.com/Svyable/LibLib/blob/fe9fac9204284222a282813b528174ec1d179195/checks/cones/Mutual.lean)
+- `optimization-numerical`: [`LibLib/LockRegret.lean`](https://github.com/Svyable/LibLib/blob/fe9fac9204284222a282813b528174ec1d179195/LibLib/LockRegret.lean)
+- `tactics-meta-infrastructure`: [`LibLib.lean`](https://github.com/Svyable/LibLib/blob/fe9fac9204284222a282813b528174ec1d179195/LibLib.lean)
+- `tactics-meta-infrastructure`: [`LibLib/Antichain.lean`](https://github.com/Svyable/LibLib/blob/fe9fac9204284222a282813b528174ec1d179195/LibLib/Antichain.lean)
+- `tactics-meta-infrastructure`: [`LibLib/Batch.lean`](https://github.com/Svyable/LibLib/blob/fe9fac9204284222a282813b528174ec1d179195/LibLib/Batch.lean)

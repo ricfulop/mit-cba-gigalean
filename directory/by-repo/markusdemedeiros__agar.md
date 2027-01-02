@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e04e71657b2c854a30aa15513f74b2dd0cab0e9a`
 - **Formal Proof Files:** `57` (out of `75` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/markusdemedeiros__agar.jsonl.gz` (932 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `421.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-05-26T20:57:59Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

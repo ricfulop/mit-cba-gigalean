@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `569f5077d72c5c353f86d084d70b9630c67846d7`
 - **Formal Proof Files:** `17` (out of `23` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/NethermindEth__LeanZKCircuit.jsonl.gz` (513 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.23.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `57.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.23.0-rc2` | **Last Pushed:** `2026-02-11T12:13:01Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

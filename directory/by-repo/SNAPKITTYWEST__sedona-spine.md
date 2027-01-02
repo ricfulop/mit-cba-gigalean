@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `fe95190390fe438de5eb00dcaa18dc856c167f6c`
 - **Formal Proof Files:** `12` (out of `31` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SNAPKITTYWEST__sedona-spine.jsonl.gz` (518 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `148.0 KB` | **Stars:** `2` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-09-22T06:41:34Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

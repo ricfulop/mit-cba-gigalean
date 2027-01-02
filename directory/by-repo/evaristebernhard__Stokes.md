@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `75b3f5ea81335a90d84f7070f5bf564d862d1e26`
 - **Formal Proof Files:** `545` (out of `612` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/evaristebernhard__Stokes.jsonl.gz` (6.5 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `73.36 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-05-29T06:38:55Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8e25d45459d09a8fc4554cebe3727ae2b046981d`
 - **Formal Proof Files:** `51` (out of `120` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/thinkthoughts__lean-gioia.jsonl.gz` (825 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `3.09 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-09-17T16:23:10Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

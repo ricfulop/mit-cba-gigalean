@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7e73fd9b23ad52956ec2756a815889a783131ce4`
 - **Formal Proof Files:** `35` (out of `43` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/slink__LeanLevy.jsonl.gz` (740 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.27 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-07-15T13:58:16Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

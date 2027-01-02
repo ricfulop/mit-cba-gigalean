@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `27def82e08760612af1e0ba242bca80580568563`
 - **Formal Proof Files:** `37` (out of `49` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/shnarazk__DDiL.jsonl.gz` (652 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.22.0-rc4` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `219.0 KB` | **Stars:** `2` | **License:** `MPL-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.22.0-rc4` | **Last Pushed:** `2026-11-15T00:24:37Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

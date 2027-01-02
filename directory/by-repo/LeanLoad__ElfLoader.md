@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f6341cc7aa17cee59031ba918170cf7501f51504`
 - **Formal Proof Files:** `71` (out of `93` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LeanLoad__ElfLoader.jsonl.gz` (939 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.77 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-05-31T06:54:12Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

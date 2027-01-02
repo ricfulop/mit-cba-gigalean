@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f928ce422de090cab8126aab02323ee3dcbc1138`
 - **Formal Proof Files:** `12` (out of `20` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Eval-stack__siam-06-006.jsonl.gz` (368 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `280.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc1` | **Last Pushed:** `2026-10-08T20:49:15Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1b7a6f02213110f3c649b33df35f0625448524e6`
 - **Formal Proof Files:** `101` (out of `1,576` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/chakrit__kue.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `18.94 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-07-13T03:04:48Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e8167450c8e451b4e1f4f8531796c476952ad6a3`
 - **Formal Proof Files:** `30` (out of `55` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Ghostintheshell-iuseArchbtw__A-Cyclotomic-Quadrichotomy-for-Ramanujan-s-Mock-Theta-Functions.jsonl.gz` (648 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `600.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-07-28T14:03:11Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

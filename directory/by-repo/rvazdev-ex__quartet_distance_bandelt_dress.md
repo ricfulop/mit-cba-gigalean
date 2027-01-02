@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e904dcf3ae1208ad70c8d0677d6f78e13d33986f`
 - **Formal Proof Files:** `23` (out of `31` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rvazdev-ex__quartet_distance_bandelt_dress.jsonl.gz` (487 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `795.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-07-26T19:48:41Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

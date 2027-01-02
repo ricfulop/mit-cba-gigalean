@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `e53be752660731e8f970b9c67f18696c9d77e923`
 - **Formal Proof Files:** `237` (out of `853` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/logos-42__Hibs-Physics.jsonl.gz` (3.2 KB)
-- **Upstream Git Size:** `42.77 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2027-01-02T08:56:39Z`
+- **Upstream Git Size:** `42.78 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2027-01-02T09:58:21Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

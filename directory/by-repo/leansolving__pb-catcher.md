@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `aa78230cb8763d1068b9192b3c35fb791c74ae00`
 - **Formal Proof Files:** `49` (out of `649` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leansolving__pb-catcher.jsonl.gz` (782 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `13.72 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-21T10:57:00Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

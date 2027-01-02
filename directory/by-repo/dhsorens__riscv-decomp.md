@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0261343853e3a4e1ca189255c17092ff3eb81942`
 - **Formal Proof Files:** `37` (out of `56` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dhsorens__riscv-decomp.jsonl.gz` (637 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `335.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-09-18T15:04:44Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

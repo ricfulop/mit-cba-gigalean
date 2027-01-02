@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1e202d1773990afe4b54e600cf97c431d4e6bf47`
 - **Formal Proof Files:** `157` (out of `243` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/paulbutcher__lean-authentication.jsonl.gz` (1.9 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.04 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-21T13:40:15Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

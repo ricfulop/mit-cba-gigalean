@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `2f7edfa30b7fb82ac5c313ed39bef20641d68195`
 - **Formal Proof Files:** `30` (out of `1,866` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/skoranne__VLSI_LAYOUT.jsonl.gz` (545 B)
-- **Upstream Git Size:** `111.27 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `111.33 MB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T08:50:16Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

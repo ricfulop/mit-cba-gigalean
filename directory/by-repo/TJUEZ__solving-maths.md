@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/TJUEZ/solving-maths
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c49aad1eb1365cc407891d45806c2b337389d6ce`
-- **Formal Proof Files:** `37` (out of `360` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `1ee0c1b28edfb9b4b707f25c12581d19993cd52d`
+- **Formal Proof Files:** `37` (out of `363` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TJUEZ__solving-maths.jsonl.gz` (763 B)
 - **Upstream Git Size:** `1.60 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-01T20:49:27Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T12:03:26Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Ballantine-Beck-Merca inequality o_3(n) >= d_3(n) for all n >= 21.
 
 ## Agent Commands
@@ -38,9 +38,9 @@ python3 scripts/gigalean.py fetch TJUEZ/solving-maths --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`mined/erdos/Erdos1039RootsOfUnity.lean`](https://github.com/TJUEZ/solving-maths/blob/c49aad1eb1365cc407891d45806c2b337389d6ce/mined/erdos/Erdos1039RootsOfUnity.lean)
-- `linear-representation`: [`kourovka181/Frobenius.lean`](https://github.com/TJUEZ/solving-maths/blob/c49aad1eb1365cc407891d45806c2b337389d6ce/kourovka181/Frobenius.lean)
-- `number-theory`: [`bounty/personal/PZ_SuckerBets.lean`](https://github.com/TJUEZ/solving-maths/blob/c49aad1eb1365cc407891d45806c2b337389d6ce/bounty/personal/PZ_SuckerBets.lean)
-- `number-theory`: [`erdos834/Erdos834i.lean`](https://github.com/TJUEZ/solving-maths/blob/c49aad1eb1365cc407891d45806c2b337389d6ce/erdos834/Erdos834i.lean)
-- `number-theory`: [`erdos834/Erdos834ii.lean`](https://github.com/TJUEZ/solving-maths/blob/c49aad1eb1365cc407891d45806c2b337389d6ce/erdos834/Erdos834ii.lean)
-- `quantum-computation-info`: [`lean436/OQP30Qubit.lean`](https://github.com/TJUEZ/solving-maths/blob/c49aad1eb1365cc407891d45806c2b337389d6ce/lean436/OQP30Qubit.lean)
+- `combinatorics`: [`mined/erdos/Erdos1039RootsOfUnity.lean`](https://github.com/TJUEZ/solving-maths/blob/1ee0c1b28edfb9b4b707f25c12581d19993cd52d/mined/erdos/Erdos1039RootsOfUnity.lean)
+- `linear-representation`: [`kourovka181/Frobenius.lean`](https://github.com/TJUEZ/solving-maths/blob/1ee0c1b28edfb9b4b707f25c12581d19993cd52d/kourovka181/Frobenius.lean)
+- `number-theory`: [`bounty/personal/PZ_SuckerBets.lean`](https://github.com/TJUEZ/solving-maths/blob/1ee0c1b28edfb9b4b707f25c12581d19993cd52d/bounty/personal/PZ_SuckerBets.lean)
+- `number-theory`: [`erdos834/Erdos834i.lean`](https://github.com/TJUEZ/solving-maths/blob/1ee0c1b28edfb9b4b707f25c12581d19993cd52d/erdos834/Erdos834i.lean)
+- `number-theory`: [`erdos834/Erdos834ii.lean`](https://github.com/TJUEZ/solving-maths/blob/1ee0c1b28edfb9b4b707f25c12581d19993cd52d/erdos834/Erdos834ii.lean)
+- `quantum-computation-info`: [`lean436/OQP30Qubit.lean`](https://github.com/TJUEZ/solving-maths/blob/1ee0c1b28edfb9b4b707f25c12581d19993cd52d/lean436/OQP30Qubit.lean)

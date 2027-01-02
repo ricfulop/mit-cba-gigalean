@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3c67f86f454ca2e5adaff2f1d1fb8ca3ccbd2776`
 - **Formal Proof Files:** `107` (out of `960` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/theoriclabs__t-grad.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `3.18 MB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-07-30T03:22:10Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8f63ba8b8cce3d67bbf89eb493c79f55a2283772`
 - **Formal Proof Files:** `67` (out of `105` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pb64-lean__pg-lean.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `929.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-22T03:11:45Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

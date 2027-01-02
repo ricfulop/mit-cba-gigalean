@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e974f26c40fd65ddd675bba7795c2b9b536bb459`
 - **Formal Proof Files:** `16` (out of `47` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pmatos__z3-to-lean.jsonl.gz` (397 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `76.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-10-28T08:42:05Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

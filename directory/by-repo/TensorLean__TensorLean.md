@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/TensorLean/TensorLean
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f2feefa19b45451ba7fb922d698a29a62e069e53`
+- **Pinned Commit (`main`):** `a5211d151828f0895fe936c49cbaad1067cf8eca`
 - **Formal Proof Files:** `176` (out of `189` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TensorLean__TensorLean.jsonl.gz` (2.3 KB)
 - **Upstream Git Size:** `3.90 MB` | **Stars:** `385` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-01T20:57:47Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-02T11:55:45Z`
 - **Notes:** Formal verification framework for NVIDIA GPU kernels (FlashAttention, DeepGEMM, PTX) in Lean 4.
 
 ## Agent Commands
@@ -29,9 +29,9 @@ python3 scripts/gigalean.py fetch TensorLean/TensorLean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/Frontend.lean`](https://github.com/TensorLean/TensorLean/blob/f2feefa19b45451ba7fb922d698a29a62e069e53/lean/Frontend.lean)
-- `tactics-meta-infrastructure`: [`lean/Frontend/Anchors.lean`](https://github.com/TensorLean/TensorLean/blob/f2feefa19b45451ba7fb922d698a29a62e069e53/lean/Frontend/Anchors.lean)
-- `tactics-meta-infrastructure`: [`lean/Frontend/AssertedPtx.lean`](https://github.com/TensorLean/TensorLean/blob/f2feefa19b45451ba7fb922d698a29a62e069e53/lean/Frontend/AssertedPtx.lean)
-- `tensors-ml-gpu`: [`specs/CUDA/deepgemm/src/deep_gemm/include/deep_gemm/common/types.lean`](https://github.com/TensorLean/TensorLean/blob/f2feefa19b45451ba7fb922d698a29a62e069e53/specs/CUDA/deepgemm/src/deep_gemm/include/deep_gemm/common/types.lean)
-- `tensors-ml-gpu`: [`specs/CUDA/deepgemm/src/deep_gemm/include/deep_gemm/epilogue/operators.lean`](https://github.com/TensorLean/TensorLean/blob/f2feefa19b45451ba7fb922d698a29a62e069e53/specs/CUDA/deepgemm/src/deep_gemm/include/deep_gemm/epilogue/operators.lean)
-- `tensors-ml-gpu`: [`specs/CUDA/deepgemm/src/deep_gemm/include/deep_gemm/impls/sm100_bf16_gemm.lean`](https://github.com/TensorLean/TensorLean/blob/f2feefa19b45451ba7fb922d698a29a62e069e53/specs/CUDA/deepgemm/src/deep_gemm/include/deep_gemm/impls/sm100_bf16_gemm.lean)
+- `tactics-meta-infrastructure`: [`lean/Frontend.lean`](https://github.com/TensorLean/TensorLean/blob/a5211d151828f0895fe936c49cbaad1067cf8eca/lean/Frontend.lean)
+- `tactics-meta-infrastructure`: [`lean/Frontend/Anchors.lean`](https://github.com/TensorLean/TensorLean/blob/a5211d151828f0895fe936c49cbaad1067cf8eca/lean/Frontend/Anchors.lean)
+- `tactics-meta-infrastructure`: [`lean/Frontend/AssertedPtx.lean`](https://github.com/TensorLean/TensorLean/blob/a5211d151828f0895fe936c49cbaad1067cf8eca/lean/Frontend/AssertedPtx.lean)
+- `tensors-ml-gpu`: [`specs/CUDA/deepgemm/src/deep_gemm/include/deep_gemm/common/types.lean`](https://github.com/TensorLean/TensorLean/blob/a5211d151828f0895fe936c49cbaad1067cf8eca/specs/CUDA/deepgemm/src/deep_gemm/include/deep_gemm/common/types.lean)
+- `tensors-ml-gpu`: [`specs/CUDA/deepgemm/src/deep_gemm/include/deep_gemm/epilogue/operators.lean`](https://github.com/TensorLean/TensorLean/blob/a5211d151828f0895fe936c49cbaad1067cf8eca/specs/CUDA/deepgemm/src/deep_gemm/include/deep_gemm/epilogue/operators.lean)
+- `tensors-ml-gpu`: [`specs/CUDA/deepgemm/src/deep_gemm/include/deep_gemm/impls/sm100_bf16_gemm.lean`](https://github.com/TensorLean/TensorLean/blob/a5211d151828f0895fe936c49cbaad1067cf8eca/specs/CUDA/deepgemm/src/deep_gemm/include/deep_gemm/impls/sm100_bf16_gemm.lean)

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ee957f5a8cf0b0ad3ef78f67ef20b36003bddc6a`
 - **Formal Proof Files:** `70` (out of `107` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/i2y__connect-lean.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `279.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-11-07T05:42:47Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

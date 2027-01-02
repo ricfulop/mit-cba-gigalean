@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b43587b1fcba008012b3f73cf92432f068bc618b`
 - **Formal Proof Files:** `18` (out of `69` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jt496__Sophie.jsonl.gz` (453 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.37 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `2026-06-17T10:51:45Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

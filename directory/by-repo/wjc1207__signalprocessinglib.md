@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9a8592f4eec889e1bf472a72257afa2c05820202`
 - **Formal Proof Files:** `74` (out of `98` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/wjc1207__signalprocessinglib.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `68.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T08:55:25Z`
+- **Upstream Git Size:** `209.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T10:01:10Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

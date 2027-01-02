@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `04c71ccc393efabf9ef14f075881992058d2f8a4`
 - **Formal Proof Files:** `23` (out of `41` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Parthkh28__lean4-workshop.jsonl.gz` (545 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.89 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `2026-10-12T04:36:56Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1810f53bfd2726a84346ecbeeca535cee4009e0e`
 - **Formal Proof Files:** `66` (out of `84` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/HuangLinBUPT__ckks-noise-lean-model.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `680.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-09-18T07:16:23Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9ddd8eac5b08338f9cb7317b11ef76f5b0ce3c13`
 - **Formal Proof Files:** `142` (out of `748` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ehwan__RustyLR.jsonl.gz` (1.6 KB)
-- **Upstream Git Size:** `26.02 MB` | **Stars:** `33` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `26.08 MB` | **Stars:** `33` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T08:37:51Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

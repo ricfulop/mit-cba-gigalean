@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `bc7383d023f0c58a16312764a32422248aa42ebe`
 - **Formal Proof Files:** `130` (out of `158` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rn9801__strong-coupling-lattice-yang-mills.jsonl.gz` (1.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1017.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-08-15T23:18:15Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

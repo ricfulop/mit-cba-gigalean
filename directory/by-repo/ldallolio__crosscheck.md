@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ldallolio/crosscheck
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `0a68b985ed36dbdca90b86eed1edbd72c96aa49a`
+- **Pinned Commit (`main`):** `ed9baca817a363c9f9e0d98334d347e4ab9d5828`
 - **Formal Proof Files:** `55` (out of `1,681` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ldallolio__crosscheck.jsonl.gz` (775 B)
-- **Upstream Git Size:** `9.20 MB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T06:03:44Z`
+- **Upstream Git Size:** `9.40 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T11:08:46Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -32,12 +32,12 @@ python3 scripts/gigalean.py fetch ldallolio/crosscheck --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`formalization/ImperativeOptimization/Graph.lean`](https://github.com/ldallolio/crosscheck/blob/0a68b985ed36dbdca90b86eed1edbd72c96aa49a/formalization/ImperativeOptimization/Graph.lean)
-- `combinatorics`: [`formalization/ImperativeOptimization/GraphCheck.lean`](https://github.com/ldallolio/crosscheck/blob/0a68b985ed36dbdca90b86eed1edbd72c96aa49a/formalization/ImperativeOptimization/GraphCheck.lean)
-- `combinatorics`: [`formalization/ImperativeOptimization/GraphCore.lean`](https://github.com/ldallolio/crosscheck/blob/0a68b985ed36dbdca90b86eed1edbd72c96aa49a/formalization/ImperativeOptimization/GraphCore.lean)
-- `formalized-papers-general`: [`formalization/CheckerMain.lean`](https://github.com/ldallolio/crosscheck/blob/0a68b985ed36dbdca90b86eed1edbd72c96aa49a/formalization/CheckerMain.lean)
-- `formalized-papers-general`: [`formalization/test/JsonDifferential.lean`](https://github.com/ldallolio/crosscheck/blob/0a68b985ed36dbdca90b86eed1edbd72c96aa49a/formalization/test/JsonDifferential.lean)
-- `formalized-papers-general`: [`lakefile.lean`](https://github.com/ldallolio/crosscheck/blob/0a68b985ed36dbdca90b86eed1edbd72c96aa49a/lakefile.lean)
-- `optimization-numerical`: [`formalization/ImperativeOptimization.lean`](https://github.com/ldallolio/crosscheck/blob/0a68b985ed36dbdca90b86eed1edbd72c96aa49a/formalization/ImperativeOptimization.lean)
-- `optimization-numerical`: [`formalization/ImperativeOptimization/Arity.lean`](https://github.com/ldallolio/crosscheck/blob/0a68b985ed36dbdca90b86eed1edbd72c96aa49a/formalization/ImperativeOptimization/Arity.lean)
-- `optimization-numerical`: [`formalization/ImperativeOptimization/Branching.lean`](https://github.com/ldallolio/crosscheck/blob/0a68b985ed36dbdca90b86eed1edbd72c96aa49a/formalization/ImperativeOptimization/Branching.lean)
+- `combinatorics`: [`formalization/ImperativeOptimization/Graph.lean`](https://github.com/ldallolio/crosscheck/blob/ed9baca817a363c9f9e0d98334d347e4ab9d5828/formalization/ImperativeOptimization/Graph.lean)
+- `combinatorics`: [`formalization/ImperativeOptimization/GraphCheck.lean`](https://github.com/ldallolio/crosscheck/blob/ed9baca817a363c9f9e0d98334d347e4ab9d5828/formalization/ImperativeOptimization/GraphCheck.lean)
+- `combinatorics`: [`formalization/ImperativeOptimization/GraphCore.lean`](https://github.com/ldallolio/crosscheck/blob/ed9baca817a363c9f9e0d98334d347e4ab9d5828/formalization/ImperativeOptimization/GraphCore.lean)
+- `formalized-papers-general`: [`formalization/CheckerMain.lean`](https://github.com/ldallolio/crosscheck/blob/ed9baca817a363c9f9e0d98334d347e4ab9d5828/formalization/CheckerMain.lean)
+- `formalized-papers-general`: [`formalization/test/JsonDifferential.lean`](https://github.com/ldallolio/crosscheck/blob/ed9baca817a363c9f9e0d98334d347e4ab9d5828/formalization/test/JsonDifferential.lean)
+- `formalized-papers-general`: [`lakefile.lean`](https://github.com/ldallolio/crosscheck/blob/ed9baca817a363c9f9e0d98334d347e4ab9d5828/lakefile.lean)
+- `optimization-numerical`: [`formalization/ImperativeOptimization.lean`](https://github.com/ldallolio/crosscheck/blob/ed9baca817a363c9f9e0d98334d347e4ab9d5828/formalization/ImperativeOptimization.lean)
+- `optimization-numerical`: [`formalization/ImperativeOptimization/Arity.lean`](https://github.com/ldallolio/crosscheck/blob/ed9baca817a363c9f9e0d98334d347e4ab9d5828/formalization/ImperativeOptimization/Arity.lean)
+- `optimization-numerical`: [`formalization/ImperativeOptimization/Branching.lean`](https://github.com/ldallolio/crosscheck/blob/ed9baca817a363c9f9e0d98334d347e4ab9d5828/formalization/ImperativeOptimization/Branching.lean)

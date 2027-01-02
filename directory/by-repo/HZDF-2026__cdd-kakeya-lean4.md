@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `bd48d25aff703b50ddf2d54ae7e871aa5d347299`
 - **Formal Proof Files:** `54` (out of `97` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/HZDF-2026__cdd-kakeya-lean4.jsonl.gz` (808 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `454.0 KB` | **Stars:** `2` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `2026-10-29T21:19:06Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

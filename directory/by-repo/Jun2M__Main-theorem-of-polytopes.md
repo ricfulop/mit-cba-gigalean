@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `10` (out of `17` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Jun2M__Main-theorem-of-polytopes.jsonl.gz` (330 B)
 - **Upstream Git Size:** `8.60 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.7.0-rc2` | **Last Pushed:** `2026-05-21T19:17:25Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.7.0-rc2` | **Last Pushed:** `2026-05-21T19:17:39Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

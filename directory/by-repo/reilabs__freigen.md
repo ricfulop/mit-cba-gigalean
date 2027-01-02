@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e88786752c1308c792cc33e23342c16d8f7842b4`
 - **Formal Proof Files:** `95` (out of `171` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/reilabs__freigen.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.43 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-30T18:49:27Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5ea251f8b6ef2473e69456e8b6c0c9633aae9315`
 - **Formal Proof Files:** `97` (out of `205` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/boonsuan__queens.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.89 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-10-06T09:06:41Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/kokuyouwind/spinelean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4559baa06f938eb07b58e2b3ad61374769e42095`
-- **Formal Proof Files:** `1,346` (out of `5,324` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `bc12757ccd661aabc75f0e6ec0528089585a0af3`
+- **Formal Proof Files:** `1,346` (out of `5,329` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kokuyouwind__spinelean.jsonl.gz` (13.1 KB)
-- **Upstream Git Size:** `40.21 MB` | **Stars:** `4` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T08:55:50Z`
+- **Upstream Git Size:** `38.25 MB` | **Stars:** `4` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T11:31:07Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -30,9 +30,9 @@ python3 scripts/gigalean.py fetch kokuyouwind/spinelean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`scripts/AxiomAudit.lean`](https://github.com/kokuyouwind/spinelean/blob/4559baa06f938eb07b58e2b3ad61374769e42095/scripts/AxiomAudit.lean)
-- `formalized-papers-general`: [`scripts/ImportDeps.lean`](https://github.com/kokuyouwind/spinelean/blob/4559baa06f938eb07b58e2b3ad61374769e42095/scripts/ImportDeps.lean)
-- `formalized-papers-general`: [`scripts/StatementDump.lean`](https://github.com/kokuyouwind/spinelean/blob/4559baa06f938eb07b58e2b3ad61374769e42095/scripts/StatementDump.lean)
-- `tactics-meta-infrastructure`: [`lean/SpinelDecode.lean`](https://github.com/kokuyouwind/spinelean/blob/4559baa06f938eb07b58e2b3ad61374769e42095/lean/SpinelDecode.lean)
-- `tactics-meta-infrastructure`: [`lean/SpinelJson.lean`](https://github.com/kokuyouwind/spinelean/blob/4559baa06f938eb07b58e2b3ad61374769e42095/lean/SpinelJson.lean)
-- `tactics-meta-infrastructure`: [`lean/SpinelRun.lean`](https://github.com/kokuyouwind/spinelean/blob/4559baa06f938eb07b58e2b3ad61374769e42095/lean/SpinelRun.lean)
+- `formalized-papers-general`: [`scripts/AxiomAudit.lean`](https://github.com/kokuyouwind/spinelean/blob/bc12757ccd661aabc75f0e6ec0528089585a0af3/scripts/AxiomAudit.lean)
+- `formalized-papers-general`: [`scripts/ImportDeps.lean`](https://github.com/kokuyouwind/spinelean/blob/bc12757ccd661aabc75f0e6ec0528089585a0af3/scripts/ImportDeps.lean)
+- `formalized-papers-general`: [`scripts/StatementDump.lean`](https://github.com/kokuyouwind/spinelean/blob/bc12757ccd661aabc75f0e6ec0528089585a0af3/scripts/StatementDump.lean)
+- `tactics-meta-infrastructure`: [`lean/SpinelDecode.lean`](https://github.com/kokuyouwind/spinelean/blob/bc12757ccd661aabc75f0e6ec0528089585a0af3/lean/SpinelDecode.lean)
+- `tactics-meta-infrastructure`: [`lean/SpinelJson.lean`](https://github.com/kokuyouwind/spinelean/blob/bc12757ccd661aabc75f0e6ec0528089585a0af3/lean/SpinelJson.lean)
+- `tactics-meta-infrastructure`: [`lean/SpinelRun.lean`](https://github.com/kokuyouwind/spinelean/blob/bc12757ccd661aabc75f0e6ec0528089585a0af3/lean/SpinelRun.lean)

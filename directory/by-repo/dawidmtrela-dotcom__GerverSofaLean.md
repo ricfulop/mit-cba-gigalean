@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2334b80be0bee5ccba966ec346c1a5ed689d3070`
 - **Formal Proof Files:** `910` (out of `927` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dawidmtrela-dotcom__GerverSofaLean.jsonl.gz` (10.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.76 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-09-13T20:53:53Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `01bcd32590fa7f0e743166c240cfdab9b983884f`
 - **Formal Proof Files:** `1,663` (out of `1,845` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/idolum-ai__riemann-venue.jsonl.gz` (13.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `21.58 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `2026-12-02T04:04:22Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

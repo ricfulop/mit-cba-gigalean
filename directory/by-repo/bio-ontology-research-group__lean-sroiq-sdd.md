@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ef87eae28d8e2138dbadff1009fe83535e73ac2c`
 - **Formal Proof Files:** `51` (out of `57` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bio-ontology-research-group__lean-sroiq-sdd.jsonl.gz` (742 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.03 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `2026-05-24T04:55:26Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

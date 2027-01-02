@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9f2d42e57b0d11213011a9f6718bfced843d256b`
 - **Formal Proof Files:** `25` (out of `89` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kondylidou__Krympa.jsonl.gz` (410 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.25.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `410.82 MB` | **Stars:** `2` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.25.0` | **Last Pushed:** `2026-12-08T13:57:37Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

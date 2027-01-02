@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `16d4353f73474cc06be21643f7a9c163eb77a138`
 - **Formal Proof Files:** `19` (out of `190` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Hydrodynamical__Vlasov_Meanfield_Formalization.jsonl.gz` (534 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `9.49 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-11-03T02:01:14Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

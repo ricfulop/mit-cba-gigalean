@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9f73b97d1989aa63775e53996436f833cdeb9443`
 - **Formal Proof Files:** `29` (out of `40` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/GZGavinZhao__LeanMenhir.jsonl.gz` (572 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `455.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-07-29T21:54:21Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

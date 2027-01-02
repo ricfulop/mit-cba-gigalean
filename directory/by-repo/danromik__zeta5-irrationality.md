@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `fc2fefa77076e22e7e80b4c101ded5a98d53e14d`
 - **Formal Proof Files:** `74` (out of `137` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/danromik__zeta5-irrationality.jsonl.gz` (989 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `4.14 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-09-25T16:53:32Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

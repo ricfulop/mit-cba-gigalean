@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `40908fd0a24b6c13fe31a33dfc461f31b3f8c072`
 - **Formal Proof Files:** `68` (out of `430` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SolanaPerc__perc.jsonl.gz` (982 B)
-- **Upstream Git Size:** `1.45 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T03:57:22Z`
+- **Upstream Git Size:** `1.70 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T09:50:30Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

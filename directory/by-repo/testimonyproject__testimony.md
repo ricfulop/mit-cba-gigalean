@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `66ecd6dc7e56a7f602a823e1ee40a349e32d8a31`
 - **Formal Proof Files:** `254` (out of `461` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/testimonyproject__testimony.jsonl.gz` (3.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `11.57 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-14T09:57:03Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `516e30a2d0b084423b49299e94447fe4b475534b`
 - **Formal Proof Files:** `70` (out of `77` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Haptism89__medvedev-lean.jsonl.gz` (987 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `113.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-09-11T05:10:56Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

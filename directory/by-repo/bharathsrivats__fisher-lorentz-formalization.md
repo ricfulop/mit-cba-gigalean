@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c0f25f252e2b9f1d70678628605728f132be4b4a`
 - **Formal Proof Files:** `41` (out of `49` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bharathsrivats__fisher-lorentz-formalization.jsonl.gz` (785 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `177.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-24T17:31:50Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4c7000c9fc0ba2e47735107d636910ca8bc64d7d`
 - **Formal Proof Files:** `16` (out of `25` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Gitbert33__schulze-voting-lean.jsonl.gz` (468 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `14.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0-rc1` | **Last Pushed:** `2026-08-02T08:38:06Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

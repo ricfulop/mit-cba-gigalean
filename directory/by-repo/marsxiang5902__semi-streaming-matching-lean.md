@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d2274241c2a3488d260e2e4924388c11cafef6f8`
 - **Formal Proof Files:** `68` (out of `74` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/marsxiang5902__semi-streaming-matching-lean.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.8.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `187.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.8.0-rc1` | **Last Pushed:** `2026-07-20T15:46:34Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

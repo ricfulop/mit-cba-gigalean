@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8fb9aa2373a50896c3b3143660da1e2870544b78`
 - **Formal Proof Files:** `13` (out of `27` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dylgre__gaussian-product-inequality.jsonl.gz` (368 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `600.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `2026-07-22T02:29:45Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

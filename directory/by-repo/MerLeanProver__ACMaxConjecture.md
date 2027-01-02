@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `05f7343dc53621445866d8fdb3027bff5bfcac20`
 - **Formal Proof Files:** `65` (out of `83` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/MerLeanProver__ACMaxConjecture.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.81 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `2026-09-13T19:50:23Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

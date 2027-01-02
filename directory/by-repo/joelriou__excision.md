@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0536cb11e93ea546e435e6e4c5faf010b37da630`
 - **Formal Proof Files:** `31` (out of `38` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/joelriou__excision.jsonl.gz` (698 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `157.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-22T21:20:30Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

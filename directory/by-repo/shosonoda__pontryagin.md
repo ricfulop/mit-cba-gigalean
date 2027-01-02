@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4f72437124104369dc18ac380061bc2006f8e392`
 - **Formal Proof Files:** `36` (out of `54` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/shosonoda__pontryagin.jsonl.gz` (680 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `895.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-07-23T05:43:30Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

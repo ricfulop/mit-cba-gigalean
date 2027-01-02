@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3fae49df7c117858d4b322482039b8666112c9f7`
 - **Formal Proof Files:** `25` (out of `35` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/6functors__RigidLocalSystems.jsonl.gz` (551 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `54.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-09-14T05:36:02Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

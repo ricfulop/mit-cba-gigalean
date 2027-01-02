@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1f3a1e553c25c96426926bb714743527402c088c`
 - **Formal Proof Files:** `94` (out of `296` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/NyxFoundation__consensus-sim.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.86 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-09-11T11:27:40Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

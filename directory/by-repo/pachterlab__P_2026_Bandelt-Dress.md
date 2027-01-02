@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9bb5e7c789707f6464f00da5473348019d4da8d3`
 - **Formal Proof Files:** `31` (out of `38` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pachterlab__P_2026_Bandelt-Dress.jsonl.gz` (599 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `113.0 KB` | **Stars:** `2` | **License:** `BSD-2-Clause`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `2026-08-03T05:15:20Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

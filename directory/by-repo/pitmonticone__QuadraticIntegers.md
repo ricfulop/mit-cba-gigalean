@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `10` (out of `48` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pitmonticone__QuadraticIntegers.jsonl.gz` (311 B)
 - **Upstream Git Size:** `58.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-01-26T01:28:40Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-10-08T10:36:37Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

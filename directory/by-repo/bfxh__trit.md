@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `1,256` (out of `7,187` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bfxh__trit.jsonl.gz` (10.6 KB)
 - **Upstream Git Size:** `51.47 MB` | **Stars:** `7` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `4.37.1` | **Last Pushed:** `2027-01-02T09:05:07Z`
+- **Lean Toolchain:** `4.37.1` | **Last Pushed:** `2027-01-02T09:17:07Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

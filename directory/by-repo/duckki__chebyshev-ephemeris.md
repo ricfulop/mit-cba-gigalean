@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d5344131f5bb5c2b6d1f2588c4cb8bf541fd210a`
 - **Formal Proof Files:** `28` (out of `67` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/duckki__chebyshev-ephemeris.jsonl.gz` (627 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `228.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-10-19T23:42:42Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -1,6 +1,6 @@
 # MIT CBA GigaLean Directory
 
-Untruncated, auto-classified directory of **14,293,523** formal files (**14,282,338** `.lean`) as of `2027-01-02T10:14:03Z`.
+Untruncated, auto-classified directory of **14,432,212** formal files (**14,421,027** `.lean`) as of `2027-01-02T13:19:07Z`.
 
 ## Browse Views
 - **By Domain:** `directory/by-domain/<domain-slug>.md`
@@ -11,29 +11,29 @@ Untruncated, auto-classified directory of **14,293,523** formal files (**14,282,
 ## Domains Summary
 | Domain | Files | Repos |
 |---|---:|---:|
-| [Tactics, Meta-Programming & Core Infrastructure](by-domain/tactics-meta-infrastructure.md) | 4,168,413 | 2365 |
-| [Formalized Research Papers (General / Multi-Domain)](by-domain/formalized-papers-general.md) | 2,324,617 | 2829 |
-| [Number Theory](by-domain/number-theory.md) | 1,298,789 | 2590 |
-| [Algebra, Rings, Groups & Fields](by-domain/algebra.md) | 882,729 | 2484 |
-| [Combinatorics & Graph Theory](by-domain/combinatorics.md) | 832,799 | 2793 |
-| [Theoretical Physics & Quantum Gravity](by-domain/theoretical-physics-quantum-gravity.md) | 521,365 | 1395 |
-| [Analysis & PDEs](by-domain/analysis.md) | 517,203 | 2000 |
-| [Computer Science, Complexity & Verification](by-domain/computer-science-verification.md) | 497,366 | 1939 |
-| [Algebraic Geometry & Commutative Algebra](by-domain/algebraic-geometry.md) | 417,525 | 710 |
-| [Geometry & Topology](by-domain/geometry-topology.md) | 379,185 | 1544 |
-| [Langlands Program & Automorphic Forms](by-domain/langlands-automorphic.md) | 346,802 | 120 |
-| [Tensors, GPU Kernels & Verified ML](by-domain/tensors-ml-gpu.md) | 334,886 | 1788 |
-| [Linear Algebra & Representation Theory](by-domain/linear-representation.md) | 314,739 | 1772 |
-| [Probability & Statistics](by-domain/probability-statistics.md) | 297,442 | 1643 |
-| [Optimization & Numerical Analysis](by-domain/optimization-numerical.md) | 244,752 | 1579 |
-| [Open Mathematical Conjectures](by-domain/open-conjectures.md) | 213,594 | 300 |
-| [Category Theory & Homological Algebra](by-domain/category-theory.md) | 116,928 | 606 |
-| [Logic, Set Theory & Model Theory](by-domain/logic-foundations.md) | 116,818 | 813 |
-| [Measure Theory & Dynamical Systems](by-domain/measure-dynamics.md) | 107,685 | 1263 |
+| [Tactics, Meta-Programming & Core Infrastructure](by-domain/tactics-meta-infrastructure.md) | 4,186,820 | 2461 |
+| [Formalized Research Papers (General / Multi-Domain)](by-domain/formalized-papers-general.md) | 2,377,261 | 3036 |
+| [Number Theory](by-domain/number-theory.md) | 1,306,828 | 2678 |
+| [Algebra, Rings, Groups & Fields](by-domain/algebra.md) | 907,506 | 2562 |
+| [Combinatorics & Graph Theory](by-domain/combinatorics.md) | 839,287 | 2867 |
+| [Theoretical Physics & Quantum Gravity](by-domain/theoretical-physics-quantum-gravity.md) | 522,797 | 1429 |
+| [Analysis & PDEs](by-domain/analysis.md) | 520,320 | 2049 |
+| [Computer Science, Complexity & Verification](by-domain/computer-science-verification.md) | 500,731 | 2019 |
+| [Algebraic Geometry & Commutative Algebra](by-domain/algebraic-geometry.md) | 418,510 | 733 |
+| [Geometry & Topology](by-domain/geometry-topology.md) | 382,841 | 1591 |
+| [Langlands Program & Automorphic Forms](by-domain/langlands-automorphic.md) | 347,120 | 129 |
+| [Tensors, GPU Kernels & Verified ML](by-domain/tensors-ml-gpu.md) | 337,641 | 1827 |
+| [Linear Algebra & Representation Theory](by-domain/linear-representation.md) | 316,197 | 1820 |
+| [Probability & Statistics](by-domain/probability-statistics.md) | 299,759 | 1685 |
+| [Optimization & Numerical Analysis](by-domain/optimization-numerical.md) | 245,044 | 1616 |
+| [Open Mathematical Conjectures](by-domain/open-conjectures.md) | 213,598 | 301 |
+| [Category Theory & Homological Algebra](by-domain/category-theory.md) | 119,437 | 623 |
+| [Logic, Set Theory & Model Theory](by-domain/logic-foundations.md) | 117,709 | 839 |
+| [Measure Theory & Dynamical Systems](by-domain/measure-dynamics.md) | 111,154 | 1288 |
 | [Law, Policy & Compliance](by-domain/law-policy-compliance.md) | 107,309 | 12 |
-| [Hardware, Circuit Design & ZK Systems](by-domain/hardware-circuits-zk.md) | 93,266 | 894 |
-| [Quantum Computing, Information & Error Correction](by-domain/quantum-computation-info.md) | 64,820 | 403 |
-| [Information Theory & Game Theory](by-domain/information-game-theory.md) | 64,718 | 1270 |
+| [Hardware, Circuit Design & ZK Systems](by-domain/hardware-circuits-zk.md) | 93,984 | 928 |
+| [Information Theory & Game Theory](by-domain/information-game-theory.md) | 65,388 | 1308 |
+| [Quantum Computing, Information & Error Correction](by-domain/quantum-computation-info.md) | 65,198 | 410 |
 | [Materials Science & Mechanics](by-domain/materials-science-mechanics.md) | 20,098 | 9 |
 | [Isabelle/HOL Archive of Formal Proofs](by-domain/isabelle-afp.md) | 7,084 | 1 |
 | [AI Provers, Autoformalization & Benchmarks](by-domain/ai-provers-benchmarks.md) | 2,526 | 18 |

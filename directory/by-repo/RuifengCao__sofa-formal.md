@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6abd1d31986fce7dfa7966a142b5ced5a3f5153f`
 - **Formal Proof Files:** `90` (out of `104` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/RuifengCao__sofa-formal.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `588.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-10-13T17:39:44Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

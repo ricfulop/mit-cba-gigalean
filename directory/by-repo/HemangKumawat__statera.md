@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `60` (out of `1,140` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/HemangKumawat__statera.jsonl.gz` (1.1 KB)
 - **Upstream Git Size:** `7.07 MB` | **Stars:** `2` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-01T12:57:47Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T11:38:22Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

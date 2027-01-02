@@ -2,8 +2,8 @@
 
 - **Upstream URL:** https://github.com/jvvk/mathematics
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e5d2d95ac5445001e0d791a008f70b3d7604d6dc`
-- **Formal Proof Files:** `3,335` (out of `13,886` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `b23e1c0e5998b78f90e0344503bef01fb9196564`
+- **Formal Proof Files:** `3,335` (out of `13,899` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jvvk__mathematics.jsonl.gz` (38.9 KB)
 - **Upstream Git Size:** `225.34 MB` | **Stars:** `2` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2027-01-02T02:16:14Z`
@@ -46,6 +46,6 @@ python3 scripts/gigalean.py fetch jvvk/mathematics --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`albus-two-heaps/lean/CheckClaims.lean`](https://github.com/jvvk/mathematics/blob/e5d2d95ac5445001e0d791a008f70b3d7604d6dc/albus-two-heaps/lean/CheckClaims.lean)
-- `tactics-meta-infrastructure`: [`albus-two-heaps/lean/LeanProofs.lean`](https://github.com/jvvk/mathematics/blob/e5d2d95ac5445001e0d791a008f70b3d7604d6dc/albus-two-heaps/lean/LeanProofs.lean)
-- `tactics-meta-infrastructure`: [`albus-two-heaps/lean/LeanProofs/Albus.lean`](https://github.com/jvvk/mathematics/blob/e5d2d95ac5445001e0d791a008f70b3d7604d6dc/albus-two-heaps/lean/LeanProofs/Albus.lean)
+- `tactics-meta-infrastructure`: [`albus-two-heaps/lean/CheckClaims.lean`](https://github.com/jvvk/mathematics/blob/b23e1c0e5998b78f90e0344503bef01fb9196564/albus-two-heaps/lean/CheckClaims.lean)
+- `tactics-meta-infrastructure`: [`albus-two-heaps/lean/LeanProofs.lean`](https://github.com/jvvk/mathematics/blob/b23e1c0e5998b78f90e0344503bef01fb9196564/albus-two-heaps/lean/LeanProofs.lean)
+- `tactics-meta-infrastructure`: [`albus-two-heaps/lean/LeanProofs/Albus.lean`](https://github.com/jvvk/mathematics/blob/b23e1c0e5998b78f90e0344503bef01fb9196564/albus-two-heaps/lean/LeanProofs/Albus.lean)

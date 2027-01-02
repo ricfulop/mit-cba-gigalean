@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `dcfdbdad8c434e30f6151fb3b4343364d70eeed4`
 - **Formal Proof Files:** `62` (out of `73` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pitmonticone__Kourovka.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `446.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-11-09T06:44:22Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

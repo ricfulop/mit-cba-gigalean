@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9916b59a792c1d1a2bb749551e64c54de53235d4`
 - **Formal Proof Files:** `671` (out of `684` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/brainsandmolecules__sphere-4d-c36a-lean.jsonl.gz` (4.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `20.75 MB` | **Stars:** `0` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-30T08:55:27Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Upper bound Delta_4 <= 626804/1000000 for 4D sphere packing (C_36a).
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `53cd2f3109df1945fcfba61205dee7034fdac64a`
 - **Formal Proof Files:** `29` (out of `34` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Dragonfly323__Y323LeanProject.jsonl.gz` (889 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `319.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-10-27T23:07:25Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4fafb6bb0d8fb1129b11e348b7ede02330da8b5c`
 - **Formal Proof Files:** `72` (out of `80` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/KitaKen1__lean-eval-conway-schneeberger-fifteen.jsonl.gz` (904 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `272.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `2026-08-09T07:21:12Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

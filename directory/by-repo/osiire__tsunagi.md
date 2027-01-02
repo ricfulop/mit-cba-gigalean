@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/osiire/tsunagi
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `39bd306ce78813a2e8f8a8eadddd90800b98866f`
+- **Pinned Commit (`main`):** `37cc5f2808ac782ea9abca935837dfab60eed186`
 - **Formal Proof Files:** `221` (out of `409` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/osiire__tsunagi.jsonl.gz` (2.5 KB)
-- **Upstream Git Size:** `4.56 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T07:54:15Z`
+- **Upstream Git Size:** `4.68 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T09:35:42Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -44,11 +44,11 @@ python3 scripts/gigalean.py fetch osiire/tsunagi --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`grpc/TsunagiGrpc/Google/Protobuf/FieldMask.lean`](https://github.com/osiire/tsunagi/blob/39bd306ce78813a2e8f8a8eadddd90800b98866f/grpc/TsunagiGrpc/Google/Protobuf/FieldMask.lean)
-- `combinatorics`: [`Tsunagi/Check/Graph.lean`](https://github.com/osiire/tsunagi/blob/39bd306ce78813a2e8f8a8eadddd90800b98866f/Tsunagi/Check/Graph.lean)
-- `formalized-papers-general`: [`Tsunagi.lean`](https://github.com/osiire/tsunagi/blob/39bd306ce78813a2e8f8a8eadddd90800b98866f/Tsunagi.lean)
-- `formalized-papers-general`: [`Tsunagi/Boost/Emit.lean`](https://github.com/osiire/tsunagi/blob/39bd306ce78813a2e8f8a8eadddd90800b98866f/Tsunagi/Boost/Emit.lean)
-- `formalized-papers-general`: [`Tsunagi/Boost/Give.lean`](https://github.com/osiire/tsunagi/blob/39bd306ce78813a2e8f8a8eadddd90800b98866f/Tsunagi/Boost/Give.lean)
-- `tactics-meta-infrastructure`: [`Tsunagi/Data/Base64.lean`](https://github.com/osiire/tsunagi/blob/39bd306ce78813a2e8f8a8eadddd90800b98866f/Tsunagi/Data/Base64.lean)
-- `tactics-meta-infrastructure`: [`Tsunagi/Data/Bytes.lean`](https://github.com/osiire/tsunagi/blob/39bd306ce78813a2e8f8a8eadddd90800b98866f/Tsunagi/Data/Bytes.lean)
-- `tactics-meta-infrastructure`: [`Tsunagi/Data/Date.lean`](https://github.com/osiire/tsunagi/blob/39bd306ce78813a2e8f8a8eadddd90800b98866f/Tsunagi/Data/Date.lean)
+- `algebra`: [`grpc/TsunagiGrpc/Google/Protobuf/FieldMask.lean`](https://github.com/osiire/tsunagi/blob/37cc5f2808ac782ea9abca935837dfab60eed186/grpc/TsunagiGrpc/Google/Protobuf/FieldMask.lean)
+- `combinatorics`: [`Tsunagi/Check/Graph.lean`](https://github.com/osiire/tsunagi/blob/37cc5f2808ac782ea9abca935837dfab60eed186/Tsunagi/Check/Graph.lean)
+- `formalized-papers-general`: [`Tsunagi.lean`](https://github.com/osiire/tsunagi/blob/37cc5f2808ac782ea9abca935837dfab60eed186/Tsunagi.lean)
+- `formalized-papers-general`: [`Tsunagi/Boost/Emit.lean`](https://github.com/osiire/tsunagi/blob/37cc5f2808ac782ea9abca935837dfab60eed186/Tsunagi/Boost/Emit.lean)
+- `formalized-papers-general`: [`Tsunagi/Boost/Give.lean`](https://github.com/osiire/tsunagi/blob/37cc5f2808ac782ea9abca935837dfab60eed186/Tsunagi/Boost/Give.lean)
+- `tactics-meta-infrastructure`: [`Tsunagi/Data/Base64.lean`](https://github.com/osiire/tsunagi/blob/37cc5f2808ac782ea9abca935837dfab60eed186/Tsunagi/Data/Base64.lean)
+- `tactics-meta-infrastructure`: [`Tsunagi/Data/Bytes.lean`](https://github.com/osiire/tsunagi/blob/37cc5f2808ac782ea9abca935837dfab60eed186/Tsunagi/Data/Bytes.lean)
+- `tactics-meta-infrastructure`: [`Tsunagi/Data/Date.lean`](https://github.com/osiire/tsunagi/blob/37cc5f2808ac782ea9abca935837dfab60eed186/Tsunagi/Data/Date.lean)
