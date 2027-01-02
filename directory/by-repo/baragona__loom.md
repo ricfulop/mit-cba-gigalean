@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ea1770339296375988b42121db599b4cb36184d7`
 - **Formal Proof Files:** `474` (out of `2,603` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/baragona__loom.jsonl.gz` (5.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `5.82 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-08-25T16:30:33Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
