@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e1906ecdbc7f85b48790e58894d807c2d3863edb`
 - **Formal Proof Files:** `135` (out of `420` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/JokerXin2025__ProofScript.jsonl.gz` (1.9 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `10.67 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2027-01-01T02:11:28Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
