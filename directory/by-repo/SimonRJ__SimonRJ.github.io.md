@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `662b61c3c7108f72bae23a840514735bba411207`
 - **Formal Proof Files:** `2,887` (out of `5,637` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SimonRJ__SimonRJ.github.io.jsonl.gz` (27.9 KB)
-- **Upstream Git Size:** `900.57 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `900.61 MB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T07:49:23Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
