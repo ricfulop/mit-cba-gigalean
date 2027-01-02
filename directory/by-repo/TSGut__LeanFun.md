@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/TSGut/LeanFun
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `fa7213fbba9d4f704878381b4896ad73ea3c3435`
+- **Pinned Commit (`main`):** `010aa73c86da57b9670c2bff1debede54b5499e0`
 - **Formal Proof Files:** `722` (out of `769` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TSGut__LeanFun.jsonl.gz` (9.1 KB)
 - **Upstream Git Size:** `2.67 MB` | **Stars:** `3` | **License:** `MIT`
@@ -41,17 +41,17 @@ python3 scripts/gigalean.py fetch TSGut/LeanFun --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`LeanFun/Mathlib/Algebra/Algebra/Factorial.lean`](https://github.com/TSGut/LeanFun/blob/fa7213fbba9d4f704878381b4896ad73ea3c3435/LeanFun/Mathlib/Algebra/Algebra/Factorial.lean)
-- `algebra`: [`LeanFun/Mathlib/Algebra/Function/ProductSeparation.lean`](https://github.com/TSGut/LeanFun/blob/fa7213fbba9d4f704878381b4896ad73ea3c3435/LeanFun/Mathlib/Algebra/Function/ProductSeparation.lean)
-- `algebra`: [`LeanFun/Mathlib/Algebra/Group/Units/Indexed.lean`](https://github.com/TSGut/LeanFun/blob/fa7213fbba9d4f704878381b4896ad73ea3c3435/LeanFun/Mathlib/Algebra/Group/Units/Indexed.lean)
-- `analysis`: [`LeanFun.lean`](https://github.com/TSGut/LeanFun/blob/fa7213fbba9d4f704878381b4896ad73ea3c3435/LeanFun.lean)
-- `analysis`: [`LeanFun/Mathlib/Analysis/Analytic/OpenDomain.lean`](https://github.com/TSGut/LeanFun/blob/fa7213fbba9d4f704878381b4896ad73ea3c3435/LeanFun/Mathlib/Analysis/Analytic/OpenDomain.lean)
-- `analysis`: [`LeanFun/Mathlib/Analysis/Calculus/Deriv/OpenDomain.lean`](https://github.com/TSGut/LeanFun/blob/fa7213fbba9d4f704878381b4896ad73ea3c3435/LeanFun/Mathlib/Analysis/Calculus/Deriv/OpenDomain.lean)
-- `geometry-topology`: [`LeanFun/Mathlib/Topology/ContinuousMap/UniformImprovement.lean`](https://github.com/TSGut/LeanFun/blob/fa7213fbba9d4f704878381b4896ad73ea3c3435/LeanFun/Mathlib/Topology/ContinuousMap/UniformImprovement.lean)
-- `linear-representation`: [`LeanFun/Mathlib/LinearAlgebra/Barycentric.lean`](https://github.com/TSGut/LeanFun/blob/fa7213fbba9d4f704878381b4896ad73ea3c3435/LeanFun/Mathlib/LinearAlgebra/Barycentric.lean)
-- `linear-representation`: [`LeanFun/Mathlib/LinearAlgebra/Basis/BandedCoefficientMap.lean`](https://github.com/TSGut/LeanFun/blob/fa7213fbba9d4f704878381b4896ad73ea3c3435/LeanFun/Mathlib/LinearAlgebra/Basis/BandedCoefficientMap.lean)
-- `linear-representation`: [`LeanFun/Mathlib/LinearAlgebra/Basis/BorderedCoefficientMap.lean`](https://github.com/TSGut/LeanFun/blob/fa7213fbba9d4f704878381b4896ad73ea3c3435/LeanFun/Mathlib/LinearAlgebra/Basis/BorderedCoefficientMap.lean)
-- `measure-dynamics`: [`LeanFun/Mathlib/MeasureTheory/Function/L2Space/MeasureCongr.lean`](https://github.com/TSGut/LeanFun/blob/fa7213fbba9d4f704878381b4896ad73ea3c3435/LeanFun/Mathlib/MeasureTheory/Function/L2Space/MeasureCongr.lean)
-- `measure-dynamics`: [`LeanFun/Mathlib/MeasureTheory/Integral/CircleDomain.lean`](https://github.com/TSGut/LeanFun/blob/fa7213fbba9d4f704878381b4896ad73ea3c3435/LeanFun/Mathlib/MeasureTheory/Integral/CircleDomain.lean)
-- `measure-dynamics`: [`LeanFun/Mathlib/MeasureTheory/Integral/ClassicalWeight.lean`](https://github.com/TSGut/LeanFun/blob/fa7213fbba9d4f704878381b4896ad73ea3c3435/LeanFun/Mathlib/MeasureTheory/Integral/ClassicalWeight.lean)
-- `tactics-meta-infrastructure`: [`LeanFun/Mathlib/Tactic/PolynomialIntegrability.lean`](https://github.com/TSGut/LeanFun/blob/fa7213fbba9d4f704878381b4896ad73ea3c3435/LeanFun/Mathlib/Tactic/PolynomialIntegrability.lean)
+- `algebra`: [`LeanFun/Mathlib/Algebra/Algebra/Factorial.lean`](https://github.com/TSGut/LeanFun/blob/010aa73c86da57b9670c2bff1debede54b5499e0/LeanFun/Mathlib/Algebra/Algebra/Factorial.lean)
+- `algebra`: [`LeanFun/Mathlib/Algebra/Function/ProductSeparation.lean`](https://github.com/TSGut/LeanFun/blob/010aa73c86da57b9670c2bff1debede54b5499e0/LeanFun/Mathlib/Algebra/Function/ProductSeparation.lean)
+- `algebra`: [`LeanFun/Mathlib/Algebra/Group/Units/Indexed.lean`](https://github.com/TSGut/LeanFun/blob/010aa73c86da57b9670c2bff1debede54b5499e0/LeanFun/Mathlib/Algebra/Group/Units/Indexed.lean)
+- `analysis`: [`LeanFun.lean`](https://github.com/TSGut/LeanFun/blob/010aa73c86da57b9670c2bff1debede54b5499e0/LeanFun.lean)
+- `analysis`: [`LeanFun/Mathlib/Analysis/Analytic/OpenDomain.lean`](https://github.com/TSGut/LeanFun/blob/010aa73c86da57b9670c2bff1debede54b5499e0/LeanFun/Mathlib/Analysis/Analytic/OpenDomain.lean)
+- `analysis`: [`LeanFun/Mathlib/Analysis/Calculus/Deriv/OpenDomain.lean`](https://github.com/TSGut/LeanFun/blob/010aa73c86da57b9670c2bff1debede54b5499e0/LeanFun/Mathlib/Analysis/Calculus/Deriv/OpenDomain.lean)
+- `geometry-topology`: [`LeanFun/Mathlib/Topology/ContinuousMap/UniformImprovement.lean`](https://github.com/TSGut/LeanFun/blob/010aa73c86da57b9670c2bff1debede54b5499e0/LeanFun/Mathlib/Topology/ContinuousMap/UniformImprovement.lean)
+- `linear-representation`: [`LeanFun/Mathlib/LinearAlgebra/Barycentric.lean`](https://github.com/TSGut/LeanFun/blob/010aa73c86da57b9670c2bff1debede54b5499e0/LeanFun/Mathlib/LinearAlgebra/Barycentric.lean)
+- `linear-representation`: [`LeanFun/Mathlib/LinearAlgebra/Basis/BandedCoefficientMap.lean`](https://github.com/TSGut/LeanFun/blob/010aa73c86da57b9670c2bff1debede54b5499e0/LeanFun/Mathlib/LinearAlgebra/Basis/BandedCoefficientMap.lean)
+- `linear-representation`: [`LeanFun/Mathlib/LinearAlgebra/Basis/BorderedCoefficientMap.lean`](https://github.com/TSGut/LeanFun/blob/010aa73c86da57b9670c2bff1debede54b5499e0/LeanFun/Mathlib/LinearAlgebra/Basis/BorderedCoefficientMap.lean)
+- `measure-dynamics`: [`LeanFun/Mathlib/MeasureTheory/Function/L2Space/MeasureCongr.lean`](https://github.com/TSGut/LeanFun/blob/010aa73c86da57b9670c2bff1debede54b5499e0/LeanFun/Mathlib/MeasureTheory/Function/L2Space/MeasureCongr.lean)
+- `measure-dynamics`: [`LeanFun/Mathlib/MeasureTheory/Integral/CircleDomain.lean`](https://github.com/TSGut/LeanFun/blob/010aa73c86da57b9670c2bff1debede54b5499e0/LeanFun/Mathlib/MeasureTheory/Integral/CircleDomain.lean)
+- `measure-dynamics`: [`LeanFun/Mathlib/MeasureTheory/Integral/ClassicalWeight.lean`](https://github.com/TSGut/LeanFun/blob/010aa73c86da57b9670c2bff1debede54b5499e0/LeanFun/Mathlib/MeasureTheory/Integral/ClassicalWeight.lean)
+- `tactics-meta-infrastructure`: [`LeanFun/Mathlib/Tactic/PolynomialIntegrability.lean`](https://github.com/TSGut/LeanFun/blob/010aa73c86da57b9670c2bff1debede54b5499e0/LeanFun/Mathlib/Tactic/PolynomialIntegrability.lean)
