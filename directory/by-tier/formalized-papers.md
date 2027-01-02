@@ -2,7 +2,7 @@
 
 Standalone machine-checked research papers grouped by period and monograph.
 
-- **Repositories:** `231` | **Total Formal Files:** `667,543`
+- **Repositories:** `231` | **Total Formal Files:** `667,545`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
@@ -89,7 +89,7 @@ Standalone machine-checked research papers grouped by period and monograph.
 | [`daizisheng/erdos-361`](../by-repo/daizisheng__erdos-361.md) | `lean4` | `community` | 138 | `combinatorics` | `dc36695cea` |
 | [`philipphungerlaender-coder/k-page-crossing-number`](../by-repo/philipphungerlaender-coder__k-page-crossing-number.md) | `lean4` | `community` | 135 | `theoretical-physics-quantum-gravity` | `ae20df01d1` |
 | [`Apsiape/configuration-lamps`](../by-repo/Apsiape__configuration-lamps.md) | `lean4` | `curated` | 134 | `tactics-meta-infrastructure` | `f49330463f` |
-| [`Lampese/s-word-problem`](../by-repo/Lampese__s-word-problem.md) | `lean4` | `community` | 126 | `formalized-papers-general` | `c19b3c66e2` |
+| [`Lampese/s-word-problem`](../by-repo/Lampese__s-word-problem.md) | `lean4` | `community` | 128 | `formalized-papers-general` | `5cf227d7f6` |
 | [`singletaps/dmc-feedback-reliability`](../by-repo/singletaps__dmc-feedback-reliability.md) | `lean4` | `community` | 122 | `tactics-meta-infrastructure` | `9b64b7fc6a` |
 | [`carlok/curve-symmetry-lean`](../by-repo/carlok__curve-symmetry-lean.md) | `lean4` | `curated` | 116 | `tactics-meta-infrastructure` | `db4ff5392d` |
 | [`sfmqrb/lean-verifications-weighted-k-server`](../by-repo/sfmqrb__lean-verifications-weighted-k-server.md) | `lean4` | `community` | 111 | `formalized-papers-general` | `b09304e28c` |
