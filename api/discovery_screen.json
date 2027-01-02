@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2027-01-02T07:37:32Z",
-  "reference_count": 3712,
+  "checked_at_utc": "2027-01-02T08:47:55Z",
+  "reference_count": 3907,
   "repositories": [
     {
       "full_name": "12fn/open-math-progress",
@@ -336,6 +336,26 @@
       "relation": "subset_mirror"
     },
     {
+      "full_name": "Dengnifer/MIPStarRE-QPBT-bak",
+      "head_sha": "216ac44e200270b336fd30a1065887ae60698d91",
+      "status": "review_overlap",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": null,
+      "formal_files": 755,
+      "distinct_files": 755,
+      "source_files": 755,
+      "overlaps": "LionSR/MIPStarRE",
+      "reference_sha": "65d8ac80c08f3f87361bac45b1e9f4ea2871b7bf",
+      "estimated_jaccard": 0.382353,
+      "estimated_containment": 0.866667,
+      "relation": "superset_aggregator",
+      "contains_repos": [
+        "LionSR/MIPStarRE"
+      ],
+      "contains_count": 1
+    },
+    {
       "full_name": "Dicklesworthstone/franken_lean",
       "head_sha": "30008a56323ef7cd138ce4d291ec86d2920cfc46",
       "status": "review_overlap",
@@ -348,17 +368,6 @@
       "overlaps": "qinz1yang/PaperLean",
       "reference_sha": "3caabda9c243239e2ca9bf11e0e8e7df777da2f4",
       "estimated_jaccard": 0.90625
-    },
-    {
-      "full_name": "DomTheDeveloper/math",
-      "head_sha": "eeabab3975d10ab4deab216600a22cd3caae8e27",
-      "status": "below_threshold",
-      "default_branch": "main",
-      "stars": 2,
-      "pushed_at": "2026-12-19T11:51:35Z",
-      "formal_files": 1613,
-      "distinct_files": 1002,
-      "source_files": 988
     },
     {
       "full_name": "FilSid/LeanGeometry",
@@ -405,6 +414,23 @@
       "source_files": 440,
       "duplicate_of": "hassanmunif/GameTheoryLib",
       "reference_sha": "34bc0ebff86f2b7ea28ac00e0a8743282f999d3e"
+    },
+    {
+      "full_name": "Haruhiyuki/superpermutations-preimage-chain-lower-bounds",
+      "head_sha": "8474c74a15fa59b8ce55bcf6bceaaa23b9a3dca8",
+      "status": "review_overlap",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": null,
+      "formal_files": 79,
+      "distinct_files": 79,
+      "source_files": 79,
+      "overlaps": "jhalfar/superpermutation-almanac-lean",
+      "subset_of": "jhalfar/superpermutation-almanac-lean",
+      "reference_sha": "bbced84acb02637ae1cca7e4653c165fa23a80b8",
+      "estimated_jaccard": 0.109375,
+      "estimated_containment": 1.0,
+      "relation": "subset_mirror"
     },
     {
       "full_name": "HuggingMath/TheoremOS",
@@ -641,11 +667,11 @@
       "formal_files": 870,
       "distinct_files": 870,
       "source_files": 870,
-      "overlaps": "OurGoldbachProofs/fi-prime-plus-p6",
-      "subset_of": "OurGoldbachProofs/fi-prime-plus-p6",
-      "reference_sha": "a12943ee69820f720a0f977bab0fc35298652552",
-      "estimated_jaccard": 0.585714,
-      "estimated_containment": 0.87234,
+      "overlaps": "OurGoldbachProofs/anon-manuscript",
+      "subset_of": "OurGoldbachProofs/anon-manuscript",
+      "reference_sha": "d21b2fa3b713c3ec41863b443ce709b399e94cae",
+      "estimated_jaccard": 0.070621,
+      "estimated_containment": 0.877193,
       "relation": "subset_mirror"
     },
     {
@@ -848,17 +874,6 @@
         "Sinity/square-free-large-lists"
       ],
       "contains_count": 2
-    },
-    {
-      "full_name": "StochasticHeatEquation/geometric-criterion-for-pathwise-uniqueness-lean",
-      "head_sha": "e7049453d38c9742b40e3bb42809e569a3979c12",
-      "status": "admitted",
-      "default_branch": "main",
-      "stars": 0,
-      "pushed_at": "2027-01-02T00:11:04Z",
-      "formal_files": 17465,
-      "distinct_files": 17465,
-      "source_files": 17465
     },
     {
       "full_name": "Stratum-Research-Group/0.LeanMathlibs_proofed",
@@ -1128,14 +1143,14 @@
     },
     {
       "full_name": "agenticsnz/unsorry",
-      "head_sha": "e39b37df53d61663e757e9d06f71c8b1fbf92184",
+      "head_sha": "a9a5333e0705bf518e1bcc56024871bb77bccfa2",
       "status": "review_overlap",
       "default_branch": "main",
       "stars": 54,
       "pushed_at": "2027-01-01T20:00:46Z",
-      "formal_files": 11331,
-      "distinct_files": 10550,
-      "source_files": 10550,
+      "formal_files": 11334,
+      "distinct_files": 10553,
+      "source_files": 10553,
       "overlaps": "eureka-aii/eureka",
       "reference_sha": "dd28768083f264b0ff5114ecdf420323be1bc14d",
       "estimated_jaccard": 0.969697,
@@ -1602,6 +1617,23 @@
       "source_files": 366
     },
     {
+      "full_name": "corun1024/4ct_kernel_arena_benchmark",
+      "head_sha": "acddf96e877a72d32ace184d4865d9f05d3478ba",
+      "status": "review_overlap",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": null,
+      "formal_files": 53,
+      "distinct_files": 53,
+      "source_files": 53,
+      "overlaps": "corun1024/4ct",
+      "subset_of": "corun1024/4ct",
+      "reference_sha": "3db71e0a786a1f19be04c5266fe3d06fed216885",
+      "estimated_jaccard": 0.092308,
+      "estimated_containment": 0.857143,
+      "relation": "subset_mirror"
+    },
+    {
       "full_name": "cschesch/granular-fluctuations",
       "head_sha": "9382e73d1730afd97f7c9c891ed26bde5dabff73",
       "status": "below_threshold",
@@ -1695,8 +1727,8 @@
       "source_files": 154,
       "overlaps": "1337isnot1337/solved-conjectures",
       "subset_of": "1337isnot1337/solved-conjectures",
-      "reference_sha": "b0ba12ca7cc7713aacd7ead66a7a022f692a97ed",
-      "estimated_jaccard": 0.010277,
+      "reference_sha": "7154fc12ea372f53dcebf9cea3e651b218b3b4a7",
+      "estimated_jaccard": 0.010215,
       "estimated_containment": 1.0,
       "relation": "subset_mirror"
     },
@@ -1718,14 +1750,14 @@
     },
     {
       "full_name": "dbccpage/omega_codex",
-      "head_sha": "dbbd4d48bd974ecb02325519ae2fb612c8d197ae",
+      "head_sha": "155317c3365dae1b70551eae978f7f2378b6ca65",
       "status": "retained",
       "default_branch": "main",
       "stars": 3,
-      "pushed_at": "2027-01-02T06:47:35Z",
-      "formal_files": 360047,
-      "distinct_files": 353734,
-      "source_files": 323157,
+      "pushed_at": "2027-01-02T07:40:33Z",
+      "formal_files": 360052,
+      "distinct_files": 353744,
+      "source_files": 323151,
       "overlaps": "SamuelSchlesinger/complexitylib-v1",
       "reference_sha": "1d31cd7627ebca5290ae808c15ed74a49d227baa",
       "estimated_jaccard": 0.010334,
@@ -1768,16 +1800,16 @@
     },
     {
       "full_name": "dtq1997/polygon-dissection",
-      "head_sha": "c2715dfa916a081e691cfb643af5ed1421962b4d",
+      "head_sha": "33cdcdacb38e62ad4721799b906c664551a90ded",
       "status": "duplicate",
       "default_branch": "main",
       "stars": 64,
-      "pushed_at": "2027-01-02T06:53:34Z",
+      "pushed_at": "2027-01-02T07:46:35Z",
       "formal_files": 754,
       "distinct_files": 754,
       "source_files": 754,
       "duplicate_of": "dtq1997/regular-polygons-in-four",
-      "reference_sha": "c2715dfa916a081e691cfb643af5ed1421962b4d"
+      "reference_sha": "33cdcdacb38e62ad4721799b906c664551a90ded"
     },
     {
       "full_name": "emanuelelongoni/arche",
@@ -2000,7 +2032,7 @@
       "distinct_files": 8683,
       "source_files": 8649,
       "overlaps": "leanprover/lean4",
-      "reference_sha": "b0a109a97213947ddbff1a49fe18e8f1b3e1a0f2",
+      "reference_sha": "e7db8b76599b351b679d600fad446b052ace6c2a",
       "estimated_jaccard": 0.944144,
       "estimated_containment": 0.983114,
       "relation": "near_duplicate"
@@ -2016,7 +2048,7 @@
       "distinct_files": 8683,
       "source_files": 8649,
       "overlaps": "leanprover/lean4",
-      "reference_sha": "b0a109a97213947ddbff1a49fe18e8f1b3e1a0f2",
+      "reference_sha": "e7db8b76599b351b679d600fad446b052ace6c2a",
       "estimated_jaccard": 0.944144,
       "estimated_containment": 0.983114,
       "relation": "near_duplicate"
@@ -2048,6 +2080,22 @@
       "estimated_jaccard": 0.298851,
       "estimated_containment": 1.0,
       "relation": "subset_mirror"
+    },
+    {
+      "full_name": "grenewode/LeanServer",
+      "head_sha": "9dfee1c7bc10d6ef50b1adf7cc947fc3b96a08ad",
+      "status": "review_overlap",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": null,
+      "formal_files": 108,
+      "distinct_files": 108,
+      "source_files": 108,
+      "overlaps": "AfonsoBitoque/LeanServer",
+      "reference_sha": "24b916aaa6ae4a20732536494904d0699fac7ec7",
+      "estimated_jaccard": 0.953846,
+      "estimated_containment": 0.984127,
+      "relation": "near_duplicate"
     },
     {
       "full_name": "h-lu/adaptive-control-minimax-state-peaks",
@@ -2143,18 +2191,15 @@
     {
       "full_name": "hilbert6/hilbert6",
       "head_sha": "8a3396e2fcebfd6677b6207e26b6f53908452030",
-      "status": "review_overlap",
+      "status": "duplicate",
       "default_branch": "main",
       "stars": 5,
-      "pushed_at": "2027-01-02T06:48:36Z",
+      "pushed_at": "2027-01-02T07:33:11Z",
       "formal_files": 213,
       "distinct_files": 213,
       "source_files": 213,
-      "overlaps": "physicslib/physicslib4",
-      "reference_sha": "fdf3577ed2453064600f69196f7cf72b56b3941f",
-      "estimated_jaccard": 0.984375,
-      "estimated_containment": 1.0,
-      "relation": "near_duplicate"
+      "duplicate_of": "physicslib/physicslib4",
+      "reference_sha": "8a3396e2fcebfd6677b6207e26b6f53908452030"
     },
     {
       "full_name": "hironaka-iori/Snake-in-the-box-in-9",
@@ -2166,7 +2211,7 @@
       "formal_files": 27952,
       "distinct_files": 27025,
       "source_files": 27025,
-      "failed_rechecks": 60
+      "failed_rechecks": 61
     },
     {
       "full_name": "hongxiangharry/mertens-lean-rh",
@@ -2460,13 +2505,13 @@
     },
     {
       "full_name": "latticedefect/rh-lean",
-      "head_sha": "d8b4d619b39040190d5383864551e105842767c6",
+      "head_sha": "5e358c18138ed2c778f2a6f75176c69c367fd74a",
       "status": "retained",
       "default_branch": "main",
       "stars": 7,
-      "pushed_at": "2027-01-02T06:51:27Z",
-      "formal_files": 138550,
-      "distinct_files": 123254,
+      "pushed_at": "2027-01-02T07:59:22Z",
+      "formal_files": 138583,
+      "distinct_files": 123287,
       "source_files": 104682,
       "overlaps": "yang-mills-group/OpenAI-YM-20261028",
       "reference_sha": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
@@ -2482,18 +2527,18 @@
     },
     {
       "full_name": "latticedefect/unified-field-lean",
-      "head_sha": "dbeb7666ac3f2d54b83531554b97ee365b12b813",
+      "head_sha": "411a168856b8b9af95156e6d49a8a0d8d2bd85ca",
       "status": "review_overlap",
       "default_branch": "main",
       "stars": 7,
-      "pushed_at": "2027-01-02T06:51:27Z",
-      "formal_files": 138554,
-      "distinct_files": 123258,
+      "pushed_at": "2027-01-02T07:42:15Z",
+      "formal_files": 138584,
+      "distinct_files": 123288,
       "source_files": 104682,
       "overlaps": "latticedefect/rh-lean",
-      "reference_sha": "d8b4d619b39040190d5383864551e105842767c6",
+      "reference_sha": "5e358c18138ed2c778f2a6f75176c69c367fd74a",
       "estimated_jaccard": 0.999744,
-      "estimated_containment": 1.0,
+      "estimated_containment": 0.999872,
       "relation": "near_duplicate"
     },
     {
@@ -2547,14 +2592,14 @@
       "source_files": 8485,
       "overlaps": "leanprover/lean4",
       "subset_of": "leanprover/lean4",
-      "reference_sha": "b0a109a97213947ddbff1a49fe18e8f1b3e1a0f2",
+      "reference_sha": "e7db8b76599b351b679d600fad446b052ace6c2a",
       "estimated_jaccard": 0.721417,
       "estimated_containment": 0.856597,
       "relation": "subset_mirror"
     },
     {
       "full_name": "leanprover/downstream-lean4",
-      "head_sha": "2877897e5aa60c24c3ed4b1eabfe7119a0c424ec",
+      "head_sha": "4ca5df610fd75efe5c5de258274aa463a2113f0a",
       "status": "retained",
       "default_branch": "master",
       "stars": 7,
@@ -2563,7 +2608,7 @@
       "distinct_files": 12502,
       "source_files": 3575,
       "overlaps": "leanprover-community/mathlib4",
-      "reference_sha": "d398ba78e05ff0a74c79e701c563e6d7759ec818",
+      "reference_sha": "3128ace93189209a0453dcb5c45561d9488aa199",
       "estimated_jaccard": 0.690952,
       "estimated_containment": 0.945338,
       "relation": "superset_aggregator",
@@ -2596,17 +2641,6 @@
       "estimated_jaccard": 0.1875,
       "estimated_containment": 1.0,
       "relation": "subset_mirror"
-    },
-    {
-      "full_name": "levkropp/peanlib",
-      "head_sha": "52b95513f07e475f97c38bea08b22de4ac94c946",
-      "status": "admitted",
-      "default_branch": "main",
-      "stars": 0,
-      "pushed_at": "2027-01-02T06:13:22Z",
-      "formal_files": 31584,
-      "distinct_files": 19179,
-      "source_files": 19179
     },
     {
       "full_name": "lfglabs-dev/lean-ui",
@@ -2782,6 +2816,23 @@
       "estimated_jaccard": 0.984375,
       "estimated_containment": 1.0,
       "relation": "near_duplicate"
+    },
+    {
+      "full_name": "mattrobball/hironaka",
+      "head_sha": "22767d723d29a8dfd7a43d3dafdaa732a17d75e9",
+      "status": "review_overlap",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": null,
+      "formal_files": 1737,
+      "distinct_files": 1737,
+      "source_files": 1737,
+      "overlaps": "resolutionorg/hironaka",
+      "subset_of": "resolutionorg/hironaka",
+      "reference_sha": "044d89c9455859446fc5e986667319f910e15f4b",
+      "estimated_jaccard": 0.736111,
+      "estimated_containment": 0.868852,
+      "relation": "subset_mirror"
     },
     {
       "full_name": "max-otc/crx-erdos-137",
@@ -3021,16 +3072,16 @@
     },
     {
       "full_name": "momota1029/yuami",
-      "head_sha": "41bf56bc229cbcb725224fefa577c42804ecad73",
+      "head_sha": "0a496c64acbeb97dd8494bc13abea3a288f6658b",
       "status": "duplicate",
       "default_branch": "main",
       "stars": 7,
-      "pushed_at": "2027-01-02T06:43:02Z",
-      "formal_files": 3889,
-      "distinct_files": 3889,
-      "source_files": 3889,
+      "pushed_at": "2027-01-02T07:35:56Z",
+      "formal_files": 3892,
+      "distinct_files": 3892,
+      "source_files": 3892,
       "duplicate_of": "momota1029/yulang",
-      "reference_sha": "41bf56bc229cbcb725224fefa577c42804ecad73"
+      "reference_sha": "0a496c64acbeb97dd8494bc13abea3a288f6658b"
     },
     {
       "full_name": "mrklwk/zeta-zero-density-lean",
@@ -3189,11 +3240,11 @@
     },
     {
       "full_name": "nicholaskouns-create/Identity",
-      "head_sha": "96f1df8917775ba163048df7562d77381ca9edda",
+      "head_sha": "0c3c22f7e880ce1669b5d5c1afd2e9f4d73b87dd",
       "status": "retained",
       "default_branch": "main",
       "stars": 2,
-      "pushed_at": "2027-01-02T06:44:58Z",
+      "pushed_at": "2027-01-02T07:44:32Z",
       "formal_files": 646,
       "distinct_files": 641,
       "source_files": 340,
@@ -3419,6 +3470,23 @@
       "reference_sha": "da04b4749fd5b1adf4e11181d6dd1d6953795193"
     },
     {
+      "full_name": "runtimeverification/rust-to-lean",
+      "head_sha": "da1836e62a1266fcf67dfc6b6240658e955e370d",
+      "status": "review_overlap",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": null,
+      "formal_files": 71,
+      "distinct_files": 67,
+      "source_files": 67,
+      "overlaps": "Verified-zkEVM/rust-lean",
+      "subset_of": "Verified-zkEVM/rust-lean",
+      "reference_sha": "49a83d2a231c24f8a26a694ca2badaa36fb3914d",
+      "estimated_jaccard": 0.78125,
+      "estimated_containment": 1.0,
+      "relation": "subset_mirror"
+    },
+    {
       "full_name": "ryzfsu/abc-log-bound-two-ninths",
       "head_sha": "d8986fe178d427ed4efe01ff7887ffb5fd2793a6",
       "status": "retained",
@@ -3484,6 +3552,19 @@
       "estimated_jaccard": 0.681416,
       "estimated_containment": 0.855556,
       "relation": "subset_mirror"
+    },
+    {
+      "full_name": "shengtongz/lovasz-opus",
+      "head_sha": "ee0085ddec79996279c7b52044659032e5cf8431",
+      "status": "duplicate",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": null,
+      "formal_files": 52,
+      "distinct_files": 52,
+      "source_files": 52,
+      "duplicate_of": "ShengtongZhang-alt/lovasz-opus",
+      "reference_sha": "ee0085ddec79996279c7b52044659032e5cf8431"
     },
     {
       "full_name": "signal-y-observatory/affinity-affine-mapper",
@@ -3697,12 +3778,29 @@
       "status": "duplicate",
       "default_branch": "main",
       "stars": 26,
-      "pushed_at": "2027-01-02T06:55:55Z",
+      "pushed_at": "2027-01-02T07:12:09Z",
       "formal_files": 969,
       "distinct_files": 969,
       "source_files": 969,
       "duplicate_of": "hatter6822/seLe4n",
       "reference_sha": "1475114be4d0242f3bc998057556d9d02bd25635"
+    },
+    {
+      "full_name": "taeyool/lean-flag-algebras-release",
+      "head_sha": "439d3e64e02ff044a5e8b2b01937f8d7f36c84b6",
+      "status": "review_overlap",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": null,
+      "formal_files": 199,
+      "distinct_files": 199,
+      "source_files": 199,
+      "overlaps": "taeyool/lean-flag-algebras",
+      "subset_of": "taeyool/lean-flag-algebras",
+      "reference_sha": "f082aeb3a823f2bf2b9e5ee0acbd1e2a48d6b1ba",
+      "estimated_jaccard": 0.523077,
+      "estimated_containment": 0.971429,
+      "relation": "subset_mirror"
     },
     {
       "full_name": "takkyu2/mott-winding-lean",
@@ -3821,7 +3919,7 @@
     },
     {
       "full_name": "userfypp/loose-ends",
-      "head_sha": "0d4a3524d95f2a79dde16b24dc7e377ac6a4f8f4",
+      "head_sha": "f534eeb6c5f53ccdb2baf2025736e45b8a61b230",
       "status": "duplicate",
       "default_branch": "main",
       "stars": 0,
@@ -3830,7 +3928,7 @@
       "distinct_files": 2741,
       "source_files": 2741,
       "duplicate_of": "73is37backwards/loose-ends",
-      "reference_sha": "0d4a3524d95f2a79dde16b24dc7e377ac6a4f8f4"
+      "reference_sha": "f534eeb6c5f53ccdb2baf2025736e45b8a61b230"
     },
     {
       "full_name": "verse-lab/lace",
