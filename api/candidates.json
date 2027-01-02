@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2027-01-02T06:48:19Z",
+  "checked_at_utc": "2027-01-02T07:44:26Z",
   "lookback_days": 14,
   "candidate_count": 69,
   "candidates": [
@@ -217,11 +217,38 @@
       "html_url": "https://github.com/latticedefect/unified-field-lean",
       "stars": 7,
       "default_branch": "main",
-      "pushed_at": "2027-01-02T06:43:28Z",
+      "pushed_at": "2027-01-02T07:36:22Z",
       "description": "Toward one theory of number theory and physics in kernel-checked Lean 4: RH and GRH (ported proofs, standard axioms), quantum gravity near a singularity, and the Yang–Mills mass gap",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "e551291b1a6e8bf6ae4545a83cb45c7ae758b52b"
+      "head_sha": "2b497faaf58d4ef12ac80ea1e1932b1ce4ae9289"
+    },
+    {
+      "full_name": "hilbert6/hilbert6",
+      "html_url": "https://github.com/hilbert6/hilbert6",
+      "default_branch": "main",
+      "stars": 5,
+      "pushed_at": "2027-01-02T06:48:36Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "hilbert6/hilbert6",
+        "head_sha": "8a3396e2fcebfd6677b6207e26b6f53908452030",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 5,
+        "pushed_at": "2027-01-02T06:48:36Z",
+        "formal_files": 213,
+        "distinct_files": 213,
+        "source_files": 213,
+        "overlaps": "physicslib/physicslib4",
+        "reference_sha": "fdf3577ed2453064600f69196f7cf72b56b3941f",
+        "estimated_jaccard": 0.984375,
+        "estimated_containment": 1.0,
+        "relation": "near_duplicate"
+      },
+      "head_sha": "8a3396e2fcebfd6677b6207e26b6f53908452030"
     },
     {
       "full_name": "leanprover/hex-graph-iso",
@@ -1712,11 +1739,11 @@
       "html_url": "https://github.com/theblobinc/Witness-State-Theory",
       "default_branch": "main",
       "stars": 0,
-      "pushed_at": "2027-01-02T06:01:16Z",
+      "pushed_at": "2027-01-02T07:00:19Z",
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
-      "head_sha": "5e3126288dc3149f15c09ec051da5a85865a4fa4"
+      "head_sha": "8125e0c0f560c980a891ebeaea9e7876780f3082"
     }
   ]
 }
