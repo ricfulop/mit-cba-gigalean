@@ -1,28 +1,28 @@
 {
-  "generated_at_utc": "2027-01-02T07:44:26Z",
+  "generated_at_utc": "2027-01-02T08:54:45Z",
   "snapshot_date": "2027-01-02",
-  "total_lean4_repos": 8059,
-  "total_lean4_files": 13633656,
+  "total_lean4_repos": 8522,
+  "total_lean4_files": 14266344,
   "exact_git_repos_count": 47,
   "exact_git_files_covered": 6691442,
-  "exact_git_coverage_pct": 49.1,
+  "exact_git_coverage_pct": 46.9,
   "summary_metrics": {
-    "growth_2022_to_now_x": 606.0,
-    "growth_2026_ytd_x": 47.5,
+    "growth_2022_to_now_x": 634.1,
+    "growth_2026_ytd_x": 49.7,
     "cagr_2022_to_2026_jan_pct": 89.0,
-    "added_since_2026_09_01": 12653963,
+    "added_since_2026_09_01": 13286651,
     "days_since_2026_09_01": 123,
-    "added_since_2026_11_01": 10752907,
-    "added_since_2026_12_01": 8720178,
-    "doubling_time_30d_days": 22.0,
-    "doubling_time_14d_days": 26.9,
-    "q4_2026_doubling_time_days": 28.3,
-    "sep_2026_doubling_time_days": 32.4,
-    "repos_added_in_2026": 6620,
+    "added_since_2026_11_01": 11385595,
+    "added_since_2026_12_01": 9352866,
+    "doubling_time_30d_days": 21.0,
+    "doubling_time_14d_days": 23.9,
+    "q4_2026_doubling_time_days": 27.7,
+    "sep_2026_doubling_time_days": 31.8,
+    "repos_added_in_2026": 7083,
     "cohort_shares_pct": {
-      "frontier": 16.2,
-      "papers": 1.9,
-      "community": 81.5,
+      "frontier": 15.5,
+      "papers": 1.8,
+      "community": 82.3,
       "core": 0.4
     }
   },
@@ -128,11 +128,11 @@
     },
     {
       "date": "2027-01-02",
-      "total_files": 13633656,
-      "repo_count": 8059,
-      "core": 52463,
-      "community": 11113900,
-      "frontier": 2208509,
+      "total_files": 14266344,
+      "repo_count": 8522,
+      "core": 52535,
+      "community": 11745080,
+      "frontier": 2209945,
       "papers": 258784
     }
   ],
@@ -157,7 +157,7 @@
     },
     {
       "repo": "dbccpage/omega_codex",
-      "formal_files": 360047,
+      "formal_files": 360052,
       "launch_date": "2026-10-31",
       "cohort": "community",
       "primary_domain": "tactics-meta-infrastructure",
@@ -179,7 +179,7 @@
       "launch_date": "2026-10-06",
       "cohort": "frontier",
       "primary_domain": "tactics-meta-infrastructure",
-      "stars": 23026,
+      "stars": 23034,
       "exact_git_history": true
     },
     {
@@ -1167,11 +1167,11 @@
     },
     {
       "date": "2027-01-02",
-      "total_files": 13633656,
-      "repo_count": 8059,
-      "core": 52463,
-      "community": 11113900,
-      "frontier": 2208509,
+      "total_files": 14266344,
+      "repo_count": 8522,
+      "core": 52535,
+      "community": 11745080,
+      "frontier": 2209945,
       "papers": 258784
     }
   ]
