@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `98a0ad9ff55507fdc4b17338527d491fd404196e`
 - **Formal Proof Files:** `3,907` (out of `9,095` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hongseok-yang__neural-combinatorics.jsonl.gz` (37.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `222.50 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-12-21T10:24:56Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

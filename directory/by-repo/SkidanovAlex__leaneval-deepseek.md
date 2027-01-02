@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `896822d055dbaee35de1ca04cf46c2bf203000c9`
 - **Formal Proof Files:** `107,041` (out of `107,138` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SkidanovAlex__leaneval-deepseek__part01.jsonl.gz`, `index/repos/SkidanovAlex__leaneval-deepseek__part02.jsonl.gz`, `index/repos/SkidanovAlex__leaneval-deepseek__part03.jsonl.gz`, `index/repos/SkidanovAlex__leaneval-deepseek__part04.jsonl.gz`, `index/repos/SkidanovAlex__leaneval-deepseek__part05.jsonl.gz` (1.57 MB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `278.11 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-11-25T14:30:38Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

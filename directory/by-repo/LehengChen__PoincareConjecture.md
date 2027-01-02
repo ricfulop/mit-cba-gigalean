@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `60de1a94ca7038d04ed123b490a3229f8aa5fa75`
 - **Formal Proof Files:** `27,240` (out of `27,248` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LehengChen__PoincareConjecture__part01.jsonl.gz`, `index/repos/LehengChen__PoincareConjecture__part02.jsonl.gz` (341.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `49.71 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-09-28T01:19:34Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

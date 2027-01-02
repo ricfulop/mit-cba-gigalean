@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6e92a44edd9e089e7ba9ad72da6ea8d619181720`
 - **Formal Proof Files:** `66,213` (out of `74,355` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Sapientropic__H0mework__part01.jsonl.gz`, `index/repos/Sapientropic__H0mework__part02.jsonl.gz`, `index/repos/Sapientropic__H0mework__part03.jsonl.gz` (818.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.18 GB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-11-17T15:06:59Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

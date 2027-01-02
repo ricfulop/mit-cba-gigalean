@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `716bf8f167565e3b850f5827e29be7f9bdf0a0cc`
 - **Formal Proof Files:** `6,273` (out of `6,436` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LogicEnj__lean4_verification_pipeline.jsonl.gz` (76.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.17.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `19.31 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.17.0-rc1` | **Last Pushed:** `2026-02-16T11:24:42Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

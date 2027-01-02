@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `33a4da360f3c1953f619c7d5d9495530aa6ed481`
+- **Pinned Commit (`main`):** `024b7365d77682009e0d4639204f77c8b015ab0a`
 - **Formal Proof Files:** `2,366` (out of `6,639` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/supermaxlol__Lean-verified-equilibrium-existence-for-interest-free-ownership-economies.jsonl.gz` (34.0 KB)
-- **Upstream Git Size:** `168.85 MB` | **Stars:** `2` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T08:58:07Z`
+- **Upstream Git Size:** `175.86 MB` | **Stars:** `2` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T11:59:01Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -60,21 +60,21 @@ python3 scripts/gigalean.py fetch supermaxlol/Lean-verified-equilibrium-existenc
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`formal/CompleteLoopGroupExit.lean`](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies/blob/33a4da360f3c1953f619c7d5d9495530aa6ed481/formal/CompleteLoopGroupExit.lean)
-- `algebra`: [`formal/CoreGroupsPlan.lean`](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies/blob/33a4da360f3c1953f619c7d5d9495530aa6ed481/formal/CoreGroupsPlan.lean)
-- `algebra`: [`formal/RadiiPolynomialCertifiedGE.lean`](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies/blob/33a4da360f3c1953f619c7d5d9495530aa6ed481/formal/RadiiPolynomialCertifiedGE.lean)
-- `algebraic-geometry`: [`formal/CommitmentSchemeAbstraction1890.lean`](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies/blob/33a4da360f3c1953f619c7d5d9495530aa6ed481/formal/CommitmentSchemeAbstraction1890.lean)
-- `analysis`: [`formal/AsymptoticStability.lean`](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies/blob/33a4da360f3c1953f619c7d5d9495530aa6ed481/formal/AsymptoticStability.lean)
-- `analysis`: [`formal/ComputeOperatorEntryExit.lean`](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies/blob/33a4da360f3c1953f619c7d5d9495530aa6ed481/formal/ComputeOperatorEntryExit.lean)
-- `analysis`: [`formal/DynamicOperatorMarketClearing.lean`](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies/blob/33a4da360f3c1953f619c7d5d9495530aa6ed481/formal/DynamicOperatorMarketClearing.lean)
-- `combinatorics`: [`drafts-1417-1616/teer/1541_OwnershipLiabilityAndRiskIncidence.lean`](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies/blob/33a4da360f3c1953f619c7d5d9495530aa6ed481/drafts-1417-1616/teer/1541_OwnershipLiabilityAndRiskIncidence.lean)
-- `combinatorics`: [`formal/ComputeLossIncidence.lean`](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies/blob/33a4da360f3c1953f619c7d5d9495530aa6ed481/formal/ComputeLossIncidence.lean)
-- `combinatorics`: [`formal/DistributionalIncidenceAndLossAllocation.lean`](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies/blob/33a4da360f3c1953f619c7d5d9495530aa6ed481/formal/DistributionalIncidenceAndLossAllocation.lean)
-- `computer-science-verification`: [`drafts-1417-1616/formula/1508_IntelligenceCompression.lean`](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies/blob/33a4da360f3c1953f619c7d5d9495530aa6ed481/drafts-1417-1616/formula/1508_IntelligenceCompression.lean)
-- `computer-science-verification`: [`formal/EmpiricalProtocolGate.lean`](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies/blob/33a4da360f3c1953f619c7d5d9495530aa6ed481/formal/EmpiricalProtocolGate.lean)
-- `computer-science-verification`: [`formal/IntelligenceCompression.lean`](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies/blob/33a4da360f3c1953f619c7d5d9495530aa6ed481/formal/IntelligenceCompression.lean)
-- `geometry-topology`: [`formal/CoreAnyCurvature.lean`](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies/blob/33a4da360f3c1953f619c7d5d9495530aa6ed481/formal/CoreAnyCurvature.lean)
-- `geometry-topology`: [`formal/FundamentalClaimValuation.lean`](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies/blob/33a4da360f3c1953f619c7d5d9495530aa6ed481/formal/FundamentalClaimValuation.lean)
-- `hardware-circuits-zk`: [`formal/HardwareObsolescenceShocks.lean`](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies/blob/33a4da360f3c1953f619c7d5d9495530aa6ed481/formal/HardwareObsolescenceShocks.lean)
-- `information-game-theory`: [`GEOverlap.lean`](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies/blob/33a4da360f3c1953f619c7d5d9495530aa6ed481/GEOverlap.lean)
-- `information-game-theory`: [`drafts-1417-1616/formula/1467_CanonicalFormulaState.lean`](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies/blob/33a4da360f3c1953f619c7d5d9495530aa6ed481/drafts-1417-1616/formula/1467_CanonicalFormulaState.lean)
+- `algebra`: [`formal/CompleteLoopGroupExit.lean`](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies/blob/024b7365d77682009e0d4639204f77c8b015ab0a/formal/CompleteLoopGroupExit.lean)
+- `algebra`: [`formal/CoreGroupsPlan.lean`](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies/blob/024b7365d77682009e0d4639204f77c8b015ab0a/formal/CoreGroupsPlan.lean)
+- `algebra`: [`formal/RadiiPolynomialCertifiedGE.lean`](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies/blob/024b7365d77682009e0d4639204f77c8b015ab0a/formal/RadiiPolynomialCertifiedGE.lean)
+- `algebraic-geometry`: [`formal/CommitmentSchemeAbstraction1890.lean`](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies/blob/024b7365d77682009e0d4639204f77c8b015ab0a/formal/CommitmentSchemeAbstraction1890.lean)
+- `analysis`: [`formal/AsymptoticStability.lean`](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies/blob/024b7365d77682009e0d4639204f77c8b015ab0a/formal/AsymptoticStability.lean)
+- `analysis`: [`formal/ComputeOperatorEntryExit.lean`](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies/blob/024b7365d77682009e0d4639204f77c8b015ab0a/formal/ComputeOperatorEntryExit.lean)
+- `analysis`: [`formal/DynamicOperatorMarketClearing.lean`](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies/blob/024b7365d77682009e0d4639204f77c8b015ab0a/formal/DynamicOperatorMarketClearing.lean)
+- `combinatorics`: [`drafts-1417-1616/teer/1541_OwnershipLiabilityAndRiskIncidence.lean`](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies/blob/024b7365d77682009e0d4639204f77c8b015ab0a/drafts-1417-1616/teer/1541_OwnershipLiabilityAndRiskIncidence.lean)
+- `combinatorics`: [`formal/ComputeLossIncidence.lean`](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies/blob/024b7365d77682009e0d4639204f77c8b015ab0a/formal/ComputeLossIncidence.lean)
+- `combinatorics`: [`formal/DistributionalIncidenceAndLossAllocation.lean`](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies/blob/024b7365d77682009e0d4639204f77c8b015ab0a/formal/DistributionalIncidenceAndLossAllocation.lean)
+- `computer-science-verification`: [`drafts-1417-1616/formula/1508_IntelligenceCompression.lean`](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies/blob/024b7365d77682009e0d4639204f77c8b015ab0a/drafts-1417-1616/formula/1508_IntelligenceCompression.lean)
+- `computer-science-verification`: [`formal/EmpiricalProtocolGate.lean`](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies/blob/024b7365d77682009e0d4639204f77c8b015ab0a/formal/EmpiricalProtocolGate.lean)
+- `computer-science-verification`: [`formal/IntelligenceCompression.lean`](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies/blob/024b7365d77682009e0d4639204f77c8b015ab0a/formal/IntelligenceCompression.lean)
+- `geometry-topology`: [`formal/CoreAnyCurvature.lean`](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies/blob/024b7365d77682009e0d4639204f77c8b015ab0a/formal/CoreAnyCurvature.lean)
+- `geometry-topology`: [`formal/FundamentalClaimValuation.lean`](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies/blob/024b7365d77682009e0d4639204f77c8b015ab0a/formal/FundamentalClaimValuation.lean)
+- `hardware-circuits-zk`: [`formal/HardwareObsolescenceShocks.lean`](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies/blob/024b7365d77682009e0d4639204f77c8b015ab0a/formal/HardwareObsolescenceShocks.lean)
+- `information-game-theory`: [`GEOverlap.lean`](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies/blob/024b7365d77682009e0d4639204f77c8b015ab0a/GEOverlap.lean)
+- `information-game-theory`: [`drafts-1417-1616/formula/1467_CanonicalFormulaState.lean`](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies/blob/024b7365d77682009e0d4639204f77c8b015ab0a/drafts-1417-1616/formula/1467_CanonicalFormulaState.lean)

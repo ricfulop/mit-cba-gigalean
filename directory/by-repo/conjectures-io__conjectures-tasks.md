@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f5dab9b843c460bf946e0ec7b0e6ad2f2f739eb8`
 - **Formal Proof Files:** `2,357` (out of `18,127` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/conjectures-io__conjectures-tasks.jsonl.gz` (45.5 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `17.75 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-25T02:28:18Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

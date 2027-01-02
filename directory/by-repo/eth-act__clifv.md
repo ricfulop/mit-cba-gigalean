@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9abc86760f2f088c8c093597cd8257a1ee1ead50`
 - **Formal Proof Files:** `6,768` (out of `8,142` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/eth-act__clifv.jsonl.gz` (58.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `5.94 GB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-08T23:35:36Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

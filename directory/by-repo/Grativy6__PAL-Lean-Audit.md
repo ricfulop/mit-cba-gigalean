@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `421a01dff3bc001271205942cf6a140dfdc8bdce`
 - **Formal Proof Files:** `1,093` (out of `2,635` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Grativy6__PAL-Lean-Audit.jsonl.gz` (15.4 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `8.74 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.1` | **Last Pushed:** `2026-12-22T11:20:34Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

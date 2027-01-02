@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d5ffad4d554b83a7eafce8a2eb6c221f8d1e91f1`
 - **Formal Proof Files:** `33,991` (out of `101,604` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Sequential-Intelligence-Lab__MathlibLemma__part01.jsonl.gz`, `index/repos/Sequential-Intelligence-Lab__MathlibLemma__part02.jsonl.gz` (306.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.25.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `36.51 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.25.0-rc2` | **Last Pushed:** `2026-05-21T12:56:47Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

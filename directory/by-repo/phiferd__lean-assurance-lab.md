@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `76eeac432024e2b0846bca0c66007dd590bd4dff`
 - **Formal Proof Files:** `730` (out of `22,852` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/phiferd__lean-assurance-lab.jsonl.gz` (10.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `201.36 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-18T21:40:21Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
