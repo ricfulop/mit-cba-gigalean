@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `dd81b79f8725e2b9419fe479757acd5c2c424014`
 - **Formal Proof Files:** `2,496` (out of `8,626` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/vrai-lang__vrai.jsonl.gz` (26.6 KB)
-- **Upstream Git Size:** `76.91 MB` | **Stars:** `4` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-01T06:18:21Z`
+- **Upstream Git Size:** `77.07 MB` | **Stars:** `4` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-02T10:01:40Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

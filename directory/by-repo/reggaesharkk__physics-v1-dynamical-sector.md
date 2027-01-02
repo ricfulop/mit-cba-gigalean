@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `be68e4028c3285d66b76d72ad4d5e0afc0e2c4af`
 - **Formal Proof Files:** `4,089` (out of `14,344` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/reggaesharkk__physics-v1-dynamical-sector.jsonl.gz` (52.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `423.10 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-01T08:01:02Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

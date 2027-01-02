@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e457fde9100c9b7226bd4d81af6860f210a531ab`
 - **Formal Proof Files:** `148` (out of `174` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DongzheZheng__Kiraly-Tanigawa-Body-Pin-Rigidity-Conjecture.jsonl.gz` (2.4 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `493.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-09-04T21:13:47Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

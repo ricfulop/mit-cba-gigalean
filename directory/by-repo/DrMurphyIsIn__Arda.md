@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6fa9a1d29c877779fd3657265a20924c8032c026`
 - **Formal Proof Files:** `29,625` (out of `92,738` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DrMurphyIsIn__Arda__part01.jsonl.gz`, `index/repos/DrMurphyIsIn__Arda__part02.jsonl.gz` (289.9 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `72.39 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-11-07T23:09:17Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

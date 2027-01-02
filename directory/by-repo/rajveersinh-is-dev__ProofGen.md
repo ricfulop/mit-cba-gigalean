@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/rajveersinh-is-dev/ProofGen
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b35d4ff6fd80435d00bfc23e99d0bd12ecbc80f4`
+- **Pinned Commit (`main`):** `b1005f9df9d209bd425d291df8755810467c3e1b`
 - **Formal Proof Files:** `1,077` (out of `4,147` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rajveersinh-is-dev__ProofGen.jsonl.gz` (12.9 KB)
-- **Upstream Git Size:** `18.46 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T08:50:36Z`
+- **Upstream Git Size:** `18.48 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T10:00:52Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -53,21 +53,21 @@ python3 scripts/gigalean.py fetch rajveersinh-is-dev/ProofGen --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`ProofGen/Erdos479/Phase174ConductorGroup.lean`](https://github.com/rajveersinh-is-dev/ProofGen/blob/b35d4ff6fd80435d00bfc23e99d0bd12ecbc80f4/ProofGen/Erdos479/Phase174ConductorGroup.lean)
-- `algebra`: [`ProofGen/Erdos479/Phase90IdealCounting.lean`](https://github.com/rajveersinh-is-dev/ProofGen/blob/b35d4ff6fd80435d00bfc23e99d0bd12ecbc80f4/ProofGen/Erdos479/Phase90IdealCounting.lean)
-- `algebraic-geometry`: [`ProofGen/Erdos479/Phase11DivisorSpectrum.lean`](https://github.com/rajveersinh-is-dev/ProofGen/blob/b35d4ff6fd80435d00bfc23e99d0bd12ecbc80f4/ProofGen/Erdos479/Phase11DivisorSpectrum.lean)
-- `analysis`: [`ProofGen/Erdos479/Phase133Hilbert.lean`](https://github.com/rajveersinh-is-dev/ProofGen/blob/b35d4ff6fd80435d00bfc23e99d0bd12ecbc80f4/ProofGen/Erdos479/Phase133Hilbert.lean)
-- `analysis`: [`ProofGen/MO512339/AsymptoticUpperBound.lean`](https://github.com/rajveersinh-is-dev/ProofGen/blob/b35d4ff6fd80435d00bfc23e99d0bd12ecbc80f4/ProofGen/MO512339/AsymptoticUpperBound.lean)
-- `combinatorics`: [`ProofGen/Conjecture199/Conjecture199BipartiteChvatal.lean`](https://github.com/rajveersinh-is-dev/ProofGen/blob/b35d4ff6fd80435d00bfc23e99d0bd12ecbc80f4/ProofGen/Conjecture199/Conjecture199BipartiteChvatal.lean)
-- `combinatorics`: [`ProofGen/Conjecture199/Conjecture199ChvatalErdos.lean`](https://github.com/rajveersinh-is-dev/ProofGen/blob/b35d4ff6fd80435d00bfc23e99d0bd12ecbc80f4/ProofGen/Conjecture199/Conjecture199ChvatalErdos.lean)
-- `combinatorics`: [`ProofGen/Conjecture199/Conjecture199ConeChvatalErdos.lean`](https://github.com/rajveersinh-is-dev/ProofGen/blob/b35d4ff6fd80435d00bfc23e99d0bd12ecbc80f4/ProofGen/Conjecture199/Conjecture199ConeChvatalErdos.lean)
-- `geometry-topology`: [`ProofGen/Erdos479/Phase194XiAffine.lean`](https://github.com/rajveersinh-is-dev/ProofGen/blob/b35d4ff6fd80435d00bfc23e99d0bd12ecbc80f4/ProofGen/Erdos479/Phase194XiAffine.lean)
-- `geometry-topology`: [`ProofGen/Erdos479/Phase234XiChiAffine.lean`](https://github.com/rajveersinh-is-dev/ProofGen/blob/b35d4ff6fd80435d00bfc23e99d0bd12ecbc80f4/ProofGen/Erdos479/Phase234XiChiAffine.lean)
-- `linear-representation`: [`ProofGen/MiraAlbanes/TensorDerivative.lean`](https://github.com/rajveersinh-is-dev/ProofGen/blob/b35d4ff6fd80435d00bfc23e99d0bd12ecbc80f4/ProofGen/MiraAlbanes/TensorDerivative.lean)
-- `number-theory`: [`ProofGen/A109905/PrimeExistence.lean`](https://github.com/rajveersinh-is-dev/ProofGen/blob/b35d4ff6fd80435d00bfc23e99d0bd12ecbc80f4/ProofGen/A109905/PrimeExistence.lean)
-- `number-theory`: [`ProofGen/Conjecture199/Conjecture199BJCompCyclePartition.lean`](https://github.com/rajveersinh-is-dev/ProofGen/blob/b35d4ff6fd80435d00bfc23e99d0bd12ecbc80f4/ProofGen/Conjecture199/Conjecture199BJCompCyclePartition.lean)
-- `number-theory`: [`ProofGen/Conjecture199/Conjecture199BJCompLemma11Prime.lean`](https://github.com/rajveersinh-is-dev/ProofGen/blob/b35d4ff6fd80435d00bfc23e99d0bd12ecbc80f4/ProofGen/Conjecture199/Conjecture199BJCompLemma11Prime.lean)
-- `open-conjectures`: [`ProofGen.lean`](https://github.com/rajveersinh-is-dev/ProofGen/blob/b35d4ff6fd80435d00bfc23e99d0bd12ecbc80f4/ProofGen.lean)
-- `open-conjectures`: [`ProofGen/A006165/Defs.lean`](https://github.com/rajveersinh-is-dev/ProofGen/blob/b35d4ff6fd80435d00bfc23e99d0bd12ecbc80f4/ProofGen/A006165/Defs.lean)
-- `open-conjectures`: [`ProofGen/A006165/Proof.lean`](https://github.com/rajveersinh-is-dev/ProofGen/blob/b35d4ff6fd80435d00bfc23e99d0bd12ecbc80f4/ProofGen/A006165/Proof.lean)
-- `optimization-numerical`: [`ProofGen/Conjecture199/Conjecture199L1Descent.lean`](https://github.com/rajveersinh-is-dev/ProofGen/blob/b35d4ff6fd80435d00bfc23e99d0bd12ecbc80f4/ProofGen/Conjecture199/Conjecture199L1Descent.lean)
+- `algebra`: [`ProofGen/Erdos479/Phase174ConductorGroup.lean`](https://github.com/rajveersinh-is-dev/ProofGen/blob/b1005f9df9d209bd425d291df8755810467c3e1b/ProofGen/Erdos479/Phase174ConductorGroup.lean)
+- `algebra`: [`ProofGen/Erdos479/Phase90IdealCounting.lean`](https://github.com/rajveersinh-is-dev/ProofGen/blob/b1005f9df9d209bd425d291df8755810467c3e1b/ProofGen/Erdos479/Phase90IdealCounting.lean)
+- `algebraic-geometry`: [`ProofGen/Erdos479/Phase11DivisorSpectrum.lean`](https://github.com/rajveersinh-is-dev/ProofGen/blob/b1005f9df9d209bd425d291df8755810467c3e1b/ProofGen/Erdos479/Phase11DivisorSpectrum.lean)
+- `analysis`: [`ProofGen/Erdos479/Phase133Hilbert.lean`](https://github.com/rajveersinh-is-dev/ProofGen/blob/b1005f9df9d209bd425d291df8755810467c3e1b/ProofGen/Erdos479/Phase133Hilbert.lean)
+- `analysis`: [`ProofGen/MO512339/AsymptoticUpperBound.lean`](https://github.com/rajveersinh-is-dev/ProofGen/blob/b1005f9df9d209bd425d291df8755810467c3e1b/ProofGen/MO512339/AsymptoticUpperBound.lean)
+- `combinatorics`: [`ProofGen/Conjecture199/Conjecture199BipartiteChvatal.lean`](https://github.com/rajveersinh-is-dev/ProofGen/blob/b1005f9df9d209bd425d291df8755810467c3e1b/ProofGen/Conjecture199/Conjecture199BipartiteChvatal.lean)
+- `combinatorics`: [`ProofGen/Conjecture199/Conjecture199ChvatalErdos.lean`](https://github.com/rajveersinh-is-dev/ProofGen/blob/b1005f9df9d209bd425d291df8755810467c3e1b/ProofGen/Conjecture199/Conjecture199ChvatalErdos.lean)
+- `combinatorics`: [`ProofGen/Conjecture199/Conjecture199ConeChvatalErdos.lean`](https://github.com/rajveersinh-is-dev/ProofGen/blob/b1005f9df9d209bd425d291df8755810467c3e1b/ProofGen/Conjecture199/Conjecture199ConeChvatalErdos.lean)
+- `geometry-topology`: [`ProofGen/Erdos479/Phase194XiAffine.lean`](https://github.com/rajveersinh-is-dev/ProofGen/blob/b1005f9df9d209bd425d291df8755810467c3e1b/ProofGen/Erdos479/Phase194XiAffine.lean)
+- `geometry-topology`: [`ProofGen/Erdos479/Phase234XiChiAffine.lean`](https://github.com/rajveersinh-is-dev/ProofGen/blob/b1005f9df9d209bd425d291df8755810467c3e1b/ProofGen/Erdos479/Phase234XiChiAffine.lean)
+- `linear-representation`: [`ProofGen/MiraAlbanes/TensorDerivative.lean`](https://github.com/rajveersinh-is-dev/ProofGen/blob/b1005f9df9d209bd425d291df8755810467c3e1b/ProofGen/MiraAlbanes/TensorDerivative.lean)
+- `number-theory`: [`ProofGen/A109905/PrimeExistence.lean`](https://github.com/rajveersinh-is-dev/ProofGen/blob/b1005f9df9d209bd425d291df8755810467c3e1b/ProofGen/A109905/PrimeExistence.lean)
+- `number-theory`: [`ProofGen/Conjecture199/Conjecture199BJCompCyclePartition.lean`](https://github.com/rajveersinh-is-dev/ProofGen/blob/b1005f9df9d209bd425d291df8755810467c3e1b/ProofGen/Conjecture199/Conjecture199BJCompCyclePartition.lean)
+- `number-theory`: [`ProofGen/Conjecture199/Conjecture199BJCompLemma11Prime.lean`](https://github.com/rajveersinh-is-dev/ProofGen/blob/b1005f9df9d209bd425d291df8755810467c3e1b/ProofGen/Conjecture199/Conjecture199BJCompLemma11Prime.lean)
+- `open-conjectures`: [`ProofGen.lean`](https://github.com/rajveersinh-is-dev/ProofGen/blob/b1005f9df9d209bd425d291df8755810467c3e1b/ProofGen.lean)
+- `open-conjectures`: [`ProofGen/A006165/Defs.lean`](https://github.com/rajveersinh-is-dev/ProofGen/blob/b1005f9df9d209bd425d291df8755810467c3e1b/ProofGen/A006165/Defs.lean)
+- `open-conjectures`: [`ProofGen/A006165/Proof.lean`](https://github.com/rajveersinh-is-dev/ProofGen/blob/b1005f9df9d209bd425d291df8755810467c3e1b/ProofGen/A006165/Proof.lean)
+- `optimization-numerical`: [`ProofGen/Conjecture199/Conjecture199L1Descent.lean`](https://github.com/rajveersinh-is-dev/ProofGen/blob/b1005f9df9d209bd425d291df8755810467c3e1b/ProofGen/Conjecture199/Conjecture199L1Descent.lean)

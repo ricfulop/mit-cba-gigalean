@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `4,128` (out of `5,937` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SwayStar123__Tensor-Engine.jsonl.gz` (44.0 KB)
 - **Upstream Git Size:** `2.72 GB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-02T09:04:29Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-02T12:05:03Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

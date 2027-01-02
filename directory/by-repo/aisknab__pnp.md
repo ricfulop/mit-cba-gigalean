@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `62dee6c31ce6b98c49e65585bbddbe851bb0110e`
 - **Formal Proof Files:** `2,721` (out of `4,649` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/aisknab__pnp.jsonl.gz` (29.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `56.62 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-11-28T06:14:27Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

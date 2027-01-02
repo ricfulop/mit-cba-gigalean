@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4aa820acd44187ecc5f89e8b50b571eb249a55ea`
 - **Formal Proof Files:** `5,370` (out of `5,777` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LionSR__LGTLean.jsonl.gz` (62.8 KB)
-- **Upstream Git Size:** `49.67 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2027-01-02T09:04:53Z`
+- **Upstream Git Size:** `50.94 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2027-01-02T12:02:38Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `17863f3a1f3a8cd4726935b9d093db93f5545b6f`
 - **Formal Proof Files:** `8,569` (out of `11,213` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/9vhwud-max__ternary-double-covers.jsonl.gz` (82.0 KB)
-- **Upstream Git Size:** `241.88 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T08:52:51Z`
+- **Upstream Git Size:** `248.49 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T09:49:15Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

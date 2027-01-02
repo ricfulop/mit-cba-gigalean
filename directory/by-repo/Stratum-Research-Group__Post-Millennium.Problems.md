@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/Stratum-Research-Group/Post-Millennium.Problems
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `7e639fda0e67c386c1d89e3a2fc611f54b3f9308`
+- **Pinned Commit (`main`):** `eef71a413881a9a1a8ca4b22a5cfa6fb6336cacd`
 - **Formal Proof Files:** `34` (out of `65` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Stratum-Research-Group__Post-Millennium.Problems.jsonl.gz` (887 B)
 - **Upstream Git Size:** `11.66 MB` | **Stars:** `1` | **License:** `Unknown`
@@ -41,21 +41,21 @@ python3 scripts/gigalean.py fetch Stratum-Research-Group/Post-Millennium.Problem
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebraic-geometry`: [`PostMillenniumProblems/AlgebraicGeometry/DedekindDivisor.lean`](https://github.com/Stratum-Research-Group/Post-Millennium.Problems/blob/7e639fda0e67c386c1d89e3a2fc611f54b3f9308/PostMillenniumProblems/AlgebraicGeometry/DedekindDivisor.lean)
-- `algebraic-geometry`: [`PostMillenniumProblems/AlgebraicGeometry/QuadricCone.lean`](https://github.com/Stratum-Research-Group/Post-Millennium.Problems/blob/7e639fda0e67c386c1d89e3a2fc611f54b3f9308/PostMillenniumProblems/AlgebraicGeometry/QuadricCone.lean)
-- `algebraic-geometry`: [`PostMillenniumProblems/AlgebraicGeometry/RegularInCodimOne.lean`](https://github.com/Stratum-Research-Group/Post-Millennium.Problems/blob/7e639fda0e67c386c1d89e3a2fc611f54b3f9308/PostMillenniumProblems/AlgebraicGeometry/RegularInCodimOne.lean)
-- `analysis`: [`PostMillenniumProblems/Analysis/CordobaTube.lean`](https://github.com/Stratum-Research-Group/Post-Millennium.Problems/blob/7e639fda0e67c386c1d89e3a2fc611f54b3f9308/PostMillenniumProblems/Analysis/CordobaTube.lean)
-- `analysis`: [`PostMillenniumProblems/Analysis/DyadicBands.lean`](https://github.com/Stratum-Research-Group/Post-Millennium.Problems/blob/7e639fda0e67c386c1d89e3a2fc611f54b3f9308/PostMillenniumProblems/Analysis/DyadicBands.lean)
-- `analysis`: [`PostMillenniumProblems/Analysis/HausdorffCover.lean`](https://github.com/Stratum-Research-Group/Post-Millennium.Problems/blob/7e639fda0e67c386c1d89e3a2fc611f54b3f9308/PostMillenniumProblems/Analysis/HausdorffCover.lean)
-- `combinatorics`: [`PostMillenniumProblems/Combinatorics/BunkbedConjecture.lean`](https://github.com/Stratum-Research-Group/Post-Millennium.Problems/blob/7e639fda0e67c386c1d89e3a2fc611f54b3f9308/PostMillenniumProblems/Combinatorics/BunkbedConjecture.lean)
-- `combinatorics`: [`PostMillenniumProblems/Combinatorics/BunkbedFactorisation.lean`](https://github.com/Stratum-Research-Group/Post-Millennium.Problems/blob/7e639fda0e67c386c1d89e3a2fc611f54b3f9308/PostMillenniumProblems/Combinatorics/BunkbedFactorisation.lean)
-- `combinatorics`: [`PostMillenniumProblems/Combinatorics/G449.lean`](https://github.com/Stratum-Research-Group/Post-Millennium.Problems/blob/7e639fda0e67c386c1d89e3a2fc611f54b3f9308/PostMillenniumProblems/Combinatorics/G449.lean)
-- `computer-science-verification`: [`PostMillenniumProblems/Complexity/Circuits.lean`](https://github.com/Stratum-Research-Group/Post-Millennium.Problems/blob/7e639fda0e67c386c1d89e3a2fc611f54b3f9308/PostMillenniumProblems/Complexity/Circuits.lean)
-- `computer-science-verification`: [`PostMillenniumProblems/Complexity/MatrixMultiplication.lean`](https://github.com/Stratum-Research-Group/Post-Millennium.Problems/blob/7e639fda0e67c386c1d89e3a2fc611f54b3f9308/PostMillenniumProblems/Complexity/MatrixMultiplication.lean)
-- `computer-science-verification`: [`PostMillenniumProblems/Complexity/PolyTime.lean`](https://github.com/Stratum-Research-Group/Post-Millennium.Problems/blob/7e639fda0e67c386c1d89e3a2fc611f54b3f9308/PostMillenniumProblems/Complexity/PolyTime.lean)
-- `formalized-papers-general`: [`PostMillenniumProblems.lean`](https://github.com/Stratum-Research-Group/Post-Millennium.Problems/blob/7e639fda0e67c386c1d89e3a2fc611f54b3f9308/PostMillenniumProblems.lean)
-- `geometry-topology`: [`PostMillenniumProblems/Geometry/InscribedSquare.lean`](https://github.com/Stratum-Research-Group/Post-Millennium.Problems/blob/7e639fda0e67c386c1d89e3a2fc611f54b3f9308/PostMillenniumProblems/Geometry/InscribedSquare.lean)
-- `geometry-topology`: [`PostMillenniumProblems/Topology/NovikovConjecture.lean`](https://github.com/Stratum-Research-Group/Post-Millennium.Problems/blob/7e639fda0e67c386c1d89e3a2fc611f54b3f9308/PostMillenniumProblems/Topology/NovikovConjecture.lean)
-- `geometry-topology`: [`PostMillenniumProblems/Topology/Smooth4Manifolds.lean`](https://github.com/Stratum-Research-Group/Post-Millennium.Problems/blob/7e639fda0e67c386c1d89e3a2fc611f54b3f9308/PostMillenniumProblems/Topology/Smooth4Manifolds.lean)
-- `number-theory`: [`PostMillenniumProblems/NumberTheory/BlochKato.lean`](https://github.com/Stratum-Research-Group/Post-Millennium.Problems/blob/7e639fda0e67c386c1d89e3a2fc611f54b3f9308/PostMillenniumProblems/NumberTheory/BlochKato.lean)
-- `number-theory`: [`PostMillenniumProblems/NumberTheory/Collatz.lean`](https://github.com/Stratum-Research-Group/Post-Millennium.Problems/blob/7e639fda0e67c386c1d89e3a2fc611f54b3f9308/PostMillenniumProblems/NumberTheory/Collatz.lean)
+- `algebraic-geometry`: [`PostMillenniumProblems/AlgebraicGeometry/DedekindDivisor.lean`](https://github.com/Stratum-Research-Group/Post-Millennium.Problems/blob/eef71a413881a9a1a8ca4b22a5cfa6fb6336cacd/PostMillenniumProblems/AlgebraicGeometry/DedekindDivisor.lean)
+- `algebraic-geometry`: [`PostMillenniumProblems/AlgebraicGeometry/QuadricCone.lean`](https://github.com/Stratum-Research-Group/Post-Millennium.Problems/blob/eef71a413881a9a1a8ca4b22a5cfa6fb6336cacd/PostMillenniumProblems/AlgebraicGeometry/QuadricCone.lean)
+- `algebraic-geometry`: [`PostMillenniumProblems/AlgebraicGeometry/RegularInCodimOne.lean`](https://github.com/Stratum-Research-Group/Post-Millennium.Problems/blob/eef71a413881a9a1a8ca4b22a5cfa6fb6336cacd/PostMillenniumProblems/AlgebraicGeometry/RegularInCodimOne.lean)
+- `analysis`: [`PostMillenniumProblems/Analysis/CordobaTube.lean`](https://github.com/Stratum-Research-Group/Post-Millennium.Problems/blob/eef71a413881a9a1a8ca4b22a5cfa6fb6336cacd/PostMillenniumProblems/Analysis/CordobaTube.lean)
+- `analysis`: [`PostMillenniumProblems/Analysis/DyadicBands.lean`](https://github.com/Stratum-Research-Group/Post-Millennium.Problems/blob/eef71a413881a9a1a8ca4b22a5cfa6fb6336cacd/PostMillenniumProblems/Analysis/DyadicBands.lean)
+- `analysis`: [`PostMillenniumProblems/Analysis/HausdorffCover.lean`](https://github.com/Stratum-Research-Group/Post-Millennium.Problems/blob/eef71a413881a9a1a8ca4b22a5cfa6fb6336cacd/PostMillenniumProblems/Analysis/HausdorffCover.lean)
+- `combinatorics`: [`PostMillenniumProblems/Combinatorics/BunkbedConjecture.lean`](https://github.com/Stratum-Research-Group/Post-Millennium.Problems/blob/eef71a413881a9a1a8ca4b22a5cfa6fb6336cacd/PostMillenniumProblems/Combinatorics/BunkbedConjecture.lean)
+- `combinatorics`: [`PostMillenniumProblems/Combinatorics/BunkbedFactorisation.lean`](https://github.com/Stratum-Research-Group/Post-Millennium.Problems/blob/eef71a413881a9a1a8ca4b22a5cfa6fb6336cacd/PostMillenniumProblems/Combinatorics/BunkbedFactorisation.lean)
+- `combinatorics`: [`PostMillenniumProblems/Combinatorics/G449.lean`](https://github.com/Stratum-Research-Group/Post-Millennium.Problems/blob/eef71a413881a9a1a8ca4b22a5cfa6fb6336cacd/PostMillenniumProblems/Combinatorics/G449.lean)
+- `computer-science-verification`: [`PostMillenniumProblems/Complexity/Circuits.lean`](https://github.com/Stratum-Research-Group/Post-Millennium.Problems/blob/eef71a413881a9a1a8ca4b22a5cfa6fb6336cacd/PostMillenniumProblems/Complexity/Circuits.lean)
+- `computer-science-verification`: [`PostMillenniumProblems/Complexity/MatrixMultiplication.lean`](https://github.com/Stratum-Research-Group/Post-Millennium.Problems/blob/eef71a413881a9a1a8ca4b22a5cfa6fb6336cacd/PostMillenniumProblems/Complexity/MatrixMultiplication.lean)
+- `computer-science-verification`: [`PostMillenniumProblems/Complexity/PolyTime.lean`](https://github.com/Stratum-Research-Group/Post-Millennium.Problems/blob/eef71a413881a9a1a8ca4b22a5cfa6fb6336cacd/PostMillenniumProblems/Complexity/PolyTime.lean)
+- `formalized-papers-general`: [`PostMillenniumProblems.lean`](https://github.com/Stratum-Research-Group/Post-Millennium.Problems/blob/eef71a413881a9a1a8ca4b22a5cfa6fb6336cacd/PostMillenniumProblems.lean)
+- `geometry-topology`: [`PostMillenniumProblems/Geometry/InscribedSquare.lean`](https://github.com/Stratum-Research-Group/Post-Millennium.Problems/blob/eef71a413881a9a1a8ca4b22a5cfa6fb6336cacd/PostMillenniumProblems/Geometry/InscribedSquare.lean)
+- `geometry-topology`: [`PostMillenniumProblems/Topology/NovikovConjecture.lean`](https://github.com/Stratum-Research-Group/Post-Millennium.Problems/blob/eef71a413881a9a1a8ca4b22a5cfa6fb6336cacd/PostMillenniumProblems/Topology/NovikovConjecture.lean)
+- `geometry-topology`: [`PostMillenniumProblems/Topology/Smooth4Manifolds.lean`](https://github.com/Stratum-Research-Group/Post-Millennium.Problems/blob/eef71a413881a9a1a8ca4b22a5cfa6fb6336cacd/PostMillenniumProblems/Topology/Smooth4Manifolds.lean)
+- `number-theory`: [`PostMillenniumProblems/NumberTheory/BlochKato.lean`](https://github.com/Stratum-Research-Group/Post-Millennium.Problems/blob/eef71a413881a9a1a8ca4b22a5cfa6fb6336cacd/PostMillenniumProblems/NumberTheory/BlochKato.lean)
+- `number-theory`: [`PostMillenniumProblems/NumberTheory/Collatz.lean`](https://github.com/Stratum-Research-Group/Post-Millennium.Problems/blob/eef71a413881a9a1a8ca4b22a5cfa6fb6336cacd/PostMillenniumProblems/NumberTheory/Collatz.lean)

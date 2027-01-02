@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6f5d9552b022c473418b4e9e038796ee3db635f5`
 - **Formal Proof Files:** `1,463` (out of `2,725` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gamayos__finite-ring-space.jsonl.gz` (13.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `181.64 MB` | **Stars:** `2` | **License:** `CC0-1.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-31T17:59:40Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

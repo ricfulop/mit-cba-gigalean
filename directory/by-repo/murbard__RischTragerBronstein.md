@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/murbard/RischTragerBronstein
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `030df8d706d7216f944c8c70c97b1fe135698335`
-- **Formal Proof Files:** `2,895` (out of `2,993` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `9e8a253ed8717db46a5622d2ace9cd0491945a3a`
+- **Formal Proof Files:** `2,897` (out of `2,995` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/murbard__RischTragerBronstein.jsonl.gz` (25.2 KB)
-- **Upstream Git Size:** `29.82 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2027-01-02T08:32:34Z`
+- **Upstream Git Size:** `30.37 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2027-01-02T11:35:48Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch murbard/RischTragerBronstein --dest .cache/che
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 2,748 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 2,750 |
 | [`number-theory`](../by-domain/number-theory.md) | 97 |
 | [`algebra`](../by-domain/algebra.md) | 16 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 13 |
@@ -33,7 +33,7 @@ python3 scripts/gigalean.py fetch murbard/RischTragerBronstein --dest .cache/che
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `RischTragerBronstein` | 2,744 |
+| `tactics-meta-infrastructure` | `RischTragerBronstein` | 2,746 |
 | `number-theory` | `RischTragerBronstein` | 97 |
 | `algebra` | `RischTragerBronstein` | 16 |
 | `theoretical-physics-quantum-gravity` | `RischTragerBronstein` | 13 |
@@ -49,21 +49,21 @@ python3 scripts/gigalean.py fetch murbard/RischTragerBronstein --dest .cache/che
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`RischTragerBronstein/Algebraic/HypLogField.lean`](https://github.com/murbard/RischTragerBronstein/blob/030df8d706d7216f944c8c70c97b1fe135698335/RischTragerBronstein/Algebraic/HypLogField.lean)
-- `algebra`: [`RischTragerBronstein/Algebraic/NumField.lean`](https://github.com/murbard/RischTragerBronstein/blob/030df8d706d7216f944c8c70c97b1fe135698335/RischTragerBronstein/Algebraic/NumField.lean)
-- `algebra`: [`RischTragerBronstein/Algebraic/NumFieldExample.lean`](https://github.com/murbard/RischTragerBronstein/blob/030df8d706d7216f944c8c70c97b1fe135698335/RischTragerBronstein/Algebraic/NumFieldExample.lean)
-- `algebraic-geometry`: [`RischTragerBronstein/Jacobian/Divisor.lean`](https://github.com/murbard/RischTragerBronstein/blob/030df8d706d7216f944c8c70c97b1fe135698335/RischTragerBronstein/Jacobian/Divisor.lean)
-- `combinatorics`: [`RischTragerBronstein/Mixed/LatticeGlobal253.lean`](https://github.com/murbard/RischTragerBronstein/blob/030df8d706d7216f944c8c70c97b1fe135698335/RischTragerBronstein/Mixed/LatticeGlobal253.lean)
-- `combinatorics`: [`RischTragerBronstein/Mixed/LatticeReg253.lean`](https://github.com/murbard/RischTragerBronstein/blob/030df8d706d7216f944c8c70c97b1fe135698335/RischTragerBronstein/Mixed/LatticeReg253.lean)
-- `geometry-topology`: [`RischTragerBronstein/Liouville/ResidueTestAffine.lean`](https://github.com/murbard/RischTragerBronstein/blob/030df8d706d7216f944c8c70c97b1fe135698335/RischTragerBronstein/Liouville/ResidueTestAffine.lean)
-- `geometry-topology`: [`RischTragerBronstein/Mixed/AffineVar.lean`](https://github.com/murbard/RischTragerBronstein/blob/030df8d706d7216f944c8c70c97b1fe135698335/RischTragerBronstein/Mixed/AffineVar.lean)
-- `hardware-circuits-zk`: [`RischTragerBronstein/Torsion/AutoPipeline.lean`](https://github.com/murbard/RischTragerBronstein/blob/030df8d706d7216f944c8c70c97b1fe135698335/RischTragerBronstein/Torsion/AutoPipeline.lean)
-- `linear-representation`: [`RischTragerBronstein/Mixed/EllIsoGram.lean`](https://github.com/murbard/RischTragerBronstein/blob/030df8d706d7216f944c8c70c97b1fe135698335/RischTragerBronstein/Mixed/EllIsoGram.lean)
-- `number-theory`: [`RischTragerBronstein/Algebraic/GoodPrime.lean`](https://github.com/murbard/RischTragerBronstein/blob/030df8d706d7216f944c8c70c97b1fe135698335/RischTragerBronstein/Algebraic/GoodPrime.lean)
-- `number-theory`: [`RischTragerBronstein/Algebraic/PadicTransc.lean`](https://github.com/murbard/RischTragerBronstein/blob/030df8d706d7216f944c8c70c97b1fe135698335/RischTragerBronstein/Algebraic/PadicTransc.lean)
-- `number-theory`: [`RischTragerBronstein/Algebraic/Ramanujan.lean`](https://github.com/murbard/RischTragerBronstein/blob/030df8d706d7216f944c8c70c97b1fe135698335/RischTragerBronstein/Algebraic/Ramanujan.lean)
-- `optimization-numerical`: [`RischTragerBronstein/Curves/NewtonT.lean`](https://github.com/murbard/RischTragerBronstein/blob/030df8d706d7216f944c8c70c97b1fe135698335/RischTragerBronstein/Curves/NewtonT.lean)
-- `optimization-numerical`: [`RischTragerBronstein/Elementary/AlgDescent.lean`](https://github.com/murbard/RischTragerBronstein/blob/030df8d706d7216f944c8c70c97b1fe135698335/RischTragerBronstein/Elementary/AlgDescent.lean)
-- `optimization-numerical`: [`RischTragerBronstein/Elementary/ConstDescent.lean`](https://github.com/murbard/RischTragerBronstein/blob/030df8d706d7216f944c8c70c97b1fe135698335/RischTragerBronstein/Elementary/ConstDescent.lean)
-- `tactics-meta-infrastructure`: [`ClassEval.lean`](https://github.com/murbard/RischTragerBronstein/blob/030df8d706d7216f944c8c70c97b1fe135698335/ClassEval.lean)
-- `tactics-meta-infrastructure`: [`Main.lean`](https://github.com/murbard/RischTragerBronstein/blob/030df8d706d7216f944c8c70c97b1fe135698335/Main.lean)
+- `algebra`: [`RischTragerBronstein/Algebraic/HypLogField.lean`](https://github.com/murbard/RischTragerBronstein/blob/9e8a253ed8717db46a5622d2ace9cd0491945a3a/RischTragerBronstein/Algebraic/HypLogField.lean)
+- `algebra`: [`RischTragerBronstein/Algebraic/NumField.lean`](https://github.com/murbard/RischTragerBronstein/blob/9e8a253ed8717db46a5622d2ace9cd0491945a3a/RischTragerBronstein/Algebraic/NumField.lean)
+- `algebra`: [`RischTragerBronstein/Algebraic/NumFieldExample.lean`](https://github.com/murbard/RischTragerBronstein/blob/9e8a253ed8717db46a5622d2ace9cd0491945a3a/RischTragerBronstein/Algebraic/NumFieldExample.lean)
+- `algebraic-geometry`: [`RischTragerBronstein/Jacobian/Divisor.lean`](https://github.com/murbard/RischTragerBronstein/blob/9e8a253ed8717db46a5622d2ace9cd0491945a3a/RischTragerBronstein/Jacobian/Divisor.lean)
+- `combinatorics`: [`RischTragerBronstein/Mixed/LatticeGlobal253.lean`](https://github.com/murbard/RischTragerBronstein/blob/9e8a253ed8717db46a5622d2ace9cd0491945a3a/RischTragerBronstein/Mixed/LatticeGlobal253.lean)
+- `combinatorics`: [`RischTragerBronstein/Mixed/LatticeReg253.lean`](https://github.com/murbard/RischTragerBronstein/blob/9e8a253ed8717db46a5622d2ace9cd0491945a3a/RischTragerBronstein/Mixed/LatticeReg253.lean)
+- `geometry-topology`: [`RischTragerBronstein/Liouville/ResidueTestAffine.lean`](https://github.com/murbard/RischTragerBronstein/blob/9e8a253ed8717db46a5622d2ace9cd0491945a3a/RischTragerBronstein/Liouville/ResidueTestAffine.lean)
+- `geometry-topology`: [`RischTragerBronstein/Mixed/AffineVar.lean`](https://github.com/murbard/RischTragerBronstein/blob/9e8a253ed8717db46a5622d2ace9cd0491945a3a/RischTragerBronstein/Mixed/AffineVar.lean)
+- `hardware-circuits-zk`: [`RischTragerBronstein/Torsion/AutoPipeline.lean`](https://github.com/murbard/RischTragerBronstein/blob/9e8a253ed8717db46a5622d2ace9cd0491945a3a/RischTragerBronstein/Torsion/AutoPipeline.lean)
+- `linear-representation`: [`RischTragerBronstein/Mixed/EllIsoGram.lean`](https://github.com/murbard/RischTragerBronstein/blob/9e8a253ed8717db46a5622d2ace9cd0491945a3a/RischTragerBronstein/Mixed/EllIsoGram.lean)
+- `number-theory`: [`RischTragerBronstein/Algebraic/GoodPrime.lean`](https://github.com/murbard/RischTragerBronstein/blob/9e8a253ed8717db46a5622d2ace9cd0491945a3a/RischTragerBronstein/Algebraic/GoodPrime.lean)
+- `number-theory`: [`RischTragerBronstein/Algebraic/PadicTransc.lean`](https://github.com/murbard/RischTragerBronstein/blob/9e8a253ed8717db46a5622d2ace9cd0491945a3a/RischTragerBronstein/Algebraic/PadicTransc.lean)
+- `number-theory`: [`RischTragerBronstein/Algebraic/Ramanujan.lean`](https://github.com/murbard/RischTragerBronstein/blob/9e8a253ed8717db46a5622d2ace9cd0491945a3a/RischTragerBronstein/Algebraic/Ramanujan.lean)
+- `optimization-numerical`: [`RischTragerBronstein/Curves/NewtonT.lean`](https://github.com/murbard/RischTragerBronstein/blob/9e8a253ed8717db46a5622d2ace9cd0491945a3a/RischTragerBronstein/Curves/NewtonT.lean)
+- `optimization-numerical`: [`RischTragerBronstein/Elementary/AlgDescent.lean`](https://github.com/murbard/RischTragerBronstein/blob/9e8a253ed8717db46a5622d2ace9cd0491945a3a/RischTragerBronstein/Elementary/AlgDescent.lean)
+- `optimization-numerical`: [`RischTragerBronstein/Elementary/ConstDescent.lean`](https://github.com/murbard/RischTragerBronstein/blob/9e8a253ed8717db46a5622d2ace9cd0491945a3a/RischTragerBronstein/Elementary/ConstDescent.lean)
+- `tactics-meta-infrastructure`: [`ClassEval.lean`](https://github.com/murbard/RischTragerBronstein/blob/9e8a253ed8717db46a5622d2ace9cd0491945a3a/ClassEval.lean)
+- `tactics-meta-infrastructure`: [`Main.lean`](https://github.com/murbard/RischTragerBronstein/blob/9e8a253ed8717db46a5622d2ace9cd0491945a3a/Main.lean)

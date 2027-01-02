@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e6e0fb99f42d08efc9df5543d86382604b87f6e4`
 - **Formal Proof Files:** `236` (out of `1,278` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alexanderlhicks__lean-eq-rust.jsonl.gz` (3.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.59 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-09-10T01:32:11Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

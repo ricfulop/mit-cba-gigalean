@@ -2,17 +2,17 @@
 
 Matrices, spectral theory, Lie/group representations, and quantum groups.
 
-- **Total Formal Files:** `314,739`
-- **Contributing Repositories:** `1772`
+- **Total Formal Files:** `316,197`
+- **Contributing Repositories:** `1820`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain linear-representation`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`primaryhosting/brockian-mathematics`](../by-repo/primaryhosting__brockian-mathematics.md) | 30,511 | 43,150 | `fd774550` |
-| [`HuanHuanHuanFFF/lean-math-lab`](../by-repo/HuanHuanHuanFFF__lean-math-lab.md) | 28,375 | 30,552 | `9c9f565b` |
+| [`HuanHuanHuanFFF/lean-math-lab`](../by-repo/HuanHuanHuanFFF__lean-math-lab.md) | 28,393 | 30,570 | `3eb5c134` |
 | [`formal-math-library/quantum-topology`](../by-repo/formal-math-library__quantum-topology.md) | 16,581 | 356,344 | `cc485809` |
-| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 16,482 | 514,770 | `b3ff270b` |
+| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 16,494 | 516,000 | `f13f07fc` |
 | [`Oxelra-AI/Qiushi-Engine-Matmul-Research`](../by-repo/Oxelra-AI__Qiushi-Engine-Matmul-Research.md) | 13,428 | 13,438 | `4649c032` |
 | [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | 12,746 | 93,940 | `0c663552` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 11,794 | 112,816 | `16d63430` |
@@ -34,14 +34,14 @@ Matrices, spectral theory, Lie/group representations, and quantum groups.
 | Subarea / Package | Files |
 |---|---:|
 | `aristotle` | 29,821 |
-| `research` | 28,786 |
-| `library` | 19,351 |
+| `research` | 28,804 |
+| `library` | 19,431 |
 | `formalization` | 18,711 |
 | `CFSG` | 11,685 |
 | `Theory` | 11,440 |
-| `LinearAlgebra` | 9,313 |
+| `LinearAlgebra` | 10,172 |
 | `paper:TauCeti` | 7,582 |
-| `RepresentationTheory` | 6,863 |
+| `RepresentationTheory` | 6,941 |
 | `CatLib` | 6,796 |
 | `projects` | 6,051 |
 | `formal` | 5,490 |
@@ -52,19 +52,19 @@ Matrices, spectral theory, Lie/group representations, and quantum groups.
 | `Tengoku` | 2,848 |
 | `Development` | 2,843 |
 | `HoneycombLean` | 2,796 |
-| `vendor` | 2,693 |
+| `vendor` | 2,699 |
 
 ## Sample Indexed Modules
 
-- [`facebookresearch/atlas-lean` `library/CSLibExt/Bioinformatics/Assembly/KmerTextRepresentation.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Bioinformatics/Assembly/KmerTextRepresentation.lean)
-- [`facebookresearch/atlas-lean` `library/CSLibExt/Bioinformatics/Assembly/PangenomeRepresentation.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Bioinformatics/Assembly/PangenomeRepresentation.lean)
-- [`facebookresearch/atlas-lean` `library/CSLibExt/Bioinformatics/Sketching/TensorEmbedding.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Bioinformatics/Sketching/TensorEmbedding.lean)
-- [`facebookresearch/atlas-lean` `library/CSLibExt/Bioinformatics/Sketching/TensorEmbeddingLimit.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Bioinformatics/Sketching/TensorEmbeddingLimit.lean)
-- [`facebookresearch/atlas-lean` `library/CSLibExt/Bioinformatics/Sketching/TensorEmbeddingPairs.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Bioinformatics/Sketching/TensorEmbeddingPairs.lean)
-- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/CliffordConjugation.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Coding/CliffordConjugation.lean)
-- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/CliffordGroup.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Coding/CliffordGroup.lean)
-- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/FeedbackLieVolumes.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Coding/FeedbackLieVolumes.lean)
-- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/FoldedFrobeniusQuotient.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Coding/FoldedFrobeniusQuotient.lean)
-- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/ListRecoveryTestMatrix.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Coding/ListRecoveryTestMatrix.lean)
-- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/PolarSubsetMatrix.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Coding/PolarSubsetMatrix.lean)
-- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/TensorCode.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Coding/TensorCode.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Bioinformatics/Assembly/KmerTextRepresentation.lean`](https://github.com/facebookresearch/atlas-lean/blob/0033e0c834e3ee317535b2ce2e17d9a4b384af64/library/CSLibExt/Bioinformatics/Assembly/KmerTextRepresentation.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Bioinformatics/Assembly/PangenomeRepresentation.lean`](https://github.com/facebookresearch/atlas-lean/blob/0033e0c834e3ee317535b2ce2e17d9a4b384af64/library/CSLibExt/Bioinformatics/Assembly/PangenomeRepresentation.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Bioinformatics/Sketching/TensorEmbedding.lean`](https://github.com/facebookresearch/atlas-lean/blob/0033e0c834e3ee317535b2ce2e17d9a4b384af64/library/CSLibExt/Bioinformatics/Sketching/TensorEmbedding.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Bioinformatics/Sketching/TensorEmbeddingLimit.lean`](https://github.com/facebookresearch/atlas-lean/blob/0033e0c834e3ee317535b2ce2e17d9a4b384af64/library/CSLibExt/Bioinformatics/Sketching/TensorEmbeddingLimit.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Bioinformatics/Sketching/TensorEmbeddingPairs.lean`](https://github.com/facebookresearch/atlas-lean/blob/0033e0c834e3ee317535b2ce2e17d9a4b384af64/library/CSLibExt/Bioinformatics/Sketching/TensorEmbeddingPairs.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/CliffordConjugation.lean`](https://github.com/facebookresearch/atlas-lean/blob/0033e0c834e3ee317535b2ce2e17d9a4b384af64/library/CSLibExt/Coding/CliffordConjugation.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/CliffordGroup.lean`](https://github.com/facebookresearch/atlas-lean/blob/0033e0c834e3ee317535b2ce2e17d9a4b384af64/library/CSLibExt/Coding/CliffordGroup.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/FeedbackLieVolumes.lean`](https://github.com/facebookresearch/atlas-lean/blob/0033e0c834e3ee317535b2ce2e17d9a4b384af64/library/CSLibExt/Coding/FeedbackLieVolumes.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/FoldedFrobeniusQuotient.lean`](https://github.com/facebookresearch/atlas-lean/blob/0033e0c834e3ee317535b2ce2e17d9a4b384af64/library/CSLibExt/Coding/FoldedFrobeniusQuotient.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/ListRecoveryTestMatrix.lean`](https://github.com/facebookresearch/atlas-lean/blob/0033e0c834e3ee317535b2ce2e17d9a4b384af64/library/CSLibExt/Coding/ListRecoveryTestMatrix.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/PolarSubsetMatrix.lean`](https://github.com/facebookresearch/atlas-lean/blob/0033e0c834e3ee317535b2ce2e17d9a4b384af64/library/CSLibExt/Coding/PolarSubsetMatrix.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/TensorCode.lean`](https://github.com/facebookresearch/atlas-lean/blob/0033e0c834e3ee317535b2ce2e17d9a4b384af64/library/CSLibExt/Coding/TensorCode.lean)

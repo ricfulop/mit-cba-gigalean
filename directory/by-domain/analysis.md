@@ -2,15 +2,15 @@
 
 Real, complex, functional, harmonic, and PDE analysis.
 
-- **Total Formal Files:** `517,203`
-- **Contributing Repositories:** `2000`
+- **Total Formal Files:** `520,320`
+- **Contributing Repositories:** `2049`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain analysis`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 48,412 | 337,495 | `aabc7405` |
-| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 37,613 | 514,770 | `b3ff270b` |
+| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 37,658 | 516,000 | `f13f07fc` |
 | [`LehengChen/PoincareConjecture`](../by-repo/LehengChen__PoincareConjecture.md) | 23,455 | 27,240 | `60de1a94` |
 | [`lean-dojo/BlowupZoo`](../by-repo/lean-dojo__BlowupZoo.md) | 22,777 | 25,188 | `df45ed78` |
 | [`randogelist/attack-on-stokes`](../by-repo/randogelist__attack-on-stokes.md) | 18,755 | 43,068 | `974eedf7` |
@@ -18,7 +18,7 @@ Real, complex, functional, harmonic, and PDE analysis.
 | [`Xuanxuan-Zhao/MathGenome`](../by-repo/Xuanxuan-Zhao__MathGenome.md) | 12,763 | 47,895 | `fbaaf5b3` |
 | [`scottnarmstrong/WaveTurbulence-dev`](../by-repo/scottnarmstrong__WaveTurbulence-dev.md) | 12,763 | 13,356 | `139ea3aa` |
 | [`dpwoodru/general-courtade-kumar-lean`](../by-repo/dpwoodru__general-courtade-kumar-lean.md) | 11,811 | 45,510 | `68cd46b4` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 10,686 | 138,702 | `9e00ed6e` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 10,686 | 138,737 | `c693e13f` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 9,690 | 43,617 | `8391c739` |
 | [`skydancerosel/polyfold_faithful`](../by-repo/skydancerosel__polyfold_faithful.md) | 8,891 | 9,505 | `4fdaaf6a` |
 | [`MColbrook/lean-spectral-regularisation`](../by-repo/MColbrook__lean-spectral-regularisation.md) | 7,630 | 8,041 | `104ca447` |
@@ -33,7 +33,7 @@ Real, complex, functional, harmonic, and PDE analysis.
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `Analysis` | 38,483 |
+| `Analysis` | 40,208 |
 | `lean-eval` | 25,992 |
 | `PoincareMT` | 23,451 |
 | `NavierStokes` | 19,120 |
@@ -43,8 +43,8 @@ Real, complex, functional, harmonic, and PDE analysis.
 | `GeneralCK` | 11,804 |
 | `LeanCutout` | 11,259 |
 | `WaveTurbulence` | 11,167 |
+| `library` | 9,926 |
 | `formal-papers` | 9,704 |
-| `library` | 9,648 |
 | `SpectralRegularisation` | 7,575 |
 | `paper:openai-math` | 7,462 |
 | `PDE` | 6,800 |
@@ -56,15 +56,15 @@ Real, complex, functional, harmonic, and PDE analysis.
 
 ## Sample Indexed Modules
 
-- [`facebookresearch/atlas-lean` `library/CSLibExt/Analysis/RandomReshuffling.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Analysis/RandomReshuffling.lean)
-- [`facebookresearch/atlas-lean` `library/CSLibExt/ComputerScience/LayerwiseSpectralNorm.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/ComputerScience/LayerwiseSpectralNorm.lean)
-- [`facebookresearch/atlas-lean` `library/CSLibExt/ComputerScience/PrimalDualSetCoverLP.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/ComputerScience/PrimalDualSetCoverLP.lean)
-- [`facebookresearch/atlas-lean` `library/CSLibExt/Logics/Modal/Hilbert.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Logics/Modal/Hilbert.lean)
-- [`facebookresearch/atlas-lean` `library/CSLibExt/Logics/Propositional/HilbertCalculus.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Logics/Propositional/HilbertCalculus.lean)
-- [`facebookresearch/atlas-lean` `library/CSLibExt/MachineLearning/IndividualFairnessLP.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/MachineLearning/IndividualFairnessLP.lean)
-- [`facebookresearch/atlas-lean` `library/CSLibExt/Privacy/DiscreteLaplace.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Privacy/DiscreteLaplace.lean)
-- [`facebookresearch/atlas-lean` `library/CSLibExt/TheoryOfComputation/HilbertTenthOverRingHilbertTenthDecidableAlgebraicCongr.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/TheoryOfComputation/HilbertTenthOverRingHilbertTenthDecidableAlgebraicCongr.lean)
-- [`facebookresearch/atlas-lean` `library/CSLibExt/TheoryOfComputation/HilbertTenthOverRingHilbertTenthDecidableCongr.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/TheoryOfComputation/HilbertTenthOverRingHilbertTenthDecidableCongr.lean)
-- [`facebookresearch/atlas-lean` `library/Domains/Analysis/OptimalVelocity.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/Domains/Analysis/OptimalVelocity.lean)
-- [`facebookresearch/atlas-lean` `library/Domains/Biology/CancerGenomics/DetectionDelay/HeatPotential.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/Domains/Biology/CancerGenomics/DetectionDelay/HeatPotential.lean)
-- [`facebookresearch/atlas-lean` `library/Domains/Biology/CancerGenomics/DetectionDelay/HeatSeries.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/Domains/Biology/CancerGenomics/DetectionDelay/HeatSeries.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Analysis/RandomReshuffling.lean`](https://github.com/facebookresearch/atlas-lean/blob/0033e0c834e3ee317535b2ce2e17d9a4b384af64/library/CSLibExt/Analysis/RandomReshuffling.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/ComputerScience/LayerwiseSpectralNorm.lean`](https://github.com/facebookresearch/atlas-lean/blob/0033e0c834e3ee317535b2ce2e17d9a4b384af64/library/CSLibExt/ComputerScience/LayerwiseSpectralNorm.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/ComputerScience/PrimalDualSetCoverLP.lean`](https://github.com/facebookresearch/atlas-lean/blob/0033e0c834e3ee317535b2ce2e17d9a4b384af64/library/CSLibExt/ComputerScience/PrimalDualSetCoverLP.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Logics/Modal/Hilbert.lean`](https://github.com/facebookresearch/atlas-lean/blob/0033e0c834e3ee317535b2ce2e17d9a4b384af64/library/CSLibExt/Logics/Modal/Hilbert.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Logics/Propositional/HilbertCalculus.lean`](https://github.com/facebookresearch/atlas-lean/blob/0033e0c834e3ee317535b2ce2e17d9a4b384af64/library/CSLibExt/Logics/Propositional/HilbertCalculus.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/MachineLearning/IndividualFairnessLP.lean`](https://github.com/facebookresearch/atlas-lean/blob/0033e0c834e3ee317535b2ce2e17d9a4b384af64/library/CSLibExt/MachineLearning/IndividualFairnessLP.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Privacy/DiscreteLaplace.lean`](https://github.com/facebookresearch/atlas-lean/blob/0033e0c834e3ee317535b2ce2e17d9a4b384af64/library/CSLibExt/Privacy/DiscreteLaplace.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/TheoryOfComputation/HilbertTenthOverRingHilbertTenthDecidableAlgebraicCongr.lean`](https://github.com/facebookresearch/atlas-lean/blob/0033e0c834e3ee317535b2ce2e17d9a4b384af64/library/CSLibExt/TheoryOfComputation/HilbertTenthOverRingHilbertTenthDecidableAlgebraicCongr.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/TheoryOfComputation/HilbertTenthOverRingHilbertTenthDecidableCongr.lean`](https://github.com/facebookresearch/atlas-lean/blob/0033e0c834e3ee317535b2ce2e17d9a4b384af64/library/CSLibExt/TheoryOfComputation/HilbertTenthOverRingHilbertTenthDecidableCongr.lean)
+- [`facebookresearch/atlas-lean` `library/Domains/Analysis/OptimalVelocity.lean`](https://github.com/facebookresearch/atlas-lean/blob/0033e0c834e3ee317535b2ce2e17d9a4b384af64/library/Domains/Analysis/OptimalVelocity.lean)
+- [`facebookresearch/atlas-lean` `library/Domains/Biology/CancerGenomics/DetectionDelay/HeatPotential.lean`](https://github.com/facebookresearch/atlas-lean/blob/0033e0c834e3ee317535b2ce2e17d9a4b384af64/library/Domains/Biology/CancerGenomics/DetectionDelay/HeatPotential.lean)
+- [`facebookresearch/atlas-lean` `library/Domains/Biology/CancerGenomics/DetectionDelay/HeatSeries.lean`](https://github.com/facebookresearch/atlas-lean/blob/0033e0c834e3ee317535b2ce2e17d9a4b384af64/library/Domains/Biology/CancerGenomics/DetectionDelay/HeatSeries.lean)

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6f46232bc07d7b645a8a5003a94d2f6ec079dcdf`
 - **Formal Proof Files:** `3,150` (out of `3,359` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bjbraams__lean-DLMF.jsonl.gz` (40.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `43.76 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-13T13:28:42Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

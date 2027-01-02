@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `713b433e309314d7eddc214275e73bf7bd470aca`
 - **Formal Proof Files:** `97` (out of `108` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/UCLA-StarAI__ddnnf-negation.jsonl.gz` (1.6 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.89 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-21T01:24:14Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `920e2325f9134da169a33c031add2d7dfabef959`
 - **Formal Proof Files:** `519` (out of `544` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/QuanyuTang-alt__connected-ds-lower-bound-lean.jsonl.gz` (5.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `679.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-26T18:11:01Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Logarithmic asymptotics for the number of graphs determined by their spectrum.
 
 ## Agent Commands

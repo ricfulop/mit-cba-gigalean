@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4d607ff1d4ab468476bd7caa40d3c89199dde102`
 - **Formal Proof Files:** `990` (out of `1,008` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gopalkgoel__sparse-majority-dynamics-lean.jsonl.gz` (11.5 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.65 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-09-14T00:16:14Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

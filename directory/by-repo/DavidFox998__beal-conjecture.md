@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0c403fd2be4f4ae4ba0519c56f0080aaeebfd198`
 - **Formal Proof Files:** `525` (out of `1,156` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DavidFox998__beal-conjecture.jsonl.gz` (7.6 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.12.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `228.47 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.12.0` | **Last Pushed:** `2026-12-09T17:09:26Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

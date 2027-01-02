@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0b3fd0d9fb2d4675faf4c5071d9d45a30ecab2bd`
 - **Formal Proof Files:** `967` (out of `1,021` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Layr-Labs__sig.golf-dev.jsonl.gz` (11.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `9.30 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-11-06T06:42:36Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8af1e8ecacc611cc81279cbbf11f047eb0c24d51`
 - **Formal Proof Files:** `903` (out of `1,494` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SamuelSchlesinger__tcp-lean.jsonl.gz` (10.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `11.79 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-11T03:24:19Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

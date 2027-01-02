@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `d4fca596799dd3c4a2374fd099e8b5d3abcfe66f`
 - **Formal Proof Files:** `6,046` (out of `28,921` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bwesterb__ks.jsonl.gz` (60.1 KB)
-- **Upstream Git Size:** `63.42 MB` | **Stars:** `4` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2027-01-01T22:12:15Z`
+- **Upstream Git Size:** `65.87 MB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2027-01-02T09:59:44Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

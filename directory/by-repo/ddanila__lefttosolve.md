@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ddanila/lefttosolve
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a2ea9b6380960af3fdee60f6c507a20d27a41e8b`
-- **Formal Proof Files:** `3,244` (out of `5,451` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/ddanila__lefttosolve.jsonl.gz` (34.6 KB)
-- **Upstream Git Size:** `94.48 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-02T09:02:04Z`
+- **Pinned Commit (`main`):** `c6b11d675ce4db034ba33df61e2a62a492e433b6`
+- **Formal Proof Files:** `3,260` (out of `5,477` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/ddanila__lefttosolve.jsonl.gz` (34.8 KB)
+- **Upstream Git Size:** `94.76 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-02T11:47:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch ddanila/lefttosolve --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 2,940 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 2,956 |
 | [`number-theory`](../by-domain/number-theory.md) | 138 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 57 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 24 |
@@ -40,8 +40,8 @@ python3 scripts/gigalean.py fetch ddanila/lefttosolve --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `problems` | 2,275 |
-| `formalized-papers-general` | `proofs` | 469 |
+| `formalized-papers-general` | `problems` | 2,290 |
+| `formalized-papers-general` | `proofs` | 470 |
 | `formalized-papers-general` | `reductions` | 149 |
 | `number-theory` | `problems` | 135 |
 | `combinatorics` | `proofs` | 31 |
@@ -63,21 +63,21 @@ python3 scripts/gigalean.py fetch ddanila/lefttosolve --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`problems/a299898/PolynomialCertificate.lean`](https://github.com/ddanila/lefttosolve/blob/a2ea9b6380960af3fdee60f6c507a20d27a41e8b/problems/a299898/PolynomialCertificate.lean)
-- `algebra`: [`problems/a299898/PolynomialLists.lean`](https://github.com/ddanila/lefttosolve/blob/a2ea9b6380960af3fdee60f6c507a20d27a41e8b/problems/a299898/PolynomialLists.lean)
-- `algebra`: [`problems/a321883/RingUnique.lean`](https://github.com/ddanila/lefttosolve/blob/a2ea9b6380960af3fdee60f6c507a20d27a41e8b/problems/a321883/RingUnique.lean)
-- `algebraic-geometry`: [`problems/a203533/LargeModuli.lean`](https://github.com/ddanila/lefttosolve/blob/a2ea9b6380960af3fdee60f6c507a20d27a41e8b/problems/a203533/LargeModuli.lean)
-- `algebraic-geometry`: [`problems/erdos263/CenterDivisor.lean`](https://github.com/ddanila/lefttosolve/blob/a2ea9b6380960af3fdee60f6c507a20d27a41e8b/problems/erdos263/CenterDivisor.lean)
-- `analysis`: [`problems/a269043/Asymptotic/ReflectedPrimes/Analytic.lean`](https://github.com/ddanila/lefttosolve/blob/a2ea9b6380960af3fdee60f6c507a20d27a41e8b/problems/a269043/Asymptotic/ReflectedPrimes/Analytic.lean)
-- `analysis`: [`problems/a269043/Asymptotic/SquareRatio.lean`](https://github.com/ddanila/lefttosolve/blob/a2ea9b6380960af3fdee60f6c507a20d27a41e8b/problems/a269043/Asymptotic/SquareRatio.lean)
-- `analysis`: [`problems/a269043/Asymptotic/SquareRatio/Average.lean`](https://github.com/ddanila/lefttosolve/blob/a2ea9b6380960af3fdee60f6c507a20d27a41e8b/problems/a269043/Asymptotic/SquareRatio/Average.lean)
-- `category-theory`: [`problems/mo-242299/AbelianLayerComparison.lean`](https://github.com/ddanila/lefttosolve/blob/a2ea9b6380960af3fdee60f6c507a20d27a41e8b/problems/mo-242299/AbelianLayerComparison.lean)
-- `combinatorics`: [`problems/Erdos137.erdos_137/Branches.lean`](https://github.com/ddanila/lefttosolve/blob/a2ea9b6380960af3fdee60f6c507a20d27a41e8b/problems/Erdos137.erdos_137/Branches.lean)
-- `combinatorics`: [`problems/Erdos137.erdos_137/Implication.lean`](https://github.com/ddanila/lefttosolve/blob/a2ea9b6380960af3fdee60f6c507a20d27a41e8b/problems/Erdos137.erdos_137/Implication.lean)
-- `combinatorics`: [`problems/Erdos366.erdos_366/Implication.lean`](https://github.com/ddanila/lefttosolve/blob/a2ea9b6380960af3fdee60f6c507a20d27a41e8b/problems/Erdos366.erdos_366/Implication.lean)
-- `computer-science-verification`: [`problems/a387171/Compression.lean`](https://github.com/ddanila/lefttosolve/blob/a2ea9b6380960af3fdee60f6c507a20d27a41e8b/problems/a387171/Compression.lean)
-- `computer-science-verification`: [`problems/mo-191889/TunnellCompression.lean`](https://github.com/ddanila/lefttosolve/blob/a2ea9b6380960af3fdee60f6c507a20d27a41e8b/problems/mo-191889/TunnellCompression.lean)
-- `formalized-papers-general`: [`A283508.lean`](https://github.com/ddanila/lefttosolve/blob/a2ea9b6380960af3fdee60f6c507a20d27a41e8b/A283508.lean)
-- `formalized-papers-general`: [`A283508/Basic.lean`](https://github.com/ddanila/lefttosolve/blob/a2ea9b6380960af3fdee60f6c507a20d27a41e8b/A283508/Basic.lean)
-- `formalized-papers-general`: [`A283508/Locality.lean`](https://github.com/ddanila/lefttosolve/blob/a2ea9b6380960af3fdee60f6c507a20d27a41e8b/A283508/Locality.lean)
-- `geometry-topology`: [`problems/erdos263/Curvature.lean`](https://github.com/ddanila/lefttosolve/blob/a2ea9b6380960af3fdee60f6c507a20d27a41e8b/problems/erdos263/Curvature.lean)
+- `algebra`: [`problems/a299898/PolynomialCertificate.lean`](https://github.com/ddanila/lefttosolve/blob/c6b11d675ce4db034ba33df61e2a62a492e433b6/problems/a299898/PolynomialCertificate.lean)
+- `algebra`: [`problems/a299898/PolynomialLists.lean`](https://github.com/ddanila/lefttosolve/blob/c6b11d675ce4db034ba33df61e2a62a492e433b6/problems/a299898/PolynomialLists.lean)
+- `algebra`: [`problems/a321883/RingUnique.lean`](https://github.com/ddanila/lefttosolve/blob/c6b11d675ce4db034ba33df61e2a62a492e433b6/problems/a321883/RingUnique.lean)
+- `algebraic-geometry`: [`problems/a203533/LargeModuli.lean`](https://github.com/ddanila/lefttosolve/blob/c6b11d675ce4db034ba33df61e2a62a492e433b6/problems/a203533/LargeModuli.lean)
+- `algebraic-geometry`: [`problems/erdos263/CenterDivisor.lean`](https://github.com/ddanila/lefttosolve/blob/c6b11d675ce4db034ba33df61e2a62a492e433b6/problems/erdos263/CenterDivisor.lean)
+- `analysis`: [`problems/a269043/Asymptotic/ReflectedPrimes/Analytic.lean`](https://github.com/ddanila/lefttosolve/blob/c6b11d675ce4db034ba33df61e2a62a492e433b6/problems/a269043/Asymptotic/ReflectedPrimes/Analytic.lean)
+- `analysis`: [`problems/a269043/Asymptotic/SquareRatio.lean`](https://github.com/ddanila/lefttosolve/blob/c6b11d675ce4db034ba33df61e2a62a492e433b6/problems/a269043/Asymptotic/SquareRatio.lean)
+- `analysis`: [`problems/a269043/Asymptotic/SquareRatio/Average.lean`](https://github.com/ddanila/lefttosolve/blob/c6b11d675ce4db034ba33df61e2a62a492e433b6/problems/a269043/Asymptotic/SquareRatio/Average.lean)
+- `category-theory`: [`problems/mo-242299/AbelianLayerComparison.lean`](https://github.com/ddanila/lefttosolve/blob/c6b11d675ce4db034ba33df61e2a62a492e433b6/problems/mo-242299/AbelianLayerComparison.lean)
+- `combinatorics`: [`problems/Erdos137.erdos_137/Branches.lean`](https://github.com/ddanila/lefttosolve/blob/c6b11d675ce4db034ba33df61e2a62a492e433b6/problems/Erdos137.erdos_137/Branches.lean)
+- `combinatorics`: [`problems/Erdos137.erdos_137/Implication.lean`](https://github.com/ddanila/lefttosolve/blob/c6b11d675ce4db034ba33df61e2a62a492e433b6/problems/Erdos137.erdos_137/Implication.lean)
+- `combinatorics`: [`problems/Erdos366.erdos_366/Implication.lean`](https://github.com/ddanila/lefttosolve/blob/c6b11d675ce4db034ba33df61e2a62a492e433b6/problems/Erdos366.erdos_366/Implication.lean)
+- `computer-science-verification`: [`problems/a387171/Compression.lean`](https://github.com/ddanila/lefttosolve/blob/c6b11d675ce4db034ba33df61e2a62a492e433b6/problems/a387171/Compression.lean)
+- `computer-science-verification`: [`problems/mo-191889/TunnellCompression.lean`](https://github.com/ddanila/lefttosolve/blob/c6b11d675ce4db034ba33df61e2a62a492e433b6/problems/mo-191889/TunnellCompression.lean)
+- `formalized-papers-general`: [`A283508.lean`](https://github.com/ddanila/lefttosolve/blob/c6b11d675ce4db034ba33df61e2a62a492e433b6/A283508.lean)
+- `formalized-papers-general`: [`A283508/Basic.lean`](https://github.com/ddanila/lefttosolve/blob/c6b11d675ce4db034ba33df61e2a62a492e433b6/A283508/Basic.lean)
+- `formalized-papers-general`: [`A283508/Locality.lean`](https://github.com/ddanila/lefttosolve/blob/c6b11d675ce4db034ba33df61e2a62a492e433b6/A283508/Locality.lean)
+- `geometry-topology`: [`problems/erdos263/Curvature.lean`](https://github.com/ddanila/lefttosolve/blob/c6b11d675ce4db034ba33df61e2a62a492e433b6/problems/erdos263/Curvature.lean)

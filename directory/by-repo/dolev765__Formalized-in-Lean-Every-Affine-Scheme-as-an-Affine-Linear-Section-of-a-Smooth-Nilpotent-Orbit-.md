@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `cde27292f4c9e7872fcfd04ed80c5afd30b5623b`
 - **Formal Proof Files:** `24` (out of `36` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dolev765__Formalized-in-Lean-Every-Affine-Scheme-as-an-Affine-Linear-Section-of-a-Smooth-Nilpotent-Orbit-.jsonl.gz` (696 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.60 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `2026-09-15T22:55:57Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f8478f7b8706db8f176e3cc1954003af9c4113f0`
 - **Formal Proof Files:** `2,024` (out of `2,046` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jzuiddam__matrix-mult-exponent.jsonl.gz` (17.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.27.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `10.02 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.27.0` | **Last Pushed:** `2026-09-25T13:45:14Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

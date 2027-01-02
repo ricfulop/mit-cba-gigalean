@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1760393c9333a604de398bbb608d19e017d99e07`
 - **Formal Proof Files:** `81` (out of `131` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/buare__CubeToSU3Lean_QCDDynamics.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.16.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.64 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.16.0` | **Last Pushed:** `2026-12-25T08:51:09Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `3,120` (out of `4,146` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Verified-zkEVM__evm-asm.jsonl.gz` (33.3 KB)
 - **Upstream Git Size:** `93.70 MB` | **Stars:** `73` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2027-01-01T12:53:29Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2027-01-02T11:32:30Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
 ## Agent Commands

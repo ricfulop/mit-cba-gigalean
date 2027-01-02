@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `eeabab3975d10ab4deab216600a22cd3caae8e27`
 - **Formal Proof Files:** `1,613` (out of `6,804` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DomTheDeveloper__math.jsonl.gz` (22.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `261.92 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-19T11:51:35Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

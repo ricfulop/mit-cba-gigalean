@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/CathedralOS/Proofs
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `cda147146be5f3a0e56014483bb77174e5a66a6e`
-- **Formal Proof Files:** `1,426` (out of `2,808` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `e5b108d1c174ae85f1154237edd1f647c04726b8`
+- **Formal Proof Files:** `1,426` (out of `2,833` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/CathedralOS__Proofs.jsonl.gz` (17.6 KB)
-- **Upstream Git Size:** `7.87 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T09:01:16Z`
+- **Upstream Git Size:** `7.71 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T12:03:18Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -61,21 +61,21 @@ python3 scripts/gigalean.py fetch CathedralOS/Proofs --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`soundness/index_typing/FieldCall.lean`](https://github.com/CathedralOS/Proofs/blob/cda147146be5f3a0e56014483bb77174e5a66a6e/soundness/index_typing/FieldCall.lean)
-- `algebra`: [`soundness/iota_formation/FieldTyping.lean`](https://github.com/CathedralOS/Proofs/blob/cda147146be5f3a0e56014483bb77174e5a66a6e/soundness/iota_formation/FieldTyping.lean)
-- `algebra`: [`soundness/synchronization/PsiSiteFields.lean`](https://github.com/CathedralOS/Proofs/blob/cda147146be5f3a0e56014483bb77174e5a66a6e/soundness/synchronization/PsiSiteFields.lean)
-- `analysis`: [`landmarks/poincare/Classification.lean`](https://github.com/CathedralOS/Proofs/blob/cda147146be5f3a0e56014483bb77174e5a66a6e/landmarks/poincare/Classification.lean)
-- `analysis`: [`landmarks/poincare/Compactness.lean`](https://github.com/CathedralOS/Proofs/blob/cda147146be5f3a0e56014483bb77174e5a66a6e/landmarks/poincare/Compactness.lean)
-- `analysis`: [`landmarks/poincare/Composition.lean`](https://github.com/CathedralOS/Proofs/blob/cda147146be5f3a0e56014483bb77174e5a66a6e/landmarks/poincare/Composition.lean)
-- `combinatorics`: [`landmarks/poincare/germ/Matching.lean`](https://github.com/CathedralOS/Proofs/blob/cda147146be5f3a0e56014483bb77174e5a66a6e/landmarks/poincare/germ/Matching.lean)
-- `combinatorics`: [`landmarks/poincare/leaf/Incidence.lean`](https://github.com/CathedralOS/Proofs/blob/cda147146be5f3a0e56014483bb77174e5a66a6e/landmarks/poincare/leaf/Incidence.lean)
-- `combinatorics`: [`landmarks/poincare/radial/Graph.lean`](https://github.com/CathedralOS/Proofs/blob/cda147146be5f3a0e56014483bb77174e5a66a6e/landmarks/poincare/radial/Graph.lean)
-- `computer-science-verification`: [`soundness/driver_flow/ApplicationMissProtocol.lean`](https://github.com/CathedralOS/Proofs/blob/cda147146be5f3a0e56014483bb77174e5a66a6e/soundness/driver_flow/ApplicationMissProtocol.lean)
-- `computer-science-verification`: [`soundness/driver_flow/CompareProtocol.lean`](https://github.com/CathedralOS/Proofs/blob/cda147146be5f3a0e56014483bb77174e5a66a6e/soundness/driver_flow/CompareProtocol.lean)
-- `computer-science-verification`: [`soundness/driver_flow/HeadProtocol.lean`](https://github.com/CathedralOS/Proofs/blob/cda147146be5f3a0e56014483bb77174e5a66a6e/soundness/driver_flow/HeadProtocol.lean)
-- `formalized-papers-general`: [`inventory/Scan.lean`](https://github.com/CathedralOS/Proofs/blob/cda147146be5f3a0e56014483bb77174e5a66a6e/inventory/Scan.lean)
-- `formalized-papers-general`: [`inventory/Test.lean`](https://github.com/CathedralOS/Proofs/blob/cda147146be5f3a0e56014483bb77174e5a66a6e/inventory/Test.lean)
-- `formalized-papers-general`: [`inventory/Theorems.lean`](https://github.com/CathedralOS/Proofs/blob/cda147146be5f3a0e56014483bb77174e5a66a6e/inventory/Theorems.lean)
-- `geometry-topology`: [`soundness/consistency/Fundamental.lean`](https://github.com/CathedralOS/Proofs/blob/cda147146be5f3a0e56014483bb77174e5a66a6e/soundness/consistency/Fundamental.lean)
-- `hardware-circuits-zk`: [`soundness/inference_cache/PhysicalScopeLookup.lean`](https://github.com/CathedralOS/Proofs/blob/cda147146be5f3a0e56014483bb77174e5a66a6e/soundness/inference_cache/PhysicalScopeLookup.lean)
-- `information-game-theory`: [`soundness/synchronization/Capacity.lean`](https://github.com/CathedralOS/Proofs/blob/cda147146be5f3a0e56014483bb77174e5a66a6e/soundness/synchronization/Capacity.lean)
+- `algebra`: [`soundness/index_typing/FieldCall.lean`](https://github.com/CathedralOS/Proofs/blob/e5b108d1c174ae85f1154237edd1f647c04726b8/soundness/index_typing/FieldCall.lean)
+- `algebra`: [`soundness/iota_formation/FieldTyping.lean`](https://github.com/CathedralOS/Proofs/blob/e5b108d1c174ae85f1154237edd1f647c04726b8/soundness/iota_formation/FieldTyping.lean)
+- `algebra`: [`soundness/synchronization/PsiSiteFields.lean`](https://github.com/CathedralOS/Proofs/blob/e5b108d1c174ae85f1154237edd1f647c04726b8/soundness/synchronization/PsiSiteFields.lean)
+- `analysis`: [`landmarks/poincare/Classification.lean`](https://github.com/CathedralOS/Proofs/blob/e5b108d1c174ae85f1154237edd1f647c04726b8/landmarks/poincare/Classification.lean)
+- `analysis`: [`landmarks/poincare/Compactness.lean`](https://github.com/CathedralOS/Proofs/blob/e5b108d1c174ae85f1154237edd1f647c04726b8/landmarks/poincare/Compactness.lean)
+- `analysis`: [`landmarks/poincare/Composition.lean`](https://github.com/CathedralOS/Proofs/blob/e5b108d1c174ae85f1154237edd1f647c04726b8/landmarks/poincare/Composition.lean)
+- `combinatorics`: [`landmarks/poincare/germ/Matching.lean`](https://github.com/CathedralOS/Proofs/blob/e5b108d1c174ae85f1154237edd1f647c04726b8/landmarks/poincare/germ/Matching.lean)
+- `combinatorics`: [`landmarks/poincare/leaf/Incidence.lean`](https://github.com/CathedralOS/Proofs/blob/e5b108d1c174ae85f1154237edd1f647c04726b8/landmarks/poincare/leaf/Incidence.lean)
+- `combinatorics`: [`landmarks/poincare/radial/Graph.lean`](https://github.com/CathedralOS/Proofs/blob/e5b108d1c174ae85f1154237edd1f647c04726b8/landmarks/poincare/radial/Graph.lean)
+- `computer-science-verification`: [`soundness/driver_flow/ApplicationMissProtocol.lean`](https://github.com/CathedralOS/Proofs/blob/e5b108d1c174ae85f1154237edd1f647c04726b8/soundness/driver_flow/ApplicationMissProtocol.lean)
+- `computer-science-verification`: [`soundness/driver_flow/CompareProtocol.lean`](https://github.com/CathedralOS/Proofs/blob/e5b108d1c174ae85f1154237edd1f647c04726b8/soundness/driver_flow/CompareProtocol.lean)
+- `computer-science-verification`: [`soundness/driver_flow/HeadProtocol.lean`](https://github.com/CathedralOS/Proofs/blob/e5b108d1c174ae85f1154237edd1f647c04726b8/soundness/driver_flow/HeadProtocol.lean)
+- `formalized-papers-general`: [`inventory/Scan.lean`](https://github.com/CathedralOS/Proofs/blob/e5b108d1c174ae85f1154237edd1f647c04726b8/inventory/Scan.lean)
+- `formalized-papers-general`: [`inventory/Test.lean`](https://github.com/CathedralOS/Proofs/blob/e5b108d1c174ae85f1154237edd1f647c04726b8/inventory/Test.lean)
+- `formalized-papers-general`: [`inventory/Theorems.lean`](https://github.com/CathedralOS/Proofs/blob/e5b108d1c174ae85f1154237edd1f647c04726b8/inventory/Theorems.lean)
+- `geometry-topology`: [`soundness/consistency/Fundamental.lean`](https://github.com/CathedralOS/Proofs/blob/e5b108d1c174ae85f1154237edd1f647c04726b8/soundness/consistency/Fundamental.lean)
+- `hardware-circuits-zk`: [`soundness/inference_cache/PhysicalScopeLookup.lean`](https://github.com/CathedralOS/Proofs/blob/e5b108d1c174ae85f1154237edd1f647c04726b8/soundness/inference_cache/PhysicalScopeLookup.lean)
+- `information-game-theory`: [`soundness/synchronization/Capacity.lean`](https://github.com/CathedralOS/Proofs/blob/e5b108d1c174ae85f1154237edd1f647c04726b8/soundness/synchronization/Capacity.lean)

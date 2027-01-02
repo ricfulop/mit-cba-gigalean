@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a0dbc0d3fdc68e1d83d11368295ddc992b387a0a`
 - **Formal Proof Files:** `8,460` (out of `9,420` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LionSR__FTQCLean.jsonl.gz` (103.1 KB)
-- **Upstream Git Size:** `311.86 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2027-01-02T08:44:33Z`
+- **Upstream Git Size:** `313.70 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2027-01-02T11:35:44Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

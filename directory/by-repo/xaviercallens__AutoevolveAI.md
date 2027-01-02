@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `21c0247bbe78ecab56bb2af40f1060f2c427de08`
 - **Formal Proof Files:** `879` (out of `15,122` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/xaviercallens__AutoevolveAI.jsonl.gz` (10.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `248.18 MB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-11-30T09:29:02Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

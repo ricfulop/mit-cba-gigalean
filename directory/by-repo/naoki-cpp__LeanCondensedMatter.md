@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/naoki-cpp/LeanCondensedMatter
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `dc0ea9fd4859a6a08934e50ec4de6c17a9df36b6`
+- **Pinned Commit (`main`):** `5e3a30f6ad19222682cc8b0e900da659e6d7d867`
 - **Formal Proof Files:** `834` (out of `1,031` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/naoki-cpp__LeanCondensedMatter.jsonl.gz` (12.0 KB)
-- **Upstream Git Size:** `1.48 GB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T09:01:30Z`
+- **Upstream Git Size:** `1.49 GB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T11:26:17Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -52,21 +52,21 @@ python3 scripts/gigalean.py fetch naoki-cpp/LeanCondensedMatter --dest .cache/ch
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`LeanCondensedMatter/Crystal/LatticePointGroup/Gram.lean`](https://github.com/naoki-cpp/LeanCondensedMatter/blob/dc0ea9fd4859a6a08934e50ec4de6c17a9df36b6/LeanCondensedMatter/Crystal/LatticePointGroup/Gram.lean)
-- `algebra`: [`LeanCondensedMatter/Math/Algebra/ConnectedCorrelation.lean`](https://github.com/naoki-cpp/LeanCondensedMatter/blob/dc0ea9fd4859a6a08934e50ec4de6c17a9df36b6/LeanCondensedMatter/Math/Algebra/ConnectedCorrelation.lean)
-- `algebra`: [`LeanCondensedMatter/Math/Algebra/FiniteGeometric.lean`](https://github.com/naoki-cpp/LeanCondensedMatter/blob/dc0ea9fd4859a6a08934e50ec4de6c17a9df36b6/LeanCondensedMatter/Math/Algebra/FiniteGeometric.lean)
-- `algebraic-geometry`: [`LeanCondensedMatter.lean`](https://github.com/naoki-cpp/LeanCondensedMatter/blob/dc0ea9fd4859a6a08934e50ec4de6c17a9df36b6/LeanCondensedMatter.lean)
-- `algebraic-geometry`: [`LeanCondensedMatter/Crystal.lean`](https://github.com/naoki-cpp/LeanCondensedMatter/blob/dc0ea9fd4859a6a08934e50ec4de6c17a9df36b6/LeanCondensedMatter/Crystal.lean)
-- `algebraic-geometry`: [`LeanCondensedMatter/Crystal/Brillouin.lean`](https://github.com/naoki-cpp/LeanCondensedMatter/blob/dc0ea9fd4859a6a08934e50ec4de6c17a9df36b6/LeanCondensedMatter/Crystal/Brillouin.lean)
-- `analysis`: [`LeanCondensedMatter/Math/Analysis/Calculus.lean`](https://github.com/naoki-cpp/LeanCondensedMatter/blob/dc0ea9fd4859a6a08934e50ec4de6c17a9df36b6/LeanCondensedMatter/Math/Analysis/Calculus.lean)
-- `analysis`: [`LeanCondensedMatter/Math/Analysis/Calculus/AbsolutelyContinuous.lean`](https://github.com/naoki-cpp/LeanCondensedMatter/blob/dc0ea9fd4859a6a08934e50ec4de6c17a9df36b6/LeanCondensedMatter/Math/Analysis/Calculus/AbsolutelyContinuous.lean)
-- `analysis`: [`LeanCondensedMatter/Math/Analysis/Calculus/AlgebraicDerivative.lean`](https://github.com/naoki-cpp/LeanCondensedMatter/blob/dc0ea9fd4859a6a08934e50ec4de6c17a9df36b6/LeanCondensedMatter/Math/Analysis/Calculus/AlgebraicDerivative.lean)
-- `combinatorics`: [`LeanCondensedMatter/Crystal/Lattice.lean`](https://github.com/naoki-cpp/LeanCondensedMatter/blob/dc0ea9fd4859a6a08934e50ec4de6c17a9df36b6/LeanCondensedMatter/Crystal/Lattice.lean)
-- `combinatorics`: [`LeanCondensedMatter/Crystal/LatticePointGroup/PlanarReduction.lean`](https://github.com/naoki-cpp/LeanCondensedMatter/blob/dc0ea9fd4859a6a08934e50ec4de6c17a9df36b6/LeanCondensedMatter/Crystal/LatticePointGroup/PlanarReduction.lean)
-- `combinatorics`: [`LeanCondensedMatter/Crystal/LatticePointGroup/PlanarStabilizer.lean`](https://github.com/naoki-cpp/LeanCondensedMatter/blob/dc0ea9fd4859a6a08934e50ec4de6c17a9df36b6/LeanCondensedMatter/Crystal/LatticePointGroup/PlanarStabilizer.lean)
-- `geometry-topology`: [`LeanCondensedMatter/Math/Geometry/AngularKernel.lean`](https://github.com/naoki-cpp/LeanCondensedMatter/blob/dc0ea9fd4859a6a08934e50ec4de6c17a9df36b6/LeanCondensedMatter/Math/Geometry/AngularKernel.lean)
-- `geometry-topology`: [`LeanCondensedMatter/Math/Geometry/Berry/Pointwise.lean`](https://github.com/naoki-cpp/LeanCondensedMatter/blob/dc0ea9fd4859a6a08934e50ec4de6c17a9df36b6/LeanCondensedMatter/Math/Geometry/Berry/Pointwise.lean)
-- `geometry-topology`: [`LeanCondensedMatter/Math/Geometry/PlanarRotation.lean`](https://github.com/naoki-cpp/LeanCondensedMatter/blob/dc0ea9fd4859a6a08934e50ec4de6c17a9df36b6/LeanCondensedMatter/Math/Geometry/PlanarRotation.lean)
-- `linear-representation`: [`LeanCondensedMatter/Math/LinearAlgebra/AffineSpace/Translation.lean`](https://github.com/naoki-cpp/LeanCondensedMatter/blob/dc0ea9fd4859a6a08934e50ec4de6c17a9df36b6/LeanCondensedMatter/Math/LinearAlgebra/AffineSpace/Translation.lean)
-- `linear-representation`: [`LeanCondensedMatter/Math/LinearAlgebra/Eigenspace/Conjugation.lean`](https://github.com/naoki-cpp/LeanCondensedMatter/blob/dc0ea9fd4859a6a08934e50ec4de6c17a9df36b6/LeanCondensedMatter/Math/LinearAlgebra/Eigenspace/Conjugation.lean)
-- `linear-representation`: [`LeanCondensedMatter/Math/LinearAlgebra/ExteriorAlgebra/PartitionRefinement.lean`](https://github.com/naoki-cpp/LeanCondensedMatter/blob/dc0ea9fd4859a6a08934e50ec4de6c17a9df36b6/LeanCondensedMatter/Math/LinearAlgebra/ExteriorAlgebra/PartitionRefinement.lean)
+- `algebra`: [`LeanCondensedMatter/Crystal/LatticePointGroup/Gram.lean`](https://github.com/naoki-cpp/LeanCondensedMatter/blob/5e3a30f6ad19222682cc8b0e900da659e6d7d867/LeanCondensedMatter/Crystal/LatticePointGroup/Gram.lean)
+- `algebra`: [`LeanCondensedMatter/Math/Algebra/ConnectedCorrelation.lean`](https://github.com/naoki-cpp/LeanCondensedMatter/blob/5e3a30f6ad19222682cc8b0e900da659e6d7d867/LeanCondensedMatter/Math/Algebra/ConnectedCorrelation.lean)
+- `algebra`: [`LeanCondensedMatter/Math/Algebra/FiniteGeometric.lean`](https://github.com/naoki-cpp/LeanCondensedMatter/blob/5e3a30f6ad19222682cc8b0e900da659e6d7d867/LeanCondensedMatter/Math/Algebra/FiniteGeometric.lean)
+- `algebraic-geometry`: [`LeanCondensedMatter.lean`](https://github.com/naoki-cpp/LeanCondensedMatter/blob/5e3a30f6ad19222682cc8b0e900da659e6d7d867/LeanCondensedMatter.lean)
+- `algebraic-geometry`: [`LeanCondensedMatter/Crystal.lean`](https://github.com/naoki-cpp/LeanCondensedMatter/blob/5e3a30f6ad19222682cc8b0e900da659e6d7d867/LeanCondensedMatter/Crystal.lean)
+- `algebraic-geometry`: [`LeanCondensedMatter/Crystal/Brillouin.lean`](https://github.com/naoki-cpp/LeanCondensedMatter/blob/5e3a30f6ad19222682cc8b0e900da659e6d7d867/LeanCondensedMatter/Crystal/Brillouin.lean)
+- `analysis`: [`LeanCondensedMatter/Math/Analysis/Calculus.lean`](https://github.com/naoki-cpp/LeanCondensedMatter/blob/5e3a30f6ad19222682cc8b0e900da659e6d7d867/LeanCondensedMatter/Math/Analysis/Calculus.lean)
+- `analysis`: [`LeanCondensedMatter/Math/Analysis/Calculus/AbsolutelyContinuous.lean`](https://github.com/naoki-cpp/LeanCondensedMatter/blob/5e3a30f6ad19222682cc8b0e900da659e6d7d867/LeanCondensedMatter/Math/Analysis/Calculus/AbsolutelyContinuous.lean)
+- `analysis`: [`LeanCondensedMatter/Math/Analysis/Calculus/AlgebraicDerivative.lean`](https://github.com/naoki-cpp/LeanCondensedMatter/blob/5e3a30f6ad19222682cc8b0e900da659e6d7d867/LeanCondensedMatter/Math/Analysis/Calculus/AlgebraicDerivative.lean)
+- `combinatorics`: [`LeanCondensedMatter/Crystal/Lattice.lean`](https://github.com/naoki-cpp/LeanCondensedMatter/blob/5e3a30f6ad19222682cc8b0e900da659e6d7d867/LeanCondensedMatter/Crystal/Lattice.lean)
+- `combinatorics`: [`LeanCondensedMatter/Crystal/LatticePointGroup/PlanarReduction.lean`](https://github.com/naoki-cpp/LeanCondensedMatter/blob/5e3a30f6ad19222682cc8b0e900da659e6d7d867/LeanCondensedMatter/Crystal/LatticePointGroup/PlanarReduction.lean)
+- `combinatorics`: [`LeanCondensedMatter/Crystal/LatticePointGroup/PlanarStabilizer.lean`](https://github.com/naoki-cpp/LeanCondensedMatter/blob/5e3a30f6ad19222682cc8b0e900da659e6d7d867/LeanCondensedMatter/Crystal/LatticePointGroup/PlanarStabilizer.lean)
+- `geometry-topology`: [`LeanCondensedMatter/Math/Geometry/AngularKernel.lean`](https://github.com/naoki-cpp/LeanCondensedMatter/blob/5e3a30f6ad19222682cc8b0e900da659e6d7d867/LeanCondensedMatter/Math/Geometry/AngularKernel.lean)
+- `geometry-topology`: [`LeanCondensedMatter/Math/Geometry/Berry/Pointwise.lean`](https://github.com/naoki-cpp/LeanCondensedMatter/blob/5e3a30f6ad19222682cc8b0e900da659e6d7d867/LeanCondensedMatter/Math/Geometry/Berry/Pointwise.lean)
+- `geometry-topology`: [`LeanCondensedMatter/Math/Geometry/PlanarRotation.lean`](https://github.com/naoki-cpp/LeanCondensedMatter/blob/5e3a30f6ad19222682cc8b0e900da659e6d7d867/LeanCondensedMatter/Math/Geometry/PlanarRotation.lean)
+- `linear-representation`: [`LeanCondensedMatter/Math/LinearAlgebra/AffineSpace/Translation.lean`](https://github.com/naoki-cpp/LeanCondensedMatter/blob/5e3a30f6ad19222682cc8b0e900da659e6d7d867/LeanCondensedMatter/Math/LinearAlgebra/AffineSpace/Translation.lean)
+- `linear-representation`: [`LeanCondensedMatter/Math/LinearAlgebra/Eigenspace/Conjugation.lean`](https://github.com/naoki-cpp/LeanCondensedMatter/blob/5e3a30f6ad19222682cc8b0e900da659e6d7d867/LeanCondensedMatter/Math/LinearAlgebra/Eigenspace/Conjugation.lean)
+- `linear-representation`: [`LeanCondensedMatter/Math/LinearAlgebra/ExteriorAlgebra/PartitionRefinement.lean`](https://github.com/naoki-cpp/LeanCondensedMatter/blob/5e3a30f6ad19222682cc8b0e900da659e6d7d867/LeanCondensedMatter/Math/LinearAlgebra/ExteriorAlgebra/PartitionRefinement.lean)

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ce38eab15f90798d11e2455d7df769571e77e5fe`
 - **Formal Proof Files:** `1,096` (out of `2,167` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/FragileTech__hypostructure.jsonl.gz` (14.5 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `120.64 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-11-11T11:39:24Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7a1748306e026825ed6a5555516cc2f28989b2ac`
 - **Formal Proof Files:** `852` (out of `895` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kimihiro64__bombieri-vinogradov.jsonl.gz` (11.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1021.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-11-01T02:45:37Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

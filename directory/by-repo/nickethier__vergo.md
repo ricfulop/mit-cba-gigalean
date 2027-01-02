@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d520cb9a85d3425134365fcc656d535f230b4dd9`
 - **Formal Proof Files:** `1,051` (out of `3,978` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nickethier__vergo.jsonl.gz` (11.5 KB)
-- **Upstream Git Size:** `11.60 MB` | **Stars:** `3` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.22.0` | **Last Pushed:** `2027-01-02T08:54:14Z`
+- **Upstream Git Size:** `11.72 MB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.22.0` | **Last Pushed:** `2027-01-02T09:22:30Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

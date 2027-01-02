@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `028462066f8537e3b90fcd83c32194f1cd526e46`
 - **Formal Proof Files:** `799` (out of `2,230` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gersh__attested-compute.jsonl.gz` (10.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `11.02 MB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.1` | **Last Pushed:** `2026-09-01T12:09:59Z`
 - **Notes:** Transitive Lake/submodule dependency discovered via gersh/ternary-goldbach-lean.
 
 ## Agent Commands

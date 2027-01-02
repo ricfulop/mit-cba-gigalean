@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5c6bf1495774ea89088a5db88d9a5de4bef9ab71`
 - **Formal Proof Files:** `958` (out of `1,719` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/eth-act__zisk-fv.jsonl.gz` (11.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `120.27 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-11-18T13:49:25Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

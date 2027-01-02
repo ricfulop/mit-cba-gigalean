@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d46af51f7cf101f009d2977cbe19a1609a77c5ce`
 - **Formal Proof Files:** `238` (out of `2,103` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/albertjanvanhoek__Evolution-by-Emergence.jsonl.gz` (3.6 KB)
-- **Upstream Git Size:** `69.42 MB` | **Stars:** `3` | **License:** `CC-BY-4.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T08:52:21Z`
+- **Upstream Git Size:** `70.02 MB` | **Stars:** `3` | **License:** `CC-BY-4.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T10:32:43Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
