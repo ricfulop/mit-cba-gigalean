@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `12,202` (out of `12,225` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sxlxc__dch.jsonl.gz` (113.8 KB)
 - **Upstream Git Size:** `25.96 MB` | **Stars:** `1` | **License:** `CC0-1.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T06:00:49Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T09:52:20Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Dynamic Planar Convex Hull.
 
 ## Agent Commands
