@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `229` (out of `458` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/brielms__Directed-Arithmetic-Tensor-Geometry.jsonl.gz` (3.5 KB)
 - **Upstream Git Size:** `45.44 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T06:32:36Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T07:44:52Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

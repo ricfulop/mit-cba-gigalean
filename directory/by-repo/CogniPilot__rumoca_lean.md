@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7d05bd07fcdfa35b30ac4bf79c5243dd316dd641`
 - **Formal Proof Files:** `2,554` (out of `2,731` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/CogniPilot__rumoca_lean.jsonl.gz` (26.5 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `12.87 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-09-26T20:31:18Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

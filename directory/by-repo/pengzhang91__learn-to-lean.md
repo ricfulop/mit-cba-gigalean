@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2f29b1e03f1af0254a72050d9b0bfddd511a35bf`
 - **Formal Proof Files:** `398` (out of `422` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pengzhang91__learn-to-lean.jsonl.gz` (5.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.57 MB` | **Stars:** `7` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-09-06T15:25:31Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

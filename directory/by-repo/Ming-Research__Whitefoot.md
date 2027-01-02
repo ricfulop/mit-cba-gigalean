@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f7302262a6aba2e3df2ac0c7081c3fb1731a6205`
 - **Formal Proof Files:** `4,967` (out of `17,965` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Ming-Research__Whitefoot.jsonl.gz` (48.7 KB)
-- **Upstream Git Size:** `496.05 MB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T06:59:26Z`
+- **Upstream Git Size:** `497.13 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T07:53:36Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -2,14 +2,14 @@
 
 Mathematical logic, proof theory, computability theory, ZFC sets, and model theory.
 
-- **Total Formal Files:** `114,282`
-- **Contributing Repositories:** `766`
+- **Total Formal Files:** `116,605`
+- **Contributing Repositories:** `808`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain logic-foundations`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`endomorphosis/ipfs_datasets_py`](../by-repo/endomorphosis__ipfs_datasets_py.md) | 41,254 | 41,890 | `db002bf5` |
+| [`endomorphosis/ipfs_datasets_py`](../by-repo/endomorphosis__ipfs_datasets_py.md) | 41,262 | 41,898 | `d23bc096` |
 | [`sunke251127-debug/solved-math-problems`](../by-repo/sunke251127-debug__solved-math-problems.md) | 10,624 | 11,374 | `fe46fd54` |
 | [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 8,824 | 83,441 | `27113b69` |
 | [`lanxinge/YesMetaZFC`](../by-repo/lanxinge__YesMetaZFC.md) | 5,789 | 6,068 | `2e8021e8` |
@@ -33,7 +33,7 @@ Mathematical logic, proof theory, computability theory, ZFC sets, and model theo
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `ipfs_datasets_py` | 41,246 |
+| `ipfs_datasets_py` | 41,254 |
 | `problems` | 11,055 |
 | `Silmaril` | 8,813 |
 | `YesMetaZFC` | 6,508 |
@@ -47,12 +47,12 @@ Mathematical logic, proof theory, computability theory, ZFC sets, and model theo
 | `library` | 994 |
 | `OpenTuring` | 990 |
 | `formal-papers` | 982 |
+| `Foundation` | 955 |
 | `notes` | 913 |
 | `ModelTheory` | 888 |
 | `MeyerGeneralProblem` | 834 |
 | `TruthCore` | 763 |
 | `VaughtConjecture` | 729 |
-| `QML` | 690 |
 
 ## Sample Indexed Modules
 

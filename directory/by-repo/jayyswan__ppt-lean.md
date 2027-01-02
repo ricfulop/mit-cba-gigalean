@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `227` (out of `3,773` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jayyswan__ppt-lean.jsonl.gz` (3.1 KB)
 - **Upstream Git Size:** `29.20 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2027-01-02T06:44:30Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2027-01-02T07:10:25Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

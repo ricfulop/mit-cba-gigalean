@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `11dcca8fc3ab340358503278c46d72aef072a6e7`
 - **Formal Proof Files:** `420` (out of `472` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lixiang90__chen_theorem.jsonl.gz` (5.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `3.81 MB` | **Stars:** `6` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `2026-09-07T14:59:38Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

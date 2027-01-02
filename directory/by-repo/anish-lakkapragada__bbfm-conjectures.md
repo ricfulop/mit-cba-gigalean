@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `78578a9d633703c71631c8865f0f1a8b365905a8`
 - **Formal Proof Files:** `238` (out of `248` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/anish-lakkapragada__bbfm-conjectures.jsonl.gz` (2.9 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `522.0 KB` | **Stars:** `3` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-09-18T19:28:01Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9ca9e91f2ec518fe9f6b02a6e829d028196a1065`
 - **Formal Proof Files:** `1,166` (out of `1,563` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Plonky3__Plonky3-lean.jsonl.gz` (13.5 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `5.72 MB` | **Stars:** `9` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-02T16:55:45Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `42af1de59e5117823a4727330ca893518f926d1c`
 - **Formal Proof Files:** `4,460` (out of `4,497` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/OctantFoundry__erdos-931-lean.jsonl.gz` (44.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `267.85 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-27T13:34:36Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős problem 931 — equal prime support in disjoint intervals.
 
 ## Agent Commands

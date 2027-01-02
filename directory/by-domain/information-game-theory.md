@@ -2,8 +2,8 @@
 
 Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer duality.
 
-- **Total Formal Files:** `63,519`
-- **Contributing Repositories:** `1212`
+- **Total Formal Files:** `64,622`
+- **Contributing Repositories:** `1266`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain information-game-theory`
 
 ## Contributing Repositories
@@ -33,26 +33,26 @@ Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `library` | 6,836 |
-| `formal` | 3,282 |
+| `library` | 6,837 |
+| `formal` | 3,284 |
+| `Game` | 2,382 |
 | `CFSG` | 2,329 |
-| `formalization` | 2,146 |
-| `Game` | 1,939 |
+| `formalization` | 2,160 |
 | `InformationTheory` | 1,733 |
 | `ha` | 1,418 |
 | `games` | 1,309 |
 | `paper:openai-math` | 1,205 |
-| `GameTheory` | 1,161 |
+| `GameTheory` | 1,163 |
 | `tests` | 1,138 |
 | `Silmaril` | 993 |
 | `formal-papers` | 987 |
-| `Root` | 922 |
+| `Root` | 929 |
 | `TruthMines` | 741 |
 | `RunGameZ` | 729 |
 | `deletion-channel` | 626 |
 | `Hat720` | 589 |
-| `proofs` | 542 |
-| `vendor` | 530 |
+| `proofs` | 543 |
+| `vendor` | 533 |
 
 ## Sample Indexed Modules
 

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0f72cbc21799dac75b232d0eaa8e4ca1561ef828`
 - **Formal Proof Files:** `1,626` (out of `1,690` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/chris-dare-dev__derived-alg-geo-lean.jsonl.gz` (20.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `16.94 MB` | **Stars:** `3` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-24T21:36:20Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

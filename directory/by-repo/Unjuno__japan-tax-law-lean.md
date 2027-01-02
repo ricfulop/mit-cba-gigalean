@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `8f7e1e72dbb8a821a99c6974775fc005f749e690`
 - **Formal Proof Files:** `3,398` (out of `6,302` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Unjuno__japan-tax-law-lean.jsonl.gz` (32.7 KB)
-- **Upstream Git Size:** `539.18 MB` | **Stars:** `2` | **License:** `MIT`
+- **Upstream Git Size:** `542.96 MB` | **Stars:** `2` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T06:57:37Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

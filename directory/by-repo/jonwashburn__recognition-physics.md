@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `1,491` (out of `1,501` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jonwashburn__recognition-physics.jsonl.gz` (20.9 KB)
 - **Upstream Git Size:** `4.02 MB` | **Stars:** `0` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `2027-01-02T06:25:30Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `2027-01-02T07:31:29Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:lakefile.lean mathlib).
 
 ## Agent Commands

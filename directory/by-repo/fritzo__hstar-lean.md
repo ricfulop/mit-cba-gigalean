@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0cca78a22a1836a48a9d25417a7e937549cdb137`
 - **Formal Proof Files:** `2,375` (out of `2,707` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fritzo__hstar-lean.jsonl.gz` (24.3 KB)
-- **Upstream Git Size:** `9.81 MB` | **Stars:** `11` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T05:59:54Z`
+- **Upstream Git Size:** `9.91 MB` | **Stars:** `11` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T07:08:54Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

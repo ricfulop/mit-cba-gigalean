@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/pmatos/mojo-grimoire
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4565f856aa1c08ca63ba263a7106e5e276a62d4f`
-- **Formal Proof Files:** `3,297` (out of `42,161` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `4628c00c2fed376797751d7773ded18c6367dd96`
+- **Formal Proof Files:** `3,297` (out of `42,175` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pmatos__mojo-grimoire.jsonl.gz` (31.9 KB)
-- **Upstream Git Size:** `43.50 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T06:58:26Z`
+- **Upstream Git Size:** `43.63 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T07:49:13Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -55,21 +55,21 @@ python3 scripts/gigalean.py fetch pmatos/mojo-grimoire --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`docs/spec/MojoSpec/Parse/LateFields.lean`](https://github.com/pmatos/mojo-grimoire/blob/4565f856aa1c08ca63ba263a7106e5e276a62d4f/docs/spec/MojoSpec/Parse/LateFields.lean)
-- `algebra`: [`docs/spec/MojoSpec/Parse/ModuleFiles.lean`](https://github.com/pmatos/mojo-grimoire/blob/4565f856aa1c08ca63ba263a7106e5e276a62d4f/docs/spec/MojoSpec/Parse/ModuleFiles.lean)
-- `algebra`: [`docs/spec/MojoSpec/Parse/ModuleItems.lean`](https://github.com/pmatos/mojo-grimoire/blob/4565f856aa1c08ca63ba263a7106e5e276a62d4f/docs/spec/MojoSpec/Parse/ModuleItems.lean)
-- `analysis`: [`docs/spec/MojoSpec/Check/OperatorNames.lean`](https://github.com/pmatos/mojo-grimoire/blob/4565f856aa1c08ca63ba263a7106e5e276a62d4f/docs/spec/MojoSpec/Check/OperatorNames.lean)
-- `analysis`: [`docs/spec/MojoSpec/Parse/OperatorPlaces.lean`](https://github.com/pmatos/mojo-grimoire/blob/4565f856aa1c08ca63ba263a7106e5e276a62d4f/docs/spec/MojoSpec/Parse/OperatorPlaces.lean)
-- `analysis`: [`proofs/MojoGrimoireProofs/Check/OperatorNames.lean`](https://github.com/pmatos/mojo-grimoire/blob/4565f856aa1c08ca63ba263a7106e5e276a62d4f/proofs/MojoGrimoireProofs/Check/OperatorNames.lean)
-- `combinatorics`: [`docs/spec/MojoSpec/Comptime/Matching.lean`](https://github.com/pmatos/mojo-grimoire/blob/4565f856aa1c08ca63ba263a7106e5e276a62d4f/docs/spec/MojoSpec/Comptime/Matching.lean)
-- `combinatorics`: [`docs/spec/MojoSpec/Parse/Matching.lean`](https://github.com/pmatos/mojo-grimoire/blob/4565f856aa1c08ca63ba263a7106e5e276a62d4f/docs/spec/MojoSpec/Parse/Matching.lean)
-- `computer-science-verification`: [`docs/spec/MojoSpec.lean`](https://github.com/pmatos/mojo-grimoire/blob/4565f856aa1c08ca63ba263a7106e5e276a62d4f/docs/spec/MojoSpec.lean)
-- `computer-science-verification`: [`docs/spec/MojoSpec/Calls.lean`](https://github.com/pmatos/mojo-grimoire/blob/4565f856aa1c08ca63ba263a7106e5e276a62d4f/docs/spec/MojoSpec/Calls.lean)
-- `computer-science-verification`: [`docs/spec/MojoSpec/Chapters/Behaviour.lean`](https://github.com/pmatos/mojo-grimoire/blob/4565f856aa1c08ca63ba263a7106e5e276a62d4f/docs/spec/MojoSpec/Chapters/Behaviour.lean)
-- `hardware-circuits-zk`: [`proofs/MojoGrimoireProofs/Soundness/FrameLookup.lean`](https://github.com/pmatos/mojo-grimoire/blob/4565f856aa1c08ca63ba263a7106e5e276a62d4f/proofs/MojoGrimoireProofs/Soundness/FrameLookup.lean)
-- `linear-representation`: [`docs/spec/MojoSpec/Parse/Representation.lean`](https://github.com/pmatos/mojo-grimoire/blob/4565f856aa1c08ca63ba263a7106e5e276a62d4f/docs/spec/MojoSpec/Parse/Representation.lean)
-- `logic-foundations`: [`docs/spec/MojoSpec/Check/Logic.lean`](https://github.com/pmatos/mojo-grimoire/blob/4565f856aa1c08ca63ba263a7106e5e276a62d4f/docs/spec/MojoSpec/Check/Logic.lean)
-- `logic-foundations`: [`proofs/MojoGrimoireProofs/Soundness/Ended/Logic.lean`](https://github.com/pmatos/mojo-grimoire/blob/4565f856aa1c08ca63ba263a7106e5e276a62d4f/proofs/MojoGrimoireProofs/Soundness/Ended/Logic.lean)
-- `measure-dynamics`: [`proofs-broken/MojoGrimoireProofs/Check/ElaborationFlow.lean`](https://github.com/pmatos/mojo-grimoire/blob/4565f856aa1c08ca63ba263a7106e5e276a62d4f/proofs-broken/MojoGrimoireProofs/Check/ElaborationFlow.lean)
-- `measure-dynamics`: [`proofs/MojoGrimoireProofs/Check/ElaborationFlow.lean`](https://github.com/pmatos/mojo-grimoire/blob/4565f856aa1c08ca63ba263a7106e5e276a62d4f/proofs/MojoGrimoireProofs/Check/ElaborationFlow.lean)
-- `measure-dynamics`: [`proofs/MojoGrimoireProofs/Soundness/InitializerFlow.lean`](https://github.com/pmatos/mojo-grimoire/blob/4565f856aa1c08ca63ba263a7106e5e276a62d4f/proofs/MojoGrimoireProofs/Soundness/InitializerFlow.lean)
+- `algebra`: [`docs/spec/MojoSpec/Parse/LateFields.lean`](https://github.com/pmatos/mojo-grimoire/blob/4628c00c2fed376797751d7773ded18c6367dd96/docs/spec/MojoSpec/Parse/LateFields.lean)
+- `algebra`: [`docs/spec/MojoSpec/Parse/ModuleFiles.lean`](https://github.com/pmatos/mojo-grimoire/blob/4628c00c2fed376797751d7773ded18c6367dd96/docs/spec/MojoSpec/Parse/ModuleFiles.lean)
+- `algebra`: [`docs/spec/MojoSpec/Parse/ModuleItems.lean`](https://github.com/pmatos/mojo-grimoire/blob/4628c00c2fed376797751d7773ded18c6367dd96/docs/spec/MojoSpec/Parse/ModuleItems.lean)
+- `analysis`: [`docs/spec/MojoSpec/Check/OperatorNames.lean`](https://github.com/pmatos/mojo-grimoire/blob/4628c00c2fed376797751d7773ded18c6367dd96/docs/spec/MojoSpec/Check/OperatorNames.lean)
+- `analysis`: [`docs/spec/MojoSpec/Parse/OperatorPlaces.lean`](https://github.com/pmatos/mojo-grimoire/blob/4628c00c2fed376797751d7773ded18c6367dd96/docs/spec/MojoSpec/Parse/OperatorPlaces.lean)
+- `analysis`: [`proofs/MojoGrimoireProofs/Check/OperatorNames.lean`](https://github.com/pmatos/mojo-grimoire/blob/4628c00c2fed376797751d7773ded18c6367dd96/proofs/MojoGrimoireProofs/Check/OperatorNames.lean)
+- `combinatorics`: [`docs/spec/MojoSpec/Comptime/Matching.lean`](https://github.com/pmatos/mojo-grimoire/blob/4628c00c2fed376797751d7773ded18c6367dd96/docs/spec/MojoSpec/Comptime/Matching.lean)
+- `combinatorics`: [`docs/spec/MojoSpec/Parse/Matching.lean`](https://github.com/pmatos/mojo-grimoire/blob/4628c00c2fed376797751d7773ded18c6367dd96/docs/spec/MojoSpec/Parse/Matching.lean)
+- `computer-science-verification`: [`docs/spec/MojoSpec.lean`](https://github.com/pmatos/mojo-grimoire/blob/4628c00c2fed376797751d7773ded18c6367dd96/docs/spec/MojoSpec.lean)
+- `computer-science-verification`: [`docs/spec/MojoSpec/Calls.lean`](https://github.com/pmatos/mojo-grimoire/blob/4628c00c2fed376797751d7773ded18c6367dd96/docs/spec/MojoSpec/Calls.lean)
+- `computer-science-verification`: [`docs/spec/MojoSpec/Chapters/Behaviour.lean`](https://github.com/pmatos/mojo-grimoire/blob/4628c00c2fed376797751d7773ded18c6367dd96/docs/spec/MojoSpec/Chapters/Behaviour.lean)
+- `hardware-circuits-zk`: [`proofs/MojoGrimoireProofs/Soundness/FrameLookup.lean`](https://github.com/pmatos/mojo-grimoire/blob/4628c00c2fed376797751d7773ded18c6367dd96/proofs/MojoGrimoireProofs/Soundness/FrameLookup.lean)
+- `linear-representation`: [`docs/spec/MojoSpec/Parse/Representation.lean`](https://github.com/pmatos/mojo-grimoire/blob/4628c00c2fed376797751d7773ded18c6367dd96/docs/spec/MojoSpec/Parse/Representation.lean)
+- `logic-foundations`: [`docs/spec/MojoSpec/Check/Logic.lean`](https://github.com/pmatos/mojo-grimoire/blob/4628c00c2fed376797751d7773ded18c6367dd96/docs/spec/MojoSpec/Check/Logic.lean)
+- `logic-foundations`: [`proofs/MojoGrimoireProofs/Soundness/Ended/Logic.lean`](https://github.com/pmatos/mojo-grimoire/blob/4628c00c2fed376797751d7773ded18c6367dd96/proofs/MojoGrimoireProofs/Soundness/Ended/Logic.lean)
+- `measure-dynamics`: [`proofs-broken/MojoGrimoireProofs/Check/ElaborationFlow.lean`](https://github.com/pmatos/mojo-grimoire/blob/4628c00c2fed376797751d7773ded18c6367dd96/proofs-broken/MojoGrimoireProofs/Check/ElaborationFlow.lean)
+- `measure-dynamics`: [`proofs/MojoGrimoireProofs/Check/ElaborationFlow.lean`](https://github.com/pmatos/mojo-grimoire/blob/4628c00c2fed376797751d7773ded18c6367dd96/proofs/MojoGrimoireProofs/Check/ElaborationFlow.lean)
+- `measure-dynamics`: [`proofs/MojoGrimoireProofs/Soundness/InitializerFlow.lean`](https://github.com/pmatos/mojo-grimoire/blob/4628c00c2fed376797751d7773ded18c6367dd96/proofs/MojoGrimoireProofs/Soundness/InitializerFlow.lean)

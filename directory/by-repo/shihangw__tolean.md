@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/shihangw/tolean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9054fc79abbe70cca2ed7043a7a8151308e27287`
+- **Pinned Commit (`main`):** `0c1a01cf967c0f728b87278fc35a22042e4404d2`
 - **Formal Proof Files:** `676` (out of `2,911` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/shihangw__tolean.jsonl.gz` (8.2 KB)
-- **Upstream Git Size:** `8.18 MB` | **Stars:** `8` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2027-01-02T06:47:14Z`
+- **Upstream Git Size:** `8.25 MB` | **Stars:** `8` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2027-01-02T07:43:06Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -44,20 +44,20 @@ python3 scripts/gigalean.py fetch shihangw/tolean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`tests/typescript/corpus/translate/accept/booleanEquality.lean`](https://github.com/shihangw/tolean/blob/9054fc79abbe70cca2ed7043a7a8151308e27287/tests/typescript/corpus/translate/accept/booleanEquality.lean)
-- `algebra`: [`tests/typescript/corpus/translate/accept/booleanStrictEquality.lean`](https://github.com/shihangw/tolean/blob/9054fc79abbe70cca2ed7043a7a8151308e27287/tests/typescript/corpus/translate/accept/booleanStrictEquality.lean)
-- `algebra`: [`tests/typescript/corpus/translate/accept/errorDeclaredFields.lean`](https://github.com/shihangw/tolean/blob/9054fc79abbe70cca2ed7043a7a8151308e27287/tests/typescript/corpus/translate/accept/errorDeclaredFields.lean)
-- `computer-science-verification`: [`tests/typescript/parserDifferential.lean`](https://github.com/shihangw/tolean/blob/9054fc79abbe70cca2ed7043a7a8151308e27287/tests/typescript/parserDifferential.lean)
-- `computer-science-verification`: [`tolean/Go/Syntax/Lexer.lean`](https://github.com/shihangw/tolean/blob/9054fc79abbe70cca2ed7043a7a8151308e27287/tolean/Go/Syntax/Lexer.lean)
-- `computer-science-verification`: [`tolean/Go/Syntax/Parser.lean`](https://github.com/shihangw/tolean/blob/9054fc79abbe70cca2ed7043a7a8151308e27287/tolean/Go/Syntax/Parser.lean)
-- `formalized-papers-general`: [`playground/examples/sort-go/src/Sorting.lean`](https://github.com/shihangw/tolean/blob/9054fc79abbe70cca2ed7043a7a8151308e27287/playground/examples/sort-go/src/Sorting.lean)
-- `formalized-papers-general`: [`playground/examples/sort-go/theorems/Sort.proof.lean`](https://github.com/shihangw/tolean/blob/9054fc79abbe70cca2ed7043a7a8151308e27287/playground/examples/sort-go/theorems/Sort.proof.lean)
-- `formalized-papers-general`: [`playground/examples/sort-go/theorems/Sort.spec.lean`](https://github.com/shihangw/tolean/blob/9054fc79abbe70cca2ed7043a7a8151308e27287/playground/examples/sort-go/theorems/Sort.spec.lean)
-- `information-game-theory`: [`tests/typescript/corpus/translate/accept/errorClassArrowMessage.lean`](https://github.com/shihangw/tolean/blob/9054fc79abbe70cca2ed7043a7a8151308e27287/tests/typescript/corpus/translate/accept/errorClassArrowMessage.lean)
-- `number-theory`: [`tests/typescript/corpus/translate/accept/topLevelBigintArithmetic.lean`](https://github.com/shihangw/tolean/blob/9054fc79abbe70cca2ed7043a7a8151308e27287/tests/typescript/corpus/translate/accept/topLevelBigintArithmetic.lean)
-- `tactics-meta-infrastructure`: [`Main.lean`](https://github.com/shihangw/tolean/blob/9054fc79abbe70cca2ed7043a7a8151308e27287/Main.lean)
-- `tactics-meta-infrastructure`: [`tests/chain/access/Rbac.lean`](https://github.com/shihangw/tolean/blob/9054fc79abbe70cca2ed7043a7a8151308e27287/tests/chain/access/Rbac.lean)
-- `tactics-meta-infrastructure`: [`tests/chain/access/RbacCert.lean`](https://github.com/shihangw/tolean/blob/9054fc79abbe70cca2ed7043a7a8151308e27287/tests/chain/access/RbacCert.lean)
-- `theoretical-physics-quantum-gravity`: [`tests/typescript/corpus/translate/accept/ifNotNull.lean`](https://github.com/shihangw/tolean/blob/9054fc79abbe70cca2ed7043a7a8151308e27287/tests/typescript/corpus/translate/accept/ifNotNull.lean)
-- `theoretical-physics-quantum-gravity`: [`tests/typescript/corpus/translate/accept/looseNullTest.lean`](https://github.com/shihangw/tolean/blob/9054fc79abbe70cca2ed7043a7a8151308e27287/tests/typescript/corpus/translate/accept/looseNullTest.lean)
-- `theoretical-physics-quantum-gravity`: [`tests/typescript/corpus/translate/accept/nullMatch.lean`](https://github.com/shihangw/tolean/blob/9054fc79abbe70cca2ed7043a7a8151308e27287/tests/typescript/corpus/translate/accept/nullMatch.lean)
+- `algebra`: [`tests/typescript/corpus/translate/accept/booleanEquality.lean`](https://github.com/shihangw/tolean/blob/0c1a01cf967c0f728b87278fc35a22042e4404d2/tests/typescript/corpus/translate/accept/booleanEquality.lean)
+- `algebra`: [`tests/typescript/corpus/translate/accept/booleanStrictEquality.lean`](https://github.com/shihangw/tolean/blob/0c1a01cf967c0f728b87278fc35a22042e4404d2/tests/typescript/corpus/translate/accept/booleanStrictEquality.lean)
+- `algebra`: [`tests/typescript/corpus/translate/accept/errorDeclaredFields.lean`](https://github.com/shihangw/tolean/blob/0c1a01cf967c0f728b87278fc35a22042e4404d2/tests/typescript/corpus/translate/accept/errorDeclaredFields.lean)
+- `computer-science-verification`: [`tests/typescript/parserDifferential.lean`](https://github.com/shihangw/tolean/blob/0c1a01cf967c0f728b87278fc35a22042e4404d2/tests/typescript/parserDifferential.lean)
+- `computer-science-verification`: [`tolean/Go/Syntax/Lexer.lean`](https://github.com/shihangw/tolean/blob/0c1a01cf967c0f728b87278fc35a22042e4404d2/tolean/Go/Syntax/Lexer.lean)
+- `computer-science-verification`: [`tolean/Go/Syntax/Parser.lean`](https://github.com/shihangw/tolean/blob/0c1a01cf967c0f728b87278fc35a22042e4404d2/tolean/Go/Syntax/Parser.lean)
+- `formalized-papers-general`: [`playground/examples/sort-go/src/Sorting.lean`](https://github.com/shihangw/tolean/blob/0c1a01cf967c0f728b87278fc35a22042e4404d2/playground/examples/sort-go/src/Sorting.lean)
+- `formalized-papers-general`: [`playground/examples/sort-go/theorems/Sort.proof.lean`](https://github.com/shihangw/tolean/blob/0c1a01cf967c0f728b87278fc35a22042e4404d2/playground/examples/sort-go/theorems/Sort.proof.lean)
+- `formalized-papers-general`: [`playground/examples/sort-go/theorems/Sort.spec.lean`](https://github.com/shihangw/tolean/blob/0c1a01cf967c0f728b87278fc35a22042e4404d2/playground/examples/sort-go/theorems/Sort.spec.lean)
+- `information-game-theory`: [`tests/typescript/corpus/translate/accept/errorClassArrowMessage.lean`](https://github.com/shihangw/tolean/blob/0c1a01cf967c0f728b87278fc35a22042e4404d2/tests/typescript/corpus/translate/accept/errorClassArrowMessage.lean)
+- `number-theory`: [`tests/typescript/corpus/translate/accept/topLevelBigintArithmetic.lean`](https://github.com/shihangw/tolean/blob/0c1a01cf967c0f728b87278fc35a22042e4404d2/tests/typescript/corpus/translate/accept/topLevelBigintArithmetic.lean)
+- `tactics-meta-infrastructure`: [`Main.lean`](https://github.com/shihangw/tolean/blob/0c1a01cf967c0f728b87278fc35a22042e4404d2/Main.lean)
+- `tactics-meta-infrastructure`: [`tests/chain/access/Rbac.lean`](https://github.com/shihangw/tolean/blob/0c1a01cf967c0f728b87278fc35a22042e4404d2/tests/chain/access/Rbac.lean)
+- `tactics-meta-infrastructure`: [`tests/chain/access/RbacCert.lean`](https://github.com/shihangw/tolean/blob/0c1a01cf967c0f728b87278fc35a22042e4404d2/tests/chain/access/RbacCert.lean)
+- `theoretical-physics-quantum-gravity`: [`tests/typescript/corpus/translate/accept/ifNotNull.lean`](https://github.com/shihangw/tolean/blob/0c1a01cf967c0f728b87278fc35a22042e4404d2/tests/typescript/corpus/translate/accept/ifNotNull.lean)
+- `theoretical-physics-quantum-gravity`: [`tests/typescript/corpus/translate/accept/looseNullTest.lean`](https://github.com/shihangw/tolean/blob/0c1a01cf967c0f728b87278fc35a22042e4404d2/tests/typescript/corpus/translate/accept/looseNullTest.lean)
+- `theoretical-physics-quantum-gravity`: [`tests/typescript/corpus/translate/accept/nullMatch.lean`](https://github.com/shihangw/tolean/blob/0c1a01cf967c0f728b87278fc35a22042e4404d2/tests/typescript/corpus/translate/accept/nullMatch.lean)

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9ba812d23273d5ffc7ec7598a70f82c3a55b4b0a`
 - **Formal Proof Files:** `266` (out of `406` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rinard__Nexis.jsonl.gz` (3.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `832.0 KB` | **Stars:** `4` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-09-11T01:53:29Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -2,13 +2,14 @@
 
 Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scientific computing.
 
-- **Total Formal Files:** `128,645`
-- **Contributing Repositories:** `1507`
+- **Total Formal Files:** `244,908`
+- **Contributing Repositories:** `1575`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain optimization-numerical`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
+| [`MColbrook/Pompeiu_Schiffer`](../by-repo/MColbrook__Pompeiu_Schiffer.md) | 111,225 | 111,343 | `4269119d` |
 | [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 10,163 | 506,739 | `48482e06` |
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 5,983 | 337,495 | `aabc7405` |
 | [`eth-sri/leanlean-october`](../by-repo/eth-sri__leanlean-october.md) | 4,831 | 245,521 | `70697f20` |
@@ -23,16 +24,16 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | [`optpku/ReasLib`](../by-repo/optpku__ReasLib.md) | 2,464 | 14,955 | `7d0275b6` |
 | [`MColbrook/forsythe-restarted-cg`](../by-repo/MColbrook__forsythe-restarted-cg.md) | 2,359 | 3,008 | `ad74ad80` |
 | [`formal-math-library/quantum-topology`](../by-repo/formal-math-library__quantum-topology.md) | 2,252 | 356,344 | `cc485809` |
+| [`SkidanovAlex/leaneval-deepseek`](../by-repo/SkidanovAlex__leaneval-deepseek.md) | 2,233 | 107,041 | `896822d0` |
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 2,127 | 38,418 | `35194a3e` |
 | [`alvnukov/idt-lang`](../by-repo/alvnukov__idt-lang.md) | 2,093 | 2,456 | `2f4ae39d` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,805 | 138,695 | `8f925f38` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,792 | 175,187 | `7cbf7a0c` |
-| [`exaspec/leanexe`](../by-repo/exaspec__leanexe.md) | 1,761 | 6,678 | `618aaadc` |
-| [`lean-dojo/FloatLib`](../by-repo/lean-dojo__FloatLib.md) | 1,732 | 2,380 | `fdbbf094` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
+| `lean-proof` | 111,225 |
 | `library` | 4,060 |
 | `ConvexUnfolding` | 3,918 |
 | `LongTails` | 3,900 |
@@ -52,7 +53,6 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | `NumericalAnalysis` | 1,627 |
 | `Experiments` | 1,625 |
 | `Development` | 1,536 |
-| `FloatLib` | 1,535 |
 
 ## Sample Indexed Modules
 

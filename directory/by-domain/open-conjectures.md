@@ -2,8 +2,8 @@
 
 Open conjecture statements across Erdos problems, OEIS, and benchmark challenge suites.
 
-- **Total Formal Files:** `213,576`
-- **Contributing Repositories:** `296`
+- **Total Formal Files:** `213,594`
+- **Contributing Repositories:** `300`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain open-conjectures`
 
 ## Contributing Repositories
@@ -17,9 +17,9 @@ Open conjecture statements across Erdos problems, OEIS, and benchmark challenge 
 | [`rolottr/erdos-302-sum-free-upper`](../by-repo/rolottr__erdos-302-sum-free-upper.md) | 1,627 | 1,629 | `9912a588` |
 | [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | 1,405 | 3,221 | `8f887c20` |
 | [`brianrabern/bkdb`](../by-repo/brianrabern__bkdb.md) | 1,330 | 1,714 | `769f1683` |
-| [`1337isnot1337/solved-conjectures`](../by-repo/1337isnot1337__solved-conjectures.md) | 1,108 | 15,366 | `b0ba12ca` |
+| [`1337isnot1337/solved-conjectures`](../by-repo/1337isnot1337__solved-conjectures.md) | 1,110 | 15,442 | `7154fc12` |
 | [`Thormatt/generalized-fermat-twenty-one`](../by-repo/Thormatt__generalized-fermat-twenty-one.md) | 1,108 | 1,312 | `b3c495b8` |
-| [`rajveersinh-is-dev/ProofGen`](../by-repo/rajveersinh-is-dev__ProofGen.md) | 996 | 1,077 | `aa1129fc` |
+| [`rajveersinh-is-dev/ProofGen`](../by-repo/rajveersinh-is-dev__ProofGen.md) | 996 | 1,077 | `4c236f51` |
 | [`realyoumingliu/formal-conjectures`](../by-repo/realyoumingliu__formal-conjectures.md) | 803 | 2,371 | `fcc65ae9` |
 | [`Svyable/formal-conjectures`](../by-repo/Svyable__formal-conjectures.md) | 757 | 2,230 | `2e7c6cc0` |
 | [`frido22/formal-conjectures`](../by-repo/frido22__formal-conjectures.md) | 735 | 2,200 | `f606af16` |
@@ -43,8 +43,8 @@ Open conjecture statements across Erdos problems, OEIS, and benchmark challenge 
 | `FormalConjectures` | 2,612 |
 | `Erdos302` | 1,624 |
 | `Proofs` | 1,210 |
-| `integrations` | 1,099 |
-| `Root` | 1,040 |
+| `integrations` | 1,101 |
+| `Root` | 1,045 |
 | `ProofGen` | 972 |
 | `Zeta23` | 713 |
 | `Erdos1066` | 645 |

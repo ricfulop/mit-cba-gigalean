@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `fdb43ebfa5757c931cb431bf1d60afbdb73befa1`
 - **Formal Proof Files:** `302` (out of `4,519` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/xaviercallens__SocrateAI-Scientific-Agora-RamanujanNeuroSymbolic.jsonl.gz` (4.8 KB)
-- **Upstream Git Size:** `129.52 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-02T06:56:48Z`
+- **Upstream Git Size:** `122.18 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-02T07:27:14Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

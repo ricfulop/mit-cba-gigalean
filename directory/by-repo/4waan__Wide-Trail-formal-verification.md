@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `46f852a372e2153474dc68fd4698a00b05defe6a`
 - **Formal Proof Files:** `147` (out of `185` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/4waan__Wide-Trail-formal-verification.jsonl.gz` (1.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.47 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-11-28T14:44:07Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

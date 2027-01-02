@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e26486d3ee787a6f1e279217fdda0f747d4a4ad9`
 - **Formal Proof Files:** `987` (out of `3,356` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nocompiler-dev__h5i-app-bench.jsonl.gz` (10.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `12.04 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-12-11T04:54:49Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

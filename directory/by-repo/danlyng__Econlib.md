@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d7bd9477476cade1c6695c8891746048ceddc52f`
 - **Formal Proof Files:** `661` (out of `674` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/danlyng__Econlib.jsonl.gz` (9.5 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.70 MB` | **Stars:** `13` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-10-19T18:58:40Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

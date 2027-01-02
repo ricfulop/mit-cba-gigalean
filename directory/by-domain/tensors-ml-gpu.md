@@ -2,18 +2,18 @@
 
 GPU/PTX kernel verification, verified neural networks, autograd, tensor compilers, and tensor networks.
 
-- **Total Formal Files:** `327,107`
-- **Contributing Repositories:** `1703`
+- **Total Formal Files:** `334,842`
+- **Contributing Repositories:** `1788`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain tensors-ml-gpu`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`latticedefect/rh-lean`](../by-repo/latticedefect__rh-lean.md) | 71,893 | 138,550 | `d8b4d619` |
+| [`latticedefect/rh-lean`](../by-repo/latticedefect__rh-lean.md) | 71,915 | 138,583 | `5e358c18` |
 | [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 26,915 | 83,441 | `27113b69` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 26,860 | 228,491 | `a41915e0` |
 | [`joangorting/lean-danish-law`](../by-repo/joangorting__lean-danish-law.md) | 16,479 | 16,611 | `da4d744d` |
-| [`kumori-ai/sparebrains`](../by-repo/kumori-ai__sparebrains.md) | 9,736 | 12,711 | `2542dec3` |
+| [`kumori-ai/sparebrains`](../by-repo/kumori-ai__sparebrains.md) | 9,736 | 12,711 | `46b8e9dc` |
 | [`opencompl/lean-mlir`](../by-repo/opencompl__lean-mlir.md) | 9,446 | 9,449 | `b8c4a771` |
 | [`tejasvi/romanoff-constant`](../by-repo/tejasvi__romanoff-constant.md) | 8,567 | 8,567 | `f3615de1` |
 | [`builtin-pb/Lachesis`](../by-repo/builtin-pb__Lachesis.md) | 7,975 | 8,650 | `b8e726c9` |
@@ -25,10 +25,10 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | [`pmaronow/sk-4-5-palomar`](../by-repo/pmaronow__sk-4-5-palomar.md) | 4,493 | 5,189 | `9daf7969` |
 | [`umpolungfish/p4rakernel`](../by-repo/umpolungfish__p4rakernel.md) | 4,041 | 11,266 | `c0578b9a` |
 | [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | 3,745 | 93,940 | `0c663552` |
-| [`levkropp/peanlib`](../by-repo/levkropp__peanlib.md) | 3,325 | 31,584 | `52b95513` |
+| [`hongseok-yang/neural-combinatorics`](../by-repo/hongseok-yang__neural-combinatorics.md) | 3,328 | 3,907 | `98a0ad9f` |
+| [`levkropp/peanlib`](../by-repo/levkropp__peanlib.md) | 3,325 | 31,607 | `954dd3d4` |
 | [`pmaronow/sk-mean-bias-palomar`](../by-repo/pmaronow__sk-mean-bias-palomar.md) | 3,263 | 4,634 | `7601a9d5` |
 | [`eth-sri/leanlean-october`](../by-repo/eth-sri__leanlean-october.md) | 3,180 | 245,521 | `70697f20` |
-| [`cmlsharp/gordiehowe`](../by-repo/cmlsharp__gordiehowe.md) | 3,117 | 7,278 | `d45ed7b5` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -43,16 +43,16 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | `SSA` | 9,253 |
 | `lean_u3g_kernel` | 8,567 |
 | `Lachesis` | 7,975 |
-| `tests` | 7,732 |
+| `tests` | 7,733 |
 | `global` | 6,289 |
 | `Book` | 6,245 |
-| `formal` | 6,184 |
-| `Vendor` | 5,826 |
-| `Theorems` | 4,543 |
+| `formal` | 6,243 |
+| `Vendor` | 5,848 |
+| `Theorems` | 4,547 |
 | `TNLean` | 4,511 |
-| `Solutions` | 4,189 |
-| `proofs` | 3,778 |
-| `survey` | 3,325 |
+| `Solutions` | 4,194 |
+| `proofs` | 3,788 |
+| `discussions` | 3,328 |
 
 ## Sample Indexed Modules
 

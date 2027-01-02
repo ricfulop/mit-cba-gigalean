@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7ad40d624cd6099c8e2c67ffa5289fa49489b111`
 - **Formal Proof Files:** `19,976` (out of `20,002` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sheilman77__one_third_two_thirds_formalv2.jsonl.gz` (140.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `878.16 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-02T05:49:35Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The 1/3–2/3 conjecture for finite partially ordered sets.
 
 ## Agent Commands

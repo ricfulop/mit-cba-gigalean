@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8d08f89a6d05c5e8368e91659bd6e117fbb74c4e`
 - **Formal Proof Files:** `385` (out of `421` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/meelgroup__arlib.jsonl.gz` (5.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.84 MB` | **Stars:** `6` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-10-17T03:38:58Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
