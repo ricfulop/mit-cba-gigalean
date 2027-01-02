@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `abcb12911b44c51bd6d96f76bebeff24e43b5523`
 - **Formal Proof Files:** `437` (out of `465` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/EgoFakeFantasy__IBLP-Wellfoundedness.jsonl.gz` (4.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `652.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-26T06:13:20Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
