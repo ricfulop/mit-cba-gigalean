@@ -2,7 +2,7 @@
 
 Standalone machine-checked research papers grouped by period and monograph.
 
-- **Repositories:** `230` | **Total Formal Files:** `667,457`
+- **Repositories:** `231` | **Total Formal Files:** `667,540`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
@@ -105,6 +105,7 @@ Standalone machine-checked research papers grouped by period and monograph.
 | [`jjtripodo-lgtm/proof-complexity-companions`](../by-repo/jjtripodo-lgtm__proof-complexity-companions.md) | `lean4` | `curated` | 92 | `tactics-meta-infrastructure` | `54a92c39f3` |
 | [`Apsiape/houghton-sofic-profile`](../by-repo/Apsiape__houghton-sofic-profile.md) | `lean4` | `curated` | 87 | `tactics-meta-infrastructure` | `eff086fc19` |
 | [`DerekZeyuZeng/SingFoli_Realization`](../by-repo/DerekZeyuZeng__SingFoli_Realization.md) | `lean4` | `community` | 83 | `linear-representation` | `e6da9f4ed0` |
+| [`litchi-leeDUT/ScalePSI`](../by-repo/litchi-leeDUT__ScalePSI.md) | `lean4` | `community` | 83 | `tactics-meta-infrastructure` | `58ddb548fa` |
 | [`mo271/FormalBook`](../by-repo/mo271__FormalBook.md) | `lean4` | `curated` | 83 | `formalized-papers-general` | `f135196bfa` |
 | [`Apsiape/undecidable-phase-diagram`](../by-repo/Apsiape__undecidable-phase-diagram.md) | `lean4` | `curated` | 80 | `tactics-meta-infrastructure` | `3f11247418` |
 | [`isadofschi/relative-andrews-curtis`](../by-repo/isadofschi__relative-andrews-curtis.md) | `lean4` | `community` | 76 | `geometry-topology` | `18b5d9fef4` |
