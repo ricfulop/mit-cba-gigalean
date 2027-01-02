@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `43be27c8d9f782299d8ec4486255e5b2dcaf17a8`
 - **Formal Proof Files:** `92` (out of `222` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/WarpRomo__agentic-compute-proofs.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `464.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T06:21:44Z`
+- **Upstream Git Size:** `652.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T07:11:14Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

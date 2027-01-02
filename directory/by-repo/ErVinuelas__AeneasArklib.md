@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d35b02ab4b4c0761033e062a51302f277b7e9ae7`
 - **Formal Proof Files:** `49` (out of `431` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ErVinuelas__AeneasArklib.jsonl.gz` (661 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `134.41 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-10-26T16:34:30Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

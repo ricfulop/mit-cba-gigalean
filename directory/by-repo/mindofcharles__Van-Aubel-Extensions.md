@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a6171ac9210bb1af23a8c7772042f62cbaedf881`
 - **Formal Proof Files:** `19` (out of `37` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mindofcharles__Van-Aubel-Extensions.jsonl.gz` (425 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `130.0 KB` | **Stars:** `4` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-11-20T13:53:20Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

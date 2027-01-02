@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `99fc964f28ba8cff39327135f40456cd7f62871b`
 - **Formal Proof Files:** `21` (out of `129` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AtomGraph__First-Principles-of-the-Web.jsonl.gz` (398 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.15.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `17.04 MB` | **Stars:** `4` | **License:** `CC-BY-SA-4.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.15.0` | **Last Pushed:** `2026-12-27T11:06:51Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

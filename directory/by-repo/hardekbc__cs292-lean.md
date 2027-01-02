@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `eb4d5c0c6e1ac2a1a69d65b3672cdbbb0d21858e`
 - **Formal Proof Files:** `48` (out of `59` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hardekbc__cs292-lean.jsonl.gz` (704 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `287.0 KB` | **Stars:** `4` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-11-18T00:48:55Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b8d342ab889845e7efcb9c29d964baab2250aa53`
 - **Formal Proof Files:** `19,087` (out of `19,529` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/7pocheR__Pierce-Birkhoff.jsonl.gz` (130.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `833.18 MB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc1` | **Last Pushed:** `2026-10-04T07:18:27Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

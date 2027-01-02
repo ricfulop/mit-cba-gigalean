@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a5645221b6e8e90f630584f9366ae0ea935385be`
 - **Formal Proof Files:** `128` (out of `1,010` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/simon-ai-labs__selvage.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `53.65 MB` | **Stars:** `8` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T06:57:42Z`
+- **Upstream Git Size:** `54.52 MB` | **Stars:** `8` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T07:22:56Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

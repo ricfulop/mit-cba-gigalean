@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e0bc140c17898d66887159c8b1324b9290ffc807`
 - **Formal Proof Files:** `16` (out of `375` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ndpvt-web__claude-dag-skill.jsonl.gz` (362 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `197.0 KB` | **Stars:** `4` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-10-31T10:51:21Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `8` (out of `12` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/avigad__verification_demo.jsonl.gz` (268 B)
 - **Upstream Git Size:** `21.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.13.0-rc3` | **Last Pushed:** `2024-10-04T20:51:16Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.13.0-rc3` | **Last Pushed:** `2024-10-04T20:51:20Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

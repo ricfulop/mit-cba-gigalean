@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `44fc310b4e1a71c5c298dcb59b32f12cd9e72ec6`
 - **Formal Proof Files:** `50` (out of `58` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/acemoglu__dhtt-tricategories-lean4.jsonl.gz` (772 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `865.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-26T14:31:18Z`
 - **Notes:** Auto-discovered via Lean Zulip (#AI authored projects).
 
 ## Agent Commands

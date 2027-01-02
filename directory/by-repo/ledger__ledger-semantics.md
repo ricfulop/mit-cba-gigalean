@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `88ac5adece595b23f71ece36709bbf0da29a53c1`
 - **Formal Proof Files:** `35` (out of `44` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ledger__ledger-semantics.jsonl.gz` (503 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `759.0 KB` | **Stars:** `17` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-11-28T02:08:42Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

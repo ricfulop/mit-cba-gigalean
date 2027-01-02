@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `68a944256f69e9344b42a2cab77695206d9be14f`
 - **Formal Proof Files:** `12` (out of `22` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ghuntley__hegel-lean.jsonl.gz` (312 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `24.0 KB` | **Stars:** `5` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-07-14T20:40:05Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

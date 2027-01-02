@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/aleksejmohov647-hub/boundary-inversion-lean4
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b74c104ffe7837b2fecf6e4ffce5ca01e2a457b8`
+- **Pinned Commit (`main`):** `c68aafe66a7790b12ea89dba3649ab6195251c64`
 - **Formal Proof Files:** `8` (out of `20` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/aleksejmohov647-hub__boundary-inversion-lean4.jsonl.gz` (309 B)
 - **Upstream Git Size:** `27.08 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T06:48:41Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T07:39:25Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch aleksejmohov647-hub/boundary-inversion-lean4 -
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebraic-geometry`: [`CohomologicalRankJump.lean`](https://github.com/aleksejmohov647-hub/boundary-inversion-lean4/blob/b74c104ffe7837b2fecf6e4ffce5ca01e2a457b8/CohomologicalRankJump.lean)
-- `linear-representation`: [`BridgeCliffordSl.lean`](https://github.com/aleksejmohov647-hub/boundary-inversion-lean4/blob/b74c104ffe7837b2fecf6e4ffce5ca01e2a457b8/BridgeCliffordSl.lean)
-- `linear-representation`: [`RankJump.lean`](https://github.com/aleksejmohov647-hub/boundary-inversion-lean4/blob/b74c104ffe7837b2fecf6e4ffce5ca01e2a457b8/RankJump.lean)
-- `linear-representation`: [`SkewTransport.lean`](https://github.com/aleksejmohov647-hub/boundary-inversion-lean4/blob/b74c104ffe7837b2fecf6e4ffce5ca01e2a457b8/SkewTransport.lean)
+- `algebraic-geometry`: [`CohomologicalRankJump.lean`](https://github.com/aleksejmohov647-hub/boundary-inversion-lean4/blob/c68aafe66a7790b12ea89dba3649ab6195251c64/CohomologicalRankJump.lean)
+- `linear-representation`: [`BridgeCliffordSl.lean`](https://github.com/aleksejmohov647-hub/boundary-inversion-lean4/blob/c68aafe66a7790b12ea89dba3649ab6195251c64/BridgeCliffordSl.lean)
+- `linear-representation`: [`RankJump.lean`](https://github.com/aleksejmohov647-hub/boundary-inversion-lean4/blob/c68aafe66a7790b12ea89dba3649ab6195251c64/RankJump.lean)
+- `linear-representation`: [`SkewTransport.lean`](https://github.com/aleksejmohov647-hub/boundary-inversion-lean4/blob/c68aafe66a7790b12ea89dba3649ab6195251c64/SkewTransport.lean)

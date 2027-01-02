@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `b62b27f71a375385a06762596d87e7bd5768a76d`
 - **Formal Proof Files:** `32` (out of `187` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SIDECHANNEL1__birkin.jsonl.gz` (599 B)
-- **Upstream Git Size:** `3.50 MB` | **Stars:** `2` | **License:** `MIT`
+- **Upstream Git Size:** `3.54 MB` | **Stars:** `2` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T06:57:25Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

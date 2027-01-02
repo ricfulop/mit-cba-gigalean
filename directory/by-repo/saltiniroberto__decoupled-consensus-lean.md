@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0f53dfaa19169de093bb1532077cfa4d6846ad8c`
 - **Formal Proof Files:** `1,647` (out of `1,667` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/saltiniroberto__decoupled-consensus-lean.jsonl.gz` (19.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `11.35 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `2026-11-13T11:38:53Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

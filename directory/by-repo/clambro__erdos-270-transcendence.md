@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2be305197aaa50011b2b03cebbf9a523e310c7dc`
 - **Formal Proof Files:** `9` (out of `20` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/clambro__erdos-270-transcendence.jsonl.gz` (317 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.67 MB` | **Stars:** `6` | **License:** `CC-BY-4.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-08-25T02:15:54Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

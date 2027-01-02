@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b1b6e0913f36f81bccb43b57aaac9eb61fd01b84`
 - **Formal Proof Files:** `86` (out of `94` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Timeroot__lean-mumi.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `5.13 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-01T14:07:00Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

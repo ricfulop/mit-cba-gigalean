@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `8` (out of `27` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/madvorak__duality.jsonl.gz` (270 B)
 - **Upstream Git Size:** `10.91 MB` | **Stars:** `14` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.18.0` | **Last Pushed:** `2026-02-26T11:25:34Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.18.0` | **Last Pushed:** `2026-12-08T02:03:47Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

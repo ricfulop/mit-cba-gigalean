@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `bcc6b85b59e29c9209ecbd0024e413f6e201571c`
 - **Formal Proof Files:** `10` (out of `30` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/edemaine__mean.jsonl.gz` (296 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.92 MB` | **Stars:** `19` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-21T20:45:38Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e6387d4fd8005d627d2aec40d10f039ddb4e4b40`
 - **Formal Proof Files:** `155` (out of `161` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/wkshum__ProbabilityTheory.jsonl.gz` (1.6 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `442.0 KB` | **Stars:** `6` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-07-20T07:50:47Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

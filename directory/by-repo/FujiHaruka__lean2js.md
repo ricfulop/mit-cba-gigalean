@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0ed7075dc59c93a7279aa4f1526336ecde85bae1`
 - **Formal Proof Files:** `52` (out of `121` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/FujiHaruka__lean2js.jsonl.gz` (668 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `3.47 MB` | **Stars:** `6` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-09-21T01:17:22Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

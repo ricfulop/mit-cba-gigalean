@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7daf7b712b0045b45b683e0876bb3d8d4878c1bd`
 - **Formal Proof Files:** `9` (out of `38` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SalienceCassandra__palomar-elastic-downgrading.jsonl.gz` (263 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `124.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-29T22:47:13Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Sharp local tests for shared integer answers under a budget.
 
 ## Agent Commands

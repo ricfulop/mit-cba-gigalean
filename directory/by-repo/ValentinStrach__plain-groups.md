@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/ValentinStrach/plain-groups
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `388c7197e418cc7e1ddcfa8148e70b1bb550969f`
+- **Pinned Commit (`main`):** `5e4a23232961f619ff9283a2292992718b357bab`
 - **Formal Proof Files:** `6` (out of `21` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ValentinStrach__plain-groups.jsonl.gz` (237 B)
 - **Upstream Git Size:** `36.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch ValentinStrach/plain-groups --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Challenge.lean`](https://github.com/ValentinStrach/plain-groups/blob/388c7197e418cc7e1ddcfa8148e70b1bb550969f/Challenge.lean)
-- `algebra`: [`PlainGroups/Basic.lean`](https://github.com/ValentinStrach/plain-groups/blob/388c7197e418cc7e1ddcfa8148e70b1bb550969f/PlainGroups/Basic.lean)
-- `algebra`: [`PlainGroups/Confluence.lean`](https://github.com/ValentinStrach/plain-groups/blob/388c7197e418cc7e1ddcfa8148e70b1bb550969f/PlainGroups/Confluence.lean)
+- `algebra`: [`Challenge.lean`](https://github.com/ValentinStrach/plain-groups/blob/5e4a23232961f619ff9283a2292992718b357bab/Challenge.lean)
+- `algebra`: [`PlainGroups/Basic.lean`](https://github.com/ValentinStrach/plain-groups/blob/5e4a23232961f619ff9283a2292992718b357bab/PlainGroups/Basic.lean)
+- `algebra`: [`PlainGroups/Confluence.lean`](https://github.com/ValentinStrach/plain-groups/blob/5e4a23232961f619ff9283a2292992718b357bab/PlainGroups/Confluence.lean)

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2566b67457a8d5071d85213247f4ef0fb714df32`
 - **Formal Proof Files:** `12` (out of `22` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cbnnexus__self-orthogonal-latin-squares-symmetric-mate-lean.jsonl.gz` (317 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `41.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-27T07:24:15Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Idempotent 2-SOLSSOMs of odd orders 65, 87, 123, and 135.
 
 ## Agent Commands

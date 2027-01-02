@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ed9f250b1de03c152ceffac59b33909b2fa80dd6`
 - **Formal Proof Files:** `30` (out of `71` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/8b-is__claimshift.jsonl.gz` (489 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `39.61 MB` | **Stars:** `3` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-10-12T04:24:23Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

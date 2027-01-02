@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e1f389cc82e136d1551c79c40ebf44ea33ba706d`
 - **Formal Proof Files:** `786` (out of `1,233` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Agience__entroptics-mass-gap.jsonl.gz` (7.9 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `31.18 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-12-02T03:54:12Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

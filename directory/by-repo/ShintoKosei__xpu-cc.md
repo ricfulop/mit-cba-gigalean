@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `11` (out of `40` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ShintoKosei__xpu-cc.jsonl.gz` (329 B)
 - **Upstream Git Size:** `1.65 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.15.0` | **Last Pushed:** `2027-01-01T18:18:57Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.15.0` | **Last Pushed:** `2027-01-02T07:15:42Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

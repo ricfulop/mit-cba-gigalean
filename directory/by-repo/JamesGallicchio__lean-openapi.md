@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `8` (out of `296` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/JamesGallicchio__lean-openapi.jsonl.gz` (252 B)
 - **Upstream Git Size:** `987.0 KB` | **Stars:** `4` | **License:** `GPL-3.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.5.0-rc1` | **Last Pushed:** `2024-05-19T03:31:23Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.5.0-rc1` | **Last Pushed:** `2024-06-13T12:27:36Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

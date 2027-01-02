@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `8` (out of `18` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kbuzzard__ComplexNumberGame.jsonl.gz` (264 B)
 - **Upstream Git Size:** `20.0 KB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-10-08T19:58:06Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-10-21T14:14:03Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

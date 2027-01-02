@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `52fbdaa495df0af50d2f51b29a30613cbc013334`
 - **Formal Proof Files:** `17` (out of `63` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ljaniec__verified-agentic-lean4-workshop.jsonl.gz` (463 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.39 MB` | **Stars:** `4` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-12-17T22:51:31Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

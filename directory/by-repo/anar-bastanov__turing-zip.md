@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `4d42e075dcb80ea98b977dbd65b112cac0d5d549`
 - **Formal Proof Files:** `83` (out of `211` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/anar-bastanov__turing-zip.jsonl.gz` (969 B)
-- **Upstream Git Size:** `2.37 MB` | **Stars:** `5` | **License:** `MIT`
+- **Upstream Git Size:** `2.37 MB` | **Stars:** `6` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-01T12:50:21Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

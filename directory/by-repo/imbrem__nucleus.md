@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4da27260eab51530c83533598790e49783ce7b55`
 - **Formal Proof Files:** `376` (out of `981` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/imbrem__nucleus.jsonl.gz` (4.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `9.57 MB` | **Stars:** `4` | **License:** `CC0-1.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0-rc1` | **Last Pushed:** `2026-12-25T23:42:42Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

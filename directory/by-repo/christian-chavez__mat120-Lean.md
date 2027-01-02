@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ed11de62f8230f0b6d5db727d981e93e7b10f986`
 - **Formal Proof Files:** `12` (out of `23` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/christian-chavez__mat120-Lean.jsonl.gz` (341 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.34 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-10-10T01:12:54Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

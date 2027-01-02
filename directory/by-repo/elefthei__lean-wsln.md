@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0e39ec37e9cc17392a13bcd06fdfa64f773a11a7`
 - **Formal Proof Files:** `50` (out of `55` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/elefthei__lean-wsln.jsonl.gz` (734 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `254.0 KB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-09-02T14:26:35Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

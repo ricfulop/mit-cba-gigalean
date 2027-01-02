@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0fcc0a54365fe7f4450902f9d9f14fbad23b73d0`
 - **Formal Proof Files:** `309` (out of `325` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SalienceCassandra__palomar-elastic-cube-9.jsonl.gz` (2.4 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `9.42 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-28T22:09:20Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A bound of 153 for the nine by nine by nine lattice cube.
 
 ## Agent Commands

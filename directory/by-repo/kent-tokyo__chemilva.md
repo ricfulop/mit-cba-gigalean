@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `7` (out of `646` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kent-tokyo__chemilva.jsonl.gz` (235 B)
 - **Upstream Git Size:** `8.11 MB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2027-01-02T06:55:57Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2027-01-02T07:20:09Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

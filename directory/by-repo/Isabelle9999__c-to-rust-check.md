@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `24` (out of `1,187` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Isabelle9999__c-to-rust-check.jsonl.gz` (449 B)
 - **Upstream Git Size:** `4.86 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T16:27:17Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T07:31:50Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

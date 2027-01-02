@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `8` (out of `14` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lindy-labs__wadray_verification.jsonl.gz` (254 B)
 - **Upstream Git Size:** `270.0 KB` | **Stars:** `2` | **License:** `GPL-3.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.9.0-rc2` | **Last Pushed:** `2024-06-21T16:04:00Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.9.0-rc2` | **Last Pushed:** `2024-06-21T16:04:03Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

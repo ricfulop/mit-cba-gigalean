@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8c7869ba252dec56b0652f1246ebecb204b00efe`
 - **Formal Proof Files:** `58` (out of `89` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/microsoft__FrodoKEM_on_Rust.jsonl.gz` (877 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `15.46 MB` | **Stars:** `5` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-12-12T00:41:01Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

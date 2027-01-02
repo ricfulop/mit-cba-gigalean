@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b476065a0a88a56ef8bb98e7ae5a9b33d6d12fd9`
 - **Formal Proof Files:** `12` (out of `14` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/midas-intelligence__IMO2026.jsonl.gz` (267 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `83.0 KB` | **Stars:** `15` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-08-31T23:42:21Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

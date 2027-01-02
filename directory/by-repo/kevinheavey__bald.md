@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a2120521745c27089f88c281fefc46a7c5cac4a6`
 - **Formal Proof Files:** `9,145` (out of `27,671` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kevinheavey__bald.jsonl.gz` (75.5 KB)
-- **Upstream Git Size:** `224.56 MB` | **Stars:** `85` | **License:** `MIT`
+- **Upstream Git Size:** `225.49 MB` | **Stars:** `86` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T06:46:42Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

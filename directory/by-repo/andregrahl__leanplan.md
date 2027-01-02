@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `69cdc9c1c6fdae568e51a968dcea8ee4d5a25f9b`
 - **Formal Proof Files:** `119` (out of `125` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/andregrahl__leanplan.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `649.0 KB` | **Stars:** `8` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-09-03T12:42:00Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

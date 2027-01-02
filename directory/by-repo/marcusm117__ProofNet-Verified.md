@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `57c4e00534b242138713909050dcaf2162e34c4b`
 - **Formal Proof Files:** `1,113` (out of `1,894` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/marcusm117__ProofNet-Verified.jsonl.gz` (7.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `5.98 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-11-23T19:27:27Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

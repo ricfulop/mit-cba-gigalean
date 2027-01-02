@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `8` (out of `15` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Maokami__vqc_in_lean.jsonl.gz` (231 B)
 - **Upstream Git Size:** `32.0 KB` | **Stars:** `6` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.15.0-rc1` | **Last Pushed:** `2026-02-16T06:18:44Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.15.0-rc1` | **Last Pushed:** `2026-04-15T23:53:29Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

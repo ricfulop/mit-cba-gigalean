@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8a1550aac83a84726df56e1dfaa03fc6e663a761`
 - **Formal Proof Files:** `15` (out of `24` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pokrc__jsp_claim.jsonl.gz` (310 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `184.0 KB` | **Stars:** `4` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-10T04:59:59Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

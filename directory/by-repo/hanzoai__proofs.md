@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `534c4ecf6b72e36113a709828af613f2e5e7e747`
 - **Formal Proof Files:** `48` (out of `145` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hanzoai__proofs.jsonl.gz` (854 B)
-- **Upstream Git Size:** `893.0 KB` | **Stars:** `4` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `928.0 KB` | **Stars:** `4` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.14.0` | **Last Pushed:** `2027-01-02T06:57:22Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

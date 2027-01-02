@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/ValentinStrach/rainbow-rectangles
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b7ac09f9fb1770b72fd82b93ef7845ebc8231a09`
+- **Pinned Commit (`main`):** `9e8214e216c3c2d4fb8ea4746458d4111ba7f60f`
 - **Formal Proof Files:** `4` (out of `19` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ValentinStrach__rainbow-rectangles.jsonl.gz` (213 B)
 - **Upstream Git Size:** `30.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch ValentinStrach/rainbow-rectangles --dest .cach
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`Challenge.lean`](https://github.com/ValentinStrach/rainbow-rectangles/blob/b7ac09f9fb1770b72fd82b93ef7845ebc8231a09/Challenge.lean)
-- `formalized-papers-general`: [`RainbowRectangles/Basic.lean`](https://github.com/ValentinStrach/rainbow-rectangles/blob/b7ac09f9fb1770b72fd82b93ef7845ebc8231a09/RainbowRectangles/Basic.lean)
-- `formalized-papers-general`: [`RainbowRectangles/Main.lean`](https://github.com/ValentinStrach/rainbow-rectangles/blob/b7ac09f9fb1770b72fd82b93ef7845ebc8231a09/RainbowRectangles/Main.lean)
+- `formalized-papers-general`: [`Challenge.lean`](https://github.com/ValentinStrach/rainbow-rectangles/blob/9e8214e216c3c2d4fb8ea4746458d4111ba7f60f/Challenge.lean)
+- `formalized-papers-general`: [`RainbowRectangles/Basic.lean`](https://github.com/ValentinStrach/rainbow-rectangles/blob/9e8214e216c3c2d4fb8ea4746458d4111ba7f60f/RainbowRectangles/Basic.lean)
+- `formalized-papers-general`: [`RainbowRectangles/Main.lean`](https://github.com/ValentinStrach/rainbow-rectangles/blob/9e8214e216c3c2d4fb8ea4746458d4111ba7f60f/RainbowRectangles/Main.lean)

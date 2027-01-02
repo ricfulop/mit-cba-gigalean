@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `67f07406d3cba7a7173400bb6050b1cee42be346`
 - **Formal Proof Files:** `21` (out of `76` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leodemoura__Marktoberdorf2026.jsonl.gz` (388 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `13.61 MB` | **Stars:** `9` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc1` | **Last Pushed:** `2026-08-15T02:31:53Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

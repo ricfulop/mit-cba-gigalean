@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/ValentinStrach/self-power-sums
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `369fc3177f7cf1276d5d42680896b15567024397`
+- **Pinned Commit (`main`):** `279107fd004eff776d518aa0118489da5bd5f7cf`
 - **Formal Proof Files:** `4` (out of `19` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ValentinStrach__self-power-sums.jsonl.gz` (211 B)
 - **Upstream Git Size:** `22.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch ValentinStrach/self-power-sums --dest .cache/c
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`Challenge.lean`](https://github.com/ValentinStrach/self-power-sums/blob/369fc3177f7cf1276d5d42680896b15567024397/Challenge.lean)
-- `formalized-papers-general`: [`SelfPowerSums/Large.lean`](https://github.com/ValentinStrach/self-power-sums/blob/369fc3177f7cf1276d5d42680896b15567024397/SelfPowerSums/Large.lean)
-- `formalized-papers-general`: [`SelfPowerSums/Main.lean`](https://github.com/ValentinStrach/self-power-sums/blob/369fc3177f7cf1276d5d42680896b15567024397/SelfPowerSums/Main.lean)
+- `formalized-papers-general`: [`Challenge.lean`](https://github.com/ValentinStrach/self-power-sums/blob/279107fd004eff776d518aa0118489da5bd5f7cf/Challenge.lean)
+- `formalized-papers-general`: [`SelfPowerSums/Large.lean`](https://github.com/ValentinStrach/self-power-sums/blob/279107fd004eff776d518aa0118489da5bd5f7cf/SelfPowerSums/Large.lean)
+- `formalized-papers-general`: [`SelfPowerSums/Main.lean`](https://github.com/ValentinStrach/self-power-sums/blob/279107fd004eff776d518aa0118489da5bd5f7cf/SelfPowerSums/Main.lean)

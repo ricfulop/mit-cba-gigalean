@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `8` (out of `20` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ImperialCollegeLondon__LAGinLean2024.jsonl.gz` (265 B)
 - **Upstream Git Size:** `95.0 KB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.7.0` | **Last Pushed:** `2024-11-12T06:56:20Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.7.0` | **Last Pushed:** `2026-10-29T12:18:03Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

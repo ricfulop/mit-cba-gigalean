@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `58` (out of `184` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/douglaz__btc-policy-spec.jsonl.gz` (784 B)
 - **Upstream Git Size:** `15.74 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T05:05:22Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T07:02:20Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

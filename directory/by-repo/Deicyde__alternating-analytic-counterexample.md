@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2d40fc16353f447791a890bbe908178df361cd23`
 - **Formal Proof Files:** `21` (out of `36` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Deicyde__alternating-analytic-counterexample.jsonl.gz` (386 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `7.94 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-10-13T01:54:41Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

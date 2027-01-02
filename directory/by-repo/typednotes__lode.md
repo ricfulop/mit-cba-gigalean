@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3e7c8752cbafcc8b9d7d5d7ff3c27db1363f13b1`
 - **Formal Proof Files:** `70` (out of `131` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/typednotes__lode.jsonl.gz` (931 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.05 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-13T23:23:46Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1741c32792e7bc0ec1a19bc8695a97d9fa01b213`
 - **Formal Proof Files:** `18` (out of `28` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cristianoc__ohearn-riecke-full-abstraction-lean.jsonl.gz` (392 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.27 MB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2026-10-03T05:40:34Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ba60f73f8d08b6796a3afa96779290f930fac6de`
 - **Formal Proof Files:** `28` (out of `64` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/CaptainSude__normality-of-prime-gap-constant.jsonl.gz` (472 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `301.0 KB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-09-22T23:04:05Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

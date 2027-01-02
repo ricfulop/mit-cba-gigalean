@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `47ff510110dd400c98aee2ead3be0f53f7b8ba04`
 - **Formal Proof Files:** `13` (out of `23` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/MechMath__IMO2026.jsonl.gz` (264 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `783.0 KB` | **Stars:** `7` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-07-18T06:18:53Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

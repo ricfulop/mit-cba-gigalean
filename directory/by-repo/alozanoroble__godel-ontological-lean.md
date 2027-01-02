@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `39066c5bbca03226873eccb8e60dab56b58e5c47`
 - **Formal Proof Files:** `9` (out of `17` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alozanoroble__godel-ontological-lean.jsonl.gz` (254 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.08 MB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-11-22T23:08:23Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

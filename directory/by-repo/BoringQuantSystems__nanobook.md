@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/BoringQuantSystems/nanobook
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `93cadbb223c20e549f8c2a82840bedbd0a04da60`
+- **Pinned Commit (`main`):** `37846b5368198aae7e935ab865754ad5358d6beb`
 - **Formal Proof Files:** `17` (out of `510` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BoringQuantSystems__nanobook.jsonl.gz` (383 B)
 - **Upstream Git Size:** `9.23 MB` | **Stars:** `12` | **License:** `MIT`
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch BoringQuantSystems/nanobook --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`verification/lean/Main.lean`](https://github.com/BoringQuantSystems/nanobook/blob/93cadbb223c20e549f8c2a82840bedbd0a04da60/verification/lean/Main.lean)
-- `tactics-meta-infrastructure`: [`verification/lean/Nanobook.lean`](https://github.com/BoringQuantSystems/nanobook/blob/93cadbb223c20e549f8c2a82840bedbd0a04da60/verification/lean/Nanobook.lean)
-- `tactics-meta-infrastructure`: [`verification/lean/Nanobook/Laws.lean`](https://github.com/BoringQuantSystems/nanobook/blob/93cadbb223c20e549f8c2a82840bedbd0a04da60/verification/lean/Nanobook/Laws.lean)
+- `tactics-meta-infrastructure`: [`verification/lean/Main.lean`](https://github.com/BoringQuantSystems/nanobook/blob/37846b5368198aae7e935ab865754ad5358d6beb/verification/lean/Main.lean)
+- `tactics-meta-infrastructure`: [`verification/lean/Nanobook.lean`](https://github.com/BoringQuantSystems/nanobook/blob/37846b5368198aae7e935ab865754ad5358d6beb/verification/lean/Nanobook.lean)
+- `tactics-meta-infrastructure`: [`verification/lean/Nanobook/Laws.lean`](https://github.com/BoringQuantSystems/nanobook/blob/37846b5368198aae7e935ab865754ad5358d6beb/verification/lean/Nanobook/Laws.lean)

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `8` (out of `14` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/NethermindEth__CompPoly.jsonl.gz` (263 B)
 - **Upstream Git Size:** `51.0 KB` | **Stars:** `10` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.22.0-rc2` | **Last Pushed:** `2025-09-18T13:15:52Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.22.0-rc2` | **Last Pushed:** `2026-04-20T21:30:55Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/ValentinStrach/latin-transversals-covers
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `cd3eba8550fbce5de70161fd24348e756d1b3f55`
+- **Pinned Commit (`main`):** `55144d0aad99595ad8478447f505f4bfe5128fbf`
 - **Formal Proof Files:** `4` (out of `19` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ValentinStrach__latin-transversals-covers.jsonl.gz` (213 B)
 - **Upstream Git Size:** `28.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch ValentinStrach/latin-transversals-covers --des
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`Challenge.lean`](https://github.com/ValentinStrach/latin-transversals-covers/blob/cd3eba8550fbce5de70161fd24348e756d1b3f55/Challenge.lean)
-- `formalized-papers-general`: [`LatinCovers/Basic.lean`](https://github.com/ValentinStrach/latin-transversals-covers/blob/cd3eba8550fbce5de70161fd24348e756d1b3f55/LatinCovers/Basic.lean)
-- `formalized-papers-general`: [`LatinCovers/Main.lean`](https://github.com/ValentinStrach/latin-transversals-covers/blob/cd3eba8550fbce5de70161fd24348e756d1b3f55/LatinCovers/Main.lean)
+- `formalized-papers-general`: [`Challenge.lean`](https://github.com/ValentinStrach/latin-transversals-covers/blob/55144d0aad99595ad8478447f505f4bfe5128fbf/Challenge.lean)
+- `formalized-papers-general`: [`LatinCovers/Basic.lean`](https://github.com/ValentinStrach/latin-transversals-covers/blob/55144d0aad99595ad8478447f505f4bfe5128fbf/LatinCovers/Basic.lean)
+- `formalized-papers-general`: [`LatinCovers/Main.lean`](https://github.com/ValentinStrach/latin-transversals-covers/blob/55144d0aad99595ad8478447f505f4bfe5128fbf/LatinCovers/Main.lean)

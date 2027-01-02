@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/ValentinStrach/hexagon-half-size-covers
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `6a779f79057c18d42cb38f3292403d8b051ffd43`
+- **Pinned Commit (`main`):** `583bae0ce5ef959b61d8222f98e29951acaf7e28`
 - **Formal Proof Files:** `3` (out of `21` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ValentinStrach__hexagon-half-size-covers.jsonl.gz` (204 B)
 - **Upstream Git Size:** `24.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch ValentinStrach/hexagon-half-size-covers --dest
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`Challenge.lean`](https://github.com/ValentinStrach/hexagon-half-size-covers/blob/6a779f79057c18d42cb38f3292403d8b051ffd43/Challenge.lean)
-- `formalized-papers-general`: [`SliceCover/Main.lean`](https://github.com/ValentinStrach/hexagon-half-size-covers/blob/6a779f79057c18d42cb38f3292403d8b051ffd43/SliceCover/Main.lean)
-- `formalized-papers-general`: [`Solution.lean`](https://github.com/ValentinStrach/hexagon-half-size-covers/blob/6a779f79057c18d42cb38f3292403d8b051ffd43/Solution.lean)
+- `formalized-papers-general`: [`Challenge.lean`](https://github.com/ValentinStrach/hexagon-half-size-covers/blob/583bae0ce5ef959b61d8222f98e29951acaf7e28/Challenge.lean)
+- `formalized-papers-general`: [`SliceCover/Main.lean`](https://github.com/ValentinStrach/hexagon-half-size-covers/blob/583bae0ce5ef959b61d8222f98e29951acaf7e28/SliceCover/Main.lean)
+- `formalized-papers-general`: [`Solution.lean`](https://github.com/ValentinStrach/hexagon-half-size-covers/blob/583bae0ce5ef959b61d8222f98e29951acaf7e28/Solution.lean)

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `8` (out of `13` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/YnirPaz__PCF-Theory.jsonl.gz` (283 B)
 - **Upstream Git Size:** `170.0 KB` | **Stars:** `12` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.18.0-rc1` | **Last Pushed:** `2025-04-05T13:42:33Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.18.0-rc1` | **Last Pushed:** `2026-02-24T03:03:59Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

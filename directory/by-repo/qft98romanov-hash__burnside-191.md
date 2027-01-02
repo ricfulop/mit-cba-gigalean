@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d1b68853479660b776d68fcf234477dcdcb36010`
 - **Formal Proof Files:** `64` (out of `71` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/qft98romanov-hash__burnside-191.jsonl.gz` (614 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.28 MB` | **Stars:** `0` | **License:** `GPL-3.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-30T13:39:45Z`
 - **Notes:** Auto-discovered via Lean Zulip (#AI authored projects).
 
 ## Agent Commands

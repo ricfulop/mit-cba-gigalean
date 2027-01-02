@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `133e6d03b025dcb155ba8208225e340302ea55eb`
 - **Formal Proof Files:** `14` (out of `39` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/franklinbaldo__leandro.jsonl.gz` (363 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `80.0 KB` | **Stars:** `7` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-10T08:54:49Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `dd69809976f15f7632a88b71cfb0a3a0b4934704`
 - **Formal Proof Files:** `55` (out of `21,198` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kent-tokyo__chematic.jsonl.gz` (794 B)
-- **Upstream Git Size:** `850.09 MB` | **Stars:** `46` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2027-01-02T06:41:08Z`
+- **Upstream Git Size:** `850.51 MB` | **Stars:** `46` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2027-01-02T07:25:55Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

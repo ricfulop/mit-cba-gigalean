@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8f0285e50a62a88dcefe87063a3c894384439777`
 - **Formal Proof Files:** `10` (out of `23` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/akkeshavan__lean4-tutorial.jsonl.gz` (299 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `62.0 KB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0-rc1` | **Last Pushed:** `2026-07-21T07:38:32Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

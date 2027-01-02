@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `8` (out of `131` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/luisagreda-aidev__cytocortex.jsonl.gz` (222 B)
 - **Upstream Git Size:** `7.33 MB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T04:43:08Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T07:26:23Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

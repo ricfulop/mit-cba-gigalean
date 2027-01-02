@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `788fddc53c463d5d40d4680fb9bfd7b0f96f1063`
 - **Formal Proof Files:** `25` (out of `32` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pramaana-labs__imo2026-lean.jsonl.gz` (369 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `125.0 KB` | **Stars:** `4` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-07-24T06:25:15Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

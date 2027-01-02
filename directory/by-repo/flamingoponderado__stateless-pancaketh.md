@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6bc72193d2cbbb196bcdfeab3d0a86948cb78d5e`
 - **Formal Proof Files:** `27` (out of `185` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/flamingoponderado__stateless-pancaketh.jsonl.gz` (474 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `9.73 MB` | **Stars:** `8` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-11-03T00:22:29Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

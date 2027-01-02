@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8a2bedae18b090ff1ba6475b88cd2969038852c5`
 - **Formal Proof Files:** `60` (out of `104` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nate-math__paper-a306211.jsonl.gz` (726 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.57 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-31T00:46:17Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Growth and frequencies of the five symbols in OEIS A306211.
 
 ## Agent Commands

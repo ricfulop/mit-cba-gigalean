@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f61ed0670d24cf35efdce23fc2602d71cdefb1e7`
 - **Formal Proof Files:** `37` (out of `46` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/user470750__lexgen.jsonl.gz` (640 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `365.0 KB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-11-08T23:10:36Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `8` (out of `28` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/acmepjz__md4lean.jsonl.gz` (250 B)
 - **Upstream Git Size:** `151.0 KB` | **Stars:** `14` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-11-23T13:03:01Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-03T02:30:40Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8a2c8a492706d3fba4890b8e7e7613385ef49bec`
 - **Formal Proof Files:** `68` (out of `76` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sorrachai__FAA2026.jsonl.gz` (659 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `110.0 KB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-11-25T14:44:45Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

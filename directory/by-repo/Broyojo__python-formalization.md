@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `6,468` (out of `10,008` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Broyojo__python-formalization.jsonl.gz` (54.4 KB)
 - **Upstream Git Size:** `99.89 MB` | **Stars:** `75` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T05:44:48Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T07:30:32Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
