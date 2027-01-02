@@ -2,8 +2,8 @@
 
 Real, complex, functional, harmonic, and PDE analysis.
 
-- **Total Formal Files:** `479,522`
-- **Contributing Repositories:** `1879`
+- **Total Formal Files:** `479,684`
+- **Contributing Repositories:** `1890`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain analysis`
 
 ## Contributing Repositories

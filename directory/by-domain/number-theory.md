@@ -2,8 +2,8 @@
 
 Analytic and algebraic number theory, primes, zeta functions, and Diophantine geometry.
 
-- **Total Formal Files:** `1,239,560`
-- **Contributing Repositories:** `2451`
+- **Total Formal Files:** `1,240,048`
+- **Contributing Repositories:** `2463`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain number-theory`
 
 ## Contributing Repositories
@@ -19,7 +19,7 @@ Analytic and algebraic number theory, primes, zeta functions, and Diophantine ge
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 39,061 | 60,478 | `6e837e75` |
 | [`AndrewVSutherland/alpoge-anon-claude`](../by-repo/AndrewVSutherland__alpoge-anon-claude.md) | 27,016 | 100,752 | `d4095ece` |
 | [`levkropp/peanlib`](../by-repo/levkropp__peanlib.md) | 25,417 | 31,584 | `52b95513` |
-| [`latticedefect/rh-lean`](../by-repo/latticedefect__rh-lean.md) | 22,167 | 138,500 | `026f0108` |
+| [`latticedefect/rh-lean`](../by-repo/latticedefect__rh-lean.md) | 22,167 | 138,550 | `d8b4d619` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 21,811 | 138,695 | `8f925f38` |
 | [`grwtsk/math`](../by-repo/grwtsk__math.md) | 17,578 | 78,648 | `6c564e59` |
 | [`gersh/ternary-goldbach-lean`](../by-repo/gersh__ternary-goldbach-lean.md) | 15,601 | 16,267 | `27df23af` |
@@ -34,7 +34,7 @@ Analytic and algebraic number theory, primes, zeta functions, and Diophantine ge
 | Subarea / Package | Files |
 |---|---:|
 | `Arithmetic` | 184,011 |
-| `formal` | 70,883 |
+| `formal` | 70,998 |
 | `OAI` | 57,564 |
 | `P01-DedekindZetaZeroFree` | 51,905 |
 | `P02-zeta-density-39-over-17-lean` | 41,781 |
@@ -50,7 +50,7 @@ Analytic and algebraic number theory, primes, zeta functions, and Diophantine ge
 | `GRWTSK` | 17,578 |
 | `library` | 17,047 |
 | `Edition` | 14,187 |
-| `research` | 13,812 |
+| `research` | 13,568 |
 | `Zelinsky` | 13,500 |
 | `NumberTheory` | 13,237 |
 

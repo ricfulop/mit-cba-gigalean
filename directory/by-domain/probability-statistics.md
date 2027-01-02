@@ -2,8 +2,8 @@
 
 Stochastic processes, martingales, Markov diffusions, concentration, and statistical theory.
 
-- **Total Formal Files:** `285,079`
-- **Contributing Repositories:** `1562`
+- **Total Formal Files:** `288,700`
+- **Contributing Repositories:** `1571`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain probability-statistics`
 
 ## Contributing Repositories
@@ -25,8 +25,8 @@ Stochastic processes, martingales, Markov diffusions, concentration, and statist
 | [`cenozoic-works/rhone-theory`](../by-repo/cenozoic-works__rhone-theory.md) | 3,720 | 4,675 | `65eb9e0a` |
 | [`int-y1/proofs`](../by-repo/int-y1__proofs.md) | 2,913 | 2,915 | `a730c63b` |
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 2,650 | 337,495 | `aabc7405` |
+| [`sarveshkapre/discoveries`](../by-repo/sarveshkapre__discoveries.md) | 2,619 | 3,371 | `9f62b513` |
 | [`zijie123123/PottsContinuity-lean`](../by-repo/zijie123123__PottsContinuity-lean.md) | 2,429 | 3,144 | `f458b198` |
-| [`sarveshkapre/discoveries`](../by-repo/sarveshkapre__discoveries.md) | 2,426 | 3,155 | `2188ae10` |
 | [`graviterra/reconstruction-proofs`](../by-repo/graviterra__reconstruction-proofs.md) | 2,289 | 2,518 | `0eacf966` |
 | [`crowdsharp/slices`](../by-repo/crowdsharp__slices.md) | 2,232 | 95,637 | `9a9dc14e` |
 
@@ -51,7 +51,7 @@ Stochastic processes, martingales, Markov diffusions, concentration, and statist
 | `BBfLean` | 2,872 |
 | `eth-sharp-upper-bounds` | 2,855 |
 | `pinn` | 2,670 |
-| `formalization` | 2,393 |
+| `formalization` | 2,398 |
 | `PottsContinuity` | 2,321 |
 
 ## Sample Indexed Modules

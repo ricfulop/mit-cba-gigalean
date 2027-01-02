@@ -2,8 +2,8 @@
 
 Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integration.
 
-- **Total Formal Files:** `99,677`
-- **Contributing Repositories:** `1205`
+- **Total Formal Files:** `99,973`
+- **Contributing Repositories:** `1212`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain measure-dynamics`
 
 ## Contributing Repositories

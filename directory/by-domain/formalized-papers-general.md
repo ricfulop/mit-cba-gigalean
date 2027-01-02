@@ -2,8 +2,8 @@
 
 Standalone paper modules classified by period/arXiv/journal identifier lacking narrower token cues.
 
-- **Total Formal Files:** `2,145,113`
-- **Contributing Repositories:** `2583`
+- **Total Formal Files:** `2,146,182`
+- **Contributing Repositories:** `2582`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain formalized-papers-general`
 
 ## Contributing Repositories
@@ -34,12 +34,12 @@ Standalone paper modules classified by period/arXiv/journal identifier lacking n
 | Subarea / Package | Files |
 |---|---:|
 | `cfsg` | 75,157 |
-| `research` | 69,159 |
+| `research` | 68,969 |
 | `lean formalization` | 65,175 |
 | `submission` | 59,560 |
 | `LocalLaw` | 57,598 |
 | `VerifiedTalmud` | 49,049 |
-| `tests` | 36,128 |
+| `tests` | 36,129 |
 | `formalization` | 35,830 |
 | `library` | 30,236 |
 | `projects` | 29,783 |
@@ -47,11 +47,11 @@ Standalone paper modules classified by period/arXiv/journal identifier lacking n
 | `runs` | 28,142 |
 | `_ports` | 25,997 |
 | `Sequencelib` | 25,881 |
-| `proofs` | 22,272 |
+| `proofs` | 22,328 |
 | `Proof` | 19,961 |
 | `NOTT` | 19,884 |
 | `openai` | 18,979 |
-| `formal` | 18,471 |
+| `formal` | 18,441 |
 | `lean-eval` | 18,069 |
 
 ## Sample Indexed Modules

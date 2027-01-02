@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `3,050` (out of `29,997` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/riventic__air2lean.jsonl.gz` (33.4 KB)
 - **Upstream Git Size:** `222.09 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2027-01-02T05:46:35Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2027-01-02T06:55:24Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

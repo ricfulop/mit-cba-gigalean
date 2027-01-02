@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/prevostad/Incognita
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c881f53542b0718c67710f03d37e276b17278824`
-- **Formal Proof Files:** `2,144` (out of `5,963` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/prevostad__Incognita.jsonl.gz` (25.8 KB)
-- **Upstream Git Size:** `19.71 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2027-01-02T05:51:50Z`
+- **Pinned Commit (`main`):** `784571e140850af32bd794a69ac4e991fa08a8f3`
+- **Formal Proof Files:** `2,149` (out of `5,972` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/prevostad__Incognita.jsonl.gz` (25.9 KB)
+- **Upstream Git Size:** `19.79 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2027-01-02T06:32:20Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch prevostad/Incognita --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 1,841 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 1,846 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 145 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 71 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 29 |
@@ -34,8 +34,8 @@ python3 scripts/gigalean.py fetch prevostad/Incognita --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `Incognita` | 912 |
-| `formalized-papers-general` | `Statements` | 906 |
+| `formalized-papers-general` | `Incognita` | 915 |
+| `formalized-papers-general` | `Statements` | 908 |
 | `probability-statistics` | `Incognita` | 99 |
 | `optimization-numerical` | `Statements` | 54 |
 | `probability-statistics` | `Statements` | 46 |
@@ -57,21 +57,21 @@ python3 scripts/gigalean.py fetch prevostad/Incognita --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Incognita/P014/Groups.lean`](https://github.com/prevostad/Incognita/blob/c881f53542b0718c67710f03d37e276b17278824/Incognita/P014/Groups.lean)
-- `algebra`: [`Statements/P014/groups_lower.lean`](https://github.com/prevostad/Incognita/blob/c881f53542b0718c67710f03d37e276b17278824/Statements/P014/groups_lower.lean)
-- `algebra`: [`Statements/P014/groups_upper.lean`](https://github.com/prevostad/Incognita/blob/c881f53542b0718c67710f03d37e276b17278824/Statements/P014/groups_upper.lean)
-- `algebraic-geometry`: [`Incognita/P001/TwoArmScheme.lean`](https://github.com/prevostad/Incognita/blob/c881f53542b0718c67710f03d37e276b17278824/Incognita/P001/TwoArmScheme.lean)
-- `analysis`: [`Incognita/ForMathlib/Analysis/Fourier/AddCircle.lean`](https://github.com/prevostad/Incognita/blob/c881f53542b0718c67710f03d37e276b17278824/Incognita/ForMathlib/Analysis/Fourier/AddCircle.lean)
-- `analysis`: [`Incognita/ForMathlib/Analysis/MarkovKakutani.lean`](https://github.com/prevostad/Incognita/blob/c881f53542b0718c67710f03d37e276b17278824/Incognita/ForMathlib/Analysis/MarkovKakutani.lean)
-- `analysis`: [`Incognita/ForMathlib/Analysis/PSeries.lean`](https://github.com/prevostad/Incognita/blob/c881f53542b0718c67710f03d37e276b17278824/Incognita/ForMathlib/Analysis/PSeries.lean)
-- `combinatorics`: [`Incognita/P001/TwoArmLatticePath.lean`](https://github.com/prevostad/Incognita/blob/c881f53542b0718c67710f03d37e276b17278824/Incognita/P001/TwoArmLatticePath.lean)
-- `combinatorics`: [`Incognita/P001/TwoArmLatticeRisk.lean`](https://github.com/prevostad/Incognita/blob/c881f53542b0718c67710f03d37e276b17278824/Incognita/P001/TwoArmLatticeRisk.lean)
-- `combinatorics`: [`Incognita/P001/TwoArmRelaxLattice.lean`](https://github.com/prevostad/Incognita/blob/c881f53542b0718c67710f03d37e276b17278824/Incognita/P001/TwoArmRelaxLattice.lean)
-- `formalized-papers-general`: [`Exploration.lean`](https://github.com/prevostad/Incognita/blob/c881f53542b0718c67710f03d37e276b17278824/Exploration.lean)
-- `formalized-papers-general`: [`Exploration/Basic.lean`](https://github.com/prevostad/Incognita/blob/c881f53542b0718c67710f03d37e276b17278824/Exploration/Basic.lean)
-- `formalized-papers-general`: [`Exploration/P001/Drafts.lean`](https://github.com/prevostad/Incognita/blob/c881f53542b0718c67710f03d37e276b17278824/Exploration/P001/Drafts.lean)
-- `geometry-topology`: [`Incognita/ForMathlib/Topology/Algebra/InfiniteSum/Tail.lean`](https://github.com/prevostad/Incognita/blob/c881f53542b0718c67710f03d37e276b17278824/Incognita/ForMathlib/Topology/Algebra/InfiniteSum/Tail.lean)
-- `geometry-topology`: [`Incognita/ForMathlib/Topology/ENNRealLimsup.lean`](https://github.com/prevostad/Incognita/blob/c881f53542b0718c67710f03d37e276b17278824/Incognita/ForMathlib/Topology/ENNRealLimsup.lean)
-- `geometry-topology`: [`Incognita/P012/AffineRegular.lean`](https://github.com/prevostad/Incognita/blob/c881f53542b0718c67710f03d37e276b17278824/Incognita/P012/AffineRegular.lean)
-- `information-game-theory`: [`Incognita/ForLML/InformationTheory/KullbackLeibler/Bernoulli.lean`](https://github.com/prevostad/Incognita/blob/c881f53542b0718c67710f03d37e276b17278824/Incognita/ForLML/InformationTheory/KullbackLeibler/Bernoulli.lean)
-- `information-game-theory`: [`Incognita/ForLML/InformationTheory/KullbackLeibler/Convex.lean`](https://github.com/prevostad/Incognita/blob/c881f53542b0718c67710f03d37e276b17278824/Incognita/ForLML/InformationTheory/KullbackLeibler/Convex.lean)
+- `algebra`: [`Incognita/P014/Groups.lean`](https://github.com/prevostad/Incognita/blob/784571e140850af32bd794a69ac4e991fa08a8f3/Incognita/P014/Groups.lean)
+- `algebra`: [`Statements/P014/groups_lower.lean`](https://github.com/prevostad/Incognita/blob/784571e140850af32bd794a69ac4e991fa08a8f3/Statements/P014/groups_lower.lean)
+- `algebra`: [`Statements/P014/groups_upper.lean`](https://github.com/prevostad/Incognita/blob/784571e140850af32bd794a69ac4e991fa08a8f3/Statements/P014/groups_upper.lean)
+- `algebraic-geometry`: [`Incognita/P001/TwoArmScheme.lean`](https://github.com/prevostad/Incognita/blob/784571e140850af32bd794a69ac4e991fa08a8f3/Incognita/P001/TwoArmScheme.lean)
+- `analysis`: [`Incognita/ForMathlib/Analysis/Fourier/AddCircle.lean`](https://github.com/prevostad/Incognita/blob/784571e140850af32bd794a69ac4e991fa08a8f3/Incognita/ForMathlib/Analysis/Fourier/AddCircle.lean)
+- `analysis`: [`Incognita/ForMathlib/Analysis/MarkovKakutani.lean`](https://github.com/prevostad/Incognita/blob/784571e140850af32bd794a69ac4e991fa08a8f3/Incognita/ForMathlib/Analysis/MarkovKakutani.lean)
+- `analysis`: [`Incognita/ForMathlib/Analysis/PSeries.lean`](https://github.com/prevostad/Incognita/blob/784571e140850af32bd794a69ac4e991fa08a8f3/Incognita/ForMathlib/Analysis/PSeries.lean)
+- `combinatorics`: [`Incognita/P001/TwoArmLatticePath.lean`](https://github.com/prevostad/Incognita/blob/784571e140850af32bd794a69ac4e991fa08a8f3/Incognita/P001/TwoArmLatticePath.lean)
+- `combinatorics`: [`Incognita/P001/TwoArmLatticeRisk.lean`](https://github.com/prevostad/Incognita/blob/784571e140850af32bd794a69ac4e991fa08a8f3/Incognita/P001/TwoArmLatticeRisk.lean)
+- `combinatorics`: [`Incognita/P001/TwoArmRelaxLattice.lean`](https://github.com/prevostad/Incognita/blob/784571e140850af32bd794a69ac4e991fa08a8f3/Incognita/P001/TwoArmRelaxLattice.lean)
+- `formalized-papers-general`: [`Exploration.lean`](https://github.com/prevostad/Incognita/blob/784571e140850af32bd794a69ac4e991fa08a8f3/Exploration.lean)
+- `formalized-papers-general`: [`Exploration/Basic.lean`](https://github.com/prevostad/Incognita/blob/784571e140850af32bd794a69ac4e991fa08a8f3/Exploration/Basic.lean)
+- `formalized-papers-general`: [`Exploration/P001/Drafts.lean`](https://github.com/prevostad/Incognita/blob/784571e140850af32bd794a69ac4e991fa08a8f3/Exploration/P001/Drafts.lean)
+- `geometry-topology`: [`Incognita/ForMathlib/Topology/Algebra/InfiniteSum/Tail.lean`](https://github.com/prevostad/Incognita/blob/784571e140850af32bd794a69ac4e991fa08a8f3/Incognita/ForMathlib/Topology/Algebra/InfiniteSum/Tail.lean)
+- `geometry-topology`: [`Incognita/ForMathlib/Topology/ENNRealLimsup.lean`](https://github.com/prevostad/Incognita/blob/784571e140850af32bd794a69ac4e991fa08a8f3/Incognita/ForMathlib/Topology/ENNRealLimsup.lean)
+- `geometry-topology`: [`Incognita/P012/AffineRegular.lean`](https://github.com/prevostad/Incognita/blob/784571e140850af32bd794a69ac4e991fa08a8f3/Incognita/P012/AffineRegular.lean)
+- `information-game-theory`: [`Incognita/ForLML/InformationTheory/KullbackLeibler/Bernoulli.lean`](https://github.com/prevostad/Incognita/blob/784571e140850af32bd794a69ac4e991fa08a8f3/Incognita/ForLML/InformationTheory/KullbackLeibler/Bernoulli.lean)
+- `information-game-theory`: [`Incognita/ForLML/InformationTheory/KullbackLeibler/Convex.lean`](https://github.com/prevostad/Incognita/blob/784571e140850af32bd794a69ac4e991fa08a8f3/Incognita/ForLML/InformationTheory/KullbackLeibler/Convex.lean)

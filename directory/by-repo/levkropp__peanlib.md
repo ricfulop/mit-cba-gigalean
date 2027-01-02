@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `52b95513f07e475f97c38bea08b22de4ac94c946`
 - **Formal Proof Files:** `31,584` (out of `81,887` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/levkropp__peanlib__part01.jsonl.gz`, `index/repos/levkropp__peanlib__part02.jsonl.gz` (344.6 KB)
-- **Upstream Git Size:** `389.98 MB` | **Stars:** `0` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-02T05:28:27Z`
+- **Upstream Git Size:** `363.91 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-02T06:13:22Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands

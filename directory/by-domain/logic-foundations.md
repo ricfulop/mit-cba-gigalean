@@ -2,8 +2,8 @@
 
 Mathematical logic, proof theory, computability theory, ZFC sets, and model theory.
 
-- **Total Formal Files:** `114,281`
-- **Contributing Repositories:** `765`
+- **Total Formal Files:** `114,282`
+- **Contributing Repositories:** `766`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain logic-foundations`
 
 ## Contributing Repositories

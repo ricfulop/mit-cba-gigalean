@@ -2,8 +2,8 @@
 
 Abstract algebra, groups, rings, fields, order theory, and equational theories.
 
-- **Total Formal Files:** `865,697`
-- **Contributing Repositories:** `2334`
+- **Total Formal Files:** `867,982`
+- **Contributing Repositories:** `2344`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain algebra`
 
 ## Contributing Repositories
@@ -14,13 +14,13 @@ Abstract algebra, groups, rings, fields, order theory, and equational theories.
 | [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 49,252 | 506,739 | `48482e06` |
 | [`dpwoodru/general-courtade-kumar-lean`](../by-repo/dpwoodru__general-courtade-kumar-lean.md) | 26,571 | 45,510 | `68cd46b4` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 24,134 | 112,816 | `16d63430` |
-| [`bramcohen/shrincsplus-ring-golf`](../by-repo/bramcohen__shrincsplus-ring-golf.md) | 23,764 | 24,625 | `bf00ea73` |
+| [`bramcohen/shrincsplus-ring-golf`](../by-repo/bramcohen__shrincsplus-ring-golf.md) | 23,764 | 24,625 | `a060b8c3` |
 | [`AndrewVSutherland/alpoge-anon-claude`](../by-repo/AndrewVSutherland__alpoge-anon-claude.md) | 18,919 | 100,752 | `d4095ece` |
 | [`formal-math-library/quantum-topology`](../by-repo/formal-math-library__quantum-topology.md) | 17,576 | 356,344 | `cc485809` |
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 15,478 | 337,495 | `aabc7405` |
 | [`dan-blank/gln-compact`](../by-repo/dan-blank__gln-compact.md) | 13,855 | 87,467 | `5e84f115` |
 | [`SauersML/group-approximation`](../by-repo/SauersML__group-approximation.md) | 13,249 | 16,596 | `1e3f867c` |
-| [`amlalabs/fictionet-sdk`](../by-repo/amlalabs__fictionet-sdk.md) | 12,380 | 33,096 | `38f7396a` |
+| [`amlalabs/fictionet-sdk`](../by-repo/amlalabs__fictionet-sdk.md) | 12,380 | 33,096 | `325563b9` |
 | [`cadamcat/hilbert16-uniform-bound-lean4`](../by-repo/cadamcat__hilbert16-uniform-bound-lean4.md) | 12,291 | 14,360 | `2ddf4005` |
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 10,371 | 38,418 | `35194a3e` |
 | [`seaneberhard/finitary-gromov-lean`](../by-repo/seaneberhard__finitary-gromov-lean.md) | 10,258 | 11,339 | `c09f1405` |
@@ -44,7 +44,7 @@ Abstract algebra, groups, rings, fields, order theory, and equational theories.
 | `vendor` | 15,282 |
 | `RingTheory` | 13,664 |
 | `crates` | 12,390 |
-| `formal` | 11,630 |
+| `formal` | 11,637 |
 | `ArtinConjecture` | 10,840 |
 | `GroupApproximation` | 10,621 |
 | `Tengoku` | 10,605 |

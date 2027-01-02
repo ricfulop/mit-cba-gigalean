@@ -2,8 +2,8 @@
 
 Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids.
 
-- **Total Formal Files:** `808,813`
-- **Contributing Repositories:** `2655`
+- **Total Formal Files:** `810,072`
+- **Contributing Repositories:** `2667`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain combinatorics`
 
 ## Contributing Repositories
@@ -22,7 +22,7 @@ Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids
 | [`methuku-git-hub/erdos-nesetril-lean-blocks-326-337`](../by-repo/methuku-git-hub__erdos-nesetril-lean-blocks-326-337.md) | 12,663 | 12,973 | `83539b6f` |
 | [`methuku-git-hub/erdos-nesetril-lean-blocks-338-345`](../by-repo/methuku-git-hub__erdos-nesetril-lean-blocks-338-345.md) | 12,200 | 12,480 | `bd6ceecb` |
 | [`formal-math-library/quantum-topology`](../by-repo/formal-math-library__quantum-topology.md) | 11,886 | 356,344 | `cc485809` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 11,835 | 42,171 | `d1069cca` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 11,835 | 42,186 | `10187501` |
 | [`sxlxc/dch`](../by-repo/sxlxc__dch.md) | 11,756 | 12,202 | `5d763022` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 11,478 | 116,469 | `97ec02d0` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 10,217 | 138,695 | `8f925f38` |
@@ -51,7 +51,7 @@ Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids
 | `results` | 9,903 |
 | `PlasmaLean` | 9,609 |
 | `preprints` | 8,569 |
-| `formal` | 8,295 |
+| `formal` | 8,300 |
 | `Development` | 7,889 |
 
 ## Sample Indexed Modules

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `fdae15b00657b0e52086fda531379cbeb4e98353`
 - **Formal Proof Files:** `332` (out of `1,697` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/davidlueng986-alt__math-open-to-closed-compute.jsonl.gz` (6.6 KB)
-- **Upstream Git Size:** `40.98 MB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `41.01 MB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.14.0` | **Last Pushed:** `2027-01-02T05:47:49Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

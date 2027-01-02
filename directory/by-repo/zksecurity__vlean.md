@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `0a94f8e8526df166cc33a1abb84e467c890f3840`
 - **Formal Proof Files:** `3,120` (out of `4,369` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/zksecurity__vlean.jsonl.gz` (31.8 KB)
-- **Upstream Git Size:** `214.24 MB` | **Stars:** `12` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `214.60 MB` | **Stars:** `12` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T05:48:21Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

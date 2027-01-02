@@ -2,18 +2,18 @@
 
 GPU/PTX kernel verification, verified neural networks, autograd, tensor compilers, and tensor networks.
 
-- **Total Formal Files:** `326,663`
-- **Contributing Repositories:** `1693`
+- **Total Formal Files:** `327,107`
+- **Contributing Repositories:** `1703`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain tensors-ml-gpu`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`latticedefect/rh-lean`](../by-repo/latticedefect__rh-lean.md) | 71,854 | 138,500 | `026f0108` |
+| [`latticedefect/rh-lean`](../by-repo/latticedefect__rh-lean.md) | 71,893 | 138,550 | `d8b4d619` |
 | [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 26,915 | 83,441 | `27113b69` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 26,860 | 228,491 | `a41915e0` |
 | [`joangorting/lean-danish-law`](../by-repo/joangorting__lean-danish-law.md) | 16,479 | 16,611 | `da4d744d` |
-| [`kumori-ai/sparebrains`](../by-repo/kumori-ai__sparebrains.md) | 9,736 | 12,711 | `cae36f28` |
+| [`kumori-ai/sparebrains`](../by-repo/kumori-ai__sparebrains.md) | 9,736 | 12,711 | `2542dec3` |
 | [`opencompl/lean-mlir`](../by-repo/opencompl__lean-mlir.md) | 9,446 | 9,449 | `b8c4a771` |
 | [`tejasvi/romanoff-constant`](../by-repo/tejasvi__romanoff-constant.md) | 8,567 | 8,567 | `f3615de1` |
 | [`builtin-pb/Lachesis`](../by-repo/builtin-pb__Lachesis.md) | 7,975 | 8,650 | `b8e726c9` |
@@ -43,11 +43,11 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | `SSA` | 9,253 |
 | `lean_u3g_kernel` | 8,567 |
 | `Lachesis` | 7,975 |
-| `tests` | 7,731 |
+| `tests` | 7,732 |
 | `global` | 6,289 |
 | `Book` | 6,245 |
-| `formal` | 6,169 |
-| `Vendor` | 5,787 |
+| `formal` | 6,184 |
+| `Vendor` | 5,826 |
 | `Theorems` | 4,543 |
 | `TNLean` | 4,511 |
 | `Solutions` | 4,189 |

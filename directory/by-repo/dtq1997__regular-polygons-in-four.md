@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/dtq1997/polygon-dissection
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `41e5943851069008180ebcb4d3a49b9d3fa43415`
-- **Formal Proof Files:** `754` (out of `1,608` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `c2715dfa916a081e691cfb643af5ed1421962b4d`
+- **Formal Proof Files:** `754` (out of `1,617` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dtq1997__regular-polygons-in-four.jsonl.gz` (7.4 KB)
 - **Upstream Git Size:** `161.69 MB` | **Stars:** `64` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T03:33:35Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T06:53:34Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (2 entries) — Dissection of Regular Polygons into Four Congruent Parts.
 
 ## Agent Commands
@@ -53,21 +53,21 @@ python3 scripts/gigalean.py fetch dtq1997/regular-polygons-in-four --dest .cache
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Pentagon/Algebra.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/41e5943851069008180ebcb4d3a49b9d3fa43415/Pentagon/Algebra.lean)
-- `algebra`: [`RegularDissection/BandGroup.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/41e5943851069008180ebcb4d3a49b9d3fa43415/RegularDissection/BandGroup.lean)
-- `algebra`: [`RegularDissection/Group.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/41e5943851069008180ebcb4d3a49b9d3fa43415/RegularDissection/Group.lean)
-- `combinatorics`: [`OddFour/Incidence.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/41e5943851069008180ebcb4d3a49b9d3fa43415/OddFour/Incidence.lean)
-- `combinatorics`: [`OddFour/Lattice.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/41e5943851069008180ebcb4d3a49b9d3fa43415/OddFour/Lattice.lean)
-- `combinatorics`: [`OddFour/Matching.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/41e5943851069008180ebcb4d3a49b9d3fa43415/OddFour/Matching.lean)
-- `formalized-papers-general`: [`Euler/Criteria.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/41e5943851069008180ebcb4d3a49b9d3fa43415/Euler/Criteria.lean)
-- `formalized-papers-general`: [`Euler/Small.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/41e5943851069008180ebcb4d3a49b9d3fa43415/Euler/Small.lean)
-- `formalized-papers-general`: [`Euler/TwelveArea.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/41e5943851069008180ebcb4d3a49b9d3fa43415/Euler/TwelveArea.lean)
-- `geometry-topology`: [`RegularDissection/AffineTests.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/41e5943851069008180ebcb4d3a49b9d3fa43415/RegularDissection/AffineTests.lean)
-- `information-game-theory`: [`RegularDissection/ArrowCount.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/41e5943851069008180ebcb4d3a49b9d3fa43415/RegularDissection/ArrowCount.lean)
-- `information-game-theory`: [`RegularDissection/ArrowLink.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/41e5943851069008180ebcb4d3a49b9d3fa43415/RegularDissection/ArrowLink.lean)
-- `number-theory`: [`RegularDissection/BandPartition.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/41e5943851069008180ebcb4d3a49b9d3fa43415/RegularDissection/BandPartition.lean)
-- `number-theory`: [`RegularDissection/MirrorPartition.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/41e5943851069008180ebcb4d3a49b9d3fa43415/RegularDissection/MirrorPartition.lean)
-- `optimization-numerical`: [`OddFour/Polytope.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/41e5943851069008180ebcb4d3a49b9d3fa43415/OddFour/Polytope.lean)
-- `tactics-meta-infrastructure`: [`proofs/uniform-gcd/lean/C2Actual.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/41e5943851069008180ebcb4d3a49b9d3fa43415/proofs/uniform-gcd/lean/C2Actual.lean)
-- `tactics-meta-infrastructure`: [`proofs/uniform-gcd/lean/C2Column.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/41e5943851069008180ebcb4d3a49b9d3fa43415/proofs/uniform-gcd/lean/C2Column.lean)
-- `tactics-meta-infrastructure`: [`proofs/uniform-gcd/lean/C2FiniteColumn.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/41e5943851069008180ebcb4d3a49b9d3fa43415/proofs/uniform-gcd/lean/C2FiniteColumn.lean)
+- `algebra`: [`Pentagon/Algebra.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/c2715dfa916a081e691cfb643af5ed1421962b4d/Pentagon/Algebra.lean)
+- `algebra`: [`RegularDissection/BandGroup.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/c2715dfa916a081e691cfb643af5ed1421962b4d/RegularDissection/BandGroup.lean)
+- `algebra`: [`RegularDissection/Group.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/c2715dfa916a081e691cfb643af5ed1421962b4d/RegularDissection/Group.lean)
+- `combinatorics`: [`OddFour/Incidence.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/c2715dfa916a081e691cfb643af5ed1421962b4d/OddFour/Incidence.lean)
+- `combinatorics`: [`OddFour/Lattice.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/c2715dfa916a081e691cfb643af5ed1421962b4d/OddFour/Lattice.lean)
+- `combinatorics`: [`OddFour/Matching.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/c2715dfa916a081e691cfb643af5ed1421962b4d/OddFour/Matching.lean)
+- `formalized-papers-general`: [`Euler/Criteria.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/c2715dfa916a081e691cfb643af5ed1421962b4d/Euler/Criteria.lean)
+- `formalized-papers-general`: [`Euler/Small.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/c2715dfa916a081e691cfb643af5ed1421962b4d/Euler/Small.lean)
+- `formalized-papers-general`: [`Euler/TwelveArea.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/c2715dfa916a081e691cfb643af5ed1421962b4d/Euler/TwelveArea.lean)
+- `geometry-topology`: [`RegularDissection/AffineTests.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/c2715dfa916a081e691cfb643af5ed1421962b4d/RegularDissection/AffineTests.lean)
+- `information-game-theory`: [`RegularDissection/ArrowCount.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/c2715dfa916a081e691cfb643af5ed1421962b4d/RegularDissection/ArrowCount.lean)
+- `information-game-theory`: [`RegularDissection/ArrowLink.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/c2715dfa916a081e691cfb643af5ed1421962b4d/RegularDissection/ArrowLink.lean)
+- `number-theory`: [`RegularDissection/BandPartition.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/c2715dfa916a081e691cfb643af5ed1421962b4d/RegularDissection/BandPartition.lean)
+- `number-theory`: [`RegularDissection/MirrorPartition.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/c2715dfa916a081e691cfb643af5ed1421962b4d/RegularDissection/MirrorPartition.lean)
+- `optimization-numerical`: [`OddFour/Polytope.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/c2715dfa916a081e691cfb643af5ed1421962b4d/OddFour/Polytope.lean)
+- `tactics-meta-infrastructure`: [`proofs/uniform-gcd/lean/C2Actual.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/c2715dfa916a081e691cfb643af5ed1421962b4d/proofs/uniform-gcd/lean/C2Actual.lean)
+- `tactics-meta-infrastructure`: [`proofs/uniform-gcd/lean/C2Column.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/c2715dfa916a081e691cfb643af5ed1421962b4d/proofs/uniform-gcd/lean/C2Column.lean)
+- `tactics-meta-infrastructure`: [`proofs/uniform-gcd/lean/C2FiniteColumn.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/c2715dfa916a081e691cfb643af5ed1421962b4d/proofs/uniform-gcd/lean/C2FiniteColumn.lean)

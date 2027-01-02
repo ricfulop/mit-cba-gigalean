@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `257aba6dcbcfd1b6147db8988dbb7d5e6db03971`
 - **Formal Proof Files:** `361` (out of `859` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yiwenxx__ai4math-coursework-pathweaver.jsonl.gz` (4.5 KB)
-- **Upstream Git Size:** `1.38 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `99.34 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T05:59:13Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

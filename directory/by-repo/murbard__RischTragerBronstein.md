@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `2,890` (out of `2,988` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/murbard__RischTragerBronstein.jsonl.gz` (25.1 KB)
 - **Upstream Git Size:** `28.53 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2027-01-02T03:30:45Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2027-01-02T06:28:43Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

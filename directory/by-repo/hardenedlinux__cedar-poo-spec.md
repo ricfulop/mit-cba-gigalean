@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ed2ae6694e10da5532fa289b6800cdc6412812f8`
 - **Formal Proof Files:** `418` (out of `1,158` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hardenedlinux__cedar-poo-spec.jsonl.gz` (6.0 KB)
-- **Upstream Git Size:** `37.78 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T05:52:39Z`
+- **Upstream Git Size:** `37.82 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T06:45:36Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

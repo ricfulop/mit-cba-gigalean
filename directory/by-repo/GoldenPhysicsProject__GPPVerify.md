@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7743ddd9a1b48dcac1037987c9f6705b7d16e492`
 - **Formal Proof Files:** `2,086` (out of `2,247` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/GoldenPhysicsProject__GPPVerify.jsonl.gz` (29.4 KB)
-- **Upstream Git Size:** `17.04 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T05:50:01Z`
+- **Upstream Git Size:** `17.17 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T06:32:42Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
