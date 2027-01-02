@@ -375,6 +375,12 @@
                 <p style="margin:0;color:var(--taste-ink-soft);font-size:13.5px;">Search theorem names, constants, type signatures, compiled <code>.olean</code> elaborated types, and conclusions across GigaLean's cross-repository Lean 4 index — with Mathlib/CSLib foundation ranking, canonical mirror deduplication, T0-only filtering, and optional live Mathlib4 <code>.olean</code> unification.</p>
               </div>
             </div>
+            <div class="ts-live-strip" id="typesearch-live-strip">
+              <div class="mini-kpi" title="Total indexed Lean 4 declarations across tracked repositories"><div class="v" id="ts-stat-decls">—</div><div class="k">Indexed declarations</div></div>
+              <div class="mini-kpi" title="Kernel-elaborated .olean types indexed locally for type search &amp; lookup"><div class="v" id="ts-stat-compiled">—</div><div class="k">Elaborated-type index</div></div>
+              <div class="mini-kpi" title="Cumulative Lean declarations served across REST &amp; MCP endpoints"><div class="v" id="ts-stat-served">—</div><div class="k">Declarations served</div></div>
+              <div class="mini-kpi" title="Lean declarations served in the last 24 hours"><div class="v" id="ts-stat-served-24h">—</div><div class="k">Served (24h)</div></div>
+            </div>
             <form id="typesearch-form" style="margin:12px 0 10px;">
               <div class="controls-bar" style="margin-bottom:8px;">
                 <input type="search" class="field-input grow" id="typesearch-q" style="font-family:var(--taste-mono);font-size:13px;" placeholder='e.g. |- _ * _ = _ * _   or   (?a -> ?b) -> List ?a -> List ?b   or   Finset.sum, "comm"' />
@@ -718,6 +724,8 @@ curl -s "https://api.gigalean.org/api/v1/translate?repo=ricfulop/fuzzy-null-cone
               <div class="mini-kpi"><div class="v" id="stats-kpi-ytd">48.7×</div><div class="k">2026 YTD growth</div></div>
               <div class="mini-kpi"><div class="v" id="stats-kpi-double">22.2 d</div><div class="k">30-day doubling time</div></div>
               <div class="mini-kpi"><div class="v" id="stats-kpi-targets">383</div><div class="k">Open proof targets</div></div>
+              <div class="mini-kpi" title="Compiled .olean kernel-elaborated type declarations available for type search"><div class="v" id="stats-kpi-compiled-decls">—</div><div class="k">Elaborated-type index</div></div>
+              <div class="mini-kpi" title="Cumulative Lean declarations served across REST &amp; MCP endpoints"><div class="v" id="stats-kpi-decls-served">—</div><div class="k">Declarations served</div></div>
             </div>
 
             <div class="stats-panel" id="t0-coverage-panel" style="margin-bottom:14px;">
@@ -744,6 +752,34 @@ curl -s "https://api.gigalean.org/api/v1/translate?repo=ricfulop/fuzzy-null-cone
                 <div>
                   <div style="font-size:12px;font-weight:600;color:var(--taste-ink-soft);margin-bottom:6px;">Transitive T3 Audit &amp; Verification Provenance</div>
                   <div class="stats-bars" id="t0-cov-t3-bars"><div style="font-size:12px;color:var(--taste-ink-muted);">Awaiting live API response…</div></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="stats-panel" id="elab-serve-panel" style="margin-bottom:14px;">
+              <div class="stats-panel-head">
+                <div>
+                  <h3 style="margin:0;font-size:15px;">Elaborated-Type Index &amp; Declarations Served</h3>
+                  <div style="font-size:12px;color:var(--taste-ink-soft);margin-top:2px;" id="elab-serve-subtitle">Connecting to live Type Search telemetry (/api/v1/typesearch/stats)…</div>
+                </div>
+                <a class="btn sm" id="elab-serve-json-link" href="https://api.gigalean.org/api/v1/typesearch/stats" target="_blank" rel="noopener">Type Search JSON ↗</a>
+              </div>
+              <div class="t0-cov-grid" id="elab-serve-kpis">
+                <div class="mini-kpi"><div class="v" id="elab-kpi-decls">—</div><div class="k">Elaborated-type index</div></div>
+                <div class="mini-kpi"><div class="v" id="elab-kpi-repos">—</div><div class="k">Elaborated .olean repos</div></div>
+                <div class="mini-kpi"><div class="v" id="elab-kpi-served-total">—</div><div class="k">Declarations served (all-time)</div></div>
+                <div class="mini-kpi"><div class="v" id="elab-kpi-served-24h">—</div><div class="k">Declarations served (24h)</div></div>
+                <div class="mini-kpi"><div class="v" id="elab-kpi-served-elab">—</div><div class="k">Elaborated decls served</div></div>
+                <div class="mini-kpi"><div class="v" id="elab-kpi-serve-reqs">—</div><div class="k">Declaration-serving requests</div></div>
+              </div>
+              <div class="stats-two-col" style="margin-top:10px;">
+                <div>
+                  <div style="font-size:12px;font-weight:600;color:var(--taste-ink-soft);margin-bottom:6px;">Elaborated-Type Index &amp; Source Breakdown</div>
+                  <div class="stats-bars" id="elab-repos-bars"><div style="font-size:12px;color:var(--taste-ink-muted);">Awaiting live API response…</div></div>
+                </div>
+                <div>
+                  <div style="font-size:12px;font-weight:600;color:var(--taste-ink-soft);margin-bottom:6px;">Declarations Served by Endpoint (REST &amp; MCP)</div>
+                  <div class="stats-bars" id="elab-serve-endpoint-bars"><div style="font-size:12px;color:var(--taste-ink-muted);">Awaiting live API response…</div></div>
                 </div>
               </div>
             </div>

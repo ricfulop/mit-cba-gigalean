@@ -719,6 +719,35 @@
       setText("kpi-decls", fmt(decls));
       setText("badge-decls", fmtCompactNum(decls));
       setText("stats-kpi-decls", fmtCompactNum(decls));
+      setText("ts-stat-decls", fmtCompactNum(decls));
+    }
+    if (ts.compiled_decl_count !== undefined && ts.compiled_decl_count !== null) {
+      const compiledDecls = Math.max(0, Number(ts.compiled_decl_count || 0));
+      const compiledRepos = Math.max(0, Number(ts.compiled_repo_count || 0));
+      const compiledLabel = compiledDecls > 0 ? fmtCompactNum(compiledDecls) : "0";
+      setText("stats-kpi-compiled-decls", compiledLabel);
+      setText("ts-stat-compiled", compiledLabel);
+      const compTitle = compiledDecls > 0
+        ? `${fmt(compiledDecls)} kernel-elaborated .olean declarations across ${fmt(compiledRepos)} repos`
+        : "Compiled .olean elaborated-type index not yet populated on host";
+      const elStatsComp = document.getElementById("stats-kpi-compiled-decls");
+      if (elStatsComp && elStatsComp.parentElement) elStatsComp.parentElement.title = compTitle;
+      const elTsComp = document.getElementById("ts-stat-compiled");
+      if (elTsComp && elTsComp.parentElement) elTsComp.parentElement.title = compTitle;
+    }
+    if (ts.declarations_served !== undefined && ts.declarations_served !== null) {
+      const declsServed = Math.max(0, Number(ts.declarations_served || 0));
+      const declsServed24h = Math.max(0, Number(ts.declarations_served_24h || 0));
+      const servedLabel = declsServed >= 1e4 ? fmtCompactNum(declsServed) : fmt(declsServed);
+      const served24hLabel = declsServed24h >= 1e4 ? fmtCompactNum(declsServed24h) : fmt(declsServed24h);
+      setText("stats-kpi-decls-served", servedLabel);
+      setText("ts-stat-served", servedLabel);
+      setText("ts-stat-served-24h", served24hLabel);
+      const servedTitle = `${fmt(declsServed)} cumulative declarations served (${fmt(declsServed24h)} in last 24h)`;
+      const elStatsServed = document.getElementById("stats-kpi-decls-served");
+      if (elStatsServed && elStatsServed.parentElement) elStatsServed.parentElement.title = servedTitle;
+      const elTsServed = document.getElementById("ts-stat-served");
+      if (elTsServed && elTsServed.parentElement) elTsServed.parentElement.title = servedTitle;
     }
     if (lean4 > 0) {
       state.liveLean4Files = lean4;
@@ -1673,8 +1702,8 @@
     state.typeSearchManifest = manifest;
     if (manifest.decl_count && fromLiveApi) {
       state.liveDeclCount = manifest.decl_count;
-      syncAllLiveStats();
     }
+    syncAllLiveStats();
     const sel = document.getElementById("typesearch-repo");
     if (sel && Array.isArray(manifest.repositories)) {
       const opts = manifest.repositories
@@ -1685,7 +1714,11 @@
     }
     const st = document.getElementById("typesearch-status");
     if (st && !(document.getElementById("typesearch-q")?.value || "").trim() && manifest.decl_count) {
-      st.textContent = `Ready · ${fmt(manifest.decl_count)} Lean 4 declarations indexed across ${manifest.repo_count} repositories + live Mathlib4 (.olean) pass-through.`;
+      const compN = Number(manifest.compiled_decl_count || 0);
+      const servedN = Number(manifest.declarations_served || 0);
+      const compNote = compN > 0 ? ` · ${fmt(compN)} elaborated .olean types` : "";
+      const servedNote = servedN > 0 ? ` · ${fmt(servedN)} declarations served` : "";
+      st.textContent = `Ready · ${fmt(manifest.decl_count)} Lean 4 declarations indexed across ${manifest.repo_count} repositories${compNote}${servedNote} + live Mathlib4 (.olean) pass-through.`;
     }
   }
 
@@ -1862,9 +1895,17 @@
 
     const hits = data.hits || [];
     const idxStats = data.index_stats || {};
+    const compHits = Number(data.compiled_count || 0);
+    const compPart = compHits > 0 ? `, ${fmt(compHits)} elaborated .olean` : "";
     const statsNote = idxStats.decl_count ? ` · ${fmt(idxStats.decl_count)} local decls across ${idxStats.repo_count} repos` : "";
     const sfLabel = t0Only ? "T0 verified only" : sorryFree ? "sorry-free only" : "including sorry";
-    statusEl.textContent = `Found ${fmt(hits.length)} matching declarations (${data.local_count || 0} GigaLean cross-repo, ${data.loogle_count || 0} Mathlib4 .olean · ${sfLabel}${statsNote}).${data.loogle_header ? ` ${data.loogle_header}` : ""}`;
+    statusEl.textContent = `Found ${fmt(hits.length)} matching declarations (${data.local_count || 0} GigaLean cross-repo${compPart}, ${data.loogle_count || 0} Mathlib4 .olean · ${sfLabel}${statsNote}).${data.loogle_header ? ` ${data.loogle_header}` : ""}`;
+
+    if (apiBase && hits.length > 0 && state.typeSearchManifest && state.typeSearchManifest.declarations_served !== undefined) {
+      state.typeSearchManifest.declarations_served = Number(state.typeSearchManifest.declarations_served || 0) + hits.length;
+      state.typeSearchManifest.declarations_served_24h = Number(state.typeSearchManifest.declarations_served_24h || 0) + hits.length;
+      syncAllLiveStats();
+    }
 
     if (!hits.length) {
       listEl.innerHTML = `<div style="padding:20px;text-align:center;color:var(--taste-ink-soft);">No declarations matched <code>${esc(q)}</code>${t0Only ? ` with <strong>T0 verified only</strong> enabled. <button class="btn sm" type="button" data-disable-t0-only style="margin-left:8px;">Show all indexed declarations</button>` : sorryFree ? ` with <strong>Sorry-free only</strong> enabled. <button class="btn sm" type="button" data-disable-sorry-free style="margin-left:8px;">Include declarations with sorry</button>` : `. Try a broader constant name, <code>|- ...</code> conclusion pattern, or <code>"substring"</code>.`}</div>`;
@@ -2425,6 +2466,151 @@
     drawMain(state.statsMode || "linear");
     drawRepos();
     renderT0CoveragePanel();
+    renderElaboratedAndServePanel();
+  }
+
+  async function renderElaboratedAndServePanel() {
+    const subEl = document.getElementById("elab-serve-subtitle");
+    const reposBarsEl = document.getElementById("elab-repos-bars");
+    const epBarsEl = document.getElementById("elab-serve-endpoint-bars");
+    const jsonLink = document.getElementById("elab-serve-json-link");
+    const apiBase = getApiBase() || "https://api.gigalean.org";
+    if (jsonLink) jsonLink.href = `${apiBase}/api/v1/typesearch/stats`;
+
+    let stats = null;
+    try {
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), 12000);
+      const resp = await fetch(`${apiBase}/api/v1/typesearch/stats`, { signal: ctrl.signal });
+      clearTimeout(timer);
+      if (resp.ok) stats = await resp.json();
+    } catch {
+      stats = null;
+    }
+
+    const setKpi = (id, val) => {
+      const el = document.getElementById(id);
+      if (el) el.textContent = val;
+    };
+
+    if (!stats) {
+      if (subEl) subEl.textContent = "Live Elaborated-Type Index & declarations-served telemetry is available when connected to api.gigalean.org.";
+      if (reposBarsEl) reposBarsEl.innerHTML = `<div style="font-size:12px;color:var(--taste-ink-muted);">Offline / static CDN mode — connect live API for real-time telemetry.</div>`;
+      if (epBarsEl) epBarsEl.innerHTML = `<div style="font-size:12px;color:var(--taste-ink-muted);">—</div>`;
+      return;
+    }
+
+    const prevRepos = state.typeSearchManifest?.repositories;
+    state.typeSearchManifest = {
+      ...(state.typeSearchManifest || {}),
+      ...stats,
+      ...(Array.isArray(prevRepos) && !Array.isArray(stats.repositories) ? { repositories: prevRepos } : {}),
+    };
+    syncAllLiveStats();
+
+    const compDecls = Number(stats.compiled_decl_count || 0);
+    const compRepos = Number(stats.compiled_repo_count || 0);
+    const compRepoList = Array.isArray(stats.compiled_repos) ? stats.compiled_repos : [];
+    const compToolchains = Array.isArray(stats.compiled_toolchains) ? stats.compiled_toolchains : [];
+    const compBuiltAt = stats.compiled_built_at_utc ? String(stats.compiled_built_at_utc) : "";
+    const servedAll = Number(stats.declarations_served || 0);
+    const served24h = Number(stats.declarations_served_24h || 0);
+    const served7d = Number(stats.declarations_served_7d || 0);
+    const servedLocal = Number(stats.local_declarations_served || 0);
+    const servedElab = Number(stats.elaborated_declarations_served || 0);
+    const servedUp = Number(stats.upstream_declarations_served || 0);
+    const serveReqs = Number(stats.decl_serve_requests || 0);
+    const byChannel = stats.decl_serves_by_channel || {};
+    const byEndpoint = Array.isArray(stats.decl_serves_by_endpoint) ? stats.decl_serves_by_endpoint : [];
+
+    setKpi("elab-kpi-decls", compDecls >= 1e4 ? fmtCompactNum(compDecls) : fmt(compDecls));
+    setKpi("elab-kpi-repos", fmt(compRepos));
+    setKpi("elab-kpi-served-total", servedAll >= 1e4 ? fmtCompactNum(servedAll) : fmt(servedAll));
+    setKpi("elab-kpi-served-24h", served24h >= 1e4 ? fmtCompactNum(served24h) : fmt(served24h));
+    setKpi("elab-kpi-served-elab", servedElab >= 1e4 ? fmtCompactNum(servedElab) : fmt(servedElab));
+    setKpi("elab-kpi-serve-reqs", serveReqs >= 1e4 ? fmtCompactNum(serveReqs) : fmt(serveReqs));
+
+    if (subEl) {
+      const tcNote = compToolchains.length ? ` · ${compToolchains.slice(0, 2).join(", ")}` : "";
+      const builtNote = compBuiltAt ? ` · index built ${compBuiltAt.replace("T", " ").replace("Z", " UTC")}` : "";
+      const elabSummary = compDecls > 0
+        ? `${fmt(compDecls)} elaborated .olean types across ${fmt(compRepos)} repo${compRepos === 1 ? "" : "s"}${tcNote}${builtNote}`
+        : "Elaborated .olean index awaiting initial pool build";
+      const serveSummary = `${fmt(servedAll)} declarations served (${fmt(served24h)} / 24h · ${fmt(served7d)} / 7d)`;
+      subEl.textContent = `${elabSummary} · ${serveSummary}`;
+    }
+
+    const renderBar = (label, count, maxVal, color, extra = "") => {
+      const pct = maxVal > 0 ? Math.max(count > 0 ? 3 : 0, (100 * count) / maxVal) : 0;
+      return `
+        <div class="stats-bar-row">
+          <div class="stats-bar-meta">
+            <span class="stats-bar-name">${esc(label)}</span>
+            <span class="stats-bar-num">${fmt(count)}${extra ? ` · ${esc(extra)}` : ""}</span>
+          </div>
+          <div class="stats-bar-track">
+            <div class="stats-bar-fill" style="width:${pct.toFixed(1)}%;background:${color};"></div>
+          </div>
+        </div>`;
+    };
+
+    if (reposBarsEl) {
+      const parts = [];
+      const maxS = Math.max(1, servedLocal, servedElab, servedUp, servedAll);
+      if (servedAll > 0) {
+        parts.push(renderBar("Syntactic Decls Served (gigalean_decls)", servedLocal, maxS, "#2563eb"));
+        parts.push(renderBar("Elaborated .olean Types Served", servedElab, maxS, "#0f766e"));
+        parts.push(renderBar("Upstream Mathlib4 Loogle Served", servedUp, maxS, "#7c3aed"));
+      }
+      const restN = Number(byChannel.rest || 0);
+      const mcpN = Number(byChannel.mcp || 0);
+      if (restN > 0 || mcpN > 0) {
+        const maxC = Math.max(1, restN, mcpN);
+        parts.push(renderBar("REST API Channel", restN, maxC, "#b31b1b"));
+        parts.push(renderBar("MCP Agent Channel", mcpN, maxC, "#d97706"));
+      }
+      if (compRepoList.length > 0) {
+        const chips = compRepoList
+          .slice(0, 12)
+          .map((r) => `<span class="tag mono" style="font-size:11px;">${esc(r)}</span>`)
+          .join("");
+        parts.push(`<div style="margin-top:6px;display:flex;flex-wrap:wrap;gap:4px;align-items:center;"><span style="font-size:11px;color:var(--taste-ink-muted);margin-right:2px;">Indexed .olean repos:</span>${chips}${compRepoList.length > 12 ? `<span style="font-size:11px;color:var(--taste-ink-muted);">+${fmt(compRepoList.length - 12)} more</span>` : ""}</div>`);
+      } else if (compDecls === 0) {
+        parts.push(`<div style="font-size:12px;color:var(--taste-ink-muted);margin-top:4px;">No compiled <code>.olean</code> repos indexed yet — run <code>build_compiled_types_index.py --from-gcs-pools</code> on host to populate.</div>`);
+      }
+      reposBarsEl.innerHTML = parts.length
+        ? parts.join("")
+        : `<div style="font-size:12px;color:var(--taste-ink-muted);">No declarations served recorded yet.</div>`;
+    }
+
+    if (epBarsEl) {
+      const epLabels = {
+        typesearch: "/typesearch",
+        typesearch_batch: "/typesearch/batch",
+        hybrid_search: "/search/hybrid",
+        subgoal_retrieve: "/subgoal-retrieve",
+        get_decl: "/decl",
+        read_decls: "/decls",
+        decls_batch: "/decls/batch",
+      };
+      const epColors = {
+        rest: "#b31b1b",
+        mcp: "#0f766e",
+      };
+      const rows = byEndpoint.filter((r) => Number(r.declarations_served || 0) > 0).slice(0, 8);
+      const maxE = rows.length ? Math.max(1, ...rows.map((r) => Number(r.declarations_served || 0))) : 1;
+      epBarsEl.innerHTML = rows.length
+        ? rows
+            .map((r) => {
+              const ch = String(r.channel || "rest").toLowerCase();
+              const ep = String(r.endpoint || "unknown");
+              const label = `${ch.toUpperCase()} · ${epLabels[ep] || ep}`;
+              const reqs = Number(r.requests || 0);
+              return renderBar(label, Number(r.declarations_served || 0), maxE, epColors[ch] || "#4f46e5", `${fmt(reqs)} req${reqs === 1 ? "" : "s"}`);
+            })
+            .join("")
+        : `<div style="font-size:12px;color:var(--taste-ink-muted);">Awaiting live declaration-serving traffic…</div>`;
+    }
   }
 
   async function renderT0CoveragePanel() {

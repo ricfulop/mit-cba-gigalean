@@ -1,0 +1,19 @@
+[Unit]
+Description=GigaLean Elaborated-Type Index Refresh (Lean core + Mathlib/CSLib GCS .olean pools -> compiled_types.db)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=ricfulop
+Group=ricfulop
+WorkingDirectory=/opt/gigalean
+Environment=PYTHONUNBUFFERED=1
+Environment=ELAN_HOME=/mnt/gigalean-data/elan
+Environment=GIGALEAN_COMPILED_TYPES_DB=/mnt/gigalean-data/compiled_types.db
+Environment=GIGALEAN_T0_POOLS_DIR=/mnt/gigalean-data/t0-pools
+Environment=GIGALEAN_T0_RECEIPTS_DB=/mnt/gigalean-data/gigalean_t0_receipts.db
+Environment=PATH=/mnt/gigalean-data/bin:/mnt/gigalean-data/elan/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/usr/bin/python3 /opt/gigalean/scripts/build_compiled_types_index.py --from-gcs-pools gs://yoloneer-gigalean-t0-pools --output /mnt/gigalean-data/compiled_types.db --workers 4
+Nice=15
+MemoryMax=12G

@@ -11,6 +11,7 @@ WorkingDirectory=/opt/gigalean
 Environment=PYTHONUNBUFFERED=1
 Environment=ELAN_HOME=/mnt/gigalean-data/elan
 Environment=TURBO_LEAN_HOME=/mnt/gigalean-data/turbo-lean-cache
+Environment=GIGALEAN_COMPILED_TYPES_DB=/mnt/gigalean-data/compiled_types.db
 Environment=PATH=/mnt/gigalean-data/bin:/mnt/gigalean-data/elan/bin:/usr/local/bin:/usr/bin:/bin
 ExecStart=/usr/bin/python3 -m gigalean.t0_verifier --daemon --submissions-dir /mnt/gigalean-data/submissions/pending --state-dir /mnt/gigalean-data/t0-verifier --require-sandbox --max-memory-mb 2048 --timeout-s 90
 Restart=always
