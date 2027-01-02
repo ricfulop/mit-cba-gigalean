@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0c0ccf35850e6406cc61e6bb9c9aaabe3c31fd67`
 - **Formal Proof Files:** `3,911` (out of `5,638` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AFK-surf__beamc.jsonl.gz` (38.7 KB)
-- **Upstream Git Size:** `98.08 MB` | **Stars:** `9` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T06:00:48Z`
+- **Upstream Git Size:** `100.17 MB` | **Stars:** `9` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T06:58:59Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

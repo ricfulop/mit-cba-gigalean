@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `368` (out of `3,924` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jdhart81__viridis-canon.jsonl.gz` (5.0 KB)
 - **Upstream Git Size:** `63.14 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2027-01-02T02:55:32Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2027-01-02T06:11:37Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

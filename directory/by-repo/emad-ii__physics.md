@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/emad-ii/physics
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `963a01927b672411b564f89a43264238e93ed479`
-- **Formal Proof Files:** `241` (out of `249` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `3a9cdd6fac3e6f452b379d45dff3c637615ae901`
+- **Formal Proof Files:** `242` (out of `250` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/emad-ii__physics.jsonl.gz` (2.9 KB)
 - **Upstream Git Size:** `3.80 MB` | **Stars:** `124` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T03:45:38Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T06:56:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch emad-ii/physics --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 139 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 140 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 81 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 7 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 6 |
@@ -32,7 +32,7 @@ python3 scripts/gigalean.py fetch emad-ii/physics --dest .cache/checkouts
 |---|---|---:|
 | `tactics-meta-infrastructure` | `Limits` | 101 |
 | `theoretical-physics-quantum-gravity` | `Physics` | 71 |
-| `tactics-meta-infrastructure` | `Derivations` | 23 |
+| `tactics-meta-infrastructure` | `Derivations` | 24 |
 | `tactics-meta-infrastructure` | `Root` | 9 |
 | `theoretical-physics-quantum-gravity` | `Limits` | 9 |
 | `measure-dynamics` | `Limits` | 7 |
@@ -49,21 +49,21 @@ python3 scripts/gigalean.py fetch emad-ii/physics --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Limits/HiddenAlgebra.lean`](https://github.com/emad-ii/physics/blob/963a01927b672411b564f89a43264238e93ed479/Limits/HiddenAlgebra.lean)
-- `analysis`: [`Limits/VacuumWave.lean`](https://github.com/emad-ii/physics/blob/963a01927b672411b564f89a43264238e93ed479/Limits/VacuumWave.lean)
-- `analysis`: [`Limits/WaveSymbol.lean`](https://github.com/emad-ii/physics/blob/963a01927b672411b564f89a43264238e93ed479/Limits/WaveSymbol.lean)
-- `analysis`: [`Physics/Analysis/Polynomials.lean`](https://github.com/emad-ii/physics/blob/963a01927b672411b564f89a43264238e93ed479/Physics/Analysis/Polynomials.lean)
-- `computer-science-verification`: [`Derivations/EightCompression.lean`](https://github.com/emad-ii/physics/blob/963a01927b672411b564f89a43264238e93ed479/Derivations/EightCompression.lean)
-- `computer-science-verification`: [`Limits/FixedLambda.lean`](https://github.com/emad-ii/physics/blob/963a01927b672411b564f89a43264238e93ed479/Limits/FixedLambda.lean)
-- `geometry-topology`: [`Derivations/CurvatureLaw.lean`](https://github.com/emad-ii/physics/blob/963a01927b672411b564f89a43264238e93ed479/Derivations/CurvatureLaw.lean)
-- `geometry-topology`: [`Limits/CurvatureDynamics.lean`](https://github.com/emad-ii/physics/blob/963a01927b672411b564f89a43264238e93ed479/Limits/CurvatureDynamics.lean)
-- `geometry-topology`: [`Limits/CurvatureJet.lean`](https://github.com/emad-ii/physics/blob/963a01927b672411b564f89a43264238e93ed479/Limits/CurvatureJet.lean)
-- `linear-representation`: [`Limits/SpinOrbit.lean`](https://github.com/emad-ii/physics/blob/963a01927b672411b564f89a43264238e93ed479/Limits/SpinOrbit.lean)
-- `measure-dynamics`: [`Limits/AdvectedFlow.lean`](https://github.com/emad-ii/physics/blob/963a01927b672411b564f89a43264238e93ed479/Limits/AdvectedFlow.lean)
-- `measure-dynamics`: [`Limits/ChargedFlow.lean`](https://github.com/emad-ii/physics/blob/963a01927b672411b564f89a43264238e93ed479/Limits/ChargedFlow.lean)
-- `measure-dynamics`: [`Limits/DoubletFlow.lean`](https://github.com/emad-ii/physics/blob/963a01927b672411b564f89a43264238e93ed479/Limits/DoubletFlow.lean)
-- `tactics-meta-infrastructure`: [`Bridge/Carriers.lean`](https://github.com/emad-ii/physics/blob/963a01927b672411b564f89a43264238e93ed479/Bridge/Carriers.lean)
-- `tactics-meta-infrastructure`: [`Bridge/Dimensions.lean`](https://github.com/emad-ii/physics/blob/963a01927b672411b564f89a43264238e93ed479/Bridge/Dimensions.lean)
-- `tactics-meta-infrastructure`: [`Bridge/Equations.lean`](https://github.com/emad-ii/physics/blob/963a01927b672411b564f89a43264238e93ed479/Bridge/Equations.lean)
-- `theoretical-physics-quantum-gravity`: [`Derivations/ThermalGauge.lean`](https://github.com/emad-ii/physics/blob/963a01927b672411b564f89a43264238e93ed479/Derivations/ThermalGauge.lean)
-- `theoretical-physics-quantum-gravity`: [`Limits/Dirac.lean`](https://github.com/emad-ii/physics/blob/963a01927b672411b564f89a43264238e93ed479/Limits/Dirac.lean)
+- `algebra`: [`Limits/HiddenAlgebra.lean`](https://github.com/emad-ii/physics/blob/3a9cdd6fac3e6f452b379d45dff3c637615ae901/Limits/HiddenAlgebra.lean)
+- `analysis`: [`Limits/VacuumWave.lean`](https://github.com/emad-ii/physics/blob/3a9cdd6fac3e6f452b379d45dff3c637615ae901/Limits/VacuumWave.lean)
+- `analysis`: [`Limits/WaveSymbol.lean`](https://github.com/emad-ii/physics/blob/3a9cdd6fac3e6f452b379d45dff3c637615ae901/Limits/WaveSymbol.lean)
+- `analysis`: [`Physics/Analysis/Polynomials.lean`](https://github.com/emad-ii/physics/blob/3a9cdd6fac3e6f452b379d45dff3c637615ae901/Physics/Analysis/Polynomials.lean)
+- `computer-science-verification`: [`Derivations/EightCompression.lean`](https://github.com/emad-ii/physics/blob/3a9cdd6fac3e6f452b379d45dff3c637615ae901/Derivations/EightCompression.lean)
+- `computer-science-verification`: [`Limits/FixedLambda.lean`](https://github.com/emad-ii/physics/blob/3a9cdd6fac3e6f452b379d45dff3c637615ae901/Limits/FixedLambda.lean)
+- `geometry-topology`: [`Derivations/CurvatureLaw.lean`](https://github.com/emad-ii/physics/blob/3a9cdd6fac3e6f452b379d45dff3c637615ae901/Derivations/CurvatureLaw.lean)
+- `geometry-topology`: [`Limits/CurvatureDynamics.lean`](https://github.com/emad-ii/physics/blob/3a9cdd6fac3e6f452b379d45dff3c637615ae901/Limits/CurvatureDynamics.lean)
+- `geometry-topology`: [`Limits/CurvatureJet.lean`](https://github.com/emad-ii/physics/blob/3a9cdd6fac3e6f452b379d45dff3c637615ae901/Limits/CurvatureJet.lean)
+- `linear-representation`: [`Limits/SpinOrbit.lean`](https://github.com/emad-ii/physics/blob/3a9cdd6fac3e6f452b379d45dff3c637615ae901/Limits/SpinOrbit.lean)
+- `measure-dynamics`: [`Limits/AdvectedFlow.lean`](https://github.com/emad-ii/physics/blob/3a9cdd6fac3e6f452b379d45dff3c637615ae901/Limits/AdvectedFlow.lean)
+- `measure-dynamics`: [`Limits/ChargedFlow.lean`](https://github.com/emad-ii/physics/blob/3a9cdd6fac3e6f452b379d45dff3c637615ae901/Limits/ChargedFlow.lean)
+- `measure-dynamics`: [`Limits/DoubletFlow.lean`](https://github.com/emad-ii/physics/blob/3a9cdd6fac3e6f452b379d45dff3c637615ae901/Limits/DoubletFlow.lean)
+- `tactics-meta-infrastructure`: [`Bridge/Carriers.lean`](https://github.com/emad-ii/physics/blob/3a9cdd6fac3e6f452b379d45dff3c637615ae901/Bridge/Carriers.lean)
+- `tactics-meta-infrastructure`: [`Bridge/Dimensions.lean`](https://github.com/emad-ii/physics/blob/3a9cdd6fac3e6f452b379d45dff3c637615ae901/Bridge/Dimensions.lean)
+- `tactics-meta-infrastructure`: [`Bridge/Equations.lean`](https://github.com/emad-ii/physics/blob/3a9cdd6fac3e6f452b379d45dff3c637615ae901/Bridge/Equations.lean)
+- `theoretical-physics-quantum-gravity`: [`Derivations/ThermalGauge.lean`](https://github.com/emad-ii/physics/blob/3a9cdd6fac3e6f452b379d45dff3c637615ae901/Derivations/ThermalGauge.lean)
+- `theoretical-physics-quantum-gravity`: [`Limits/Dirac.lean`](https://github.com/emad-ii/physics/blob/3a9cdd6fac3e6f452b379d45dff3c637615ae901/Limits/Dirac.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `b5a4736fc3efe12e659aa97d57126fd62488c880`
 - **Formal Proof Files:** `194` (out of `7,655` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/digitable-lol__flang.jsonl.gz` (2.8 KB)
-- **Upstream Git Size:** `581.89 MB` | **Stars:** `10` | **License:** `BSD-2-Clause`
+- **Upstream Git Size:** `586.17 MB` | **Stars:** `10` | **License:** `BSD-2-Clause`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc4` | **Last Pushed:** `2027-01-02T05:17:23Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

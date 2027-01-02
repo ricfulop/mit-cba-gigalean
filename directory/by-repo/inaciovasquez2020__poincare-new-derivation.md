@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `4bf2d65b22afb6d4e43776dc632e97631348fc84`
 - **Formal Proof Files:** `533` (out of `923` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/inaciovasquez2020__poincare-new-derivation.jsonl.gz` (7.7 KB)
-- **Upstream Git Size:** `3.61 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `3.63 MB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `2027-01-02T05:40:07Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

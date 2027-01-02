@@ -2,8 +2,8 @@
 
 - **Upstream URL:** https://github.com/lazabanma123/accord
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `524b89e91d4ce2a79bd48ebb9cf1944222fd796e`
-- **Formal Proof Files:** `622` (out of `995` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `dfd4d6c0fb5699d1744560d53e60aa7bc5cd5112`
+- **Formal Proof Files:** `628` (out of `1,026` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lazabanma123__accord.jsonl.gz` (7.1 KB)
 - **Upstream Git Size:** `4.46 MB` | **Stars:** `1` | **License:** `BSD-3-Clause`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-31T16:02:28Z`
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch lazabanma123/accord --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 500 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 506 |
 | [`algebra`](../by-domain/algebra.md) | 35 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 34 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 18 |
@@ -33,7 +33,7 @@ python3 scripts/gigalean.py fetch lazabanma123/accord --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `Accord` | 240 |
+| `formalized-papers-general` | `Accord` | 246 |
 | `formalized-papers-general` | `SHITalgebra` | 165 |
 | `formalized-papers-general` | `Tests` | 81 |
 | `tactics-meta-infrastructure` | `SHITalgebra` | 34 |
@@ -56,21 +56,21 @@ python3 scripts/gigalean.py fetch lazabanma123/accord --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Accord/Frontend/ModuleValues.lean`](https://github.com/lazabanma123/accord/blob/524b89e91d4ce2a79bd48ebb9cf1944222fd796e/Accord/Frontend/ModuleValues.lean)
-- `algebra`: [`Accord/Proof/FieldBalance.lean`](https://github.com/lazabanma123/accord/blob/524b89e91d4ce2a79bd48ebb9cf1944222fd796e/Accord/Proof/FieldBalance.lean)
-- `algebra`: [`Accord/Proof/OperandSafetyFields.lean`](https://github.com/lazabanma123/accord/blob/524b89e91d4ce2a79bd48ebb9cf1944222fd796e/Accord/Proof/OperandSafetyFields.lean)
-- `combinatorics`: [`SHITalgebra/Derived/Owner/NamePermutation.lean`](https://github.com/lazabanma123/accord/blob/524b89e91d4ce2a79bd48ebb9cf1944222fd796e/SHITalgebra/Derived/Owner/NamePermutation.lean)
-- `computer-science-verification`: [`Accord/Frontend/Parser.lean`](https://github.com/lazabanma123/accord/blob/524b89e91d4ce2a79bd48ebb9cf1944222fd796e/Accord/Frontend/Parser.lean)
-- `computer-science-verification`: [`SHITalgebra/Core/Concurrency/ChannelScope.lean`](https://github.com/lazabanma123/accord/blob/524b89e91d4ce2a79bd48ebb9cf1944222fd796e/SHITalgebra/Core/Concurrency/ChannelScope.lean)
-- `computer-science-verification`: [`SHITalgebra/Core/Concurrency/ForkTree.lean`](https://github.com/lazabanma123/accord/blob/524b89e91d4ce2a79bd48ebb9cf1944222fd796e/SHITalgebra/Core/Concurrency/ForkTree.lean)
-- `formalized-papers-general`: [`Accord.lean`](https://github.com/lazabanma123/accord/blob/524b89e91d4ce2a79bd48ebb9cf1944222fd796e/Accord.lean)
-- `formalized-papers-general`: [`Accord/Api.lean`](https://github.com/lazabanma123/accord/blob/524b89e91d4ce2a79bd48ebb9cf1944222fd796e/Accord/Api.lean)
-- `formalized-papers-general`: [`Accord/Backend/C11.lean`](https://github.com/lazabanma123/accord/blob/524b89e91d4ce2a79bd48ebb9cf1944222fd796e/Accord/Backend/C11.lean)
-- `hardware-circuits-zk`: [`SHITalgebra/Derived/L1/L1ParPipeline.lean`](https://github.com/lazabanma123/accord/blob/524b89e91d4ce2a79bd48ebb9cf1944222fd796e/SHITalgebra/Derived/L1/L1ParPipeline.lean)
-- `information-game-theory`: [`SHITalgebra/Core/E/ChannelCleanup.lean`](https://github.com/lazabanma123/accord/blob/524b89e91d4ce2a79bd48ebb9cf1944222fd796e/SHITalgebra/Core/E/ChannelCleanup.lean)
-- `information-game-theory`: [`SHITalgebra/Core/E/ChannelSchedule.lean`](https://github.com/lazabanma123/accord/blob/524b89e91d4ce2a79bd48ebb9cf1944222fd796e/SHITalgebra/Core/E/ChannelSchedule.lean)
-- `information-game-theory`: [`SHITalgebra/Core/E/DepChannel.lean`](https://github.com/lazabanma123/accord/blob/524b89e91d4ce2a79bd48ebb9cf1944222fd796e/SHITalgebra/Core/E/DepChannel.lean)
-- `logic-foundations`: [`Accord/IR/Logic.lean`](https://github.com/lazabanma123/accord/blob/524b89e91d4ce2a79bd48ebb9cf1944222fd796e/Accord/IR/Logic.lean)
-- `measure-dynamics`: [`Accord/Frontend/TypeFlow.lean`](https://github.com/lazabanma123/accord/blob/524b89e91d4ce2a79bd48ebb9cf1944222fd796e/Accord/Frontend/TypeFlow.lean)
-- `measure-dynamics`: [`Accord/IR/Flow.lean`](https://github.com/lazabanma123/accord/blob/524b89e91d4ce2a79bd48ebb9cf1944222fd796e/Accord/IR/Flow.lean)
-- `measure-dynamics`: [`Accord/Proof/ControlFlow.lean`](https://github.com/lazabanma123/accord/blob/524b89e91d4ce2a79bd48ebb9cf1944222fd796e/Accord/Proof/ControlFlow.lean)
+- `algebra`: [`Accord/Frontend/ModuleValues.lean`](https://github.com/lazabanma123/accord/blob/dfd4d6c0fb5699d1744560d53e60aa7bc5cd5112/Accord/Frontend/ModuleValues.lean)
+- `algebra`: [`Accord/Proof/FieldBalance.lean`](https://github.com/lazabanma123/accord/blob/dfd4d6c0fb5699d1744560d53e60aa7bc5cd5112/Accord/Proof/FieldBalance.lean)
+- `algebra`: [`Accord/Proof/OperandSafetyFields.lean`](https://github.com/lazabanma123/accord/blob/dfd4d6c0fb5699d1744560d53e60aa7bc5cd5112/Accord/Proof/OperandSafetyFields.lean)
+- `combinatorics`: [`SHITalgebra/Derived/Owner/NamePermutation.lean`](https://github.com/lazabanma123/accord/blob/dfd4d6c0fb5699d1744560d53e60aa7bc5cd5112/SHITalgebra/Derived/Owner/NamePermutation.lean)
+- `computer-science-verification`: [`Accord/Frontend/Parser.lean`](https://github.com/lazabanma123/accord/blob/dfd4d6c0fb5699d1744560d53e60aa7bc5cd5112/Accord/Frontend/Parser.lean)
+- `computer-science-verification`: [`SHITalgebra/Core/Concurrency/ChannelScope.lean`](https://github.com/lazabanma123/accord/blob/dfd4d6c0fb5699d1744560d53e60aa7bc5cd5112/SHITalgebra/Core/Concurrency/ChannelScope.lean)
+- `computer-science-verification`: [`SHITalgebra/Core/Concurrency/ForkTree.lean`](https://github.com/lazabanma123/accord/blob/dfd4d6c0fb5699d1744560d53e60aa7bc5cd5112/SHITalgebra/Core/Concurrency/ForkTree.lean)
+- `formalized-papers-general`: [`Accord.lean`](https://github.com/lazabanma123/accord/blob/dfd4d6c0fb5699d1744560d53e60aa7bc5cd5112/Accord.lean)
+- `formalized-papers-general`: [`Accord/Api.lean`](https://github.com/lazabanma123/accord/blob/dfd4d6c0fb5699d1744560d53e60aa7bc5cd5112/Accord/Api.lean)
+- `formalized-papers-general`: [`Accord/Backend/C11.lean`](https://github.com/lazabanma123/accord/blob/dfd4d6c0fb5699d1744560d53e60aa7bc5cd5112/Accord/Backend/C11.lean)
+- `hardware-circuits-zk`: [`SHITalgebra/Derived/L1/L1ParPipeline.lean`](https://github.com/lazabanma123/accord/blob/dfd4d6c0fb5699d1744560d53e60aa7bc5cd5112/SHITalgebra/Derived/L1/L1ParPipeline.lean)
+- `information-game-theory`: [`SHITalgebra/Core/E/ChannelCleanup.lean`](https://github.com/lazabanma123/accord/blob/dfd4d6c0fb5699d1744560d53e60aa7bc5cd5112/SHITalgebra/Core/E/ChannelCleanup.lean)
+- `information-game-theory`: [`SHITalgebra/Core/E/ChannelSchedule.lean`](https://github.com/lazabanma123/accord/blob/dfd4d6c0fb5699d1744560d53e60aa7bc5cd5112/SHITalgebra/Core/E/ChannelSchedule.lean)
+- `information-game-theory`: [`SHITalgebra/Core/E/DepChannel.lean`](https://github.com/lazabanma123/accord/blob/dfd4d6c0fb5699d1744560d53e60aa7bc5cd5112/SHITalgebra/Core/E/DepChannel.lean)
+- `logic-foundations`: [`Accord/IR/Logic.lean`](https://github.com/lazabanma123/accord/blob/dfd4d6c0fb5699d1744560d53e60aa7bc5cd5112/Accord/IR/Logic.lean)
+- `measure-dynamics`: [`Accord/Frontend/TypeFlow.lean`](https://github.com/lazabanma123/accord/blob/dfd4d6c0fb5699d1744560d53e60aa7bc5cd5112/Accord/Frontend/TypeFlow.lean)
+- `measure-dynamics`: [`Accord/IR/Flow.lean`](https://github.com/lazabanma123/accord/blob/dfd4d6c0fb5699d1744560d53e60aa7bc5cd5112/Accord/IR/Flow.lean)
+- `measure-dynamics`: [`Accord/Proof/ControlFlow.lean`](https://github.com/lazabanma123/accord/blob/dfd4d6c0fb5699d1744560d53e60aa7bc5cd5112/Accord/Proof/ControlFlow.lean)

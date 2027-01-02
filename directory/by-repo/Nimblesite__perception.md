@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `121` (out of `1,396` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Nimblesite__perception.jsonl.gz` (1.7 KB)
 - **Upstream Git Size:** `7.25 MB` | **Stars:** `4` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.25.0` | **Last Pushed:** `2027-01-02T02:48:46Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.25.0` | **Last Pushed:** `2027-01-02T06:43:43Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

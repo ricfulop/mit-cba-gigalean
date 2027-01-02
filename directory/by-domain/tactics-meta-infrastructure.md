@@ -2,15 +2,15 @@
 
 Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build tooling.
 
-- **Total Formal Files:** `4,049,731`
-- **Contributing Repositories:** `2242`
+- **Total Formal Files:** `4,051,204`
+- **Contributing Repositories:** `2247`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain tactics-meta-infrastructure`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`pj-mathematician/square-packing-proofs`](../by-repo/pj-mathematician__square-packing-proofs.md) | 991,878 | 991,884 | `980c6749` |
-| [`dbccpage/omega_codex`](../by-repo/dbccpage__omega_codex.md) | 351,616 | 360,047 | `6f7054f2` |
+| [`dbccpage/omega_codex`](../by-repo/dbccpage__omega_codex.md) | 351,616 | 360,047 | `dbbd4d48` |
 | [`openai/math`](../by-repo/openai__math.md) | 350,044 | 350,086 | `a2bbc6fd` |
 | [`mizar/openai-math`](../by-repo/mizar__openai-math.md) | 211,642 | 211,642 | `0a7d702b` |
 | [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 205,264 | 506,739 | `48482e06` |
@@ -33,8 +33,8 @@ Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build to
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `lean` | 1,085,990 |
-| `paper:lean` | 357,792 |
+| `lean` | 1,086,222 |
+| `paper:lean` | 358,560 |
 | `fm` | 351,599 |
 | `k2minus7-cells` | 283,807 |
 | `k2minus7-cells-317-477` | 260,557 |

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `142ff0481293028d8cf203938b32255a0d2d46cd`
 - **Formal Proof Files:** `114` (out of `140` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/wwwourstudio__QuantumTrussSpacetime.jsonl.gz` (2.0 KB)
-- **Upstream Git Size:** `2.28 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2027-01-02T05:55:10Z`
+- **Upstream Git Size:** `3.14 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2027-01-02T06:16:58Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

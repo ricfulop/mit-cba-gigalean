@@ -2,8 +2,8 @@
 
 - **Upstream URL:** https://github.com/fritzo/hstar-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a2c0ad5dbdd838b406c2ed031bd62d1f1fb48d41`
-- **Formal Proof Files:** `2,375` (out of `2,706` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `0cca78a22a1836a48a9d25417a7e937549cdb137`
+- **Formal Proof Files:** `2,375` (out of `2,707` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fritzo__hstar-lean.jsonl.gz` (24.3 KB)
 - **Upstream Git Size:** `9.81 MB` | **Stars:** `11` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T05:59:54Z`
@@ -60,21 +60,21 @@ python3 scripts/gigalean.py fetch fritzo/hstar-lean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Hstar/A/BindFieldBoxes.lean`](https://github.com/fritzo/hstar-lean/blob/a2c0ad5dbdd838b406c2ed031bd62d1f1fb48d41/Hstar/A/BindFieldBoxes.lean)
-- `algebra`: [`Hstar/Algebra.lean`](https://github.com/fritzo/hstar-lean/blob/a2c0ad5dbdd838b406c2ed031bd62d1f1fb48d41/Hstar/Algebra.lean)
-- `algebra`: [`Hstar/Archive/PolynomialDisambiguation.lean`](https://github.com/fritzo/hstar-lean/blob/a2c0ad5dbdd838b406c2ed031bd62d1f1fb48d41/Hstar/Archive/PolynomialDisambiguation.lean)
-- `algebraic-geometry`: [`Hstar/Oracle/FamilyScheme.lean`](https://github.com/fritzo/hstar-lean/blob/a2c0ad5dbdd838b406c2ed031bd62d1f1fb48d41/Hstar/Oracle/FamilyScheme.lean)
-- `analysis`: [`Hstar/Oracle/AnalyticPaths.lean`](https://github.com/fritzo/hstar-lean/blob/a2c0ad5dbdd838b406c2ed031bd62d1f1fb48d41/Hstar/Oracle/AnalyticPaths.lean)
-- `analysis`: [`Hstar/Oracle/ChurchOperator.lean`](https://github.com/fritzo/hstar-lean/blob/a2c0ad5dbdd838b406c2ed031bd62d1f1fb48d41/Hstar/Oracle/ChurchOperator.lean)
-- `analysis`: [`Hstar/Oracle/ChurchOperatorOrder.lean`](https://github.com/fritzo/hstar-lean/blob/a2c0ad5dbdd838b406c2ed031bd62d1f1fb48d41/Hstar/Oracle/ChurchOperatorOrder.lean)
-- `category-theory`: [`Hstar/Oracle/RejectionAdjunction.lean`](https://github.com/fritzo/hstar-lean/blob/a2c0ad5dbdd838b406c2ed031bd62d1f1fb48d41/Hstar/Oracle/RejectionAdjunction.lean)
-- `combinatorics`: [`Hstar/Oracle/GraphBinding.lean`](https://github.com/fritzo/hstar-lean/blob/a2c0ad5dbdd838b406c2ed031bd62d1f1fb48d41/Hstar/Oracle/GraphBinding.lean)
-- `combinatorics`: [`Hstar/Oracle/GraphDeduction.lean`](https://github.com/fritzo/hstar-lean/blob/a2c0ad5dbdd838b406c2ed031bd62d1f1fb48d41/Hstar/Oracle/GraphDeduction.lean)
-- `combinatorics`: [`Hstar/Oracle/GraphErasure.lean`](https://github.com/fritzo/hstar-lean/blob/a2c0ad5dbdd838b406c2ed031bd62d1f1fb48d41/Hstar/Oracle/GraphErasure.lean)
-- `computer-science-verification`: [`Hstar.lean`](https://github.com/fritzo/hstar-lean/blob/a2c0ad5dbdd838b406c2ed031bd62d1f1fb48d41/Hstar.lean)
-- `computer-science-verification`: [`Hstar/A/Applications.lean`](https://github.com/fritzo/hstar-lean/blob/a2c0ad5dbdd838b406c2ed031bd62d1f1fb48d41/Hstar/A/Applications.lean)
-- `computer-science-verification`: [`Hstar/A/Basis.lean`](https://github.com/fritzo/hstar-lean/blob/a2c0ad5dbdd838b406c2ed031bd62d1f1fb48d41/Hstar/A/Basis.lean)
-- `geometry-topology`: [`Hstar/AffineData.lean`](https://github.com/fritzo/hstar-lean/blob/a2c0ad5dbdd838b406c2ed031bd62d1f1fb48d41/Hstar/AffineData.lean)
-- `geometry-topology`: [`Hstar/AffineData/Basis.lean`](https://github.com/fritzo/hstar-lean/blob/a2c0ad5dbdd838b406c2ed031bd62d1f1fb48d41/Hstar/AffineData/Basis.lean)
-- `geometry-topology`: [`Hstar/AffineData/Extensive.lean`](https://github.com/fritzo/hstar-lean/blob/a2c0ad5dbdd838b406c2ed031bd62d1f1fb48d41/Hstar/AffineData/Extensive.lean)
-- `hardware-circuits-zk`: [`Hstar/Oracle/VectorCircuits.lean`](https://github.com/fritzo/hstar-lean/blob/a2c0ad5dbdd838b406c2ed031bd62d1f1fb48d41/Hstar/Oracle/VectorCircuits.lean)
+- `algebra`: [`Hstar/A/BindFieldBoxes.lean`](https://github.com/fritzo/hstar-lean/blob/0cca78a22a1836a48a9d25417a7e937549cdb137/Hstar/A/BindFieldBoxes.lean)
+- `algebra`: [`Hstar/Algebra.lean`](https://github.com/fritzo/hstar-lean/blob/0cca78a22a1836a48a9d25417a7e937549cdb137/Hstar/Algebra.lean)
+- `algebra`: [`Hstar/Archive/PolynomialDisambiguation.lean`](https://github.com/fritzo/hstar-lean/blob/0cca78a22a1836a48a9d25417a7e937549cdb137/Hstar/Archive/PolynomialDisambiguation.lean)
+- `algebraic-geometry`: [`Hstar/Oracle/FamilyScheme.lean`](https://github.com/fritzo/hstar-lean/blob/0cca78a22a1836a48a9d25417a7e937549cdb137/Hstar/Oracle/FamilyScheme.lean)
+- `analysis`: [`Hstar/Oracle/AnalyticPaths.lean`](https://github.com/fritzo/hstar-lean/blob/0cca78a22a1836a48a9d25417a7e937549cdb137/Hstar/Oracle/AnalyticPaths.lean)
+- `analysis`: [`Hstar/Oracle/ChurchOperator.lean`](https://github.com/fritzo/hstar-lean/blob/0cca78a22a1836a48a9d25417a7e937549cdb137/Hstar/Oracle/ChurchOperator.lean)
+- `analysis`: [`Hstar/Oracle/ChurchOperatorOrder.lean`](https://github.com/fritzo/hstar-lean/blob/0cca78a22a1836a48a9d25417a7e937549cdb137/Hstar/Oracle/ChurchOperatorOrder.lean)
+- `category-theory`: [`Hstar/Oracle/RejectionAdjunction.lean`](https://github.com/fritzo/hstar-lean/blob/0cca78a22a1836a48a9d25417a7e937549cdb137/Hstar/Oracle/RejectionAdjunction.lean)
+- `combinatorics`: [`Hstar/Oracle/GraphBinding.lean`](https://github.com/fritzo/hstar-lean/blob/0cca78a22a1836a48a9d25417a7e937549cdb137/Hstar/Oracle/GraphBinding.lean)
+- `combinatorics`: [`Hstar/Oracle/GraphDeduction.lean`](https://github.com/fritzo/hstar-lean/blob/0cca78a22a1836a48a9d25417a7e937549cdb137/Hstar/Oracle/GraphDeduction.lean)
+- `combinatorics`: [`Hstar/Oracle/GraphErasure.lean`](https://github.com/fritzo/hstar-lean/blob/0cca78a22a1836a48a9d25417a7e937549cdb137/Hstar/Oracle/GraphErasure.lean)
+- `computer-science-verification`: [`Hstar.lean`](https://github.com/fritzo/hstar-lean/blob/0cca78a22a1836a48a9d25417a7e937549cdb137/Hstar.lean)
+- `computer-science-verification`: [`Hstar/A/Applications.lean`](https://github.com/fritzo/hstar-lean/blob/0cca78a22a1836a48a9d25417a7e937549cdb137/Hstar/A/Applications.lean)
+- `computer-science-verification`: [`Hstar/A/Basis.lean`](https://github.com/fritzo/hstar-lean/blob/0cca78a22a1836a48a9d25417a7e937549cdb137/Hstar/A/Basis.lean)
+- `geometry-topology`: [`Hstar/AffineData.lean`](https://github.com/fritzo/hstar-lean/blob/0cca78a22a1836a48a9d25417a7e937549cdb137/Hstar/AffineData.lean)
+- `geometry-topology`: [`Hstar/AffineData/Basis.lean`](https://github.com/fritzo/hstar-lean/blob/0cca78a22a1836a48a9d25417a7e937549cdb137/Hstar/AffineData/Basis.lean)
+- `geometry-topology`: [`Hstar/AffineData/Extensive.lean`](https://github.com/fritzo/hstar-lean/blob/0cca78a22a1836a48a9d25417a7e937549cdb137/Hstar/AffineData/Extensive.lean)
+- `hardware-circuits-zk`: [`Hstar/Oracle/VectorCircuits.lean`](https://github.com/fritzo/hstar-lean/blob/0cca78a22a1836a48a9d25417a7e937549cdb137/Hstar/Oracle/VectorCircuits.lean)

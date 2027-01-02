@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7113398a85761faf311232fbd4b42bb26c50fd51`
 - **Formal Proof Files:** `159` (out of `385` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Svyable__EnergyLib.jsonl.gz` (2.3 KB)
-- **Upstream Git Size:** `4.09 MB` | **Stars:** `1` | **License:** `0BSD`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T05:55:35Z`
+- **Upstream Git Size:** `4.19 MB` | **Stars:** `1` | **License:** `0BSD`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T06:54:24Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
