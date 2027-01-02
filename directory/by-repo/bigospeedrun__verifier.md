@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `63a3fdabe78d3d6c18d7eb8d0a4ba9e599e49be5`
 - **Formal Proof Files:** `9,032` (out of `9,757` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bigospeedrun__verifier.jsonl.gz` (103.9 KB)
-- **Upstream Git Size:** `118.66 MB` | **Stars:** `6` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `118.67 MB` | **Stars:** `6` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-02T05:39:01Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

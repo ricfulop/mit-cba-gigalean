@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `5891dc18b1180f9249c4b74019e8d9e0a0548632`
 - **Formal Proof Files:** `15,373` (out of `15,486` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lankp__Formalization-Project.jsonl.gz` (214.4 KB)
-- **Upstream Git Size:** `293.25 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `298.90 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T05:30:36Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 

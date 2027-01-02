@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `dadcb347569c9120c4c18c455a4e9fd93c72d5b7`
 - **Formal Proof Files:** `23,942` (out of `25,939` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Florian-Fr__Lean.jsonl.gz` (305.0 KB)
-- **Upstream Git Size:** `1.18 GB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.21 GB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T05:36:51Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

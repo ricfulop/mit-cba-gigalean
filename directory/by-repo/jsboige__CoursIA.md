@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `1,060` (out of `29,684` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jsboige__CoursIA.jsonl.gz` (12.4 KB)
 - **Upstream Git Size:** `5.91 GB` | **Stars:** `22` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2027-01-02T06:01:06Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2027-01-02T06:56:45Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
