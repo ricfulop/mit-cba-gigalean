@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `11fd394d92ad59c277bb346725e54e30a36282a7`
 - **Formal Proof Files:** `207` (out of `250` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ultronozm__GGPTransversalityBounds.jsonl.gz` (2.9 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.53 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0-rc1` | **Last Pushed:** `2026-09-10T14:26:45Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
