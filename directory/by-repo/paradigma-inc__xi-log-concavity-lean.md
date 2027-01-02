@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f807d86f642ec7a9404ef5d393dcd2c7b4ea17e0`
 - **Formal Proof Files:** `4,625` (out of `9,276` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/paradigma-inc__xi-log-concavity-lean.jsonl.gz` (33.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `88.00 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-09-16T09:25:43Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

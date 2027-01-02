@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2c35d62e07d72686931da4bc3e062d668e858eda`
 - **Formal Proof Files:** `837` (out of `1,004` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jstoobysmith__Thomson-N-8-Warrant.jsonl.gz` (6.5 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `36.25 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-09-28T09:11:58Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

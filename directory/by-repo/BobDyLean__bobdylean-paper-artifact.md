@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e24fe13d68b615bbd5c2c3c6d90cd23ab48ed1eb`
 - **Formal Proof Files:** `95` (out of `100` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BobDyLean__bobdylean-paper-artifact.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `152.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-07-17T15:28:08Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

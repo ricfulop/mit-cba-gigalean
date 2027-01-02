@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `34dab7c7f3bb0405d0092118bde9e14f10861cdd`
 - **Formal Proof Files:** `50` (out of `105` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lixiang90__math-challenge-millennium.jsonl.gz` (818 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `121.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `2026-08-11T02:58:10Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

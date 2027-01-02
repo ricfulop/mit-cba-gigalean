@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4ce8c083e94523ff124e7d5e992acc2f375dcd64`
 - **Formal Proof Files:** `40` (out of `88` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/eigenergy__quantum-power-flow-limits.jsonl.gz` (762 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `8.47 MB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-22T21:14:00Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

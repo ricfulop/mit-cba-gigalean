@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b629de936e851b3f64109d6ebd2224c333a2af3b`
 - **Formal Proof Files:** `100` (out of `106` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/intgrah__domain-semantics-lean.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `215.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-09-10T08:46:01Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

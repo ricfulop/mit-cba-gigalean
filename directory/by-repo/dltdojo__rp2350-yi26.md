@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `fb59317a6c88cef611b61cd07ebeff6e68019d31`
 - **Formal Proof Files:** `112` (out of `2,576` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dltdojo__rp2350-yi26.jsonl.gz` (2.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `10.01 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-10-28T01:12:57Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

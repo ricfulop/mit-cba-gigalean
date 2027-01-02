@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/faenuccio/lean_json_verif
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `0a0bf07901c1564a560196552ba4d6f303037a84`
-- **Formal Proof Files:** `280` (out of `1,175` total files; `truncated: false`)
+- **Pinned Commit (`master`):** `1746b0e1065b523c7efb4c9aec98769525b293df`
+- **Formal Proof Files:** `280` (out of `1,177` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/faenuccio__lean_json_verif.jsonl.gz` (3.3 KB)
-- **Upstream Git Size:** `54.38 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-02T08:45:43Z`
+- **Upstream Git Size:** `54.86 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-02T10:56:31Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -44,15 +44,15 @@ python3 scripts/gigalean.py fetch faenuccio/lean_json_verif --dest .cache/checko
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`json_lib/JsonLib/Fields.lean`](https://github.com/faenuccio/lean_json_verif/blob/0a0bf07901c1564a560196552ba4d6f303037a84/json_lib/JsonLib/Fields.lean)
-- `algebra`: [`json_lib/JsonLib/Internal/FieldsWindow.lean`](https://github.com/faenuccio/lean_json_verif/blob/0a0bf07901c1564a560196552ba4d6f303037a84/json_lib/JsonLib/Internal/FieldsWindow.lean)
-- `algebra`: [`json_lib/JsonLib/Internal/FromFields.lean`](https://github.com/faenuccio/lean_json_verif/blob/0a0bf07901c1564a560196552ba4d6f303037a84/json_lib/JsonLib/Internal/FromFields.lean)
-- `computer-science-verification`: [`json_lib_verif/JsonLibVerif/Hash.lean`](https://github.com/faenuccio/lean_json_verif/blob/0a0bf07901c1564a560196552ba4d6f303037a84/json_lib_verif/JsonLibVerif/Hash.lean)
-- `formalized-papers-general`: [`bench/floors/Floors.lean`](https://github.com/faenuccio/lean_json_verif/blob/0a0bf07901c1564a560196552ba4d6f303037a84/bench/floors/Floors.lean)
-- `formalized-papers-general`: [`bench/stream/StreamBench.lean`](https://github.com/faenuccio/lean_json_verif/blob/0a0bf07901c1564a560196552ba4d6f303037a84/bench/stream/StreamBench.lean)
-- `formalized-papers-general`: [`docs/site/GuaranteesBlocks.lean`](https://github.com/faenuccio/lean_json_verif/blob/0a0bf07901c1564a560196552ba4d6f303037a84/docs/site/GuaranteesBlocks.lean)
-- `hardware-circuits-zk`: [`json_lib_verif/JsonLibVerif/Lookup.lean`](https://github.com/faenuccio/lean_json_verif/blob/0a0bf07901c1564a560196552ba4d6f303037a84/json_lib_verif/JsonLibVerif/Lookup.lean)
-- `number-theory`: [`json_lib/Arithmetic.lean`](https://github.com/faenuccio/lean_json_verif/blob/0a0bf07901c1564a560196552ba4d6f303037a84/json_lib/Arithmetic.lean)
-- `tactics-meta-infrastructure`: [`bench/drivers/lean/Harness.lean`](https://github.com/faenuccio/lean_json_verif/blob/0a0bf07901c1564a560196552ba4d6f303037a84/bench/drivers/lean/Harness.lean)
-- `tactics-meta-infrastructure`: [`bench/drivers/lean/Main.lean`](https://github.com/faenuccio/lean_json_verif/blob/0a0bf07901c1564a560196552ba4d6f303037a84/bench/drivers/lean/Main.lean)
-- `tactics-meta-infrastructure`: [`bench/drivers/lean/core/Adapter.lean`](https://github.com/faenuccio/lean_json_verif/blob/0a0bf07901c1564a560196552ba4d6f303037a84/bench/drivers/lean/core/Adapter.lean)
+- `algebra`: [`json_lib/JsonLib/Fields.lean`](https://github.com/faenuccio/lean_json_verif/blob/1746b0e1065b523c7efb4c9aec98769525b293df/json_lib/JsonLib/Fields.lean)
+- `algebra`: [`json_lib/JsonLib/Internal/FieldsWindow.lean`](https://github.com/faenuccio/lean_json_verif/blob/1746b0e1065b523c7efb4c9aec98769525b293df/json_lib/JsonLib/Internal/FieldsWindow.lean)
+- `algebra`: [`json_lib/JsonLib/Internal/FromFields.lean`](https://github.com/faenuccio/lean_json_verif/blob/1746b0e1065b523c7efb4c9aec98769525b293df/json_lib/JsonLib/Internal/FromFields.lean)
+- `computer-science-verification`: [`json_lib_verif/JsonLibVerif/Hash.lean`](https://github.com/faenuccio/lean_json_verif/blob/1746b0e1065b523c7efb4c9aec98769525b293df/json_lib_verif/JsonLibVerif/Hash.lean)
+- `formalized-papers-general`: [`bench/floors/Floors.lean`](https://github.com/faenuccio/lean_json_verif/blob/1746b0e1065b523c7efb4c9aec98769525b293df/bench/floors/Floors.lean)
+- `formalized-papers-general`: [`bench/stream/StreamBench.lean`](https://github.com/faenuccio/lean_json_verif/blob/1746b0e1065b523c7efb4c9aec98769525b293df/bench/stream/StreamBench.lean)
+- `formalized-papers-general`: [`docs/site/GuaranteesBlocks.lean`](https://github.com/faenuccio/lean_json_verif/blob/1746b0e1065b523c7efb4c9aec98769525b293df/docs/site/GuaranteesBlocks.lean)
+- `hardware-circuits-zk`: [`json_lib_verif/JsonLibVerif/Lookup.lean`](https://github.com/faenuccio/lean_json_verif/blob/1746b0e1065b523c7efb4c9aec98769525b293df/json_lib_verif/JsonLibVerif/Lookup.lean)
+- `number-theory`: [`json_lib/Arithmetic.lean`](https://github.com/faenuccio/lean_json_verif/blob/1746b0e1065b523c7efb4c9aec98769525b293df/json_lib/Arithmetic.lean)
+- `tactics-meta-infrastructure`: [`bench/drivers/lean/Harness.lean`](https://github.com/faenuccio/lean_json_verif/blob/1746b0e1065b523c7efb4c9aec98769525b293df/bench/drivers/lean/Harness.lean)
+- `tactics-meta-infrastructure`: [`bench/drivers/lean/Main.lean`](https://github.com/faenuccio/lean_json_verif/blob/1746b0e1065b523c7efb4c9aec98769525b293df/bench/drivers/lean/Main.lean)
+- `tactics-meta-infrastructure`: [`bench/drivers/lean/core/Adapter.lean`](https://github.com/faenuccio/lean_json_verif/blob/1746b0e1065b523c7efb4c9aec98769525b293df/bench/drivers/lean/core/Adapter.lean)

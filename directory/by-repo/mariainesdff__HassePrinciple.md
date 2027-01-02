@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `06dde7f68757a3ff0d403bb099bafd75c3b6aaef`
 - **Formal Proof Files:** `20` (out of `60` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mariainesdff__HassePrinciple.jsonl.gz` (593 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `688.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-23T20:09:59Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

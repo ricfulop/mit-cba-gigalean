@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6a308dc8c5e6a74960fb762d5695b5a4ee8e2d77`
 - **Formal Proof Files:** `52` (out of `62` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/M1ngXU__PL-Accelerated-Nesterov-Lean.jsonl.gz` (940 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `196.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-12-31T09:07:18Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a8a082a47a0be44919942743a941c6b46bd07649`
 - **Formal Proof Files:** `234` (out of `246` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ramlaf__lean-LieGroups.jsonl.gz` (3.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `532.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-10-27T00:36:02Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

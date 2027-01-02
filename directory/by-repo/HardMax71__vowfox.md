@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/HardMax71/vowfox
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1618ee327f6647efa3d16db2351299456cff0bbf`
+- **Pinned Commit (`main`):** `f488af3b15f3ceaac03a72fba87d4e70b4b7c221`
 - **Formal Proof Files:** `411` (out of `867` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/HardMax71__vowfox.jsonl.gz` (5.1 KB)
-- **Upstream Git Size:** `6.62 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T03:21:33Z`
+- **Upstream Git Size:** `6.63 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T10:15:03Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -49,21 +49,21 @@ python3 scripts/gigalean.py fetch HardMax71/vowfox --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Fox/CLI/Decision/Fields.lean`](https://github.com/HardMax71/vowfox/blob/1618ee327f6647efa3d16db2351299456cff0bbf/Fox/CLI/Decision/Fields.lean)
-- `algebra`: [`Fox/Decision/Boolean.lean`](https://github.com/HardMax71/vowfox/blob/1618ee327f6647efa3d16db2351299456cff0bbf/Fox/Decision/Boolean.lean)
-- `algebra`: [`Fox/Recorded/Fields.lean`](https://github.com/HardMax71/vowfox/blob/1618ee327f6647efa3d16db2351299456cff0bbf/Fox/Recorded/Fields.lean)
-- `analysis`: [`Fox/Decision/Operator.lean`](https://github.com/HardMax71/vowfox/blob/1618ee327f6647efa3d16db2351299456cff0bbf/Fox/Decision/Operator.lean)
-- `combinatorics`: [`Fox/Flow/Graph.lean`](https://github.com/HardMax71/vowfox/blob/1618ee327f6647efa3d16db2351299456cff0bbf/Fox/Flow/Graph.lean)
-- `combinatorics`: [`Fox/Flow/Zone/Permutation.lean`](https://github.com/HardMax71/vowfox/blob/1618ee327f6647efa3d16db2351299456cff0bbf/Fox/Flow/Zone/Permutation.lean)
-- `combinatorics`: [`scientific-guide/expressibility/proofs/Tiling.lean`](https://github.com/HardMax71/vowfox/blob/1618ee327f6647efa3d16db2351299456cff0bbf/scientific-guide/expressibility/proofs/Tiling.lean)
-- `computer-science-verification`: [`Fox/Application.lean`](https://github.com/HardMax71/vowfox/blob/1618ee327f6647efa3d16db2351299456cff0bbf/Fox/Application.lean)
-- `computer-science-verification`: [`Fox/Application/Audit.lean`](https://github.com/HardMax71/vowfox/blob/1618ee327f6647efa3d16db2351299456cff0bbf/Fox/Application/Audit.lean)
-- `computer-science-verification`: [`Fox/Application/ClockWindow.lean`](https://github.com/HardMax71/vowfox/blob/1618ee327f6647efa3d16db2351299456cff0bbf/Fox/Application/ClockWindow.lean)
-- `formalized-papers-general`: [`docs/examples/HandoffHost.lean`](https://github.com/HardMax71/vowfox/blob/1618ee327f6647efa3d16db2351299456cff0bbf/docs/examples/HandoffHost.lean)
-- `geometry-topology`: [`Fox/Equivalence/Affine.lean`](https://github.com/HardMax71/vowfox/blob/1618ee327f6647efa3d16db2351299456cff0bbf/Fox/Equivalence/Affine.lean)
-- `linear-representation`: [`Fox/Flow/Zone/Matrix.lean`](https://github.com/HardMax71/vowfox/blob/1618ee327f6647efa3d16db2351299456cff0bbf/Fox/Flow/Zone/Matrix.lean)
-- `linear-representation`: [`Fox/Migration/Representation.lean`](https://github.com/HardMax71/vowfox/blob/1618ee327f6647efa3d16db2351299456cff0bbf/Fox/Migration/Representation.lean)
-- `measure-dynamics`: [`Fox/Application/Flow.lean`](https://github.com/HardMax71/vowfox/blob/1618ee327f6647efa3d16db2351299456cff0bbf/Fox/Application/Flow.lean)
-- `measure-dynamics`: [`Fox/Application/FlowExtract.lean`](https://github.com/HardMax71/vowfox/blob/1618ee327f6647efa3d16db2351299456cff0bbf/Fox/Application/FlowExtract.lean)
-- `measure-dynamics`: [`Fox/Application/FlowGenerate.lean`](https://github.com/HardMax71/vowfox/blob/1618ee327f6647efa3d16db2351299456cff0bbf/Fox/Application/FlowGenerate.lean)
-- `number-theory`: [`Fox/Equivalence/Arithmetic.lean`](https://github.com/HardMax71/vowfox/blob/1618ee327f6647efa3d16db2351299456cff0bbf/Fox/Equivalence/Arithmetic.lean)
+- `algebra`: [`Fox/CLI/Decision/Fields.lean`](https://github.com/HardMax71/vowfox/blob/f488af3b15f3ceaac03a72fba87d4e70b4b7c221/Fox/CLI/Decision/Fields.lean)
+- `algebra`: [`Fox/Decision/Boolean.lean`](https://github.com/HardMax71/vowfox/blob/f488af3b15f3ceaac03a72fba87d4e70b4b7c221/Fox/Decision/Boolean.lean)
+- `algebra`: [`Fox/Recorded/Fields.lean`](https://github.com/HardMax71/vowfox/blob/f488af3b15f3ceaac03a72fba87d4e70b4b7c221/Fox/Recorded/Fields.lean)
+- `analysis`: [`Fox/Decision/Operator.lean`](https://github.com/HardMax71/vowfox/blob/f488af3b15f3ceaac03a72fba87d4e70b4b7c221/Fox/Decision/Operator.lean)
+- `combinatorics`: [`Fox/Flow/Graph.lean`](https://github.com/HardMax71/vowfox/blob/f488af3b15f3ceaac03a72fba87d4e70b4b7c221/Fox/Flow/Graph.lean)
+- `combinatorics`: [`Fox/Flow/Zone/Permutation.lean`](https://github.com/HardMax71/vowfox/blob/f488af3b15f3ceaac03a72fba87d4e70b4b7c221/Fox/Flow/Zone/Permutation.lean)
+- `combinatorics`: [`scientific-guide/expressibility/proofs/Tiling.lean`](https://github.com/HardMax71/vowfox/blob/f488af3b15f3ceaac03a72fba87d4e70b4b7c221/scientific-guide/expressibility/proofs/Tiling.lean)
+- `computer-science-verification`: [`Fox/Application.lean`](https://github.com/HardMax71/vowfox/blob/f488af3b15f3ceaac03a72fba87d4e70b4b7c221/Fox/Application.lean)
+- `computer-science-verification`: [`Fox/Application/Audit.lean`](https://github.com/HardMax71/vowfox/blob/f488af3b15f3ceaac03a72fba87d4e70b4b7c221/Fox/Application/Audit.lean)
+- `computer-science-verification`: [`Fox/Application/ClockWindow.lean`](https://github.com/HardMax71/vowfox/blob/f488af3b15f3ceaac03a72fba87d4e70b4b7c221/Fox/Application/ClockWindow.lean)
+- `formalized-papers-general`: [`docs/examples/HandoffHost.lean`](https://github.com/HardMax71/vowfox/blob/f488af3b15f3ceaac03a72fba87d4e70b4b7c221/docs/examples/HandoffHost.lean)
+- `geometry-topology`: [`Fox/Equivalence/Affine.lean`](https://github.com/HardMax71/vowfox/blob/f488af3b15f3ceaac03a72fba87d4e70b4b7c221/Fox/Equivalence/Affine.lean)
+- `linear-representation`: [`Fox/Flow/Zone/Matrix.lean`](https://github.com/HardMax71/vowfox/blob/f488af3b15f3ceaac03a72fba87d4e70b4b7c221/Fox/Flow/Zone/Matrix.lean)
+- `linear-representation`: [`Fox/Migration/Representation.lean`](https://github.com/HardMax71/vowfox/blob/f488af3b15f3ceaac03a72fba87d4e70b4b7c221/Fox/Migration/Representation.lean)
+- `measure-dynamics`: [`Fox/Application/Flow.lean`](https://github.com/HardMax71/vowfox/blob/f488af3b15f3ceaac03a72fba87d4e70b4b7c221/Fox/Application/Flow.lean)
+- `measure-dynamics`: [`Fox/Application/FlowExtract.lean`](https://github.com/HardMax71/vowfox/blob/f488af3b15f3ceaac03a72fba87d4e70b4b7c221/Fox/Application/FlowExtract.lean)
+- `measure-dynamics`: [`Fox/Application/FlowGenerate.lean`](https://github.com/HardMax71/vowfox/blob/f488af3b15f3ceaac03a72fba87d4e70b4b7c221/Fox/Application/FlowGenerate.lean)
+- `number-theory`: [`Fox/Equivalence/Arithmetic.lean`](https://github.com/HardMax71/vowfox/blob/f488af3b15f3ceaac03a72fba87d4e70b4b7c221/Fox/Equivalence/Arithmetic.lean)

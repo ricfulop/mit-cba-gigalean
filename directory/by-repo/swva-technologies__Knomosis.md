@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `514` (out of `1,058` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/swva-technologies__Knomosis.jsonl.gz` (5.9 KB)
 - **Upstream Git Size:** `51.24 MB` | **Stars:** `1` | **License:** `GPL-3.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-01T15:57:36Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T12:04:36Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

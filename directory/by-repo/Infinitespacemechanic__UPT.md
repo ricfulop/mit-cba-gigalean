@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b5368f36438ed5460cee58e5dbedffff9356c843`
 - **Formal Proof Files:** `68` (out of `82` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Infinitespacemechanic__UPT.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.22.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `645.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.22.0` | **Last Pushed:** `2026-10-07T17:36:43Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

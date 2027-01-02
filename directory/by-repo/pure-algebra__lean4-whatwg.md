@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a13097f1ac66172f90f2254eb3f104697d19abfc`
 - **Formal Proof Files:** `274` (out of `792` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pure-algebra__lean4-whatwg.jsonl.gz` (3.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `19.98 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-24T02:55:15Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

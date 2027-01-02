@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `610b3f0d92ed3e56653f6ac427c528c5e6a6d88c`
 - **Formal Proof Files:** `104` (out of `118` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/NyxFoundation__eth-total-supply-safety.jsonl.gz` (1.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.16 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0-rc1` | **Last Pushed:** `2026-08-31T03:14:51Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

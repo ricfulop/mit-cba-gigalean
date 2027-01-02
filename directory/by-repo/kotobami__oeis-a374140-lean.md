@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9b7cf2fe182de509466bfe601e232fabc2385394`
 - **Formal Proof Files:** `396` (out of `424` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kotobami__oeis-a374140-lean.jsonl.gz` (3.6 KB)
-- **Upstream Git Size:** `3.26 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T08:45:51Z`
+- **Upstream Git Size:** `3.87 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T09:42:12Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

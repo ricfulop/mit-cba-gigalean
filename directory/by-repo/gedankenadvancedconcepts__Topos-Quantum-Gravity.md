@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6e252f53c14968f263cef31d03bfb7269d3d9538`
 - **Formal Proof Files:** `50` (out of `86` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gedankenadvancedconcepts__Topos-Quantum-Gravity.jsonl.gz` (1022 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.15.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.43 MB` | **Stars:** `2` | **License:** `AGPL-3.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.15.0` | **Last Pushed:** `2026-05-23T03:31:58Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

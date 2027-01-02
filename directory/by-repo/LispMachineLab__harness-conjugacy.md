@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `96` (out of `124` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LispMachineLab__harness-conjugacy.jsonl.gz` (1.2 KB)
 - **Upstream Git Size:** `1.00 MB` | **Stars:** `41` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-12-30T17:35:52Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2027-01-02T09:17:59Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

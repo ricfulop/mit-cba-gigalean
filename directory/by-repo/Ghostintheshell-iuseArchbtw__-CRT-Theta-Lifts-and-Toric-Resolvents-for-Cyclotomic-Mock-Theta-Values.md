@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `550a57ebaefd93b2d126e9a324bc8ecb7f502b25`
 - **Formal Proof Files:** `73` (out of `98` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Ghostintheshell-iuseArchbtw__-CRT-Theta-Lifts-and-Toric-Resolvents-for-Cyclotomic-Mock-Theta-Values.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.27 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.1` | **Last Pushed:** `2026-08-14T11:34:24Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

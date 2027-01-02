@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1aaf4d5d86b8224b47ee6041b088f56adb5ae180`
 - **Formal Proof Files:** `1,103` (out of `1,489` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/elmismisimoxhunca__YangMillsCathedral.jsonl.gz` (12.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `126.23 MB` | **Stars:** `2` | **License:** `CC-BY-SA-4.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-09-09T02:41:27Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

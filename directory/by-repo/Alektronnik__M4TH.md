@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `591b26c45c4469a1192494bf092d5bf4028658e0`
 - **Formal Proof Files:** `99` (out of `184` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Alektronnik__M4TH.jsonl.gz` (1.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.05 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-07-30T01:40:36Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

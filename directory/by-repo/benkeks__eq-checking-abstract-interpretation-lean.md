@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c925b32c6dfedae71c1bf93687b455e571703ebc`
 - **Formal Proof Files:** `24` (out of `46` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/benkeks__eq-checking-abstract-interpretation-lean.jsonl.gz` (545 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.10 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-01T18:15:56Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

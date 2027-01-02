@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1f7039951a5cf2858e030631bd6df479ff4953ec`
 - **Formal Proof Files:** `160` (out of `165` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SaiCharanMarrivada__Reintroduction-to-proofs.jsonl.gz` (2.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.17.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `85.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.17.0` | **Last Pushed:** `2026-07-06T14:27:51Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

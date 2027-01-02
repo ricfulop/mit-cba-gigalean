@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a1d0803e2c815566211b57753193c870b6b6a941`
 - **Formal Proof Files:** `69` (out of `157` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ryanncode__nf-sketches.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `3.48 MB` | **Stars:** `2` | **License:** `AGPL-3.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `2026-12-26T22:38:32Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

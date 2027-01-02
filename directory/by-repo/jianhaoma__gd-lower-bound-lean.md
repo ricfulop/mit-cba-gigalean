@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e41ce4b7e0a92b2e460f2dbc898d91e862379419`
 - **Formal Proof Files:** `34` (out of `41` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jianhaoma__gd-lower-bound-lean.jsonl.gz` (697 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `84.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.1` | **Last Pushed:** `2026-08-12T03:11:55Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Commutator-IO/EulerArchivesProofs
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`lean_zulip`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `7b6abbed5a686b0deb3b592d15f6f20b64e3a99d`
+- **Pinned Commit (`main`):** `b35e327a3b77ff550d3d4393ee1e84440e2e8e10`
 - **Formal Proof Files:** `315` (out of `322` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Commutator-IO__EulerArchivesProofs.jsonl.gz` (2.7 KB)
-- **Upstream Git Size:** `1.37 MB` | **Stars:** `0` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-02T09:08:21Z`
+- **Upstream Git Size:** `1.62 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-02T12:03:53Z`
 - **Notes:** Auto-discovered via Lean Zulip (#AI authored projects).
 
 ## Agent Commands
@@ -36,18 +36,18 @@ python3 scripts/gigalean.py fetch Commutator-IO/EulerArchivesProofs --dest .cach
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`Euler/Analysis/ContFrac.lean`](https://github.com/Commutator-IO/EulerArchivesProofs/blob/7b6abbed5a686b0deb3b592d15f6f20b64e3a99d/Euler/Analysis/ContFrac.lean)
-- `analysis`: [`Euler/Analysis/E015.lean`](https://github.com/Commutator-IO/EulerArchivesProofs/blob/7b6abbed5a686b0deb3b592d15f6f20b64e3a99d/Euler/Analysis/E015.lean)
-- `analysis`: [`Euler/Analysis/E016.lean`](https://github.com/Commutator-IO/EulerArchivesProofs/blob/7b6abbed5a686b0deb3b592d15f6f20b64e3a99d/Euler/Analysis/E016.lean)
-- `combinatorics`: [`Euler/Combinatorics/E053.lean`](https://github.com/Commutator-IO/EulerArchivesProofs/blob/7b6abbed5a686b0deb3b592d15f6f20b64e3a99d/Euler/Combinatorics/E053.lean)
-- `combinatorics`: [`Euler/Combinatorics/E191.lean`](https://github.com/Commutator-IO/EulerArchivesProofs/blob/7b6abbed5a686b0deb3b592d15f6f20b64e3a99d/Euler/Combinatorics/E191.lean)
-- `combinatorics`: [`Euler/Combinatorics/E230.lean`](https://github.com/Commutator-IO/EulerArchivesProofs/blob/7b6abbed5a686b0deb3b592d15f6f20b64e3a99d/Euler/Combinatorics/E230.lean)
-- `formalized-papers-general`: [`Euler.lean`](https://github.com/Commutator-IO/EulerArchivesProofs/blob/7b6abbed5a686b0deb3b592d15f6f20b64e3a99d/Euler.lean)
-- `formalized-papers-general`: [`Euler/Attr.lean`](https://github.com/Commutator-IO/EulerArchivesProofs/blob/7b6abbed5a686b0deb3b592d15f6f20b64e3a99d/Euler/Attr.lean)
-- `formalized-papers-general`: [`Euler/Root.lean`](https://github.com/Commutator-IO/EulerArchivesProofs/blob/7b6abbed5a686b0deb3b592d15f6f20b64e3a99d/Euler/Root.lean)
-- `geometry-topology`: [`Euler/Geometry/E012.lean`](https://github.com/Commutator-IO/EulerArchivesProofs/blob/7b6abbed5a686b0deb3b592d15f6f20b64e3a99d/Euler/Geometry/E012.lean)
-- `geometry-topology`: [`Euler/Geometry/E102.lean`](https://github.com/Commutator-IO/EulerArchivesProofs/blob/7b6abbed5a686b0deb3b592d15f6f20b64e3a99d/Euler/Geometry/E102.lean)
-- `geometry-topology`: [`Euler/Geometry/E102Quadrature.lean`](https://github.com/Commutator-IO/EulerArchivesProofs/blob/7b6abbed5a686b0deb3b592d15f6f20b64e3a99d/Euler/Geometry/E102Quadrature.lean)
-- `number-theory`: [`Euler/NumberTheory/E026.lean`](https://github.com/Commutator-IO/EulerArchivesProofs/blob/7b6abbed5a686b0deb3b592d15f6f20b64e3a99d/Euler/NumberTheory/E026.lean)
-- `number-theory`: [`Euler/NumberTheory/E029.lean`](https://github.com/Commutator-IO/EulerArchivesProofs/blob/7b6abbed5a686b0deb3b592d15f6f20b64e3a99d/Euler/NumberTheory/E029.lean)
-- `number-theory`: [`Euler/NumberTheory/E036.lean`](https://github.com/Commutator-IO/EulerArchivesProofs/blob/7b6abbed5a686b0deb3b592d15f6f20b64e3a99d/Euler/NumberTheory/E036.lean)
+- `analysis`: [`Euler/Analysis/ContFrac.lean`](https://github.com/Commutator-IO/EulerArchivesProofs/blob/b35e327a3b77ff550d3d4393ee1e84440e2e8e10/Euler/Analysis/ContFrac.lean)
+- `analysis`: [`Euler/Analysis/E015.lean`](https://github.com/Commutator-IO/EulerArchivesProofs/blob/b35e327a3b77ff550d3d4393ee1e84440e2e8e10/Euler/Analysis/E015.lean)
+- `analysis`: [`Euler/Analysis/E016.lean`](https://github.com/Commutator-IO/EulerArchivesProofs/blob/b35e327a3b77ff550d3d4393ee1e84440e2e8e10/Euler/Analysis/E016.lean)
+- `combinatorics`: [`Euler/Combinatorics/E053.lean`](https://github.com/Commutator-IO/EulerArchivesProofs/blob/b35e327a3b77ff550d3d4393ee1e84440e2e8e10/Euler/Combinatorics/E053.lean)
+- `combinatorics`: [`Euler/Combinatorics/E191.lean`](https://github.com/Commutator-IO/EulerArchivesProofs/blob/b35e327a3b77ff550d3d4393ee1e84440e2e8e10/Euler/Combinatorics/E191.lean)
+- `combinatorics`: [`Euler/Combinatorics/E230.lean`](https://github.com/Commutator-IO/EulerArchivesProofs/blob/b35e327a3b77ff550d3d4393ee1e84440e2e8e10/Euler/Combinatorics/E230.lean)
+- `formalized-papers-general`: [`Euler.lean`](https://github.com/Commutator-IO/EulerArchivesProofs/blob/b35e327a3b77ff550d3d4393ee1e84440e2e8e10/Euler.lean)
+- `formalized-papers-general`: [`Euler/Attr.lean`](https://github.com/Commutator-IO/EulerArchivesProofs/blob/b35e327a3b77ff550d3d4393ee1e84440e2e8e10/Euler/Attr.lean)
+- `formalized-papers-general`: [`Euler/Root.lean`](https://github.com/Commutator-IO/EulerArchivesProofs/blob/b35e327a3b77ff550d3d4393ee1e84440e2e8e10/Euler/Root.lean)
+- `geometry-topology`: [`Euler/Geometry/E012.lean`](https://github.com/Commutator-IO/EulerArchivesProofs/blob/b35e327a3b77ff550d3d4393ee1e84440e2e8e10/Euler/Geometry/E012.lean)
+- `geometry-topology`: [`Euler/Geometry/E102.lean`](https://github.com/Commutator-IO/EulerArchivesProofs/blob/b35e327a3b77ff550d3d4393ee1e84440e2e8e10/Euler/Geometry/E102.lean)
+- `geometry-topology`: [`Euler/Geometry/E102Quadrature.lean`](https://github.com/Commutator-IO/EulerArchivesProofs/blob/b35e327a3b77ff550d3d4393ee1e84440e2e8e10/Euler/Geometry/E102Quadrature.lean)
+- `number-theory`: [`Euler/NumberTheory/E026.lean`](https://github.com/Commutator-IO/EulerArchivesProofs/blob/b35e327a3b77ff550d3d4393ee1e84440e2e8e10/Euler/NumberTheory/E026.lean)
+- `number-theory`: [`Euler/NumberTheory/E029.lean`](https://github.com/Commutator-IO/EulerArchivesProofs/blob/b35e327a3b77ff550d3d4393ee1e84440e2e8e10/Euler/NumberTheory/E029.lean)
+- `number-theory`: [`Euler/NumberTheory/E036.lean`](https://github.com/Commutator-IO/EulerArchivesProofs/blob/b35e327a3b77ff550d3d4393ee1e84440e2e8e10/Euler/NumberTheory/E036.lean)

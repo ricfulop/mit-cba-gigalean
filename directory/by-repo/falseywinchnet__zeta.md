@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `844fd6b27b37171c0d711f10f97e2d652d9694d7`
 - **Formal Proof Files:** `114` (out of `1,044` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/falseywinchnet__zeta.jsonl.gz` (2.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `89.47 MB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-07-22T09:07:41Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -2,18 +2,18 @@
 
 Canonical foundation libraries (Mathlib4, Batteries), upstreaming bridges (TauCeti), CS foundations (cslib), and shared PaperLib.
 
-- **Repositories:** `30` | **Total Formal Files:** `337,815`
+- **Repositories:** `30` | **Total Formal Files:** `342,716`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
-| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | `lean4` | `verified_core` | 116,469 | `formalized-papers-general` | `97ec02d033` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | `lean4` | `verified_core` | 121,169 | `formalized-papers-general` | `0033e0c834` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | `lean4` | `verified_core` | 112,816 | `algebra` | `16d634309d` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | `lean4` | `verified_core` | 43,617 | `analysis` | `8391c739c5` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | `lean4` | `verified_core` | 31,415 | `computer-science-verification` | `5024e69348` |
-| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | `lean4` | `verified_core` | 9,439 | `algebra` | `3128ace931` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | `lean4` | `verified_core` | 31,609 | `computer-science-verification` | `53ebbd8eb8` |
+| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | `lean4` | `verified_core` | 9,439 | `algebra` | `23ccdf81d8` |
 | [`leanprover/lean4`](../by-repo/leanprover__lean4.md) | `lean4` | `verified_core` | 8,979 | `tactics-meta-infrastructure` | `e7db8b7659` |
 | [`kim-em/hex-dev`](../by-repo/kim-em__hex-dev.md) | `lean4` | `verified_core` | 5,739 | `algebra` | `692c9889ec` |
-| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | `lean4` | `verified_core` | 1,562 | `formalized-papers-general` | `17c6c1f0dc` |
+| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | `lean4` | `verified_core` | 1,567 | `formalized-papers-general` | `c36cd47df8` |
 | [`leanprover/con-leche`](../by-repo/leanprover__con-leche.md) | `lean4` | `verified_core` | 1,400 | `tactics-meta-infrastructure` | `1de69fb3e6` |
 | [`flamingoponderado/con-panqueque`](../by-repo/flamingoponderado__con-panqueque.md) | `lean4` | `verified_core` | 1,033 | `tactics-meta-infrastructure` | `1cc4408588` |
 | [`leanprover/verso`](../by-repo/leanprover__verso.md) | `lean4` | `verified_core` | 842 | `tactics-meta-infrastructure` | `95df61b455` |
@@ -21,8 +21,8 @@ Canonical foundation libraries (Mathlib4, Batteries), upstreaming bridges (TauCe
 | [`matheconlib/matheconlib`](../by-repo/matheconlib__matheconlib.md) | `lean4` | `verified_core` | 612 | `information-game-theory` | `b7a7d7bbba` |
 | [`apnelson1/Matroid`](../by-repo/apnelson1__Matroid.md) | `lean4` | `verified_core` | 566 | `combinatorics` | `8f0511ddd2` |
 | [`leanprover/con-ron`](../by-repo/leanprover__con-ron.md) | `lean4` | `verified_core` | 557 | `tactics-meta-infrastructure` | `c404593b30` |
-| [`TauCetiProject/TauCetiRoadmapJobs`](../by-repo/TauCetiProject__TauCetiRoadmapJobs.md) | `lean4` | `verified_core` | 495 | `formalized-papers-general` | `c32909afcf` |
-| [`leanprover/cslib`](../by-repo/leanprover__cslib.md) | `lean4` | `verified_core` | 419 | `computer-science-verification` | `604e012ebd` |
+| [`TauCetiProject/TauCetiRoadmapJobs`](../by-repo/TauCetiProject__TauCetiRoadmapJobs.md) | `lean4` | `verified_core` | 495 | `formalized-papers-general` | `ebc93b5728` |
+| [`leanprover/cslib`](../by-repo/leanprover__cslib.md) | `lean4` | `verified_core` | 421 | `computer-science-verification` | `f93429fcd5` |
 | [`leanprover-community/batteries`](../by-repo/leanprover-community__batteries.md) | `lean4` | `verified_core` | 301 | `tactics-meta-infrastructure` | `28280b3eb6` |
 | [`leanprover-community/aesop`](../by-repo/leanprover-community__aesop.md) | `lean4` | `verified_core` | 250 | `tactics-meta-infrastructure` | `f87ccd51e2` |
 | [`vjeux/lean-bench`](../by-repo/vjeux__lean-bench.md) | `lean4` | `verified_core` | 185 | `tactics-meta-infrastructure` | `0890914245` |

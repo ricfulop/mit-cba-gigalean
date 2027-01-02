@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `bb39a1d0effd90b8451a3bd750b20399b31fc5ac`
 - **Formal Proof Files:** `401` (out of `2,263` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LionSR__CertifiedGaps.jsonl.gz` (4.5 KB)
-- **Upstream Git Size:** `66.72 MB` | **Stars:** `5` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc1` | **Last Pushed:** `2026-12-30T21:12:02Z`
+- **Upstream Git Size:** `66.63 MB` | **Stars:** `5` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc1` | **Last Pushed:** `2027-01-02T10:41:28Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `8a608bec35061df776cedc3dfd07a908fc79c113`
 - **Formal Proof Files:** `202` (out of `312` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/josevalim__lynx.jsonl.gz` (2.7 KB)
-- **Upstream Git Size:** `7.34 MB` | **Stars:** `508` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `7.34 MB` | **Stars:** `510` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-31T18:21:15Z`
 - **Notes:** Formally verify Erlang and Elixir programs through embedded Lean 4 proofs.
 

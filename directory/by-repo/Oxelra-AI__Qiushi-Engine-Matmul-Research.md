@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4649c03201e1974ee2f97b7de53c5f96e17cf3a8`
 - **Formal Proof Files:** `13,438` (out of `18,828` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Oxelra-AI__Qiushi-Engine-Matmul-Research.jsonl.gz` (92.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `34.80 MB` | **Stars:** `2` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-09-17T07:54:44Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

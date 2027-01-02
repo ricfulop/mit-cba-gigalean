@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9a063c99ea3f7ae711a563c9a4aa53f9beccbf32`
 - **Formal Proof Files:** `612` (out of `628` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ernlang__ern.jsonl.gz` (5.8 KB)
-- **Upstream Git Size:** `9.55 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `9.77 MB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T08:31:02Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

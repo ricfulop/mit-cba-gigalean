@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `eb70850cbd1bf33dfc85d013f9c838691bb84b52`
 - **Formal Proof Files:** `153` (out of `617` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/luxiant__crisis_framework.jsonl.gz` (2.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `19.93 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `2026-12-05T16:12:15Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

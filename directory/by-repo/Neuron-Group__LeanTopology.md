@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a2587f6434a35babe6cf6d873a4fd25e6991d877`
 - **Formal Proof Files:** `93` (out of `287` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Neuron-Group__LeanTopology.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `4.72 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-08-13T11:27:14Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

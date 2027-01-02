@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d118b723311050eaad16d7cd7a6e89bfa250272e`
 - **Formal Proof Files:** `191` (out of `1,017` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/josusanmartin__riemann.jsonl.gz` (2.9 KB)
-- **Upstream Git Size:** `590.29 MB` | **Stars:** `5` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T06:33:59Z`
+- **Upstream Git Size:** `602.55 MB` | **Stars:** `5` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T11:51:45Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

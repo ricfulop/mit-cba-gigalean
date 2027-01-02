@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `aab1899cf69e853e32f9e7c9ae93986ac954a154`
 - **Formal Proof Files:** `114` (out of `270` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/N0zoM1z0__touhou-formal.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.08 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-09-02T04:21:03Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

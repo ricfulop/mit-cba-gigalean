@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c165c976884e8959d3c2028ef4f89d1276625ed6`
 - **Formal Proof Files:** `507` (out of `580` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/powdr-labs__eip8200-challenges.jsonl.gz` (5.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.31 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-08-24T12:18:36Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f3dded1cf6f1b3c99057fedd580f1e9aaf2ad890`
 - **Formal Proof Files:** `51` (out of `55` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bjoernkjoshanssen__actlib.jsonl.gz` (870 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `397.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-31T22:42:09Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

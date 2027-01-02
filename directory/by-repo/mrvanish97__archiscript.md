@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4ac72cc6df2e51f2ee189baf49ee70809d2b2fbc`
 - **Formal Proof Files:** `114` (out of `170` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mrvanish97__archiscript.jsonl.gz` (1.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `4.39 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-11-15T23:31:18Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6b1b7ded2d3c36a3f04a07611fb59752097e384e`
 - **Formal Proof Files:** `80` (out of `179` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leansolving__lrat-catcher.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `696.0 KB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-20T14:23:13Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

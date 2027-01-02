@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leaderiop/tslean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9c9545a9b7d19406f743946bc627360ec87499ca`
-- **Formal Proof Files:** `358` (out of `10,571` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `69ebd2f0cc566325d366793aa0361d4c43936526`
+- **Formal Proof Files:** `358` (out of `10,621` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leaderiop__tslean.jsonl.gz` (4.7 KB)
-- **Upstream Git Size:** `171.95 MB` | **Stars:** `5` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:4.34.0` | **Last Pushed:** `2027-01-02T08:52:02Z`
+- **Upstream Git Size:** `174.52 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:4.34.0` | **Last Pushed:** `2027-01-02T10:39:05Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -41,17 +41,17 @@ python3 scripts/gigalean.py fetch leaderiop/tslean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`fixtures/golden/field-path-project.lean`](https://github.com/leaderiop/tslean/blob/9c9545a9b7d19406f743946bc627360ec87499ca/fixtures/golden/field-path-project.lean)
-- `algebra`: [`fixtures/golden/policy-field-options.lean`](https://github.com/leaderiop/tslean/blob/9c9545a9b7d19406f743946bc627360ec87499ca/fixtures/golden/policy-field-options.lean)
-- `algebra`: [`proof/Proof/CrossModuleTaggedError.lean`](https://github.com/leaderiop/tslean/blob/9c9545a9b7d19406f743946bc627360ec87499ca/proof/Proof/CrossModuleTaggedError.lean)
-- `combinatorics`: [`fixtures/golden/label-lattice.lean`](https://github.com/leaderiop/tslean/blob/9c9545a9b7d19406f743946bc627360ec87499ca/fixtures/golden/label-lattice.lean)
-- `combinatorics`: [`proof/Proof/LabelLattice.lean`](https://github.com/leaderiop/tslean/blob/9c9545a9b7d19406f743946bc627360ec87499ca/proof/Proof/LabelLattice.lean)
-- `combinatorics`: [`proof/TsLeanProofs/LabelLattice.lean`](https://github.com/leaderiop/tslean/blob/9c9545a9b7d19406f743946bc627360ec87499ca/proof/TsLeanProofs/LabelLattice.lean)
-- `computer-science-verification`: [`.plan/reports/P8-heap-memo/Core.lean`](https://github.com/leaderiop/tslean/blob/9c9545a9b7d19406f743946bc627360ec87499ca/.plan/reports/P8-heap-memo/Core.lean)
-- `computer-science-verification`: [`.plan/reports/P8-heap-memo/Fixtures.lean`](https://github.com/leaderiop/tslean/blob/9c9545a9b7d19406f743946bc627360ec87499ca/.plan/reports/P8-heap-memo/Fixtures.lean)
-- `computer-science-verification`: [`.plan/reports/P8-heap-memo/Linked.lean`](https://github.com/leaderiop/tslean/blob/9c9545a9b7d19406f743946bc627360ec87499ca/.plan/reports/P8-heap-memo/Linked.lean)
-- `information-game-theory`: [`proof/Proof/RulePolicyMutual.lean`](https://github.com/leaderiop/tslean/blob/9c9545a9b7d19406f743946bc627360ec87499ca/proof/Proof/RulePolicyMutual.lean)
-- `information-game-theory`: [`proof/TsLeanProofs/RulePolicyMutual.lean`](https://github.com/leaderiop/tslean/blob/9c9545a9b7d19406f743946bc627360ec87499ca/proof/TsLeanProofs/RulePolicyMutual.lean)
-- `tactics-meta-infrastructure`: [`lean/EffectLean.lean`](https://github.com/leaderiop/tslean/blob/9c9545a9b7d19406f743946bc627360ec87499ca/lean/EffectLean.lean)
-- `tactics-meta-infrastructure`: [`lean/EffectLean/Core.lean`](https://github.com/leaderiop/tslean/blob/9c9545a9b7d19406f743946bc627360ec87499ca/lean/EffectLean/Core.lean)
-- `tactics-meta-infrastructure`: [`lean/TsLean.lean`](https://github.com/leaderiop/tslean/blob/9c9545a9b7d19406f743946bc627360ec87499ca/lean/TsLean.lean)
+- `algebra`: [`fixtures/golden/field-path-project.lean`](https://github.com/leaderiop/tslean/blob/69ebd2f0cc566325d366793aa0361d4c43936526/fixtures/golden/field-path-project.lean)
+- `algebra`: [`fixtures/golden/policy-field-options.lean`](https://github.com/leaderiop/tslean/blob/69ebd2f0cc566325d366793aa0361d4c43936526/fixtures/golden/policy-field-options.lean)
+- `algebra`: [`proof/Proof/CrossModuleTaggedError.lean`](https://github.com/leaderiop/tslean/blob/69ebd2f0cc566325d366793aa0361d4c43936526/proof/Proof/CrossModuleTaggedError.lean)
+- `combinatorics`: [`fixtures/golden/label-lattice.lean`](https://github.com/leaderiop/tslean/blob/69ebd2f0cc566325d366793aa0361d4c43936526/fixtures/golden/label-lattice.lean)
+- `combinatorics`: [`proof/Proof/LabelLattice.lean`](https://github.com/leaderiop/tslean/blob/69ebd2f0cc566325d366793aa0361d4c43936526/proof/Proof/LabelLattice.lean)
+- `combinatorics`: [`proof/TsLeanProofs/LabelLattice.lean`](https://github.com/leaderiop/tslean/blob/69ebd2f0cc566325d366793aa0361d4c43936526/proof/TsLeanProofs/LabelLattice.lean)
+- `computer-science-verification`: [`.plan/reports/P8-heap-memo/Core.lean`](https://github.com/leaderiop/tslean/blob/69ebd2f0cc566325d366793aa0361d4c43936526/.plan/reports/P8-heap-memo/Core.lean)
+- `computer-science-verification`: [`.plan/reports/P8-heap-memo/Fixtures.lean`](https://github.com/leaderiop/tslean/blob/69ebd2f0cc566325d366793aa0361d4c43936526/.plan/reports/P8-heap-memo/Fixtures.lean)
+- `computer-science-verification`: [`.plan/reports/P8-heap-memo/Linked.lean`](https://github.com/leaderiop/tslean/blob/69ebd2f0cc566325d366793aa0361d4c43936526/.plan/reports/P8-heap-memo/Linked.lean)
+- `information-game-theory`: [`proof/Proof/RulePolicyMutual.lean`](https://github.com/leaderiop/tslean/blob/69ebd2f0cc566325d366793aa0361d4c43936526/proof/Proof/RulePolicyMutual.lean)
+- `information-game-theory`: [`proof/TsLeanProofs/RulePolicyMutual.lean`](https://github.com/leaderiop/tslean/blob/69ebd2f0cc566325d366793aa0361d4c43936526/proof/TsLeanProofs/RulePolicyMutual.lean)
+- `tactics-meta-infrastructure`: [`lean/EffectLean.lean`](https://github.com/leaderiop/tslean/blob/69ebd2f0cc566325d366793aa0361d4c43936526/lean/EffectLean.lean)
+- `tactics-meta-infrastructure`: [`lean/EffectLean/Core.lean`](https://github.com/leaderiop/tslean/blob/69ebd2f0cc566325d366793aa0361d4c43936526/lean/EffectLean/Core.lean)
+- `tactics-meta-infrastructure`: [`lean/TsLean.lean`](https://github.com/leaderiop/tslean/blob/69ebd2f0cc566325d366793aa0361d4c43936526/lean/TsLean.lean)

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `77fed7e3c01badde3fffb8099517bc9dbc1b789f`
 - **Formal Proof Files:** `60` (out of `68` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/halfblood12312300-cell__logarithmic-morris-lean.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `555.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-07-22T04:46:17Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

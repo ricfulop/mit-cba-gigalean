@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `07e83a12d7dde01ddd212b5723204d60ca1ab876`
 - **Formal Proof Files:** `576` (out of `584` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/MaxWellApexLab__OrdinalAnalysis.jsonl.gz` (6.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `3.91 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-23T19:30:05Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

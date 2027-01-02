@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `942ecdc65127bb35905726ff36caea4d9c9f91b9`
 - **Formal Proof Files:** `4,748` (out of `5,518` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/JesseComer__whiel.jsonl.gz` (39.4 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `31.42 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `2026-11-10T09:15:29Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e739a47fdebd1cc963e613b2208c2caf0c24021a`
 - **Formal Proof Files:** `38` (out of `196` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/RFT-SIRM__Phi-Genesis.jsonl.gz` (784 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `3.48 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-26T16:45:23Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

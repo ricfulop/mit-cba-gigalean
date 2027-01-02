@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a2199cf0d02b1e0775890a7ed09b709dfbfba74b`
 - **Formal Proof Files:** `116` (out of `147` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/FormalFrontier__general-linear-groups.jsonl.gz` (1.6 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.38 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-11-05T19:21:15Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `02feff7c1b3a7341498d4bf9889310ad7e092d44`
 - **Formal Proof Files:** `601` (out of `1,650` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DaviRain-Su__ProofForge.jsonl.gz` (6.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `7.81 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-09-03T07:06:23Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

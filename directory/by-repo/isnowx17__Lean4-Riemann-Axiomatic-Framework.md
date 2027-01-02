@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `814ff2e58b50ddb6869a64b0a86eba824e9a54a6`
 - **Formal Proof Files:** `14` (out of `35` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/isnowx17__Lean4-Riemann-Axiomatic-Framework.jsonl.gz` (446 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc8` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `92.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc8` | **Last Pushed:** `2026-03-28T14:37:43Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
