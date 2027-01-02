@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `594` (out of `4,288` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tamnd__zan.jsonl.gz` (5.5 KB)
 - **Upstream Git Size:** `6.25 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-01T06:35:59Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T06:32:33Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3dcba26613c2a1e7290e4bc72f142bcd4307d401bce262611ef0deeb1969f20f`
 - **Formal Proof Files:** `2,607` (out of `7,366` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Astrmira__geometric-algorithms-and-complexity.jsonl.gz` (27.6 KB)
-- **Upstream Git Size:** `611.12 MB` | **Stars:** `2` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T06:03:15Z`
+- **Upstream Git Size:** `623.18 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T07:01:46Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

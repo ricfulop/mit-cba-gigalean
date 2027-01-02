@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `64cf9d3570527fac8d439ec961a46e1775d9be75`
 - **Formal Proof Files:** `27` (out of `58` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Qedium__lean-techcore.jsonl.gz` (606 B)
-- **Upstream Git Size:** `485.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `503.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T05:22:00Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

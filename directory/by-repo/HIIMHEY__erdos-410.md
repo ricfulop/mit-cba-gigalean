@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9a226bfd3b96ea0a4cddec59598592e92609c82d`
 - **Formal Proof Files:** `82` (out of `921` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/HIIMHEY__erdos-410.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `3.74 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Upstream Git Size:** `4.19 MB` | **Stars:** `2` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-02T05:08:05Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `187` (out of `1,257` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/continuon-org__core.jsonl.gz` (2.5 KB)
 - **Upstream Git Size:** `11.54 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T03:20:57Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T06:45:23Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

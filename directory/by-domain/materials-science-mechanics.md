@@ -2,8 +2,8 @@
 
 Fracture, elasticity, atomistic and molecular mechanics, crystallography, phase transitions, thermodynamics, transport, and computational design of composites and multiscale materials.
 
-- **Total Formal Files:** `20,051`
-- **Contributing Repositories:** `8`
+- **Total Formal Files:** `20,098`
+- **Contributing Repositories:** `9`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain materials-science-mechanics`
 
 ## Contributing Repositories
@@ -12,6 +12,7 @@ Fracture, elasticity, atomistic and molecular mechanics, crystallography, phase 
 | [`sherrylixuecheng/atlas-coelestis`](../by-repo/sherrylixuecheng__atlas-coelestis.md) | 18,823 | 18,823 | `77dd4db3` |
 | [`lamm-mit/multiscale-fracture-lean`](../by-repo/lamm-mit__multiscale-fracture-lean.md) | 1,074 | 1,074 | `6f32aaf1` |
 | [`lamm-mit/FormalGen`](../by-repo/lamm-mit__FormalGen.md) | 66 | 66 | `270a0992` |
+| [`openmaterials-ai/openmaterials-ai`](../by-repo/openmaterials-ai__openmaterials-ai.md) | 47 | 47 | `be1144ee` |
 | [`openai/math`](../by-repo/openai__math.md) | 42 | 350,086 | `a2bbc6fd` |
 | [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 16 | 2,027 | `40ede53a` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 14 | 43,617 | `8391c739` |
@@ -28,11 +29,11 @@ Fracture, elasticity, atomistic and molecular mechanics, crystallography, phase 
 | `LatticeFracture` | 1,063 |
 | `CoelestisImports` | 127 |
 | `CoelestisShared` | 59 |
+| `lean` | 56 |
 | `data` | 54 |
 | `paper:lean` | 42 |
 | `CondensedMatter` | 16 |
 | `Analysis` | 14 |
-| `lean` | 9 |
 | `sim` | 9 |
 | `VBM Aerospace & Robotics Demos` | 6 |
 | `VBM Energy, Materials & Grid Demos` | 6 |

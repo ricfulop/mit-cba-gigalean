@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `dbb5883759671db216bff7efb004c5051447e02c`
 - **Formal Proof Files:** `156` (out of `776` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/GreyStaw__collatz-plunge-ballot.jsonl.gz` (3.1 KB)
-- **Upstream Git Size:** `14.32 MB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `17.21 MB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.14.0` | **Last Pushed:** `2027-01-02T05:08:50Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

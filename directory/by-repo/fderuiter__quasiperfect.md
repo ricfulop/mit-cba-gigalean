@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b5b6ffa2a6f73b720921351e8d4b17b37d09b2b1`
 - **Formal Proof Files:** `1,569` (out of `1,763` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fderuiter__quasiperfect.jsonl.gz` (12.9 KB)
-- **Upstream Git Size:** `58.29 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2027-01-02T05:21:38Z`
+- **Upstream Git Size:** `58.43 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2027-01-02T06:25:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7ea880fa8bfbd4e795d5b3d3361d0e27fef5ade2`
 - **Formal Proof Files:** `459` (out of `476` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DlHemmila__infinite-burnside-groups.jsonl.gz` (4.7 KB)
-- **Upstream Git Size:** `2.95 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2027-01-02T05:44:29Z`
+- **Upstream Git Size:** `2.96 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2027-01-02T06:27:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

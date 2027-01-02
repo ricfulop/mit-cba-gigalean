@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a90398b4f8c315f7e84058534f5b35f46d089214`
 - **Formal Proof Files:** `5,226` (out of `9,463` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/6__clank-lab.jsonl.gz` (57.3 KB)
-- **Upstream Git Size:** `151.94 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `152.07 MB` | **Stars:** `3` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2027-01-02T05:40:12Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

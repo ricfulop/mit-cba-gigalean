@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ba2db434781be8a4f5165272ca00d7cd1b678b28`
 - **Formal Proof Files:** `18` (out of `1,645` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/phase-theory__phase-theory-draft.jsonl.gz` (637 B)
-- **Upstream Git Size:** `15.54 MB` | **Stars:** `2` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `15.56 MB` | **Stars:** `2` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T05:21:16Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

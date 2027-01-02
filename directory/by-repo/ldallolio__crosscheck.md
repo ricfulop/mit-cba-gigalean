@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `0a68b985ed36dbdca90b86eed1edbd72c96aa49a`
 - **Formal Proof Files:** `55` (out of `1,681` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ldallolio__crosscheck.jsonl.gz` (775 B)
-- **Upstream Git Size:** `9.19 MB` | **Stars:** `2` | **License:** `MIT`
+- **Upstream Git Size:** `9.20 MB` | **Stars:** `2` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T06:03:44Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

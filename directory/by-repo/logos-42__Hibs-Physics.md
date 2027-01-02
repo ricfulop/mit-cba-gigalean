@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/logos-42/Hibs-Physics
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `6f5f484caf4d5e9a766e6168d3abf55d6a16b360`
+- **Pinned Commit (`master`):** `a07ad15bd0019ee84511818d80c8a4fafa7fbd56`
 - **Formal Proof Files:** `234` (out of `850` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/logos-42__Hibs-Physics.jsonl.gz` (3.2 KB)
 - **Upstream Git Size:** `42.76 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2027-01-02T05:06:51Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2027-01-02T06:31:39Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -32,10 +32,10 @@ python3 scripts/gigalean.py fetch logos-42/Hibs-Physics --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`SpiralLattice/Audit.lean`](https://github.com/logos-42/Hibs-Physics/blob/6f5f484caf4d5e9a766e6168d3abf55d6a16b360/SpiralLattice/Audit.lean)
-- `combinatorics`: [`SpiralLattice/SpiralLattice.lean`](https://github.com/logos-42/Hibs-Physics/blob/6f5f484caf4d5e9a766e6168d3abf55d6a16b360/SpiralLattice/SpiralLattice.lean)
-- `combinatorics`: [`SpiralLattice/SpiralLattice/ArbitraryPath.lean`](https://github.com/logos-42/Hibs-Physics/blob/6f5f484caf4d5e9a766e6168d3abf55d6a16b360/SpiralLattice/SpiralLattice/ArbitraryPath.lean)
-- `computer-science-verification`: [`ProjectionPhysics/Explorations/MuSearchProtocol.lean`](https://github.com/logos-42/Hibs-Physics/blob/6f5f484caf4d5e9a766e6168d3abf55d6a16b360/ProjectionPhysics/Explorations/MuSearchProtocol.lean)
-- `theoretical-physics-quantum-gravity`: [`Main.lean`](https://github.com/logos-42/Hibs-Physics/blob/6f5f484caf4d5e9a766e6168d3abf55d6a16b360/Main.lean)
-- `theoretical-physics-quantum-gravity`: [`ProjectionPhysics.lean`](https://github.com/logos-42/Hibs-Physics/blob/6f5f484caf4d5e9a766e6168d3abf55d6a16b360/ProjectionPhysics.lean)
-- `theoretical-physics-quantum-gravity`: [`ProjectionPhysics/Archive/Algebra.lean`](https://github.com/logos-42/Hibs-Physics/blob/6f5f484caf4d5e9a766e6168d3abf55d6a16b360/ProjectionPhysics/Archive/Algebra.lean)
+- `combinatorics`: [`SpiralLattice/Audit.lean`](https://github.com/logos-42/Hibs-Physics/blob/a07ad15bd0019ee84511818d80c8a4fafa7fbd56/SpiralLattice/Audit.lean)
+- `combinatorics`: [`SpiralLattice/SpiralLattice.lean`](https://github.com/logos-42/Hibs-Physics/blob/a07ad15bd0019ee84511818d80c8a4fafa7fbd56/SpiralLattice/SpiralLattice.lean)
+- `combinatorics`: [`SpiralLattice/SpiralLattice/ArbitraryPath.lean`](https://github.com/logos-42/Hibs-Physics/blob/a07ad15bd0019ee84511818d80c8a4fafa7fbd56/SpiralLattice/SpiralLattice/ArbitraryPath.lean)
+- `computer-science-verification`: [`ProjectionPhysics/Explorations/MuSearchProtocol.lean`](https://github.com/logos-42/Hibs-Physics/blob/a07ad15bd0019ee84511818d80c8a4fafa7fbd56/ProjectionPhysics/Explorations/MuSearchProtocol.lean)
+- `theoretical-physics-quantum-gravity`: [`Main.lean`](https://github.com/logos-42/Hibs-Physics/blob/a07ad15bd0019ee84511818d80c8a4fafa7fbd56/Main.lean)
+- `theoretical-physics-quantum-gravity`: [`ProjectionPhysics.lean`](https://github.com/logos-42/Hibs-Physics/blob/a07ad15bd0019ee84511818d80c8a4fafa7fbd56/ProjectionPhysics.lean)
+- `theoretical-physics-quantum-gravity`: [`ProjectionPhysics/Archive/Algebra.lean`](https://github.com/logos-42/Hibs-Physics/blob/a07ad15bd0019ee84511818d80c8a4fafa7fbd56/ProjectionPhysics/Archive/Algebra.lean)

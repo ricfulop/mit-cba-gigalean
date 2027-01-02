@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/jtauber/collatz
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8c5eb4a9831ad5f0b495c0c663782ac150f53077`
-- **Formal Proof Files:** `2,396` (out of `7,320` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `6b43fb3c0d6ea259340bb1b615529449c042ca1b`
+- **Formal Proof Files:** `2,396` (out of `7,348` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jtauber__collatz.jsonl.gz` (18.9 KB)
-- **Upstream Git Size:** `99.97 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2027-01-02T06:00:47Z`
+- **Upstream Git Size:** `100.76 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2027-01-02T06:58:58Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -40,18 +40,18 @@ python3 scripts/gigalean.py fetch jtauber/collatz --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`collaboration/GroupSound.lean`](https://github.com/jtauber/collatz/blob/8c5eb4a9831ad5f0b495c0c663782ac150f53077/collaboration/GroupSound.lean)
-- `algebra`: [`collaboration/GroupTable.lean`](https://github.com/jtauber/collatz/blob/8c5eb4a9831ad5f0b495c0c663782ac150f53077/collaboration/GroupTable.lean)
-- `algebra`: [`collaboration/NextGroups.lean`](https://github.com/jtauber/collatz/blob/8c5eb4a9831ad5f0b495c0c663782ac150f53077/collaboration/NextGroups.lean)
-- `hardware-circuits-zk`: [`collaboration/RiseSource/Lookup.lean`](https://github.com/jtauber/collatz/blob/8c5eb4a9831ad5f0b495c0c663782ac150f53077/collaboration/RiseSource/Lookup.lean)
-- `measure-dynamics`: [`terras/Cycles/Measure.lean`](https://github.com/jtauber/collatz/blob/8c5eb4a9831ad5f0b495c0c663782ac150f53077/terras/Cycles/Measure.lean)
-- `measure-dynamics`: [`terras/Musson/IrrMeasure.lean`](https://github.com/jtauber/collatz/blob/8c5eb4a9831ad5f0b495c0c663782ac150f53077/terras/Musson/IrrMeasure.lean)
-- `number-theory`: [`artifact/Statements.lean`](https://github.com/jtauber/collatz/blob/8c5eb4a9831ad5f0b495c0c663782ac150f53077/artifact/Statements.lean)
-- `number-theory`: [`artifact/audit/earlier/rowcost/lean/lgtest.lean`](https://github.com/jtauber/collatz/blob/8c5eb4a9831ad5f0b495c0c663782ac150f53077/artifact/audit/earlier/rowcost/lean/lgtest.lean)
-- `number-theory`: [`artifact/audit/earlier/rowcost/lean/lim2.lean`](https://github.com/jtauber/collatz/blob/8c5eb4a9831ad5f0b495c0c663782ac150f53077/artifact/audit/earlier/rowcost/lean/lim2.lean)
-- `optimization-numerical`: [`collaboration/Descent.lean`](https://github.com/jtauber/collatz/blob/8c5eb4a9831ad5f0b495c0c663782ac150f53077/collaboration/Descent.lean)
-- `optimization-numerical`: [`collaboration/DescentCheck.lean`](https://github.com/jtauber/collatz/blob/8c5eb4a9831ad5f0b495c0c663782ac150f53077/collaboration/DescentCheck.lean)
-- `optimization-numerical`: [`collaboration/DescentTable.lean`](https://github.com/jtauber/collatz/blob/8c5eb4a9831ad5f0b495c0c663782ac150f53077/collaboration/DescentTable.lean)
-- `tensors-ml-gpu`: [`artifact/audit/earlier/rowcost/lean/row_kernelC_13684845_14362685.lean`](https://github.com/jtauber/collatz/blob/8c5eb4a9831ad5f0b495c0c663782ac150f53077/artifact/audit/earlier/rowcost/lean/row_kernelC_13684845_14362685.lean)
-- `tensors-ml-gpu`: [`artifact/audit/earlier/rowcost/lean/row_kernelC_2016905_2116830.lean`](https://github.com/jtauber/collatz/blob/8c5eb4a9831ad5f0b495c0c663782ac150f53077/artifact/audit/earlier/rowcost/lean/row_kernelC_2016905_2116830.lean)
-- `tensors-ml-gpu`: [`artifact/audit/earlier/rowcost/lean/row_kernelC_22086544_23180522.lean`](https://github.com/jtauber/collatz/blob/8c5eb4a9831ad5f0b495c0c663782ac150f53077/artifact/audit/earlier/rowcost/lean/row_kernelC_22086544_23180522.lean)
+- `algebra`: [`collaboration/GroupSound.lean`](https://github.com/jtauber/collatz/blob/6b43fb3c0d6ea259340bb1b615529449c042ca1b/collaboration/GroupSound.lean)
+- `algebra`: [`collaboration/GroupTable.lean`](https://github.com/jtauber/collatz/blob/6b43fb3c0d6ea259340bb1b615529449c042ca1b/collaboration/GroupTable.lean)
+- `algebra`: [`collaboration/NextGroups.lean`](https://github.com/jtauber/collatz/blob/6b43fb3c0d6ea259340bb1b615529449c042ca1b/collaboration/NextGroups.lean)
+- `hardware-circuits-zk`: [`collaboration/RiseSource/Lookup.lean`](https://github.com/jtauber/collatz/blob/6b43fb3c0d6ea259340bb1b615529449c042ca1b/collaboration/RiseSource/Lookup.lean)
+- `measure-dynamics`: [`terras/Cycles/Measure.lean`](https://github.com/jtauber/collatz/blob/6b43fb3c0d6ea259340bb1b615529449c042ca1b/terras/Cycles/Measure.lean)
+- `measure-dynamics`: [`terras/Musson/IrrMeasure.lean`](https://github.com/jtauber/collatz/blob/6b43fb3c0d6ea259340bb1b615529449c042ca1b/terras/Musson/IrrMeasure.lean)
+- `number-theory`: [`artifact/Statements.lean`](https://github.com/jtauber/collatz/blob/6b43fb3c0d6ea259340bb1b615529449c042ca1b/artifact/Statements.lean)
+- `number-theory`: [`artifact/audit/earlier/rowcost/lean/lgtest.lean`](https://github.com/jtauber/collatz/blob/6b43fb3c0d6ea259340bb1b615529449c042ca1b/artifact/audit/earlier/rowcost/lean/lgtest.lean)
+- `number-theory`: [`artifact/audit/earlier/rowcost/lean/lim2.lean`](https://github.com/jtauber/collatz/blob/6b43fb3c0d6ea259340bb1b615529449c042ca1b/artifact/audit/earlier/rowcost/lean/lim2.lean)
+- `optimization-numerical`: [`collaboration/Descent.lean`](https://github.com/jtauber/collatz/blob/6b43fb3c0d6ea259340bb1b615529449c042ca1b/collaboration/Descent.lean)
+- `optimization-numerical`: [`collaboration/DescentCheck.lean`](https://github.com/jtauber/collatz/blob/6b43fb3c0d6ea259340bb1b615529449c042ca1b/collaboration/DescentCheck.lean)
+- `optimization-numerical`: [`collaboration/DescentTable.lean`](https://github.com/jtauber/collatz/blob/6b43fb3c0d6ea259340bb1b615529449c042ca1b/collaboration/DescentTable.lean)
+- `tensors-ml-gpu`: [`artifact/audit/earlier/rowcost/lean/row_kernelC_13684845_14362685.lean`](https://github.com/jtauber/collatz/blob/6b43fb3c0d6ea259340bb1b615529449c042ca1b/artifact/audit/earlier/rowcost/lean/row_kernelC_13684845_14362685.lean)
+- `tensors-ml-gpu`: [`artifact/audit/earlier/rowcost/lean/row_kernelC_2016905_2116830.lean`](https://github.com/jtauber/collatz/blob/6b43fb3c0d6ea259340bb1b615529449c042ca1b/artifact/audit/earlier/rowcost/lean/row_kernelC_2016905_2116830.lean)
+- `tensors-ml-gpu`: [`artifact/audit/earlier/rowcost/lean/row_kernelC_22086544_23180522.lean`](https://github.com/jtauber/collatz/blob/6b43fb3c0d6ea259340bb1b615529449c042ca1b/artifact/audit/earlier/rowcost/lean/row_kernelC_22086544_23180522.lean)

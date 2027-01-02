@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/momota1029/yuami
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `23b938ce0ac0c5fdad3afc9591a53e403339073b`
-- **Formal Proof Files:** `3,886` (out of `26,265` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/momota1029__yulang.jsonl.gz` (39.2 KB)
-- **Upstream Git Size:** `221.47 MB` | **Stars:** `7` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T05:46:57Z`
+- **Pinned Commit (`main`):** `41bf56bc229cbcb725224fefa577c42804ecad73`
+- **Formal Proof Files:** `3,889` (out of `26,334` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/momota1029__yulang.jsonl.gz` (39.3 KB)
+- **Upstream Git Size:** `221.98 MB` | **Stars:** `7` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T06:43:02Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -19,7 +19,7 @@ python3 scripts/gigalean.py fetch momota1029/yulang --dest .cache/checkouts
 | Domain | Files |
 |---|---:|
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 3,522 |
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 320 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 323 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 39 |
 | [`algebra`](../by-domain/algebra.md) | 4 |
 | [`analysis`](../by-domain/analysis.md) | 1 |
@@ -28,7 +28,7 @@ python3 scripts/gigalean.py fetch momota1029/yulang --dest .cache/checkouts
 | Domain | Subarea | Files |
 |---|---|---:|
 | `tactics-meta-infrastructure` | `lean` | 3,522 |
-| `computer-science-verification` | `notes` | 320 |
+| `computer-science-verification` | `notes` | 323 |
 | `formalized-papers-general` | `tools` | 28 |
 | `formalized-papers-general` | `notes` | 9 |
 | `algebra` | `tools` | 3 |
@@ -38,16 +38,16 @@ python3 scripts/gigalean.py fetch momota1029/yulang --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`notes/design/supervisor-audit-2026-12-03-final-nfr/FieldMutations.lean`](https://github.com/momota1029/yulang/blob/23b938ce0ac0c5fdad3afc9591a53e403339073b/notes/design/supervisor-audit-2026-12-03-final-nfr/FieldMutations.lean)
-- `algebra`: [`tools/census/DeclaredFields.lean`](https://github.com/momota1029/yulang/blob/23b938ce0ac0c5fdad3afc9591a53e403339073b/tools/census/DeclaredFields.lean)
-- `algebra`: [`tools/census/FieldRows.lean`](https://github.com/momota1029/yulang/blob/23b938ce0ac0c5fdad3afc9591a53e403339073b/tools/census/FieldRows.lean)
-- `analysis`: [`tools/census/OperatorChains.lean`](https://github.com/momota1029/yulang/blob/23b938ce0ac0c5fdad3afc9591a53e403339073b/tools/census/OperatorChains.lean)
-- `computer-science-verification`: [`notes/verification/2026-11-15-cycle216-counted-audit.lean`](https://github.com/momota1029/yulang/blob/23b938ce0ac0c5fdad3afc9591a53e403339073b/notes/verification/2026-11-15-cycle216-counted-audit.lean)
-- `computer-science-verification`: [`notes/verification/2026-12-16-proof-inventory/Imports.lean`](https://github.com/momota1029/yulang/blob/23b938ce0ac0c5fdad3afc9591a53e403339073b/notes/verification/2026-12-16-proof-inventory/Imports.lean)
-- `computer-science-verification`: [`notes/verification/2026-12-28-effect-paths/NoIntercept.lean`](https://github.com/momota1029/yulang/blob/23b938ce0ac0c5fdad3afc9591a53e403339073b/notes/verification/2026-12-28-effect-paths/NoIntercept.lean)
-- `formalized-papers-general`: [`notes/design/supervisor-audit-2026-12-03-final-nfr/ControlsAndPrincipal.lean`](https://github.com/momota1029/yulang/blob/23b938ce0ac0c5fdad3afc9591a53e403339073b/notes/design/supervisor-audit-2026-12-03-final-nfr/ControlsAndPrincipal.lean)
-- `formalized-papers-general`: [`notes/design/supervisor-audit-2026-12-03-final-nfr/Dependencies.lean`](https://github.com/momota1029/yulang/blob/23b938ce0ac0c5fdad3afc9591a53e403339073b/notes/design/supervisor-audit-2026-12-03-final-nfr/Dependencies.lean)
-- `formalized-papers-general`: [`notes/design/supervisor-audit-2026-12-03-final-nfr/FinalApplications.lean`](https://github.com/momota1029/yulang/blob/23b938ce0ac0c5fdad3afc9591a53e403339073b/notes/design/supervisor-audit-2026-12-03-final-nfr/FinalApplications.lean)
-- `tactics-meta-infrastructure`: [`lean/Audit.lean`](https://github.com/momota1029/yulang/blob/23b938ce0ac0c5fdad3afc9591a53e403339073b/lean/Audit.lean)
-- `tactics-meta-infrastructure`: [`lean/Fresh.lean`](https://github.com/momota1029/yulang/blob/23b938ce0ac0c5fdad3afc9591a53e403339073b/lean/Fresh.lean)
-- `tactics-meta-infrastructure`: [`lean/Fresh/Associated.lean`](https://github.com/momota1029/yulang/blob/23b938ce0ac0c5fdad3afc9591a53e403339073b/lean/Fresh/Associated.lean)
+- `algebra`: [`notes/design/supervisor-audit-2026-12-03-final-nfr/FieldMutations.lean`](https://github.com/momota1029/yulang/blob/41bf56bc229cbcb725224fefa577c42804ecad73/notes/design/supervisor-audit-2026-12-03-final-nfr/FieldMutations.lean)
+- `algebra`: [`tools/census/DeclaredFields.lean`](https://github.com/momota1029/yulang/blob/41bf56bc229cbcb725224fefa577c42804ecad73/tools/census/DeclaredFields.lean)
+- `algebra`: [`tools/census/FieldRows.lean`](https://github.com/momota1029/yulang/blob/41bf56bc229cbcb725224fefa577c42804ecad73/tools/census/FieldRows.lean)
+- `analysis`: [`tools/census/OperatorChains.lean`](https://github.com/momota1029/yulang/blob/41bf56bc229cbcb725224fefa577c42804ecad73/tools/census/OperatorChains.lean)
+- `computer-science-verification`: [`notes/verification/2026-11-15-cycle216-counted-audit.lean`](https://github.com/momota1029/yulang/blob/41bf56bc229cbcb725224fefa577c42804ecad73/notes/verification/2026-11-15-cycle216-counted-audit.lean)
+- `computer-science-verification`: [`notes/verification/2026-12-16-proof-inventory/Imports.lean`](https://github.com/momota1029/yulang/blob/41bf56bc229cbcb725224fefa577c42804ecad73/notes/verification/2026-12-16-proof-inventory/Imports.lean)
+- `computer-science-verification`: [`notes/verification/2026-12-28-effect-paths/NoIntercept.lean`](https://github.com/momota1029/yulang/blob/41bf56bc229cbcb725224fefa577c42804ecad73/notes/verification/2026-12-28-effect-paths/NoIntercept.lean)
+- `formalized-papers-general`: [`notes/design/supervisor-audit-2026-12-03-final-nfr/ControlsAndPrincipal.lean`](https://github.com/momota1029/yulang/blob/41bf56bc229cbcb725224fefa577c42804ecad73/notes/design/supervisor-audit-2026-12-03-final-nfr/ControlsAndPrincipal.lean)
+- `formalized-papers-general`: [`notes/design/supervisor-audit-2026-12-03-final-nfr/Dependencies.lean`](https://github.com/momota1029/yulang/blob/41bf56bc229cbcb725224fefa577c42804ecad73/notes/design/supervisor-audit-2026-12-03-final-nfr/Dependencies.lean)
+- `formalized-papers-general`: [`notes/design/supervisor-audit-2026-12-03-final-nfr/FinalApplications.lean`](https://github.com/momota1029/yulang/blob/41bf56bc229cbcb725224fefa577c42804ecad73/notes/design/supervisor-audit-2026-12-03-final-nfr/FinalApplications.lean)
+- `tactics-meta-infrastructure`: [`lean/Audit.lean`](https://github.com/momota1029/yulang/blob/41bf56bc229cbcb725224fefa577c42804ecad73/lean/Audit.lean)
+- `tactics-meta-infrastructure`: [`lean/Fresh.lean`](https://github.com/momota1029/yulang/blob/41bf56bc229cbcb725224fefa577c42804ecad73/lean/Fresh.lean)
+- `tactics-meta-infrastructure`: [`lean/Fresh/Associated.lean`](https://github.com/momota1029/yulang/blob/41bf56bc229cbcb725224fefa577c42804ecad73/lean/Fresh/Associated.lean)

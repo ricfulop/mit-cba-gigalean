@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `e8b2f3943382e0028a304d38178a53aae2366210`
 - **Formal Proof Files:** `245` (out of `488` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/MilesCranmer__julia2lean.jsonl.gz` (2.7 KB)
-- **Upstream Git Size:** `1.22 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.88 MB` | **Stars:** `5` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-02T05:43:56Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

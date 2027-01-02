@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `41,498` (out of `117,745` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DRMacIver__topology-by-example__part01.jsonl.gz`, `index/repos/DRMacIver__topology-by-example__part02.jsonl.gz` (434.6 KB)
 - **Upstream Git Size:** `1.27 GB` | **Stars:** `7` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2027-01-02T05:12:48Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2027-01-02T06:27:23Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

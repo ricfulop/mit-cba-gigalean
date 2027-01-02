@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/michaelreaton/Diesis
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `7d3792bf8b9d5b605045448701730967648fc98b`
+- **Pinned Commit (`main`):** `89a6bb82b926e0441f4df0849b5b0b5e6e7ace5a`
 - **Formal Proof Files:** `192` (out of `1,594` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/michaelreaton__Diesis.jsonl.gz` (2.4 KB)
-- **Upstream Git Size:** `145.34 MB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T05:55:51Z`
+- **Upstream Git Size:** `145.74 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T06:48:02Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -40,15 +40,15 @@ python3 scripts/gigalean.py fetch michaelreaton/Diesis --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`proving/largo/Proofs/Matching.lean`](https://github.com/michaelreaton/Diesis/blob/7d3792bf8b9d5b605045448701730967648fc98b/proving/largo/Proofs/Matching.lean)
-- `computer-science-verification`: [`proving/largo/Proofs/Bytecode.lean`](https://github.com/michaelreaton/Diesis/blob/7d3792bf8b9d5b605045448701730967648fc98b/proving/largo/Proofs/Bytecode.lean)
-- `computer-science-verification`: [`tests/fixtures/why/compiler.lean`](https://github.com/michaelreaton/Diesis/blob/7d3792bf8b9d5b605045448701730967648fc98b/tests/fixtures/why/compiler.lean)
-- `formalized-papers-general`: [`examples/dotnet-gate/variants/AxiomInDependency.lean`](https://github.com/michaelreaton/Diesis/blob/7d3792bf8b9d5b605045448701730967648fc98b/examples/dotnet-gate/variants/AxiomInDependency.lean)
-- `formalized-papers-general`: [`examples/dotnet-gate/variants/AxiomNotTheorem.lean`](https://github.com/michaelreaton/Diesis/blob/7d3792bf8b9d5b605045448701730967648fc98b/examples/dotnet-gate/variants/AxiomNotTheorem.lean)
-- `formalized-papers-general`: [`examples/dotnet-gate/variants/WeakerStatement.lean`](https://github.com/michaelreaton/Diesis/blob/7d3792bf8b9d5b605045448701730967648fc98b/examples/dotnet-gate/variants/WeakerStatement.lean)
-- `tactics-meta-infrastructure`: [`action/Export.lean`](https://github.com/michaelreaton/Diesis/blob/7d3792bf8b9d5b605045448701730967648fc98b/action/Export.lean)
-- `tactics-meta-infrastructure`: [`proofs/reuse/Calculus.lean`](https://github.com/michaelreaton/Diesis/blob/7d3792bf8b9d5b605045448701730967648fc98b/proofs/reuse/Calculus.lean)
-- `tactics-meta-infrastructure`: [`proofs/reuse/Checked.lean`](https://github.com/michaelreaton/Diesis/blob/7d3792bf8b9d5b605045448701730967648fc98b/proofs/reuse/Checked.lean)
-- `tensors-ml-gpu`: [`proving/kernel/Proofs/Axioms.lean`](https://github.com/michaelreaton/Diesis/blob/7d3792bf8b9d5b605045448701730967648fc98b/proving/kernel/Proofs/Axioms.lean)
-- `tensors-ml-gpu`: [`proving/kernel/Proofs/Compiled.lean`](https://github.com/michaelreaton/Diesis/blob/7d3792bf8b9d5b605045448701730967648fc98b/proving/kernel/Proofs/Compiled.lean)
-- `tensors-ml-gpu`: [`proving/kernel/Proofs/Dotnet.lean`](https://github.com/michaelreaton/Diesis/blob/7d3792bf8b9d5b605045448701730967648fc98b/proving/kernel/Proofs/Dotnet.lean)
+- `combinatorics`: [`proving/largo/Proofs/Matching.lean`](https://github.com/michaelreaton/Diesis/blob/89a6bb82b926e0441f4df0849b5b0b5e6e7ace5a/proving/largo/Proofs/Matching.lean)
+- `computer-science-verification`: [`proving/largo/Proofs/Bytecode.lean`](https://github.com/michaelreaton/Diesis/blob/89a6bb82b926e0441f4df0849b5b0b5e6e7ace5a/proving/largo/Proofs/Bytecode.lean)
+- `computer-science-verification`: [`tests/fixtures/why/compiler.lean`](https://github.com/michaelreaton/Diesis/blob/89a6bb82b926e0441f4df0849b5b0b5e6e7ace5a/tests/fixtures/why/compiler.lean)
+- `formalized-papers-general`: [`examples/dotnet-gate/variants/AxiomInDependency.lean`](https://github.com/michaelreaton/Diesis/blob/89a6bb82b926e0441f4df0849b5b0b5e6e7ace5a/examples/dotnet-gate/variants/AxiomInDependency.lean)
+- `formalized-papers-general`: [`examples/dotnet-gate/variants/AxiomNotTheorem.lean`](https://github.com/michaelreaton/Diesis/blob/89a6bb82b926e0441f4df0849b5b0b5e6e7ace5a/examples/dotnet-gate/variants/AxiomNotTheorem.lean)
+- `formalized-papers-general`: [`examples/dotnet-gate/variants/WeakerStatement.lean`](https://github.com/michaelreaton/Diesis/blob/89a6bb82b926e0441f4df0849b5b0b5e6e7ace5a/examples/dotnet-gate/variants/WeakerStatement.lean)
+- `tactics-meta-infrastructure`: [`action/Export.lean`](https://github.com/michaelreaton/Diesis/blob/89a6bb82b926e0441f4df0849b5b0b5e6e7ace5a/action/Export.lean)
+- `tactics-meta-infrastructure`: [`proofs/reuse/Calculus.lean`](https://github.com/michaelreaton/Diesis/blob/89a6bb82b926e0441f4df0849b5b0b5e6e7ace5a/proofs/reuse/Calculus.lean)
+- `tactics-meta-infrastructure`: [`proofs/reuse/Checked.lean`](https://github.com/michaelreaton/Diesis/blob/89a6bb82b926e0441f4df0849b5b0b5e6e7ace5a/proofs/reuse/Checked.lean)
+- `tensors-ml-gpu`: [`proving/kernel/Proofs/Axioms.lean`](https://github.com/michaelreaton/Diesis/blob/89a6bb82b926e0441f4df0849b5b0b5e6e7ace5a/proving/kernel/Proofs/Axioms.lean)
+- `tensors-ml-gpu`: [`proving/kernel/Proofs/Compiled.lean`](https://github.com/michaelreaton/Diesis/blob/89a6bb82b926e0441f4df0849b5b0b5e6e7ace5a/proving/kernel/Proofs/Compiled.lean)
+- `tensors-ml-gpu`: [`proving/kernel/Proofs/Dotnet.lean`](https://github.com/michaelreaton/Diesis/blob/89a6bb82b926e0441f4df0849b5b0b5e6e7ace5a/proving/kernel/Proofs/Dotnet.lean)

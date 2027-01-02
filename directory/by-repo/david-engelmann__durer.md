@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `15bc4f76156a652eb757ac3ace6aeac5b1cdb92703e1aaad49a432c1a1d150fb`
 - **Formal Proof Files:** `23` (out of `715` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david-engelmann__durer.jsonl.gz` (682 B)
-- **Upstream Git Size:** `20.58 MB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `20.61 MB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T05:22:51Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

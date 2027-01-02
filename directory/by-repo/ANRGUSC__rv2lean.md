@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `137474564a2852bd8c5148bfb0427fad7b383243`
 - **Formal Proof Files:** `235` (out of `771` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ANRGUSC__rv2lean.jsonl.gz` (2.8 KB)
-- **Upstream Git Size:** `4.37 MB` | **Stars:** `5` | **License:** `BSD-3-Clause`
+- **Upstream Git Size:** `4.39 MB` | **Stars:** `5` | **License:** `BSD-3-Clause`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T05:12:25Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

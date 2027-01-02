@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `aa8525a3901a03386b50e60f007332f5e85fb473`
 - **Formal Proof Files:** `598` (out of `1,673` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Saleh1967__Mashru.jsonl.gz` (6.0 KB)
-- **Upstream Git Size:** `45.25 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-02T05:26:10Z`
+- **Upstream Git Size:** `51.93 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-02T06:06:14Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

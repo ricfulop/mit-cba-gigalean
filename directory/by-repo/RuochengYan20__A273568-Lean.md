@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e3b9e85f626e70559d86f17f006449fecf4629bf`
 - **Formal Proof Files:** `552` (out of `590` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/RuochengYan20__A273568-Lean.jsonl.gz` (6.1 KB)
-- **Upstream Git Size:** `75.57 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-02T05:31:41Z`
+- **Upstream Git Size:** `75.59 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-02T06:25:37Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
