@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/BIOSxDELIRIUM/records-and-proofs
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b97e37f59636cac413ba053802e55c19b63cd930`
-- **Formal Proof Files:** `518` (out of `3,169` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `4d0ca101f83b3022ac5644f9dbdd7e2dddd979cf`
+- **Formal Proof Files:** `518` (out of `3,199` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BIOSxDELIRIUM__records-and-proofs.jsonl.gz` (6.4 KB)
-- **Upstream Git Size:** `121.04 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T00:58:03Z`
+- **Upstream Git Size:** `121.62 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T04:03:30Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -54,21 +54,21 @@ python3 scripts/gigalean.py fetch BIOSxDELIRIUM/records-and-proofs --dest .cache
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`lattices-fips-spec-audit/lattices_fips_audit_lean436/LatticesAudit/NegacyclicRing.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/b97e37f59636cac413ba053802e55c19b63cd930/lattices-fips-spec-audit/lattices_fips_audit_lean436/LatticesAudit/NegacyclicRing.lean)
-- `combinatorics`: [`erdos-65-wave3/erdos65_wave3_lean436/Erdos65Wave3.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/b97e37f59636cac413ba053802e55c19b63cd930/erdos-65-wave3/erdos65_wave3_lean436/Erdos65Wave3.lean)
-- `combinatorics`: [`erdos-65-wave3/erdos65_wave3_lean436/Erdos65Wave3/Bounds.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/b97e37f59636cac413ba053802e55c19b63cd930/erdos-65-wave3/erdos65_wave3_lean436/Erdos65Wave3/Bounds.lean)
-- `combinatorics`: [`erdos-65-wave3/erdos65_wave3_lean436/Erdos65Wave3/Core.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/b97e37f59636cac413ba053802e55c19b63cd930/erdos-65-wave3/erdos65_wave3_lean436/Erdos65Wave3/Core.lean)
-- `geometry-topology`: [`baginski-hypermatching/Baginski2225453.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/b97e37f59636cac413ba053802e55c19b63cd930/baginski-hypermatching/Baginski2225453.lean)
-- `geometry-topology`: [`baginski-hypermatching/neg_2225453.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/b97e37f59636cac413ba053802e55c19b63cd930/baginski-hypermatching/neg_2225453.lean)
-- `geometry-topology`: [`hajos-4reg-sharpness/Hajos4Reg.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/b97e37f59636cac413ba053802e55c19b63cd930/hajos-4reg-sharpness/Hajos4Reg.lean)
-- `linear-representation`: [`lattices-fips-spec-audit/lattices_fips_audit_lean436/LatticesAudit/SchurWeylTightening.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/b97e37f59636cac413ba053802e55c19b63cd930/lattices-fips-spec-audit/lattices_fips_audit_lean436/LatticesAudit/SchurWeylTightening.lean)
-- `linear-representation`: [`lattices-fips-spec-audit/neg_controls/neg_4_schur_weyl_wrong_factor.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/b97e37f59636cac413ba053802e55c19b63cd930/lattices-fips-spec-audit/neg_controls/neg_4_schur_weyl_wrong_factor.lean)
-- `number-theory`: [`planar-difference-sums/fourfold-modular/AllHeadlines.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/b97e37f59636cac413ba053802e55c19b63cd930/planar-difference-sums/fourfold-modular/AllHeadlines.lean)
-- `number-theory`: [`planar-difference-sums/fourfold-modular/FourfoldProof/Base.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/b97e37f59636cac413ba053802e55c19b63cd930/planar-difference-sums/fourfold-modular/FourfoldProof/Base.lean)
-- `number-theory`: [`planar-difference-sums/fourfold-modular/FourfoldProof/ChallengeSignature.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/b97e37f59636cac413ba053802e55c19b63cd930/planar-difference-sums/fourfold-modular/FourfoldProof/ChallengeSignature.lean)
-- `optimization-numerical`: [`moore57-next/code/OddDescent.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/b97e37f59636cac413ba053802e55c19b63cd930/moore57-next/code/OddDescent.lean)
-- `optimization-numerical`: [`polytope-metric-dim-pendants/GeneratedCerts.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/b97e37f59636cac413ba053802e55c19b63cd930/polytope-metric-dim-pendants/GeneratedCerts.lean)
-- `optimization-numerical`: [`polytope-metric-dim-pendants/InfiniteFamily6644180.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/b97e37f59636cac413ba053802e55c19b63cd930/polytope-metric-dim-pendants/InfiniteFamily6644180.lean)
-- `tactics-meta-infrastructure`: [`closed-cycles/lean/Challenge.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/b97e37f59636cac413ba053802e55c19b63cd930/closed-cycles/lean/Challenge.lean)
-- `tactics-meta-infrastructure`: [`closed-cycles/lean/ClosedCycles.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/b97e37f59636cac413ba053802e55c19b63cd930/closed-cycles/lean/ClosedCycles.lean)
-- `tactics-meta-infrastructure`: [`closed-cycles/lean/ClosedCycles/All.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/b97e37f59636cac413ba053802e55c19b63cd930/closed-cycles/lean/ClosedCycles/All.lean)
+- `algebra`: [`lattices-fips-spec-audit/lattices_fips_audit_lean436/LatticesAudit/NegacyclicRing.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/4d0ca101f83b3022ac5644f9dbdd7e2dddd979cf/lattices-fips-spec-audit/lattices_fips_audit_lean436/LatticesAudit/NegacyclicRing.lean)
+- `combinatorics`: [`erdos-65-wave3/erdos65_wave3_lean436/Erdos65Wave3.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/4d0ca101f83b3022ac5644f9dbdd7e2dddd979cf/erdos-65-wave3/erdos65_wave3_lean436/Erdos65Wave3.lean)
+- `combinatorics`: [`erdos-65-wave3/erdos65_wave3_lean436/Erdos65Wave3/Bounds.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/4d0ca101f83b3022ac5644f9dbdd7e2dddd979cf/erdos-65-wave3/erdos65_wave3_lean436/Erdos65Wave3/Bounds.lean)
+- `combinatorics`: [`erdos-65-wave3/erdos65_wave3_lean436/Erdos65Wave3/Core.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/4d0ca101f83b3022ac5644f9dbdd7e2dddd979cf/erdos-65-wave3/erdos65_wave3_lean436/Erdos65Wave3/Core.lean)
+- `geometry-topology`: [`baginski-hypermatching/Baginski2225453.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/4d0ca101f83b3022ac5644f9dbdd7e2dddd979cf/baginski-hypermatching/Baginski2225453.lean)
+- `geometry-topology`: [`baginski-hypermatching/neg_2225453.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/4d0ca101f83b3022ac5644f9dbdd7e2dddd979cf/baginski-hypermatching/neg_2225453.lean)
+- `geometry-topology`: [`hajos-4reg-sharpness/Hajos4Reg.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/4d0ca101f83b3022ac5644f9dbdd7e2dddd979cf/hajos-4reg-sharpness/Hajos4Reg.lean)
+- `linear-representation`: [`lattices-fips-spec-audit/lattices_fips_audit_lean436/LatticesAudit/SchurWeylTightening.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/4d0ca101f83b3022ac5644f9dbdd7e2dddd979cf/lattices-fips-spec-audit/lattices_fips_audit_lean436/LatticesAudit/SchurWeylTightening.lean)
+- `linear-representation`: [`lattices-fips-spec-audit/neg_controls/neg_4_schur_weyl_wrong_factor.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/4d0ca101f83b3022ac5644f9dbdd7e2dddd979cf/lattices-fips-spec-audit/neg_controls/neg_4_schur_weyl_wrong_factor.lean)
+- `number-theory`: [`planar-difference-sums/fourfold-modular/AllHeadlines.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/4d0ca101f83b3022ac5644f9dbdd7e2dddd979cf/planar-difference-sums/fourfold-modular/AllHeadlines.lean)
+- `number-theory`: [`planar-difference-sums/fourfold-modular/FourfoldProof/Base.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/4d0ca101f83b3022ac5644f9dbdd7e2dddd979cf/planar-difference-sums/fourfold-modular/FourfoldProof/Base.lean)
+- `number-theory`: [`planar-difference-sums/fourfold-modular/FourfoldProof/ChallengeSignature.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/4d0ca101f83b3022ac5644f9dbdd7e2dddd979cf/planar-difference-sums/fourfold-modular/FourfoldProof/ChallengeSignature.lean)
+- `optimization-numerical`: [`moore57-next/code/OddDescent.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/4d0ca101f83b3022ac5644f9dbdd7e2dddd979cf/moore57-next/code/OddDescent.lean)
+- `optimization-numerical`: [`polytope-metric-dim-pendants/GeneratedCerts.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/4d0ca101f83b3022ac5644f9dbdd7e2dddd979cf/polytope-metric-dim-pendants/GeneratedCerts.lean)
+- `optimization-numerical`: [`polytope-metric-dim-pendants/InfiniteFamily6644180.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/4d0ca101f83b3022ac5644f9dbdd7e2dddd979cf/polytope-metric-dim-pendants/InfiniteFamily6644180.lean)
+- `tactics-meta-infrastructure`: [`closed-cycles/lean/Challenge.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/4d0ca101f83b3022ac5644f9dbdd7e2dddd979cf/closed-cycles/lean/Challenge.lean)
+- `tactics-meta-infrastructure`: [`closed-cycles/lean/ClosedCycles.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/4d0ca101f83b3022ac5644f9dbdd7e2dddd979cf/closed-cycles/lean/ClosedCycles.lean)
+- `tactics-meta-infrastructure`: [`closed-cycles/lean/ClosedCycles/All.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/4d0ca101f83b3022ac5644f9dbdd7e2dddd979cf/closed-cycles/lean/ClosedCycles/All.lean)

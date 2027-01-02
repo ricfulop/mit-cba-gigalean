@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/gormb/www.aigap.no
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `39cb4da3e2e10d49b2944ca0da0ec1cad81a075b`
+- **Pinned Commit (`main`):** `148823417979595f0433b6a0366647640313f16c`
 - **Formal Proof Files:** `797` (out of `3,943` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gormb__www.aigap.no.jsonl.gz` (13.1 KB)
 - **Upstream Git Size:** `3.38 GB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T00:51:18Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T04:01:09Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -57,21 +57,21 @@ python3 scripts/gigalean.py fetch gormb/www.aigap.no --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`b/RiemannsHypotese/proof/src/Lib/CM/FormalGroup/FormalHeight.lean`](https://github.com/gormb/www.aigap.no/blob/39cb4da3e2e10d49b2944ca0da0ec1cad81a075b/b/RiemannsHypotese/proof/src/Lib/CM/FormalGroup/FormalHeight.lean)
-- `algebra`: [`b/RiemannsHypotese/proof/src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`](https://github.com/gormb/www.aigap.no/blob/39cb4da3e2e10d49b2944ca0da0ec1cad81a075b/b/RiemannsHypotese/proof/src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean)
-- `algebra`: [`b/RiemannsHypotese/proof/src/Lib/ClassField/GaloisCohomology/CupProduct.lean`](https://github.com/gormb/www.aigap.no/blob/39cb4da3e2e10d49b2944ca0da0ec1cad81a075b/b/RiemannsHypotese/proof/src/Lib/ClassField/GaloisCohomology/CupProduct.lean)
-- `algebraic-geometry`: [`b/RiemannsHypotese/proof/src/Lib/Cohomology/Etale/AcyclicTests.lean`](https://github.com/gormb/www.aigap.no/blob/39cb4da3e2e10d49b2944ca0da0ec1cad81a075b/b/RiemannsHypotese/proof/src/Lib/Cohomology/Etale/AcyclicTests.lean)
-- `algebraic-geometry`: [`b/RiemannsHypotese/proof/src/Lib/Cohomology/Etale/BijectiveComparisons.lean`](https://github.com/gormb/www.aigap.no/blob/39cb4da3e2e10d49b2944ca0da0ec1cad81a075b/b/RiemannsHypotese/proof/src/Lib/Cohomology/Etale/BijectiveComparisons.lean)
-- `algebraic-geometry`: [`b/RiemannsHypotese/proof/src/Lib/Cohomology/Etale/ClosedClasses.lean`](https://github.com/gormb/www.aigap.no/blob/39cb4da3e2e10d49b2944ca0da0ec1cad81a075b/b/RiemannsHypotese/proof/src/Lib/Cohomology/Etale/ClosedClasses.lean)
-- `analysis`: [`b/RiemannsHypotese/proof/src/Lib/Adelic/Poincare/BesselSubgroup.lean`](https://github.com/gormb/www.aigap.no/blob/39cb4da3e2e10d49b2944ca0da0ec1cad81a075b/b/RiemannsHypotese/proof/src/Lib/Adelic/Poincare/BesselSubgroup.lean)
-- `analysis`: [`b/RiemannsHypotese/proof/src/Lib/Adelic/Poincare/MiddleGroupEmbedding.lean`](https://github.com/gormb/www.aigap.no/blob/39cb4da3e2e10d49b2944ca0da0ec1cad81a075b/b/RiemannsHypotese/proof/src/Lib/Adelic/Poincare/MiddleGroupEmbedding.lean)
-- `analysis`: [`b/RiemannsHypotese/proof/src/Lib/Analytic/Landau/PolarLandau.lean`](https://github.com/gormb/www.aigap.no/blob/39cb4da3e2e10d49b2944ca0da0ec1cad81a075b/b/RiemannsHypotese/proof/src/Lib/Analytic/Landau/PolarLandau.lean)
-- `combinatorics`: [`b/RiemannsHypotese/proof/src/Lib/General/Combinatorics/Average.lean`](https://github.com/gormb/www.aigap.no/blob/39cb4da3e2e10d49b2944ca0da0ec1cad81a075b/b/RiemannsHypotese/proof/src/Lib/General/Combinatorics/Average.lean)
-- `combinatorics`: [`b/RiemannsHypotese/proof/src/Lib/General/NumberTheory/StableLattice.lean`](https://github.com/gormb/www.aigap.no/blob/39cb4da3e2e10d49b2944ca0da0ec1cad81a075b/b/RiemannsHypotese/proof/src/Lib/General/NumberTheory/StableLattice.lean)
-- `combinatorics`: [`b/RiemannsHypotese/proof/src/New/Filling/LatticeChart.lean`](https://github.com/gormb/www.aigap.no/blob/39cb4da3e2e10d49b2944ca0da0ec1cad81a075b/b/RiemannsHypotese/proof/src/New/Filling/LatticeChart.lean)
-- `formalized-papers-general`: [`b/RiemannsHypotese/_adm/lean/demo.lean`](https://github.com/gormb/www.aigap.no/blob/39cb4da3e2e10d49b2944ca0da0ec1cad81a075b/b/RiemannsHypotese/_adm/lean/demo.lean)
-- `formalized-papers-general`: [`b/RiemannsHypotese/proof/Challenge.lean`](https://github.com/gormb/www.aigap.no/blob/39cb4da3e2e10d49b2944ca0da0ec1cad81a075b/b/RiemannsHypotese/proof/Challenge.lean)
-- `formalized-papers-general`: [`b/RiemannsHypotese/proof/scripts/PrintAxioms.lean`](https://github.com/gormb/www.aigap.no/blob/39cb4da3e2e10d49b2944ca0da0ec1cad81a075b/b/RiemannsHypotese/proof/scripts/PrintAxioms.lean)
-- `geometry-topology`: [`b/RiemannsHypotese/proof/src/Lib/Adelic/Cartan/ProjectiveModules.lean`](https://github.com/gormb/www.aigap.no/blob/39cb4da3e2e10d49b2944ca0da0ec1cad81a075b/b/RiemannsHypotese/proof/src/Lib/Adelic/Cartan/ProjectiveModules.lean)
-- `geometry-topology`: [`b/RiemannsHypotese/proof/src/Lib/ClassField/GreenbergWiles/ProjectiveCount.lean`](https://github.com/gormb/www.aigap.no/blob/39cb4da3e2e10d49b2944ca0da0ec1cad81a075b/b/RiemannsHypotese/proof/src/Lib/ClassField/GreenbergWiles/ProjectiveCount.lean)
-- `geometry-topology`: [`b/RiemannsHypotese/proof/src/Lib/Cohomology/Duality/Contraction.lean`](https://github.com/gormb/www.aigap.no/blob/39cb4da3e2e10d49b2944ca0da0ec1cad81a075b/b/RiemannsHypotese/proof/src/Lib/Cohomology/Duality/Contraction.lean)
+- `algebra`: [`b/RiemannsHypotese/proof/src/Lib/CM/FormalGroup/FormalHeight.lean`](https://github.com/gormb/www.aigap.no/blob/148823417979595f0433b6a0366647640313f16c/b/RiemannsHypotese/proof/src/Lib/CM/FormalGroup/FormalHeight.lean)
+- `algebra`: [`b/RiemannsHypotese/proof/src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`](https://github.com/gormb/www.aigap.no/blob/148823417979595f0433b6a0366647640313f16c/b/RiemannsHypotese/proof/src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean)
+- `algebra`: [`b/RiemannsHypotese/proof/src/Lib/ClassField/GaloisCohomology/CupProduct.lean`](https://github.com/gormb/www.aigap.no/blob/148823417979595f0433b6a0366647640313f16c/b/RiemannsHypotese/proof/src/Lib/ClassField/GaloisCohomology/CupProduct.lean)
+- `algebraic-geometry`: [`b/RiemannsHypotese/proof/src/Lib/Cohomology/Etale/AcyclicTests.lean`](https://github.com/gormb/www.aigap.no/blob/148823417979595f0433b6a0366647640313f16c/b/RiemannsHypotese/proof/src/Lib/Cohomology/Etale/AcyclicTests.lean)
+- `algebraic-geometry`: [`b/RiemannsHypotese/proof/src/Lib/Cohomology/Etale/BijectiveComparisons.lean`](https://github.com/gormb/www.aigap.no/blob/148823417979595f0433b6a0366647640313f16c/b/RiemannsHypotese/proof/src/Lib/Cohomology/Etale/BijectiveComparisons.lean)
+- `algebraic-geometry`: [`b/RiemannsHypotese/proof/src/Lib/Cohomology/Etale/ClosedClasses.lean`](https://github.com/gormb/www.aigap.no/blob/148823417979595f0433b6a0366647640313f16c/b/RiemannsHypotese/proof/src/Lib/Cohomology/Etale/ClosedClasses.lean)
+- `analysis`: [`b/RiemannsHypotese/proof/src/Lib/Adelic/Poincare/BesselSubgroup.lean`](https://github.com/gormb/www.aigap.no/blob/148823417979595f0433b6a0366647640313f16c/b/RiemannsHypotese/proof/src/Lib/Adelic/Poincare/BesselSubgroup.lean)
+- `analysis`: [`b/RiemannsHypotese/proof/src/Lib/Adelic/Poincare/MiddleGroupEmbedding.lean`](https://github.com/gormb/www.aigap.no/blob/148823417979595f0433b6a0366647640313f16c/b/RiemannsHypotese/proof/src/Lib/Adelic/Poincare/MiddleGroupEmbedding.lean)
+- `analysis`: [`b/RiemannsHypotese/proof/src/Lib/Analytic/Landau/PolarLandau.lean`](https://github.com/gormb/www.aigap.no/blob/148823417979595f0433b6a0366647640313f16c/b/RiemannsHypotese/proof/src/Lib/Analytic/Landau/PolarLandau.lean)
+- `combinatorics`: [`b/RiemannsHypotese/proof/src/Lib/General/Combinatorics/Average.lean`](https://github.com/gormb/www.aigap.no/blob/148823417979595f0433b6a0366647640313f16c/b/RiemannsHypotese/proof/src/Lib/General/Combinatorics/Average.lean)
+- `combinatorics`: [`b/RiemannsHypotese/proof/src/Lib/General/NumberTheory/StableLattice.lean`](https://github.com/gormb/www.aigap.no/blob/148823417979595f0433b6a0366647640313f16c/b/RiemannsHypotese/proof/src/Lib/General/NumberTheory/StableLattice.lean)
+- `combinatorics`: [`b/RiemannsHypotese/proof/src/New/Filling/LatticeChart.lean`](https://github.com/gormb/www.aigap.no/blob/148823417979595f0433b6a0366647640313f16c/b/RiemannsHypotese/proof/src/New/Filling/LatticeChart.lean)
+- `formalized-papers-general`: [`b/RiemannsHypotese/_adm/lean/demo.lean`](https://github.com/gormb/www.aigap.no/blob/148823417979595f0433b6a0366647640313f16c/b/RiemannsHypotese/_adm/lean/demo.lean)
+- `formalized-papers-general`: [`b/RiemannsHypotese/proof/Challenge.lean`](https://github.com/gormb/www.aigap.no/blob/148823417979595f0433b6a0366647640313f16c/b/RiemannsHypotese/proof/Challenge.lean)
+- `formalized-papers-general`: [`b/RiemannsHypotese/proof/scripts/PrintAxioms.lean`](https://github.com/gormb/www.aigap.no/blob/148823417979595f0433b6a0366647640313f16c/b/RiemannsHypotese/proof/scripts/PrintAxioms.lean)
+- `geometry-topology`: [`b/RiemannsHypotese/proof/src/Lib/Adelic/Cartan/ProjectiveModules.lean`](https://github.com/gormb/www.aigap.no/blob/148823417979595f0433b6a0366647640313f16c/b/RiemannsHypotese/proof/src/Lib/Adelic/Cartan/ProjectiveModules.lean)
+- `geometry-topology`: [`b/RiemannsHypotese/proof/src/Lib/ClassField/GreenbergWiles/ProjectiveCount.lean`](https://github.com/gormb/www.aigap.no/blob/148823417979595f0433b6a0366647640313f16c/b/RiemannsHypotese/proof/src/Lib/ClassField/GreenbergWiles/ProjectiveCount.lean)
+- `geometry-topology`: [`b/RiemannsHypotese/proof/src/Lib/Cohomology/Duality/Contraction.lean`](https://github.com/gormb/www.aigap.no/blob/148823417979595f0433b6a0366647640313f16c/b/RiemannsHypotese/proof/src/Lib/Cohomology/Duality/Contraction.lean)

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `33b8f7a19517a7dd901c5d671cf99b3b001be583`
 - **Formal Proof Files:** `359` (out of `2,381` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/1000sapients__Trisduction.jsonl.gz` (7.5 KB)
-- **Upstream Git Size:** `392.76 MB` | **Stars:** `2` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T00:40:29Z`
+- **Upstream Git Size:** `395.65 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T01:50:54Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

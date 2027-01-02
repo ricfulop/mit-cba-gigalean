@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `4,713` (out of `16,996` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nazeeh111__open-mathematics.jsonl.gz` (51.1 KB)
 - **Upstream Git Size:** `4.04 GB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2027-01-02T00:36:56Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2027-01-02T02:59:58Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

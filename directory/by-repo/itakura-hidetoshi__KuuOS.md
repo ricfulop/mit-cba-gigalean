@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/itakura-hidetoshi/KuuOS
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `2be4523dc20b701c59fc2c9a76a47bca92fb9982`
-- **Formal Proof Files:** `5,586` (out of `14,110` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/itakura-hidetoshi__KuuOS.jsonl.gz` (89.8 KB)
-- **Upstream Git Size:** `704.49 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `2027-01-02T01:14:09Z`
+- **Pinned Commit (`main`):** `a8258f4db1fa67279aa55582452b71e6770dc15c`
+- **Formal Proof Files:** `5,600` (out of `14,125` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/itakura-hidetoshi__KuuOS.jsonl.gz` (89.9 KB)
+- **Upstream Git Size:** `710.96 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `2027-01-02T05:59:54Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -19,11 +19,11 @@ python3 scripts/gigalean.py fetch itakura-hidetoshi/KuuOS --dest .cache/checkout
 | Domain | Files |
 |---|---:|
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 4,535 |
-| [`category-theory`](../by-domain/category-theory.md) | 275 |
+| [`category-theory`](../by-domain/category-theory.md) | 283 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 156 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 141 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 141 |
-| [`number-theory`](../by-domain/number-theory.md) | 98 |
+| [`number-theory`](../by-domain/number-theory.md) | 104 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 70 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 47 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 22 |
@@ -43,10 +43,10 @@ python3 scripts/gigalean.py fetch itakura-hidetoshi/KuuOS --dest .cache/checkout
 |---|---|---:|
 | `formalized-papers-general` | `formal` | 2,775 |
 | `formalized-papers-general` | `legacy` | 1,591 |
-| `category-theory` | `formal` | 238 |
+| `category-theory` | `formal` | 246 |
 | `formalized-papers-general` | `research` | 165 |
 | `optimization-numerical` | `formal` | 121 |
-| `number-theory` | `formal` | 93 |
+| `number-theory` | `formal` | 99 |
 | `theoretical-physics-quantum-gravity` | `formal` | 85 |
 | `tensors-ml-gpu` | `formal` | 83 |
 | `tensors-ml-gpu` | `legacy` | 58 |
@@ -64,21 +64,21 @@ python3 scripts/gigalean.py fetch itakura-hidetoshi/KuuOS --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`formal/KUOS/Architecture/QiC60FiveTwoGroupV7_119.lean`](https://github.com/itakura-hidetoshi/KuuOS/blob/2be4523dc20b701c59fc2c9a76a47bca92fb9982/formal/KUOS/Architecture/QiC60FiveTwoGroupV7_119.lean)
-- `algebra`: [`formal/KUOS/Architecture/QiC60FreeGroupV7_115.lean`](https://github.com/itakura-hidetoshi/KuuOS/blob/2be4523dc20b701c59fc2c9a76a47bca92fb9982/formal/KUOS/Architecture/QiC60FreeGroupV7_115.lean)
-- `algebra`: [`formal/KUOS/Architecture/QiWuxingCyclicGroupPathsV3_1.lean`](https://github.com/itakura-hidetoshi/KuuOS/blob/2be4523dc20b701c59fc2c9a76a47bca92fb9982/formal/KUOS/Architecture/QiWuxingCyclicGroupPathsV3_1.lean)
-- `algebraic-geometry`: [`formal/KUOS/DependentOriginationC60KuuWitnessedGrothendieckSourceEquivalenceV5_288.lean`](https://github.com/itakura-hidetoshi/KuuOS/blob/2be4523dc20b701c59fc2c9a76a47bca92fb9982/formal/KUOS/DependentOriginationC60KuuWitnessedGrothendieckSourceEquivalenceV5_288.lean)
-- `algebraic-geometry`: [`formal/KUOS/DependentOriginationC60KuuWitnessedOverlapPathGrothendieckV5_278.lean`](https://github.com/itakura-hidetoshi/KuuOS/blob/2be4523dc20b701c59fc2c9a76a47bca92fb9982/formal/KUOS/DependentOriginationC60KuuWitnessedOverlapPathGrothendieckV5_278.lean)
-- `algebraic-geometry`: [`formal/KUOS/DependentOriginationC60PhysicalEdgeGrothendieckV5_224.lean`](https://github.com/itakura-hidetoshi/KuuOS/blob/2be4523dc20b701c59fc2c9a76a47bca92fb9982/formal/KUOS/DependentOriginationC60PhysicalEdgeGrothendieckV5_224.lean)
-- `analysis`: [`formal/KUOS/DependentOriginationCantorForwardHolderV4_36.lean`](https://github.com/itakura-hidetoshi/KuuOS/blob/2be4523dc20b701c59fc2c9a76a47bca92fb9982/formal/KUOS/DependentOriginationCantorForwardHolderV4_36.lean)
-- `analysis`: [`formal/KUOS/DependentOriginationCantorInverseHolderV4_37.lean`](https://github.com/itakura-hidetoshi/KuuOS/blob/2be4523dc20b701c59fc2c9a76a47bca92fb9982/formal/KUOS/DependentOriginationCantorInverseHolderV4_37.lean)
-- `analysis`: [`formal/KUOS/OpenHorizon/MemoryOSCandidatePairCauchySchwarzRelationalCoherenceEnvelopeV0_46.lean`](https://github.com/itakura-hidetoshi/KuuOS/blob/2be4523dc20b701c59fc2c9a76a47bca92fb9982/formal/KUOS/OpenHorizon/MemoryOSCandidatePairCauchySchwarzRelationalCoherenceEnvelopeV0_46.lean)
-- `category-theory`: [`formal/KUOS/Architecture/QiC60GenuineUnitPathCategoryV6_88.lean`](https://github.com/itakura-hidetoshi/KuuOS/blob/2be4523dc20b701c59fc2c9a76a47bca92fb9982/formal/KUOS/Architecture/QiC60GenuineUnitPathCategoryV6_88.lean)
-- `category-theory`: [`formal/KUOS/Architecture/QiC60KanV7_123.lean`](https://github.com/itakura-hidetoshi/KuuOS/blob/2be4523dc20b701c59fc2c9a76a47bca92fb9982/formal/KUOS/Architecture/QiC60KanV7_123.lean)
-- `category-theory`: [`formal/KUOS/Architecture/QiC60KanV7_124.lean`](https://github.com/itakura-hidetoshi/KuuOS/blob/2be4523dc20b701c59fc2c9a76a47bca92fb9982/formal/KUOS/Architecture/QiC60KanV7_124.lean)
-- `combinatorics`: [`formal/KUOS/Architecture/QiC60AtomicIncidenceV7_80.lean`](https://github.com/itakura-hidetoshi/KuuOS/blob/2be4523dc20b701c59fc2c9a76a47bca92fb9982/formal/KUOS/Architecture/QiC60AtomicIncidenceV7_80.lean)
-- `combinatorics`: [`formal/KUOS/Architecture/QiC60FinitePathIncidenceV7_00.lean`](https://github.com/itakura-hidetoshi/KuuOS/blob/2be4523dc20b701c59fc2c9a76a47bca92fb9982/formal/KUOS/Architecture/QiC60FinitePathIncidenceV7_00.lean)
-- `combinatorics`: [`formal/KUOS/Architecture/QiC60FiveIncidenceBarrierV7_65.lean`](https://github.com/itakura-hidetoshi/KuuOS/blob/2be4523dc20b701c59fc2c9a76a47bca92fb9982/formal/KUOS/Architecture/QiC60FiveIncidenceBarrierV7_65.lean)
-- `computer-science-verification`: [`formal/KUOS/DependentOriginationCoherentBiadjunctionActualLiftCompressionV5_124.lean`](https://github.com/itakura-hidetoshi/KuuOS/blob/2be4523dc20b701c59fc2c9a76a47bca92fb9982/formal/KUOS/DependentOriginationCoherentBiadjunctionActualLiftCompressionV5_124.lean)
-- `computer-science-verification`: [`formal/KUOS/DependentOriginationCoherentBiadjunctionComparisonCompressionFunctorV5_124.lean`](https://github.com/itakura-hidetoshi/KuuOS/blob/2be4523dc20b701c59fc2c9a76a47bca92fb9982/formal/KUOS/DependentOriginationCoherentBiadjunctionComparisonCompressionFunctorV5_124.lean)
-- `computer-science-verification`: [`formal/KUOS/PlanOS/NextCycleBasisCompilerAdapterV0_3.lean`](https://github.com/itakura-hidetoshi/KuuOS/blob/2be4523dc20b701c59fc2c9a76a47bca92fb9982/formal/KUOS/PlanOS/NextCycleBasisCompilerAdapterV0_3.lean)
+- `algebra`: [`formal/KUOS/Architecture/QiC60FiveTwoGroupV7_119.lean`](https://github.com/itakura-hidetoshi/KuuOS/blob/a8258f4db1fa67279aa55582452b71e6770dc15c/formal/KUOS/Architecture/QiC60FiveTwoGroupV7_119.lean)
+- `algebra`: [`formal/KUOS/Architecture/QiC60FreeGroupV7_115.lean`](https://github.com/itakura-hidetoshi/KuuOS/blob/a8258f4db1fa67279aa55582452b71e6770dc15c/formal/KUOS/Architecture/QiC60FreeGroupV7_115.lean)
+- `algebra`: [`formal/KUOS/Architecture/QiWuxingCyclicGroupPathsV3_1.lean`](https://github.com/itakura-hidetoshi/KuuOS/blob/a8258f4db1fa67279aa55582452b71e6770dc15c/formal/KUOS/Architecture/QiWuxingCyclicGroupPathsV3_1.lean)
+- `algebraic-geometry`: [`formal/KUOS/DependentOriginationC60KuuWitnessedGrothendieckSourceEquivalenceV5_288.lean`](https://github.com/itakura-hidetoshi/KuuOS/blob/a8258f4db1fa67279aa55582452b71e6770dc15c/formal/KUOS/DependentOriginationC60KuuWitnessedGrothendieckSourceEquivalenceV5_288.lean)
+- `algebraic-geometry`: [`formal/KUOS/DependentOriginationC60KuuWitnessedOverlapPathGrothendieckV5_278.lean`](https://github.com/itakura-hidetoshi/KuuOS/blob/a8258f4db1fa67279aa55582452b71e6770dc15c/formal/KUOS/DependentOriginationC60KuuWitnessedOverlapPathGrothendieckV5_278.lean)
+- `algebraic-geometry`: [`formal/KUOS/DependentOriginationC60PhysicalEdgeGrothendieckV5_224.lean`](https://github.com/itakura-hidetoshi/KuuOS/blob/a8258f4db1fa67279aa55582452b71e6770dc15c/formal/KUOS/DependentOriginationC60PhysicalEdgeGrothendieckV5_224.lean)
+- `analysis`: [`formal/KUOS/DependentOriginationCantorForwardHolderV4_36.lean`](https://github.com/itakura-hidetoshi/KuuOS/blob/a8258f4db1fa67279aa55582452b71e6770dc15c/formal/KUOS/DependentOriginationCantorForwardHolderV4_36.lean)
+- `analysis`: [`formal/KUOS/DependentOriginationCantorInverseHolderV4_37.lean`](https://github.com/itakura-hidetoshi/KuuOS/blob/a8258f4db1fa67279aa55582452b71e6770dc15c/formal/KUOS/DependentOriginationCantorInverseHolderV4_37.lean)
+- `analysis`: [`formal/KUOS/OpenHorizon/MemoryOSCandidatePairCauchySchwarzRelationalCoherenceEnvelopeV0_46.lean`](https://github.com/itakura-hidetoshi/KuuOS/blob/a8258f4db1fa67279aa55582452b71e6770dc15c/formal/KUOS/OpenHorizon/MemoryOSCandidatePairCauchySchwarzRelationalCoherenceEnvelopeV0_46.lean)
+- `category-theory`: [`formal/KUOS/Architecture/QiC60GenuineUnitPathCategoryV6_88.lean`](https://github.com/itakura-hidetoshi/KuuOS/blob/a8258f4db1fa67279aa55582452b71e6770dc15c/formal/KUOS/Architecture/QiC60GenuineUnitPathCategoryV6_88.lean)
+- `category-theory`: [`formal/KUOS/Architecture/QiC60KanV7_123.lean`](https://github.com/itakura-hidetoshi/KuuOS/blob/a8258f4db1fa67279aa55582452b71e6770dc15c/formal/KUOS/Architecture/QiC60KanV7_123.lean)
+- `category-theory`: [`formal/KUOS/Architecture/QiC60KanV7_124.lean`](https://github.com/itakura-hidetoshi/KuuOS/blob/a8258f4db1fa67279aa55582452b71e6770dc15c/formal/KUOS/Architecture/QiC60KanV7_124.lean)
+- `combinatorics`: [`formal/KUOS/Architecture/QiC60AtomicIncidenceV7_80.lean`](https://github.com/itakura-hidetoshi/KuuOS/blob/a8258f4db1fa67279aa55582452b71e6770dc15c/formal/KUOS/Architecture/QiC60AtomicIncidenceV7_80.lean)
+- `combinatorics`: [`formal/KUOS/Architecture/QiC60FinitePathIncidenceV7_00.lean`](https://github.com/itakura-hidetoshi/KuuOS/blob/a8258f4db1fa67279aa55582452b71e6770dc15c/formal/KUOS/Architecture/QiC60FinitePathIncidenceV7_00.lean)
+- `combinatorics`: [`formal/KUOS/Architecture/QiC60FiveIncidenceBarrierV7_65.lean`](https://github.com/itakura-hidetoshi/KuuOS/blob/a8258f4db1fa67279aa55582452b71e6770dc15c/formal/KUOS/Architecture/QiC60FiveIncidenceBarrierV7_65.lean)
+- `computer-science-verification`: [`formal/KUOS/DependentOriginationCoherentBiadjunctionActualLiftCompressionV5_124.lean`](https://github.com/itakura-hidetoshi/KuuOS/blob/a8258f4db1fa67279aa55582452b71e6770dc15c/formal/KUOS/DependentOriginationCoherentBiadjunctionActualLiftCompressionV5_124.lean)
+- `computer-science-verification`: [`formal/KUOS/DependentOriginationCoherentBiadjunctionComparisonCompressionFunctorV5_124.lean`](https://github.com/itakura-hidetoshi/KuuOS/blob/a8258f4db1fa67279aa55582452b71e6770dc15c/formal/KUOS/DependentOriginationCoherentBiadjunctionComparisonCompressionFunctorV5_124.lean)
+- `computer-science-verification`: [`formal/KUOS/PlanOS/NextCycleBasisCompilerAdapterV0_3.lean`](https://github.com/itakura-hidetoshi/KuuOS/blob/a8258f4db1fa67279aa55582452b71e6770dc15c/formal/KUOS/PlanOS/NextCycleBasisCompilerAdapterV0_3.lean)

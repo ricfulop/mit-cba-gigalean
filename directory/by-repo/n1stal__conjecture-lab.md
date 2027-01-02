@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `898b1685ca8593d959494a791358cb6f3202bf50`
 - **Formal Proof Files:** `4,912` (out of `12,727` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/n1stal__conjecture-lab.jsonl.gz` (51.9 KB)
-- **Upstream Git Size:** `188.52 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2027-01-02T01:11:47Z`
+- **Upstream Git Size:** `188.53 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2027-01-02T01:21:37Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (10 entries) — An outcome-equality Bell facet attaining the no-signalling bound in quantum theory.
 
 ## Agent Commands

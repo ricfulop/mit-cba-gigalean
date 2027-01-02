@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `585965d071748bb2b472401203e72bc8a054d199`
 - **Formal Proof Files:** `23,275` (out of `27,816` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Mira-Cult__math.jsonl.gz` (231.2 KB)
-- **Upstream Git Size:** `204.96 MB` | **Stars:** `23` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T21:44:47Z`
+- **Upstream Git Size:** `213.74 MB` | **Stars:** `23` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T01:40:12Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

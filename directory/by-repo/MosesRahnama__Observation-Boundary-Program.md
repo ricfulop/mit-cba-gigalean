@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/MosesRahnama/Observation-Boundary-Program
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `528076d429b35708a0c96cd0ba26a3481d65e653`
+- **Pinned Commit (`main`):** `6c42e9359c4a083a118a412ae52f5b0b901337ce`
 - **Formal Proof Files:** `1,896` (out of `3,821` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/MosesRahnama__Observation-Boundary-Program.jsonl.gz` (26.7 KB)
-- **Upstream Git Size:** `23.08 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.22.0-rc4` | **Last Pushed:** `2027-01-02T01:04:03Z`
+- **Upstream Git Size:** `23.31 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.22.0-rc4` | **Last Pushed:** `2027-01-02T05:22:11Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -60,21 +60,21 @@ python3 scripts/gigalean.py fetch MosesRahnama/Observation-Boundary-Program --de
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`ObservationBoundary/Test/ObservationAlgebraRecoveryReach.lean`](https://github.com/MosesRahnama/Observation-Boundary-Program/blob/528076d429b35708a0c96cd0ba26a3481d65e653/ObservationBoundary/Test/ObservationAlgebraRecoveryReach.lean)
-- `algebra`: [`ObservationBoundary/Test/OrientationClosureFreePolynomialTerminationReach.lean`](https://github.com/MosesRahnama/Observation-Boundary-Program/blob/528076d429b35708a0c96cd0ba26a3481d65e653/ObservationBoundary/Test/OrientationClosureFreePolynomialTerminationReach.lean)
-- `algebra`: [`ObservationBoundary/Test/OrientationClosurePolynomialOrientationDecisionReach.lean`](https://github.com/MosesRahnama/Observation-Boundary-Program/blob/528076d429b35708a0c96cd0ba26a3481d65e653/ObservationBoundary/Test/OrientationClosurePolynomialOrientationDecisionReach.lean)
-- `algebraic-geometry`: [`ObservationBoundary/Test/ConstructionConfessionModuliReach.lean`](https://github.com/MosesRahnama/Observation-Boundary-Program/blob/528076d429b35708a0c96cd0ba26a3481d65e653/ObservationBoundary/Test/ConstructionConfessionModuliReach.lean)
-- `analysis`: [`ObservationBoundary/Test/BoundaryOperatorLCELP4CBoundaryReach.lean`](https://github.com/MosesRahnama/Observation-Boundary-Program/blob/528076d429b35708a0c96cd0ba26a3481d65e653/ObservationBoundary/Test/BoundaryOperatorLCELP4CBoundaryReach.lean)
-- `analysis`: [`ObservationBoundary/Test/BoundaryOperatorLicensedQuotientFactorizationReach.lean`](https://github.com/MosesRahnama/Observation-Boundary-Program/blob/528076d429b35708a0c96cd0ba26a3481d65e653/ObservationBoundary/Test/BoundaryOperatorLicensedQuotientFactorizationReach.lean)
-- `analysis`: [`ObservationBoundary/Test/BoundaryOperatorLicensedQuotientReach.lean`](https://github.com/MosesRahnama/Observation-Boundary-Program/blob/528076d429b35708a0c96cd0ba26a3481d65e653/ObservationBoundary/Test/BoundaryOperatorLicensedQuotientReach.lean)
-- `category-theory`: [`ObservationBoundary/Test/DistinctionFunctorFactorizationReach.lean`](https://github.com/MosesRahnama/Observation-Boundary-Program/blob/528076d429b35708a0c96cd0ba26a3481d65e653/ObservationBoundary/Test/DistinctionFunctorFactorizationReach.lean)
-- `combinatorics`: [`ObservationBoundary/Test/ConfusabilityGraphReach.lean`](https://github.com/MosesRahnama/Observation-Boundary-Program/blob/528076d429b35708a0c96cd0ba26a3481d65e653/ObservationBoundary/Test/ConfusabilityGraphReach.lean)
-- `combinatorics`: [`ObservationBoundary/Test/LicenseLatticeReach.lean`](https://github.com/MosesRahnama/Observation-Boundary-Program/blob/528076d429b35708a0c96cd0ba26a3481d65e653/ObservationBoundary/Test/LicenseLatticeReach.lean)
-- `combinatorics`: [`ObservationBoundary/Test/MutualDuplicationFiniteSchemaGraphSearchReach.lean`](https://github.com/MosesRahnama/Observation-Boundary-Program/blob/528076d429b35708a0c96cd0ba26a3481d65e653/ObservationBoundary/Test/MutualDuplicationFiniteSchemaGraphSearchReach.lean)
-- `formalized-papers-general`: [`ObservationBoundary.lean`](https://github.com/MosesRahnama/Observation-Boundary-Program/blob/528076d429b35708a0c96cd0ba26a3481d65e653/ObservationBoundary.lean)
-- `formalized-papers-general`: [`ObservationBoundary/OrientationBoundaryAPI.lean`](https://github.com/MosesRahnama/Observation-Boundary-Program/blob/528076d429b35708a0c96cd0ba26a3481d65e653/ObservationBoundary/OrientationBoundaryAPI.lean)
-- `formalized-papers-general`: [`ObservationBoundary/PrimitiveSchemaAPI.lean`](https://github.com/MosesRahnama/Observation-Boundary-Program/blob/528076d429b35708a0c96cd0ba26a3481d65e653/ObservationBoundary/PrimitiveSchemaAPI.lean)
-- `geometry-topology`: [`ObservationBoundary/Test/OrientationClosureSeparableSlopesAffineStrataReach.lean`](https://github.com/MosesRahnama/Observation-Boundary-Program/blob/528076d429b35708a0c96cd0ba26a3481d65e653/ObservationBoundary/Test/OrientationClosureSeparableSlopesAffineStrataReach.lean)
-- `information-game-theory`: [`ObservationBoundary/Test/ExecutableResolvingChannelReach.lean`](https://github.com/MosesRahnama/Observation-Boundary-Program/blob/528076d429b35708a0c96cd0ba26a3481d65e653/ObservationBoundary/Test/ExecutableResolvingChannelReach.lean)
-- `information-game-theory`: [`ObservationBoundary/Test/FiberEntropyBoundReach.lean`](https://github.com/MosesRahnama/Observation-Boundary-Program/blob/528076d429b35708a0c96cd0ba26a3481d65e653/ObservationBoundary/Test/FiberEntropyBoundReach.lean)
-- `information-game-theory`: [`ObservationBoundary/Test/JointTargetCapacityReach.lean`](https://github.com/MosesRahnama/Observation-Boundary-Program/blob/528076d429b35708a0c96cd0ba26a3481d65e653/ObservationBoundary/Test/JointTargetCapacityReach.lean)
+- `algebra`: [`ObservationBoundary/Test/ObservationAlgebraRecoveryReach.lean`](https://github.com/MosesRahnama/Observation-Boundary-Program/blob/6c42e9359c4a083a118a412ae52f5b0b901337ce/ObservationBoundary/Test/ObservationAlgebraRecoveryReach.lean)
+- `algebra`: [`ObservationBoundary/Test/OrientationClosureFreePolynomialTerminationReach.lean`](https://github.com/MosesRahnama/Observation-Boundary-Program/blob/6c42e9359c4a083a118a412ae52f5b0b901337ce/ObservationBoundary/Test/OrientationClosureFreePolynomialTerminationReach.lean)
+- `algebra`: [`ObservationBoundary/Test/OrientationClosurePolynomialOrientationDecisionReach.lean`](https://github.com/MosesRahnama/Observation-Boundary-Program/blob/6c42e9359c4a083a118a412ae52f5b0b901337ce/ObservationBoundary/Test/OrientationClosurePolynomialOrientationDecisionReach.lean)
+- `algebraic-geometry`: [`ObservationBoundary/Test/ConstructionConfessionModuliReach.lean`](https://github.com/MosesRahnama/Observation-Boundary-Program/blob/6c42e9359c4a083a118a412ae52f5b0b901337ce/ObservationBoundary/Test/ConstructionConfessionModuliReach.lean)
+- `analysis`: [`ObservationBoundary/Test/BoundaryOperatorLCELP4CBoundaryReach.lean`](https://github.com/MosesRahnama/Observation-Boundary-Program/blob/6c42e9359c4a083a118a412ae52f5b0b901337ce/ObservationBoundary/Test/BoundaryOperatorLCELP4CBoundaryReach.lean)
+- `analysis`: [`ObservationBoundary/Test/BoundaryOperatorLicensedQuotientFactorizationReach.lean`](https://github.com/MosesRahnama/Observation-Boundary-Program/blob/6c42e9359c4a083a118a412ae52f5b0b901337ce/ObservationBoundary/Test/BoundaryOperatorLicensedQuotientFactorizationReach.lean)
+- `analysis`: [`ObservationBoundary/Test/BoundaryOperatorLicensedQuotientReach.lean`](https://github.com/MosesRahnama/Observation-Boundary-Program/blob/6c42e9359c4a083a118a412ae52f5b0b901337ce/ObservationBoundary/Test/BoundaryOperatorLicensedQuotientReach.lean)
+- `category-theory`: [`ObservationBoundary/Test/DistinctionFunctorFactorizationReach.lean`](https://github.com/MosesRahnama/Observation-Boundary-Program/blob/6c42e9359c4a083a118a412ae52f5b0b901337ce/ObservationBoundary/Test/DistinctionFunctorFactorizationReach.lean)
+- `combinatorics`: [`ObservationBoundary/Test/ConfusabilityGraphReach.lean`](https://github.com/MosesRahnama/Observation-Boundary-Program/blob/6c42e9359c4a083a118a412ae52f5b0b901337ce/ObservationBoundary/Test/ConfusabilityGraphReach.lean)
+- `combinatorics`: [`ObservationBoundary/Test/LicenseLatticeReach.lean`](https://github.com/MosesRahnama/Observation-Boundary-Program/blob/6c42e9359c4a083a118a412ae52f5b0b901337ce/ObservationBoundary/Test/LicenseLatticeReach.lean)
+- `combinatorics`: [`ObservationBoundary/Test/MutualDuplicationFiniteSchemaGraphSearchReach.lean`](https://github.com/MosesRahnama/Observation-Boundary-Program/blob/6c42e9359c4a083a118a412ae52f5b0b901337ce/ObservationBoundary/Test/MutualDuplicationFiniteSchemaGraphSearchReach.lean)
+- `formalized-papers-general`: [`ObservationBoundary.lean`](https://github.com/MosesRahnama/Observation-Boundary-Program/blob/6c42e9359c4a083a118a412ae52f5b0b901337ce/ObservationBoundary.lean)
+- `formalized-papers-general`: [`ObservationBoundary/OrientationBoundaryAPI.lean`](https://github.com/MosesRahnama/Observation-Boundary-Program/blob/6c42e9359c4a083a118a412ae52f5b0b901337ce/ObservationBoundary/OrientationBoundaryAPI.lean)
+- `formalized-papers-general`: [`ObservationBoundary/PrimitiveSchemaAPI.lean`](https://github.com/MosesRahnama/Observation-Boundary-Program/blob/6c42e9359c4a083a118a412ae52f5b0b901337ce/ObservationBoundary/PrimitiveSchemaAPI.lean)
+- `geometry-topology`: [`ObservationBoundary/Test/OrientationClosureSeparableSlopesAffineStrataReach.lean`](https://github.com/MosesRahnama/Observation-Boundary-Program/blob/6c42e9359c4a083a118a412ae52f5b0b901337ce/ObservationBoundary/Test/OrientationClosureSeparableSlopesAffineStrataReach.lean)
+- `information-game-theory`: [`ObservationBoundary/Test/ExecutableResolvingChannelReach.lean`](https://github.com/MosesRahnama/Observation-Boundary-Program/blob/6c42e9359c4a083a118a412ae52f5b0b901337ce/ObservationBoundary/Test/ExecutableResolvingChannelReach.lean)
+- `information-game-theory`: [`ObservationBoundary/Test/FiberEntropyBoundReach.lean`](https://github.com/MosesRahnama/Observation-Boundary-Program/blob/6c42e9359c4a083a118a412ae52f5b0b901337ce/ObservationBoundary/Test/FiberEntropyBoundReach.lean)
+- `information-game-theory`: [`ObservationBoundary/Test/JointTargetCapacityReach.lean`](https://github.com/MosesRahnama/Observation-Boundary-Program/blob/6c42e9359c4a083a118a412ae52f5b0b901337ce/ObservationBoundary/Test/JointTargetCapacityReach.lean)

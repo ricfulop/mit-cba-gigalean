@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/taco-jpg/p196-algorithm
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c23a604e1681114887a1b192820270823d82e19f`
-- **Formal Proof Files:** `18,562` (out of `196,606` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/taco-jpg__p196-algorithm.jsonl.gz` (235.3 KB)
-- **Upstream Git Size:** `43.06 GB` | **Stars:** `4` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2027-01-02T01:17:37Z`
+- **Pinned Commit (`main`):** `3f3a52be1f683805746338a5301eebdafcbe0fb9`
+- **Formal Proof Files:** `19,049` (out of `202,665` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/taco-jpg__p196-algorithm.jsonl.gz` (243.0 KB)
+- **Upstream Git Size:** `43.28 GB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2027-01-02T06:03:45Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,29 +18,31 @@ python3 scripts/gigalean.py fetch taco-jpg/p196-algorithm --dest .cache/checkout
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 10,415 |
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 7,448 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 10,880 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 7,460 |
 | [`algebra`](../by-domain/algebra.md) | 594 |
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 30 |
+| [`number-theory`](../by-domain/number-theory.md) | 32 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 32 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 29 |
-| [`number-theory`](../by-domain/number-theory.md) | 27 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 12 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 5 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 3 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 2 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `research` | 10,407 |
-| `tactics-meta-infrastructure` | `lean` | 7,448 |
+| `formalized-papers-general` | `research` | 10,872 |
+| `tactics-meta-infrastructure` | `lean` | 7,460 |
 | `algebra` | `research` | 590 |
-| `theoretical-physics-quantum-gravity` | `research` | 30 |
+| `theoretical-physics-quantum-gravity` | `research` | 32 |
+| `number-theory` | `research` | 31 |
 | `optimization-numerical` | `research` | 29 |
-| `number-theory` | `research` | 26 |
 | `geometry-topology` | `research` | 12 |
 | `hardware-circuits-zk` | `research` | 5 |
 | `formalized-papers-general` | `source` | 5 |
 | `algebra` | `source` | 4 |
+| `tensors-ml-gpu` | `research` | 3 |
 | `formalized-papers-general` | `P196` | 2 |
 | `combinatorics` | `research` | 2 |
 | `number-theory` | `P196` | 1 |
@@ -48,21 +50,21 @@ python3 scripts/gigalean.py fetch taco-jpg/p196-algorithm --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`research/checkpoints/494839-five-return-nine-r13-four-author/sources/P196/W20ScalarT240/Terminal5TenThreeNineR13FourAlgebra.lean`](https://github.com/taco-jpg/p196-algorithm/blob/c23a604e1681114887a1b192820270823d82e19f/research/checkpoints/494839-five-return-nine-r13-four-author/sources/P196/W20ScalarT240/Terminal5TenThreeNineR13FourAlgebra.lean)
-- `algebra`: [`research/checkpoints/494839-five-seventh-column-refined/Terminal69FiveSeventhColumnRefinedAlgebra.lean`](https://github.com/taco-jpg/p196-algorithm/blob/c23a604e1681114887a1b192820270823d82e19f/research/checkpoints/494839-five-seventh-column-refined/Terminal69FiveSeventhColumnRefinedAlgebra.lean)
-- `algebra`: [`research/checkpoints/494839-native46-cp441/source/P196/W20ScalarT240/Terminal73SixteenClosedAlgebra.lean`](https://github.com/taco-jpg/p196-algorithm/blob/c23a604e1681114887a1b192820270823d82e19f/research/checkpoints/494839-native46-cp441/source/P196/W20ScalarT240/Terminal73SixteenClosedAlgebra.lean)
-- `combinatorics`: [`research/checkpoints/ffba-left-tail-verified52/root361-port-results156/repairs/SubsetFibrePrefixMatching.lean`](https://github.com/taco-jpg/p196-algorithm/blob/c23a604e1681114887a1b192820270823d82e19f/research/checkpoints/ffba-left-tail-verified52/root361-port-results156/repairs/SubsetFibrePrefixMatching.lean)
-- `combinatorics`: [`research/checkpoints/original196-history-closure-fibre-prefix-three-source-minimal4-artifact-only/sources/P196/OriginalCountObserver/SubsetFibrePrefixMatching.lean`](https://github.com/taco-jpg/p196-algorithm/blob/c23a604e1681114887a1b192820270823d82e19f/research/checkpoints/original196-history-closure-fibre-prefix-three-source-minimal4-artifact-only/sources/P196/OriginalCountObserver/SubsetFibrePrefixMatching.lean)
-- `formalized-papers-general`: [`P196/OriginalCountObserver/StageThirtyThreeWords.lean`](https://github.com/taco-jpg/p196-algorithm/blob/c23a604e1681114887a1b192820270823d82e19f/P196/OriginalCountObserver/StageThirtyThreeWords.lean)
-- `formalized-papers-general`: [`P196/OriginalCountObserver/ThirdModElevenAliasExclusion.lean`](https://github.com/taco-jpg/p196-algorithm/blob/c23a604e1681114887a1b192820270823d82e19f/P196/OriginalCountObserver/ThirdModElevenAliasExclusion.lean)
-- `formalized-papers-general`: [`historical/REJECTED_SOURCE.lean`](https://github.com/taco-jpg/p196-algorithm/blob/c23a604e1681114887a1b192820270823d82e19f/historical/REJECTED_SOURCE.lean)
-- `geometry-topology`: [`research/checkpoints/494839-affine-artifact-restoration1/original/restored_originals/P196/Agent102AffineScalar/Agent102RunDefs.lean`](https://github.com/taco-jpg/p196-algorithm/blob/c23a604e1681114887a1b192820270823d82e19f/research/checkpoints/494839-affine-artifact-restoration1/original/restored_originals/P196/Agent102AffineScalar/Agent102RunDefs.lean)
-- `geometry-topology`: [`research/checkpoints/494839-affine-artifact-restoration1/original/restored_originals/P196/MovingCorridorFlux/Core.lean`](https://github.com/taco-jpg/p196-algorithm/blob/c23a604e1681114887a1b192820270823d82e19f/research/checkpoints/494839-affine-artifact-restoration1/original/restored_originals/P196/MovingCorridorFlux/Core.lean)
-- `geometry-topology`: [`research/checkpoints/494839-affine-artifact-restoration1/original/restored_originals/P196/PaperAffineRuns/Sums.lean`](https://github.com/taco-jpg/p196-algorithm/blob/c23a604e1681114887a1b192820270823d82e19f/research/checkpoints/494839-affine-artifact-restoration1/original/restored_originals/P196/PaperAffineRuns/Sums.lean)
-- `hardware-circuits-zk`: [`research/checkpoints/2fda-native-symbolic/checkpoint162_local074_preparation/a124-head18-lookup/source/P196/Actual196A124HeadEighteenLookup.lean`](https://github.com/taco-jpg/p196-algorithm/blob/c23a604e1681114887a1b192820270823d82e19f/research/checkpoints/2fda-native-symbolic/checkpoint162_local074_preparation/a124-head18-lookup/source/P196/Actual196A124HeadEighteenLookup.lean)
-- `hardware-circuits-zk`: [`research/checkpoints/direct196-5c8c/root102/research/154small_supplier_lookup/source.lean`](https://github.com/taco-jpg/p196-algorithm/blob/c23a604e1681114887a1b192820270823d82e19f/research/checkpoints/direct196-5c8c/root102/research/154small_supplier_lookup/source.lean)
-- `hardware-circuits-zk`: [`research/checkpoints/direct196-5c8c/root212/bounded-lookup/full.lean`](https://github.com/taco-jpg/p196-algorithm/blob/c23a604e1681114887a1b192820270823d82e19f/research/checkpoints/direct196-5c8c/root212/bounded-lookup/full.lean)
-- `number-theory`: [`P196/OriginalArithmeticGuard/GrowingCollarNineContinuation.lean`](https://github.com/taco-jpg/p196-algorithm/blob/c23a604e1681114887a1b192820270823d82e19f/P196/OriginalArithmeticGuard/GrowingCollarNineContinuation.lean)
-- `number-theory`: [`research/checkpoints/494839-affine-artifact-restoration1/original/restored_originals/P196/Agent102AffineScalar/Agent102AffineArithmetic.lean`](https://github.com/taco-jpg/p196-algorithm/blob/c23a604e1681114887a1b192820270823d82e19f/research/checkpoints/494839-affine-artifact-restoration1/original/restored_originals/P196/Agent102AffineScalar/Agent102AffineArithmetic.lean)
-- `number-theory`: [`research/checkpoints/494839-odd-first-edge/source/P196/OriginalArithmeticGuard/OddNearFullFirstEdge.lean`](https://github.com/taco-jpg/p196-algorithm/blob/c23a604e1681114887a1b192820270823d82e19f/research/checkpoints/494839-odd-first-edge/source/P196/OriginalArithmeticGuard/OddNearFullFirstEdge.lean)
-- `optimization-numerical`: [`research/checkpoints/494839-contact-descent/IMPORTED_PUBLIC_TYPES.lean`](https://github.com/taco-jpg/p196-algorithm/blob/c23a604e1681114887a1b192820270823d82e19f/research/checkpoints/494839-contact-descent/IMPORTED_PUBLIC_TYPES.lean)
+- `algebra`: [`research/checkpoints/494839-five-return-nine-r13-four-author/sources/P196/W20ScalarT240/Terminal5TenThreeNineR13FourAlgebra.lean`](https://github.com/taco-jpg/p196-algorithm/blob/3f3a52be1f683805746338a5301eebdafcbe0fb9/research/checkpoints/494839-five-return-nine-r13-four-author/sources/P196/W20ScalarT240/Terminal5TenThreeNineR13FourAlgebra.lean)
+- `algebra`: [`research/checkpoints/494839-five-seventh-column-refined/Terminal69FiveSeventhColumnRefinedAlgebra.lean`](https://github.com/taco-jpg/p196-algorithm/blob/3f3a52be1f683805746338a5301eebdafcbe0fb9/research/checkpoints/494839-five-seventh-column-refined/Terminal69FiveSeventhColumnRefinedAlgebra.lean)
+- `algebra`: [`research/checkpoints/494839-native46-cp441/source/P196/W20ScalarT240/Terminal73SixteenClosedAlgebra.lean`](https://github.com/taco-jpg/p196-algorithm/blob/3f3a52be1f683805746338a5301eebdafcbe0fb9/research/checkpoints/494839-native46-cp441/source/P196/W20ScalarT240/Terminal73SixteenClosedAlgebra.lean)
+- `combinatorics`: [`research/checkpoints/ffba-left-tail-verified52/root361-port-results156/repairs/SubsetFibrePrefixMatching.lean`](https://github.com/taco-jpg/p196-algorithm/blob/3f3a52be1f683805746338a5301eebdafcbe0fb9/research/checkpoints/ffba-left-tail-verified52/root361-port-results156/repairs/SubsetFibrePrefixMatching.lean)
+- `combinatorics`: [`research/checkpoints/original196-history-closure-fibre-prefix-three-source-minimal4-artifact-only/sources/P196/OriginalCountObserver/SubsetFibrePrefixMatching.lean`](https://github.com/taco-jpg/p196-algorithm/blob/3f3a52be1f683805746338a5301eebdafcbe0fb9/research/checkpoints/original196-history-closure-fibre-prefix-three-source-minimal4-artifact-only/sources/P196/OriginalCountObserver/SubsetFibrePrefixMatching.lean)
+- `formalized-papers-general`: [`P196/OriginalCountObserver/StageThirtyThreeWords.lean`](https://github.com/taco-jpg/p196-algorithm/blob/3f3a52be1f683805746338a5301eebdafcbe0fb9/P196/OriginalCountObserver/StageThirtyThreeWords.lean)
+- `formalized-papers-general`: [`P196/OriginalCountObserver/ThirdModElevenAliasExclusion.lean`](https://github.com/taco-jpg/p196-algorithm/blob/3f3a52be1f683805746338a5301eebdafcbe0fb9/P196/OriginalCountObserver/ThirdModElevenAliasExclusion.lean)
+- `formalized-papers-general`: [`historical/REJECTED_SOURCE.lean`](https://github.com/taco-jpg/p196-algorithm/blob/3f3a52be1f683805746338a5301eebdafcbe0fb9/historical/REJECTED_SOURCE.lean)
+- `geometry-topology`: [`research/checkpoints/494839-affine-artifact-restoration1/original/restored_originals/P196/Agent102AffineScalar/Agent102RunDefs.lean`](https://github.com/taco-jpg/p196-algorithm/blob/3f3a52be1f683805746338a5301eebdafcbe0fb9/research/checkpoints/494839-affine-artifact-restoration1/original/restored_originals/P196/Agent102AffineScalar/Agent102RunDefs.lean)
+- `geometry-topology`: [`research/checkpoints/494839-affine-artifact-restoration1/original/restored_originals/P196/MovingCorridorFlux/Core.lean`](https://github.com/taco-jpg/p196-algorithm/blob/3f3a52be1f683805746338a5301eebdafcbe0fb9/research/checkpoints/494839-affine-artifact-restoration1/original/restored_originals/P196/MovingCorridorFlux/Core.lean)
+- `geometry-topology`: [`research/checkpoints/494839-affine-artifact-restoration1/original/restored_originals/P196/PaperAffineRuns/Sums.lean`](https://github.com/taco-jpg/p196-algorithm/blob/3f3a52be1f683805746338a5301eebdafcbe0fb9/research/checkpoints/494839-affine-artifact-restoration1/original/restored_originals/P196/PaperAffineRuns/Sums.lean)
+- `hardware-circuits-zk`: [`research/checkpoints/2fda-native-symbolic/checkpoint162_local074_preparation/a124-head18-lookup/source/P196/Actual196A124HeadEighteenLookup.lean`](https://github.com/taco-jpg/p196-algorithm/blob/3f3a52be1f683805746338a5301eebdafcbe0fb9/research/checkpoints/2fda-native-symbolic/checkpoint162_local074_preparation/a124-head18-lookup/source/P196/Actual196A124HeadEighteenLookup.lean)
+- `hardware-circuits-zk`: [`research/checkpoints/direct196-5c8c/root102/research/154small_supplier_lookup/source.lean`](https://github.com/taco-jpg/p196-algorithm/blob/3f3a52be1f683805746338a5301eebdafcbe0fb9/research/checkpoints/direct196-5c8c/root102/research/154small_supplier_lookup/source.lean)
+- `hardware-circuits-zk`: [`research/checkpoints/direct196-5c8c/root212/bounded-lookup/full.lean`](https://github.com/taco-jpg/p196-algorithm/blob/3f3a52be1f683805746338a5301eebdafcbe0fb9/research/checkpoints/direct196-5c8c/root212/bounded-lookup/full.lean)
+- `number-theory`: [`P196/OriginalArithmeticGuard/GrowingCollarNineContinuation.lean`](https://github.com/taco-jpg/p196-algorithm/blob/3f3a52be1f683805746338a5301eebdafcbe0fb9/P196/OriginalArithmeticGuard/GrowingCollarNineContinuation.lean)
+- `number-theory`: [`research/checkpoints/494839-affine-artifact-restoration1/original/restored_originals/P196/Agent102AffineScalar/Agent102AffineArithmetic.lean`](https://github.com/taco-jpg/p196-algorithm/blob/3f3a52be1f683805746338a5301eebdafcbe0fb9/research/checkpoints/494839-affine-artifact-restoration1/original/restored_originals/P196/Agent102AffineScalar/Agent102AffineArithmetic.lean)
+- `number-theory`: [`research/checkpoints/494839-odd-first-edge/source/P196/OriginalArithmeticGuard/OddNearFullFirstEdge.lean`](https://github.com/taco-jpg/p196-algorithm/blob/3f3a52be1f683805746338a5301eebdafcbe0fb9/research/checkpoints/494839-odd-first-edge/source/P196/OriginalArithmeticGuard/OddNearFullFirstEdge.lean)
+- `optimization-numerical`: [`research/checkpoints/494839-contact-descent/IMPORTED_PUBLIC_TYPES.lean`](https://github.com/taco-jpg/p196-algorithm/blob/3f3a52be1f683805746338a5301eebdafcbe0fb9/research/checkpoints/494839-contact-descent/IMPORTED_PUBLIC_TYPES.lean)

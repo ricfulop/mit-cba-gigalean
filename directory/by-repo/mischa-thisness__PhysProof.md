@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mischa-thisness/PhysProof
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c80d251510ef1316997db9f8266e3eeb0aa29d08`
-- **Formal Proof Files:** `17,860` (out of `18,075` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/mischa-thisness__PhysProof.jsonl.gz` (231.5 KB)
-- **Upstream Git Size:** `131.56 MB` | **Stars:** `2` | **License:** `CC0-1.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-02T01:11:20Z`
+- **Pinned Commit (`main`):** `90de6405601c5717e3fb417d909177d0f6cf4fde`
+- **Formal Proof Files:** `17,866` (out of `18,084` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/mischa-thisness__PhysProof.jsonl.gz` (231.6 KB)
+- **Upstream Git Size:** `128.06 MB` | **Stars:** `2` | **License:** `CC0-1.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-02T05:53:22Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch mischa-thisness/PhysProof --dest .cache/checko
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 13,066 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 13,072 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 1,160 |
 | [`analysis`](../by-domain/analysis.md) | 701 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 682 |
@@ -43,7 +43,7 @@ python3 scripts/gigalean.py fetch mischa-thisness/PhysProof --dest .cache/checko
 | Domain | Subarea | Files |
 |---|---|---:|
 | `theoretical-physics-quantum-gravity` | `vendor` | 11,612 |
-| `theoretical-physics-quantum-gravity` | `PhysProof` | 1,453 |
+| `theoretical-physics-quantum-gravity` | `PhysProof` | 1,459 |
 | `probability-statistics` | `vendor` | 1,134 |
 | `linear-representation` | `vendor` | 624 |
 | `algebra` | `vendor` | 542 |
@@ -65,21 +65,21 @@ python3 scripts/gigalean.py fetch mischa-thisness/PhysProof --dest .cache/checko
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`PhysProof/Algebra/LieGroup/CompactSimple.lean`](https://github.com/mischa-thisness/PhysProof/blob/c80d251510ef1316997db9f8266e3eeb0aa29d08/PhysProof/Algebra/LieGroup/CompactSimple.lean)
-- `algebra`: [`PhysProof/Algebra/LieGroup/DynkinRootSystems.lean`](https://github.com/mischa-thisness/PhysProof/blob/c80d251510ef1316997db9f8266e3eeb0aa29d08/PhysProof/Algebra/LieGroup/DynkinRootSystems.lean)
-- `algebra`: [`PhysProof/Algebra/LieGroup/E8CartanGeometry.lean`](https://github.com/mischa-thisness/PhysProof/blob/c80d251510ef1316997db9f8266e3eeb0aa29d08/PhysProof/Algebra/LieGroup/E8CartanGeometry.lean)
-- `algebraic-geometry`: [`PhysProof/Foundations/Metatheory/SheafOfSorries.lean`](https://github.com/mischa-thisness/PhysProof/blob/c80d251510ef1316997db9f8266e3eeb0aa29d08/PhysProof/Foundations/Metatheory/SheafOfSorries.lean)
-- `algebraic-geometry`: [`PhysProof/Foundations/Metatheory/SheafOfSorriesFalsifier.lean`](https://github.com/mischa-thisness/PhysProof/blob/c80d251510ef1316997db9f8266e3eeb0aa29d08/PhysProof/Foundations/Metatheory/SheafOfSorriesFalsifier.lean)
-- `algebraic-geometry`: [`vendor/openai-math/OAI/Analysis/KadisonSimilarity/Derivation/GrothendieckMatrix.lean`](https://github.com/mischa-thisness/PhysProof/blob/c80d251510ef1316997db9f8266e3eeb0aa29d08/vendor/openai-math/OAI/Analysis/KadisonSimilarity/Derivation/GrothendieckMatrix.lean)
-- `analysis`: [`PhysProof/Analysis/CStarAlgebra/ExtendedTraceIdealTransport.lean`](https://github.com/mischa-thisness/PhysProof/blob/c80d251510ef1316997db9f8266e3eeb0aa29d08/PhysProof/Analysis/CStarAlgebra/ExtendedTraceIdealTransport.lean)
-- `analysis`: [`PhysProof/Analysis/CStarAlgebra/FourExponentialDecomposition.lean`](https://github.com/mischa-thisness/PhysProof/blob/c80d251510ef1316997db9f8266e3eeb0aa29d08/PhysProof/Analysis/CStarAlgebra/FourExponentialDecomposition.lean)
-- `analysis`: [`PhysProof/Analysis/CStarAlgebra/StrongExponentialApproximation.lean`](https://github.com/mischa-thisness/PhysProof/blob/c80d251510ef1316997db9f8266e3eeb0aa29d08/PhysProof/Analysis/CStarAlgebra/StrongExponentialApproximation.lean)
-- `category-theory`: [`PhysProof/CategoryTheory/CechSetCohomology.lean`](https://github.com/mischa-thisness/PhysProof/blob/c80d251510ef1316997db9f8266e3eeb0aa29d08/PhysProof/CategoryTheory/CechSetCohomology.lean)
-- `category-theory`: [`PhysProof/CategoryTheory/CechSetCohomologyTriviality.lean`](https://github.com/mischa-thisness/PhysProof/blob/c80d251510ef1316997db9f8266e3eeb0aa29d08/PhysProof/CategoryTheory/CechSetCohomologyTriviality.lean)
-- `category-theory`: [`PhysProof/ThirdParty/DeepMind/AQFTDHR/CategoryEquiv.lean`](https://github.com/mischa-thisness/PhysProof/blob/c80d251510ef1316997db9f8266e3eeb0aa29d08/PhysProof/ThirdParty/DeepMind/AQFTDHR/CategoryEquiv.lean)
-- `combinatorics`: [`PhysProof/Combinatorics/MoserSpindle.lean`](https://github.com/mischa-thisness/PhysProof/blob/c80d251510ef1316997db9f8266e3eeb0aa29d08/PhysProof/Combinatorics/MoserSpindle.lean)
-- `combinatorics`: [`PhysProof/Combinatorics/PlaneColoring/Assembly.lean`](https://github.com/mischa-thisness/PhysProof/blob/c80d251510ef1316997db9f8266e3eeb0aa29d08/PhysProof/Combinatorics/PlaneColoring/Assembly.lean)
-- `combinatorics`: [`PhysProof/Combinatorics/PlaneColoring/Basic.lean`](https://github.com/mischa-thisness/PhysProof/blob/c80d251510ef1316997db9f8266e3eeb0aa29d08/PhysProof/Combinatorics/PlaneColoring/Basic.lean)
-- `computer-science-verification`: [`PhysProof/Foundations/CellularAutomata.lean`](https://github.com/mischa-thisness/PhysProof/blob/c80d251510ef1316997db9f8266e3eeb0aa29d08/PhysProof/Foundations/CellularAutomata.lean)
-- `computer-science-verification`: [`PhysProof/Foundations/Cognition/SuperTuring.lean`](https://github.com/mischa-thisness/PhysProof/blob/c80d251510ef1316997db9f8266e3eeb0aa29d08/PhysProof/Foundations/Cognition/SuperTuring.lean)
-- `computer-science-verification`: [`PhysProof/Foundations/Complexity/BoundedVerificationAsymmetry.lean`](https://github.com/mischa-thisness/PhysProof/blob/c80d251510ef1316997db9f8266e3eeb0aa29d08/PhysProof/Foundations/Complexity/BoundedVerificationAsymmetry.lean)
+- `algebra`: [`PhysProof/Algebra/LieGroup/CompactSimple.lean`](https://github.com/mischa-thisness/PhysProof/blob/90de6405601c5717e3fb417d909177d0f6cf4fde/PhysProof/Algebra/LieGroup/CompactSimple.lean)
+- `algebra`: [`PhysProof/Algebra/LieGroup/DynkinRootSystems.lean`](https://github.com/mischa-thisness/PhysProof/blob/90de6405601c5717e3fb417d909177d0f6cf4fde/PhysProof/Algebra/LieGroup/DynkinRootSystems.lean)
+- `algebra`: [`PhysProof/Algebra/LieGroup/E8CartanGeometry.lean`](https://github.com/mischa-thisness/PhysProof/blob/90de6405601c5717e3fb417d909177d0f6cf4fde/PhysProof/Algebra/LieGroup/E8CartanGeometry.lean)
+- `algebraic-geometry`: [`PhysProof/Foundations/Metatheory/SheafOfSorries.lean`](https://github.com/mischa-thisness/PhysProof/blob/90de6405601c5717e3fb417d909177d0f6cf4fde/PhysProof/Foundations/Metatheory/SheafOfSorries.lean)
+- `algebraic-geometry`: [`PhysProof/Foundations/Metatheory/SheafOfSorriesFalsifier.lean`](https://github.com/mischa-thisness/PhysProof/blob/90de6405601c5717e3fb417d909177d0f6cf4fde/PhysProof/Foundations/Metatheory/SheafOfSorriesFalsifier.lean)
+- `algebraic-geometry`: [`vendor/openai-math/OAI/Analysis/KadisonSimilarity/Derivation/GrothendieckMatrix.lean`](https://github.com/mischa-thisness/PhysProof/blob/90de6405601c5717e3fb417d909177d0f6cf4fde/vendor/openai-math/OAI/Analysis/KadisonSimilarity/Derivation/GrothendieckMatrix.lean)
+- `analysis`: [`PhysProof/Analysis/CStarAlgebra/ExtendedTraceIdealTransport.lean`](https://github.com/mischa-thisness/PhysProof/blob/90de6405601c5717e3fb417d909177d0f6cf4fde/PhysProof/Analysis/CStarAlgebra/ExtendedTraceIdealTransport.lean)
+- `analysis`: [`PhysProof/Analysis/CStarAlgebra/FourExponentialDecomposition.lean`](https://github.com/mischa-thisness/PhysProof/blob/90de6405601c5717e3fb417d909177d0f6cf4fde/PhysProof/Analysis/CStarAlgebra/FourExponentialDecomposition.lean)
+- `analysis`: [`PhysProof/Analysis/CStarAlgebra/StrongExponentialApproximation.lean`](https://github.com/mischa-thisness/PhysProof/blob/90de6405601c5717e3fb417d909177d0f6cf4fde/PhysProof/Analysis/CStarAlgebra/StrongExponentialApproximation.lean)
+- `category-theory`: [`PhysProof/CategoryTheory/CechSetCohomology.lean`](https://github.com/mischa-thisness/PhysProof/blob/90de6405601c5717e3fb417d909177d0f6cf4fde/PhysProof/CategoryTheory/CechSetCohomology.lean)
+- `category-theory`: [`PhysProof/CategoryTheory/CechSetCohomologyTriviality.lean`](https://github.com/mischa-thisness/PhysProof/blob/90de6405601c5717e3fb417d909177d0f6cf4fde/PhysProof/CategoryTheory/CechSetCohomologyTriviality.lean)
+- `category-theory`: [`PhysProof/ThirdParty/DeepMind/AQFTDHR/CategoryEquiv.lean`](https://github.com/mischa-thisness/PhysProof/blob/90de6405601c5717e3fb417d909177d0f6cf4fde/PhysProof/ThirdParty/DeepMind/AQFTDHR/CategoryEquiv.lean)
+- `combinatorics`: [`PhysProof/Combinatorics/MoserSpindle.lean`](https://github.com/mischa-thisness/PhysProof/blob/90de6405601c5717e3fb417d909177d0f6cf4fde/PhysProof/Combinatorics/MoserSpindle.lean)
+- `combinatorics`: [`PhysProof/Combinatorics/PlaneColoring/Assembly.lean`](https://github.com/mischa-thisness/PhysProof/blob/90de6405601c5717e3fb417d909177d0f6cf4fde/PhysProof/Combinatorics/PlaneColoring/Assembly.lean)
+- `combinatorics`: [`PhysProof/Combinatorics/PlaneColoring/Basic.lean`](https://github.com/mischa-thisness/PhysProof/blob/90de6405601c5717e3fb417d909177d0f6cf4fde/PhysProof/Combinatorics/PlaneColoring/Basic.lean)
+- `computer-science-verification`: [`PhysProof/Foundations/CellularAutomata.lean`](https://github.com/mischa-thisness/PhysProof/blob/90de6405601c5717e3fb417d909177d0f6cf4fde/PhysProof/Foundations/CellularAutomata.lean)
+- `computer-science-verification`: [`PhysProof/Foundations/Cognition/SuperTuring.lean`](https://github.com/mischa-thisness/PhysProof/blob/90de6405601c5717e3fb417d909177d0f6cf4fde/PhysProof/Foundations/Cognition/SuperTuring.lean)
+- `computer-science-verification`: [`PhysProof/Foundations/Complexity/BoundedVerificationAsymmetry.lean`](https://github.com/mischa-thisness/PhysProof/blob/90de6405601c5717e3fb417d909177d0f6cf4fde/PhysProof/Foundations/Complexity/BoundedVerificationAsymmetry.lean)

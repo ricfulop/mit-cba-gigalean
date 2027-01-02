@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `2ac93651e8c854c8ac21228b40822bacd6dd6821`
 - **Formal Proof Files:** `38,203` (out of `79,937` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/shalunov__math__part01.jsonl.gz`, `index/repos/shalunov__math__part02.jsonl.gz` (469.2 KB)
-- **Upstream Git Size:** `309.24 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `309.24 MB` | **Stars:** `4` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-01T19:10:19Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (4 entries) — No generic parametrized planar embedding of the pseudo-arc.
 

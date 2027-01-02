@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `844` (out of `860` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/shaikidris__fermat-prime-rank-palomar.jsonl.gz` (11.2 KB)
 - **Upstream Git Size:** `1.15 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-14T18:12:43Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-30T14:59:50Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Fermat's ceil(l^2/64)-wide search on l-bit semiprimes has critical prime-rank separation sqrt(p)/(sqrt(2) log 2) and lim.
 
 ## Agent Commands

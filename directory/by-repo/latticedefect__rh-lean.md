@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/latticedefect/unified-field-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d73f1510cc299b48974f35e383a895b88b427119`
-- **Formal Proof Files:** `138,424` (out of `160,820` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `026f01088a3fbdc3d2905cc3fe8fc66a73b24bcd`
+- **Formal Proof Files:** `138,500` (out of `160,905` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/latticedefect__rh-lean__part01.jsonl.gz`, `index/repos/latticedefect__rh-lean__part02.jsonl.gz`, `index/repos/latticedefect__rh-lean__part03.jsonl.gz`, `index/repos/latticedefect__rh-lean__part04.jsonl.gz`, `index/repos/latticedefect__rh-lean__part05.jsonl.gz`, `index/repos/latticedefect__rh-lean__part06.jsonl.gz` (1.69 MB)
-- **Upstream Git Size:** `1.81 GB` | **Stars:** `6` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-02T01:10:53Z`
+- **Upstream Git Size:** `1.81 GB` | **Stars:** `7` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-02T06:04:09Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -18,23 +18,23 @@ python3 scripts/gigalean.py fetch latticedefect/rh-lean --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 71,803 |
-| [`number-theory`](../by-domain/number-theory.md) | 22,157 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 71,854 |
+| [`number-theory`](../by-domain/number-theory.md) | 22,167 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 9,444 |
 | [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 8,836 |
-| [`algebra`](../by-domain/algebra.md) | 5,347 |
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 3,733 |
-| [`geometry-topology`](../by-domain/geometry-topology.md) | 3,684 |
-| [`combinatorics`](../by-domain/combinatorics.md) | 2,698 |
+| [`algebra`](../by-domain/algebra.md) | 5,349 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 3,735 |
+| [`geometry-topology`](../by-domain/geometry-topology.md) | 3,685 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 2,700 |
 | [`analysis`](../by-domain/analysis.md) | 2,682 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 2,174 |
 | [`category-theory`](../by-domain/category-theory.md) | 1,669 |
-| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 1,598 |
+| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 1,599 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 939 |
 | [`langlands-automorphic`](../by-domain/langlands-automorphic.md) | 717 |
+| [`measure-dynamics`](../by-domain/measure-dynamics.md) | 269 |
 | [`information-game-theory`](../by-domain/information-game-theory.md) | 266 |
-| [`measure-dynamics`](../by-domain/measure-dynamics.md) | 263 |
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 244 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 245 |
 | [`quantum-computation-info`](../by-domain/quantum-computation-info.md) | 140 |
 | [`logic-foundations`](../by-domain/logic-foundations.md) | 30 |
 
@@ -43,10 +43,10 @@ python3 scripts/gigalean.py fetch latticedefect/rh-lean --dest .cache/checkouts
 |---|---|---:|
 | `tensors-ml-gpu` | `Ports` | 35,787 |
 | `tensors-ml-gpu` | `intake` | 21,531 |
-| `number-theory` | `Vendor` | 9,387 |
+| `number-theory` | `Vendor` | 9,397 |
 | `algebraic-geometry` | `Ports` | 7,626 |
 | `number-theory` | `intake` | 5,821 |
-| `tensors-ml-gpu` | `Vendor` | 5,733 |
+| `tensors-ml-gpu` | `Vendor` | 5,784 |
 | `number-theory` | `Ports` | 5,655 |
 | `hardware-circuits-zk` | `Ports` | 4,697 |
 | `hardware-circuits-zk` | `intake` | 4,677 |
@@ -64,21 +64,21 @@ python3 scripts/gigalean.py fetch latticedefect/rh-lean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Definitions/Def_QuaternionAlgebra_ClassSetHecke.lean`](https://github.com/latticedefect/rh-lean/blob/d73f1510cc299b48974f35e383a895b88b427119/Definitions/Def_QuaternionAlgebra_ClassSetHecke.lean)
-- `algebra`: [`Definitions/Def_QuaternionAlgebra_Order.lean`](https://github.com/latticedefect/rh-lean/blob/d73f1510cc299b48974f35e383a895b88b427119/Definitions/Def_QuaternionAlgebra_Order.lean)
-- `algebra`: [`Definitions/Def_QuaternionAlgebra_ReducedNorm.lean`](https://github.com/latticedefect/rh-lean/blob/d73f1510cc299b48974f35e383a895b88b427119/Definitions/Def_QuaternionAlgebra_ReducedNorm.lean)
-- `algebraic-geometry`: [`Definitions/Def_U64_AlgebraicCurve_Divisor_correspondence_single.lean`](https://github.com/latticedefect/rh-lean/blob/d73f1510cc299b48974f35e383a895b88b427119/Definitions/Def_U64_AlgebraicCurve_Divisor_correspondence_single.lean)
-- `algebraic-geometry`: [`Ports/AlpogeRow0b/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/CompletedLStripBounds.lean`](https://github.com/latticedefect/rh-lean/blob/d73f1510cc299b48974f35e383a895b88b427119/Ports/AlpogeRow0b/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/CompletedLStripBounds.lean)
-- `algebraic-geometry`: [`Ports/AlpogeRow0b/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/CuspLatticeAnyLevel.lean`](https://github.com/latticedefect/rh-lean/blob/d73f1510cc299b48974f35e383a895b88b427119/Ports/AlpogeRow0b/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/CuspLatticeAnyLevel.lean)
-- `analysis`: [`Definitions/Def_RH_Hardy.lean`](https://github.com/latticedefect/rh-lean/blob/d73f1510cc299b48974f35e383a895b88b427119/Definitions/Def_RH_Hardy.lean)
-- `analysis`: [`Definitions/Def_RH_HilbertPolya_LemmaA.lean`](https://github.com/latticedefect/rh-lean/blob/d73f1510cc299b48974f35e383a895b88b427119/Definitions/Def_RH_HilbertPolya_LemmaA.lean)
-- `analysis`: [`Definitions/Def_RH_HilbertPolya_Tower.lean`](https://github.com/latticedefect/rh-lean/blob/d73f1510cc299b48974f35e383a895b88b427119/Definitions/Def_RH_HilbertPolya_Tower.lean)
-- `category-theory`: [`Ports/AlpogeRow0b/Formalism/LocalToGlobal/Columns/AbelianHostFieldConditions.lean`](https://github.com/latticedefect/rh-lean/blob/d73f1510cc299b48974f35e383a895b88b427119/Ports/AlpogeRow0b/Formalism/LocalToGlobal/Columns/AbelianHostFieldConditions.lean)
-- `category-theory`: [`Ports/AlpogeRow0b/Formalism/SharpRestriction/Divisibility/AbelianOpenPart/KaSmallNonpos.lean`](https://github.com/latticedefect/rh-lean/blob/d73f1510cc299b48974f35e383a895b88b427119/Ports/AlpogeRow0b/Formalism/SharpRestriction/Divisibility/AbelianOpenPart/KaSmallNonpos.lean)
-- `category-theory`: [`Ports/AxiomWeil/StacksCore/Algebra/Category/Grp/AB.lean`](https://github.com/latticedefect/rh-lean/blob/d73f1510cc299b48974f35e383a895b88b427119/Ports/AxiomWeil/StacksCore/Algebra/Category/Grp/AB.lean)
-- `combinatorics`: [`Definitions/Def_RH_DoorsMisc_SpecGraphExamples.lean`](https://github.com/latticedefect/rh-lean/blob/d73f1510cc299b48974f35e383a895b88b427119/Definitions/Def_RH_DoorsMisc_SpecGraphExamples.lean)
-- `combinatorics`: [`Definitions/Def_RH_Lattice_BrandtGolden.lean`](https://github.com/latticedefect/rh-lean/blob/d73f1510cc299b48974f35e383a895b88b427119/Definitions/Def_RH_Lattice_BrandtGolden.lean)
-- `combinatorics`: [`Definitions/Def_RH_Lattice_CoxeterFrobenius.lean`](https://github.com/latticedefect/rh-lean/blob/d73f1510cc299b48974f35e383a895b88b427119/Definitions/Def_RH_Lattice_CoxeterFrobenius.lean)
-- `computer-science-verification`: [`Ports/AlpogeRow0b/Development/AbelianVarietyTheory/Definitions/Foundations/IsSatVecUOfIsSphericalU.lean`](https://github.com/latticedefect/rh-lean/blob/d73f1510cc299b48974f35e383a895b88b427119/Ports/AlpogeRow0b/Development/AbelianVarietyTheory/Definitions/Foundations/IsSatVecUOfIsSphericalU.lean)
-- `computer-science-verification`: [`Ports/AlpogeRow0b/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/HasSatAtConstOne.lean`](https://github.com/latticedefect/rh-lean/blob/d73f1510cc299b48974f35e383a895b88b427119/Ports/AlpogeRow0b/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/HasSatAtConstOne.lean)
-- `computer-science-verification`: [`Ports/AlpogeRow0b/Formalism/GradedWeylDivisibility/FockSpaceTableaux/DualWeylSat.lean`](https://github.com/latticedefect/rh-lean/blob/d73f1510cc299b48974f35e383a895b88b427119/Ports/AlpogeRow0b/Formalism/GradedWeylDivisibility/FockSpaceTableaux/DualWeylSat.lean)
+- `algebra`: [`Definitions/Def_QuaternionAlgebra_ClassSetHecke.lean`](https://github.com/latticedefect/rh-lean/blob/026f01088a3fbdc3d2905cc3fe8fc66a73b24bcd/Definitions/Def_QuaternionAlgebra_ClassSetHecke.lean)
+- `algebra`: [`Definitions/Def_QuaternionAlgebra_Order.lean`](https://github.com/latticedefect/rh-lean/blob/026f01088a3fbdc3d2905cc3fe8fc66a73b24bcd/Definitions/Def_QuaternionAlgebra_Order.lean)
+- `algebra`: [`Definitions/Def_QuaternionAlgebra_ReducedNorm.lean`](https://github.com/latticedefect/rh-lean/blob/026f01088a3fbdc3d2905cc3fe8fc66a73b24bcd/Definitions/Def_QuaternionAlgebra_ReducedNorm.lean)
+- `algebraic-geometry`: [`Definitions/Def_U64_AlgebraicCurve_Divisor_correspondence_single.lean`](https://github.com/latticedefect/rh-lean/blob/026f01088a3fbdc3d2905cc3fe8fc66a73b24bcd/Definitions/Def_U64_AlgebraicCurve_Divisor_correspondence_single.lean)
+- `algebraic-geometry`: [`Ports/AlpogeRow0b/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/CompletedLStripBounds.lean`](https://github.com/latticedefect/rh-lean/blob/026f01088a3fbdc3d2905cc3fe8fc66a73b24bcd/Ports/AlpogeRow0b/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/CompletedLStripBounds.lean)
+- `algebraic-geometry`: [`Ports/AlpogeRow0b/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/CuspLatticeAnyLevel.lean`](https://github.com/latticedefect/rh-lean/blob/026f01088a3fbdc3d2905cc3fe8fc66a73b24bcd/Ports/AlpogeRow0b/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/CuspLatticeAnyLevel.lean)
+- `analysis`: [`Definitions/Def_RH_Hardy.lean`](https://github.com/latticedefect/rh-lean/blob/026f01088a3fbdc3d2905cc3fe8fc66a73b24bcd/Definitions/Def_RH_Hardy.lean)
+- `analysis`: [`Definitions/Def_RH_HilbertPolya_LemmaA.lean`](https://github.com/latticedefect/rh-lean/blob/026f01088a3fbdc3d2905cc3fe8fc66a73b24bcd/Definitions/Def_RH_HilbertPolya_LemmaA.lean)
+- `analysis`: [`Definitions/Def_RH_HilbertPolya_Tower.lean`](https://github.com/latticedefect/rh-lean/blob/026f01088a3fbdc3d2905cc3fe8fc66a73b24bcd/Definitions/Def_RH_HilbertPolya_Tower.lean)
+- `category-theory`: [`Ports/AlpogeRow0b/Formalism/LocalToGlobal/Columns/AbelianHostFieldConditions.lean`](https://github.com/latticedefect/rh-lean/blob/026f01088a3fbdc3d2905cc3fe8fc66a73b24bcd/Ports/AlpogeRow0b/Formalism/LocalToGlobal/Columns/AbelianHostFieldConditions.lean)
+- `category-theory`: [`Ports/AlpogeRow0b/Formalism/SharpRestriction/Divisibility/AbelianOpenPart/KaSmallNonpos.lean`](https://github.com/latticedefect/rh-lean/blob/026f01088a3fbdc3d2905cc3fe8fc66a73b24bcd/Ports/AlpogeRow0b/Formalism/SharpRestriction/Divisibility/AbelianOpenPart/KaSmallNonpos.lean)
+- `category-theory`: [`Ports/AxiomWeil/StacksCore/Algebra/Category/Grp/AB.lean`](https://github.com/latticedefect/rh-lean/blob/026f01088a3fbdc3d2905cc3fe8fc66a73b24bcd/Ports/AxiomWeil/StacksCore/Algebra/Category/Grp/AB.lean)
+- `combinatorics`: [`Definitions/Def_RH_DoorsMisc_SpecGraphExamples.lean`](https://github.com/latticedefect/rh-lean/blob/026f01088a3fbdc3d2905cc3fe8fc66a73b24bcd/Definitions/Def_RH_DoorsMisc_SpecGraphExamples.lean)
+- `combinatorics`: [`Definitions/Def_RH_Lattice_BrandtGolden.lean`](https://github.com/latticedefect/rh-lean/blob/026f01088a3fbdc3d2905cc3fe8fc66a73b24bcd/Definitions/Def_RH_Lattice_BrandtGolden.lean)
+- `combinatorics`: [`Definitions/Def_RH_Lattice_CoxeterFrobenius.lean`](https://github.com/latticedefect/rh-lean/blob/026f01088a3fbdc3d2905cc3fe8fc66a73b24bcd/Definitions/Def_RH_Lattice_CoxeterFrobenius.lean)
+- `computer-science-verification`: [`Ports/AlpogeRow0b/Development/AbelianVarietyTheory/Definitions/Foundations/IsSatVecUOfIsSphericalU.lean`](https://github.com/latticedefect/rh-lean/blob/026f01088a3fbdc3d2905cc3fe8fc66a73b24bcd/Ports/AlpogeRow0b/Development/AbelianVarietyTheory/Definitions/Foundations/IsSatVecUOfIsSphericalU.lean)
+- `computer-science-verification`: [`Ports/AlpogeRow0b/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/HasSatAtConstOne.lean`](https://github.com/latticedefect/rh-lean/blob/026f01088a3fbdc3d2905cc3fe8fc66a73b24bcd/Ports/AlpogeRow0b/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/HasSatAtConstOne.lean)
+- `computer-science-verification`: [`Ports/AlpogeRow0b/Formalism/GradedWeylDivisibility/FockSpaceTableaux/DualWeylSat.lean`](https://github.com/latticedefect/rh-lean/blob/026f01088a3fbdc3d2905cc3fe8fc66a73b24bcd/Ports/AlpogeRow0b/Formalism/GradedWeylDivisibility/FockSpaceTableaux/DualWeylSat.lean)

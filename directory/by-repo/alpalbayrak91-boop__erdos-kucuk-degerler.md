@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `6da7deb8ecfbd0111fd3fc6de77f4d60a9487b51`
-- **Formal Proof Files:** `465` (out of `2,779` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `9d556674fa53083fcf2e96e78a68c4402542cba0`
+- **Formal Proof Files:** `465` (out of `2,791` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alpalbayrak91-boop__erdos-kucuk-degerler.jsonl.gz` (10.8 KB)
 - **Upstream Git Size:** `390.97 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T05:30:44Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T05:46:41Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -59,21 +59,21 @@ python3 scripts/gigalean.py fetch alpalbayrak91-boop/erdos-kucuk-degerler --dest
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`formal/AugmentedZagrebRingClosureGapSoundness.lean`](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/blob/6da7deb8ecfbd0111fd3fc6de77f4d60a9487b51/formal/AugmentedZagrebRingClosureGapSoundness.lean)
-- `algebra`: [`formal/K3EtpPr1535MagmaLawCounting.lean`](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/blob/6da7deb8ecfbd0111fd3fc6de77f4d60a9487b51/formal/K3EtpPr1535MagmaLawCounting.lean)
-- `algebra`: [`formal/Konu10SddRingClosureUniversal.lean`](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/blob/6da7deb8ecfbd0111fd3fc6de77f4d60a9487b51/formal/Konu10SddRingClosureUniversal.lean)
-- `analysis`: [`formal/IsKesif01CayleyAsymptoticSoundness.lean`](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/blob/6da7deb8ecfbd0111fd3fc6de77f4d60a9487b51/formal/IsKesif01CayleyAsymptoticSoundness.lean)
-- `analysis`: [`formal/Konu10HarmonicRandicRingClosureSoundness.lean`](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/blob/6da7deb8ecfbd0111fd3fc6de77f4d60a9487b51/formal/Konu10HarmonicRandicRingClosureSoundness.lean)
-- `analysis`: [`formal/WeighingMatrixAsymptotic.lean`](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/blob/6da7deb8ecfbd0111fd3fc6de77f4d60a9487b51/formal/WeighingMatrixAsymptotic.lean)
-- `combinatorics`: [`FormalConjectures/ErdosProblems/714.lean`](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/blob/6da7deb8ecfbd0111fd3fc6de77f4d60a9487b51/FormalConjectures/ErdosProblems/714.lean)
-- `combinatorics`: [`FormalConjectures/ErdosProblems/Erdos272TwoStarBosluk123Closure.lean`](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/blob/6da7deb8ecfbd0111fd3fc6de77f4d60a9487b51/FormalConjectures/ErdosProblems/Erdos272TwoStarBosluk123Closure.lean)
-- `combinatorics`: [`FormalConjectures/ErdosProblems/Erdos272TwoStarBosluk3aInteriorClosure.lean`](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/blob/6da7deb8ecfbd0111fd3fc6de77f4d60a9487b51/FormalConjectures/ErdosProblems/Erdos272TwoStarBosluk3aInteriorClosure.lean)
-- `computer-science-verification`: [`formal/SlackEnvelopeAutomatonSoundness.lean`](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/blob/6da7deb8ecfbd0111fd3fc6de77f4d60a9487b51/formal/SlackEnvelopeAutomatonSoundness.lean)
-- `computer-science-verification`: [`formal/TaslakProofGateSpinGlassConsensus.lean`](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/blob/6da7deb8ecfbd0111fd3fc6de77f4d60a9487b51/formal/TaslakProofGateSpinGlassConsensus.lean)
-- `geometry-topology`: [`e643/Erdos643AffinePg24JammingAndKn2Obstruction20261214.lean`](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/blob/6da7deb8ecfbd0111fd3fc6de77f4d60a9487b51/e643/Erdos643AffinePg24JammingAndKn2Obstruction20261214.lean)
-- `geometry-topology`: [`formal/EdgeMetricDimensionSingleChordDichotomy.lean`](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/blob/6da7deb8ecfbd0111fd3fc6de77f4d60a9487b51/formal/EdgeMetricDimensionSingleChordDichotomy.lean)
-- `geometry-topology`: [`formal/Konu10MetricDimBraessUniversal.lean`](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/blob/6da7deb8ecfbd0111fd3fc6de77f4d60a9487b51/formal/Konu10MetricDimBraessUniversal.lean)
-- `information-game-theory`: [`formal/Mta542ReedSolomonExactAndCliqueCounterSoundness.lean`](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/blob/6da7deb8ecfbd0111fd3fc6de77f4d60a9487b51/formal/Mta542ReedSolomonExactAndCliqueCounterSoundness.lean)
-- `information-game-theory`: [`formal/ShannonC7Z5SublatticeAndG35Order40Soundness.lean`](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/blob/6da7deb8ecfbd0111fd3fc6de77f4d60a9487b51/formal/ShannonC7Z5SublatticeAndG35Order40Soundness.lean)
-- `information-game-theory`: [`formal/ShannonDisconnectedSlabDecouplingAndRamsey2VertexKonig20261219.lean`](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/blob/6da7deb8ecfbd0111fd3fc6de77f4d60a9487b51/formal/ShannonDisconnectedSlabDecouplingAndRamsey2VertexKonig20261219.lean)
-- `linear-representation`: [`formal/ButsonHadamardMatrixSolved.lean`](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/blob/6da7deb8ecfbd0111fd3fc6de77f4d60a9487b51/formal/ButsonHadamardMatrixSolved.lean)
+- `algebra`: [`formal/AugmentedZagrebRingClosureGapSoundness.lean`](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/blob/9d556674fa53083fcf2e96e78a68c4402542cba0/formal/AugmentedZagrebRingClosureGapSoundness.lean)
+- `algebra`: [`formal/K3EtpPr1535MagmaLawCounting.lean`](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/blob/9d556674fa53083fcf2e96e78a68c4402542cba0/formal/K3EtpPr1535MagmaLawCounting.lean)
+- `algebra`: [`formal/Konu10SddRingClosureUniversal.lean`](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/blob/9d556674fa53083fcf2e96e78a68c4402542cba0/formal/Konu10SddRingClosureUniversal.lean)
+- `analysis`: [`formal/IsKesif01CayleyAsymptoticSoundness.lean`](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/blob/9d556674fa53083fcf2e96e78a68c4402542cba0/formal/IsKesif01CayleyAsymptoticSoundness.lean)
+- `analysis`: [`formal/Konu10HarmonicRandicRingClosureSoundness.lean`](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/blob/9d556674fa53083fcf2e96e78a68c4402542cba0/formal/Konu10HarmonicRandicRingClosureSoundness.lean)
+- `analysis`: [`formal/WeighingMatrixAsymptotic.lean`](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/blob/9d556674fa53083fcf2e96e78a68c4402542cba0/formal/WeighingMatrixAsymptotic.lean)
+- `combinatorics`: [`FormalConjectures/ErdosProblems/714.lean`](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/blob/9d556674fa53083fcf2e96e78a68c4402542cba0/FormalConjectures/ErdosProblems/714.lean)
+- `combinatorics`: [`FormalConjectures/ErdosProblems/Erdos272TwoStarBosluk123Closure.lean`](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/blob/9d556674fa53083fcf2e96e78a68c4402542cba0/FormalConjectures/ErdosProblems/Erdos272TwoStarBosluk123Closure.lean)
+- `combinatorics`: [`FormalConjectures/ErdosProblems/Erdos272TwoStarBosluk3aInteriorClosure.lean`](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/blob/9d556674fa53083fcf2e96e78a68c4402542cba0/FormalConjectures/ErdosProblems/Erdos272TwoStarBosluk3aInteriorClosure.lean)
+- `computer-science-verification`: [`formal/SlackEnvelopeAutomatonSoundness.lean`](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/blob/9d556674fa53083fcf2e96e78a68c4402542cba0/formal/SlackEnvelopeAutomatonSoundness.lean)
+- `computer-science-verification`: [`formal/TaslakProofGateSpinGlassConsensus.lean`](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/blob/9d556674fa53083fcf2e96e78a68c4402542cba0/formal/TaslakProofGateSpinGlassConsensus.lean)
+- `geometry-topology`: [`e643/Erdos643AffinePg24JammingAndKn2Obstruction20261214.lean`](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/blob/9d556674fa53083fcf2e96e78a68c4402542cba0/e643/Erdos643AffinePg24JammingAndKn2Obstruction20261214.lean)
+- `geometry-topology`: [`formal/EdgeMetricDimensionSingleChordDichotomy.lean`](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/blob/9d556674fa53083fcf2e96e78a68c4402542cba0/formal/EdgeMetricDimensionSingleChordDichotomy.lean)
+- `geometry-topology`: [`formal/Konu10MetricDimBraessUniversal.lean`](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/blob/9d556674fa53083fcf2e96e78a68c4402542cba0/formal/Konu10MetricDimBraessUniversal.lean)
+- `information-game-theory`: [`formal/Mta542ReedSolomonExactAndCliqueCounterSoundness.lean`](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/blob/9d556674fa53083fcf2e96e78a68c4402542cba0/formal/Mta542ReedSolomonExactAndCliqueCounterSoundness.lean)
+- `information-game-theory`: [`formal/ShannonC7Z5SublatticeAndG35Order40Soundness.lean`](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/blob/9d556674fa53083fcf2e96e78a68c4402542cba0/formal/ShannonC7Z5SublatticeAndG35Order40Soundness.lean)
+- `information-game-theory`: [`formal/ShannonDisconnectedSlabDecouplingAndRamsey2VertexKonig20261219.lean`](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/blob/9d556674fa53083fcf2e96e78a68c4402542cba0/formal/ShannonDisconnectedSlabDecouplingAndRamsey2VertexKonig20261219.lean)
+- `linear-representation`: [`formal/ButsonHadamardMatrixSolved.lean`](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/blob/9d556674fa53083fcf2e96e78a68c4402542cba0/formal/ButsonHadamardMatrixSolved.lean)

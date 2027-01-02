@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `fbaaf5b3808f6398186b61e166eeffc649d8f6fa`
 - **Formal Proof Files:** `47,895` (out of `50,007` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Xuanxuan-Zhao__MathGenome__part01.jsonl.gz`, `index/repos/Xuanxuan-Zhao__MathGenome__part02.jsonl.gz` (614.9 KB)
-- **Upstream Git Size:** `326.90 MB` | **Stars:** `7` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `366.34 MB` | **Stars:** `7` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T01:11:42Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

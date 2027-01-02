@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `3,155` (out of `7,964` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sarveshkapre__discoveries.jsonl.gz` (52.8 KB)
 - **Upstream Git Size:** `203.10 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-02T00:01:31Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-02T02:09:34Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (2 entries) — Nested cutoffs for one-round cycle coloring.
 
 ## Agent Commands
