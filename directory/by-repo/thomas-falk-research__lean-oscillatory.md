@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ff842cdbc75cddd82d08de9d20bceeb584955299`
 - **Formal Proof Files:** `430` (out of `6,015` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/thomas-falk-research__lean-oscillatory.jsonl.gz` (4.7 KB)
-- **Upstream Git Size:** `17.19 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-01T15:48:49Z`
+- **Upstream Git Size:** `18.23 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T09:20:38Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c0c083aa0b05d6fcb6915074167ae2320da11570`
 - **Formal Proof Files:** `825` (out of `1,336` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pxwu24__superadditivity-of-classical-communication.jsonl.gz` (10.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `5.45 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-12-15T12:48:33Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

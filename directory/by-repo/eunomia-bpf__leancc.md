@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/eunomia-bpf/leancc
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `74da7f42e333baeaebfc9fce09c18e60ed5c3a3e`
-- **Formal Proof Files:** `553` (out of `1,004` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/eunomia-bpf__leancc.jsonl.gz` (6.6 KB)
-- **Upstream Git Size:** `6.60 MB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T09:05:40Z`
+- **Pinned Commit (`main`):** `e9e15772248db0f284ff46e230a18e0eb2e15b18`
+- **Formal Proof Files:** `566` (out of `1,054` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/eunomia-bpf__leancc.jsonl.gz` (6.7 KB)
+- **Upstream Git Size:** `7.69 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T12:05:05Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch eunomia-bpf/leancc --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 481 |
+| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 494 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 24 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 16 |
 | [`logic-foundations`](../by-domain/logic-foundations.md) | 14 |
@@ -30,8 +30,8 @@ python3 scripts/gigalean.py fetch eunomia-bpf/leancc --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `hardware-circuits-zk` | `solver` | 238 |
-| `hardware-circuits-zk` | `tests` | 197 |
+| `hardware-circuits-zk` | `solver` | 230 |
+| `hardware-circuits-zk` | `tests` | 218 |
 | `hardware-circuits-zk` | `Klean` | 28 |
 | `combinatorics` | `solver` | 16 |
 | `measure-dynamics` | `solver` | 15 |
@@ -53,21 +53,21 @@ python3 scripts/gigalean.py fetch eunomia-bpf/leancc --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`solver/Solver/CallGraph.lean`](https://github.com/eunomia-bpf/leancc/blob/74da7f42e333baeaebfc9fce09c18e60ed5c3a3e/solver/Solver/CallGraph.lean)
-- `combinatorics`: [`solver/Solver/CallGraph/AsmReadOnly.lean`](https://github.com/eunomia-bpf/leancc/blob/74da7f42e333baeaebfc9fce09c18e60ed5c3a3e/solver/Solver/CallGraph/AsmReadOnly.lean)
-- `combinatorics`: [`solver/Solver/CallGraph/Budget.lean`](https://github.com/eunomia-bpf/leancc/blob/74da7f42e333baeaebfc9fce09c18e60ed5c3a3e/solver/Solver/CallGraph/Budget.lean)
-- `computer-science-verification`: [`Klean/Lifecycle/Protocol.lean`](https://github.com/eunomia-bpf/leancc/blob/74da7f42e333baeaebfc9fce09c18e60ed5c3a3e/Klean/Lifecycle/Protocol.lean)
-- `computer-science-verification`: [`solver/Solver/Lifecycle/Protocol.lean`](https://github.com/eunomia-bpf/leancc/blob/74da7f42e333baeaebfc9fce09c18e60ed5c3a3e/solver/Solver/Lifecycle/Protocol.lean)
-- `formalized-papers-general`: [`examples/asm/Check.lean`](https://github.com/eunomia-bpf/leancc/blob/74da7f42e333baeaebfc9fce09c18e60ed5c3a3e/examples/asm/Check.lean)
-- `formalized-papers-general`: [`examples/downstream/Consumer.lean`](https://github.com/eunomia-bpf/leancc/blob/74da7f42e333baeaebfc9fce09c18e60ed5c3a3e/examples/downstream/Consumer.lean)
-- `formalized-papers-general`: [`examples/multi/proofs/Contracts/Add/Specs.lean`](https://github.com/eunomia-bpf/leancc/blob/74da7f42e333baeaebfc9fce09c18e60ed5c3a3e/examples/multi/proofs/Contracts/Add/Specs.lean)
-- `hardware-circuits-zk`: [`.klean/AxiomCheck.lean`](https://github.com/eunomia-bpf/leancc/blob/74da7f42e333baeaebfc9fce09c18e60ed5c3a3e/.klean/AxiomCheck.lean)
-- `hardware-circuits-zk`: [`.klean/Proofs.lean`](https://github.com/eunomia-bpf/leancc/blob/74da7f42e333baeaebfc9fce09c18e60ed5c3a3e/.klean/Proofs.lean)
-- `hardware-circuits-zk`: [`.klean/Specs.lean`](https://github.com/eunomia-bpf/leancc/blob/74da7f42e333baeaebfc9fce09c18e60ed5c3a3e/.klean/Specs.lean)
-- `logic-foundations`: [`solver/Solver/ThirdParty/MoverLogic.lean`](https://github.com/eunomia-bpf/leancc/blob/74da7f42e333baeaebfc9fce09c18e60ed5c3a3e/solver/Solver/ThirdParty/MoverLogic.lean)
-- `logic-foundations`: [`solver/Solver/ThirdParty/MoverLogic/Assembly.lean`](https://github.com/eunomia-bpf/leancc/blob/74da7f42e333baeaebfc9fce09c18e60ed5c3a3e/solver/Solver/ThirdParty/MoverLogic/Assembly.lean)
-- `logic-foundations`: [`solver/Solver/ThirdParty/MoverLogic/Canonical.lean`](https://github.com/eunomia-bpf/leancc/blob/74da7f42e333baeaebfc9fce09c18e60ed5c3a3e/solver/Solver/ThirdParty/MoverLogic/Canonical.lean)
-- `measure-dynamics`: [`EnvSpec/Flow.lean`](https://github.com/eunomia-bpf/leancc/blob/74da7f42e333baeaebfc9fce09c18e60ed5c3a3e/EnvSpec/Flow.lean)
-- `measure-dynamics`: [`EnvSpec/FlowScan.lean`](https://github.com/eunomia-bpf/leancc/blob/74da7f42e333baeaebfc9fce09c18e60ed5c3a3e/EnvSpec/FlowScan.lean)
-- `measure-dynamics`: [`Klean/Flow.lean`](https://github.com/eunomia-bpf/leancc/blob/74da7f42e333baeaebfc9fce09c18e60ed5c3a3e/Klean/Flow.lean)
-- `tactics-meta-infrastructure`: [`Klean/Tactics/BitArith.lean`](https://github.com/eunomia-bpf/leancc/blob/74da7f42e333baeaebfc9fce09c18e60ed5c3a3e/Klean/Tactics/BitArith.lean)
+- `combinatorics`: [`solver/Solver/CallGraph.lean`](https://github.com/eunomia-bpf/leancc/blob/e9e15772248db0f284ff46e230a18e0eb2e15b18/solver/Solver/CallGraph.lean)
+- `combinatorics`: [`solver/Solver/CallGraph/AsmReadOnly.lean`](https://github.com/eunomia-bpf/leancc/blob/e9e15772248db0f284ff46e230a18e0eb2e15b18/solver/Solver/CallGraph/AsmReadOnly.lean)
+- `combinatorics`: [`solver/Solver/CallGraph/Budget.lean`](https://github.com/eunomia-bpf/leancc/blob/e9e15772248db0f284ff46e230a18e0eb2e15b18/solver/Solver/CallGraph/Budget.lean)
+- `computer-science-verification`: [`Klean/Lifecycle/Protocol.lean`](https://github.com/eunomia-bpf/leancc/blob/e9e15772248db0f284ff46e230a18e0eb2e15b18/Klean/Lifecycle/Protocol.lean)
+- `computer-science-verification`: [`solver/Solver/Lifecycle/Protocol.lean`](https://github.com/eunomia-bpf/leancc/blob/e9e15772248db0f284ff46e230a18e0eb2e15b18/solver/Solver/Lifecycle/Protocol.lean)
+- `formalized-papers-general`: [`examples/asm/Check.lean`](https://github.com/eunomia-bpf/leancc/blob/e9e15772248db0f284ff46e230a18e0eb2e15b18/examples/asm/Check.lean)
+- `formalized-papers-general`: [`examples/downstream/Consumer.lean`](https://github.com/eunomia-bpf/leancc/blob/e9e15772248db0f284ff46e230a18e0eb2e15b18/examples/downstream/Consumer.lean)
+- `formalized-papers-general`: [`examples/multi/proofs/Contracts/Add/Specs.lean`](https://github.com/eunomia-bpf/leancc/blob/e9e15772248db0f284ff46e230a18e0eb2e15b18/examples/multi/proofs/Contracts/Add/Specs.lean)
+- `hardware-circuits-zk`: [`.klean/AxiomCheck.lean`](https://github.com/eunomia-bpf/leancc/blob/e9e15772248db0f284ff46e230a18e0eb2e15b18/.klean/AxiomCheck.lean)
+- `hardware-circuits-zk`: [`.klean/Proofs.lean`](https://github.com/eunomia-bpf/leancc/blob/e9e15772248db0f284ff46e230a18e0eb2e15b18/.klean/Proofs.lean)
+- `hardware-circuits-zk`: [`.klean/Specs.lean`](https://github.com/eunomia-bpf/leancc/blob/e9e15772248db0f284ff46e230a18e0eb2e15b18/.klean/Specs.lean)
+- `logic-foundations`: [`solver/Solver/ThirdParty/MoverLogic.lean`](https://github.com/eunomia-bpf/leancc/blob/e9e15772248db0f284ff46e230a18e0eb2e15b18/solver/Solver/ThirdParty/MoverLogic.lean)
+- `logic-foundations`: [`solver/Solver/ThirdParty/MoverLogic/Assembly.lean`](https://github.com/eunomia-bpf/leancc/blob/e9e15772248db0f284ff46e230a18e0eb2e15b18/solver/Solver/ThirdParty/MoverLogic/Assembly.lean)
+- `logic-foundations`: [`solver/Solver/ThirdParty/MoverLogic/Canonical.lean`](https://github.com/eunomia-bpf/leancc/blob/e9e15772248db0f284ff46e230a18e0eb2e15b18/solver/Solver/ThirdParty/MoverLogic/Canonical.lean)
+- `measure-dynamics`: [`EnvSpec/Flow.lean`](https://github.com/eunomia-bpf/leancc/blob/e9e15772248db0f284ff46e230a18e0eb2e15b18/EnvSpec/Flow.lean)
+- `measure-dynamics`: [`EnvSpec/FlowScan.lean`](https://github.com/eunomia-bpf/leancc/blob/e9e15772248db0f284ff46e230a18e0eb2e15b18/EnvSpec/FlowScan.lean)
+- `measure-dynamics`: [`Klean/Flow.lean`](https://github.com/eunomia-bpf/leancc/blob/e9e15772248db0f284ff46e230a18e0eb2e15b18/Klean/Flow.lean)
+- `tactics-meta-infrastructure`: [`Klean/Tactics/BitArith.lean`](https://github.com/eunomia-bpf/leancc/blob/e9e15772248db0f284ff46e230a18e0eb2e15b18/Klean/Tactics/BitArith.lean)

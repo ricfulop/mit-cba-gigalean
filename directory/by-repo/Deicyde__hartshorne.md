@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c91c0c77b7f152f08bcd1b305486dee97f31e974`
 - **Formal Proof Files:** `900` (out of `4,928` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Deicyde__hartshorne.jsonl.gz` (12.4 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `10.07 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-11T00:23:27Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4b6c455234729dd554df5e35058cdd2940fd2c2b`
 - **Formal Proof Files:** `137` (out of `156` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/chen1088__dict_lean.jsonl.gz` (2.6 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.41 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `2026-07-15T18:55:32Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

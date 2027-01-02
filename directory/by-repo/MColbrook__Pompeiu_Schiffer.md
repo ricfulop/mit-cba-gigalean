@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4269119d86b0b76a1ff31a6149faaa8280bf48f6`
 - **Formal Proof Files:** `111,343` (out of `111,438` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/MColbrook__Pompeiu_Schiffer__part01.jsonl.gz`, `index/repos/MColbrook__Pompeiu_Schiffer__part02.jsonl.gz`, `index/repos/MColbrook__Pompeiu_Schiffer__part03.jsonl.gz`, `index/repos/MColbrook__Pompeiu_Schiffer__part04.jsonl.gz`, `index/repos/MColbrook__Pompeiu_Schiffer__part05.jsonl.gz` (725.4 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `327.80 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-21T19:11:27Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

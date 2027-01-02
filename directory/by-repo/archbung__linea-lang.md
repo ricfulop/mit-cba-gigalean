@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `9b00db97716f0b15cdf59016e2b5a6736c34733e53c35342f81e91db0e068a49`
 - **Formal Proof Files:** `447` (out of `606` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/archbung__linea-lang.jsonl.gz` (4.5 KB)
-- **Upstream Git Size:** `2.71 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.71 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T09:03:29Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

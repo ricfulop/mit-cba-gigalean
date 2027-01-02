@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `b3c3159f38c15c86f958f98e97be4e0a12b3f34c`
 - **Formal Proof Files:** `546` (out of `565` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/math-optimization-problems__c10b-complex-grothendieck-constant.jsonl.gz` (4.9 KB)
-- **Upstream Git Size:** `1.14 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `31.91 MB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T08:18:33Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — An Upper Bound for the Complex Grothendieck Constant.
 

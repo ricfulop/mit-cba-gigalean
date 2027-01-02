@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4005d34f249cda25134ac2bddff514e3a068bc1e`
 - **Formal Proof Files:** `421` (out of `1,610` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mepuka__foldlab.jsonl.gz` (5.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `89.43 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-08-31T23:36:35Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

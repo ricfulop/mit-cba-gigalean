@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c66523531ff172d7f41913d94e56921e790a1b47`
 - **Formal Proof Files:** `1,195` (out of `2,127` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Vilin97__homotopy-groups-lean.jsonl.gz` (12.6 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `8.53 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `2026-08-16T01:22:00Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

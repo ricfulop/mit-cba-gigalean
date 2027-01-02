@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `35f152f5f2f430ab0310f008e2108c45aae029a1`
 - **Formal Proof Files:** `580` (out of `607` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/shakkiturtana__Formalised-Paris-Harrington.jsonl.gz` (6.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `994.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `2026-06-19T09:55:41Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

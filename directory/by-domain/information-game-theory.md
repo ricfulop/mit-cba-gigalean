@@ -2,43 +2,43 @@
 
 Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer duality.
 
-- **Total Formal Files:** `64,718`
-- **Contributing Repositories:** `1270`
+- **Total Formal Files:** `65,388`
+- **Contributing Repositories:** `1308`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain information-game-theory`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 6,240 | 116,469 | `97ec02d0` |
-| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 3,991 | 514,770 | `b3ff270b` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 6,306 | 121,169 | `0033e0c8` |
+| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 3,997 | 516,000 | `f13f07fc` |
 | [`crowdsharp/slices`](../by-repo/crowdsharp__slices.md) | 3,155 | 95,637 | `9a9dc14e` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 2,318 | 228,491 | `a41915e0` |
-| [`supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies`](../by-repo/supermaxlol__Lean-verified-equilibrium-existence-for-interest-free-ownership-economies.md) | 2,203 | 2,366 | `33a4da36` |
+| [`supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies`](../by-repo/supermaxlol__Lean-verified-equilibrium-existence-for-interest-free-ownership-economies.md) | 2,203 | 2,366 | `024b7365` |
 | [`h-lu/three-dimensional-stlc-finite-jets`](../by-repo/h-lu__three-dimensional-stlc-finite-jets.md) | 1,842 | 1,973 | `75647264` |
 | [`veryshyjelly/lean4game`](../by-repo/veryshyjelly__lean4game.md) | 1,318 | 1,951 | `b967b672` |
 | [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 1,080 | 83,441 | `27113b69` |
 | [`LeanEconomics/LeanMicroeconomics`](../by-repo/LeanEconomics__LeanMicroeconomics.md) | 1,052 | 3,649 | `8b7adbcb` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 987 | 43,617 | `8391c739` |
-| [`Corrram/leanify`](../by-repo/Corrram__leanify.md) | 951 | 41,675 | `2490fcd3` |
+| [`Corrram/leanify`](../by-repo/Corrram__leanify.md) | 951 | 41,675 | `0a0a2f28` |
 | [`elazarg/GameTheory`](../by-repo/elazarg__GameTheory.md) | 845 | 1,368 | `c797e9bc` |
 | [`deletfsi/c94-online-bin-packing`](../by-repo/deletfsi__c94-online-bin-packing.md) | 842 | 842 | `9f1db7bd` |
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 819 | 337,495 | `aabc7405` |
 | [`anadim/information-theory`](../by-repo/anadim__information-theory.md) | 791 | 847 | `afdd40a1` |
-| [`tomato414941/truth-mines`](../by-repo/tomato414941__truth-mines.md) | 741 | 24,510 | `6ed849ae` |
+| [`tomato414941/truth-mines`](../by-repo/tomato414941__truth-mines.md) | 741 | 24,510 | `706cb39a` |
 | [`mathdiscoveries/run-game-on-the-integers`](../by-repo/mathdiscoveries__run-game-on-the-integers.md) | 730 | 735 | `41272dc3` |
 | [`AxelHu/math-research`](../by-repo/AxelHu__math-research.md) | 672 | 14,287 | `de090d0e` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 623 | 138,702 | `9e00ed6e` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 624 | 138,737 | `c693e13f` |
 | [`tokengr1nder/LevineHatGame`](../by-repo/tokengr1nder__LevineHatGame.md) | 617 | 628 | `5e672526` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `library` | 6,837 |
+| `library` | 6,903 |
 | `formal` | 3,284 |
-| `Game` | 2,382 |
+| `Game` | 2,636 |
 | `CFSG` | 2,329 |
-| `formalization` | 2,160 |
-| `InformationTheory` | 1,733 |
+| `formalization` | 2,161 |
+| `InformationTheory` | 1,745 |
 | `ha` | 1,418 |
 | `games` | 1,309 |
 | `paper:openai-math` | 1,205 |
@@ -46,25 +46,25 @@ Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer 
 | `tests` | 1,138 |
 | `Silmaril` | 993 |
 | `formal-papers` | 987 |
-| `Root` | 929 |
+| `Root` | 957 |
 | `TruthMines` | 741 |
 | `RunGameZ` | 729 |
 | `deletion-channel` | 626 |
 | `Hat720` | 589 |
-| `proofs` | 543 |
+| `proofs` | 549 |
 | `vendor` | 533 |
 
 ## Sample Indexed Modules
 
-- [`facebookresearch/atlas-lean` `library/CSLibExt/Bioinformatics/Motifs/ChaosGameBalls.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Bioinformatics/Motifs/ChaosGameBalls.lean)
-- [`facebookresearch/atlas-lean` `library/CSLibExt/Bioinformatics/Motifs/ChaosGameRepresentation.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Bioinformatics/Motifs/ChaosGameRepresentation.lean)
-- [`facebookresearch/atlas-lean` `library/CSLibExt/Bioinformatics/Motifs/ProteinChaosGame.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Bioinformatics/Motifs/ProteinChaosGame.lean)
-- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/BinaryReedMullerParameters.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Coding/BinaryReedMullerParameters.lean)
-- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/BinaryReedSolomonImage.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Coding/BinaryReedSolomonImage.lean)
-- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/CyclicReedSolomon.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Coding/CyclicReedSolomon.lean)
-- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/FixedVariableReedMullerRate.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Coding/FixedVariableReedMullerRate.lean)
-- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/FoldedReedSolomon.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Coding/FoldedReedSolomon.lean)
-- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/FullLengthReedSolomonDual.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Coding/FullLengthReedSolomonDual.lean)
-- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/GeneralizedReedSolomon.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Coding/GeneralizedReedSolomon.lean)
-- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/GenericReedSolomon.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Coding/GenericReedSolomon.lean)
-- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/HammingSyndromeBitCost.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Coding/HammingSyndromeBitCost.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Bioinformatics/Motifs/ChaosGameBalls.lean`](https://github.com/facebookresearch/atlas-lean/blob/0033e0c834e3ee317535b2ce2e17d9a4b384af64/library/CSLibExt/Bioinformatics/Motifs/ChaosGameBalls.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Bioinformatics/Motifs/ChaosGameRepresentation.lean`](https://github.com/facebookresearch/atlas-lean/blob/0033e0c834e3ee317535b2ce2e17d9a4b384af64/library/CSLibExt/Bioinformatics/Motifs/ChaosGameRepresentation.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Bioinformatics/Motifs/ProteinChaosGame.lean`](https://github.com/facebookresearch/atlas-lean/blob/0033e0c834e3ee317535b2ce2e17d9a4b384af64/library/CSLibExt/Bioinformatics/Motifs/ProteinChaosGame.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/BinaryReedMullerParameters.lean`](https://github.com/facebookresearch/atlas-lean/blob/0033e0c834e3ee317535b2ce2e17d9a4b384af64/library/CSLibExt/Coding/BinaryReedMullerParameters.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/BinaryReedSolomonImage.lean`](https://github.com/facebookresearch/atlas-lean/blob/0033e0c834e3ee317535b2ce2e17d9a4b384af64/library/CSLibExt/Coding/BinaryReedSolomonImage.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/CyclicReedSolomon.lean`](https://github.com/facebookresearch/atlas-lean/blob/0033e0c834e3ee317535b2ce2e17d9a4b384af64/library/CSLibExt/Coding/CyclicReedSolomon.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/FixedVariableReedMullerRate.lean`](https://github.com/facebookresearch/atlas-lean/blob/0033e0c834e3ee317535b2ce2e17d9a4b384af64/library/CSLibExt/Coding/FixedVariableReedMullerRate.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/FoldedReedSolomon.lean`](https://github.com/facebookresearch/atlas-lean/blob/0033e0c834e3ee317535b2ce2e17d9a4b384af64/library/CSLibExt/Coding/FoldedReedSolomon.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/FullLengthReedSolomonDual.lean`](https://github.com/facebookresearch/atlas-lean/blob/0033e0c834e3ee317535b2ce2e17d9a4b384af64/library/CSLibExt/Coding/FullLengthReedSolomonDual.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/GeneralizedReedSolomon.lean`](https://github.com/facebookresearch/atlas-lean/blob/0033e0c834e3ee317535b2ce2e17d9a4b384af64/library/CSLibExt/Coding/GeneralizedReedSolomon.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/GenericReedSolomon.lean`](https://github.com/facebookresearch/atlas-lean/blob/0033e0c834e3ee317535b2ce2e17d9a4b384af64/library/CSLibExt/Coding/GenericReedSolomon.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/HammingSyndromeBitCost.lean`](https://github.com/facebookresearch/atlas-lean/blob/0033e0c834e3ee317535b2ce2e17d9a4b384af64/library/CSLibExt/Coding/HammingSyndromeBitCost.lean)

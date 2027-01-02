@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `1365de5d376dfdcdfab466a6d6cad2e9c6ea3533`
 - **Formal Proof Files:** `2,131` (out of `2,401` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sigilante__lean-ski.jsonl.gz` (16.9 KB)
-- **Upstream Git Size:** `67.80 MB` | **Stars:** `8` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2027-01-02T08:46:24Z`
+- **Upstream Git Size:** `68.33 MB` | **Stars:** `8` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2027-01-02T09:13:24Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

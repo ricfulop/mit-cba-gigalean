@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/kirill-kondrashov/mlc
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8363bdebf51a1fae400b6e28f27e487b52a93ac9`
-- **Formal Proof Files:** `15,602` (out of `15,971` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/kirill-kondrashov__mlc.jsonl.gz` (98.3 KB)
-- **Upstream Git Size:** `879.77 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T08:53:43Z`
+- **Pinned Commit (`main`):** `412ca9d84a0bcb65eb85963b34049832b7420c81`
+- **Formal Proof Files:** `15,605` (out of `15,982` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/kirill-kondrashov__mlc.jsonl.gz` (98.4 KB)
+- **Upstream Git Size:** `897.21 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T10:22:51Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch kirill-kondrashov/mlc --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 15,205 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 15,208 |
 | [`analysis`](../by-domain/analysis.md) | 189 |
 | [`number-theory`](../by-domain/number-theory.md) | 121 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 24 |
@@ -54,26 +54,26 @@ python3 scripts/gigalean.py fetch kirill-kondrashov/mlc --dest .cache/checkouts
 | `algebra` | `Mlc` | 7 |
 | `number-theory` | `Yoccoz` | 7 |
 | `formalized-papers-general` | `paper:palomar` | 7 |
+| `formalized-papers-general` | `theorem41` | 7 |
 | `combinatorics` | `Mlc` | 6 |
-| `combinatorics` | `MlcUnconditional` | 5 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Mlc/Foundations/FDynPuzzleRingAB.lean`](https://github.com/kirill-kondrashov/mlc/blob/8363bdebf51a1fae400b6e28f27e487b52a93ac9/Mlc/Foundations/FDynPuzzleRingAB.lean)
-- `algebra`: [`Mlc/Foundations/FDynRingBudget.lean`](https://github.com/kirill-kondrashov/mlc/blob/8363bdebf51a1fae400b6e28f27e487b52a93ac9/Mlc/Foundations/FDynRingBudget.lean)
-- `algebra`: [`Mlc/Foundations/FDynVirtualRing.lean`](https://github.com/kirill-kondrashov/mlc/blob/8363bdebf51a1fae400b6e28f27e487b52a93ac9/Mlc/Foundations/FDynVirtualRing.lean)
-- `algebraic-geometry`: [`Mlc/Research/RedkinScheme.lean`](https://github.com/kirill-kondrashov/mlc/blob/8363bdebf51a1fae400b6e28f27e487b52a93ac9/Mlc/Research/RedkinScheme.lean)
-- `analysis`: [`Mlc/Foundations/FDynSnailAnalytic.lean`](https://github.com/kirill-kondrashov/mlc/blob/8363bdebf51a1fae400b6e28f27e487b52a93ac9/Mlc/Foundations/FDynSnailAnalytic.lean)
-- `analysis`: [`Mlc/Foundations/FIllWave.lean`](https://github.com/kirill-kondrashov/mlc/blob/8363bdebf51a1fae400b6e28f27e487b52a93ac9/Mlc/Foundations/FIllWave.lean)
-- `analysis`: [`Mlc/Research/HarmonicSums.lean`](https://github.com/kirill-kondrashov/mlc/blob/8363bdebf51a1fae400b6e28f27e487b52a93ac9/Mlc/Research/HarmonicSums.lean)
-- `combinatorics`: [`Mlc/Research/GraphFamily.lean`](https://github.com/kirill-kondrashov/mlc/blob/8363bdebf51a1fae400b6e28f27e487b52a93ac9/Mlc/Research/GraphFamily.lean)
-- `combinatorics`: [`Mlc/Research/GraphFamilyInner.lean`](https://github.com/kirill-kondrashov/mlc/blob/8363bdebf51a1fae400b6e28f27e487b52a93ac9/Mlc/Research/GraphFamilyInner.lean)
-- `combinatorics`: [`Mlc/Research/GraphWeight.lean`](https://github.com/kirill-kondrashov/mlc/blob/8363bdebf51a1fae400b6e28f27e487b52a93ac9/Mlc/Research/GraphWeight.lean)
-- `formalized-papers-general`: [`Mlc.lean`](https://github.com/kirill-kondrashov/mlc/blob/8363bdebf51a1fae400b6e28f27e487b52a93ac9/Mlc.lean)
-- `formalized-papers-general`: [`Mlc/CategoricalRoot.lean`](https://github.com/kirill-kondrashov/mlc/blob/8363bdebf51a1fae400b6e28f27e487b52a93ac9/Mlc/CategoricalRoot.lean)
-- `formalized-papers-general`: [`Mlc/Core.lean`](https://github.com/kirill-kondrashov/mlc/blob/8363bdebf51a1fae400b6e28f27e487b52a93ac9/Mlc/Core.lean)
-- `geometry-topology`: [`Mlc/Foundations/FHypMetric.lean`](https://github.com/kirill-kondrashov/mlc/blob/8363bdebf51a1fae400b6e28f27e487b52a93ac9/Mlc/Foundations/FHypMetric.lean)
-- `geometry-topology`: [`MlcUnconditional/AverageMetric.lean`](https://github.com/kirill-kondrashov/mlc/blob/8363bdebf51a1fae400b6e28f27e487b52a93ac9/MlcUnconditional/AverageMetric.lean)
-- `geometry-topology`: [`MlcUnconditional/CompactnessModel.lean`](https://github.com/kirill-kondrashov/mlc/blob/8363bdebf51a1fae400b6e28f27e487b52a93ac9/MlcUnconditional/CompactnessModel.lean)
-- `information-game-theory`: [`MlcUnconditional/DiscCapacity.lean`](https://github.com/kirill-kondrashov/mlc/blob/8363bdebf51a1fae400b6e28f27e487b52a93ac9/MlcUnconditional/DiscCapacity.lean)
-- `linear-representation`: [`Mlc/Foundations/FNewPrimitiveMatrix.lean`](https://github.com/kirill-kondrashov/mlc/blob/8363bdebf51a1fae400b6e28f27e487b52a93ac9/Mlc/Foundations/FNewPrimitiveMatrix.lean)
+- `algebra`: [`Mlc/Foundations/FDynPuzzleRingAB.lean`](https://github.com/kirill-kondrashov/mlc/blob/412ca9d84a0bcb65eb85963b34049832b7420c81/Mlc/Foundations/FDynPuzzleRingAB.lean)
+- `algebra`: [`Mlc/Foundations/FDynRingBudget.lean`](https://github.com/kirill-kondrashov/mlc/blob/412ca9d84a0bcb65eb85963b34049832b7420c81/Mlc/Foundations/FDynRingBudget.lean)
+- `algebra`: [`Mlc/Foundations/FDynVirtualRing.lean`](https://github.com/kirill-kondrashov/mlc/blob/412ca9d84a0bcb65eb85963b34049832b7420c81/Mlc/Foundations/FDynVirtualRing.lean)
+- `algebraic-geometry`: [`Mlc/Research/RedkinScheme.lean`](https://github.com/kirill-kondrashov/mlc/blob/412ca9d84a0bcb65eb85963b34049832b7420c81/Mlc/Research/RedkinScheme.lean)
+- `analysis`: [`Mlc/Foundations/FDynSnailAnalytic.lean`](https://github.com/kirill-kondrashov/mlc/blob/412ca9d84a0bcb65eb85963b34049832b7420c81/Mlc/Foundations/FDynSnailAnalytic.lean)
+- `analysis`: [`Mlc/Foundations/FIllWave.lean`](https://github.com/kirill-kondrashov/mlc/blob/412ca9d84a0bcb65eb85963b34049832b7420c81/Mlc/Foundations/FIllWave.lean)
+- `analysis`: [`Mlc/Research/HarmonicSums.lean`](https://github.com/kirill-kondrashov/mlc/blob/412ca9d84a0bcb65eb85963b34049832b7420c81/Mlc/Research/HarmonicSums.lean)
+- `combinatorics`: [`Mlc/Research/GraphFamily.lean`](https://github.com/kirill-kondrashov/mlc/blob/412ca9d84a0bcb65eb85963b34049832b7420c81/Mlc/Research/GraphFamily.lean)
+- `combinatorics`: [`Mlc/Research/GraphFamilyInner.lean`](https://github.com/kirill-kondrashov/mlc/blob/412ca9d84a0bcb65eb85963b34049832b7420c81/Mlc/Research/GraphFamilyInner.lean)
+- `combinatorics`: [`Mlc/Research/GraphWeight.lean`](https://github.com/kirill-kondrashov/mlc/blob/412ca9d84a0bcb65eb85963b34049832b7420c81/Mlc/Research/GraphWeight.lean)
+- `formalized-papers-general`: [`Mlc.lean`](https://github.com/kirill-kondrashov/mlc/blob/412ca9d84a0bcb65eb85963b34049832b7420c81/Mlc.lean)
+- `formalized-papers-general`: [`Mlc/CategoricalRoot.lean`](https://github.com/kirill-kondrashov/mlc/blob/412ca9d84a0bcb65eb85963b34049832b7420c81/Mlc/CategoricalRoot.lean)
+- `formalized-papers-general`: [`Mlc/Core.lean`](https://github.com/kirill-kondrashov/mlc/blob/412ca9d84a0bcb65eb85963b34049832b7420c81/Mlc/Core.lean)
+- `geometry-topology`: [`Mlc/Foundations/FHypMetric.lean`](https://github.com/kirill-kondrashov/mlc/blob/412ca9d84a0bcb65eb85963b34049832b7420c81/Mlc/Foundations/FHypMetric.lean)
+- `geometry-topology`: [`MlcUnconditional/AverageMetric.lean`](https://github.com/kirill-kondrashov/mlc/blob/412ca9d84a0bcb65eb85963b34049832b7420c81/MlcUnconditional/AverageMetric.lean)
+- `geometry-topology`: [`MlcUnconditional/CompactnessModel.lean`](https://github.com/kirill-kondrashov/mlc/blob/412ca9d84a0bcb65eb85963b34049832b7420c81/MlcUnconditional/CompactnessModel.lean)
+- `information-game-theory`: [`MlcUnconditional/DiscCapacity.lean`](https://github.com/kirill-kondrashov/mlc/blob/412ca9d84a0bcb65eb85963b34049832b7420c81/MlcUnconditional/DiscCapacity.lean)
+- `linear-representation`: [`Mlc/Foundations/FNewPrimitiveMatrix.lean`](https://github.com/kirill-kondrashov/mlc/blob/412ca9d84a0bcb65eb85963b34049832b7420c81/Mlc/Foundations/FNewPrimitiveMatrix.lean)

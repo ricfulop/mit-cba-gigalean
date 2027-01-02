@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `fb0a2cc26a121cb97c6abe85d1713c31fc3f33d3`
 - **Formal Proof Files:** `1,016` (out of `4,929` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/empath-nirvana__borrow-core.jsonl.gz` (10.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `31.32 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-24T19:40:15Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

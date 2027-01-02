@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8012eb586ae595469878d5c58ca424cfb74fc2d3`
 - **Formal Proof Files:** `184` (out of `215` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/wvhulle__heron.jsonl.gz` (2.5 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.58 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-01T13:21:46Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

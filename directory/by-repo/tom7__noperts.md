@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `12185413bd18784b5e49e2d0f2ee63821be12376`
 - **Formal Proof Files:** `2,891` (out of `3,236` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tom7__noperts.jsonl.gz` (28.0 KB)
-- **Upstream Git Size:** `114.74 MB` | **Stars:** `22` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `114.74 MB` | **Stars:** `23` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T01:14:21Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

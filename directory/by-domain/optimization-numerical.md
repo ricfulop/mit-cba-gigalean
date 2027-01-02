@@ -2,20 +2,20 @@
 
 Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scientific computing.
 
-- **Total Formal Files:** `244,752`
-- **Contributing Repositories:** `1579`
+- **Total Formal Files:** `245,044`
+- **Contributing Repositories:** `1616`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain optimization-numerical`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`MColbrook/Pompeiu_Schiffer`](../by-repo/MColbrook__Pompeiu_Schiffer.md) | 111,225 | 111,343 | `4269119d` |
-| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 10,323 | 514,770 | `b3ff270b` |
+| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 10,336 | 516,000 | `f13f07fc` |
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 5,983 | 337,495 | `aabc7405` |
 | [`eth-sri/leanlean-october`](../by-repo/eth-sri__leanlean-october.md) | 4,831 | 245,521 | `70697f20` |
 | [`RBarish-UTokyo/Convex-Polyhedron-Edge-Unfolding-Complexity`](../by-repo/RBarish-UTokyo__Convex-Polyhedron-Edge-Unfolding-Complexity.md) | 3,920 | 4,113 | `24dfca43` |
 | [`eunomia-bpf/bpf-benchmark`](../by-repo/eunomia-bpf__bpf-benchmark.md) | 3,695 | 4,160 | `afe91f58` |
-| [`k3nfalt/longtails`](../by-repo/k3nfalt__longtails.md) | 3,573 | 5,251 | `15b17a83` |
+| [`k3nfalt/longtails`](../by-repo/k3nfalt__longtails.md) | 3,573 | 5,251 | `d096daea` |
 | [`crowdsharp/slices`](../by-repo/crowdsharp__slices.md) | 3,356 | 95,637 | `9a9dc14e` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 3,175 | 43,617 | `8391c739` |
 | [`mattrobball/cubic-fourfold`](../by-repo/mattrobball__cubic-fourfold.md) | 3,170 | 38,567 | `64b0d096` |
@@ -27,14 +27,14 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | [`SkidanovAlex/leaneval-deepseek`](../by-repo/SkidanovAlex__leaneval-deepseek.md) | 2,233 | 107,041 | `896822d0` |
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 2,127 | 38,418 | `35194a3e` |
 | [`alvnukov/idt-lang`](../by-repo/alvnukov__idt-lang.md) | 2,093 | 2,456 | `2f4ae39d` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,805 | 138,702 | `9e00ed6e` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,805 | 138,737 | `c693e13f` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,792 | 175,187 | `7cbf7a0c` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
 | `lean-proof` | 111,225 |
-| `library` | 4,060 |
+| `library` | 4,122 |
 | `ConvexUnfolding` | 3,918 |
 | `P11-ccv-palomar` | 3,864 |
 | `kprog` | 3,695 |
@@ -51,7 +51,7 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | `paper:openai-math` | 1,811 |
 | `Library` | 1,685 |
 | `NumericalAnalysis` | 1,627 |
-| `Experiments` | 1,625 |
+| `Experiments` | 1,626 |
 | `Development` | 1,536 |
 
 ## Sample Indexed Modules

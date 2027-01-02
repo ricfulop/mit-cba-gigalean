@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ec64f1bcda0661b55f864627ba7e4be0fb815ac0`
 - **Formal Proof Files:** `169` (out of `174` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/junwei-lu__Komlos.jsonl.gz` (2.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.12 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-09-20T13:16:55Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

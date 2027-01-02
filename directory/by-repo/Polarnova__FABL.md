@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `164f830312946ccac6e7fdc7bb9493f0149e820d`
 - **Formal Proof Files:** `361` (out of `377` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Polarnova__FABL.jsonl.gz` (5.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.01 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-08-30T19:47:10Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

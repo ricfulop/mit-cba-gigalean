@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e79540e23d591907eed55268f1ada10340d1de69`
 - **Formal Proof Files:** `292` (out of `341` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ckkogler__odlyzko-poonen-lean.jsonl.gz` (4.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `527.0 KB` | **Stars:** `2` | **License:** `0BSD`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-09-24T13:21:52Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `973f72c1900fb72c460833448b472899fa659366`
 - **Formal Proof Files:** `2,014` (out of `2,028` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Timeroot__InverseGaloisProblem.jsonl.gz` (21.4 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `7.29 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-09-16T19:29:36Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

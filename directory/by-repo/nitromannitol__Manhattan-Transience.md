@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ce7c522fb8691683c5f887916ff3e720ecd7660d`
 - **Formal Proof Files:** `547` (out of `587` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nitromannitol__Manhattan-Transience.jsonl.gz` (6.6 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `3.09 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-26T12:14:54Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

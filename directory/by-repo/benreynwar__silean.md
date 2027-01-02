@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `aef8f7fe60eeec95a3bc2d806ca7d704a30cda0c`
 - **Formal Proof Files:** `653` (out of `682` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/benreynwar__silean.jsonl.gz` (7.6 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `3.44 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.1` | **Last Pushed:** `2026-11-15T19:59:35Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

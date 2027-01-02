@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `1,692` (out of `2,643` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Verilean__sparkle.jsonl.gz` (18.5 KB)
 - **Upstream Git Size:** `41.97 MB` | **Stars:** `217` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T08:00:40Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T09:35:49Z`
 - **Notes:** Type-safe, formally verifiable hardware description language (HDL) compiler in Lean 4.
 
 ## Agent Commands

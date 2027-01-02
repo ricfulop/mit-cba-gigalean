@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0f659d78f788b34592f4df1d951174ecdc3d88e4`
 - **Formal Proof Files:** `150` (out of `163` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/MingchenXia__pshd-lean.jsonl.gz` (2.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `358.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-09-15T06:59:10Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

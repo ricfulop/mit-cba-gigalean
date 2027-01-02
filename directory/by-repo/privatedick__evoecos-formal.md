@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `04c10621625db0ef19a8c8a8b743f865e218d95b`
 - **Formal Proof Files:** `117` (out of `128` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/privatedick__evoecos-formal.jsonl.gz` (1.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `340.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-10-31T17:42:32Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

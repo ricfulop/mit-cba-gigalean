@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0307b363b7927fcbccd122e4fa1562e5a02d7605`
 - **Formal Proof Files:** `499` (out of `578` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tunnellm__lean-ieee754.jsonl.gz` (5.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `840.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-22T18:03:00Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

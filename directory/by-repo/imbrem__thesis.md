@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `131a9340deeedfbb1183b8e5f629ab4d3f7063c1`
 - **Formal Proof Files:** `552` (out of `660` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/imbrem__thesis.jsonl.gz` (6.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc8` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `26.18 MB` | **Stars:** `2` | **License:** `CC0-1.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc8` | **Last Pushed:** `2026-12-01T14:37:15Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9268117afb0348a3540536be4d0143d17de53ff0`
 - **Formal Proof Files:** `2,497` (out of `4,122` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/factoreminv__bdc.jsonl.gz` (17.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `275.64 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-09-11T16:30:17Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

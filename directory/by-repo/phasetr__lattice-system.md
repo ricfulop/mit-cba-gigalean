@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `01bcb49d49db92c225cfa74b74d409dd0a9c4edc`
 - **Formal Proof Files:** `1,728` (out of `1,876` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/phasetr__lattice-system.jsonl.gz` (21.9 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `23.32 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-11-17T02:47:32Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

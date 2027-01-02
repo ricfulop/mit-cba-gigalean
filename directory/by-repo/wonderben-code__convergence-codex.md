@@ -2,8 +2,8 @@
 
 - **Upstream URL:** https://github.com/wonderben-code/convergence-codex
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `68261ce245054e91101969f0e07090fb33d0ca87`
-- **Formal Proof Files:** `116` (out of `1,999` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `ae355dd10b939be7cb3489b9a53a269fcb466120`
+- **Formal Proof Files:** `116` (out of `2,001` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/wonderben-code__convergence-codex.jsonl.gz` (2.2 KB)
 - **Upstream Git Size:** `19.72 MB` | **Stars:** `2` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2027-01-02T04:38:00Z`
@@ -43,21 +43,21 @@ python3 scripts/gigalean.py fetch wonderben-code/convergence-codex --dest .cache
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`lean_verify/paper_f/F4_1e_QuaternionSplitting.lean`](https://github.com/wonderben-code/convergence-codex/blob/68261ce245054e91101969f0e07090fb33d0ca87/lean_verify/paper_f/F4_1e_QuaternionSplitting.lean)
-- `algebra`: [`lean_verify/paper_f/F4_1ij_QuaternionDivision.lean`](https://github.com/wonderben-code/convergence-codex/blob/68261ce245054e91101969f0e07090fb33d0ca87/lean_verify/paper_f/F4_1ij_QuaternionDivision.lean)
-- `analysis`: [`lean_verify/paper_f/F3_1b_ModuleSpectral.lean`](https://github.com/wonderben-code/convergence-codex/blob/68261ce245054e91101969f0e07090fb33d0ca87/lean_verify/paper_f/F3_1b_ModuleSpectral.lean)
-- `analysis`: [`lean_verify/paper_f/F3_8b_SpectralActionComputation.lean`](https://github.com/wonderben-code/convergence-codex/blob/68261ce245054e91101969f0e07090fb33d0ca87/lean_verify/paper_f/F3_8b_SpectralActionComputation.lean)
-- `analysis`: [`lean_verify/paper_f/F3_8d_v_SpectralCorrections.lean`](https://github.com/wonderben-code/convergence-codex/blob/68261ce245054e91101969f0e07090fb33d0ca87/lean_verify/paper_f/F3_8d_v_SpectralCorrections.lean)
-- `formalized-papers-general`: [`lean_verify/ConstraintContent.lean`](https://github.com/wonderben-code/convergence-codex/blob/68261ce245054e91101969f0e07090fb33d0ca87/lean_verify/ConstraintContent.lean)
-- `formalized-papers-general`: [`lean_verify/EmergenceLineage.lean`](https://github.com/wonderben-code/convergence-codex/blob/68261ce245054e91101969f0e07090fb33d0ca87/lean_verify/EmergenceLineage.lean)
-- `formalized-papers-general`: [`lean_verify/EmergenceTheorem.lean`](https://github.com/wonderben-code/convergence-codex/blob/68261ce245054e91101969f0e07090fb33d0ca87/lean_verify/EmergenceTheorem.lean)
-- `information-game-theory`: [`lean_verify/paper_f/F3_8i_BlackHoleEntropy.lean`](https://github.com/wonderben-code/convergence-codex/blob/68261ce245054e91101969f0e07090fb33d0ca87/lean_verify/paper_f/F3_8i_BlackHoleEntropy.lean)
-- `information-game-theory`: [`lean_verify/paper_f/F4_1b_DimensionAndArrow.lean`](https://github.com/wonderben-code/convergence-codex/blob/68261ce245054e91101969f0e07090fb33d0ca87/lean_verify/paper_f/F4_1b_DimensionAndArrow.lean)
-- `linear-representation`: [`lean_verify/paper_f/F4_1a_TensorProductIsomorphism.lean`](https://github.com/wonderben-code/convergence-codex/blob/68261ce245054e91101969f0e07090fb33d0ca87/lean_verify/paper_f/F4_1a_TensorProductIsomorphism.lean)
-- `linear-representation`: [`lean_verify/paper_f/F4_1e_CliffordMatrix.lean`](https://github.com/wonderben-code/convergence-codex/blob/68261ce245054e91101969f0e07090fb33d0ca87/lean_verify/paper_f/F4_1e_CliffordMatrix.lean)
-- `linear-representation`: [`lean_verify/paper_f/F4_1f_MatrixTraceAndDet.lean`](https://github.com/wonderben-code/convergence-codex/blob/68261ce245054e91101969f0e07090fb33d0ca87/lean_verify/paper_f/F4_1f_MatrixTraceAndDet.lean)
-- `number-theory`: [`lean_verify/paper_f/F4_1e_SpectralTripleArithmetic.lean`](https://github.com/wonderben-code/convergence-codex/blob/68261ce245054e91101969f0e07090fb33d0ca87/lean_verify/paper_f/F4_1e_SpectralTripleArithmetic.lean)
-- `number-theory`: [`lean_verify/paper_f/F4_1l_GaussianPartition.lean`](https://github.com/wonderben-code/convergence-codex/blob/68261ce245054e91101969f0e07090fb33d0ca87/lean_verify/paper_f/F4_1l_GaussianPartition.lean)
-- `probability-statistics`: [`lean_verify/paper_f/GaussianMeasure.lean`](https://github.com/wonderben-code/convergence-codex/blob/68261ce245054e91101969f0e07090fb33d0ca87/lean_verify/paper_f/GaussianMeasure.lean)
-- `tensors-ml-gpu`: [`lean_verify/paper_f/F3_10a_HeatKernelCanonicity.lean`](https://github.com/wonderben-code/convergence-codex/blob/68261ce245054e91101969f0e07090fb33d0ca87/lean_verify/paper_f/F3_10a_HeatKernelCanonicity.lean)
-- `theoretical-physics-quantum-gravity`: [`lean_verify/GaugeGroupSelection.lean`](https://github.com/wonderben-code/convergence-codex/blob/68261ce245054e91101969f0e07090fb33d0ca87/lean_verify/GaugeGroupSelection.lean)
+- `algebra`: [`lean_verify/paper_f/F4_1e_QuaternionSplitting.lean`](https://github.com/wonderben-code/convergence-codex/blob/ae355dd10b939be7cb3489b9a53a269fcb466120/lean_verify/paper_f/F4_1e_QuaternionSplitting.lean)
+- `algebra`: [`lean_verify/paper_f/F4_1ij_QuaternionDivision.lean`](https://github.com/wonderben-code/convergence-codex/blob/ae355dd10b939be7cb3489b9a53a269fcb466120/lean_verify/paper_f/F4_1ij_QuaternionDivision.lean)
+- `analysis`: [`lean_verify/paper_f/F3_1b_ModuleSpectral.lean`](https://github.com/wonderben-code/convergence-codex/blob/ae355dd10b939be7cb3489b9a53a269fcb466120/lean_verify/paper_f/F3_1b_ModuleSpectral.lean)
+- `analysis`: [`lean_verify/paper_f/F3_8b_SpectralActionComputation.lean`](https://github.com/wonderben-code/convergence-codex/blob/ae355dd10b939be7cb3489b9a53a269fcb466120/lean_verify/paper_f/F3_8b_SpectralActionComputation.lean)
+- `analysis`: [`lean_verify/paper_f/F3_8d_v_SpectralCorrections.lean`](https://github.com/wonderben-code/convergence-codex/blob/ae355dd10b939be7cb3489b9a53a269fcb466120/lean_verify/paper_f/F3_8d_v_SpectralCorrections.lean)
+- `formalized-papers-general`: [`lean_verify/ConstraintContent.lean`](https://github.com/wonderben-code/convergence-codex/blob/ae355dd10b939be7cb3489b9a53a269fcb466120/lean_verify/ConstraintContent.lean)
+- `formalized-papers-general`: [`lean_verify/EmergenceLineage.lean`](https://github.com/wonderben-code/convergence-codex/blob/ae355dd10b939be7cb3489b9a53a269fcb466120/lean_verify/EmergenceLineage.lean)
+- `formalized-papers-general`: [`lean_verify/EmergenceTheorem.lean`](https://github.com/wonderben-code/convergence-codex/blob/ae355dd10b939be7cb3489b9a53a269fcb466120/lean_verify/EmergenceTheorem.lean)
+- `information-game-theory`: [`lean_verify/paper_f/F3_8i_BlackHoleEntropy.lean`](https://github.com/wonderben-code/convergence-codex/blob/ae355dd10b939be7cb3489b9a53a269fcb466120/lean_verify/paper_f/F3_8i_BlackHoleEntropy.lean)
+- `information-game-theory`: [`lean_verify/paper_f/F4_1b_DimensionAndArrow.lean`](https://github.com/wonderben-code/convergence-codex/blob/ae355dd10b939be7cb3489b9a53a269fcb466120/lean_verify/paper_f/F4_1b_DimensionAndArrow.lean)
+- `linear-representation`: [`lean_verify/paper_f/F4_1a_TensorProductIsomorphism.lean`](https://github.com/wonderben-code/convergence-codex/blob/ae355dd10b939be7cb3489b9a53a269fcb466120/lean_verify/paper_f/F4_1a_TensorProductIsomorphism.lean)
+- `linear-representation`: [`lean_verify/paper_f/F4_1e_CliffordMatrix.lean`](https://github.com/wonderben-code/convergence-codex/blob/ae355dd10b939be7cb3489b9a53a269fcb466120/lean_verify/paper_f/F4_1e_CliffordMatrix.lean)
+- `linear-representation`: [`lean_verify/paper_f/F4_1f_MatrixTraceAndDet.lean`](https://github.com/wonderben-code/convergence-codex/blob/ae355dd10b939be7cb3489b9a53a269fcb466120/lean_verify/paper_f/F4_1f_MatrixTraceAndDet.lean)
+- `number-theory`: [`lean_verify/paper_f/F4_1e_SpectralTripleArithmetic.lean`](https://github.com/wonderben-code/convergence-codex/blob/ae355dd10b939be7cb3489b9a53a269fcb466120/lean_verify/paper_f/F4_1e_SpectralTripleArithmetic.lean)
+- `number-theory`: [`lean_verify/paper_f/F4_1l_GaussianPartition.lean`](https://github.com/wonderben-code/convergence-codex/blob/ae355dd10b939be7cb3489b9a53a269fcb466120/lean_verify/paper_f/F4_1l_GaussianPartition.lean)
+- `probability-statistics`: [`lean_verify/paper_f/GaussianMeasure.lean`](https://github.com/wonderben-code/convergence-codex/blob/ae355dd10b939be7cb3489b9a53a269fcb466120/lean_verify/paper_f/GaussianMeasure.lean)
+- `tensors-ml-gpu`: [`lean_verify/paper_f/F3_10a_HeatKernelCanonicity.lean`](https://github.com/wonderben-code/convergence-codex/blob/ae355dd10b939be7cb3489b9a53a269fcb466120/lean_verify/paper_f/F3_10a_HeatKernelCanonicity.lean)
+- `theoretical-physics-quantum-gravity`: [`lean_verify/GaugeGroupSelection.lean`](https://github.com/wonderben-code/convergence-codex/blob/ae355dd10b939be7cb3489b9a53a269fcb466120/lean_verify/GaugeGroupSelection.lean)

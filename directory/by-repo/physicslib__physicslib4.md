@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `213` (out of `562` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/physicslib__physicslib4.jsonl.gz` (3.1 KB)
 - **Upstream Git Size:** `15.11 MB` | **Stars:** `5` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T07:33:11Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T11:19:13Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

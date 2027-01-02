@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5b9e4c7763b687f376b4b3f0073d6b7f397e02b5`
 - **Formal Proof Files:** `241` (out of `322` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rootkiller6788__mini-abstract-algebra-galois.jsonl.gz` (2.9 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `﻿leanprover/lean4:v4.7.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `552.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `﻿leanprover/lean4:v4.7.0` | **Last Pushed:** `2026-06-27T01:25:50Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

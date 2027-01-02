@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d0a2294701d59bacbb80b9b8baae5a7a8f881cb9`
 - **Formal Proof Files:** `884` (out of `1,076` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dzoba__venn17.jsonl.gz` (10.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `146.57 MB` | **Stars:** `2` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.1` | **Last Pushed:** `2026-11-18T03:25:56Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

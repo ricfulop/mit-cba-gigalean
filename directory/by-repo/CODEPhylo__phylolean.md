@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c17e92137a4bc29cdc4a65fb14ea18041e14728f`
 - **Formal Proof Files:** `271` (out of `341` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/CODEPhylo__phylolean.jsonl.gz` (3.1 KB)
-- **Upstream Git Size:** `3.34 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T08:11:54Z`
+- **Upstream Git Size:** `3.50 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T09:22:05Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

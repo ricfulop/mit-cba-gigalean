@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7f75624dc739041588b67ac0e09a1801e14ed6ab`
 - **Formal Proof Files:** `104` (out of `124` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alik-eth__lean-longfellow.jsonl.gz` (1.6 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.91 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `2026-04-16T19:58:16Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `77f5e01c9779745f8dce744dedab26a20d424beb`
 - **Formal Proof Files:** `66` (out of `107` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/noumenal-ai__audit-compression-progress.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.81 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-10-03T08:32:19Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d85bc5952adb8fbe0a98cfdb7c4682d9ad39fe24`
 - **Formal Proof Files:** `440` (out of `625` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hassanmunif__GameTheoryLib.jsonl.gz` (5.9 KB)
-- **Upstream Git Size:** `5.39 MB` | **Stars:** `24` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T08:46:30Z`
+- **Upstream Git Size:** `5.70 MB` | **Stars:** `24` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T11:55:00Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

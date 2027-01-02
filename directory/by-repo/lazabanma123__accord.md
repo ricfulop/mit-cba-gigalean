@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `5863e1469056d490e5332d77c806b64520e04a83`
 - **Formal Proof Files:** `628` (out of `1,031` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lazabanma123__accord.jsonl.gz` (7.1 KB)
-- **Upstream Git Size:** `4.91 MB` | **Stars:** `1` | **License:** `BSD-3-Clause`
+- **Upstream Git Size:** `5.11 MB` | **Stars:** `1` | **License:** `BSD-3-Clause`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T08:48:37Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

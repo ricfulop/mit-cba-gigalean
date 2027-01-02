@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `115f56ddb90e51c1fc10daa3b3db8db914f101d2`
 - **Formal Proof Files:** `1,751` (out of `2,723` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ejgallego__lean-fir.jsonl.gz` (19.0 KB)
-- **Upstream Git Size:** `40.86 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T08:51:59Z`
+- **Upstream Git Size:** `42.60 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T10:05:39Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

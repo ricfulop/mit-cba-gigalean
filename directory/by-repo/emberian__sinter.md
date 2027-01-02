@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `7d5d71205a5c3e3466c3c3477ae5c5ca53ec0948`
 - **Formal Proof Files:** `1,242` (out of `1,469` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/emberian__sinter.jsonl.gz` (14.7 KB)
-- **Upstream Git Size:** `8.46 MB` | **Stars:** `2` | **License:** `AGPL-3.0`
+- **Upstream Git Size:** `8.80 MB` | **Stars:** `2` | **License:** `AGPL-3.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T08:51:50Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

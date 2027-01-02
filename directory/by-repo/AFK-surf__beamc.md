@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/AFK-surf/beamc
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f6713bedd7ed5beafaba5381c4beace70821cfc5`
-- **Formal Proof Files:** `3,911` (out of `5,638` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `bc3ec3748cfb2a663cc5a104c1ed6e117eb2e8f1`
+- **Formal Proof Files:** `3,911` (out of `5,642` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AFK-surf__beamc.jsonl.gz` (38.7 KB)
-- **Upstream Git Size:** `98.12 MB` | **Stars:** `9` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T09:04:54Z`
+- **Upstream Git Size:** `101.70 MB` | **Stars:** `9` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T12:04:58Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -44,21 +44,21 @@ python3 scripts/gigalean.py fetch AFK-surf/beamc --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`proofs/BeamcProofs/CertCheck/FieldVal.lean`](https://github.com/AFK-surf/beamc/blob/f6713bedd7ed5beafaba5381c4beace70821cfc5/proofs/BeamcProofs/CertCheck/FieldVal.lean)
-- `algebra`: [`proofs/BeamcProofs/CertCheck/NameField.lean`](https://github.com/AFK-surf/beamc/blob/f6713bedd7ed5beafaba5381c4beace70821cfc5/proofs/BeamcProofs/CertCheck/NameField.lean)
-- `algebra`: [`proofs/BeamcProofs/Opt/FullPassSound/Dce/ModuleLayout.lean`](https://github.com/AFK-surf/beamc/blob/f6713bedd7ed5beafaba5381c4beace70821cfc5/proofs/BeamcProofs/Opt/FullPassSound/Dce/ModuleLayout.lean)
-- `combinatorics`: [`proofs/BeamcProofs/Opt/Extracted/FactCallGraph.lean`](https://github.com/AFK-surf/beamc/blob/f6713bedd7ed5beafaba5381c4beace70821cfc5/proofs/BeamcProofs/Opt/Extracted/FactCallGraph.lean)
-- `combinatorics`: [`proofs/BeamcProofs/Opt/FullPassSound/Gvn/VerifierGraph.lean`](https://github.com/AFK-surf/beamc/blob/f6713bedd7ed5beafaba5381c4beace70821cfc5/proofs/BeamcProofs/Opt/FullPassSound/Gvn/VerifierGraph.lean)
-- `combinatorics`: [`proofs/BeamcProofs/Opt/FullPassSound/Licm/ControlGraph.lean`](https://github.com/AFK-surf/beamc/blob/f6713bedd7ed5beafaba5381c4beace70821cfc5/proofs/BeamcProofs/Opt/FullPassSound/Licm/ControlGraph.lean)
-- `computer-science-verification`: [`proofs/BeamcCore/Abi/Funs.lean`](https://github.com/AFK-surf/beamc/blob/f6713bedd7ed5beafaba5381c4beace70821cfc5/proofs/BeamcCore/Abi/Funs.lean)
-- `computer-science-verification`: [`proofs/BeamcCore/Abi/Types.lean`](https://github.com/AFK-surf/beamc/blob/f6713bedd7ed5beafaba5381c4beace70821cfc5/proofs/BeamcCore/Abi/Types.lean)
-- `computer-science-verification`: [`proofs/BeamcCore/Attach/Funs.lean`](https://github.com/AFK-surf/beamc/blob/f6713bedd7ed5beafaba5381c4beace70821cfc5/proofs/BeamcCore/Attach/Funs.lean)
-- `hardware-circuits-zk`: [`proofs/BeamcProofs/Abi/PclnLookup.lean`](https://github.com/AFK-surf/beamc/blob/f6713bedd7ed5beafaba5381c4beace70821cfc5/proofs/BeamcProofs/Abi/PclnLookup.lean)
-- `hardware-circuits-zk`: [`proofs/BeamcProofs/Abi/StackMapLookup.lean`](https://github.com/AFK-surf/beamc/blob/f6713bedd7ed5beafaba5381c4beace70821cfc5/proofs/BeamcProofs/Abi/StackMapLookup.lean)
-- `hardware-circuits-zk`: [`proofs/BeamcProofs/EncodeAArch64/LeaAlu.lean`](https://github.com/AFK-surf/beamc/blob/f6713bedd7ed5beafaba5381c4beace70821cfc5/proofs/BeamcProofs/EncodeAArch64/LeaAlu.lean)
-- `measure-dynamics`: [`proofs/BeamcProofs/CertCheck/RawFlowOk.lean`](https://github.com/AFK-surf/beamc/blob/f6713bedd7ed5beafaba5381c4beace70821cfc5/proofs/BeamcProofs/CertCheck/RawFlowOk.lean)
-- `measure-dynamics`: [`proofs/BeamcProofs/CertCheck/RawFlowSound.lean`](https://github.com/AFK-surf/beamc/blob/f6713bedd7ed5beafaba5381c4beace70821cfc5/proofs/BeamcProofs/CertCheck/RawFlowSound.lean)
-- `measure-dynamics`: [`proofs/BeamcProofs/Opt/FullPassSound/Licm/AppendedFlow.lean`](https://github.com/AFK-surf/beamc/blob/f6713bedd7ed5beafaba5381c4beace70821cfc5/proofs/BeamcProofs/Opt/FullPassSound/Licm/AppendedFlow.lean)
-- `number-theory`: [`proofs/BeamcProofs/Opt/Extracted/ScheduleArithmetic.lean`](https://github.com/AFK-surf/beamc/blob/f6713bedd7ed5beafaba5381c4beace70821cfc5/proofs/BeamcProofs/Opt/Extracted/ScheduleArithmetic.lean)
-- `number-theory`: [`proofs/BeamcProofs/Opt/Extracted/UnboxScalarArithmetic.lean`](https://github.com/AFK-surf/beamc/blob/f6713bedd7ed5beafaba5381c4beace70821cfc5/proofs/BeamcProofs/Opt/Extracted/UnboxScalarArithmetic.lean)
-- `number-theory`: [`proofs/BeamcProofs/Opt/FullPassSound/All12/ArithmeticDecode.lean`](https://github.com/AFK-surf/beamc/blob/f6713bedd7ed5beafaba5381c4beace70821cfc5/proofs/BeamcProofs/Opt/FullPassSound/All12/ArithmeticDecode.lean)
+- `algebra`: [`proofs/BeamcProofs/CertCheck/FieldVal.lean`](https://github.com/AFK-surf/beamc/blob/bc3ec3748cfb2a663cc5a104c1ed6e117eb2e8f1/proofs/BeamcProofs/CertCheck/FieldVal.lean)
+- `algebra`: [`proofs/BeamcProofs/CertCheck/NameField.lean`](https://github.com/AFK-surf/beamc/blob/bc3ec3748cfb2a663cc5a104c1ed6e117eb2e8f1/proofs/BeamcProofs/CertCheck/NameField.lean)
+- `algebra`: [`proofs/BeamcProofs/Opt/FullPassSound/Dce/ModuleLayout.lean`](https://github.com/AFK-surf/beamc/blob/bc3ec3748cfb2a663cc5a104c1ed6e117eb2e8f1/proofs/BeamcProofs/Opt/FullPassSound/Dce/ModuleLayout.lean)
+- `combinatorics`: [`proofs/BeamcProofs/Opt/Extracted/FactCallGraph.lean`](https://github.com/AFK-surf/beamc/blob/bc3ec3748cfb2a663cc5a104c1ed6e117eb2e8f1/proofs/BeamcProofs/Opt/Extracted/FactCallGraph.lean)
+- `combinatorics`: [`proofs/BeamcProofs/Opt/FullPassSound/Gvn/VerifierGraph.lean`](https://github.com/AFK-surf/beamc/blob/bc3ec3748cfb2a663cc5a104c1ed6e117eb2e8f1/proofs/BeamcProofs/Opt/FullPassSound/Gvn/VerifierGraph.lean)
+- `combinatorics`: [`proofs/BeamcProofs/Opt/FullPassSound/Licm/ControlGraph.lean`](https://github.com/AFK-surf/beamc/blob/bc3ec3748cfb2a663cc5a104c1ed6e117eb2e8f1/proofs/BeamcProofs/Opt/FullPassSound/Licm/ControlGraph.lean)
+- `computer-science-verification`: [`proofs/BeamcCore/Abi/Funs.lean`](https://github.com/AFK-surf/beamc/blob/bc3ec3748cfb2a663cc5a104c1ed6e117eb2e8f1/proofs/BeamcCore/Abi/Funs.lean)
+- `computer-science-verification`: [`proofs/BeamcCore/Abi/Types.lean`](https://github.com/AFK-surf/beamc/blob/bc3ec3748cfb2a663cc5a104c1ed6e117eb2e8f1/proofs/BeamcCore/Abi/Types.lean)
+- `computer-science-verification`: [`proofs/BeamcCore/Attach/Funs.lean`](https://github.com/AFK-surf/beamc/blob/bc3ec3748cfb2a663cc5a104c1ed6e117eb2e8f1/proofs/BeamcCore/Attach/Funs.lean)
+- `hardware-circuits-zk`: [`proofs/BeamcProofs/Abi/PclnLookup.lean`](https://github.com/AFK-surf/beamc/blob/bc3ec3748cfb2a663cc5a104c1ed6e117eb2e8f1/proofs/BeamcProofs/Abi/PclnLookup.lean)
+- `hardware-circuits-zk`: [`proofs/BeamcProofs/Abi/StackMapLookup.lean`](https://github.com/AFK-surf/beamc/blob/bc3ec3748cfb2a663cc5a104c1ed6e117eb2e8f1/proofs/BeamcProofs/Abi/StackMapLookup.lean)
+- `hardware-circuits-zk`: [`proofs/BeamcProofs/EncodeAArch64/LeaAlu.lean`](https://github.com/AFK-surf/beamc/blob/bc3ec3748cfb2a663cc5a104c1ed6e117eb2e8f1/proofs/BeamcProofs/EncodeAArch64/LeaAlu.lean)
+- `measure-dynamics`: [`proofs/BeamcProofs/CertCheck/RawFlowOk.lean`](https://github.com/AFK-surf/beamc/blob/bc3ec3748cfb2a663cc5a104c1ed6e117eb2e8f1/proofs/BeamcProofs/CertCheck/RawFlowOk.lean)
+- `measure-dynamics`: [`proofs/BeamcProofs/CertCheck/RawFlowSound.lean`](https://github.com/AFK-surf/beamc/blob/bc3ec3748cfb2a663cc5a104c1ed6e117eb2e8f1/proofs/BeamcProofs/CertCheck/RawFlowSound.lean)
+- `measure-dynamics`: [`proofs/BeamcProofs/Opt/FullPassSound/Licm/AppendedFlow.lean`](https://github.com/AFK-surf/beamc/blob/bc3ec3748cfb2a663cc5a104c1ed6e117eb2e8f1/proofs/BeamcProofs/Opt/FullPassSound/Licm/AppendedFlow.lean)
+- `number-theory`: [`proofs/BeamcProofs/Opt/Extracted/ScheduleArithmetic.lean`](https://github.com/AFK-surf/beamc/blob/bc3ec3748cfb2a663cc5a104c1ed6e117eb2e8f1/proofs/BeamcProofs/Opt/Extracted/ScheduleArithmetic.lean)
+- `number-theory`: [`proofs/BeamcProofs/Opt/Extracted/UnboxScalarArithmetic.lean`](https://github.com/AFK-surf/beamc/blob/bc3ec3748cfb2a663cc5a104c1ed6e117eb2e8f1/proofs/BeamcProofs/Opt/Extracted/UnboxScalarArithmetic.lean)
+- `number-theory`: [`proofs/BeamcProofs/Opt/FullPassSound/All12/ArithmeticDecode.lean`](https://github.com/AFK-surf/beamc/blob/bc3ec3748cfb2a663cc5a104c1ed6e117eb2e8f1/proofs/BeamcProofs/Opt/FullPassSound/All12/ArithmeticDecode.lean)

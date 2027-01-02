@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d3cb56b944697674bc1bdab60a75be7bb08cb0c2`
 - **Formal Proof Files:** `237` (out of `245` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/allenhaozhu__LTFP-Lean.jsonl.gz` (3.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `3.55 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `2026-10-01T01:30:42Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f3775b030e7fa458f8cee7835b4cb6eb11a62c7c`
 - **Formal Proof Files:** `189` (out of `205` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/KosmoNexus__KTLean.jsonl.gz` (2.5 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.15 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-12-13T18:16:09Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `73ca09bcf6cfb793f98ffa0e99795c731a9d40e2`
 - **Formal Proof Files:** `59` (out of `135` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/robert-samal__lean-class.jsonl.gz` (1015 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `5.91 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-15T16:29:34Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

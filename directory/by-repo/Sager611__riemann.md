@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Sager611/riemann
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `53d537da90808d8e0fe18afb1a263bb20502c92d`
-- **Formal Proof Files:** `4,695` (out of `31,911` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `c4ae23c96449362f7e7891f9bd3b5db3369a4f71`
+- **Formal Proof Files:** `4,695` (out of `31,919` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Sager611__riemann.jsonl.gz` (48.1 KB)
-- **Upstream Git Size:** `330.22 MB` | **Stars:** `2` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2027-01-01T10:20:38Z`
+- **Upstream Git Size:** `330.24 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2027-01-02T10:14:17Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -48,21 +48,21 @@ python3 scripts/gigalean.py fetch Sager611/riemann --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`Borsuk/agents/borsuklean5/Analytic.lean`](https://github.com/Sager611/riemann/blob/53d537da90808d8e0fe18afb1a263bb20502c92d/Borsuk/agents/borsuklean5/Analytic.lean)
-- `geometry-topology`: [`Riemann/Deep/QRH/Ext/RellichKondrachov/Analysis/FunctionalSpaces/Sobolev/Euclidean/L2Compactness/Approximation.lean`](https://github.com/Sager611/riemann/blob/53d537da90808d8e0fe18afb1a263bb20502c92d/Riemann/Deep/QRH/Ext/RellichKondrachov/Analysis/FunctionalSpaces/Sobolev/Euclidean/L2Compactness/Approximation.lean)
-- `geometry-topology`: [`Riemann/Deep/QRH/Ext/RellichKondrachov/Analysis/FunctionalSpaces/Sobolev/Euclidean/L2Compactness/ArzelaAscoli.lean`](https://github.com/Sager611/riemann/blob/53d537da90808d8e0fe18afb1a263bb20502c92d/Riemann/Deep/QRH/Ext/RellichKondrachov/Analysis/FunctionalSpaces/Sobolev/Euclidean/L2Compactness/ArzelaAscoli.lean)
-- `geometry-topology`: [`Riemann/Deep/QRH/Ext/RellichKondrachov/Analysis/FunctionalSpaces/Sobolev/Euclidean/L2Compactness/Compactness.lean`](https://github.com/Sager611/riemann/blob/53d537da90808d8e0fe18afb1a263bb20502c92d/Riemann/Deep/QRH/Ext/RellichKondrachov/Analysis/FunctionalSpaces/Sobolev/Euclidean/L2Compactness/Compactness.lean)
-- `langlands-automorphic`: [`Riemann/Deep/LeanLi/SelbergT.lean`](https://github.com/Sager611/riemann/blob/53d537da90808d8e0fe18afb1a263bb20502c92d/Riemann/Deep/LeanLi/SelbergT.lean)
-- `linear-representation`: [`Borsuk/agents/borsuklean5/Gram.lean`](https://github.com/Sager611/riemann/blob/53d537da90808d8e0fe18afb1a263bb20502c92d/Borsuk/agents/borsuklean5/Gram.lean)
-- `linear-representation`: [`Borsuk/agents/borsuklean5/MatrixCode.lean`](https://github.com/Sager611/riemann/blob/53d537da90808d8e0fe18afb1a263bb20502c92d/Borsuk/agents/borsuklean5/MatrixCode.lean)
-- `logic-foundations`: [`Borsuk/agents/borsuklean5/BoxLogic.lean`](https://github.com/Sager611/riemann/blob/53d537da90808d8e0fe18afb1a263bb20502c92d/Borsuk/agents/borsuklean5/BoxLogic.lean)
-- `number-theory`: [`Borsuk/agents/borsukadaptive6/AdaptiveRoll.lean`](https://github.com/Sager611/riemann/blob/53d537da90808d8e0fe18afb1a263bb20502c92d/Borsuk/agents/borsukadaptive6/AdaptiveRoll.lean)
-- `number-theory`: [`Borsuk/agents/borsukassemble4/Assembly.lean`](https://github.com/Sager611/riemann/blob/53d537da90808d8e0fe18afb1a263bb20502c92d/Borsuk/agents/borsukassemble4/Assembly.lean)
-- `number-theory`: [`Borsuk/agents/borsukassemble4/Control.lean`](https://github.com/Sager611/riemann/blob/53d537da90808d8e0fe18afb1a263bb20502c92d/Borsuk/agents/borsukassemble4/Control.lean)
-- `optimization-numerical`: [`Borsuk/agents/borsuklean5/Simplex.lean`](https://github.com/Sager611/riemann/blob/53d537da90808d8e0fe18afb1a263bb20502c92d/Borsuk/agents/borsuklean5/Simplex.lean)
-- `tactics-meta-infrastructure`: [`Borsuk/lean/BorsukCol.lean`](https://github.com/Sager611/riemann/blob/53d537da90808d8e0fe18afb1a263bb20502c92d/Borsuk/lean/BorsukCol.lean)
-- `tactics-meta-infrastructure`: [`Borsuk/lean/ToySimplex5.lean`](https://github.com/Sager611/riemann/blob/53d537da90808d8e0fe18afb1a263bb20502c92d/Borsuk/lean/ToySimplex5.lean)
-- `tactics-meta-infrastructure`: [`Borsuk/lean/ToySimplex5Euclid.lean`](https://github.com/Sager611/riemann/blob/53d537da90808d8e0fe18afb1a263bb20502c92d/Borsuk/lean/ToySimplex5Euclid.lean)
-- `tensors-ml-gpu`: [`Borsuk/agents/borsukcoupled/ExteriorKernel.lean`](https://github.com/Sager611/riemann/blob/53d537da90808d8e0fe18afb1a263bb20502c92d/Borsuk/agents/borsukcoupled/ExteriorKernel.lean)
-- `tensors-ml-gpu`: [`Riemann/Deep/Hardy/Kernel.lean`](https://github.com/Sager611/riemann/blob/53d537da90808d8e0fe18afb1a263bb20502c92d/Riemann/Deep/Hardy/Kernel.lean)
-- `tensors-ml-gpu`: [`Riemann/Deep/Inputs/PerronKernel.lean`](https://github.com/Sager611/riemann/blob/53d537da90808d8e0fe18afb1a263bb20502c92d/Riemann/Deep/Inputs/PerronKernel.lean)
+- `analysis`: [`Borsuk/agents/borsuklean5/Analytic.lean`](https://github.com/Sager611/riemann/blob/c4ae23c96449362f7e7891f9bd3b5db3369a4f71/Borsuk/agents/borsuklean5/Analytic.lean)
+- `geometry-topology`: [`Riemann/Deep/QRH/Ext/RellichKondrachov/Analysis/FunctionalSpaces/Sobolev/Euclidean/L2Compactness/Approximation.lean`](https://github.com/Sager611/riemann/blob/c4ae23c96449362f7e7891f9bd3b5db3369a4f71/Riemann/Deep/QRH/Ext/RellichKondrachov/Analysis/FunctionalSpaces/Sobolev/Euclidean/L2Compactness/Approximation.lean)
+- `geometry-topology`: [`Riemann/Deep/QRH/Ext/RellichKondrachov/Analysis/FunctionalSpaces/Sobolev/Euclidean/L2Compactness/ArzelaAscoli.lean`](https://github.com/Sager611/riemann/blob/c4ae23c96449362f7e7891f9bd3b5db3369a4f71/Riemann/Deep/QRH/Ext/RellichKondrachov/Analysis/FunctionalSpaces/Sobolev/Euclidean/L2Compactness/ArzelaAscoli.lean)
+- `geometry-topology`: [`Riemann/Deep/QRH/Ext/RellichKondrachov/Analysis/FunctionalSpaces/Sobolev/Euclidean/L2Compactness/Compactness.lean`](https://github.com/Sager611/riemann/blob/c4ae23c96449362f7e7891f9bd3b5db3369a4f71/Riemann/Deep/QRH/Ext/RellichKondrachov/Analysis/FunctionalSpaces/Sobolev/Euclidean/L2Compactness/Compactness.lean)
+- `langlands-automorphic`: [`Riemann/Deep/LeanLi/SelbergT.lean`](https://github.com/Sager611/riemann/blob/c4ae23c96449362f7e7891f9bd3b5db3369a4f71/Riemann/Deep/LeanLi/SelbergT.lean)
+- `linear-representation`: [`Borsuk/agents/borsuklean5/Gram.lean`](https://github.com/Sager611/riemann/blob/c4ae23c96449362f7e7891f9bd3b5db3369a4f71/Borsuk/agents/borsuklean5/Gram.lean)
+- `linear-representation`: [`Borsuk/agents/borsuklean5/MatrixCode.lean`](https://github.com/Sager611/riemann/blob/c4ae23c96449362f7e7891f9bd3b5db3369a4f71/Borsuk/agents/borsuklean5/MatrixCode.lean)
+- `logic-foundations`: [`Borsuk/agents/borsuklean5/BoxLogic.lean`](https://github.com/Sager611/riemann/blob/c4ae23c96449362f7e7891f9bd3b5db3369a4f71/Borsuk/agents/borsuklean5/BoxLogic.lean)
+- `number-theory`: [`Borsuk/agents/borsukadaptive6/AdaptiveRoll.lean`](https://github.com/Sager611/riemann/blob/c4ae23c96449362f7e7891f9bd3b5db3369a4f71/Borsuk/agents/borsukadaptive6/AdaptiveRoll.lean)
+- `number-theory`: [`Borsuk/agents/borsukassemble4/Assembly.lean`](https://github.com/Sager611/riemann/blob/c4ae23c96449362f7e7891f9bd3b5db3369a4f71/Borsuk/agents/borsukassemble4/Assembly.lean)
+- `number-theory`: [`Borsuk/agents/borsukassemble4/Control.lean`](https://github.com/Sager611/riemann/blob/c4ae23c96449362f7e7891f9bd3b5db3369a4f71/Borsuk/agents/borsukassemble4/Control.lean)
+- `optimization-numerical`: [`Borsuk/agents/borsuklean5/Simplex.lean`](https://github.com/Sager611/riemann/blob/c4ae23c96449362f7e7891f9bd3b5db3369a4f71/Borsuk/agents/borsuklean5/Simplex.lean)
+- `tactics-meta-infrastructure`: [`Borsuk/lean/BorsukCol.lean`](https://github.com/Sager611/riemann/blob/c4ae23c96449362f7e7891f9bd3b5db3369a4f71/Borsuk/lean/BorsukCol.lean)
+- `tactics-meta-infrastructure`: [`Borsuk/lean/ToySimplex5.lean`](https://github.com/Sager611/riemann/blob/c4ae23c96449362f7e7891f9bd3b5db3369a4f71/Borsuk/lean/ToySimplex5.lean)
+- `tactics-meta-infrastructure`: [`Borsuk/lean/ToySimplex5Euclid.lean`](https://github.com/Sager611/riemann/blob/c4ae23c96449362f7e7891f9bd3b5db3369a4f71/Borsuk/lean/ToySimplex5Euclid.lean)
+- `tensors-ml-gpu`: [`Borsuk/agents/borsukcoupled/ExteriorKernel.lean`](https://github.com/Sager611/riemann/blob/c4ae23c96449362f7e7891f9bd3b5db3369a4f71/Borsuk/agents/borsukcoupled/ExteriorKernel.lean)
+- `tensors-ml-gpu`: [`Riemann/Deep/Hardy/Kernel.lean`](https://github.com/Sager611/riemann/blob/c4ae23c96449362f7e7891f9bd3b5db3369a4f71/Riemann/Deep/Hardy/Kernel.lean)
+- `tensors-ml-gpu`: [`Riemann/Deep/Inputs/PerronKernel.lean`](https://github.com/Sager611/riemann/blob/c4ae23c96449362f7e7891f9bd3b5db3369a4f71/Riemann/Deep/Inputs/PerronKernel.lean)

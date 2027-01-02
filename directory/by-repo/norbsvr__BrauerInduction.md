@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a88cd7566a7c3b5d93d791a9320b9e7fa75a001a`
 - **Formal Proof Files:** `81` (out of `90` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/norbsvr__BrauerInduction.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `355.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-08-03T19:14:20Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

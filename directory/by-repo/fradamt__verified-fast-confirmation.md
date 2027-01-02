@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `fe1eae21077e74c2ee808ce4536d041a907fafa5`
 - **Formal Proof Files:** `319` (out of `382` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fradamt__verified-fast-confirmation.jsonl.gz` (5.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `8.96 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-10-26T10:09:54Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
