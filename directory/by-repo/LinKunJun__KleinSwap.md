@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `55b3721faa65a0de9170048dc26ef929c2f03760`
 - **Formal Proof Files:** `95` (out of `108` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LinKunJun__KleinSwap.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `232.0 KB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-31T03:50:00Z`
 - **Notes:** Auto-discovered from arXiv:2612.47691 — Weighted Distance Preservers via Four-Path Tail Swaps
 
 ## Agent Commands

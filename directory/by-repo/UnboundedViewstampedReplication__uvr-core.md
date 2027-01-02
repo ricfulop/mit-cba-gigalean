@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `43950f178563ef7f1de7223d6708a86cad1f4e88`
 - **Formal Proof Files:** `72` (out of `623` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/UnboundedViewstampedReplication__uvr-core.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `91.28 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-02T07:22:51Z`
+- **Upstream Git Size:** `91.66 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-02T08:29:41Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

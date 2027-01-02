@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `5,459` (out of `9,697` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/6__clank-lab.jsonl.gz` (59.5 KB)
 - **Upstream Git Size:** `152.07 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2027-01-02T05:40:12Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2027-01-02T08:38:05Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

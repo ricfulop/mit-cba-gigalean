@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/op15066212/josephus-collatz-bridge
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `dafa98862af2fca525c589ba0fe4c9879f7385d7`
+- **Pinned Commit (`main`):** `8bcc0711a34971c7d37ad681d54616aa1cba5740`
 - **Formal Proof Files:** `113` (out of `408` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/op15066212__josephus-collatz-bridge.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `26.30 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T07:54:26Z`
+- **Upstream Git Size:** `9.80 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-02T09:02:19Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -34,13 +34,13 @@ python3 scripts/gigalean.py fetch op15066212/josephus-collatz-bridge --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `geometry-topology`: [`AcceleratedWordAffine.lean`](https://github.com/op15066212/josephus-collatz-bridge/blob/dafa98862af2fca525c589ba0fe4c9879f7385d7/AcceleratedWordAffine.lean)
-- `geometry-topology`: [`AffineMeeting.lean`](https://github.com/op15066212/josephus-collatz-bridge/blob/dafa98862af2fca525c589ba0fe4c9879f7385d7/AffineMeeting.lean)
-- `geometry-topology`: [`CircleAffineChain.lean`](https://github.com/op15066212/josephus-collatz-bridge/blob/dafa98862af2fca525c589ba0fe4c9879f7385d7/CircleAffineChain.lean)
-- `information-game-theory`: [`OddMeetingCapacity.lean`](https://github.com/op15066212/josephus-collatz-bridge/blob/dafa98862af2fca525c589ba0fe4c9879f7385d7/OddMeetingCapacity.lean)
-- `number-theory`: [`AcceleratedBridge.lean`](https://github.com/op15066212/josephus-collatz-bridge/blob/dafa98862af2fca525c589ba0fe4c9879f7385d7/AcceleratedBridge.lean)
-- `number-theory`: [`AcceleratedIter.lean`](https://github.com/op15066212/josephus-collatz-bridge/blob/dafa98862af2fca525c589ba0fe4c9879f7385d7/AcceleratedIter.lean)
-- `number-theory`: [`AdjacentRotation.lean`](https://github.com/op15066212/josephus-collatz-bridge/blob/dafa98862af2fca525c589ba0fe4c9879f7385d7/AdjacentRotation.lean)
-- `optimization-numerical`: [`ForwardSeatDescentThreshold.lean`](https://github.com/op15066212/josephus-collatz-bridge/blob/dafa98862af2fca525c589ba0fe4c9879f7385d7/ForwardSeatDescentThreshold.lean)
-- `optimization-numerical`: [`ModFourDescent.lean`](https://github.com/op15066212/josephus-collatz-bridge/blob/dafa98862af2fca525c589ba0fe4c9879f7385d7/ModFourDescent.lean)
-- `optimization-numerical`: [`ModSixteenDescent.lean`](https://github.com/op15066212/josephus-collatz-bridge/blob/dafa98862af2fca525c589ba0fe4c9879f7385d7/ModSixteenDescent.lean)
+- `geometry-topology`: [`AcceleratedWordAffine.lean`](https://github.com/op15066212/josephus-collatz-bridge/blob/8bcc0711a34971c7d37ad681d54616aa1cba5740/AcceleratedWordAffine.lean)
+- `geometry-topology`: [`AffineMeeting.lean`](https://github.com/op15066212/josephus-collatz-bridge/blob/8bcc0711a34971c7d37ad681d54616aa1cba5740/AffineMeeting.lean)
+- `geometry-topology`: [`CircleAffineChain.lean`](https://github.com/op15066212/josephus-collatz-bridge/blob/8bcc0711a34971c7d37ad681d54616aa1cba5740/CircleAffineChain.lean)
+- `information-game-theory`: [`OddMeetingCapacity.lean`](https://github.com/op15066212/josephus-collatz-bridge/blob/8bcc0711a34971c7d37ad681d54616aa1cba5740/OddMeetingCapacity.lean)
+- `number-theory`: [`AcceleratedBridge.lean`](https://github.com/op15066212/josephus-collatz-bridge/blob/8bcc0711a34971c7d37ad681d54616aa1cba5740/AcceleratedBridge.lean)
+- `number-theory`: [`AcceleratedIter.lean`](https://github.com/op15066212/josephus-collatz-bridge/blob/8bcc0711a34971c7d37ad681d54616aa1cba5740/AcceleratedIter.lean)
+- `number-theory`: [`AdjacentRotation.lean`](https://github.com/op15066212/josephus-collatz-bridge/blob/8bcc0711a34971c7d37ad681d54616aa1cba5740/AdjacentRotation.lean)
+- `optimization-numerical`: [`ForwardSeatDescentThreshold.lean`](https://github.com/op15066212/josephus-collatz-bridge/blob/8bcc0711a34971c7d37ad681d54616aa1cba5740/ForwardSeatDescentThreshold.lean)
+- `optimization-numerical`: [`ModFourDescent.lean`](https://github.com/op15066212/josephus-collatz-bridge/blob/8bcc0711a34971c7d37ad681d54616aa1cba5740/ModFourDescent.lean)
+- `optimization-numerical`: [`ModSixteenDescent.lean`](https://github.com/op15066212/josephus-collatz-bridge/blob/8bcc0711a34971c7d37ad681d54616aa1cba5740/ModSixteenDescent.lean)

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f01736c470eb1998926a3f47534da33fab4474ae`
 - **Formal Proof Files:** `29` (out of `161` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Dicoangelo__seamforge.jsonl.gz` (755 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.12.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `4.04 MB` | **Stars:** `0` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.12.0` | **Last Pushed:** `2026-12-29T19:51:52Z`
 - **Notes:** Auto-discovered from arXiv:2612.47360 — SeamForge: Closing the Formal-to-Physical Seam via Automated Dimensional-Nullspace Obstruction Synthesis, Symmetry-Break
 
 ## Agent Commands

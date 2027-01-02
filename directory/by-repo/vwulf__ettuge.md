@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `91de0122f6f800820135afba1f1dfd4717b745b4`
 - **Formal Proof Files:** `638` (out of `3,439` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/vwulf__ettuge.jsonl.gz` (7.0 KB)
-- **Upstream Git Size:** `110.28 MB` | **Stars:** `3` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T07:27:11Z`
+- **Upstream Git Size:** `110.32 MB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T08:56:20Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

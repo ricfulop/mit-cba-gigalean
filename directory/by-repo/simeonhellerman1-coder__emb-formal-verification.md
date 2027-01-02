@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `86a9f5121ecbb9392c7ff9cf71806fb1e3c3c5e7`
 - **Formal Proof Files:** `31` (out of `39` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/simeonhellerman1-coder__emb-formal-verification.jsonl.gz` (616 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `438.0 KB` | **Stars:** `0` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2026-12-29T20:22:25Z`
 - **Notes:** Auto-discovered from arXiv:2612.49072 — Existential Modular Bootstrap
 
 ## Agent Commands

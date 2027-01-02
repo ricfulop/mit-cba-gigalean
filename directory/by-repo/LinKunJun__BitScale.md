@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `bf485d60d38439c90916d1bd4bcc8380c1a16abe`
 - **Formal Proof Files:** `228` (out of `241` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LinKunJun__BitScale.jsonl.gz` (2.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `457.0 KB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-31T03:49:56Z`
 - **Notes:** Auto-discovered from arXiv:2612.47681 — How Many Bits Do Shortest Paths Require? Integer weights, real aspect ratios and planar boundary sources
 
 ## Agent Commands

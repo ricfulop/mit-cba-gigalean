@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ba79cd935b51c0025c06fd683ff482b6a984bb25`
 - **Formal Proof Files:** `31` (out of `86` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/randogelist__ISING_CRITICALITY.jsonl.gz` (549 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `189.0 KB` | **Stars:** `0` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-10-25T08:41:41Z`
 - **Notes:** Transitive Lake/submodule dependency discovered via randogelist/attack-on-stokes.
 
 ## Agent Commands

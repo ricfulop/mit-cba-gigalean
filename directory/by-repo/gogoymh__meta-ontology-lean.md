@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c4982d0525df45b8e489834bdf9f9c27197b1902`
 - **Formal Proof Files:** `115` (out of `837` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gogoymh__meta-ontology-lean.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `12.52 MB` | **Stars:** `101` | **License:** `MIT`
+- **Upstream Git Size:** `12.54 MB` | **Stars:** `101` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T07:38:02Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

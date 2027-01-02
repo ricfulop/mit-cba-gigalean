@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c2e402c5b9e2071171c1e52aab50145b6c1c2375`
 - **Formal Proof Files:** `101` (out of `1,606` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/buildoak__gaussian-moat-cuda.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.22.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `190.09 MB` | **Stars:** `0` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.22.0` | **Last Pushed:** `2026-12-31T13:51:45Z`
 - **Notes:** Auto-discovered from arXiv:2612.50591 — Global Connectivity in Implicit Graphs via Independent Local Computations: The Gaussian Moat Problem at Trillion-Prime S
 
 ## Agent Commands

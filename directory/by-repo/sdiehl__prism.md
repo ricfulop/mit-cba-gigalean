@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `65` (out of `4,412` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sdiehl__prism.jsonl.gz` (930 B)
 - **Upstream Git Size:** `32.67 MB` | **Stars:** `180` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-01T14:58:03Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-02T08:59:16Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:lean-toolchain leanprover/lean4).
 
 ## Agent Commands

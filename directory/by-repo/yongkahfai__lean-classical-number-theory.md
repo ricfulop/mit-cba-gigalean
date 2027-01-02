@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `06fa9699133b1896077295192be2fd8afdd8ae99`
 - **Formal Proof Files:** `45` (out of `61` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yongkahfai__lean-classical-number-theory.jsonl.gz` (762 B)
-- **Upstream Git Size:** `1.25 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T03:33:22Z`
+- **Upstream Git Size:** `3.12 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T08:32:06Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
